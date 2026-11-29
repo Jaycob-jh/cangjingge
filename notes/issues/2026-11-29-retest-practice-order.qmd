@@ -1,0 +1,32 @@
+---
+title: "反复测出变好，怎样分清照光、练习和访次顺序？"
+date: 2026-11-29
+categories: [刺激参数与剂量]
+description: "用早期人体疗程、老龄鼠对照、新近固定顺序EEG研究和重复fMRI，区分照光、练习、访次与信号质量。"
+---
+
+同一个人做第二次测试，分数可能提高，设备接触也可能改变。要判断光刺激是否带来额外作用，关键是让两种照射条件经历可比较的测试日程。
+
+## 四篇怎样回答同一个问题
+
+| 论文 | 做法 | 这一步解决什么 |
+|---|---|---|
+| [Naeser 2014](../posts/naeser-2014-chronic-tbi-course.qmd)，早期人体探索 | 11人、18次照射，认知随访四次 | 换题本能减少部分练习影响，但缺少同期对照 |
+| [Cardoso 2021/2022](../posts/cardoso-2021-aging-learning-course.qmd)，近年动物设计参照 | 同年龄真光/关闭激光组，58天内穿插测试 | 两组都练习，比较同一天的组间差异 |
+| [Guimarães 2026](../posts/guimaraes-2026-supraorbital-fixed-order.qmd)，11月19日新文 | 25人全部先真光、后假光 | 基线校正不能消除固定访次顺序，gamma还需核接触质量 |
+| [Gratton 2018](../posts/gratton-2018-individual-session-task-networks.qmd)，相关fMRI原始研究 | 九人十次扫描，分开个体、任务和访次 | 不把稳定个体差异、任务状态和测量噪声混成刺激反应 |
+
+## 可以直接带入实验设计的比较
+
+1. **让假刺激组也接受同样的练习和随访。** 主要结果比较两组变化差；交叉设计随机或平衡顺序。
+2. **标清测验时还在不在治疗。** Cardoso图2的行为“洗脱”仍继续光疗，与停治后保持不同。
+3. **设备质量随结果一起看。** 保存原始EEG、接触质量和眼肌电；fMRI同时比较有效时长、任务和头动。
+4. **把测量单位写清。** Naeser图2是常模标准差单位；Guimarães是便携设备任意单位；Gratton的百分比是相似度效应构成，三者不能拼成一个改善百分比。
+
+本期三篇光刺激均取得公开可读正文，补入研究对比台；已有疗程直接复用。另从待核清单取回Johnson2024与Feng2023两篇正文，补疗程及原文定位。Guimarães的两访次不是重复主动治疗，不计为两次光疗。
+
+[并排对比三篇](../../research/tpbm-compare.html?selected=naeser-2014-chronic-tbi-course,cardoso-2021-aging-learning-course,guimaraes-2026-supraorbital-fixed-order){.btn .btn-primary}
+
+[剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [重复照射问题页](../../research/questions/repeated-clinical.qmd) · [认知问题页](../../research/questions/cognition.qmd)
+
+[修改本期](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-11-29-retest-practice-order.qmd)

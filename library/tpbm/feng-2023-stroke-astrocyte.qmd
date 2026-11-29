@@ -1,0 +1,53 @@
+---
+title: "卒中后七天光照，组织标记与恢复能说明到哪一步？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Feng · 2022/2023 · 动物研究**
+
+Photobiomodulation treatment inhibits neurotoxic astrocytic polarization and protects neurons in in vitro and in vivo stroke models
+
+*Neurochemistry international* · [DOI: 10.1016/j.neuint.2022.105464](https://doi.org/10.1016/j.neuint.2022.105464) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/)
+
+阅读范围：公开作者稿方法、动物结果与讨论，核对图1及图3；其余细胞实验只读方法/结果相关段，未读独立补充材料。原刊2022-12-17首发、2023卷期，作者稿上网时间不是首发日。。
+
+[加入研究对比](../../research/tpbm-compare.html?selected=feng-2023-stroke-astrocyte) · [按问题读](../../research/tpbm-questions.qmd)
+
+```{=html}
+<section id="study-reading-links" data-study="feng-2023-stroke-astrocyte"></section>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>雄性SD大鼠光血栓卒中模型；图3每组n=6<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#S3" target="_blank" rel="noopener">方法·研究对象</a></dd></div>
+<div><dt>研究设计</dt><dd>假手术、PT、PT+PBM；细胞OGD另设实验，不并入动物疗程<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#S4" target="_blank" rel="noopener">方法·动物PBM</a></dd></div>
+<div><dt>波长</dt><dd>808nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#S4" target="_blank" rel="noopener">方法·动物PBM</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续波<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#S4" target="_blank" rel="noopener">方法·动物PBM</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛头皮经颅，覆盖损伤相关皮层；图1标出照射区<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F1" target="_blank" rel="noopener">图1·第1–7天照射</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>方法写头皮350mW/cm²；图1B写350mW，未混成同一单位<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#S4" target="_blank" rel="noopener">方法·动物PBM</a></dd></div>
+<div><dt>光斑</dt><dd>原文写spot diameter at 1cm²，量纲有误，未自行认定直径<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#S4" target="_blank" rel="noopener">方法·动物PBM</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>卒中后24小时开始，每日2分钟，第1–7天；第7天取材<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F1" target="_blank" rel="noopener">图1·第1–7天照射</a></dd></div>
+<div><dt>剂量</dt><dd>方法未直接列单次能量密度；不替原文算成实际吸收剂量<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#S4" target="_blank" rel="noopener">方法·动物PBM</a></dd></div>
+<div><dt>对照怎么做</dt><dd>假手术及卒中对照；未明确等热假光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#S4" target="_blank" rel="noopener">方法·动物PBM</a></dd></div>
+<div><dt>观察指标</dt><dd>MAP2、Synaptophysin及星形胶质细胞标记<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F3" target="_blank" rel="noopener">图3·MAP2与Synaptophysin</a></dd></div>
+<div><dt>测量时间</dt><dd>第7天组织检测；体外单剂量实验另列<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F1" target="_blank" rel="noopener">图1·第1–7天照射</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图3：PT组MAP2/Synaptophysin荧光下降，PBM相对PT提高；n=6，mean±SEM，图注#p<0.05。纵轴以假手术组归一，不是临床恢复百分比。（[图3·MAP2与Synaptophysin](https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F3)）
+
+## 对实验设计有什么用
+
+动物组织标记支持后续机制实验，不能替代行为恢复终点。方法中的光斑量纲、头皮与组织测量面仍须分清。
+
+## 接着读
+
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

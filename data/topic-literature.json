@@ -48,6 +48,9 @@
         {
           "catalog_id": "paper-3dc9cafea0808853",
           "context": "人体温觉阈值参考：8名男性参与者接受头皮与前额温觉测试；不是光刺激实验，也不是热安全阈值。"
+        },
+        {
+          "catalog_id": "paper-66f1daf11364734f"
         }
       ]
     },
@@ -104,6 +107,9 @@
         {
           "catalog_id": "paper-19f38f0691c73b4b",
           "context": "参数综述：汇总多种细胞和组织的波长、辐照度与剂量；不用于直接确定人体脑内阈值。"
+        },
+        {
+          "catalog_id": "paper-66f1daf11364734f"
         }
       ]
     },
@@ -154,6 +160,9 @@
         {
           "catalog_id": "paper-8965439d0ad1d212",
           "context": "大鼠剂量比较：8/16/32 J/cm² 指估算皮层剂量；没有睡眠终点。"
+        },
+        {
+          "catalog_id": "paper-5f037dc858180369"
         }
       ]
     },
@@ -253,6 +262,21 @@
         {
           "catalog_id": "paper-8965439d0ad1d212",
           "context": "大鼠剂量比较：8/16/32 J/cm² 指估算皮层剂量；没有睡眠终点。"
+        },
+        {
+          "catalog_id": "paper-4c0523938305ee1d"
+        },
+        {
+          "catalog_id": "paper-dec95f850b31dbf8"
+        },
+        {
+          "catalog_id": "paper-66f1daf11364734f"
+        },
+        {
+          "catalog_id": "paper-5f037dc858180369"
+        },
+        {
+          "catalog_id": "paper-20395c610b9c6aaf"
         }
       ]
     },

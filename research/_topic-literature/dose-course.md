@@ -7,7 +7,7 @@
 ```{=html}
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">29 篇论文</p>
+<p data-topic-count aria-live="polite">34 篇论文</p>
 <div class="topic-papers">
 <article class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.apn.5.2.026010">EEG dynamic microstate patterns induced by pulsed wave transcranial photobiomodulation therapy</a></h3>
@@ -33,6 +33,16 @@
 <a href="../library/record.html#paper-8965439d0ad1d212">查看书目</a> · <a href="../notes/posts/athari-2026-dose-synaptic-memory.html">论文笔记</a> · <a href="../library/tpbm/athari-2026-dose-synaptic-memory.html">参数与图表</a> · <a href="tpbm-compare.html?selected=athari-2026-dose-synaptic-memory">加入对比</a>
 </p>
 <p>大鼠剂量比较：8/16/32 J/cm² 指估算皮层剂量；没有睡眠终点。</p>
+</article>
+<article class="topic-paper">
+<h3><a href="https://doi.org/10.1002/jbio.70408">Supraorbital Near‐Infrared Stimulation and Portable
+                    &lt;scp&gt;EEG&lt;/scp&gt;
+                    : An Exploratory Fixed‐Order Study of Spectral Markers and Signal Quality</a></h3>
+<p>2026 · Guimarães Elaine Cristina; Alves Leandro Procópio; Neto Osmar Pinto · Journal of Biophotonics</p>
+<p class="topic-doi">10.1002/jbio.70408</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-66f1daf11364734f">查看书目</a> · <a href="../notes/posts/guimaraes-2026-supraorbital-fixed-order.html">论文笔记</a> · <a href="../library/tpbm/guimaraes-2026-supraorbital-fixed-order.html">参数与图表</a> · <a href="tpbm-compare.html?selected=guimaraes-2026-supraorbital-fixed-order">加入对比</a>
+</p>
 </article>
 <article class="topic-paper">
 <h3><a href="https://doi.org/10.1186/s12888-026-08391-5">Transcranial photobiomodulation improves prefrontal oxygenation and impulse control in adults with ADHD: a randomized controlled trial</a></h3>
@@ -85,6 +95,14 @@
 <p>睡眠/清醒状态比较；图 4d 与正文分组不一致，物体位置记忆结论待澄清。</p>
 </article>
 <article class="topic-paper">
+<h3><a href="https://doi.org/10.1089/pho.2023.0178">The Effect of Intranasal Plus Transcranial Photobiomodulation on Neuromuscular Control in Individuals with Repetitive Head Acceleration Events</a></h3>
+<p>2024 · Johnson PK; Fino PC; Wilde EA · Photobiomodulation, photomedicine, and laser surgery</p>
+<p class="topic-doi">10.1089/pho.2023.0178</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-5f037dc858180369">查看书目</a> · <a href="../library/tpbm/johnson-2024-rhae-neuromuscular.html">参数与图表</a> · <a href="tpbm-compare.html?selected=johnson-2024-rhae-neuromuscular">加入对比</a>
+</p>
+</article>
+<article class="topic-paper">
 <h3><a href="https://doi.org/10.3389/fneur.2024.1221193">Transcranial photobiomodulation in children aged 2-6 years: a randomized sham-controlled clinical trial assessing safety, efficacy, and impact on autism spectrum disorder symptoms and brain electrophysiology</a></h3>
 <p>2024 · Y. Fradkin; L. De Taboada; M. Naeser · Front Neurol</p>
 <p class="topic-doi">10.3389/fneur.2024.1221193</p>
@@ -98,6 +116,14 @@
 <p class="topic-doi">10.1016/j.eclinm.2023.102338</p>
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-bbe63d616472eff5">查看书目</a> · <a href="../notes/posts/herkes-2023-parkinson-helmet-sham.html">论文笔记</a> · <a href="../library/tpbm/herkes-2023-parkinson-helmet.html">参数与图表</a> · <a href="tpbm-compare.html?selected=herkes-2023-parkinson-helmet">加入对比</a>
+</p>
+</article>
+<article class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.neuint.2022.105464">Photobiomodulation treatment inhibits neurotoxic astrocytic polarization and protects neurons in in vitro and in vivo stroke models</a></h3>
+<p>2023 · Feng Y; Yang L; Ma X · Neurochemistry international</p>
+<p class="topic-doi">10.1016/j.neuint.2022.105464</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-20395c610b9c6aaf">查看书目</a> · <a href="../library/tpbm/feng-2023-stroke-astrocyte.html">参数与图表</a> · <a href="tpbm-compare.html?selected=feng-2023-stroke-astrocyte">加入对比</a>
 </p>
 </article>
 <article class="topic-paper">
@@ -122,6 +148,14 @@
 <p class="topic-doi">10.3233/jad-215715</p>
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-bc5dc2bfc1faa338">查看书目</a>
+</p>
+</article>
+<article class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10571-021-01069-4">Improved Spatial Memory And Neuroinflammatory Profile Changes in Aged Rats Submitted to Photobiomodulation Therapy</a></h3>
+<p>2022 · Cardoso FDS; de Souza Oliveira Tavares C; Araujo BHS · Cellular and molecular neurobiology</p>
+<p class="topic-doi">10.1007/s10571-021-01069-4</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-dec95f850b31dbf8">查看书目</a> · <a href="../notes/posts/cardoso-2021-aging-learning-course.html">论文笔记</a> · <a href="../library/tpbm/cardoso-2021-aging-learning-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cardoso-2021-aging-learning-course">加入对比</a>
 </p>
 </article>
 <article class="topic-paper">
@@ -220,6 +254,14 @@
 <p class="topic-doi">10.1155/2015/352979</p>
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-8cf907a048b3a7f0">查看书目</a> · <a href="../notes/posts/cassano-2015-depression-crossover.html">论文笔记</a> · <a href="../library/tpbm/cassano-2015.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cassano-2015">加入对比</a>
+</p>
+</article>
+<article class="topic-paper">
+<h3><a href="https://doi.org/10.1089/neu.2013.3244">Significant improvements in cognitive performance post-transcranial, red/near-infrared light-emitting diode treatments in chronic, mild traumatic brain injury: open-protocol study</a></h3>
+<p>2014 · Naeser MA; Zafonte R; Krengel MH · Journal of neurotrauma</p>
+<p class="topic-doi">10.1089/neu.2013.3244</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-4c0523938305ee1d">查看书目</a> · <a href="../notes/posts/naeser-2014-chronic-tbi-course.html">论文笔记</a> · <a href="../library/tpbm/naeser-2014-chronic-tbi-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=naeser-2014-chronic-tbi-course">加入对比</a>
 </p>
 </article>
 <article class="topic-paper">

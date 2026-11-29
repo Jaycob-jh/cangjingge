@@ -87,6 +87,18 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/athari-2026-dose-synaptic-memory.qmd) · [tPBM 方法｜正式 PDF 第 3–4 页，入射与估算皮层剂量](https://link.springer.com/content/pdf/10.1007/s10103-026-05108-8.pdf#page=3) · [图 2｜正式 PDF 第 6 页，行为与三种剂量](https://link.springer.com/content/pdf/10.1007/s10103-026-05108-8.pdf#page=6) · [图 5｜正式 PDF 第 9 页，fEPSP/LTP](https://link.springer.com/content/pdf/10.1007/s10103-026-05108-8.pdf#page=9) · [单单位方法 / 图 6｜正式 PDF 第 5、10 页，急性挑战](https://link.springer.com/content/pdf/10.1007/s10103-026-05108-8.pdf#page=5)
 
+### Naeser · 2014：18次照光后认知分数提高，怎样排除练习效应？
+
+图2A/B：Stroop抑制与切换的时间线性趋势p=0.004/0.003；图2C/D：CVLT总学习与长延迟自由回忆p=0.003/0.006。比较是同组随时间变化，不是真光减假光。 结果提示值得做对照试验。换题本能减少部分重复测验影响，但无同期对照，不能量出照光带来的额外改善。
+
+[研究参数与结果](../../library/tpbm/naeser-2014-chronic-tbi-course.qmd) · [图2·四项认知测验随时间变化](https://pmc.ncbi.nlm.nih.gov/articles/PMC4043367/#f2) · [方法·设备、每次安排、18次疗程](https://pmc.ncbi.nlm.nih.gov/articles/PMC4043367/#s008)
+
+### Cardoso · 2021/2022：练十天迷宫都变快，光照组多改善了多少？
+
+图5：四组都随训练缩短潜伏期。真光对同龄对照：青年第8天p=0.002；老年第9天p=0.001、第10天p=0.045。不是把各组不同显著日直接相减。 用同龄、同样练习的关闭激光组作参照，评估组别与测试日的差异。它不能回答停治后保持多久；其他任务的结果不应由Barnes曲线代替。
+
+[研究参数与结果](../../library/tpbm/cardoso-2021-aging-learning-course.qmd) · [图5·Barnes迷宫学习曲线](https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Fig5) · [方法·激光与行为流程](https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Sec4)
+
 ## 做实验时看什么
 
 - 预先选定一个主要行为指标，避免看完结果再挑任务。
@@ -110,5 +122,7 @@ toc: true
 - [Semyachkina-Glushkovskaya · 2023/2024：在睡眠和清醒时照光，学习和脑排液的变化一样吗？](../../library/tpbm/semyachkina-2023-sleep-drainage.qmd)
 - [Athari · 2026：记忆和突触反应改善时，剂量越高越好吗？](../../library/tpbm/athari-2026-dose-synaptic-memory.qmd)
 - [Nizamutdinov · 2021：居家头盔照射八周后，痴呆患者的认知评分如何？](../../library/tpbm/nizamutdinov-2021.qmd)
+- [Naeser · 2014：18次照光后认知分数提高，怎样排除练习效应？](../../library/tpbm/naeser-2014-chronic-tbi-course.qmd)
+- [Cardoso · 2021/2022：练十天迷宫都变快，光照组多改善了多少？](../../library/tpbm/cardoso-2021-aging-learning-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

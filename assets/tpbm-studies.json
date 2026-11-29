@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-06",
+  "updated": "2026-11-29",
   "studies": [
     {
       "id": "tian-2016",
@@ -6536,6 +6536,538 @@
         }
       ],
       "interpretation": "本研究没有睡眠测量，因此记忆和突触指标变化不能证明睡眠介导。实验比较需区分表面与估算皮层剂量、急性挑战与长期疗程，并按各终点实际 n 分别报告。"
+    },
+    {
+      "id": "naeser-2014-chronic-tbi-course",
+      "doi": "10.1089/neu.2013.3244",
+      "short": "Naeser · 2014",
+      "title": "Significant improvements in cognitive performance post-transcranial, red/near-infrared light-emitting diode treatments in chronic, mild traumatic brain injury: open-protocol study",
+      "title_zh": "18次照光后认知分数提高，怎样排除练习效应？",
+      "year": 2014,
+      "journal": "Journal of neurotrauma",
+      "kind": "患者",
+      "questions": [
+        "cognition",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "行为"
+      ],
+      "wavelengths": [
+        "633",
+        "870"
+      ],
+      "mode_filter": "连续光",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043367/",
+      "reading": "公开正式版正文方法、主要认知结果、讨论；实际查看图2，核对表2位置；补充个体表未读。",
+      "sources": {
+        "m": {
+          "label": "方法·设备、每次安排、18次疗程",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043367/#s008"
+        },
+        "t": {
+          "label": "表2·Set A/B照射位置",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043367/#T2"
+        },
+        "r": {
+          "label": "图2·四项认知测验随时间变化",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043367/#f2"
+        },
+        "d": {
+          "label": "方法·研究对象",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043367/#s005"
+        },
+        "x": {
+          "label": "方法·测验安排",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043367/#s007"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "11例慢性轻型TBI，6男；26–62岁，伤后10个月至8年",
+          "source": "d"
+        },
+        "design": {
+          "value": "开放病例系列，无同期假刺激组",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "同一LED头同时含633nm红光及870nm近红外",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续输出",
+          "source": "m"
+        },
+        "target": {
+          "value": "Set A与B共11个头部位置；Set A另含1个足部位置，属于联合方案",
+          "source": "t"
+        },
+        "irradiance": {
+          "value": "每个LED头总功率500mW；混合光合计22.2mW/cm²",
+          "source": "m"
+        },
+        "spot": {
+          "value": "每头22.48cm²、直径5.35cm",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每周一/三/五，6周18次；每次A、B各10分钟，总20分钟；方法直报每位收到18次",
+          "source": "m"
+        },
+        "dose": {
+          "value": "每个位置混合光合计13J/cm²，不按两波长各分配13；不当整次全头剂量",
+          "source": "t"
+        },
+        "control": {
+          "value": "无同期假刺激；部分量表换版本以减少练习影响",
+          "source": "m"
+        },
+        "readout": {
+          "value": "Stroop、CVLT-II等认知及情绪量表",
+          "source": "r"
+        },
+        "timing": {
+          "value": "治疗前、结束后1周内、1个月和2个月",
+          "source": "x"
+        }
+      },
+      "results": [
+        {
+          "text": "图2A/B：Stroop抑制与切换的时间线性趋势p=0.004/0.003；图2C/D：CVLT总学习与长延迟自由回忆p=0.003/0.006。比较是同组随时间变化，不是真光减假光。",
+          "source": "r"
+        },
+        {
+          "text": "A/B位置连续执行，总20分钟；单位置10分钟。方法明报18次，与现有疗程记录复用。",
+          "source": "t"
+        }
+      ],
+      "interpretation": "结果提示值得做对照试验。换题本能减少部分重复测验影响，但无同期对照，不能量出照光带来的额外改善。"
+    },
+    {
+      "id": "cardoso-2021-aging-learning-course",
+      "doi": "10.1007/s10571-021-01069-4",
+      "short": "Cardoso · 2021/2022",
+      "title": "Improved Spatial Memory And Neuroinflammatory Profile Changes in Aged Rats Submitted to Photobiomodulation Therapy",
+      "title_zh": "练十天迷宫都变快，光照组多改善了多少？",
+      "year": 2021,
+      "journal": "Cellular and molecular neurobiology",
+      "kind": "动物研究",
+      "questions": [
+        "cognition",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "行为",
+        "炎症标记"
+      ],
+      "wavelengths": [
+        "810"
+      ],
+      "mode_filter": "连续光",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/",
+      "reading": "公开正文方法、行为结果、讨论相关段；实际查看图2及图5，核对表1；未逐项重核炎症补表。2021-03-11首发，2022年卷期。",
+      "sources": {
+        "m": {
+          "label": "方法·激光与行为流程",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Sec4"
+        },
+        "p": {
+          "label": "图2·58天治疗与测试日历",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Fig2"
+        },
+        "r": {
+          "label": "图5·Barnes迷宫学习曲线",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Fig5"
+        },
+        "t": {
+          "label": "表1·参数及频次",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Tab1"
+        },
+        "d": {
+          "label": "方法·研究对象",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Sec3"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "雄性Wistar：青年主动15/对照15，老年主动18/对照16",
+          "source": "d"
+        },
+        "design": {
+          "value": "青年/老年分别随机分配真光和关闭激光对照",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "810nm",
+          "source": "t"
+        },
+        "mode": {
+          "value": "连续光",
+          "source": "t"
+        },
+        "target": {
+          "value": "头部5点，坐标见图1",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "100mW；表1孔径处3.57W/cm²，不当皮层辐照度",
+          "source": "t"
+        },
+        "spot": {
+          "value": "表1光斑0.028cm²、孔径直径0.6cm，口径不自行统一",
+          "source": "t"
+        },
+        "duration": {
+          "value": "每日150秒，5点各30秒；共58天，前28天预处理，之后行为测试/休息与末期行为洗脱仍继续照光",
+          "source": "p"
+        },
+        "dose": {
+          "value": "文中535.7J/cm²为五点相加口径，不当单点；不由剂量计算实际出勤",
+          "source": "t"
+        },
+        "control": {
+          "value": "对照同样固定操作，激光关闭",
+          "source": "m"
+        },
+        "readout": {
+          "value": "开放场、Barnes迷宫、高架十字、避暗及炎症指标",
+          "source": "r"
+        },
+        "timing": {
+          "value": "Barnes在第36–45天，开放场等见图2；非58天每天做迷宫",
+          "source": "p"
+        }
+      },
+      "results": [
+        {
+          "text": "图5：四组都随训练缩短潜伏期。真光对同龄对照：青年第8天p=0.002；老年第9天p=0.001、第10天p=0.045。不是把各组不同显著日直接相减。",
+          "source": "r"
+        },
+        {
+          "text": "图2：第29天开始行为测试，全部激光/安慰操作延续至第58天。第50–58天是行为任务洗脱，不能写成停止光照。",
+          "source": "p"
+        }
+      ],
+      "interpretation": "用同龄、同样练习的关闭激光组作参照，评估组别与测试日的差异。它不能回答停治后保持多久；其他任务的结果不应由Barnes曲线代替。"
+    },
+    {
+      "id": "guimaraes-2026-supraorbital-fixed-order",
+      "doi": "10.1002/jbio.70408",
+      "short": "Guimarães · 2026",
+      "title": "Supraorbital Near‐Infrared Stimulation and Portable\n                    <scp>EEG</scp>\n                    : An Exploratory Fixed‐Order Study of Spectral Markers and Signal Quality",
+      "title_zh": "先真光、后假光，gamma差异能算照光效应吗？",
+      "year": 2026,
+      "journal": "Journal of Biophotonics",
+      "kind": "健康人",
+      "questions": [
+        "brain-signals",
+        "heat-control",
+        "penetration"
+      ],
+      "measures": [
+        "EEG"
+      ],
+      "wavelengths": [
+        "940"
+      ],
+      "mode_filter": "未报告",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/",
+      "reading": "公开正式版方法、统计、结果和讨论；实际查看图3/4与表1，补充图S1–S3未读。2026-11-19首发。",
+      "sources": {
+        "m": {
+          "label": "方法2.4·光学参数与假刺激",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-sec-0006"
+        },
+        "p": {
+          "label": "图3·10/5/10分钟记录",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-fig-0003"
+        },
+        "r": {
+          "label": "图4·配对gamma变化",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-fig-0004"
+        },
+        "s": {
+          "label": "表1·不同统计方法与敏感性结果",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-tbl-0001"
+        },
+        "q": {
+          "label": "结果·信号质量与接触",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-sec-0012"
+        },
+        "d": {
+          "label": "方法·研究对象",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-sec-0004"
+        },
+        "x": {
+          "label": "方法·固定顺序设计",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-sec-0003"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "25名健康女性，20–40岁；全部完成两个访次",
+          "source": "d"
+        },
+        "design": {
+          "value": "固定顺序：访次1主动、访次2关闭LED；间隔≥14天，未随机或平衡顺序",
+          "source": "x"
+        },
+        "wavelength": {
+          "value": "940nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "主动期LED开启5分钟；未报告脉冲频率/占空比",
+          "source": "m"
+        },
+        "target": {
+          "value": "双侧眶上、邻近内眦上方；未验证该解剖结构为光传输通道",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "每侧LED10mW；设备–皮肤界面52.6mW/cm²，正文另出现56，未强行统一",
+          "source": "m"
+        },
+        "spot": {
+          "value": "每侧估算0.19cm²；非脑内光斑",
+          "source": "m"
+        },
+        "duration": {
+          "value": "单次5分钟；前10分钟/后10分钟仅为EEG记录；两个访次不是两次主动疗程",
+          "source": "p"
+        },
+        "dose": {
+          "value": "每侧3J和15.8J/cm²；双侧总能量6J，非脑内吸收量",
+          "source": "m"
+        },
+        "control": {
+          "value": "同样放置、LED关闭；研究者不盲，温度及眼部辐照度未实测",
+          "source": "m"
+        },
+        "readout": {
+          "value": "MUSE2四通道，Mind Monitor导出1Hz专有频带功率与接触质量",
+          "source": "q"
+        },
+        "timing": {
+          "value": "PRE10min→DURING5min→POST10min；比较两访次各自相对PRE变化",
+          "source": "p"
+        }
+      },
+      "results": [
+        {
+          "text": "图4与表1：主动首访次PRE至DURING变化0.077a.u.，假刺激次访次−0.024，差0.101；未校正BCa95%CI0.027–0.213，dz=0.43，配对t检验p=0.040，Wilcoxon p=0.090。",
+          "source": "r"
+        },
+        {
+          "text": "逐一移除参与者后p为0.025–0.077；信号接触质量与RAW摘要也存在访次差异。固定顺序不能由基线校正补救。",
+          "source": "q"
+        }
+      ],
+      "interpretation": "这里读到的是固定访次的便携EEG标记差异。要检验照光效应，需改变访次安排并核对原始EEG、眼肌电及电极接触，而不是只换一个统计检验。"
+    },
+    {
+      "id": "johnson-2024-rhae-neuromuscular",
+      "doi": "10.1089/pho.2023.0178",
+      "short": "Johnson · 2024",
+      "title": "The Effect of Intranasal Plus Transcranial Photobiomodulation on Neuromuscular Control in Individuals with Repetitive Head Acceleration Events",
+      "title_zh": "居家隔日照光八周，依从性92%代表做了几次？",
+      "year": 2024,
+      "journal": "Photobiomodulation, photomedicine, and laser surgery",
+      "kind": "患者",
+      "questions": [
+        "repeated-clinical"
+      ],
+      "measures": [
+        "行为"
+      ],
+      "wavelengths": [
+        "810"
+      ],
+      "mode_filter": "脉冲光",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/",
+      "reading": "公开正文方法、主要结果、表1–4及讨论；疗程与组件复核，未读独立补充材料。",
+      "sources": {
+        "m": {
+          "label": "方法·设备及8周方案",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s006"
+        },
+        "t": {
+          "label": "表2·五个探头参数",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb2"
+        },
+        "r": {
+          "label": "结果·延长用光与依从性",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s013"
+        },
+        "a": {
+          "label": "表1·入组及复测时间",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb1"
+        },
+        "d": {
+          "label": "方法·研究对象",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s004"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "49人入组、43人完成；39男4女；头部反复加速/撞击史",
+          "source": "d"
+        },
+        "design": {
+          "value": "无随机、无假刺激的前后比较",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "810nm",
+          "source": "t"
+        },
+        "mode": {
+          "value": "40Hz、50%占空比；表2另列25ms脉宽，和周期/占空比不一致，不拿来补脉宽",
+          "source": "t"
+        },
+        "target": {
+          "value": "前额1点、双侧角回与楔前叶3点、鼻内1点同时使用",
+          "source": "t"
+        },
+        "irradiance": {
+          "value": "额部75、后部每头100、鼻内25mW/cm²；不是全设备一个辐照度",
+          "source": "t"
+        },
+        "spot": {
+          "value": "头部探头每个1cm²；鼻内面积不由头部借用",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每次20分钟，隔日、每周3–4次8周；部分因复测推迟继续到10–12周",
+          "source": "r"
+        },
+        "dose": {
+          "value": "表2各探头能量45/60/15J；列出的全机120J与探头合计不符，不填统一全机剂量",
+          "source": "t"
+        },
+        "control": {
+          "value": "无同期假刺激；要求维持原生活方式",
+          "source": "m"
+        },
+        "readout": {
+          "value": "反应时、握力、MiniBEST与插板任务",
+          "source": "r"
+        },
+        "timing": {
+          "value": "前后复测；表1间隔55–97天不直接当连续照光天数",
+          "source": "a"
+        }
+      },
+      "results": [
+        {
+          "text": "反应时平均缩短19.39ms，95%CI12.24–26.54，p<0.001；无同期对照，不能排除复测/生活方式影响。",
+          "source": "r"
+        },
+        {
+          "text": "原文报告依从性92%，有间断及部分延长使用；未报逐人实际完成次数，不能据此计算26次等出勤数。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "疗程和实际使用分别保留，额部、后部、鼻内组件分开。43名完成者不是43次照射，也不把92%乘计划次数当个体出勤。"
+    },
+    {
+      "id": "feng-2023-stroke-astrocyte",
+      "doi": "10.1016/j.neuint.2022.105464",
+      "short": "Feng · 2022/2023",
+      "title": "Photobiomodulation treatment inhibits neurotoxic astrocytic polarization and protects neurons in in vitro and in vivo stroke models",
+      "title_zh": "卒中后七天光照，组织标记与恢复能说明到哪一步？",
+      "year": 2023,
+      "journal": "Neurochemistry international",
+      "kind": "动物研究",
+      "questions": [
+        "repeated-clinical"
+      ],
+      "measures": [
+        "组织学",
+        "细胞实验"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "连续光",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/",
+      "reading": "公开作者稿方法、动物结果与讨论，核对图1及图3；其余细胞实验只读方法/结果相关段，未读独立补充材料。原刊2022-12-17首发、2023卷期，作者稿上网时间不是首发日。",
+      "sources": {
+        "m": {
+          "label": "方法·动物PBM",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#S4"
+        },
+        "p": {
+          "label": "图1·第1–7天照射",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F1"
+        },
+        "r": {
+          "label": "图3·MAP2与Synaptophysin",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F3"
+        },
+        "d": {
+          "label": "方法·研究对象",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#S3"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "雄性SD大鼠光血栓卒中模型；图3每组n=6",
+          "source": "d"
+        },
+        "design": {
+          "value": "假手术、PT、PT+PBM；细胞OGD另设实验，不并入动物疗程",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "808nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续波",
+          "source": "m"
+        },
+        "target": {
+          "value": "剃毛头皮经颅，覆盖损伤相关皮层；图1标出照射区",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "方法写头皮350mW/cm²；图1B写350mW，未混成同一单位",
+          "source": "m"
+        },
+        "spot": {
+          "value": "原文写spot diameter at 1cm²，量纲有误，未自行认定直径",
+          "source": "m"
+        },
+        "duration": {
+          "value": "卒中后24小时开始，每日2分钟，第1–7天；第7天取材",
+          "source": "p"
+        },
+        "dose": {
+          "value": "方法未直接列单次能量密度；不替原文算成实际吸收剂量",
+          "source": "m"
+        },
+        "control": {
+          "value": "假手术及卒中对照；未明确等热假光",
+          "source": "m"
+        },
+        "readout": {
+          "value": "MAP2、Synaptophysin及星形胶质细胞标记",
+          "source": "r"
+        },
+        "timing": {
+          "value": "第7天组织检测；体外单剂量实验另列",
+          "source": "p"
+        }
+      },
+      "results": [
+        {
+          "text": "图3：PT组MAP2/Synaptophysin荧光下降，PBM相对PT提高；n=6，mean±SEM，图注#p<0.05。纵轴以假手术组归一，不是临床恢复百分比。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "动物组织标记支持后续机制实验，不能替代行为恢复终点。方法中的光斑量纲、头皮与组织测量面仍须分清。"
     }
   ]
 }

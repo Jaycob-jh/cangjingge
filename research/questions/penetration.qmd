@@ -63,6 +63,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/zhang-2025-incidence-sites.qmd) · [方法 / 图 1｜正式版 1768–1769 页，PDF 第 2–3 页](https://doi.org/10.1016/j.acra.2025.04.076) · [图 2｜正式版 1771 页，PDF 第 5 页，按阈值定义的深度](https://doi.org/10.1016/j.acra.2025.04.076) · [表 2｜正式版 1773 页，PDF 第 7 页，灰质入口通量](https://doi.org/10.1016/j.acra.2025.04.076)
 
+### Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？
+
+图4与表1：主动首访次PRE至DURING变化0.077a.u.，假刺激次访次−0.024，差0.101；未校正BCa95%CI0.027–0.213，dz=0.43，配对t检验p=0.040，Wilcoxon p=0.090。 这里读到的是固定访次的便携EEG标记差异。要检验照光效应，需改变访次安排并核对原始EEG、眼肌电及电极接触，而不是只换一个统计检验。
+
+[研究参数与结果](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd) · [图4·配对gamma变化](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-fig-0004) · [方法2.4·光学参数与假刺激](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-sec-0006)
+
 ## 做实验时看什么
 
 - 头皮剂量、模型预测的脑内剂量和实测脑信号分别保存。
@@ -80,5 +86,6 @@ toc: true
 - [Chang 等 · 2025：同样的照射，目标灰质的光量能差几倍？](../../library/tpbm/chang-2025-individual-fluence.qmd)
 - [Yang 等 · 2026：同一束光，从小鼠换到人头模会怎样？](../../library/tpbm/yang-2026-mouse-human-fluence.qmd)
 - [Zhang · 2025/2026：相同光源换个位置，灰质入口的光能差多少？](../../library/tpbm/zhang-2025-incidence-sites.qmd)
+- [Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

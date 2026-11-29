@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "topics": [
     {
       "id": "01",
@@ -72517,6 +72517,28 @@
       ],
       "reading_status": "摘要已读",
       "url": "https://doi.org/10.3390/photonics13060551"
+    },
+    {
+      "id": "paper-66f1daf11364734f",
+      "title": "Supraorbital Near‐Infrared Stimulation and Portable\n                    <scp>EEG</scp>\n                    : An Exploratory Fixed‐Order Study of Spectral Markers and Signal Quality",
+      "authors": [
+        "Guimarães Elaine Cristina",
+        "Alves Leandro Procópio",
+        "Neto Osmar Pinto",
+        "Zângaro Renato Amaro"
+      ],
+      "year": 2026,
+      "doi": "10.1002/jbio.70408",
+      "journal": "Journal of Biophotonics",
+      "volume": "19",
+      "issue": "11",
+      "pages": "e70408",
+      "type": "article",
+      "topics": [
+        "02",
+        "02.04"
+      ],
+      "reading_status": "全文已读"
     }
   ]
 }

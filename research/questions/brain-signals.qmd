@@ -93,6 +93,12 @@ C3 主动照射与假刺激的敲击数变化不同。这个设计给出即刻�
 
 [研究参数与结果](../../library/tpbm/chun-2026-early-response.qmd) · [PDF 第 7–9 页｜表 1–2、图 4 和多重校正](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=7) · [PDF 第 10 页｜图 5–6、表 3](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=10)
 
+### Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？
+
+图4与表1：主动首访次PRE至DURING变化0.077a.u.，假刺激次访次−0.024，差0.101；未校正BCa95%CI0.027–0.213，dz=0.43，配对t检验p=0.040，Wilcoxon p=0.090。 这里读到的是固定访次的便携EEG标记差异。要检验照光效应，需改变访次安排并核对原始EEG、眼肌电及电极接触，而不是只换一个统计检验。
+
+[研究参数与结果](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd) · [图4·配对gamma变化](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-fig-0004) · [方法2.4·光学参数与假刺激](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-sec-0006)
+
 ## 做实验时看什么
 
 - 每个结果写明：测什么信号、什么频段、哪个脑区、刺激中还是刺激后。
@@ -124,5 +130,6 @@ C3 主动照射与假刺激的敲击数变化不同。这个设计给出即刻�
 - [Holmes · 2019：认知任务表现与前额血氧是否一起改变？](../../library/tpbm/holmes-2019.qmd)
 - [Zomorrodi · 2019：40 Hz 经颅加鼻内刺激后，脑电频段如何改变？](../../library/tpbm/zomorrodi-2019.qmd)
 - [Chao · 2020：脑震荡病例的量表、灌注与连接怎样一起读？](../../library/tpbm/chao-2020.qmd)
+- [Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

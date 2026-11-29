@@ -1,0 +1,38 @@
+---
+title: "先真光、后假光，gamma差异能算照光效应吗？"
+doi: "10.1002/jbio.70408"
+date: 2026-11-29
+categories: [经颅光刺激]
+---
+
+Guimarães 等 · **2026年11月19日首发** · 本期近30天新上线原始研究。研究对象：25名20–40岁健康女性。
+
+阅读范围：公开正式版的方法、统计、结果和讨论，实际查看图3、图4及表1；补充图未读。
+
+## 两次访次是怎样安排的
+
+所有人第一次接受真光，至少14天后第二次接受假刺激，没有反向顺序。双侧眶上940nm LED，每侧10mW，照5分钟；前、后各10分钟只是脑电记录。每侧剂量15.8 J/cm²、3J，双侧总能量6J。脑内光量没有实测。
+
+图3中的PRE→DURING→POST，在两个访次都按10、5、10分钟执行。假刺激访次LED始终关闭。这是两个比较访次，不是两次主动光疗程。
+
+## 图4和表1：看变化差，也看结果是否依赖算法
+
+主要读数是四通道便携脑电的gamma对数功率。它由MUSE/Mind Monitor生成，用任意单位表示；不是原始波形上重新算出的皮层源活动。
+
+真光首访次从基线到照射中增加0.077，假刺激次访次变化−0.024，两者相差0.101 a.u.；未校正BCa 95%置信区间0.027–0.213，配对效应量dz=0.43。配对t检验p=0.040，Wilcoxon检验p=0.090。逐一移除参与者后，p在0.025–0.077之间。
+
+这几个数说明结果对分析方法和个别观测敏感。更根本的问题是：真光永远在第一次，假光永远在第二次，照射条件与访次完全重合。减去各自基线，也不能造出缺少的“先假后真”数据。
+
+## 对实验设计有什么用
+
+用随机顺序或顺序平衡的交叉设计，把真光安排在不同访次。预先确定主要脑电指标，并保存原始EEG及眼肌电、接触质量信息。本文的接触质量与RAW摘要也随访次变化，不能只看gamma数值就解释为神经活动增强。
+
+方法另出现52.6与56 mW/cm²两种辐照度表述，网站保留其位置，不合并为脑内剂量。眶上解剖示意也不是已经测得的光传播路径。
+
+[图3流程](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-fig-0003) · [图4配对数据](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-fig-0004) · [表1统计比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-tbl-0001)
+
+[本期问题](../issues/2026-11-29-retest-practice-order.qmd) · [期刊DOI](https://doi.org/10.1002/jbio.70408) · [编辑这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/guimaraes-2026-supraorbital-fixed-order.qmd)
+
+[参数与原文](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd) · [加入研究对比](../../research/tpbm-compare.html?selected=guimaraes-2026-supraorbital-fixed-order) · [剂量与疗程专题](../../research/topic-dose-course.qmd)
+
+[热效应与假刺激](../../research/topic-heat-sham.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd)

@@ -33,6 +33,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/liu-2026-photothermal-fem.qmd) · [图 4｜800 nm 各层组织温度分布](https://pmc.ncbi.nlm.nih.gov/articles/PMC13519816/#Figure4) · [图 5｜不同辐照度的各层最高温](https://pmc.ncbi.nlm.nih.gov/articles/PMC13519816/#Figure5) · [方法 1.3｜稳态传热与初始温度](https://pmc.ncbi.nlm.nih.gov/articles/PMC13519816/#s02.03)
 
+### Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？
+
+图4与表1：主动首访次PRE至DURING变化0.077a.u.，假刺激次访次−0.024，差0.101；未校正BCa95%CI0.027–0.213，dz=0.43，配对t检验p=0.040，Wilcoxon p=0.090。 这里读到的是固定访次的便携EEG标记差异。要检验照光效应，需改变访次安排并核对原始EEG、眼肌电及电极接触，而不是只换一个统计检验。
+
+[研究参数与结果](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd) · [图4·配对gamma变化](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-fig-0004) · [方法2.4·光学参数与假刺激](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-sec-0006)
+
 ## 做实验时看什么
 
 - 记录温度随时间的变化、测点与测量精度，不只报刺激前后各一个温度。
@@ -47,5 +53,6 @@ toc: true
 - [Barrett · 2013：早期人体研究怎样测注意和记忆？](../../library/tpbm/barrett-2013.qmd)
 - [刘欣彤等 · 2026：经颅光生物调节的光—热效应仿真研究](../../library/tpbm/liu-2026-photothermal-fem.qmd)
 - [Figueiro Longo · 2020：急性脑损伤后，影像变化是否伴随症状改善？](../../library/tpbm/longo-2020.qmd)
+- [Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

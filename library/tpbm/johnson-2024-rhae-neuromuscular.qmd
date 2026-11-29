@@ -1,0 +1,54 @@
+---
+title: "居家隔日照光八周，依从性92%代表做了几次？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Johnson · 2024 · 患者**
+
+The Effect of Intranasal Plus Transcranial Photobiomodulation on Neuromuscular Control in Individuals with Repetitive Head Acceleration Events
+
+*Photobiomodulation, photomedicine, and laser surgery* · [DOI: 10.1089/pho.2023.0178](https://doi.org/10.1089/pho.2023.0178) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/)
+
+阅读范围：公开正文方法、主要结果、表1–4及讨论；疗程与组件复核，未读独立补充材料。。
+
+[加入研究对比](../../research/tpbm-compare.html?selected=johnson-2024-rhae-neuromuscular) · [按问题读](../../research/tpbm-questions.qmd)
+
+```{=html}
+<section id="study-reading-links" data-study="johnson-2024-rhae-neuromuscular"></section>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>49人入组、43人完成；39男4女；头部反复加速/撞击史<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s004" target="_blank" rel="noopener">方法·研究对象</a></dd></div>
+<div><dt>研究设计</dt><dd>无随机、无假刺激的前后比较<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s006" target="_blank" rel="noopener">方法·设备及8周方案</a></dd></div>
+<div><dt>波长</dt><dd>810nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb2" target="_blank" rel="noopener">表2·五个探头参数</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>40Hz、50%占空比；表2另列25ms脉宽，和周期/占空比不一致，不拿来补脉宽<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb2" target="_blank" rel="noopener">表2·五个探头参数</a></dd></div>
+<div><dt>照射位置</dt><dd>前额1点、双侧角回与楔前叶3点、鼻内1点同时使用<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb2" target="_blank" rel="noopener">表2·五个探头参数</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>额部75、后部每头100、鼻内25mW/cm²；不是全设备一个辐照度<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb2" target="_blank" rel="noopener">表2·五个探头参数</a></dd></div>
+<div><dt>光斑</dt><dd>头部探头每个1cm²；鼻内面积不由头部借用<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s006" target="_blank" rel="noopener">方法·设备及8周方案</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每次20分钟，隔日、每周3–4次8周；部分因复测推迟继续到10–12周<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s013" target="_blank" rel="noopener">结果·延长用光与依从性</a></dd></div>
+<div><dt>剂量</dt><dd>表2各探头能量45/60/15J；列出的全机120J与探头合计不符，不填统一全机剂量<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb2" target="_blank" rel="noopener">表2·五个探头参数</a></dd></div>
+<div><dt>对照怎么做</dt><dd>无同期假刺激；要求维持原生活方式<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s006" target="_blank" rel="noopener">方法·设备及8周方案</a></dd></div>
+<div><dt>观察指标</dt><dd>反应时、握力、MiniBEST与插板任务<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s013" target="_blank" rel="noopener">结果·延长用光与依从性</a></dd></div>
+<div><dt>测量时间</dt><dd>前后复测；表1间隔55–97天不直接当连续照光天数<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb1" target="_blank" rel="noopener">表1·入组及复测时间</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 反应时平均缩短19.39ms，95%CI12.24–26.54，p<0.001；无同期对照，不能排除复测/生活方式影响。（[结果·延长用光与依从性](https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s013)）
+- 原文报告依从性92%，有间断及部分延长使用；未报逐人实际完成次数，不能据此计算26次等出勤数。（[结果·延长用光与依从性](https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s013)）
+
+## 对实验设计有什么用
+
+疗程和实际使用分别保留，额部、后部、鼻内组件分开。43名完成者不是43次照射，也不把92%乘计划次数当个体出勤。
+
+## 接着读
+
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

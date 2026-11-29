@@ -7,7 +7,7 @@
 ```{=html}
 <section class="topic-bibliography" aria-label="波长与光穿透相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">16 篇论文</p>
+<p data-topic-count aria-live="polite">17 篇论文</p>
 <div class="topic-papers">
 <article class="topic-paper">
 <h3><a href="https://doi.org/10.1002/brx2.70048">Bridging animal and human: a 3D computational framework of light propagation in head models for transcranial photobiomodulation in Alzheimer&#x27;s disease</a></h3>
@@ -31,6 +31,16 @@
 <p class="topic-doi">10.1016/j.neurom.2025.06.003</p>
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-a0638dd939dd0976">查看书目</a>
+</p>
+</article>
+<article class="topic-paper">
+<h3><a href="https://doi.org/10.1002/jbio.70408">Supraorbital Near‐Infrared Stimulation and Portable
+                    &lt;scp&gt;EEG&lt;/scp&gt;
+                    : An Exploratory Fixed‐Order Study of Spectral Markers and Signal Quality</a></h3>
+<p>2026 · Guimarães Elaine Cristina; Alves Leandro Procópio; Neto Osmar Pinto · Journal of Biophotonics</p>
+<p class="topic-doi">10.1002/jbio.70408</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-66f1daf11364734f">查看书目</a> · <a href="../notes/posts/guimaraes-2026-supraorbital-fixed-order.html">论文笔记</a> · <a href="../library/tpbm/guimaraes-2026-supraorbital-fixed-order.html">参数与图表</a> · <a href="tpbm-compare.html?selected=guimaraes-2026-supraorbital-fixed-order">加入对比</a>
 </p>
 </article>
 <article class="topic-paper">

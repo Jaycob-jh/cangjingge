@@ -150,7 +150,8 @@
       "dmochowski-2020",
       "barrett-2013",
       "liu-2026-photothermal-fem",
-      "longo-2020"
+      "longo-2020",
+      "guimaraes-2026-supraorbital-fixed-order"
     ],
     "evidence": [
       {
@@ -189,6 +190,15 @@
           "t",
           "b"
         ]
+      },
+      {
+        "study": "guimaraes-2026-supraorbital-fixed-order",
+        "heading": "先真光、后假光，gamma差异能算照光效应吗？",
+        "text": "图4与表1：主动首访次PRE至DURING变化0.077a.u.，假刺激次访次−0.024，差0.101；未校正BCa95%CI0.027–0.213，dz=0.43，配对t检验p=0.040，Wilcoxon p=0.090。 这里读到的是固定访次的便携EEG标记差异。要检验照光效应，需改变访次安排并核对原始EEG、眼肌电及电极接触，而不是只换一个统计检验。",
+        "sources": [
+          "r",
+          "m"
+        ]
       }
     ],
     "takeaways": [
@@ -225,7 +235,8 @@
       "wang-2017-heat",
       "holmes-2019",
       "zomorrodi-2019",
-      "chao-2020"
+      "chao-2020",
+      "guimaraes-2026-supraorbital-fixed-order"
     ],
     "evidence": [
       {
@@ -357,6 +368,15 @@
           "r",
           "cv"
         ]
+      },
+      {
+        "study": "guimaraes-2026-supraorbital-fixed-order",
+        "heading": "先真光、后假光，gamma差异能算照光效应吗？",
+        "text": "图4与表1：主动首访次PRE至DURING变化0.077a.u.，假刺激次访次−0.024，差0.101；未校正BCa95%CI0.027–0.213，dz=0.43，配对t检验p=0.040，Wilcoxon p=0.090。 这里读到的是固定访次的便携EEG标记差异。要检验照光效应，需改变访次安排并核对原始EEG、眼肌电及电极接触，而不是只换一个统计检验。",
+        "sources": [
+          "r",
+          "m"
+        ]
       }
     ],
     "takeaways": [
@@ -385,7 +405,9 @@
       "salehpour-2018-sleep-deprivation",
       "semyachkina-2023-sleep-drainage",
       "athari-2026-dose-synaptic-memory",
-      "nizamutdinov-2021"
+      "nizamutdinov-2021",
+      "naeser-2014-chronic-tbi-course",
+      "cardoso-2021-aging-learning-course"
     ],
     "evidence": [
       {
@@ -508,6 +530,24 @@
           "e",
           "a"
         ]
+      },
+      {
+        "study": "naeser-2014-chronic-tbi-course",
+        "heading": "18次照光后认知分数提高，怎样排除练习效应？",
+        "text": "图2A/B：Stroop抑制与切换的时间线性趋势p=0.004/0.003；图2C/D：CVLT总学习与长延迟自由回忆p=0.003/0.006。比较是同组随时间变化，不是真光减假光。 结果提示值得做对照试验。换题本能减少部分重复测验影响，但无同期对照，不能量出照光带来的额外改善。",
+        "sources": [
+          "r",
+          "m"
+        ]
+      },
+      {
+        "study": "cardoso-2021-aging-learning-course",
+        "heading": "练十天迷宫都变快，光照组多改善了多少？",
+        "text": "图5：四组都随训练缩短潜伏期。真光对同龄对照：青年第8天p=0.002；老年第9天p=0.001、第10天p=0.045。不是把各组不同显著日直接相减。 用同龄、同样练习的关闭激光组作参照，评估组别与测试日的差异。它不能回答停治后保持多久；其他任务的结果不应由Barnes曲线代替。",
+        "sources": [
+          "r",
+          "m"
+        ]
       }
     ],
     "takeaways": [
@@ -540,7 +580,11 @@
       "saltmarche-2025-parkinson-exercise",
       "cassano-2018-elated2",
       "xuan-2016-repeated-tbi",
-      "athari-2026-dose-synaptic-memory"
+      "athari-2026-dose-synaptic-memory",
+      "naeser-2014-chronic-tbi-course",
+      "cardoso-2021-aging-learning-course",
+      "johnson-2024-rhae-neuromuscular",
+      "feng-2023-stroke-astrocyte"
     ],
     "evidence": [
       {
@@ -702,6 +746,42 @@
           "e",
           "a"
         ]
+      },
+      {
+        "study": "naeser-2014-chronic-tbi-course",
+        "heading": "18次照光后认知分数提高，怎样排除练习效应？",
+        "text": "图2A/B：Stroop抑制与切换的时间线性趋势p=0.004/0.003；图2C/D：CVLT总学习与长延迟自由回忆p=0.003/0.006。比较是同组随时间变化，不是真光减假光。 结果提示值得做对照试验。换题本能减少部分重复测验影响，但无同期对照，不能量出照光带来的额外改善。",
+        "sources": [
+          "r",
+          "m"
+        ]
+      },
+      {
+        "study": "cardoso-2021-aging-learning-course",
+        "heading": "练十天迷宫都变快，光照组多改善了多少？",
+        "text": "图5：四组都随训练缩短潜伏期。真光对同龄对照：青年第8天p=0.002；老年第9天p=0.001、第10天p=0.045。不是把各组不同显著日直接相减。 用同龄、同样练习的关闭激光组作参照，评估组别与测试日的差异。它不能回答停治后保持多久；其他任务的结果不应由Barnes曲线代替。",
+        "sources": [
+          "r",
+          "m"
+        ]
+      },
+      {
+        "study": "johnson-2024-rhae-neuromuscular",
+        "heading": "居家隔日照光八周，依从性92%代表做了几次？",
+        "text": "反应时平均缩短19.39ms，95%CI12.24–26.54，p<0.001；无同期对照，不能排除复测/生活方式影响。 疗程和实际使用分别保留，额部、后部、鼻内组件分开。43名完成者不是43次照射，也不把92%乘计划次数当个体出勤。",
+        "sources": [
+          "r",
+          "m"
+        ]
+      },
+      {
+        "study": "feng-2023-stroke-astrocyte",
+        "heading": "卒中后七天光照，组织标记与恢复能说明到哪一步？",
+        "text": "图3：PT组MAP2/Synaptophysin荧光下降，PBM相对PT提高；n=6，mean±SEM，图注#p<0.05。纵轴以假手术组归一，不是临床恢复百分比。 动物组织标记支持后续机制实验，不能替代行为恢复终点。方法中的光斑量纲、头皮与组织测量面仍须分清。",
+        "sources": [
+          "r",
+          "m"
+        ]
       }
     ],
     "takeaways": [
@@ -724,7 +804,8 @@
       "tedford-2015-cadaver-attenuation",
       "chang-2025-individual-fluence",
       "yang-2026-mouse-human-fluence",
-      "zhang-2025-incidence-sites"
+      "zhang-2025-incidence-sites",
+      "guimaraes-2026-supraorbital-fixed-order"
     ],
     "evidence": [
       {
@@ -807,6 +888,15 @@
           "d",
           "f",
           "r"
+        ]
+      },
+      {
+        "study": "guimaraes-2026-supraorbital-fixed-order",
+        "heading": "先真光、后假光，gamma差异能算照光效应吗？",
+        "text": "图4与表1：主动首访次PRE至DURING变化0.077a.u.，假刺激次访次−0.024，差0.101；未校正BCa95%CI0.027–0.213，dz=0.43，配对t检验p=0.040，Wilcoxon p=0.090。 这里读到的是固定访次的便携EEG标记差异。要检验照光效应，需改变访次安排并核对原始EEG、眼肌电及电极接触，而不是只换一个统计检验。",
+        "sources": [
+          "r",
+          "m"
         ]
       }
     ],
