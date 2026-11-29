@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>经颅光刺激 · 按参数查证据 – 藏经阁 Cangjingge</title>
+<title>找实验参数 · 经颅光刺激 – 藏经阁 Cangjingge</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -77,9 +77,9 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/research-workspace.css">
 <link rel="stylesheet" href="../assets/tpbm-parameters.css">
-<meta property="og:title" content="经颅光刺激 · 按参数查证据 – 藏经阁 Cangjingge">
-<meta property="og:description" content="神经调控与脑连接组学文献、研读札记及可回溯的科研证据索引。">
+<meta property="og:title" content="找实验参数 · 经颅光刺激 – 藏经阁 Cangjingge">
 <meta property="og:site_name" content="藏经阁 Cangjingge">
 </head>
 
@@ -163,7 +163,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">经颅光刺激 · 按参数查证据</h1>
+<h1 class="title">找实验参数 · 经颅光刺激</h1>
 </div>
 
 
@@ -180,29 +180,34 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>输入一句话，或直接选研究对象、靶点、波长、剂量和疗程。表里写明组别的按实验组列出，其余按文献列出。点参数旁的出处可打开原刊，按标注找页码或图表。</p>
-<p>例如：“人体808纳米，每周两次，持续三周，总六次，84 J/cm²”。每周次数、持续周数和总次数可分别修改；分阶段治疗按各阶段展示，方案规定与实际完成次数分开查。</p>
-<p>峰值与平均值、头皮与脑内剂量、点亮与运行时间可以分别筛选。原文没写明的，不默认归类。</p>
-<p><a href="../research/ask.html">带着问题找证据</a> · <a href="../research/tpbm-compare.html">研究对比台</a></p>
+<div class="research-tools">
+<nav class="tool-breadcrumb" aria-label="当前位置"><a href="index.html">研究专题</a><span>/</span><a href="tpbm.html">经颅光刺激</a></nav>
+<header class="tool-header"><div><p class="tool-eyebrow">经颅光刺激 · 研究工具</p><h1>找实验参数</h1><p class="tool-description">从研究条件开始，找到具体实验组，再核对原文或加入对比。</p></div><nav class="tool-tabs" aria-label="研究工具"><a href="tpbm-parameters.html" aria-current="page">找实验参数</a><a href="ask.html">找研究结论</a><a href="tpbm-compare.html">对比论文</a></nav></header>
+
 <section id="parameter-search" aria-label="参数查证">
-  <form id="parameter-query">
-    <label for="parameter-prompt">一句话查参数</label>
-    <input id="parameter-prompt" maxlength="400" placeholder="例如：健康成人，前额叶，1064 nm，连续光，有假刺激">
-    <div class="parameter-actions">
-      <button type="submit">解析常见条件</button>
-      <button id="parameter-ai" type="button">用 Qwen 解析</button>
-    </div>
-    <small>Qwen2.5 1.5B 需要支持 WebGPU 的浏览器，首次约下载 869 MB。刷新后从缓存加载。清除站点数据或用无痕窗口时可能需要重下。加载期间仍可手动筛选。</small>
-    <p id="parameter-model-status" role="status"></p>
-  </form>
-  <form id="parameter-filters" aria-label="手动筛选"></form>
-  <div id="parameter-picked"></div>
-  <p id="parameter-status" role="status">正在载入数据……</p>
-  <div id="parameter-results"></div>
-  <section id="parameter-scope-hints" aria-label="原文口径线索"></section>
-  <details id="parameter-pending"><summary>待核证据</summary><div></div></details>
-</section>
-<script type="module" src="../assets/tpbm-parameters.js?v=20261129-daily1"></script>
+  <section class="tool-query-panel" aria-label="查找研究">
+    <form id="parameter-query">
+      <label for="parameter-prompt">想找怎样的实验？</label>
+      <div class="tool-search-row"><svg viewbox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="parameter-prompt" maxlength="400" placeholder="例如：健康成人，右额，1064 nm，8分钟，有假刺激"><button type="submit" class="tool-primary">查找研究 <span aria-hidden="true">↗</span></button></div>
+      <p id="parameter-model-status" class="tool-feedback" role="status"></p>
+    </form>
+    <div class="tool-examples" aria-label="试试这些条件"><span>试一试</span><button type="button" data-parameter-example="健康成人右额1064纳米，照八分钟，有假刺激">右额 · 1064 nm</button><button type="button" data-parameter-example="人体823纳米每周2次持续8周共16次">每周2次 · 8周</button><button type="button" data-parameter-example="动物808纳米每天1次持续7天">动物 · 七天疗程</button></div>
+    <details class="tool-model"><summary>本机模型辅助 <span>可选</span></summary><p>普通搜索直接可用。Qwen 在浏览器本机解析语句；首次需下载约869 MB，之后复用缓存。需要支持WebGPU的浏览器。</p><button id="parameter-ai" type="button">用 Qwen 解析这句话</button></details>
+  </section>
+  <div class="parameter-layout">
+    <details id="parameter-filter-panel" class="tool-filter-panel" open=""><summary>筛选条件 <span id="parameter-filter-count">可直接修改</span></summary><form id="parameter-filters" aria-label="手动筛选"></form></details>
+    <section class="parameter-main" aria-label="检索结果">
+      <header class="tool-results-header"><div><p class="tool-eyebrow">按实验组浏览</p><h2 class="anchored">匹配的研究</h2></div><a href="#parameter-help" class="tool-help-link">参数怎么看？</a></header>
+      <div id="parameter-filter-chips"></div><p id="parameter-status" role="status">正在载入研究……</p>
+      <div id="parameter-results"></div>
+      <section id="parameter-scope-hints" aria-label="文献中的参数线索"></section>
+      <details id="parameter-pending" class="tool-pending"><summary>待核证据</summary><div></div></details>
+    </section>
+  </div>
+  <section id="parameter-picked" class="selection-tray" aria-label="已选实验组对比"></section>
+  <details id="parameter-help" class="tool-help"><summary>参数、疗程与原文定位怎么看？</summary><p>结果按具体实验组和治疗阶段列出；尚未拆组的文献另列。展开卡片可以查看全部参数及出处。</p><p>每周次数、持续周数和总次数可分别筛选，方案规定与实际完成分开。峰值/平均值、头皮/脑内剂量、点亮/运行时间的区别在“参数口径”中选择。</p></details>
+</section></div>
+<script type="module" src="../assets/tpbm-parameters.js?v=20261129-ui1"></script>
 
 
 

@@ -18,6 +18,7 @@ project:
     - "assets/local-qwen.mjs"
     - "assets/evidence-grounding.mjs"
     - "assets/evidence-search.js"
+    - "assets/research-ui.mjs"
     - "assets/reading-intake.js"
     - "assets/reading-intake.mjs"
     - "assets/reading-draft-store.mjs"
