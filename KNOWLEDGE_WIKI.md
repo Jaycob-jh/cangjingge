@@ -42,6 +42,8 @@ python scripts/register_knowledge_material.py --title "原笔记标题" --kind n
 
 同 DOI 的补充材料归到同一材料 ID；预印本和期刊版 DOI 不同则保留各自身份，核对后关联版本，不能直接合并。无 DOI 材料补到 DOI 时沿用原来源 ID、文件哈希或显式 `--material-id`；来源指向多个材料或 DOI/PMID 相冲突时停止合并，保留原记录。
 
+有 ReadCube H 条目 ID 时，登记器会核对本地保存的 Crossref 记录。有 PMID 时也核对已有参数库中的对应论文。两处来源对同一篇给出不同 DOI，或与传入的 DOI 不一致时，先保留原记录，核对原刊后再登记。预印本的版本后缀按原文保留。
+
 ## Craft、ReadCube 与对话
 
 连接可用时先读取实际页面/文献，再写具体更新。Craft 沿用已有入口，按 Rules/craft-workflow.md 路由；项目维护结果进入现有本地队列，不自动重建所有文献笔记。ReadCube 只处理 H，遵守接口的预览、具体写入授权和写后回读要求，追加笔记优先于整段替换。

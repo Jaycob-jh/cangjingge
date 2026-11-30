@@ -1,8 +1,10 @@
 """Persistence and identity checks for the private source ledger."""
 from pathlib import Path
 import json,sys,tempfile,unittest
+from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from register_knowledge_material import register,checked_root,REPO
+from literature_common import normalize_doi
 
 from knowledge_wiki import update_wiki, INDEX, PAGE
 
@@ -137,5 +139,100 @@ class KnowledgeIntake(unittest.TestCase):
             with self.assertRaises(ValueError):
                 update_wiki(self.root, **{**args, **change})
         self.assertFalse(list(self.root.glob('materials/*/points/*/*.json')))
+
+    def test_readcube_registry_authority_handles_adapter_suffix_without_clipping(self):
+        imports = self.root / 'imports' / 'readcube-20261201'
+        imports.mkdir(parents=True)
+        cases = [
+            ('readcube-example-v1', '10.9999/example-preprint/v1license',
+             '10.9999/example-preprint/v1'),
+            ('readcube-example-m-l', '10.9998/example-scanm.l',
+             '10.9998/example-scan'),
+        ]
+        for index, (readcube_id, adapter_doi, registry_doi) in enumerate(cases):
+            (imports / f'record-{index}.json').write_text(json.dumps({
+                'readcube_h': {'id': readcube_id, 'doi': adapter_doi},
+                'registry': {
+                    'doi': registry_doi,
+                    'source': 'https://api.crossref.org/works/' + registry_doi.replace('/', '%2F'),
+                },
+            }), 'utf-8')
+            self.source.write_text(f'original source {index}', 'utf-8')
+            a = self.add(readcube_id=readcube_id)
+            record = json.loads(Path(a['path']).read_text('utf-8'))
+            self.assertEqual(record['identity']['doi'], registry_doi)
+            self.source.write_text(f'wrong adapter DOI {index}', 'utf-8')
+            with self.assertRaisesRegex(ValueError, '权威索引冲突'):
+                self.add(doi=adapter_doi, readcube_id=readcube_id)
+
+    def test_legal_suffix_without_authority_is_preserved(self):
+        a = self.add(doi='10.5555/example.m.l', readcube_id='no-local-authority')
+        record = json.loads(Path(a['path']).read_text('utf-8'))
+        self.assertEqual(record['identity']['doi'], '10.5555/example.m.l')
+
+    def test_public_pmid_index_can_supply_first_registration_doi(self):
+        authority_root = self.root / 'authority-repo' / 'assets'
+        authority_root.mkdir(parents=True)
+        authority_doi = '10.9997/example-authority'
+        (authority_root / 'tpbm-parameters.json').write_text(json.dumps({
+            'papers': [{'id': '12345678', 'doi': authority_doi}],
+        }), 'utf-8')
+        with patch('register_knowledge_material.REPO', authority_root.parent):
+            a = self.add(pmid='12345678')
+        record = json.loads(Path(a['path']).read_text('utf-8'))
+        self.assertEqual(record['identity']['doi'], normalize_doi(authority_doi))
+
+    def test_existing_pmid_only_material_stays_idempotent_when_authority_appears(self):
+        authority_repo = self.root / 'late-authority-repo'
+        with patch('register_knowledge_material.REPO', authority_repo):
+            first = self.add(pmid='12345678')
+        first_record = json.loads(Path(first['path']).read_text('utf-8'))
+        self.assertEqual(first_record['identity']['doi'], '')
+        assets = authority_repo / 'assets'
+        assets.mkdir(parents=True)
+        (assets / 'tpbm-parameters.json').write_text(json.dumps({
+            'papers': [{'id': '12345678', 'doi': '10.9997/example-authority'}],
+        }), 'utf-8')
+        with patch('register_knowledge_material.REPO', authority_repo):
+            again = self.add(pmid='12345678')
+        self.assertEqual(again['status'], 'already_recorded')
+        self.assertEqual(len(list((self.root / 'materials' / first['material_id'] / 'revisions').glob('*.json'))), 1)
+
+    def test_authority_conflict_does_not_silently_choose_one(self):
+        imports = self.root / 'imports' / 'readcube-20261201'
+        imports.mkdir(parents=True)
+        for name, doi in [('a.json', '10.1234/one'), ('b.json', '10.1234/two')]:
+            (imports / name).write_text(json.dumps({
+                'readcube_h': {'id': 'same-readcube'},
+                'registry': {
+                    'doi': doi,
+                    'source': 'https://api.crossref.org/works/' + doi.replace('/', '%2F'),
+                },
+            }), 'utf-8')
+        with self.assertRaisesRegex(ValueError, '多个权威DOI'):
+            self.add(readcube_id='same-readcube')
+        self.assertFalse(list(self.root.glob('materials/*')))
+
+    def test_unrelated_bad_or_untrusted_import_does_not_supply_doi(self):
+        imports = self.root / 'imports' / 'readcube-20261201'
+        imports.mkdir(parents=True)
+        (imports / 'broken.json').write_text('{broken', 'utf-8')
+        (imports / 'untrusted.json').write_text(json.dumps({
+            'readcube_h': {'id': 'untrusted-readcube'},
+            'registry': {'doi': '10.1234/not-authoritative', 'source': 'https://example.org/index'},
+        }), 'utf-8')
+        a = self.add(readcube_id='untrusted-readcube')
+        record = json.loads(Path(a['path']).read_text('utf-8'))
+        self.assertEqual(record['identity']['doi'], '')
+
+    def test_existing_readcube_or_pmid_different_doi_remains_conflict(self):
+        first = self.add(doi='10.1234/one', pmid='12345678', readcube_id='same-readcube')
+        self.source.write_text('second source', 'utf-8')
+        with self.assertRaisesRegex(ValueError, '冲突'):
+            self.add(doi='10.1234/two', readcube_id='same-readcube')
+        self.source.write_text('third source', 'utf-8')
+        with self.assertRaisesRegex(ValueError, '冲突'):
+            self.add(doi='10.1234/three', pmid='12345678', readcube_id='different-readcube')
+        self.assertEqual(len(list((self.root / 'materials' / first['material_id'] / 'revisions').glob('*.json'))), 1)
 
 if __name__=='__main__':unittest.main()

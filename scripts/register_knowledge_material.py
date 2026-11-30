@@ -2,8 +2,8 @@
 from pathlib import Path
 from contextlib import contextmanager
 from knowledge_wiki import add_source_page
-import argparse, datetime, hashlib, json, os, re
-from urllib.parse import urlsplit, urlunsplit
+import argparse, datetime, hashlib, json, os, re, warnings
+from urllib.parse import unquote, urlsplit, urlunsplit
 from literature_common import normalize_doi
 from create_reading_draft import make_draft
 
@@ -44,6 +44,89 @@ def aliases(identity, sha):
         'sha256:' + sha if sha else None,
     ]))
 
+def _readcube_registry_doi(root, readcube_id):
+    """Return the DOI from a local ReadCube registry record, if available.
+
+    ReadCube's item DOI field can contain adapter artefacts (for example a
+    license suffix).  The paired local registry record is the authoritative
+    identity for an imported item.  We only use it when the ReadCube id is
+    explicit; otherwise a legal DOI suffix must remain untouched.
+    """
+    if not readcube_id:
+        return ''
+    found = set()
+    imports = root / 'imports'
+    if not imports.is_dir():
+        return ''
+    for path in sorted(imports.glob('readcube-*/*.json')):
+        try:
+            record = json.loads(path.read_text('utf-8'))
+        except json.JSONDecodeError as error:
+            warnings.warn('发现不可解析的ReadCube本地索引条目，已跳过；需另行核查。', RuntimeWarning,
+                          stacklevel=2)
+            continue
+        if not isinstance(record, dict):
+            warnings.warn('发现异构ReadCube本地索引条目，已跳过；需另行核查。', RuntimeWarning,
+                          stacklevel=2)
+            continue
+        item = record.get('readcube_h', {})
+        if not isinstance(item, dict):
+            warnings.warn('当前ReadCube条目格式异构，已跳过；需另行核查。', RuntimeWarning,
+                          stacklevel=2)
+            continue
+        if item.get('id') != readcube_id:
+            continue
+        registry = record.get('registry', {})
+        if not isinstance(registry, dict):
+            warnings.warn('当前ReadCube条目缺少可核对的registry记录，未采信其DOI。', RuntimeWarning,
+                          stacklevel=2)
+            continue
+        candidate = registry.get('doi', '')
+        if candidate:
+            try:
+                candidate = normalize_doi(candidate)
+            except ValueError as error:
+                raise ValueError('ReadCube本地权威DOI无效，未登记材料。') from error
+            source = registry.get('source', '')
+            source_url_value = urlsplit(source) if isinstance(source, str) else None
+            source_doi = unquote(source_url_value.path).removeprefix('/works/') if source_url_value else ''
+            try:
+                source_matches = bool(source_doi) and normalize_doi(source_doi) == candidate
+            except ValueError:
+                source_matches = False
+            if (source_url_value is None or source_url_value.scheme != 'https' or
+                    source_url_value.netloc != 'api.crossref.org' or not source_matches):
+                warnings.warn('当前ReadCube registry DOI缺少可核对的Crossref来源，未采信。', RuntimeWarning,
+                              stacklevel=2)
+                continue
+            found.add(candidate)
+    if len(found) > 1:
+        raise ValueError('同一ReadCube身份对应多个权威DOI，未自动合并。')
+    return next(iter(found), '')
+
+def _pmid_registry_doi(pmid):
+    """Return a single DOI already attached to a PMID in the public index."""
+    if not pmid:
+        return ''
+    path = REPO / 'assets' / 'tpbm-parameters.json'
+    if not path.is_file():
+        return ''
+    try:
+        records = json.loads(path.read_bytes()).get('papers', [])
+    except (OSError, json.JSONDecodeError) as error:
+        raise ValueError('PMID权威索引无法读取，未登记材料。') from error
+    found = set()
+    for record in records:
+        if str(record.get('id', '')) != pmid or not record.get('doi'):
+            continue
+        try:
+            found.add(normalize_doi(record['doi']))
+        except ValueError as error:
+            raise ValueError('PMID权威索引中的DOI无效，未登记材料。') from error
+    if len(found) > 1:
+        raise ValueError('同一PMID对应多个权威DOI，未自动合并。')
+    return next(iter(found), '')
+
 @contextmanager
 def intake_lock(root):
     lock = root / '.intake.lock'
@@ -65,13 +148,10 @@ def register(*, title, kind='learning', file=None, doi='', pmid='', url='',
     doi = normalize_doi(doi) if doi else ''
     if pmid and not re.fullmatch(r'\d{7,9}', pmid):
         raise ValueError('PMID 格式不正确。')
-    identity = dict(doi=doi, pmid=pmid, source_url=source_url(url),
-                    craft_id=craft_id.strip(), readcube_id=readcube_id.strip())
+    normalized_url = source_url(url)
+    craft_id, readcube_id = craft_id.strip(), readcube_id.strip()
     raw = Path(file).resolve().read_bytes() if file else None
     sha = digest(raw) if raw is not None else ''
-    incoming = aliases(identity, sha)
-    if not incoming:
-        raise ValueError('至少提供原文件、DOI、PMID 或稳定来源链接/ID。')
     if material_id and not re.fullmatch(r'm-[0-9a-f]{20}', material_id):
         raise ValueError('材料 ID 格式无效。')
     root.mkdir(parents=True, exist_ok=True)
@@ -80,6 +160,28 @@ def register(*, title, kind='learning', file=None, doi='', pmid='', url='',
         for p in sorted((root / 'materials').glob('m-*/revisions/*.json')):
             record = json.loads(p.read_text('utf-8'))
             current.append(record)
+        raw_identity = dict(doi=doi, pmid=pmid, source_url=normalized_url,
+                            craft_id=craft_id, readcube_id=readcube_id)
+        raw_incoming = aliases(raw_identity, sha)
+        authorities = set(filter(None, [_readcube_registry_doi(root, readcube_id),
+                                        _pmid_registry_doi(pmid)]))
+        if len(authorities) > 1:
+            raise ValueError('同一材料的ReadCube/PMID权威索引不一致，未自动合并。')
+        authority = next(iter(authorities), '')
+        if authority and doi and authority != doi:
+            raise ValueError('提供的DOI与本地权威索引冲突，未覆盖。')
+        pre_matches = [r for r in current if raw_incoming & set(r['aliases'])]
+        existing_dois = {r['identity'].get('doi') for r in pre_matches
+                         if r['identity'].get('doi')}
+        if authority and existing_dois and authority not in existing_dois:
+            raise ValueError('权威索引与既有材料DOI冲突，未覆盖。')
+        if authority and not doi and (not pre_matches or existing_dois):
+            doi = authority
+        identity = dict(doi=doi, pmid=pmid, source_url=normalized_url,
+                        craft_id=craft_id, readcube_id=readcube_id)
+        incoming = aliases(identity, sha)
+        if not incoming:
+            raise ValueError('至少提供原文件、DOI、PMID 或稳定来源链接/ID。')
         matches = {r['material_id'] for r in current
                    if incoming & set(r['aliases'])}
         if material_id:
