@@ -409,7 +409,7 @@ main.content h1, main.content h2, main.content h3 { overflow-wrap: anywhere; }
   padding: clamp(1.25rem, 4vw, 3rem);
 }
 .zk-home-lead .zk-home-intro h1 { margin-top: 0; line-height: 1.25; }
-.zk-home-intro .btn, .zk-feature-topic .btn { margin-bottom: .35rem; white-space: normal; }
+.zk-home-intro .btn, .zk-feature-topic .btn { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: .35rem; white-space: normal; }
 .zk-home-reading, .zk-feature-topic {
   background: #fcfcfa;
   border: 1px solid var(--zk-border);

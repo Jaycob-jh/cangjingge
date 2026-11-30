@@ -11,8 +11,8 @@ title-block-banner: false
 
 查经颅光刺激、磁刺激和电刺激的论文，也可按问题读 fMRI、脑网络和脑电研究。
 
-[查神经调控论文](library/index.html?topic=02){.btn .btn-primary}
-[查全部文献](library/index.qmd){.btn .btn-outline-secondary}
+[查文献](library/index.qmd){.btn .btn-primary}
+[查实验参数](research/tpbm-parameters.qmd){.btn .btn-outline-secondary}
 :::
 
 ::: {.zk-home-reading}
