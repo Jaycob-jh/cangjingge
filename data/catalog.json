@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "topics": [
     {
       "id": "01",
@@ -4632,7 +4632,8 @@
         "01.07",
         "02",
         "02.01",
-        "02.07"
+        "02.07",
+        "02.05"
       ],
       "reading_status": "已编目",
       "id": "paper-520fda9104060c21"
@@ -8156,7 +8157,8 @@
       "pages": "",
       "type": "thesis",
       "topics": [
-        "02"
+        "02",
+        "02.04"
       ],
       "reading_status": "已编目",
       "id": "paper-d1fd140b6b947ff2"
@@ -10444,7 +10446,8 @@
         "05.03",
         "05.05",
         "07",
-        "07.06"
+        "07.06",
+        "02.05"
       ],
       "reading_status": "已编目",
       "id": "paper-f97f45824c334930"
@@ -25322,7 +25325,8 @@
         "01.05",
         "01.06",
         "02",
-        "02.07"
+        "02.07",
+        "02.05"
       ],
       "reading_status": "已编目",
       "id": "paper-0105eef12ec8a0ec"
@@ -34635,7 +34639,8 @@
         "06",
         "06.05",
         "07",
-        "07.06"
+        "07.06",
+        "02.05"
       ],
       "reading_status": "已编目",
       "id": "paper-1898a35e526b7e06"
@@ -37328,7 +37333,11 @@
       "issue": "4",
       "pages": "602-18",
       "type": "journalArticle",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
       "reading_status": "已编目",
       "id": "paper-de7d17c7ba1e9aff"
     },
@@ -40268,10 +40277,7 @@
       "title": "Mechanisms of low level light therapy",
       "authors": [
         "Michael R. Hamblin",
-        "Michael R. Hamblin",
-        "Ronald W. Waynant",
-        "Tatiana N. Demidova",
-        "Juanita Anders"
+        "Tatiana N. Demidova"
       ],
       "year": 2006,
       "doi": "10.1117/12.646294",
@@ -42658,7 +42664,10 @@
       "issue": "9",
       "pages": "973",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.05"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -42758,7 +42767,10 @@
       "issue": "9",
       "pages": "95-115",
       "type": "journal-article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.05"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -44874,8 +44886,11 @@
       "volume": "1498",
       "issue": "",
       "pages": "175-179",
-      "type": "article",
-      "topics": [],
+      "type": "bookSection",
+      "topics": [
+        "02",
+        "02.04"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -47425,7 +47440,10 @@
       "issue": "1",
       "pages": "14",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.05"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -50593,7 +50611,7 @@
       "volume": "13",
       "issue": "8",
       "pages": "1005",
-      "type": "article",
+      "type": "correction",
       "topics": [],
       "reading_status": "已编目"
     },
@@ -54775,7 +54793,11 @@
       "issue": "2",
       "pages": "237",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -65452,8 +65474,11 @@
       "volume": "3",
       "issue": "1",
       "pages": "019801",
-      "type": "article",
-      "topics": [],
+      "type": "correction",
+      "topics": [
+        "02",
+        "02.04"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -70492,7 +70517,10 @@
       "issue": "",
       "pages": "",
       "type": "posted-content",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.05"
+      ],
       "reading_status": "已编目"
     },
     {

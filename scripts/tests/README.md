@@ -38,3 +38,5 @@ Excel导入前运行 `python scripts/tests/test_parameter_import.py`。默认预
 `node scripts/tests/test_course_review62.mjs` 以本轮57篇有疗程的原始研究/方案测试57条中文组合查询与28条防串组检查，另核对4篇交叉访视和1篇外周照射不新增经颅疗程。覆盖明确总8次与每周3次三周的报告差异、5/6/8次实际完成、诊所减频与居家阶段、组件剂量、动物物种说明、基线假刺激和无照射随访。来源测试同时拒绝计算得到的实际完成次数。
 
 成员与成果回链运行 `python scripts/tests/test_member_reading_links.py`：主DOI关联、已确认版本、引用隔离、身份冲突拦截和静态导航幂等；生成导航不改人工笔记正文。
+
+目录元数据修改后运行 `python scripts/tests/test_catalog_validation.py`：检查规范化DOI重复、稳定ID和别名冲突、未知分类、分类定义字段/父级关系及公开字段白名单；阻止卡片路径越出library。字段校验不代替逐条内容隐私审查。分类筛选另在真实浏览器中逐类搜索DOI，区分干预方式、测量手段、综述和勘误，不复制前端筛选器。

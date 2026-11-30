@@ -8,11 +8,26 @@ ROOT=Path(__file__).resolve().parents[1]
 FIELDS={'id','title','authors','year','doi','journal','volume','issue','pages','type',
         'topics','reading_status','summary','curated_path','url','aliases'}
 
-def main():
-    catalog=json.loads((ROOT/'data/catalog.json').read_text(encoding='utf-8'))
+def validate_catalog(catalog, root=ROOT):
+    """Validate public metadata before export without modifying source records."""
     if set(catalog) != {'updated', 'topics', 'records'}:
         raise ValueError('Unexpected public catalog fields')
-    ids=set(); dois=set(); topics={t['id'] for t in catalog['topics']}
+    definitions=catalog['topics']
+    if not isinstance(definitions,list) or not all(
+        isinstance(t,dict) and set(t)=={'id','name','parent'} and
+        isinstance(t['id'],str) and bool(t['id'].strip()) and
+        isinstance(t['name'],str) and bool(t['name'].strip()) and
+        (t['parent'] is None or isinstance(t['parent'],str)) for t in definitions):
+        raise ValueError('Invalid public topic schema')
+    topics={t['id'] for t in definitions}
+    if len(topics)!=len(definitions): raise ValueError('Duplicate topic ID')
+    parents={t['id']:t['parent'] for t in definitions}
+    for topic in topics:
+        seen=set(); current=topic
+        while current is not None:
+            if current not in topics or current in seen: raise ValueError('Unknown or cyclic topic parent')
+            seen.add(current); current=parents[current]
+    ids=set(); dois=set()
     for r in catalog['records']:
         if set(r)-FIELDS or r['id'] in ids or not r['title'].strip():
             raise ValueError('Catalog schema/identity error')
@@ -24,12 +39,21 @@ def main():
         if set(r['topics'])-topics: raise ValueError('Unknown topic')
         if r.get('url') and not r['url'].startswith(('https://','http://')):
             raise ValueError('Invalid public reference URL')
-        if r.get('curated_path') and not (ROOT/'library'/r['curated_path']).with_suffix('.qmd').is_file():
-            raise ValueError('Missing curated card')
+        if r.get('curated_path'):
+            library=(root/'library').resolve()
+            target=(library/r['curated_path']).with_suffix('.qmd').resolve()
+            if not target.is_relative_to(library) or not target.is_file():
+                raise ValueError('Missing or out-of-library curated card')
     aliases=[a for r in catalog['records'] for a in r.get('aliases',[])]
     if len(set(aliases))!=len(aliases) or set(aliases)&ids: raise ValueError('Conflicting catalog aliases')
+    return len(ids),len(topics)
+
+
+def main():
+    catalog=json.loads((ROOT/'data/catalog.json').read_text(encoding='utf-8'))
+    records,topics=validate_catalog(catalog)
     (ROOT/'assets/catalog.json').write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
-    print(f'完整目录验证通过：{len(ids)} 条，{len(topics)} 类；公开字段及 DOI 唯一性通过。')
+    print(f'完整目录验证通过：{records} 条，{topics} 类；公开字段及 DOI 唯一性通过。')
 
 def extend_search():
     catalog=json.loads((ROOT/'assets/catalog.json').read_text(encoding='utf-8'))
