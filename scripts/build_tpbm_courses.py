@@ -54,12 +54,23 @@ def validate(data,studies,base):
         completed=basis_entries[0]['value']=='Completed'
         if arm['emission']=='none' and fields&{'Wavelength_nm','Fluence_J_cm2','Irradiance_mW_cm2','Power_mW'}: raise ValueError('不出光假刺激不能借用主动组出光参数')
         for item in entries:
+            if 'durationBasis' in item:
+                if item['field']!='Duration_min' or item['durationBasis'] not in {'elapsed','on','on_and_elapsed'}:
+                    raise ValueError('时长口径必须对应时长字段及已核实的类型')
+                if arm['emission']=='none' and item['durationBasis']!='elapsed' and float(item['value'])>0:
+                    raise ValueError('不出光的组不能记录正的点亮时长')
             actual_count=(completed and item['field']=='Total_Sessions') or item['field'] in COMPLETED_SESSION_COUNT_FIELDS
             if actual_count and item['kind']!='Direct':
                 raise ValueError('实际完成次数必须由原文直接报告，不能按频次和周数推算')
             if item['field'] not in set(base['fields'])|EXTRA: raise ValueError('疗程字段拼写无效')
             if item.get('course_plan_id')!=arm['id']: raise ValueError('参数来自另一个组或阶段')
-            if item.get('pending') is not False or item.get('source_review_required') is not False: raise ValueError('疗程匹配只接收已核对记录')
+            flags=(item.get('pending'), item.get('source_review_required'))
+            reviewed=all(flag is False for flag in flags)
+            awaiting=all(flag is True for flag in flags) and bool(item.get('source_note','').strip())
+            if not reviewed and not awaiting:
+                raise ValueError('疗程字段须已核实，或同时标记待核并注明原因')
+            if awaiting and item['field'] in {'Subject_Type','Intervention_Arm','Session_Count_Basis'}:
+                raise ValueError('组别、对象与次数口径须先核实')
             if document_url(item['source_url']) not in allowed or not item['where']: raise ValueError('需要同篇原文的公开位置')
             if item['kind'] not in ['Direct','Converted','Calculated']: raise ValueError('缺少记录/换算口径')
     return len(seen)

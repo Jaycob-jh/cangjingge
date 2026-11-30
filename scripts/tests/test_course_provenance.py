@@ -38,6 +38,20 @@ class CourseProvenance(unittest.TestCase):
     def test_pending_not_published_as_verified(self):
         data=copy.deepcopy(self.data);data['arms'][0]['entries'][0]['pending']=True
         with self.assertRaises(ValueError):module.validate(data,self.studies,self.base)
+    def test_uncertain_fields_require_a_reason_and_two_flags(self):
+        data=copy.deepcopy(self.data)
+        entry=next(e for arm in data['arms'] for e in arm['entries'] if e['pending'])
+        entry['source_note']=''
+        with self.assertRaisesRegex(ValueError,'原因'):
+            module.validate(data,self.studies,self.base)
+
+    def test_positive_on_time_rejected_for_lights_off(self):
+        data=copy.deepcopy(self.data)
+        entry=next(e for arm in data['arms'] if arm['emission']=='none' for e in arm['entries'] if e['field']=='Duration_min')
+        entry['durationBasis']='on'
+        with self.assertRaisesRegex(ValueError,'不出光'):
+            module.validate(data,self.studies,self.base)
+
     def test_actual_attendance_cannot_be_calculated(self):
         data=copy.deepcopy(self.data)
         arm=next(a for a in data['arms'] if any(e['field']=='Session_Count_Basis' and e['value']=='Completed' for e in a['entries']) and any(e['field']=='Total_Sessions' for e in a['entries']))

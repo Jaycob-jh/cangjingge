@@ -47,7 +47,7 @@ export function scopedQuantities(raw){
  }
  return out;
 }
-export function scopeMatches(actual,wanted){return actual===wanted||wanted==='brain'&&['brain_estimated','brain_measured'].includes(actual);}
+export function scopeMatches(actual,wanted){return actual===wanted||actual==='on_and_elapsed'&&['on','elapsed'].includes(wanted)||wanted==='brain'&&['brain_estimated','brain_measured'].includes(actual);}
 export function entryScopeMatches(item,key,filters){
  const scopes=Object.entries(scopeOptions).filter(([k,s])=>s.quantity===key&&filters[k]);if(!scopes.length)return true;
  const scope=classify(item.source_note||'');

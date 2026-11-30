@@ -1,6 +1,6 @@
-import {scopeOptions,entryScopeMatches,parseScopeQuery,maskScopeLanguage,scopedCardHints} from './parameter-scope.mjs';
-import {common,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings} from './tpbm-query.mjs?v=20261201-course';
-import {parseCourseQuery,courseNumeric,courseSelectors,courseKeys} from './tpbm-course.mjs?v=20261201-course';
+import {scopeOptions,entryScopeMatches,parseScopeQuery,maskScopeLanguage,scopedCardHints} from './parameter-scope.mjs?v=20261201-timing';
+import {common,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings} from './tpbm-query.mjs?v=20261201-timing';
+import {parseCourseQuery,sourceURL,courseNumeric,courseSelectors,courseKeys} from './tpbm-course.mjs?v=20261201-timing';
 const fields={subject:'Subject_Type',health:'Health_Status',mode:'Light_Mode',control:'Control_Type',temperature:'Temperature_Measured',target:'Target',wave:'Wavelength_nm',power:'Power_mW',irradiance:'Irradiance_mW_cm2',dose:'Fluence_J_cm2',duration:'Duration_min',frequency:'Pulse_Frequency_Hz',duty:'Duty_Cycle_pct',spot:'Spot_Area_cm2',sessions:'Total_Sessions'};
 Object.assign(fields,Object.fromEntries([...Object.entries(courseNumeric),...Object.entries(courseSelectors)].map(([k,v])=>[k,v[1]])));
 const numeric=new Set(['wave','power','irradiance','dose','duration','frequency','duty','spot','sessions',...Object.keys(courseNumeric)]);
@@ -20,7 +20,7 @@ const concepts=[
 const normalizeText=value=>String(value).normalize('NFKC').toLowerCase();
 const doi=value=>String(value||'').trim().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi.org\/)/i,'').toLowerCase();
 function remainder(question,filters){
- question=parseCourseQuery(question).masked.replace(/(?:总|共)(?=\s*(?:\d|次数|疗程))/g,' ').replace(/总次数|总计|共计|一共|总共|方案规定|方案|计划|实际完成|已经完成|已完成|主动组|主动光组|真光组|假刺激组|假光组|持续|为期/g,' ');
+ question=parseCourseQuery(question).masked.replace(/(?:总|共)(?=\s*(?:\d|次数|疗程))/g,' ').replace(/假刺激对照|设置了|设有|总次数|总计|共计|一共|总共|方案规定|方案|计划|实际完成|已经完成|已完成|主动组|主动光组|真光组|假刺激组|假光组|持续|为期/g,' ');
  question=maskScopeLanguage(question);
  let rest=question.normalize('NFKC').replace(/(?:https?:\/\/(?:dx\.)?doi.org\/|doi\s*:\s*)?10\.\d{4,9}\/[^\s，。；;]+/gi,'').replace(/PMID\s*:?\s*\d+/gi,'').replace(/\bdoi\s*:?/gi,'');
  if(filters.target)rest=rest.replace(filters.target,'');
@@ -84,7 +84,7 @@ function documentEntryClue(paper,key,value){
  if(!paper||!fields[key])return null;
  for(const[group,entries]of Object.entries(paper.groups))for(const item of entries){
   if(item.pending||item.source_review_required||!item.where||!rowMatches(paper,[item],{[key]:value}))continue;
-  const url=/^PMC\d+$/.test(item.source_pmc||'')?'https://pmc.ncbi.nlm.nih.gov/articles/'+item.source_pmc+'/':/^\d+$/.test(item.source_pmid||'')?'https://pubmed.ncbi.nlm.nih.gov/'+item.source_pmid+'/':paper.doi?'https://doi.org/'+encodeURI(paper.doi):'https://pubmed.ncbi.nlm.nih.gov/'+paper.id+'/';
+  const url=sourceURL(item,paper);
   const unit={wave:'nm',power:'mW',irradiance:'mW/cm²',dose:'J/cm²',duration:'分钟',frequency:'Hz',duty:'%',spot:'cm²',sessions:'次'}[key]||'';
   return {field:key,text:item.value+' '+unit+' · '+(paper.group_labels?.[group]||group||'文献层记录')+(item.source_note?' · '+item.source_note:''),source:{label:item.where,url}};
  }

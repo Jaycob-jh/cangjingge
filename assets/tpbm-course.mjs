@@ -2,7 +2,17 @@
 export const courseNumeric={perWeek:['每周次数','Sessions_Per_Week'],perDay:['每日次数','Sessions_Per_Day'],courseWeeks:['持续 · 周（本方案或阶段）','Course_Weeks']};
 export const courseSelectors={countBasis:['总次数口径','Session_Count_Basis',{Planned:'方案规定',Completed:'实际完成'}],armType:['照射组别','Intervention_Arm',{Active:'主动光',Sham:'假刺激',Comparator:'其他对照'}]};
 export const courseKeys=new Set([...Object.keys(courseNumeric),...Object.keys(courseSelectors)]);
+const origin=p=>p.doi?'https://doi.org/'+encodeURI(p.doi):'https://pubmed.ncbi.nlm.nih.gov/'+p.id+'/';
+export function sourceURL(item,paper){return /^https:\/\//i.test(item.source_url||'')?item.source_url:/^PMC\d+$/.test(item.source_pmc||'')?'https://pmc.ncbi.nlm.nih.gov/articles/'+item.source_pmc+'/':/^\d+$/.test(item.source_pmid||'')?'https://pubmed.ncbi.nlm.nih.gov/'+item.source_pmid+'/':origin(paper);}
+
 export function courseValue(item){
+ if(item.field==='Duration_min'){
+  const minutes=Number(item.value),seconds=minutes*60;
+  const wholeSeconds=minutes>0&&minutes<1&&Math.abs(seconds-Math.round(seconds))<1e-8;
+  const time=wholeSeconds?Math.round(seconds)+' 秒':item.value+' 分钟';
+  const basis={on:'累计点亮',elapsed:'总历时',on_and_elapsed:'全程出光'}[item.durationBasis];
+  return (basis?basis+' ':'')+time+(item.kind==='Calculated'?'（按方案计算）':'');
+ }
  const labels={Session_Count_Basis:{Planned:'方案规定',Completed:'实际完成'},Intervention_Arm:{Active:'主动光',Sham:'假刺激',Comparator:'其他对照'},Subject_Type:{Human:'人体',Animal:'动物',Cell:'细胞'},Health_Status:{Healthy:'健康',Disease:'疾病',Mixed:'混合人群'},Light_Mode:{CW:'连续光',PW:'脉冲光'}};
  return labels[item.field]?.[item.value]||item.value;
 }
@@ -42,14 +52,22 @@ export function parseCourseQuery(text){
  if(completedCount&&plannedCount)errors.push('实际完成与方案规定次数口径不能混合，请分别查询');
  else if(completedCount)filters.countBasis='Completed';
  else if(plannedCount)filters.countBasis='Planned';
- if(/假刺激组|假光组|sham\s+arm/i.test(text))filters.armType='Sham';
- else if(/主动(?:光|刺激)?组|真光组|active\s+arm/i.test(text))filters.armType='Active';
+ // “设有假刺激组” describes a study design; “假刺激组” alone selects its arm.
+ const designText=text.replace(/(?:设有|设置(?:了)?|设|含有|含|包括|有)(?:一个)?(?:假刺激(?:对照)?组|假光组)/g,'有假刺激对照');
+ const shamRole=/假刺激(?:对照)?组|假光组|\bsham\s+(?:arm|group)\b/gi;
+ const activeRole=/主动(?:光|刺激)?组|真光组|\bactive\s+(?:arm|group)\b/gi;
+ const comparatorText=designText.replace(shamRole,' ');
+ const hasShamArm=comparatorText!==designText;
+ const hasActiveArm=designText.replace(activeRole,' ')!==designText;
+ if(hasShamArm&&hasActiveArm)errors.push('请分别查询主动组和假刺激组，再加入对比');
+ else if(hasShamArm)filters.armType='Sham';
+ else if(hasActiveArm)filters.armType='Active';
  for(const[a,b]of spans.slice().sort((a,b)=>b[0]-a[0]))masked=masked.slice(0,a)+' '.repeat(b-a)+masked.slice(b);
  // Masking changes only lengths with spaces, preserving all other input positions.
  const hasSchedule=spans.length>0||/每(?:周|星期|天|日)/.test(text);
  if(/每(?:周|星期|天|日)/.test(masked))errors.push('频次尚未识别，请写成每周2次或每日1次');
  if(/每(?:周|星期|天|日)\s*\d+\s*次?\s*(?:和|与|或|、)\s*\d+\s*次/.test(text))errors.push('多个频次请分别查询或填写范围');
- return {filters,errors,hasSchedule,masked};
+ return {filters,errors,hasSchedule,comparatorText,masked:masked.replace(shamRole,' ').replace(activeRole,' ')};
 }
 
 export function composeCourseIndex(base,course){

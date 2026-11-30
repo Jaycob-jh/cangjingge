@@ -1571,7 +1571,8 @@
           "source_note": "",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "nizam2021-sham"
+          "course_plan_id": "nizam2021-sham",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Control_Type",
@@ -1727,7 +1728,8 @@
           "source_note": "设备运行12分钟，连续光。",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "qu2022-active"
+          "course_plan_id": "qu2022-active",
+          "durationBasis": "on_and_elapsed"
         },
         {
           "field": "Target",
@@ -1894,7 +1896,8 @@
           "source_note": "设备运行12分钟；假刺激只在首30秒出光，不是12分钟都出光。",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "qu2022-sham"
+          "course_plan_id": "qu2022-sham",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Target",
@@ -1938,7 +1941,8 @@
           "source_note": "累计点亮0.5分钟，原文为首30秒；与设备运行12分钟分开。",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "qu2022-sham"
+          "course_plan_id": "qu2022-sham",
+          "durationBasis": "on"
         }
       ]
     },
@@ -3075,7 +3079,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "longo2020-sham"
+          "course_plan_id": "longo2020-sham",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Treatment_Interval",
@@ -3288,7 +3293,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "chan2024-sham"
+          "course_plan_id": "chan2024-sham",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Treatment_Interval",
@@ -4048,7 +4054,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "papi2022-active"
+          "course_plan_id": "papi2022-active",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",
@@ -4171,7 +4178,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "papi2022-sham"
+          "course_plan_id": "papi2022-sham",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",
@@ -4183,6 +4191,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "papi2022-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "5",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9551363/#S2_4",
+          "where": "方法｜Stage 2 (intervention)",
+          "source_note": "每次 10 分钟，每分钟弱光 30 秒，合计 5 分钟。",
+          "kind": "Calculated",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "papi2022-sham",
+          "durationBasis": "on"
         }
       ],
       "study_id": "papi-2022-mci-attention"
@@ -5379,7 +5399,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "herkes2023-stage1-sham"
+          "course_plan_id": "herkes2023-stage1-sham",
+          "durationBasis": "elapsed"
         }
       ],
       "study_id": "herkes-2023-parkinson-helmet"
@@ -10805,10 +10826,10 @@
           "value": "1",
           "where": "方法｜1064nm LED treatment",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#:~:text=Mice%20were%20placed%20in%20a%20box%20and%20allowed%20to%20explore%20freely.%20The%20head%20was%20shaved%2C%20exposing%20the",
-          "source_note": "",
+          "source_note": "原文把每日 12 分钟、连续 14 天列为 TBI＋PBM 组的照射方案。TBI 对照组在灯箱内同样放置并关灯，未单独交代放置时长及频次。",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "tbi2025-1064-off"
         },
         {
@@ -10816,10 +10837,10 @@
           "value": "2",
           "where": "方法｜1064nm LED treatment",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#:~:text=Mice%20were%20placed%20in%20a%20box%20and%20allowed%20to%20explore%20freely.%20The%20head%20was%20shaved%2C%20exposing%20the",
-          "source_note": "",
+          "source_note": "原文把每日 12 分钟、连续 14 天列为 TBI＋PBM 组的照射方案。TBI 对照组在灯箱内同样放置并关灯，未单独交代放置时长及频次。",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "tbi2025-1064-off"
         },
         {
@@ -10827,10 +10848,10 @@
           "value": "12",
           "where": "方法｜1064nm LED treatment",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#:~:text=Mice%20were%20placed%20in%20a%20box%20and%20allowed%20to%20explore%20freely.%20The%20head%20was%20shaved%2C%20exposing%20the",
-          "source_note": "",
+          "source_note": "原文把每日 12 分钟、连续 14 天列为 TBI＋PBM 组的照射方案。TBI 对照组在灯箱内同样放置并关灯，未单独交代放置时长及频次。",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "tbi2025-1064-off"
         },
         {
@@ -13258,7 +13279,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "icbt2025-active"
+          "course_plan_id": "icbt2025-active",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Wavelength_nm",
@@ -13292,7 +13314,7 @@
       "author": "Barrett",
       "year": "2025",
       "label": "网络CBT+假TILS组 · 4周",
-      "emission": "unreported",
+      "emission": "brief",
       "entries": [
         {
           "field": "Subject_Type",
@@ -13369,7 +13391,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "icbt2025-sham"
+          "course_plan_id": "icbt2025-sham",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",
@@ -13381,6 +13404,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "icbt2025-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.6666666666666666",
+          "where": "方法｜Experimental Design",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#sec1.2",
+          "source_note": "方案每次 8 分钟，每分钟出光 5 秒后关闭 55 秒，合计 40 秒。",
+          "kind": "Calculated",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "icbt2025-sham",
+          "durationBasis": "on"
         }
       ]
     },
@@ -14167,7 +14202,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "pvt2023-sham"
+          "course_plan_id": "pvt2023-sham",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",
@@ -14799,7 +14835,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "oud2021-sham"
+          "course_plan_id": "oud2021-sham",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Treatment_Interval",
@@ -15043,7 +15080,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "gwi2021-sham"
+          "course_plan_id": "gwi2021-sham",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Treatment_Interval",
@@ -15409,7 +15447,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "tbi2018-protocol-sham"
+          "course_plan_id": "tbi2018-protocol-sham",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",
@@ -17318,7 +17357,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "japan2024-sham"
+          "course_plan_id": "japan2024-sham",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",
@@ -20326,7 +20366,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "pd2023-posthoc-sham"
+          "course_plan_id": "pd2023-posthoc-sham",
+          "durationBasis": "elapsed"
         }
       ]
     },
@@ -21170,7 +21211,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "pdprotocol2022-sham"
+          "course_plan_id": "pdprotocol2022-sham",
+          "durationBasis": "elapsed"
         }
       ]
     },
@@ -24979,7 +25021,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "depression2021-cums-sham"
+          "course_plan_id": "depression2021-cums-sham",
+          "durationBasis": "elapsed"
         }
       ]
     },
@@ -25201,7 +25244,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "depression2021-cort-sham"
+          "course_plan_id": "depression2021-cort-sham",
+          "durationBasis": "elapsed"
         }
       ]
     },
@@ -25863,10 +25907,10 @@
           "value": "1",
           "where": "原文｜2.3. PBM Treatment",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6843129/#:~:text=Prior%20to%20PBM%20treatment%2C%20the%20fur%20was%20shaved%20from%20the%20head%20of%20mice%20using%20clippers%2C%20to%20increase%20the%20pen",
-          "source_note": "",
+          "source_note": "方法 §2.3 的 3 分钟、每天一次和 7 天写在主动照射方案中。对照小鼠也被固定并关闭光源，文中没有分别给出它们的固定时长及频次。",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "mptp2019-off"
         },
         {
@@ -25874,10 +25918,10 @@
           "value": "1",
           "where": "原文｜2.3. PBM Treatment",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6843129/#:~:text=Prior%20to%20PBM%20treatment%2C%20the%20fur%20was%20shaved%20from%20the%20head%20of%20mice%20using%20clippers%2C%20to%20increase%20the%20pen",
-          "source_note": "",
+          "source_note": "方法 §2.3 的 3 分钟、每天一次和 7 天写在主动照射方案中。对照小鼠也被固定并关闭光源，文中没有分别给出它们的固定时长及频次。",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "mptp2019-off"
         },
         {
@@ -25885,10 +25929,10 @@
           "value": "3",
           "where": "原文｜2.3. PBM Treatment",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6843129/#:~:text=Prior%20to%20PBM%20treatment%2C%20the%20fur%20was%20shaved%20from%20the%20head%20of%20mice%20using%20clippers%2C%20to%20increase%20the%20pen",
-          "source_note": "",
+          "source_note": "方法 §2.3 的 3 分钟、每天一次和 7 天写在主动照射方案中。对照小鼠也被固定并关闭光源，文中没有分别给出它们的固定时长及频次。",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "mptp2019-off"
         }
       ]
@@ -32889,7 +32933,7 @@
       "author": "Hu",
       "year": "2023",
       "label": "健康老年人 · 基线假刺激单次",
-      "emission": "active",
+      "emission": "brief",
       "entries": [
         {
           "field": "Subject_Type",
@@ -32955,7 +32999,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "hu2023-baseline"
+          "course_plan_id": "hu2023-baseline",
+          "durationBasis": "on"
         },
         {
           "field": "Protocol_Note",
@@ -36176,10 +36221,10 @@
           "value": "6",
           "where": "原文PDF第4页",
           "source_url": "https://doi.org/10.21767/2171-6625.1000176",
-          "source_note": "",
+          "source_note": "方法第 4 页在主动头盔的参数段写有 6 分钟；安慰组每次佩戴的时间未单列。",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "dementia2017-placebo"
         },
         {
@@ -37036,7 +37081,7 @@
       "author": "Disner",
       "year": "2016",
       "label": "右假刺激+ABM · 两次",
-      "emission": "active",
+      "emission": "brief",
       "entries": [
         {
           "field": "Subject_Type",
@@ -37124,7 +37169,20 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "abm2016-sham"
+          "course_plan_id": "abm2016-sham",
+          "durationBasis": "on"
+        },
+        {
+          "field": "Duration_min",
+          "value": "8",
+          "where": "原文PDF第7页",
+          "source_url": "https://doi.org/10.1016/j.brs.2016.05.009",
+          "source_note": "每次安排 8 个连续的一分钟区块。每块开始的 5 秒出光。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "abm2016-sham",
+          "durationBasis": "elapsed"
         }
       ]
     },
@@ -37879,7 +37937,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "depression2016-restraint-off"
+          "course_plan_id": "depression2016-restraint-off",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Sessions_Per_Day",
@@ -38112,7 +38171,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "depression2016-ahi1-ko-off"
+          "course_plan_id": "depression2016-ahi1-ko-off",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Sessions_Per_Day",
@@ -39154,7 +39214,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "abeta2017-off"
+          "course_plan_id": "abeta2017-off",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",

@@ -1,5 +1,5 @@
-import {parseScopeQuery} from './parameter-scope.mjs';
-import {parseCourseQuery} from './tpbm-course.mjs?v=20261201-course';
+import {parseScopeQuery} from './parameter-scope.mjs?v=20261201-timing';
+import {parseCourseQuery} from './tpbm-course.mjs?v=20261201-timing';
 const targetNames = {'前额叶':'prefrontal','运动皮层':'motor cortex','顶叶':'parietal','枕叶':'occipital','海马':'hippocamp','头皮':'scalp'};
 const targetAliases = {...targetNames, '中央后回':'postcentral', '楔前叶':'precuneus', '背外侧前额叶':'dorsolateral prefrontal', '颅骨':'skull', '额部':'forehead', '前额':'forehead', '额':'forehead', 'M1':'motor cortex', ...Object.fromEntries(['Fp1','Fp2','Fpz','F3','F4','Fz','C3','C4','Cz'].map(k=>[k,k.toLowerCase()]))};
 const sideTerms = {
@@ -75,6 +75,7 @@ function common(text) {
   text = text.replace(/(\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?)\s*W(?![a-z])/g, (_,n) => convert(n,1000)+'mW')
     .replace(/(\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?)\s*(?:秒|seconds?\b|s\b)/gi, (_,n) => convert(n,1/60)+'分钟');
   const out = {};
+  const course=parseCourseQuery(text);
   for (const [key, unit] of Object.entries({wave:'nm|纳米',power:'mw(?!\\s*/)',irradiance:'mw\\s*/\\s*cm[²2]',dose:'j\\s*/\\s*cm[²2]',duration:'分钟|min',frequency:'hz|赫兹',duty:'%',spot:'cm[²2]',sessions:'次'})) {
     const m = text.match(new RegExp('(\\d+(?:\\.\\d+)?(?:\\s*[-–—~～至到]\\s*\\d+(?:\\.\\d+)?)?)\\s*(?:' + unit + ')','i'));
     if (m && !(key === 'spot' && /\/\s*$/.test(text.slice(0,m.index)))) out[key] = m[1];
@@ -108,7 +109,7 @@ function common(text) {
   if (/健康/.test(text)) out.health = 'Healthy';
   if (!/非连续|不要连续|排除连续/.test(text) && /连续光|连续波|\bcw\b/i.test(text)) out.mode = 'CW';
   if (!/非脉冲|不要脉冲|排除脉冲/.test(text) && /脉冲(?:光|照射)?|\bpw\b/i.test(text)) out.mode = 'PW';
-  if (!/无假刺激|没有假刺激|不要求(?:有)?假刺激/.test(text) && /假刺激|sham/i.test(text)) out.control = 'Sham';
+  if (!/无假刺激|没有假刺激|不要求(?:有)?假刺激/.test(course.comparatorText) && /假刺激|sham/i.test(course.comparatorText)) out.control = 'Sham';
   if (/热对照|温热对照|heat.control/i.test(text)) out.control = 'Heat_Control';
   if (/无处理|不处理|no.treatment/i.test(text)) out.control = 'No_Treatment';
   if (/无对照|没有对照/.test(text)) out.control = 'None';
@@ -129,7 +130,7 @@ function common(text) {
   const total=text.match(/(?:总共|一共|共计|合计|总计|累计)\s*(\d+)\s*次/);
   if(total)out.sessions=total[1];
   else if(/每(?:天|日|周|星期).{0,10}\d+\s*次/.test(text))delete out.sessions;
-  const course=parseCourseQuery(text);if(course.hasSchedule)delete out.sessions;Object.assign(out,course.filters);
+  if(course.hasSchedule)delete out.sessions;Object.assign(out,course.filters);
   const scoped=parseScopeQuery(text);Object.assign(out,scoped.filters);
   if(out.target==='头皮'&&(scoped.filters.dosePlane||scoped.filters.irradiancePlane)&&/头皮(?:表面)?(?:的)?\s*(?:剂量|能量密度|辐照度|\d)/.test(text))delete out.target;
   return Object.fromEntries(Object.entries(out).filter(([,v]) => v));
@@ -147,7 +148,9 @@ export function categoryMatches(field, value, query) {
 
 // Compare the stored reported interval as a whole; never infer its midpoint.
 export function numericMatches(actualValue, requested) {
-  const actual = range(String(actualValue)), wanted = range(String(requested));
+  // Natural-language unit conversion keeps 12 significant digits (e.g. 40 s in minutes).
+  const comparable = value => range(String(value))?.map(n => Number(n.toPrecision(12)));
+  const actual = comparable(actualValue), wanted = comparable(requested);
   if (!actual || !wanted) return false;
   const op = String(requested).trim().match(/^(>=|<=|>|<|≥|≤)/)?.[1];
   if (op === '>') return actual[0] > wanted[0];
