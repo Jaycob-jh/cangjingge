@@ -7,8 +7,17 @@
 ```{=html}
 <section class="topic-bibliography" aria-label="睡眠与光刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">11 篇论文</p>
+<p data-topic-count aria-live="polite">12 篇论文</p>
 <div class="topic-papers">
+<article class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s12264-026-01754-8">Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation</a></h3>
+<p>2026 · Yiwen Li; Yiyang Wang; Xuye Yuan · Neuroscience Bulletin</p>
+<p class="topic-doi">10.1007/s12264-026-01754-8</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-4e950972d9d83304">查看书目</a> · <a href="../notes/posts/li-2026-resting-dose-drift.html">论文笔记</a> · <a href="../library/tpbm/li-2026-resting-dose-drift.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2026-resting-dose-drift">加入对比</a>
+</p>
+<p>睁眼静息的困倦相关脑电漂移；没有夜间睡眠分期或睡眠疗效结果。</p>
+</article>
 <article class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s10103-026-04913-5">Photobiomodulation and sleep quality: systematic review and meta-analysis</a></h3>
 <p>2026 · Wellington Marcos Vital de Azevedo; Kevlin de Souza; Maria Luiza Defante · Lasers in Medical Science</p>

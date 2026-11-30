@@ -14035,6 +14035,39 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "pvt2023-active"
+        },
+        {
+          "field": "Target",
+          "value": "右前额",
+          "where": "图1·右前额装置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001",
+          "source_note": "原方案每周2次4周8次不变；未补实际完成次数。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pvt2023-active"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "表1·CW",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001",
+          "source_note": "原方案每周2次4周8次不变；未补实际完成次数。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pvt2023-active"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "32",
+          "where": "表1·总孔径面积，不作脑内受光面积",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001",
+          "source_note": "原方案每周2次4周8次不变；未补实际完成次数。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pvt2023-active"
         }
       ]
     },
@@ -14142,6 +14175,17 @@
           "where": "方法｜2.2. Experimental Setup and Protocol for LED-tPBM",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#:~:text=Figure%201d%20summarizes%20the%204-week%20experimental%20protocol.%20It%20consisted%20of%20two%20sessions%20separated%20by%202%E2%80%933",
           "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pvt2023-sham"
+        },
+        {
+          "field": "Target",
+          "value": "右前额",
+          "where": "图1·右前额装置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001",
+          "source_note": "原方案每周2次4周8次不变；未补实际完成次数。",
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
@@ -48023,6 +48067,1726 @@
           "course_plan_id": "feng2023-pt-seven-day"
         }
       ]
+    },
+    {
+      "id": "li2026-exp1-50mw-960s",
+      "study_id": "li-2026-resting-dose-drift",
+      "paper_id": "43104210",
+      "doi": "10.1007/s12264-026-01754-8",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "author": "Li",
+      "year": "2026",
+      "label": "实验1｜50mW/cm² × 960秒",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        },
+        {
+          "field": "Target",
+          "value": "右额Fp2",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        },
+        {
+          "field": "Duration_min",
+          "value": "16",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "原文960秒，单位换算；各条件有独立访次。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "独立实验中的交叉比较条件；至少间隔1周是洗脱安排，不填每周次数、疗程周数或实际出勤。",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文1064±1nm",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "50",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "头皮入射值，不是脑内剂量",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        },
+        {
+          "field": "Power_mW",
+          "value": "679",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "13.57",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文另称直径4cm；保留原值，不自行修正",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-50mw-960s"
+        }
+      ]
+    },
+    {
+      "id": "li2026-exp1-150mw-960s",
+      "study_id": "li-2026-resting-dose-drift",
+      "paper_id": "43104210",
+      "doi": "10.1007/s12264-026-01754-8",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "author": "Li",
+      "year": "2026",
+      "label": "实验1｜150mW/cm² × 960秒",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        },
+        {
+          "field": "Target",
+          "value": "右额Fp2",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        },
+        {
+          "field": "Duration_min",
+          "value": "16",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "原文960秒，单位换算；各条件有独立访次。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "独立实验中的交叉比较条件；至少间隔1周是洗脱安排，不填每周次数、疗程周数或实际出勤。",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文1064±1nm",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "150",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "头皮入射值，不是脑内剂量",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        },
+        {
+          "field": "Power_mW",
+          "value": "2036",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "13.57",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文另称直径4cm；保留原值，不自行修正",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-150mw-960s"
+        }
+      ]
+    },
+    {
+      "id": "li2026-exp1-250mw-960s",
+      "study_id": "li-2026-resting-dose-drift",
+      "paper_id": "43104210",
+      "doi": "10.1007/s12264-026-01754-8",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "author": "Li",
+      "year": "2026",
+      "label": "实验1｜250mW/cm² × 960秒",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        },
+        {
+          "field": "Target",
+          "value": "右额Fp2",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        },
+        {
+          "field": "Duration_min",
+          "value": "16",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "原文960秒，单位换算；各条件有独立访次。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "独立实验中的交叉比较条件；至少间隔1周是洗脱安排，不填每周次数、疗程周数或实际出勤。",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文1064±1nm",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "250",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "头皮入射值，不是脑内剂量",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        },
+        {
+          "field": "Power_mW",
+          "value": "3393",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "13.57",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文另称直径4cm；保留原值，不自行修正",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-250mw-960s"
+        }
+      ]
+    },
+    {
+      "id": "li2026-exp1-sham-960s",
+      "study_id": "li-2026-resting-dose-drift",
+      "paper_id": "43104210",
+      "doi": "10.1007/s12264-026-01754-8",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "author": "Li",
+      "year": "2026",
+      "label": "实验1｜假刺激 × 960秒",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-sham-960s"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-sham-960s"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-sham-960s"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-sham-960s"
+        },
+        {
+          "field": "Target",
+          "value": "右额Fp2",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-sham-960s"
+        },
+        {
+          "field": "Duration_min",
+          "value": "16",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "原文960秒，单位换算；各条件有独立访次。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-sham-960s"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "独立实验中的交叉比较条件；至少间隔1周是洗脱安排，不填每周次数、疗程周数或实际出勤。",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp1-sham-960s"
+        }
+      ]
+    },
+    {
+      "id": "li2026-exp2-150mw-340s",
+      "study_id": "li-2026-resting-dose-drift",
+      "paper_id": "43104210",
+      "doi": "10.1007/s12264-026-01754-8",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "author": "Li",
+      "year": "2026",
+      "label": "实验2｜150mW/cm² × 340秒",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        },
+        {
+          "field": "Target",
+          "value": "右额Fp2",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        },
+        {
+          "field": "Duration_min",
+          "value": "5.66666666667",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "原文340秒，单位换算；各条件有独立访次。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "独立实验中的交叉比较条件；至少间隔1周是洗脱安排，不填每周次数、疗程周数或实际出勤。",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文1064±1nm",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "150",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "头皮入射值，不是脑内剂量",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        },
+        {
+          "field": "Power_mW",
+          "value": "2036",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "13.57",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文另称直径4cm；保留原值，不自行修正",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-340s"
+        }
+      ]
+    },
+    {
+      "id": "li2026-exp2-150mw-960s",
+      "study_id": "li-2026-resting-dose-drift",
+      "paper_id": "43104210",
+      "doi": "10.1007/s12264-026-01754-8",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "author": "Li",
+      "year": "2026",
+      "label": "实验2｜150mW/cm² × 960秒",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        },
+        {
+          "field": "Target",
+          "value": "右额Fp2",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        },
+        {
+          "field": "Duration_min",
+          "value": "16",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "原文960秒，单位换算；各条件有独立访次。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "独立实验中的交叉比较条件；至少间隔1周是洗脱安排，不填每周次数、疗程周数或实际出勤。",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文1064±1nm",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "150",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "头皮入射值，不是脑内剂量",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        },
+        {
+          "field": "Power_mW",
+          "value": "2036",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "13.57",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文另称直径4cm；保留原值，不自行修正",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-960s"
+        }
+      ]
+    },
+    {
+      "id": "li2026-exp2-150mw-1600s",
+      "study_id": "li-2026-resting-dose-drift",
+      "paper_id": "43104210",
+      "doi": "10.1007/s12264-026-01754-8",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "author": "Li",
+      "year": "2026",
+      "label": "实验2｜150mW/cm² × 1600秒",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        },
+        {
+          "field": "Target",
+          "value": "右额Fp2",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        },
+        {
+          "field": "Duration_min",
+          "value": "26.6666666667",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "原文1600秒，单位换算；各条件有独立访次。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "独立实验中的交叉比较条件；至少间隔1周是洗脱安排，不填每周次数、疗程周数或实际出勤。",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文1064±1nm",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "150",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "头皮入射值，不是脑内剂量",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        },
+        {
+          "field": "Power_mW",
+          "value": "2036",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "13.57",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文另称直径4cm；保留原值，不自行修正",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-150mw-1600s"
+        }
+      ]
+    },
+    {
+      "id": "li2026-exp2-sham-1600s",
+      "study_id": "li-2026-resting-dose-drift",
+      "paper_id": "43104210",
+      "doi": "10.1007/s12264-026-01754-8",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "author": "Li",
+      "year": "2026",
+      "label": "实验2｜假刺激 × 1600秒",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-sham-1600s"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-sham-1600s"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-sham-1600s"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-sham-1600s"
+        },
+        {
+          "field": "Target",
+          "value": "右额Fp2",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-sham-1600s"
+        },
+        {
+          "field": "Duration_min",
+          "value": "26.6666666667",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "原文1600秒，单位换算；各条件有独立访次。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-sham-1600s"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "独立实验中的交叉比较条件；至少间隔1周是洗脱安排，不填每周次数、疗程周数或实际出勤。",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp2-sham-1600s"
+        }
+      ]
+    },
+    {
+      "id": "li2026-exp3-150mw-960s",
+      "study_id": "li-2026-resting-dose-drift",
+      "paper_id": "43104210",
+      "doi": "10.1007/s12264-026-01754-8",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "author": "Li",
+      "year": "2026",
+      "label": "实验3｜150mW/cm² × 960秒",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Target",
+          "value": "右额Fp2",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Duration_min",
+          "value": "16",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "原文960秒，单位换算；各条件有独立访次。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "独立实验中的交叉比较条件；至少间隔1周是洗脱安排，不填每周次数、疗程周数或实际出勤。",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文1064±1nm",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "150",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "头皮入射值，不是脑内剂量",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Power_mW",
+          "value": "2036",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "13.57",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文另称直径4cm；保留原值，不自行修正",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "144",
+          "where": "图4·等能量条件及合并101人",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig4",
+          "source_note": "实验3直接报告的能量密度；不跨实验借用",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-150mw-960s"
+        }
+      ]
+    },
+    {
+      "id": "li2026-exp3-250mw-576s",
+      "study_id": "li-2026-resting-dose-drift",
+      "paper_id": "43104210",
+      "doi": "10.1007/s12264-026-01754-8",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "author": "Li",
+      "year": "2026",
+      "label": "实验3｜250mW/cm² × 576秒",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Target",
+          "value": "右额Fp2",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Duration_min",
+          "value": "9.6",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "原文576秒，单位换算；各条件有独立访次。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "独立实验中的交叉比较条件；至少间隔1周是洗脱安排，不填每周次数、疗程周数或实际出勤。",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文1064±1nm",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "250",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "头皮入射值，不是脑内剂量",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Power_mW",
+          "value": "3393",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "13.57",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "原文另称直径4cm；保留原值，不自行修正",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "144",
+          "where": "图4·等能量条件及合并101人",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig4",
+          "source_note": "实验3直接报告的能量密度；不跨实验借用",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-250mw-576s"
+        }
+      ]
+    },
+    {
+      "id": "li2026-exp3-sham-960s",
+      "study_id": "li-2026-resting-dose-drift",
+      "paper_id": "43104210",
+      "doi": "10.1007/s12264-026-01754-8",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "author": "Li",
+      "year": "2026",
+      "label": "实验3｜假刺激 × 960秒",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-sham-960s"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法·参与者、tPBM和分段",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-sham-960s"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-sham-960s"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-sham-960s"
+        },
+        {
+          "field": "Target",
+          "value": "右额Fp2",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-sham-960s"
+        },
+        {
+          "field": "Duration_min",
+          "value": "16",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "原文960秒，单位换算；各条件有独立访次。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-sham-960s"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "独立实验中的交叉比较条件；至少间隔1周是洗脱安排，不填每周次数、疗程周数或实际出勤。",
+          "where": "图1·三个独立实验及条件",
+          "source_url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "li2026-exp3-sham-960s"
+        }
+      ]
+    },
+    {
+      "id": "wang2019-eeg-active",
+      "study_id": "wang-2019-eeg-rhythms",
+      "paper_id": "31259198",
+      "doi": "10.1117/1.nph.6.2.025013",
+      "title": "Transcranial photobiomodulation with 1064-nm laser modulates brain electroencephalogram rhythms",
+      "author": "Wang",
+      "year": "2019",
+      "label": "右额1064nm单次真光",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Target",
+          "value": "右前额近Fp2",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Duration_min",
+          "value": "11",
+          "where": "表3·单次照射参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t3",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "where": "表3·单次照射参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t3",
+          "source_note": "表3明确每种条件单次；同日先假后真，不作重复疗程",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同日固定先假后真；假刺激虽设0.1W，但黑盖后实测0mW/cm²。",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "表2·光源与出射参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "表2·光源与出射参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "162",
+          "where": "表2·光源与出射参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t2",
+          "source_note": "头皮入射口径",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "107",
+          "where": "表3·单次照射参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t3",
+          "source_note": "入射面，非脑内剂量",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "13.6",
+          "where": "表3·单次照射参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t3",
+          "source_note": "表2另称孔径4cm，不自行改几何值",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        },
+        {
+          "field": "Power_mW",
+          "value": "2200",
+          "where": "表2·光源与出射参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-active"
+        }
+      ]
+    },
+    {
+      "id": "wang2019-eeg-sham",
+      "study_id": "wang-2019-eeg-rhythms",
+      "paper_id": "31259198",
+      "doi": "10.1117/1.nph.6.2.025013",
+      "title": "Transcranial photobiomodulation with 1064-nm laser modulates brain electroencephalogram rhythms",
+      "author": "Wang",
+      "year": "2019",
+      "label": "遮光假刺激｜同日首段",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-sham"
+        },
+        {
+          "field": "Target",
+          "value": "右前额近Fp2",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "11",
+          "where": "表3·单次照射参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t3",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-sham"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "where": "表3·单次照射参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t3",
+          "source_note": "表3明确每种条件单次；同日先假后真，不作重复疗程",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同日固定先假后真；假刺激虽设0.1W，但黑盖后实测0mW/cm²。",
+          "where": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wang2019-eeg-sham"
+        }
+      ]
     }
   ],
   "documents": {
@@ -48517,5 +50281,6 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/",
       "identity_source": "original_pmc_article"
     }
-  }
+  },
+  "updated": "2026-11-30"
 }

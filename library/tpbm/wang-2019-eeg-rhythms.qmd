@@ -1,0 +1,55 @@
+---
+title: "α、β功率增大，已经说明人更清醒了吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Wang · 2019 · 健康人**
+
+Transcranial photobiomodulation with 1064-nm laser modulates brain electroencephalogram rhythms
+
+*Neurophotonics* · [DOI: 10.1117/1.nph.6.2.025013](https://doi.org/10.1117/1.nph.6.2.025013) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/)
+
+阅读范围：原刊正文方法、结果与讨论；核对原刊PDF，实际查看图4–5（PDF第7–8页，原刊025013-6/7），表2–3；无独立补充材料。。
+
+[加入研究对比](../../research/tpbm-compare.html?selected=wang-2019-eeg-rhythms) · [按问题读](../../research/tpbm-questions.qmd)
+
+```{=html}
+<section id="study-reading-links" data-study="wang-2019-eeg-rhythms"></section>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>20名健康人入组；排除3名功率异常值后分析17人，年龄均值26.8岁<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active" target="_blank" rel="noopener">方法§2.1–2.3·样本、固定顺序及遮光假刺激</a></dd></div>
+<div><dt>研究设计</dt><dd>同一人同日先假刺激后真光；未平衡顺序<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active" target="_blank" rel="noopener">方法§2.1–2.3·样本、固定顺序及遮光假刺激</a></dd></div>
+<div><dt>波长</dt><dd>1064nm；光谱带宽5nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t2" target="_blank" rel="noopener">表2·光源与出射参数</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t2" target="_blank" rel="noopener">表2·光源与出射参数</a></dd></div>
+<div><dt>照射位置</dt><dd>右前额近Fp2；为避光斑，EEG帽向后移约2cm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=The%20shift%20of%20the%20cap" target="_blank" rel="noopener">讨论§4.4·电极移位与热效应</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>162mW/cm²，光源/头皮入射口径<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t2" target="_blank" rel="noopener">表2·光源与出射参数</a></dd></div>
+<div><dt>光斑</dt><dd>表3光斑13.6cm²，表2另写孔径直径4cm；不自行修正几何不一致<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t3" target="_blank" rel="noopener">表3·单次照射参数</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>照射11分钟；每段2分钟基线+11分钟处理+3分钟恢复<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active" target="_blank" rel="noopener">方法§2.1–2.3·样本、固定顺序及遮光假刺激</a></dd></div>
+<div><dt>剂量</dt><dd>表3入射107J/cm²；能量表列1455J，正文2.2W×660s写1452J，不统一这两个值<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t3" target="_blank" rel="noopener">表3·单次照射参数</a></dd></div>
+<div><dt>对照怎么做</dt><dd>假刺激设备0.1W设置，加黑盖；实测出光0mW/cm²；无匹配热对照<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active" target="_blank" rel="noopener">方法§2.1–2.3·样本、固定顺序及遮光假刺激</a></dd></div>
+<div><dt>观察指标</dt><dd>64导EEG：五频段功率、时空T图、效应量；未做同期认知任务<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#f4" target="_blank" rel="noopener">图4·α、β时序功率及校正检验</a></dd></div>
+<div><dt>测量时间</dt><dd>照射逐分钟T1–T11及恢复R1–R3；第二分钟基线归一化<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#f4" target="_blank" rel="noopener">图4·α、β时序功率及校正检验</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图4：α/β真光减假光的空间分布在照射8–11分钟较广；校正阈值T>3.6，最大色标约20%、效应量约1.5。是相对基线的功率差，不是认知提高20%。（[图4·α、β时序功率及校正检验](https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#f4)）
+- 图5：gamma颜色有变化，但校正T图没有显著差异；同样的读图规则也适用于δ/θ。（[图5·gamma未显著](https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#f5)）
+
+## 对实验设计有什么用
+
+固定先假后真的顺序保留了时间与访次混杂。脑电功率变化和更清醒不是同一结果；需要同期行为、困倦记录及平衡顺序。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

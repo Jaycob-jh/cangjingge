@@ -1,0 +1,56 @@
+---
+title: "照光四周后反应更快，斜率怎样比较？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Chaudhari · 2023 · 健康人**
+
+Repeated Transcranial Photobiomodulation with Light-Emitting Diodes Improves Psychomotor Vigilance and EEG Networks of the Human Brain
+
+*Bioengineering (Basel)* · [DOI: 10.3390/bioengineering10091043](https://doi.org/10.3390/bioengineering10091043) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/)
+
+阅读范围：公开正式版正文方法、结果和讨论；实际查看图1、图4及图9，核对表1；未读补充算法细节和补图。。
+
+[加入研究对比](../../research/tpbm-compare.html?selected=chaudhari-2023-pvt-repeated) · [按问题读](../../research/tpbm-questions.qmd)
+
+```{=html}
+<section id="study-reading-links" data-study="chaudhari-2023-pvt-repeated"></section>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>22名健康成人，随机真/假各11人；EEG另按伪迹标准筛后正文称16人<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/" target="_blank" rel="noopener">方法§2.1–2.4·分组与EEG质控</a></dd></div>
+<div><dt>研究设计</dt><dd>组间随机、参与者不知模式；四周重复照射，行为每次测，EEG仅S1/S8<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001" target="_blank" rel="noopener">图1·8次方案、单次20分钟流程</a></dd></div>
+<div><dt>波长</dt><dd>660与810nm共同输出，不是两个独立照射组<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001" target="_blank" rel="noopener">表1·混合波长与光源参数</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光LED<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001" target="_blank" rel="noopener">表1·混合波长与光源参数</a></dd></div>
+<div><dt>照射位置</dt><dd>右前额<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001" target="_blank" rel="noopener">图1·8次方案、单次20分钟流程</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>方法称每波长约30mW/cm²，表1写平均约30；不据此拆出合计入射剂量<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001" target="_blank" rel="noopener">表1·混合波长与光源参数</a></dd></div>
+<div><dt>光斑</dt><dd>孔径6.4cm，表1总孔径面积32cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001" target="_blank" rel="noopener">表1·混合波长与光源参数</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每周2次、间隔2–3天，4周共8次；每次20分钟访视，仅后10分钟照光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001" target="_blank" rel="noopener">图1·8次方案、单次20分钟流程</a></dd></div>
+<div><dt>剂量</dt><dd>方法公式给576J，是带面积的能量；不写成576J/cm²，也不把两波长各分576J<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/" target="_blank" rel="noopener">方法§2.1–2.4·分组与EEG质控</a></dd></div>
+<div><dt>对照怎么做</dt><dd>设备0W假刺激，PVT安排相同<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/" target="_blank" rel="noopener">方法§2.1–2.4·分组与EEG质控</a></dd></div>
+<div><dt>观察指标</dt><dd>PVT反应时、EEG频带和gSVD/eLORETA网络功率<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f009" target="_blank" rel="noopener">图9·S8减S1的EEG网络功率</a></dd></div>
+<div><dt>测量时间</dt><dd>每次照中两个3分钟PVT；首/末访次记录EEG<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001" target="_blank" rel="noopener">图1·8次方案、单次20分钟流程</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图4：真光拟合R²=0.63、p=0.002；假光R²=0.21、p=0.07。这是两条曲线各自的趋势检验，不是组别×时间交互检验。（[图4·两组反应时与各自线性拟合](https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f004)）
+- 图9比较两组S8−S1的网络频带功率；由gSVD/eLORETA提取，不等同于BOLD连接，也未直接检验脑电变化介导反应时改善。（[图9·S8减S1的EEG网络功率](https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f009)）
+
+## 对实验设计有什么用
+
+保留原文8次方案，不由平均频次补实际出勤。分析应直接比较个体变化或组别×时间，不能用一组显著另一组不显著证明差异。
+
+## 接着读
+
+- [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

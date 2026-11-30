@@ -7,8 +7,16 @@
 ```{=html}
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">34 篇论文</p>
+<p data-topic-count aria-live="polite">36 篇论文</p>
 <div class="topic-papers">
+<article class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s12264-026-01754-8">Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation</a></h3>
+<p>2026 · Yiwen Li; Yiyang Wang; Xuye Yuan · Neuroscience Bulletin</p>
+<p class="topic-doi">10.1007/s12264-026-01754-8</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-4e950972d9d83304">查看书目</a> · <a href="../notes/posts/li-2026-resting-dose-drift.html">论文笔记</a> · <a href="../library/tpbm/li-2026-resting-dose-drift.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2026-resting-dose-drift">加入对比</a>
+</p>
+</article>
 <article class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.apn.5.2.026010">EEG dynamic microstate patterns induced by pulsed wave transcranial photobiomodulation therapy</a></h3>
 <p>2026 · Jiangshan He; Hui Xie; Yuqiang Yang · Advanced Photonics Nexus</p>
@@ -139,7 +147,7 @@
 <p>2023 · A. Chaudhari; X. Wang; A. Wu · Bioengineering (Basel)</p>
 <p class="topic-doi">10.3390/bioengineering10091043</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-8b73c7e32c910982">查看书目</a>
+<a href="../library/record.html#paper-8b73c7e32c910982">查看书目</a> · <a href="../notes/posts/chaudhari-2023-pvt-repeated.html">论文笔记</a> · <a href="../library/tpbm/chaudhari-2023-pvt-repeated.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chaudhari-2023-pvt-repeated">加入对比</a>
 </p>
 </article>
 <article class="topic-paper">
@@ -204,6 +212,14 @@
 <p class="topic-doi">10.1002/lsm.23082</p>
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-2dd803bc9df93c4a">查看书目</a>
+</p>
+</article>
+<article class="topic-paper">
+<h3><a href="https://doi.org/10.1117/1.nph.6.2.025013">Transcranial photobiomodulation with 1064-nm laser modulates brain electroencephalogram rhythms</a></h3>
+<p>2019 · X. Wang; J. P. Dmochowski; L. Zeng · Neurophotonics</p>
+<p class="topic-doi">10.1117/1.nph.6.2.025013</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-d74c2b4ad688fbe7">查看书目</a> · <a href="../notes/posts/wang-2019-eeg-rhythms.html">论文笔记</a> · <a href="../library/tpbm/wang-2019-eeg-rhythms.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2019-eeg-rhythms">加入对比</a>
 </p>
 </article>
 <article class="topic-paper">

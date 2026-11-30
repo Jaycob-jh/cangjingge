@@ -45,6 +45,12 @@ Fz 校正后 δ 功率，主动组 46.44、假刺激组 80.33 μV²（p < 0.001�
 
 [研究参数与结果](../../library/tpbm/semyachkina-2023-sleep-drainage.qmd) · [方法 2.4｜正式 PDF 第 7–8 页，单次与十天照射](https://publications.pik-potsdam.de/rest/items/item_30773_1/component/file_30774/content?download=true#page=7) · [图 3｜正式 PDF 第 6 页；结果第 10 页，训练次数](https://publications.pik-potsdam.de/rest/items/item_30773_1/component/file_30774/content?download=true#page=6) · [图 4d｜正式 PDF 第 8 页；与第 10 页正文分组标签不一致](https://publications.pik-potsdam.de/rest/items/item_30773_1/component/file_30774/content?download=true#page=8)
 
+### Li · 2026：照光是在提高α功率，还是减慢静息漂移？
+
+图2E：实验1中150mW/cm²×960s相对假刺激的ΔIAPF差，FDR p=0.016、d=0.489；50和250条件未与假刺激显著不同。 图4B–D：等144J/cm²的实验3，三条件ΔIAPF总体比较F(2,56)=0.657、p=0.522。真光内未显著变、假光内显著变，不足以证明真光间优劣或等效。 图4E：合并101人150×960s对假刺激的ΔIAPF差，FDR p<0.001、d=0.401。图5的wPLI与慢波主要报告各条件内前后检验；不要代写未报告的直接变化差检验。 图5D：假刺激慢波增加与IAPF减慢相关r=−0.415、p<0.001；主观困倦评分在处理间没有显著差异，研究没有同期PVT或夜间睡眠记录。 它提供了剂量与静息漂移的直接比较，不能据此把150mW/cm²称所有任务、人群的最优参数。峰频稳定、功率增加、行为更好和夜间睡得更好应分别验证。
+
+[研究参数与结果](../../library/tpbm/li-2026-resting-dose-drift.qmd) · [图2·实验1的IAPF变化差](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig2) · [图4·等能量条件及合并101人](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig4) · [图5·wPLI、慢波与峰频漂移](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig5) · [方法·参与者、tPBM和分段](https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2) · [图1·三个独立实验及条件](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1)
+
 ## 做实验时看什么
 
 - 提前约定主要睡眠终点，把主观量表、体动推算和脑电分期分别解释。
@@ -58,5 +64,6 @@ Fz 校正后 δ 功率，主动组 46.44、假刺激组 80.33 μV²（p < 0.001�
 - [Mehdizadeh · 2025：慢性失眠患者照光后，清醒 δ 功率如何变化？](../../library/tpbm/mehdizadeh-2025.qmd)
 - [Salehpour · 2018：睡眠被剥夺时，照光能保住记忆吗？](../../library/tpbm/salehpour-2018-sleep-deprivation.qmd)
 - [Semyachkina-Glushkovskaya · 2023/2024：在睡眠和清醒时照光，学习和脑排液的变化一样吗？](../../library/tpbm/semyachkina-2023-sleep-drainage.qmd)
+- [Li · 2026：照光是在提高α功率，还是减慢静息漂移？](../../library/tpbm/li-2026-resting-dose-drift.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

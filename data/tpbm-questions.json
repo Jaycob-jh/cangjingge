@@ -151,7 +151,8 @@
       "barrett-2013",
       "liu-2026-photothermal-fem",
       "longo-2020",
-      "guimaraes-2026-supraorbital-fixed-order"
+      "guimaraes-2026-supraorbital-fixed-order",
+      "wang-2019-eeg-rhythms"
     ],
     "evidence": [
       {
@@ -199,6 +200,17 @@
           "r",
           "m"
         ]
+      },
+      {
+        "study": "wang-2019-eeg-rhythms",
+        "heading": "α、β功率增大，已经说明人更清醒了吗？",
+        "text": "图4：α/β真光减假光的空间分布在照射8–11分钟较广；校正阈值T>3.6，最大色标约20%、效应量约1.5。是相对基线的功率差，不是认知提高20%。 图5：gamma颜色有变化，但校正T图没有显著差异；同样的读图规则也适用于δ/θ。 固定先假后真的顺序保留了时间与访次混杂。脑电功率变化和更清醒不是同一结果；需要同期行为、困倦记录及平衡顺序。",
+        "sources": [
+          "r",
+          "g",
+          "m",
+          "p"
+        ]
       }
     ],
     "takeaways": [
@@ -236,7 +248,10 @@
       "holmes-2019",
       "zomorrodi-2019",
       "chao-2020",
-      "guimaraes-2026-supraorbital-fixed-order"
+      "guimaraes-2026-supraorbital-fixed-order",
+      "wang-2019-eeg-rhythms",
+      "chaudhari-2023-pvt-repeated",
+      "li-2026-resting-dose-drift"
     ],
     "evidence": [
       {
@@ -377,6 +392,40 @@
           "r",
           "m"
         ]
+      },
+      {
+        "study": "wang-2019-eeg-rhythms",
+        "heading": "α、β功率增大，已经说明人更清醒了吗？",
+        "text": "图4：α/β真光减假光的空间分布在照射8–11分钟较广；校正阈值T>3.6，最大色标约20%、效应量约1.5。是相对基线的功率差，不是认知提高20%。 图5：gamma颜色有变化，但校正T图没有显著差异；同样的读图规则也适用于δ/θ。 固定先假后真的顺序保留了时间与访次混杂。脑电功率变化和更清醒不是同一结果；需要同期行为、困倦记录及平衡顺序。",
+        "sources": [
+          "r",
+          "g",
+          "m",
+          "p"
+        ]
+      },
+      {
+        "study": "chaudhari-2023-pvt-repeated",
+        "heading": "照光四周后反应更快，斜率怎样比较？",
+        "text": "图4：真光拟合R²=0.63、p=0.002；假光R²=0.21、p=0.07。这是两条曲线各自的趋势检验，不是组别×时间交互检验。 图9比较两组S8−S1的网络频带功率；由gSVD/eLORETA提取，不等同于BOLD连接，也未直接检验脑电变化介导反应时改善。 保留原文8次方案，不由平均频次补实际出勤。分析应直接比较个体变化或组别×时间，不能用一组显著另一组不显著证明差异。",
+        "sources": [
+          "r",
+          "e",
+          "m",
+          "p"
+        ]
+      },
+      {
+        "study": "li-2026-resting-dose-drift",
+        "heading": "照光是在提高α功率，还是减慢静息漂移？",
+        "text": "图2E：实验1中150mW/cm²×960s相对假刺激的ΔIAPF差，FDR p=0.016、d=0.489；50和250条件未与假刺激显著不同。 图4B–D：等144J/cm²的实验3，三条件ΔIAPF总体比较F(2,56)=0.657、p=0.522。真光内未显著变、假光内显著变，不足以证明真光间优劣或等效。 图4E：合并101人150×960s对假刺激的ΔIAPF差，FDR p<0.001、d=0.401。图5的wPLI与慢波主要报告各条件内前后检验；不要代写未报告的直接变化差检验。 图5D：假刺激慢波增加与IAPF减慢相关r=−0.415、p<0.001；主观困倦评分在处理间没有显著差异，研究没有同期PVT或夜间睡眠记录。 它提供了剂量与静息漂移的直接比较，不能据此把150mW/cm²称所有任务、人群的最优参数。峰频稳定、功率增加、行为更好和夜间睡得更好应分别验证。",
+        "sources": [
+          "r",
+          "e",
+          "s",
+          "m",
+          "p"
+        ]
       }
     ],
     "takeaways": [
@@ -407,7 +456,8 @@
       "athari-2026-dose-synaptic-memory",
       "nizamutdinov-2021",
       "naeser-2014-chronic-tbi-course",
-      "cardoso-2021-aging-learning-course"
+      "cardoso-2021-aging-learning-course",
+      "chaudhari-2023-pvt-repeated"
     ],
     "evidence": [
       {
@@ -548,6 +598,17 @@
           "r",
           "m"
         ]
+      },
+      {
+        "study": "chaudhari-2023-pvt-repeated",
+        "heading": "照光四周后反应更快，斜率怎样比较？",
+        "text": "图4：真光拟合R²=0.63、p=0.002；假光R²=0.21、p=0.07。这是两条曲线各自的趋势检验，不是组别×时间交互检验。 图9比较两组S8−S1的网络频带功率；由gSVD/eLORETA提取，不等同于BOLD连接，也未直接检验脑电变化介导反应时改善。 保留原文8次方案，不由平均频次补实际出勤。分析应直接比较个体变化或组别×时间，不能用一组显著另一组不显著证明差异。",
+        "sources": [
+          "r",
+          "e",
+          "m",
+          "p"
+        ]
       }
     ],
     "takeaways": [
@@ -584,7 +645,8 @@
       "naeser-2014-chronic-tbi-course",
       "cardoso-2021-aging-learning-course",
       "johnson-2024-rhae-neuromuscular",
-      "feng-2023-stroke-astrocyte"
+      "feng-2023-stroke-astrocyte",
+      "chaudhari-2023-pvt-repeated"
     ],
     "evidence": [
       {
@@ -782,6 +844,17 @@
           "r",
           "m"
         ]
+      },
+      {
+        "study": "chaudhari-2023-pvt-repeated",
+        "heading": "照光四周后反应更快，斜率怎样比较？",
+        "text": "图4：真光拟合R²=0.63、p=0.002；假光R²=0.21、p=0.07。这是两条曲线各自的趋势检验，不是组别×时间交互检验。 图9比较两组S8−S1的网络频带功率；由gSVD/eLORETA提取，不等同于BOLD连接，也未直接检验脑电变化介导反应时改善。 保留原文8次方案，不由平均频次补实际出勤。分析应直接比较个体变化或组别×时间，不能用一组显著另一组不显著证明差异。",
+        "sources": [
+          "r",
+          "e",
+          "m",
+          "p"
+        ]
       }
     ],
     "takeaways": [
@@ -916,7 +989,8 @@
       "saltmarche-2017",
       "mehdizadeh-2025",
       "salehpour-2018-sleep-deprivation",
-      "semyachkina-2023-sleep-drainage"
+      "semyachkina-2023-sleep-drainage",
+      "li-2026-resting-dose-drift"
     ],
     "evidence": [
       {
@@ -973,6 +1047,18 @@
           "p",
           "l",
           "c"
+        ]
+      },
+      {
+        "study": "li-2026-resting-dose-drift",
+        "heading": "照光是在提高α功率，还是减慢静息漂移？",
+        "text": "图2E：实验1中150mW/cm²×960s相对假刺激的ΔIAPF差，FDR p=0.016、d=0.489；50和250条件未与假刺激显著不同。 图4B–D：等144J/cm²的实验3，三条件ΔIAPF总体比较F(2,56)=0.657、p=0.522。真光内未显著变、假光内显著变，不足以证明真光间优劣或等效。 图4E：合并101人150×960s对假刺激的ΔIAPF差，FDR p<0.001、d=0.401。图5的wPLI与慢波主要报告各条件内前后检验；不要代写未报告的直接变化差检验。 图5D：假刺激慢波增加与IAPF减慢相关r=−0.415、p<0.001；主观困倦评分在处理间没有显著差异，研究没有同期PVT或夜间睡眠记录。 它提供了剂量与静息漂移的直接比较，不能据此把150mW/cm²称所有任务、人群的最优参数。峰频稳定、功率增加、行为更好和夜间睡得更好应分别验证。",
+        "sources": [
+          "r",
+          "e",
+          "s",
+          "m",
+          "p"
         ]
       }
     ],

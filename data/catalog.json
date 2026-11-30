@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "topics": [
     {
       "id": "01",
@@ -72537,6 +72537,65 @@
       "topics": [
         "02",
         "02.04"
+      ],
+      "reading_status": "全文已读"
+    },
+    {
+      "id": "paper-4e950972d9d83304",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "authors": [
+        "Yiwen Li",
+        "Yiyang Wang",
+        "Xuye Yuan",
+        "Weiyu Hu",
+        "Yiqing Hu",
+        "Ziang Yu",
+        "Jialiang Guo",
+        "Hanli Liu",
+        "Dongwei Li",
+        "Yan Song"
+      ],
+      "year": 2026,
+      "doi": "10.1007/s12264-026-01754-8",
+      "journal": "Neuroscience Bulletin",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "03",
+        "03.03"
+      ],
+      "reading_status": "全文已读"
+    },
+    {
+      "id": "paper-fe1835e633750bac",
+      "title": "Intrinsic Connectivity Networks, Alpha Oscillations, and Tonic Alertness: A Simultaneous Electroencephalography/Functional Magnetic Resonance Imaging Study",
+      "authors": [
+        "Sepideh Sadaghiani",
+        "René Scheeringa",
+        "Katia Lehongre",
+        "Benjamin Morillon",
+        "Anne-Lise Giraud",
+        "Andreas Kleinschmidt"
+      ],
+      "year": 2010,
+      "doi": "10.1523/jneurosci.1004-10.2010",
+      "journal": "The Journal of Neuroscience",
+      "volume": "30",
+      "issue": "30",
+      "pages": "10243-10250",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05",
+        "03",
+        "03.03",
+        "06",
+        "06.01"
       ],
       "reading_status": "全文已读"
     }

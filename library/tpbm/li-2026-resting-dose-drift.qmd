@@ -1,0 +1,57 @@
+---
+title: "照光是在提高α功率，还是减慢静息漂移？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Li · 2026 · 健康人**
+
+Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation
+
+*Neuroscience Bulletin* · [DOI: 10.1007/s12264-026-01754-8](https://doi.org/10.1007/s12264-026-01754-8) · [阅读全文](https://link.springer.com/article/10.1007/s12264-026-01754-8)
+
+阅读范围：正式版公开HTML全文方法、结果、讨论；实际查看图1、2、4、5。2026-11-27原刊首发；未读独立补充表/补图。非2025预印本。。
+
+[加入研究对比](../../research/tpbm-compare.html?selected=li-2026-resting-dose-drift) · [按问题读](../../research/tpbm-questions.qmd)
+
+```{=html}
+<section id="study-reading-links" data-study="li-2026-resting-dose-drift"></section>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>102人入组，1人因伪迹排除；实验1/2/3分析37/35/29人，共101人<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2" target="_blank" rel="noopener">方法·参与者、tPBM和分段</a></dd></div>
+<div><dt>研究设计</dt><dd>三个独立样本内的双盲随机交叉；访次平衡，至少间隔1周；不是重复治疗疗程<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1" target="_blank" rel="noopener">图1·三个独立实验及条件</a></dd></div>
+<div><dt>波长</dt><dd>1064±1nm<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2" target="_blank" rel="noopener">方法·参与者、tPBM和分段</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2" target="_blank" rel="noopener">方法·参与者、tPBM和分段</a></dd></div>
+<div><dt>照射位置</dt><dd>右额Fp2<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1" target="_blank" rel="noopener">图1·三个独立实验及条件</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>实验1固定960s比较50/150/250mW/cm²；实验2固定150比较时长；实验3固定144J/cm²<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1" target="_blank" rel="noopener">图1·三个独立实验及条件</a></dd></div>
+<div><dt>光斑</dt><dd>方法报告13.57cm²，另称直径4cm；不按几何反推改值<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2" target="_blank" rel="noopener">方法·参与者、tPBM和分段</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>实验2为340/960/1600秒；实验3为150×960秒、250×576秒。交叉访次不是每周疗程<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1" target="_blank" rel="noopener">图1·三个独立实验及条件</a></dd></div>
+<div><dt>剂量</dt><dd>实验3两种主动条件均原文报告144J/cm²，入射面；不借给实验1或其他条件<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig4" target="_blank" rel="noopener">图4·等能量条件及合并101人</a></dd></div>
+<div><dt>对照怎么做</dt><dd>0mW假刺激；仅主观感觉问卷，无温度实测或独立热匹配对照<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1" target="_blank" rel="noopener">图1·三个独立实验及条件</a></dd></div>
+<div><dt>观察指标</dt><dd>睁眼静息EEG：个体α峰频IAPF、相对α功率、非周期斜率、wPLI和慢波<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig2" target="_blank" rel="noopener">图2·实验1的IAPF变化差</a></dd></div>
+<div><dt>测量时间</dt><dd>各条件按图1与方法分段的早/晚窗口比较，不能把所有Pre都当未照光基线<br><a href="https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2" target="_blank" rel="noopener">方法·参与者、tPBM和分段</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图2E：实验1中150mW/cm²×960s相对假刺激的ΔIAPF差，FDR p=0.016、d=0.489；50和250条件未与假刺激显著不同。（[图2·实验1的IAPF变化差](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig2)）
+- 图4B–D：等144J/cm²的实验3，三条件ΔIAPF总体比较F(2,56)=0.657、p=0.522。真光内未显著变、假光内显著变，不足以证明真光间优劣或等效。（[图4·等能量条件及合并101人](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig4)）
+- 图4E：合并101人150×960s对假刺激的ΔIAPF差，FDR p<0.001、d=0.401。图5的wPLI与慢波主要报告各条件内前后检验；不要代写未报告的直接变化差检验。（[图4·等能量条件及合并101人](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig4)）
+- 图5D：假刺激慢波增加与IAPF减慢相关r=−0.415、p<0.001；主观困倦评分在处理间没有显著差异，研究没有同期PVT或夜间睡眠记录。（[图5·wPLI、慢波与峰频漂移](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig5)）
+
+## 对实验设计有什么用
+
+它提供了剂量与静息漂移的直接比较，不能据此把150mW/cm²称所有任务、人群的最优参数。峰频稳定、功率增加、行为更好和夜间睡得更好应分别验证。
+
+## 接着读
+
+- [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
+- [光刺激后，主观睡眠与脑电指标是否同步变化？](../../research/questions/sleep-homeostasis.qmd)
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

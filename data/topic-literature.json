@@ -51,6 +51,12 @@
         },
         {
           "catalog_id": "paper-66f1daf11364734f"
+        },
+        {
+          "catalog_id": "paper-d74c2b4ad688fbe7"
+        },
+        {
+          "catalog_id": "paper-4e950972d9d83304"
         }
       ]
     },
@@ -277,6 +283,12 @@
         },
         {
           "catalog_id": "paper-20395c610b9c6aaf"
+        },
+        {
+          "catalog_id": "paper-d74c2b4ad688fbe7"
+        },
+        {
+          "catalog_id": "paper-4e950972d9d83304"
         }
       ]
     },
@@ -317,6 +329,10 @@
         {
           "catalog_id": "paper-67fd4f6e1e9530c2",
           "context": "睡眠/清醒状态比较；图 4d 与正文分组不一致，物体位置记忆结论待澄清。"
+        },
+        {
+          "catalog_id": "paper-4e950972d9d83304",
+          "context": "睁眼静息的困倦相关脑电漂移；没有夜间睡眠分期或睡眠疗效结果。"
         }
       ]
     }

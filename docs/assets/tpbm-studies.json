@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "studies": [
     {
       "id": "tian-2016",
@@ -7068,6 +7068,343 @@
         }
       ],
       "interpretation": "动物组织标记支持后续机制实验，不能替代行为恢复终点。方法中的光斑量纲、头皮与组织测量面仍须分清。"
+    },
+    {
+      "id": "wang-2019-eeg-rhythms",
+      "doi": "10.1117/1.nph.6.2.025013",
+      "short": "Wang · 2019",
+      "title": "Transcranial photobiomodulation with 1064-nm laser modulates brain electroencephalogram rhythms",
+      "title_zh": "α、β功率增大，已经说明人更清醒了吗？",
+      "year": 2019,
+      "journal": "Neurophotonics",
+      "kind": "健康人",
+      "questions": [
+        "brain-signals",
+        "heat-control"
+      ],
+      "measures": [
+        "EEG"
+      ],
+      "wavelengths": [
+        "1064"
+      ],
+      "mode_filter": "连续光",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/",
+      "reading": "原刊正文方法、结果与讨论；核对原刊PDF，实际查看图4–5（PDF第7–8页，原刊025013-6/7），表2–3；无独立补充材料。",
+      "sources": {
+        "m": {
+          "label": "方法§2.1–2.3·样本、固定顺序及遮光假刺激",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active"
+        },
+        "p": {
+          "label": "表2·光源与出射参数",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t2"
+        },
+        "r": {
+          "label": "图4·α、β时序功率及校正检验",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#f4"
+        },
+        "g": {
+          "label": "图5·gamma未显著",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#f5"
+        },
+        "l": {
+          "label": "讨论§4.4·电极移位与热效应",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=The%20shift%20of%20the%20cap"
+        },
+        "t": {
+          "label": "表3·单次照射参数",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t3"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "20名健康人入组；排除3名功率异常值后分析17人，年龄均值26.8岁",
+          "source": "m"
+        },
+        "design": {
+          "value": "同一人同日先假刺激后真光；未平衡顺序",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "1064nm；光谱带宽5nm",
+          "source": "p"
+        },
+        "mode": {
+          "value": "连续光",
+          "source": "p"
+        },
+        "target": {
+          "value": "右前额近Fp2；为避光斑，EEG帽向后移约2cm",
+          "source": "l"
+        },
+        "irradiance": {
+          "value": "162mW/cm²，光源/头皮入射口径",
+          "source": "p"
+        },
+        "spot": {
+          "value": "表3光斑13.6cm²，表2另写孔径直径4cm；不自行修正几何不一致",
+          "source": "t"
+        },
+        "duration": {
+          "value": "照射11分钟；每段2分钟基线+11分钟处理+3分钟恢复",
+          "source": "m"
+        },
+        "dose": {
+          "value": "表3入射107J/cm²；能量表列1455J，正文2.2W×660s写1452J，不统一这两个值",
+          "source": "t"
+        },
+        "control": {
+          "value": "假刺激设备0.1W设置，加黑盖；实测出光0mW/cm²；无匹配热对照",
+          "source": "m"
+        },
+        "readout": {
+          "value": "64导EEG：五频段功率、时空T图、效应量；未做同期认知任务",
+          "source": "r"
+        },
+        "timing": {
+          "value": "照射逐分钟T1–T11及恢复R1–R3；第二分钟基线归一化",
+          "source": "r"
+        }
+      },
+      "results": [
+        {
+          "text": "图4：α/β真光减假光的空间分布在照射8–11分钟较广；校正阈值T>3.6，最大色标约20%、效应量约1.5。是相对基线的功率差，不是认知提高20%。",
+          "source": "r"
+        },
+        {
+          "text": "图5：gamma颜色有变化，但校正T图没有显著差异；同样的读图规则也适用于δ/θ。",
+          "source": "g"
+        }
+      ],
+      "interpretation": "固定先假后真的顺序保留了时间与访次混杂。脑电功率变化和更清醒不是同一结果；需要同期行为、困倦记录及平衡顺序。"
+    },
+    {
+      "id": "chaudhari-2023-pvt-repeated",
+      "doi": "10.3390/bioengineering10091043",
+      "short": "Chaudhari · 2023",
+      "title": "Repeated Transcranial Photobiomodulation with Light-Emitting Diodes Improves Psychomotor Vigilance and EEG Networks of the Human Brain",
+      "title_zh": "照光四周后反应更快，斜率怎样比较？",
+      "year": 2023,
+      "journal": "Bioengineering (Basel)",
+      "kind": "健康人",
+      "questions": [
+        "brain-signals",
+        "cognition",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "EEG",
+        "行为"
+      ],
+      "wavelengths": [
+        "660",
+        "810"
+      ],
+      "mode_filter": "连续光",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/",
+      "reading": "公开正式版正文方法、结果和讨论；实际查看图1、图4及图9，核对表1；未读补充算法细节和补图。",
+      "sources": {
+        "m": {
+          "label": "方法§2.1–2.4·分组与EEG质控",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/"
+        },
+        "p": {
+          "label": "图1·8次方案、单次20分钟流程",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001"
+        },
+        "t": {
+          "label": "表1·混合波长与光源参数",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001"
+        },
+        "r": {
+          "label": "图4·两组反应时与各自线性拟合",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f004"
+        },
+        "e": {
+          "label": "图9·S8减S1的EEG网络功率",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f009"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "22名健康成人，随机真/假各11人；EEG另按伪迹标准筛后正文称16人",
+          "source": "m"
+        },
+        "design": {
+          "value": "组间随机、参与者不知模式；四周重复照射，行为每次测，EEG仅S1/S8",
+          "source": "p"
+        },
+        "wavelength": {
+          "value": "660与810nm共同输出，不是两个独立照射组",
+          "source": "t"
+        },
+        "mode": {
+          "value": "连续光LED",
+          "source": "t"
+        },
+        "target": {
+          "value": "右前额",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "方法称每波长约30mW/cm²，表1写平均约30；不据此拆出合计入射剂量",
+          "source": "t"
+        },
+        "spot": {
+          "value": "孔径6.4cm，表1总孔径面积32cm²",
+          "source": "t"
+        },
+        "duration": {
+          "value": "每周2次、间隔2–3天，4周共8次；每次20分钟访视，仅后10分钟照光",
+          "source": "p"
+        },
+        "dose": {
+          "value": "方法公式给576J，是带面积的能量；不写成576J/cm²，也不把两波长各分576J",
+          "source": "m"
+        },
+        "control": {
+          "value": "设备0W假刺激，PVT安排相同",
+          "source": "m"
+        },
+        "readout": {
+          "value": "PVT反应时、EEG频带和gSVD/eLORETA网络功率",
+          "source": "e"
+        },
+        "timing": {
+          "value": "每次照中两个3分钟PVT；首/末访次记录EEG",
+          "source": "p"
+        }
+      },
+      "results": [
+        {
+          "text": "图4：真光拟合R²=0.63、p=0.002；假光R²=0.21、p=0.07。这是两条曲线各自的趋势检验，不是组别×时间交互检验。",
+          "source": "r"
+        },
+        {
+          "text": "图9比较两组S8−S1的网络频带功率；由gSVD/eLORETA提取，不等同于BOLD连接，也未直接检验脑电变化介导反应时改善。",
+          "source": "e"
+        }
+      ],
+      "interpretation": "保留原文8次方案，不由平均频次补实际出勤。分析应直接比较个体变化或组别×时间，不能用一组显著另一组不显著证明差异。"
+    },
+    {
+      "id": "li-2026-resting-dose-drift",
+      "doi": "10.1007/s12264-026-01754-8",
+      "short": "Li · 2026",
+      "title": "Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation",
+      "title_zh": "照光是在提高α功率，还是减慢静息漂移？",
+      "year": 2026,
+      "journal": "Neuroscience Bulletin",
+      "kind": "健康人",
+      "questions": [
+        "brain-signals",
+        "sleep-homeostasis"
+      ],
+      "measures": [
+        "EEG"
+      ],
+      "wavelengths": [
+        "1064"
+      ],
+      "mode_filter": "连续光",
+      "fulltext": "https://link.springer.com/article/10.1007/s12264-026-01754-8",
+      "reading": "正式版公开HTML全文方法、结果、讨论；实际查看图1、2、4、5。2026-11-27原刊首发；未读独立补充表/补图。非2025预印本。",
+      "sources": {
+        "m": {
+          "label": "方法·参与者、tPBM和分段",
+          "url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2"
+        },
+        "p": {
+          "label": "图1·三个独立实验及条件",
+          "url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1"
+        },
+        "r": {
+          "label": "图2·实验1的IAPF变化差",
+          "url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig2"
+        },
+        "d": {
+          "label": "图3·照射时长对比",
+          "url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig3"
+        },
+        "e": {
+          "label": "图4·等能量条件及合并101人",
+          "url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig4"
+        },
+        "s": {
+          "label": "图5·wPLI、慢波与峰频漂移",
+          "url": "https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig5"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "102人入组，1人因伪迹排除；实验1/2/3分析37/35/29人，共101人",
+          "source": "m"
+        },
+        "design": {
+          "value": "三个独立样本内的双盲随机交叉；访次平衡，至少间隔1周；不是重复治疗疗程",
+          "source": "p"
+        },
+        "wavelength": {
+          "value": "1064±1nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续光",
+          "source": "m"
+        },
+        "target": {
+          "value": "右额Fp2",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "实验1固定960s比较50/150/250mW/cm²；实验2固定150比较时长；实验3固定144J/cm²",
+          "source": "p"
+        },
+        "spot": {
+          "value": "方法报告13.57cm²，另称直径4cm；不按几何反推改值",
+          "source": "m"
+        },
+        "duration": {
+          "value": "实验2为340/960/1600秒；实验3为150×960秒、250×576秒。交叉访次不是每周疗程",
+          "source": "p"
+        },
+        "dose": {
+          "value": "实验3两种主动条件均原文报告144J/cm²，入射面；不借给实验1或其他条件",
+          "source": "e"
+        },
+        "control": {
+          "value": "0mW假刺激；仅主观感觉问卷，无温度实测或独立热匹配对照",
+          "source": "p"
+        },
+        "readout": {
+          "value": "睁眼静息EEG：个体α峰频IAPF、相对α功率、非周期斜率、wPLI和慢波",
+          "source": "r"
+        },
+        "timing": {
+          "value": "各条件按图1与方法分段的早/晚窗口比较，不能把所有Pre都当未照光基线",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图2E：实验1中150mW/cm²×960s相对假刺激的ΔIAPF差，FDR p=0.016、d=0.489；50和250条件未与假刺激显著不同。",
+          "source": "r"
+        },
+        {
+          "text": "图4B–D：等144J/cm²的实验3，三条件ΔIAPF总体比较F(2,56)=0.657、p=0.522。真光内未显著变、假光内显著变，不足以证明真光间优劣或等效。",
+          "source": "e"
+        },
+        {
+          "text": "图4E：合并101人150×960s对假刺激的ΔIAPF差，FDR p<0.001、d=0.401。图5的wPLI与慢波主要报告各条件内前后检验；不要代写未报告的直接变化差检验。",
+          "source": "e"
+        },
+        {
+          "text": "图5D：假刺激慢波增加与IAPF减慢相关r=−0.415、p<0.001；主观困倦评分在处理间没有显著差异，研究没有同期PVT或夜间睡眠记录。",
+          "source": "s"
+        }
+      ],
+      "interpretation": "它提供了剂量与静息漂移的直接比较，不能据此把150mW/cm²称所有任务、人群的最优参数。峰频稳定、功率增加、行为更好和夜间睡得更好应分别验证。"
     }
   ]
 }

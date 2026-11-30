@@ -1,0 +1,41 @@
+---
+title: "照光四周后反应更快，斜率怎样比较？"
+doi: "10.3390/bioengineering10091043"
+date: 2026-11-30
+categories: [经颅光刺激]
+---
+
+Chaudhari等 · 2023年9月5日首发 · 重复照射代表性原始研究。22名健康成人随机进入真光或假刺激，各11人。
+
+阅读范围：公开正式版正文的方法、结果和讨论；实际查看图1、4、9，核对表1。补充算法细节和补图未读。
+
+## 一次访视和一次照光要分开
+
+660与810nm LED共同照右前额，每周2次、间隔2–3天，4周共8次。每次访视20分钟，前10分钟是基线和练习，后10分钟才照光。后半段分两轮，每轮2分钟休息、3分钟精神运动警觉任务（PVT）。
+
+图1里只有S1、S8记录EEG，八次都测行为。原文明确方案8次，不能从完成研究人数或剔除EEG的人数推算个人实际照射次数。
+
+## 图4支持什么
+
+横轴是四周中的测试时点，纵轴是反应时。每次有两个PVT均值，因此每组画16个点，点是组均值，不是16个独立受试者。
+
+真光线性拟合R²=0.63、p=0.002；假刺激R²=0.21、p=0.07。真光曲线起点更慢，随后下降。两条线各自是否显著，不能替代“真光下降幅度是否大于假刺激”的直接检验。也不能把这张图写成治疗后真光组整体快于假刺激组。
+
+## 脑电结果怎样接上
+
+图9比较S8减S1的网络频带功率；网络来自gSVD与eLORETA，不是fMRI连接。行为样本与脑电样本也不同：正文称质控后EEG分析16人，不能把22人的行为结果套到全部脑电分析上。
+
+设计新的重复照射实验时，建议保留个体反应时、错误和漏答，用组别×时间或个体斜率直接比较；再检验脑电变化和行为变化是否相关。两者分别显著，还没有建立中介关系。
+
+[图1与疗程](https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001) · [表1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001) · [图4](https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f004) · [图9](https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f009)
+
+
+## 继续阅读
+
+[本期问题](../issues/2026-11-30-alertness-resting-drift.qmd) · [按问题读](../questions.qmd)
+
+[研究详情](../../library/tpbm/chaudhari-2023-pvt-repeated.qmd) · [加入论文对比](../../research/tpbm-compare.html?selected=chaudhari-2023-pvt-repeated) · [查这篇的参数](../../research/tpbm-parameters.html?query=10.3390/bioengineering10091043) · [剂量与疗程专题](../../research/topic-dose-course.qmd)
+
+[编辑这篇解读](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/chaudhari-2023-pvt-repeated.qmd)
+
+[DOI: 10.3390/bioengineering10091043](https://doi.org/10.3390/bioengineering10091043) · [PMID: 37760145](https://pubmed.ncbi.nlm.nih.gov/37760145/)

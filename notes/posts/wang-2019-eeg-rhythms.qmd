@@ -1,0 +1,39 @@
+---
+title: "α、β功率增大，已经说明人更清醒了吗？"
+doi: "10.1117/1.nph.6.2.025013"
+date: 2026-11-30
+categories: [经颅光刺激]
+---
+
+Wang等 · 2019年6月13日首发 · 早期人体脑电原始研究。20名健康成人参加，剔除3名功率异常者后分析17人。
+
+阅读范围：原刊方法、结果和讨论，核对原刊PDF的表2–3，实际查看图4–5（PDF第7–8页）。
+
+## 怎么做
+
+在右前额近Fp2照1064nm连续激光11分钟，入射辐照度162mW/cm²、能量密度107J/cm²。每个处理段包含2分钟基线、11分钟处理和3分钟恢复，全程记录64导EEG，参与者睁眼。
+
+假刺激在0.1W设备设置前加黑盖，实测出光为0。所有人同一天先假后真，顺序没有平衡。因此真光减假光仍混着坐得更久、第二段实验等影响。
+
+## 图4的三行分别看什么
+
+每个时间点的三行依次是功率变化差、校正后的T图、效应量图。颜色明显不等于显著，要对照T图的阈值：图中T>3.6对应校正后的p<0.05。
+
+α和β的差异在照射后段8–11分钟分布较广，部分点的平均功率差接近色标20%。这指相对基线的脑电功率，不是注意力提高20%。图5的gamma也有彩色区域，但校正后的T图没有显著差异。
+
+## 对实验设计有什么用
+
+保留逐分钟曲线，别只比较照前、照后各一个平均值。同时记录困倦和行为表现：这篇没有认知任务，无法用功率直接证明更清醒。下一步可以随机平衡真/假顺序，并记录实际电极位置；原研究为避开光斑把EEG帽向后移约2cm，头皮图不能直接当精确脑区图。
+
+[原文方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active) · [表2–3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t2) · [图4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#f4) · [图5](https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#f5)
+
+
+## 继续阅读
+
+[本期问题](../issues/2026-11-30-alertness-resting-drift.qmd) · [按问题读](../questions.qmd)
+
+[研究详情](../../library/tpbm/wang-2019-eeg-rhythms.qmd) · [加入论文对比](../../research/tpbm-compare.html?selected=wang-2019-eeg-rhythms) · [查这篇的参数](../../research/tpbm-parameters.html?query=10.1117/1.nph.6.2.025013) · [剂量与疗程专题](../../research/topic-dose-course.qmd)
+
+[编辑这篇解读](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/wang-2019-eeg-rhythms.qmd)
+
+[DOI: 10.1117/1.nph.6.2.025013](https://doi.org/10.1117/1.nph.6.2.025013) · [PMID: 31259198](https://pubmed.ncbi.nlm.nih.gov/31259198/)
