@@ -79,7 +79,7 @@
     };
     // Quarto consumes ?q= in the document head. Keep old shared URLs readable.
     const arrival = new URL(performance.getEntriesByType('navigation')[0]?.name || location.href);
-    get("query").value = params.get("query") || params.get("q") || arrival.searchParams.get("q") || "";
+    get("query").value = get("query").value || params.get("query") || params.get("q") || arrival.searchParams.get("q") || "";
     for (const id of ["topic", "stage", "sort"]) {
       const value = params.get(id);
       if (value && [...get(id).options].some(o => o.value === value)) get(id).value = value;
