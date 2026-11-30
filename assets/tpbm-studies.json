@@ -2962,24 +2962,28 @@
       "reading": "期刊正式版全文；公开链接为期刊落地页与图表页码",
       "sources": {
         "d": {
-          "label": "期刊 PDF 第 2–3 页｜设计与图 1",
-          "url": "https://link.springer.com/content/pdf/10.1007/s10103-025-04699-y.pdf#page=2"
+          "label": "图 1｜随机分组和研究流程（全文第 2–3 页）",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04699-y/figures/1"
         },
         "m": {
-          "label": "期刊 PDF 第 4 页｜脑电及干预",
-          "url": "https://link.springer.com/content/pdf/10.1007/s10103-025-04699-y.pdf#page=4"
+          "label": "作者提供的全文第 4 页｜脑电及干预",
+          "url": "https://www.researchgate.net/profile/Masoud-Mehdizadeh-2/publication/396826645_Transcranial_photobiomodulation_improves_sleep_quality_reduces_daytime_sleepiness_and_modulates_delta_power_in_chronic_insomnia_a_randomized_controlled_trial/links/694bc4c027359023a00fb8dc/Transcranial-photobiomodulation-improves-sleep-quality-reduces-daytime-sleepiness-and-modulates-delta-power-in-chronic-insomnia-a-randomized-controlled-trial.pdf#page=4"
         },
         "t1": {
-          "label": "期刊 PDF 第 4 页｜表 1",
-          "url": "https://link.springer.com/content/pdf/10.1007/s10103-025-04699-y.pdf#page=4"
+          "label": "表 1｜两组基线（全文第 4 页）",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04699-y/tables/1"
         },
         "t2": {
-          "label": "期刊 PDF 第 5 页｜表 2",
-          "url": "https://link.springer.com/content/pdf/10.1007/s10103-025-04699-y.pdf#page=5"
+          "label": "表 2｜治疗后组间比较（全文第 5 页）",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04699-y/tables/2"
         },
         "abs": {
           "label": "期刊公开摘要",
           "url": "https://link.springer.com/article/10.1007/s10103-025-04699-y#Abs1"
+        },
+        "design": {
+          "label": "作者提供的全文第 2 页｜随机分组、盲法和复测",
+          "url": "https://www.researchgate.net/profile/Masoud-Mehdizadeh-2/publication/396826645_Transcranial_photobiomodulation_improves_sleep_quality_reduces_daytime_sleepiness_and_modulates_delta_power_in_chronic_insomnia_a_randomized_controlled_trial/links/694bc4c027359023a00fb8dc/Transcranial-photobiomodulation-improves-sleep-quality-reduces-daytime-sleepiness-and-modulates-delta-power-in-chronic-insomnia-a-randomized-controlled-trial.pdf#page=2"
         }
       },
       "fields": {
@@ -2989,7 +2993,7 @@
         },
         "design": {
           "value": "随机平行、双盲假刺激对照；施治者知组别",
-          "source": "d"
+          "source": "design"
         },
         "wavelength": {
           "value": "810 nm，8 LED 簇",
@@ -3029,7 +3033,7 @@
         },
         "timing": {
           "value": "基线、末次治疗后一周",
-          "source": "d"
+          "source": "design"
         }
       },
       "results": [
@@ -3040,6 +3044,10 @@
         {
           "source": "t2",
           "text": "表 2 假刺激 PSQI 总分 26.7，超出 0–21 范围；表 1 基线也有超范围值。正文和表格的组间量表差异待核实。"
+        },
+        {
+          "source": "t1",
+          "text": "表 1 列出的基线 PSQI 均值为主动组 24.2、假刺激组 25.9，两组都超过该量表的最高分 21。"
         }
       ],
       "interpretation": "清醒脑电和夜间睡眠脑电分别回答不同问题。剂量和 PSQI 原文数值存在待核对之处，保留原报告。"
@@ -7211,7 +7219,7 @@
       "sources": {
         "m": {
           "label": "方法§2.1–2.4·分组与EEG质控",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/"
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#sec2-bioengineering-10-01043"
         },
         "p": {
           "label": "图1·8次方案、单次20分钟流程",

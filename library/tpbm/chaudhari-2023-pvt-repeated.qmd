@@ -23,7 +23,7 @@ Repeated Transcranial Photobiomodulation with Light-Emitting Diodes Improves Psy
 
 ```{=html}
 <dl class="tp-study-fields">
-<div><dt>研究对象</dt><dd>22名健康成人，随机真/假各11人；EEG另按伪迹标准筛后正文称16人<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/" target="_blank" rel="noopener">方法§2.1–2.4·分组与EEG质控</a></dd></div>
+<div><dt>研究对象</dt><dd>22名健康成人，随机真/假各11人；EEG另按伪迹标准筛后正文称16人<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#sec2-bioengineering-10-01043" target="_blank" rel="noopener">方法§2.1–2.4·分组与EEG质控</a></dd></div>
 <div><dt>研究设计</dt><dd>组间随机、参与者不知模式；四周重复照射，行为每次测，EEG仅S1/S8<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001" target="_blank" rel="noopener">图1·8次方案、单次20分钟流程</a></dd></div>
 <div><dt>波长</dt><dd>660与810nm共同输出，不是两个独立照射组<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001" target="_blank" rel="noopener">表1·混合波长与光源参数</a></dd></div>
 <div><dt>连续光 / 脉冲</dt><dd>连续光LED<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001" target="_blank" rel="noopener">表1·混合波长与光源参数</a></dd></div>
@@ -31,8 +31,8 @@ Repeated Transcranial Photobiomodulation with Light-Emitting Diodes Improves Psy
 <div><dt>辐照度 / 功率</dt><dd>方法称每波长约30mW/cm²，表1写平均约30；不据此拆出合计入射剂量<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001" target="_blank" rel="noopener">表1·混合波长与光源参数</a></dd></div>
 <div><dt>光斑</dt><dd>孔径6.4cm，表1总孔径面积32cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-t001" target="_blank" rel="noopener">表1·混合波长与光源参数</a></dd></div>
 <div><dt>照射时间与疗程</dt><dd>每周2次、间隔2–3天，4周共8次；每次20分钟访视，仅后10分钟照光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001" target="_blank" rel="noopener">图1·8次方案、单次20分钟流程</a></dd></div>
-<div><dt>剂量</dt><dd>方法公式给576J，是带面积的能量；不写成576J/cm²，也不把两波长各分576J<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/" target="_blank" rel="noopener">方法§2.1–2.4·分组与EEG质控</a></dd></div>
-<div><dt>对照怎么做</dt><dd>设备0W假刺激，PVT安排相同<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/" target="_blank" rel="noopener">方法§2.1–2.4·分组与EEG质控</a></dd></div>
+<div><dt>剂量</dt><dd>方法公式给576J，是带面积的能量；不写成576J/cm²，也不把两波长各分576J<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#sec2-bioengineering-10-01043" target="_blank" rel="noopener">方法§2.1–2.4·分组与EEG质控</a></dd></div>
+<div><dt>对照怎么做</dt><dd>设备0W假刺激，PVT安排相同<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#sec2-bioengineering-10-01043" target="_blank" rel="noopener">方法§2.1–2.4·分组与EEG质控</a></dd></div>
 <div><dt>观察指标</dt><dd>PVT反应时、EEG频带和gSVD/eLORETA网络功率<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f009" target="_blank" rel="noopener">图9·S8减S1的EEG网络功率</a></dd></div>
 <div><dt>测量时间</dt><dd>每次照中两个3分钟PVT；首/末访次记录EEG<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001" target="_blank" rel="noopener">图1·8次方案、单次20分钟流程</a></dd></div>
 </dl>

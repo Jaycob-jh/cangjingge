@@ -31,7 +31,7 @@ Jung 等的一周先导试验观察到主观睡眠量表改善。人体体动指
 
 Fz 校正后 δ 功率，主动组 46.44、假刺激组 80.33 μV²（p < 0.001）。F3、F4 未达显著。 这是睁眼静息记录。PSQI 总分超范围，量表效应待澄清。
 
-[研究参数与结果](../../library/tpbm/mehdizadeh-2025.qmd) · [期刊 PDF 第 4 页｜表 1](https://link.springer.com/content/pdf/10.1007/s10103-025-04699-y.pdf#page=4) · [期刊 PDF 第 5 页｜表 2](https://link.springer.com/content/pdf/10.1007/s10103-025-04699-y.pdf#page=5) · [期刊公开摘要](https://link.springer.com/article/10.1007/s10103-025-04699-y#Abs1)
+[研究参数与结果](../../library/tpbm/mehdizadeh-2025.qmd) · [表 1｜两组基线（全文第 4 页）](https://link.springer.com/article/10.1007/s10103-025-04699-y/tables/1) · [表 2｜治疗后组间比较（全文第 5 页）](https://link.springer.com/article/10.1007/s10103-025-04699-y/tables/2) · [期刊公开摘要](https://link.springer.com/article/10.1007/s10103-025-04699-y#Abs1)
 
 ### Salehpour · 2018：睡眠剥夺中的记忆保护，没有测恢复睡眠
 

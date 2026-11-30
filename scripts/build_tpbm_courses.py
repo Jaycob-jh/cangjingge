@@ -19,6 +19,17 @@ def document_url(value):
 
 def validate(data,studies,base):
     if data.get('schema_version')!=1 or not isinstance(data.get('arms'),list): raise ValueError('疗程文件格式无效')
+    # A verified publisher page or public PDF is registered for one article before use.
+    editions=data.get('source_editions', {})
+    paper_dois={canonical_doi(a.get('doi')) for a in data['arms']}
+    edition_owners={}
+    for doi, urls in editions.items():
+        if not doi or doi!=canonical_doi(doi) or doi not in paper_dois or not isinstance(urls,list) or not urls:
+            raise ValueError('公开全文版本需要已登记的论文 DOI')
+        for url in urls:
+            if not isinstance(url,str) or not url or document_url(url)!=url or url in edition_owners:
+                raise ValueError('公开全文版本需要唯一的 HTTPS 文档地址')
+            edition_owners[url]=doi
     seen=set()
     for arm in data['arms']:
         if not re.fullmatch(r'[a-z0-9-]+',arm['id']) or arm['id'] in seen: raise ValueError('疗程组ID重复或无效')
@@ -37,6 +48,7 @@ def validate(data,studies,base):
         # Curated sources may be original PDFs or publisher pages as well as PMC.
         # Non-card papers bind to their existing DOI, with page/section in `where`.
         allowed={document_url('https://doi.org/'+doi)} if doi else set()
+        allowed.update(editions.get(doi, []))
         if study:
             allowed.add(document_url(study['fulltext']))
             allowed.update(document_url(s['url']) for s in study.get('sources',{}).values())

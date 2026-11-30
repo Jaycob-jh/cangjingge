@@ -21,6 +21,22 @@ class CourseProvenance(unittest.TestCase):
         before=copy.deepcopy(self.data)
         self.assertEqual(module.validate(self.data,self.studies,self.base),len(self.data['arms']))
         self.assertEqual(self.data,before)
+    def test_publisher_pdf_cannot_be_borrowed_by_another_paper(self):
+        data=copy.deepcopy(self.data)
+        doi='10.34172/jlms.2022.65'
+        pdf=data['source_editions'][doi][0]
+        other=next(arm for arm in data['arms'] if arm['doi'] and arm['doi']!=doi)
+        other['entries'][0]['source_url']=pdf+'#page=3'
+        with self.assertRaisesRegex(ValueError,'同篇原文'):
+            module.validate(data,self.studies,self.base)
+
+    def test_publisher_edition_has_a_single_article_identity(self):
+        data=copy.deepcopy(self.data)
+        keys=list(data['source_editions'])
+        data['source_editions'][keys[1]].extend(data['source_editions'][keys[0]])
+        with self.assertRaisesRegex(ValueError,'唯一'):
+            module.validate(data,self.studies,self.base)
+
     def test_cross_arm_entry_rejected(self):
         data=copy.deepcopy(self.data)
         data['arms'][0]['entries'][0]['course_plan_id']='another-arm'
