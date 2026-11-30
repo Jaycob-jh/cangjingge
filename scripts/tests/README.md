@@ -36,3 +36,5 @@ Excel导入前运行 `python scripts/tests/test_parameter_import.py`。默认预
 批量疗程扩充运行 `node scripts/tests/test_course_expansion.mjs`：覆盖组件剂量、不同阶段、动物/细胞、造模/干预、适应日/照射日、循环/次数、离散波长及能量/面剂量。非全文卡书目按原 DOI/PMID 复用；公开全文身份由疗程文件的 `documents` 绑定，来源地址不得串到另一篇。后台进度使用 `scripts/audit_tpbm_courses.py --output <仓库外路径>`；不是把全部次数线索当成已核疗程。完整说明见 `COURSE_EVIDENCE.md`。
 
 `node scripts/tests/test_course_review62.mjs` 以本轮57篇有疗程的原始研究/方案测试57条中文组合查询与28条防串组检查，另核对4篇交叉访视和1篇外周照射不新增经颅疗程。覆盖明确总8次与每周3次三周的报告差异、5/6/8次实际完成、诊所减频与居家阶段、组件剂量、动物物种说明、基线假刺激和无照射随访。来源测试同时拒绝计算得到的实际完成次数。
+
+成员与成果回链运行 `python scripts/tests/test_member_reading_links.py`：主DOI关联、已确认版本、引用隔离、身份冲突拦截和静态导航幂等；生成导航不改人工笔记正文。

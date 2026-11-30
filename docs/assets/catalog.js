@@ -57,7 +57,7 @@
       if (record.summary) detail.append(node("h2", "阅读摘要"), node("p", record.summary));
       if (record.curated_path) detail.append(link("阅读已整理卡片", record.curated_path));
       if (reading.records[record.id]?.length) {
-        detail.append(node('h2', '解读、参数与专题'));
+        detail.append(node('h2', '笔记、参数、专题与成员'));
         renderReadingLinks(detail, reading.records[record.id]);
       }
       return;

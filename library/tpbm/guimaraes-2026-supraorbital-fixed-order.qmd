@@ -6,9 +6,7 @@ css: ../../assets/tpbm-study.css
 
 **Guimarães · 2026 · 健康人**
 
-Supraorbital Near‐Infrared Stimulation and Portable
-                    <scp>EEG</scp>
-                    : An Exploratory Fixed‐Order Study of Spectral Markers and Signal Quality
+Supraorbital Near‐Infrared Stimulation and Portable EEG: An Exploratory Fixed‐Order Study of Spectral Markers and Signal Quality
 
 *Journal of Biophotonics* · [DOI: 10.1002/jbio.70408](https://doi.org/10.1002/jbio.70408) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/)
 

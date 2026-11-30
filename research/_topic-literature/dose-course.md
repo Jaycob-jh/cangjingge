@@ -43,9 +43,7 @@
 <p>大鼠剂量比较：8/16/32 J/cm² 指估算皮层剂量；没有睡眠终点。</p>
 </article>
 <article class="topic-paper">
-<h3><a href="https://doi.org/10.1002/jbio.70408">Supraorbital Near‐Infrared Stimulation and Portable
-                    &lt;scp&gt;EEG&lt;/scp&gt;
-                    : An Exploratory Fixed‐Order Study of Spectral Markers and Signal Quality</a></h3>
+<h3><a href="https://doi.org/10.1002/jbio.70408">Supraorbital Near‐Infrared Stimulation and Portable EEG: An Exploratory Fixed‐Order Study of Spectral Markers and Signal Quality</a></h3>
 <p>2026 · Guimarães Elaine Cristina; Alves Leandro Procópio; Neto Osmar Pinto · Journal of Biophotonics</p>
 <p class="topic-doi">10.1002/jbio.70408</p>
 <p class="topic-paper-links">

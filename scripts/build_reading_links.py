@@ -2,6 +2,9 @@
 from pathlib import Path
 import json
 import re
+import html
+import argparse
+import posixpath
 from urllib.parse import urlsplit
 from literature_common import normalize_doi
 
@@ -28,11 +31,21 @@ def note_title(text, fallback):
     return match[1].strip().strip('\"\'') if match else fallback
 
 
-def compile_links(catalog, studies, questions, topics, notes):
+def compile_links(catalog, studies, questions, topics, notes, publications=None, members=None):
     bydoi = {normalize_doi(r['doi']): r for r in catalog if r.get('doi')}
     byid = {r['id']: r for r in catalog}
     study_bydoi = {normalize_doi(s['doi']): s for s in studies}
     study_byid = {s['id']: s for s in studies}
+    publications = publications or []
+    members = {m['id']: m for m in (members or [])}
+    publication_bydoi = {}
+    for publication in publications:
+        keys = [publication['doi'], *[v['doi'] for v in publication.get('versions', []) if v.get('doi')]]
+        for key in keys:
+            key = normalize_doi(key)
+            if key in publication_bydoi and publication_bydoi[key]['id'] != publication['id']:
+                raise ValueError('Conflicting publication version DOI: ' + key)
+            publication_bydoi[key] = publication
     notes_bydoi = {}
     for name, text in notes:
         doi = primary_doi(text)
@@ -54,6 +67,13 @@ def compile_links(catalog, studies, questions, topics, notes):
                 {'kind': 'study', 'title': '参数与图表', 'href': f'library/tpbm/{study["id"]}.html'},
                 {'kind': 'compare', 'title': '加入对比', 'href': f'research/tpbm-compare.html?selected={study["id"]}'},
             ])
+        publication = publication_bydoi.get(doi)
+        if publication:
+            links.append({'kind': 'publication', 'title': '成果与版本', 'href': 'publications/index.html#' + publication['id']})
+            for member_id in publication['members']:
+                if member_id not in members:
+                    raise ValueError('Unknown publication member: ' + member_id)
+                links.append({'kind': 'member', 'title': members[member_id]['name'], 'href': 'people/' + member_id + '.html'})
         links.extend(notes_bydoi.get(doi, []))
         links.extend(topics_bydoi.get(doi, []))
         if study:
@@ -69,7 +89,23 @@ def compile_links(catalog, studies, questions, topics, notes):
         links = ([{'kind': 'catalog', 'title': '书目信息', 'href': f'library/record.html#{record["id"]}'}] if record else [])
         links.extend(link for link in related(doi) if link['kind'] not in {'study', 'compare'})
         study_links[study['id']] = links
-    return {'records': records, 'studies': study_links}
+    pages = {}
+    for name, text in notes:
+        doi = primary_doi(text)
+        if not doi:
+            continue
+        publication = publication_bydoi.get(doi)
+        record = bydoi.get(doi) or (bydoi.get(normalize_doi(publication['doi'])) if publication else None)
+        links = ([{'kind': 'catalog', 'title': '文献与版本', 'href': 'library/record.html#' + record['id']}] if record else [])
+        links.extend(link for link in related(doi) if link['href'] != 'notes/posts/' + name + '.html')
+        if links:
+            pages['notes/posts/' + name + '.html'] = list({link['href']: link for link in links}.values())
+    for record in catalog:
+        if record.get('curated_path') and record.get('doi'):
+            links = related(normalize_doi(record['doi']))
+            if links:
+                pages['library/' + record['curated_path']] = links
+    return {'records': records, 'studies': study_links, 'pages': pages}
 
 
 def main():
@@ -78,8 +114,10 @@ def main():
     questions = json.loads((ROOT/'data/tpbm-questions.json').read_text('utf-8'))
     topics = json.loads((ROOT/'data/topic-literature.json').read_text('utf-8'))['topics']
     notes = [(p.stem, p.read_text('utf-8-sig')) for p in sorted((ROOT/'notes/posts').glob('*.qmd'))]
-    index = compile_links(catalog, studies, questions, topics, notes)
-    for links in [*index['records'].values(), *index['studies'].values()]:
+    publications = json.loads((ROOT/'data/publications.json').read_text('utf-8'))['records']
+    members = json.loads((ROOT/'data/people.json').read_text('utf-8'))['members']
+    index = compile_links(catalog, studies, questions, topics, notes, publications, members)
+    for links in [*index['records'].values(), *index['studies'].values(), *index['pages'].values()]:
         for link in links:
             path = urlsplit(link['href'])
             assert not path.scheme and not path.netloc
@@ -88,5 +126,36 @@ def main():
     print(f'Reading links: {len(index["records"])} catalog records, {len(index["studies"])} study cards')
 
 
+def render_page_links():
+    """Append generated navigation to rendered pages; never edit authored note text."""
+    index = json.loads((ROOT/'assets/reading-links.json').read_text('utf-8'))
+    start, end = '<!-- cangjingge-related:start -->', '<!-- cangjingge-related:end -->'
+    count = 0
+    for name, links in index.get('pages', {}).items():
+        path = (ROOT/'docs'/name).resolve()
+        if not path.is_relative_to((ROOT/'docs').resolve()) or not path.is_file():
+            raise ValueError('Missing related reading page: ' + name)
+        text = path.read_text('utf-8')
+        text = re.sub(re.escape(start) + '.*?' + re.escape(end), '', text, flags=re.S)
+        heading = '相关文献与成员' if any(link['kind'] == 'member' for link in links) else '相关文献与阅读'
+        anchors = []
+        for link in links:
+            target = ROOT/'docs'/urlsplit(link['href']).path
+            if not target.is_file():
+                raise ValueError('Missing related reading target: ' + link['href'])
+            relative = posixpath.relpath(link['href'].split('#')[0].split('?')[0], posixpath.dirname(name))
+            suffix = link['href'][len(link['href'].split('#')[0].split('?')[0]):]
+            anchors.append('<a class="no-external" href="' + html.escape(relative + suffix, quote=True) + '">' + html.escape(link['title']) + '</a>')
+        block = start + '<section class="zk-related-reading" aria-labelledby="related-reading-title"><h2 id="related-reading-title">' + heading + '</h2><nav class="zk-reading-links" aria-label="相关阅读">' + ''.join(anchors) + '</nav></section>' + end
+        if '</main>' not in text:
+            raise ValueError('Missing main content: ' + name)
+        path.write_text(text.replace('</main>', block + '</main>', 1), encoding='utf-8')
+        count += 1
+    print(f'Static related-reading navigation: {count} pages')
+
+
 if __name__ == '__main__':
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--html-links', action='store_true')
+    args = parser.parse_args()
+    render_page_links() if args.html_links else main()
