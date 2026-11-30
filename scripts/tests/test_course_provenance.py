@@ -43,6 +43,50 @@ class CourseProvenance(unittest.TestCase):
         arm=next(a for a in data['arms'] if any(e['field']=='Session_Count_Basis' and e['value']=='Completed' for e in a['entries']) and any(e['field']=='Total_Sessions' for e in a['entries']))
         next(e for e in arm['entries'] if e['field']=='Total_Sessions')['kind']='Calculated'
         with self.assertRaisesRegex(ValueError,'实际完成次数'):module.validate(data,self.studies,self.base)
+    def test_actual_attendance_cannot_be_converted(self):
+        data=copy.deepcopy(self.data)
+        arm=next(a for a in data['arms'] if any(e['field']=='Session_Count_Basis' and e['value']=='Completed' for e in a['entries']) and any(e['field']=='Total_Sessions' for e in a['entries']))
+        next(e for e in arm['entries'] if e['field']=='Total_Sessions')['kind']='Converted'
+        with self.assertRaisesRegex(ValueError,'实际完成次数'):module.validate(data,self.studies,self.base)
+
+    def test_completed_session_summary_is_not_a_numeric_count(self):
+        data=copy.deepcopy(self.data)
+        arm=next(a for a in data['arms'] if any(e['field']=='Session_Count_Basis' and e['value']=='Completed' for e in a['entries']) and any(e['field']=='Completion_Summary' for e in a['entries']))
+        next(e for e in arm['entries'] if e['field']=='Completion_Summary')['kind']='Converted'
+        module.validate(data,self.studies,self.base)
+
+    def test_completed_session_mean_and_sd_must_be_direct(self):
+        for field in ('Completed_Sessions_Mean','Completed_Sessions_SD'):
+            data=copy.deepcopy(self.data)
+            arm=next(a for a in data['arms'] if any(e['field']=='Session_Count_Basis' and e['value']=='Completed' for e in a['entries']))
+            template=copy.deepcopy(next(e for e in arm['entries'] if e['field']=='Session_Count_Basis'))
+            template.update(field=field,value='2',kind='Converted')
+            arm['entries'].append(template)
+            with self.subTest(field=field):
+                with self.assertRaisesRegex(ValueError,'实际完成次数'):module.validate(data,self.studies,self.base)
+
+    def test_session_count_basis_must_be_exactly_one_planned_or_completed(self):
+        cases=[]
+        unknown=copy.deepcopy(self.data)
+        basis=next(e for e in unknown['arms'][0]['entries'] if e['field']=='Session_Count_Basis')
+        basis['value']='Estimated'
+        cases.append(unknown)
+        duplicate=copy.deepcopy(self.data)
+        basis=next(e for e in duplicate['arms'][0]['entries'] if e['field']=='Session_Count_Basis')
+        duplicate['arms'][0]['entries'].append(copy.deepcopy(basis))
+        cases.append(duplicate)
+        missing=copy.deepcopy(self.data)
+        missing['arms'][0]['entries']=[e for e in missing['arms'][0]['entries'] if e['field']!='Session_Count_Basis']
+        cases.append(missing)
+        for data in cases:
+            with self.subTest():
+                with self.assertRaises(ValueError):module.validate(data,self.studies,self.base)
+
+    def test_planned_session_count_may_be_converted(self):
+        data=copy.deepcopy(self.data)
+        arm=next(a for a in data['arms'] if any(e['field']=='Session_Count_Basis' and e['value']=='Planned' for e in a['entries']) and any(e['field']=='Total_Sessions' for e in a['entries']))
+        next(e for e in arm['entries'] if e['field']=='Total_Sessions')['kind']='Converted'
+        module.validate(data,self.studies,self.base)
     def test_non_card_document_identity_rejected(self):
         data=copy.deepcopy(self.data)
         key=next(iter(data['documents']))

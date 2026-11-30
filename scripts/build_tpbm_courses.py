@@ -6,6 +6,8 @@ from urllib.parse import urlparse
 
 ROOT=Path(__file__).resolve().parents[1]
 EXTRA={'Sessions_Per_Week','Sessions_Per_Day','Course_Weeks','Session_Count_Basis','Intervention_Arm','Protocol_Note','Completion_Summary','Treatment_Interval','Completed_Sessions_Mean','Completed_Sessions_SD'}
+SESSION_COUNT_BASES={'Planned','Completed'}
+COMPLETED_SESSION_COUNT_FIELDS={'Completed_Sessions_Mean','Completed_Sessions_SD'}
 
 def canonical_doi(value):
     return re.sub(r'^(?:doi:\s*|https?://(?:dx\.)?doi.org/)', '', str(value or '').strip(), flags=re.I).lower()
@@ -46,10 +48,14 @@ def validate(data,studies,base):
         allowed.discard(None)
         entries=arm['entries'];fields={e['field'] for e in entries}
         if not {'Subject_Type','Intervention_Arm','Session_Count_Basis'}<=fields: raise ValueError('缺少组别或次数口径')
-        completed=any(e['field']=='Session_Count_Basis' and e['value']=='Completed' for e in entries)
+        basis_entries=[e for e in entries if e['field']=='Session_Count_Basis']
+        if len(basis_entries)!=1 or basis_entries[0].get('value') not in SESSION_COUNT_BASES:
+            raise ValueError('每个组或阶段必须恰好有一个有效的次数口径')
+        completed=basis_entries[0]['value']=='Completed'
         if arm['emission']=='none' and fields&{'Wavelength_nm','Fluence_J_cm2','Irradiance_mW_cm2','Power_mW'}: raise ValueError('不出光假刺激不能借用主动组出光参数')
         for item in entries:
-            if completed and item['field']=='Total_Sessions' and item['kind']!='Direct':
+            actual_count=(completed and item['field']=='Total_Sessions') or item['field'] in COMPLETED_SESSION_COUNT_FIELDS
+            if actual_count and item['kind']!='Direct':
                 raise ValueError('实际完成次数必须由原文直接报告，不能按频次和周数推算')
             if item['field'] not in set(base['fields'])|EXTRA: raise ValueError('疗程字段拼写无效')
             if item.get('course_plan_id')!=arm['id']: raise ValueError('参数来自另一个组或阶段')

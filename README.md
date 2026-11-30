@@ -135,3 +135,5 @@ quarto preview
 - `python scripts/build_site.py`：本地或 Codex 执行 Quarto 渲染，并将静态站点写入可发布的 `docs/`。
 - `docs/`：可直接发布的初始静态网页快照；首轮正式 Quarto 构建会覆盖。`reference/screenshots/` 保留原设计截图供 Codex 参考。
 - `CODEX_START_HERE.md` 和 `AGENTS.md`：交给 Codex 的首要说明；`ROADMAP.md` 为后续能力计划。
+
+持续积累与 Craft / ReadCube 分工见 [知识库维护](KNOWLEDGE_WIKI.md)。
