@@ -73013,6 +73013,39 @@
         "04.02"
       ],
       "reading_status": "已编目"
+    },
+    {
+      "id": "paper-8eea3caef7beacf0",
+      "title": "Mapping shared and specific cortical after-effects of repetitive TMS on brain function",
+      "authors": [
+        "Yating Lv",
+        "Zijian Feng",
+        "Fengmei Fan",
+        "Jinhui Wang",
+        "Jingsong Wu",
+        "Zaixu Cui",
+        "Mingrui Xia",
+        "Gong-Jun Ji",
+        "Xiujuan Geng",
+        "Liyang Sai",
+        "Qihong Zou"
+      ],
+      "year": 2026,
+      "doi": "10.1186/s12916-026-04978-7",
+      "journal": "BMC Medicine",
+      "volume": "24",
+      "pages": "428",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.01",
+        "02",
+        "02.02",
+        "02.07",
+        "06"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://doi.org/10.1186/s12916-026-04978-7"
     }
   ]
 }
