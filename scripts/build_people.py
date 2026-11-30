@@ -50,7 +50,7 @@ def render_items(items: list, empty: str) -> str:
 def optional_profile_sections(member: dict, linked_publications: bool = False) -> str:
     sections = [
         ("TOPICS", "参与的知识专题", member.get('topics', [])),
-        ("CONTRIBUTIONS", "文献整理与札记", member.get('contributions', [])),
+        ("CONTRIBUTIONS", "文献整理与笔记", member.get('contributions', [])),
         ("RESEARCH INTERESTS", "研究兴趣", member.get('research', [])),
         ("BACKGROUND", "教育与科研经历", member.get('experience', [])),
         ("PUBLICATIONS", "公开成果", member.get('publications', [])),
@@ -177,7 +177,7 @@ def main() -> None:
         idx += 1
     html_parts.extend([
         '<div class="zk-team-bottom">',
-        '  <div><span class="zk-eyebrow">CONTRIBUTE TO THE ARCHIVE</span><h2>收录文献、研读证据、共建专题</h2><p>通过 GitHub 提交文献、札记和专题，参与内容维护与修订。</p></div>',
+        '  <div><span class="zk-eyebrow">CONTRIBUTE TO THE ARCHIVE</span><h2>收录文献、研读证据、共建专题</h2><p>通过 GitHub 提交文献、笔记和专题，参与内容维护与修订。</p></div>',
         '  <a class="zk-outline-link" href="../join/">共建指南 <span aria-hidden="true">↗</span></a>',
         '</div>',
         '</div>',

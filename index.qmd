@@ -53,4 +53,4 @@ Li 等 · *Brain Stimulation* · 2024
 
 [经颅光刺激](research/tpbm.qmd) · [经颅磁刺激](library/index.html?topic=02&subtopic=02.02) · [经颅电刺激](library/index.html?topic=02&subtopic=02.03) · [fMRI 与脑网络](library/index.html?topic=01) · [脑电与认知](research/eeg-cognition.qmd)
 
-有论文、札记或勘误想分享？[查看提交方式](join/index.qmd)。
+有论文、笔记或勘误想分享？[查看提交方式](join/index.qmd)。

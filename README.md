@@ -76,6 +76,8 @@ quarto preview
 | 导航和搜索 | `_quarto.yml` | Quarto 自带站内搜索 |
 | 视觉样式 | `assets/styles.css` | 不使用第三方付费字体或外部 CDN |
 | **团队成员** | **`data/people.json`** | 唯一成员数据源，不直接修改 `people/*.qmd` |
+| 成员成果与预印本 | `data/publications.json` | 明确成员 ID、发表状态与版本；构建时自动关联个人页，见 `PUBLICATIONS_WORKFLOW.md` |
+| 机构现名 | `data/institutions.json` | 保存官方名称及来源；当前简介由构建校验，论文历史署名不替换 |
 | 成员页生成模板 | `scripts/build_people.py` | 运行后生成 `people/` 目录中的页面 |
 | 新增文献 | `templates/paper.qmd` → `library/papers/` | 保存 DOI、作者、出处、版本 |
 | 新增札记 | `templates/note.qmd` → `notes/posts/` | 证据与判断分开记录 |

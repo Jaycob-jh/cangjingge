@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "institutions": [
+    {
+      "id": "cibr",
+      "name_zh": "北京脑科学与类脑研究所",
+      "abbreviation": "CIBR",
+      "former_names": [
+        "北京脑科学与类脑研究中心"
+      ],
+      "announcement_date": "2023-09-21",
+      "source": "https://kw.beijing.gov.cn/zwgk/tzgg/202309/t20230921_3900857.html",
+      "checked": "2026-11-30"
+    }
+  ]
+}

@@ -66,8 +66,8 @@
           "url": "https://muhn.edu.cn/lxy/info/1050/19762.htm"
         },
         {
-          "label": "北京师范大学个人介绍",
-          "url": "https://zkgyy.bnu.edu.cn/yjjg/rzsjgxyjzx/rzrcdw/rzrcbshxl/121983.htm"
+          "label": "北京师范大学个人资料（历史）",
+          "url": "https://sss.bnu.edu.cn/sszdw/sbsh/0b80af9d0aed4264b76d735b74a737d4.htm"
         },
         {
           "label": "北京师范大学研究报道（2023）",
@@ -80,6 +80,10 @@
         {
           "label": "代表论文 · 原文",
           "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002014"
+        },
+        {
+          "label": "机构更名公告（2023-09-21）",
+          "url": "https://kw.beijing.gov.cn/zwgk/tzgg/202309/t20230921_3900857.html"
         }
       ],
       "topics": [],
@@ -89,7 +93,8 @@
         "url": "https://sss.bnu.edu.cn/sszdw/sbsh/0b80af9d0aed4264b76d735b74a737d4.htm",
         "image_url": "https://sss.bnu.edu.cn/images/2025-11/64e1f23f92154218bb4622565a435e7c.jpg",
         "accessed": "2026-11-02"
-      }
+      },
+      "institution": "cibr"
     },
     {
       "id": "li-zhilin",
@@ -98,7 +103,7 @@
       "group": "postdoc",
       "position": "博士后",
       "photo": "assets/people/li-zhilin.jpg",
-      "bio": "李智林，北京脑科学与类脑研究中心（CIBR）崔再续实验室博士后。研究聚焦脑网络引导的经颅光生物调节，探索光刺激引起的神经调控信号如何在大尺度脑网络中传播。",
+      "bio": "李智林，北京脑科学与类脑研究所（CIBR）崔再续实验室博士后。研究聚焦脑网络引导的经颅光生物调节，探索光刺激引起的神经调控信号如何在大尺度脑网络中传播。",
       "research": [
         "脑网络引导的经颅光生物调节（tPBM）。",
         "光刺激的网络传播机制及其认知调控潜力。",
@@ -121,6 +126,10 @@
         {
           "label": "代表论文 · DOI",
           "url": "https://doi.org/10.1016/j.brs.2024.11.010"
+        },
+        {
+          "label": "机构更名公告（2023-09-21）",
+          "url": "https://kw.beijing.gov.cn/zwgk/tzgg/202309/t20230921_3900857.html"
         }
       ],
       "topics": [],
@@ -130,7 +139,8 @@
         "url": "https://cuilab.cibr.ac.cn/Team/index.htm",
         "image_url": "https://cuilab.cibr.ac.cn/images/2026-10/18f46374d86540339abb2df4f0e3f0fc.jpg",
         "accessed": "2026-11-02"
-      }
+      },
+      "institution": "cibr"
     },
     {
       "id": "jia-hai",
@@ -139,7 +149,7 @@
       "group": "graduate",
       "position": "博士研究生",
       "photo": "assets/people/jia-hai.jpg",
-      "bio": "贾海，北京脑科学与类脑研究中心（CIBR）与北京师范大学联合培养博士研究生，具有数学与计算数学背景。硕士阶段从事基于深度学习的生物信号解码，并参与在线脑机接口系统设计。",
+      "bio": "贾海，北京脑科学与类脑研究所（CIBR）与北京师范大学联合培养博士研究生，具有数学与计算数学背景。硕士阶段从事基于深度学习的生物信号解码，并参与在线脑机接口系统设计。",
       "research": [
         "个体脑网络引导的经颅电刺激调控与参数优化。",
         "执行功能相关脑结构与功能网络。",
@@ -162,6 +172,10 @@
         {
           "label": "代表论文 · DOI",
           "url": "https://doi.org/10.1109/TNSRE.2023.3243992"
+        },
+        {
+          "label": "机构更名公告（2023-09-21）",
+          "url": "https://kw.beijing.gov.cn/zwgk/tzgg/202309/t20230921_3900857.html"
         }
       ],
       "topics": [],
@@ -171,7 +185,8 @@
         "url": "https://cuilab.cibr.ac.cn/Team/index.htm",
         "image_url": "https://cuilab.cibr.ac.cn/images/2024-09/b14217017007464896fd3e3d083bd4fa.jpg",
         "accessed": "2026-11-02"
-      }
+      },
+      "institution": "cibr"
     },
     {
       "id": "zhang-long",

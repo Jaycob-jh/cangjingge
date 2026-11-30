@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import sys
 import json
+import html
 
 ROOT = Path(__file__).resolve().parents[1]
 # Validate authored content only, not portable tools or generated output.
@@ -23,6 +24,23 @@ for member in people_data['members']:
         errors.append(f"缺少生成后的成员资料页：{member['id']}")
     elif member['name'] not in member_file.read_text(encoding='utf-8'):
         errors.append(f"成员资料页内容不一致：{member['id']}")
+# Current profile affiliations use canonical names; publication-era names stay intact.
+institutions = {i['id']: i for i in json.loads((ROOT / 'data' / 'institutions.json').read_text(encoding='utf-8'))['institutions']}
+for member in people_data['members']:
+    if not member.get('institution'):
+        continue
+    institution = institutions.get(member['institution'])
+    if not institution:
+        errors.append(f"未知成员机构：{member['id']}")
+        continue
+    bio = member.get('bio', '')
+    if institution['name_zh'] not in bio or any(old in bio for old in institution.get('former_names', [])):
+        errors.append(f"成员当前简介须使用机构现名：{member['id']} -> {institution['name_zh']}")
+    generated_path = ROOT / 'people' / (member['id'] + '.qmd')
+    generated = generated_path.read_text(encoding='utf-8') if generated_path.is_file() else ''
+    if f'<p class="zk-profile-summary">{html.escape(bio, quote=True)}</p>' not in generated:
+        errors.append(f"成员简介未同步生成：{member['id']}")
+
 missing = expected - {name for name in expected if name in people}
 if missing:
     errors.append(f"成员索引缺少：{', '.join(missing)}")
