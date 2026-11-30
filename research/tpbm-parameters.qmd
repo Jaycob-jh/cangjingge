@@ -8,7 +8,7 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
 ```{=html}
 <div class="research-tools">
 <nav class="tool-breadcrumb" aria-label="当前位置"><a href="index.html">研究专题</a><span>/</span><a href="tpbm.html">经颅光刺激</a></nav>
-<header class="tool-header"><div><p class="tool-eyebrow">经颅光刺激 · 研究工具</p><h1>找实验参数</h1><p class="tool-description">从研究条件开始，找到具体实验组，再核对原文或加入对比。</p></div><nav class="tool-tabs" aria-label="研究工具"><a href="tpbm-parameters.html" aria-current="page">找实验参数</a><a href="ask.html">找研究结论</a><a href="tpbm-compare.html">对比论文</a></nav></header>
+<header class="tool-header"><div><p class="tool-eyebrow">经颅光刺激 · 研究工具</p><h1>找实验参数</h1><ol class="tool-steps" aria-label="使用步骤"><li>输入研究条件，或手动调整筛选项；</li><li>查看匹配实验组，核对参数与原文图表；</li><li>将实验组加入对比，逐项比较参数与出处。</li></ol></div><nav class="tool-tabs" aria-label="研究工具"><a href="tpbm-parameters.html" aria-current="page">找实验参数</a><a href="ask.html">找研究结论</a><a href="tpbm-compare.html">对比论文</a></nav></header>
 
 <section id="parameter-search" aria-label="参数查证">
   <section class="tool-query-panel" aria-label="查找研究">

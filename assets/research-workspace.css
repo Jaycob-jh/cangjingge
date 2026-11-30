@@ -98,3 +98,9 @@ body:has(.selection-tray:not(:empty)){padding-bottom:140px}
 @media(max-width:600px){.parameter-active-filters{flex-wrap:nowrap;overflow:auto;padding-bottom:5px}.research-tools .parameter-active-filters button{flex-shrink:0;min-height:36px}.tool-results-header .tool-eyebrow{display:none}}
 
 .record-highlights dt,.record-field-name,.record-meta,.record-year{color:#62786e}.record-source-note{color:#60776b}.record-details>summary{color:#547365}.selection-tray details>summary{color:#d7ecdf}
+
+/* Three short numbered steps replace introductory prose. */
+.tool-steps{margin:.65rem 0 0;padding-left:1.6em;max-width:46rem;color:var(--tool-muted);font-size:.9rem;line-height:1.7;list-style:decimal}
+.tool-steps li{padding-left:.15em;margin:.15rem 0;overflow-wrap:anywhere}
+.tool-steps li::marker{content:counter(list-item) "、";color:#547166;font-weight:600}
+@media(max-width:600px){.tool-steps{font-size:13px;line-height:1.65;margin-top:10px}.tool-steps li{margin:5px 0}}
