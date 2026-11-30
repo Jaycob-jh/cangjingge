@@ -1,0 +1,707 @@
+{
+  "schema_version": 1,
+  "updated": "2026-11-30",
+  "records": [
+    {
+      "id": "li-2024-tpbm-safety",
+      "doi": "10.1016/j.brs.2024.11.010",
+      "title": "Transcranial low-level laser stimulation in the near-infrared-II region (1064 nm) for brain safety in healthy humans",
+      "authors": [
+        "Zhilin Li",
+        "Yongheng Zhao",
+        "Yiqing Hu",
+        "Yang Li",
+        "Keyao Zhang",
+        "Zhibing Gao",
+        "Lirou Tan",
+        "Hai Jia",
+        "Jing Cong",
+        "Hanli Liu",
+        "Xiaoli Li",
+        "Aihua Cao",
+        "Zaixu Cui",
+        "Chenguang Zhao"
+      ],
+      "year": 2024,
+      "journal": "Brain Stimulation",
+      "citation": "17(6), 1307-1316",
+      "status": "published",
+      "members": [
+        "li-zhilin",
+        "jia-hai",
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1016/j.brs.2024.11.010"
+      ],
+      "versions": [
+        {
+          "label": "arXiv 预印本（2024）",
+          "url": "https://arxiv.org/abs/2407.09922",
+          "doi": "10.48550/arXiv.2407.09922"
+        }
+      ],
+      "manual": true
+    },
+    {
+      "id": "zhao-2023-alpha-attention",
+      "doi": "10.1371/journal.pbio.3002014",
+      "title": "Suppression of distracting inputs by visual-spatial cues is driven by anticipatory alpha activity",
+      "authors": [
+        "Chenguang Zhao",
+        "Yuanjun Kong",
+        "Dongwei Li",
+        "Jing Huang",
+        "Lujiao Kong",
+        "Xiaoli Li",
+        "Ole Jensen",
+        "Yan Song"
+      ],
+      "year": 2023,
+      "journal": "PLOS Biology",
+      "citation": "21(3), e3002014",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1371/journal.pbio.3002014"
+      ],
+      "versions": [],
+      "manual": true
+    },
+    {
+      "id": "jia-2023-mi-bci",
+      "doi": "10.1109/tnsre.2023.3243992",
+      "title": "A Model Combining Multi Branch Spectral-Temporal CNN, Efficient Channel Attention, and LightGBM for MI-BCI Classification",
+      "authors": [
+        "Hai Jia",
+        "Shiqi Yu",
+        "Shunjie Yin",
+        "Lanxin Liu",
+        "Chanlin Yi",
+        "Kaiqing Xue",
+        "Fali Li",
+        "Dezhong Yao",
+        "Peng Xu",
+        "Tao Zhang"
+      ],
+      "year": 2023,
+      "journal": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+      "citation": "31, 1311-1320",
+      "status": "published",
+      "members": [
+        "jia-hai"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1109/tnsre.2023.3243992"
+      ],
+      "versions": [],
+      "manual": true
+    },
+    {
+      "id": "paper-030aa7ae81fcbb2b",
+      "doi": "10.1126/sciadv.abq3211",
+      "title": "Transcranial photobiomodulation enhances visual working memory capacity in humans",
+      "authors": [
+        "Chenguang Zhao",
+        "Dongwei Li",
+        "Yuanjun Kong",
+        "Hongyu Liu",
+        "Yiqing Hu",
+        "Haijing Niu",
+        "Ole Jensen",
+        "Xiaoli Li",
+        "Hanli Liu",
+        "Yan Song"
+      ],
+      "year": 2022,
+      "journal": "Science Advances",
+      "citation": "8(48), eabq3211",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1126/sciadv.abq3211"
+      ],
+      "versions": [
+        {
+          "label": "bioRxiv 预印本（2022）",
+          "url": "https://doi.org/10.1101/2022.02.24.481703",
+          "doi": "10.1101/2022.02.24.481703"
+        }
+      ],
+      "manual": false
+    },
+    {
+      "id": "paper-cab696404c93078c",
+      "doi": "10.1002/hbm.24619",
+      "title": "Anticipatory alpha oscillation predicts attentional selection and hemodynamic response",
+      "authors": [
+        "Chenguang Zhao",
+        "Jialiang Guo",
+        "Dongwei Li",
+        "Ye Tao",
+        "Yulong Ding",
+        "Hanli Liu",
+        "Yan Song"
+      ],
+      "year": 2019,
+      "journal": "Human Brain Mapping",
+      "citation": "40(12), 3606-3619",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1002/hbm.24619"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-9df6bcedf8ad0e87",
+      "doi": "10.1093/cercor/bhab525",
+      "title": "The neurovascular couplings between electrophysiological and hemodynamic activities in anticipatory selective attention",
+      "authors": [
+        "Chenguang Zhao",
+        "Dongwei Li",
+        "Jialiang Guo",
+        "Bingkun Li",
+        "Yuanjun Kong",
+        "Yiqing Hu",
+        "Boqi Du",
+        "Yulong Ding",
+        "Xiaoli Li",
+        "Hanli Liu",
+        "Yan Song"
+      ],
+      "year": 2022,
+      "journal": "Cerebral Cortex",
+      "citation": "32(22), 4953-4968",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1093/cercor/bhab525"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-64de17009343a8f4",
+      "doi": "10.1016/j.neuropsychologia.2020.107719",
+      "title": "Visual Working Memory Guides Spatial Attention: Evidence from alpha oscillations and sustained potentials",
+      "authors": [
+        "Dongwei Li",
+        "Chenguang Zhao",
+        "Jialiang Guo",
+        "Yuanjun Kong",
+        "Hao Li",
+        "Boqi Du",
+        "Yulong Ding",
+        "Yan Song"
+      ],
+      "year": 2021,
+      "journal": "Neuropsychologia",
+      "citation": "151, 107719",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1016/j.neuropsychologia.2020.107719"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-e12ebdbd01d3dc86",
+      "doi": "10.1111/desc.12684",
+      "title": "Attentional selection and suppression in children and adults",
+      "authors": [
+        "Meirong Sun",
+        "Encong Wang",
+        "Jing Huang",
+        "Chenguang Zhao",
+        "Jialiang Guo",
+        "Dongwei Li",
+        "Li Sun",
+        "Boqi Du",
+        "Yulong Ding",
+        "Yan Song"
+      ],
+      "year": 2018,
+      "journal": "Developmental Science",
+      "citation": "21(6), e12684",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1111/desc.12684"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-b3227f6ec62178eb",
+      "doi": "10.1016/j.clinph.2022.02.026",
+      "title": "Lack of an association between anticipatory alpha oscillations and attentional selection in children with attention-deficit/hyperactivity disorder",
+      "authors": [
+        "Bingkun Li",
+        "Jialiang Guo",
+        "Chenguang Zhao",
+        "Xiangsheng Luo",
+        "Yuanjun Kong",
+        "Yanbo Chen",
+        "Hongyu Liu",
+        "Li Sun",
+        "Yan Song"
+      ],
+      "year": 2022,
+      "journal": "Clinical Neurophysiology",
+      "citation": "138, 25-37",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1016/j.clinph.2022.02.026"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-41ec4c879c11787b",
+      "doi": "10.1016/j.neuroimage.2023.119902",
+      "title": "Prioritizing flexible working memory representations through retrospective attentional strengthening",
+      "authors": [
+        "Dongwei Li",
+        "Yiqing Hu",
+        "Mengdi Qi",
+        "Chenguang Zhao",
+        "Ole Jensen",
+        "Jing Huang",
+        "Yan Song"
+      ],
+      "year": 2023,
+      "journal": "NeuroImage",
+      "citation": "269, 119902",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1016/j.neuroimage.2023.119902"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-a3e9ede4abda3289",
+      "doi": "10.3389/fnins.2023.1146465",
+      "title": "Neural and behavioral evidence supporting the relationship between habitual exercise and working memory precision in healthy young adults",
+      "authors": [
+        "Xuye Yuan",
+        "Dongwei Li",
+        "Yiqing Hu",
+        "Mengdi Qi",
+        "Yuanjun Kong",
+        "Chenguang Zhao",
+        "Jing Huang",
+        "Yan Song"
+      ],
+      "year": 2023,
+      "journal": "Frontiers in Neuroscience",
+      "citation": "17, 1146465",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.3389/fnins.2023.1146465"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-edddc7ef12432156",
+      "doi": "10.1016/j.isci.2024.109368",
+      "title": "Neurovascular coupling in the attention during visual working memory processes",
+      "authors": [
+        "Hao Zhang",
+        "Yiqing Hu",
+        "Yang Li",
+        "Dongwei Li",
+        "Hanli Liu",
+        "Xiaoli Li",
+        "Yan Song",
+        "Chenguang Zhao"
+      ],
+      "year": 2024,
+      "journal": "iScience",
+      "citation": "27(4), 109368",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1016/j.isci.2024.109368"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-f468198cc549cda5",
+      "doi": "10.1093/cercor/bhae175",
+      "title": "Auditory change detection and visual selective attention: association between MMN and N2pc",
+      "authors": [
+        "Yuanjun Kong",
+        "Chenguang Zhao",
+        "Dongwei Li",
+        "Bingkun Li",
+        "Yiqing Hu",
+        "Hongyu Liu",
+        "Alexandra Woolgar",
+        "Jialiang Guo",
+        "Yan Song"
+      ],
+      "year": 2024,
+      "journal": "Cerebral Cortex",
+      "citation": "34(5), bhae175",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1093/cercor/bhae175"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-d27f78ca6c0c78be",
+      "doi": "10.1002/aur.2974",
+      "title": "Identification and analysis of autism spectrum disorder via large‐scale dynamic functional network connectivity",
+      "authors": [
+        "Wenwen Zhuang",
+        "Hai Jia",
+        "Yunhong Liu",
+        "Jing Cong",
+        "Kai Chen",
+        "Dezhong Yao",
+        "Xiaodong Kang",
+        "Peng Xu",
+        "Tao Zhang"
+      ],
+      "year": 2023,
+      "journal": "Autism Research",
+      "citation": "16(8), 1512-1526",
+      "status": "published",
+      "members": [
+        "jia-hai"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1002/aur.2974",
+        "https://orcid.org/0000-0002-0152-5795"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-a6eb6fd5ba58d38a",
+      "doi": "10.1002/hbm.26209",
+      "title": "Altered default mode network causal connectivity patterns in autism spectrum disorder revealed by Liang information flow analysis",
+      "authors": [
+        "Jing Cong",
+        "Wenwen Zhuang",
+        "Yunhong Liu",
+        "Shunjie Yin",
+        "Hai Jia",
+        "Chanlin Yi",
+        "Kai Chen",
+        "Kaiqing Xue",
+        "Fali Li",
+        "Dezhong Yao",
+        "Peng Xu",
+        "Tao Zhang"
+      ],
+      "year": 2023,
+      "journal": "Human Brain Mapping",
+      "citation": "44(6), 2279-2293",
+      "status": "published",
+      "members": [
+        "jia-hai"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1002/hbm.26209",
+        "https://orcid.org/0000-0002-0152-5795"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-086a85b9ab1e2187",
+      "doi": "10.1038/s44220-026-00711-8",
+      "title": "Developmental benchmarks of executive function reveal sensitive periods for adolescent mental health",
+      "authors": [
+        "Yang Li",
+        "Lirou Tan",
+        "Yinan Duan",
+        "Xiaoyu Xu",
+        "Haoshu Xu",
+        "Mei Yu",
+        "Luxia Jia",
+        "Zhilin Li",
+        "Chenguang Zhao",
+        "Qunlin Chen",
+        "Bart Larsen",
+        "Adam Pines",
+        "Tengfei Wang",
+        "Runsen Chen",
+        "Zaixu Cui"
+      ],
+      "year": 2026,
+      "journal": "Nature Mental Health",
+      "citation": "4(10), 1560-1571",
+      "status": "published",
+      "members": [
+        "li-zhilin",
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s44220-026-00711-8"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-4ce39c295e24c5da",
+      "doi": "10.1016/j.scib.2026.07.051",
+      "title": "Intracranial EEG reveals working memory-related dynamics and connectivity in human white matter",
+      "authors": [
+        "Shen Zhang",
+        "Peng-Hu Wei",
+        "Longzhou Xu",
+        "Chao Zhang",
+        "Na Ao",
+        "Haoshu Xu",
+        "Yanfeng Yang",
+        "Lirou Tan",
+        "Zhilin Li",
+        "Yali Huang",
+        "Jin Li",
+        "Jing Liu",
+        "Yongzhi Shan",
+        "Guoguang Zhao",
+        "Zaixu Cui"
+      ],
+      "year": 2026,
+      "journal": "Science Bulletin",
+      "citation": "71(16), 4218-4228",
+      "status": "published",
+      "members": [
+        "li-zhilin"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1016/j.scib.2026.07.051"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-105695964af8579a",
+      "doi": "10.1101/2025.04.23.649937",
+      "title": "Effect of Transcranial Light Stimulation on the Neurovascular Unit in the Human Brain",
+      "authors": [
+        "Chenguang Zhao",
+        "Zhilin Li",
+        "Zhaohuan Ding",
+        "Keyao Zhang",
+        "Yang Li",
+        "Long Zhang",
+        "Qihong Zou",
+        "Zhibing Gao",
+        "Zaixu Cui",
+        "Xiaoli Li"
+      ],
+      "year": 2025,
+      "journal": "bioRxiv",
+      "citation": "",
+      "status": "preprint",
+      "members": [
+        "zhao-chenguang",
+        "li-zhilin"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1101/2025.04.23.649937"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-97cc24d77ee0d919",
+      "doi": "10.1101/2025.09.18.25335086",
+      "title": "Transcranial Light Stimulation Improves Selective Attention in Children with ADHD",
+      "authors": [
+        "Yongheng Zhao",
+        "Yang Li",
+        "Keyao Zhang",
+        "Zhilin Li",
+        "Yiqing Hu",
+        "Lirou Tan",
+        "Hai Jia",
+        "Shaodi Wang",
+        "Zhibing Gao",
+        "Yan Song",
+        "Xiaoli Li",
+        "Chenguang Zhao",
+        "Aihua Cao"
+      ],
+      "year": 2025,
+      "journal": "medRxiv",
+      "citation": "",
+      "status": "preprint",
+      "members": [
+        "li-zhilin",
+        "jia-hai",
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1101/2025.09.18.25335086"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-997c5be5305c0d08",
+      "doi": "10.2139/ssrn.7162930",
+      "title": "Transcranial Light Stimulation Promotes Neuroplasticity and Enhances Cognitive Training Effects",
+      "authors": [
+        "Shaodi Wang",
+        "Zhilin Li",
+        "Hai Jia",
+        "Keyao Zhang",
+        "Heng Gu",
+        "Qunli Yao",
+        "Xingke Wang",
+        "Taotao Liu",
+        "Xiangyang Guo",
+        "Xiujie Yang",
+        "Gaoxiang Ouyang",
+        "Zaixu Cui",
+        "Xiaoli Li",
+        "Chenguang Zhao"
+      ],
+      "year": 2026,
+      "journal": "SSRN",
+      "citation": "",
+      "status": "preprint",
+      "members": [
+        "li-zhilin",
+        "jia-hai",
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7162930",
+        "https://orcid.org/0000-0002-0152-5795"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-434e1dd5ae569e64",
+      "doi": "10.2139/ssrn.7560350",
+      "title": "A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation",
+      "authors": [
+        "Hai Jia",
+        "Siqi Liu",
+        "Zhilin Li",
+        "Hanxing Li",
+        "Zhibing Gao",
+        "Yun Shen",
+        "Chenguang Zhao"
+      ],
+      "year": 2026,
+      "journal": "SSRN",
+      "citation": "",
+      "status": "preprint",
+      "members": [
+        "jia-hai",
+        "li-zhilin",
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7560350",
+        "https://orcid.org/0000-0002-0152-5795"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-7d2f585cc0310438",
+      "doi": "10.1038/s41598-017-01075-x",
+      "title": "Attentional selection predicts rapid automatized naming ability in Chinese-speaking children with ADHD",
+      "authors": [
+        "Encong Wang",
+        "Meirong Sun",
+        "Ye Tao",
+        "Xiaoyi Gao",
+        "Jialiang Guo",
+        "Chenguang Zhao",
+        "Hui Li",
+        "Qiujin Qian",
+        "Zhanliang Wu",
+        "Yufeng Wang",
+        "Li Sun",
+        "Yan Song"
+      ],
+      "year": 2017,
+      "journal": "Scientific Reports",
+      "citation": "7(1), 939",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41598-017-01075-x"
+      ],
+      "versions": [],
+      "manual": false
+    },
+    {
+      "id": "paper-648ffdfff9889220",
+      "doi": "10.1111/desc.70162",
+      "title": "Atypical Theta and Low Gamma Band Auditory Sampling in Chinese Children With Developmental Dyslexia: An ASSR Study",
+      "authors": [
+        "Jiaru Tang",
+        "Zihan Yang",
+        "Junzhe Wang",
+        "Yaowen Liang",
+        "Chenguang Zhao",
+        "Jiushu Xie",
+        "Guosheng Ding",
+        "Manli Zhang",
+        "Jiuju Wang",
+        "Xin Cui",
+        "Xiujie Yang",
+        "Hua Shu"
+      ],
+      "year": 2026,
+      "journal": "Developmental Science",
+      "citation": "29(3), e70162",
+      "status": "published",
+      "members": [
+        "zhao-chenguang"
+      ],
+      "sources": [
+        "https://api.crossref.org/works/10.1111/desc.70162"
+      ],
+      "versions": [],
+      "manual": false
+    }
+  ]
+}

@@ -71,7 +71,7 @@ def main():
             if q['id'] in s['questions']: lines += [f"- [{q['title']}](../../research/questions/{q['id']}.qmd)"]
         lines += ['', '[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)', '']
         (ROOT/f"library/tpbm/{s['id']}.qmd").write_text('\n'.join(lines),encoding='utf8')
-    index = ['---','title: "经颅光刺激：按问题读"','toc: false','page-layout: full','---','','从一个实验问题出发，把经典研究和后续进展放在一起读。每篇研究保留原文方法、图表和参数。','','[打开研究对比台](tpbm-compare.qmd){.btn .btn-primary}','','::: {.zk-grid}']
+    index = ['---','title: "经颅光刺激：按问题读"','toc: false','page-layout: full','---','','<ol class="zk-steps" aria-label="使用步骤"><li>选择要解决的实验问题；</li><li>读关键研究，查看原文图表；</li><li>将相关研究加入对比。</li></ol>','','[打开研究对比台](tpbm-compare.qmd){.btn .btn-primary}','','::: {.zk-grid}']
     for q in questions:
         assert set(q['studies']) <= set(byid)
         index += ['::: {.zk-card}',f"### [{q['title']}](questions/{q['id']}.qmd)",q['intro'],':::','']

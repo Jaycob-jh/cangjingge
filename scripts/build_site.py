@@ -18,6 +18,7 @@ def main():
     run(sys.executable, 'scripts/build_people.py')
     run(sys.executable, 'scripts/build_literature.py')
     run(sys.executable, 'scripts/build_catalog.py')
+    run(sys.executable, 'scripts/build_publications.py')
     run(sys.executable, 'scripts/build_tpbm.py')
     run(sys.executable, 'scripts/build_tpbm_courses.py')
     run(sys.executable, 'scripts/build_topic_literature.py')

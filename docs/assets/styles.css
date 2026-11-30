@@ -442,3 +442,18 @@ main.content h1, main.content h2, main.content h3 { overflow-wrap: anywhere; }
 .topic-paper p { font-size: .92rem; margin: .5rem 0 0; overflow-wrap: anywhere; }
 .topic-paper-links a { display: inline-block; padding: .35rem 0; }
 .topic-doi { color: #526268; }
+
+/* Short task instructions, shared by catalog, topics and reading pages. */
+.zk-steps{max-width:48rem;margin:.75rem 0 1.25rem;padding-left:1.65em;line-height:1.7;color:#52666a}
+.zk-steps li{padding-left:.15em;margin:.2rem 0;overflow-wrap:anywhere}
+.zk-steps li::marker{content:counter(list-item) "、";font-weight:600;color:#426b64}
+@media(max-width:600px){.zk-steps{font-size:.92rem;margin:.65rem 0 1rem}.zk-steps li{margin:.3rem 0}}
+
+.publication-controls{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:1rem;margin:1.5rem 0 1rem}
+.publication-controls label{font-size:.92rem;font-weight:600;min-width:0}
+.publication-controls input,.publication-controls select{display:block;width:100%;min-width:0;margin-top:.4rem;padding:.65rem .75rem;border:1px solid #b7c9c7;border-radius:.4rem;background:#fff;color:inherit;font:inherit}
+.publication-entry{min-width:0;overflow-wrap:anywhere}
+.publication-entry[hidden]{display:none}
+.publication-meta{font-size:.85rem;color:#52666a;margin-bottom:.5rem}
+.publication-badge{display:inline-block;background:#e9f1ef;color:#275f57;border-radius:.25rem;padding:.15rem .5rem;margin-right:.4rem}
+@media(max-width:600px){.publication-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.publication-controls label:first-child{grid-column:1/-1}}

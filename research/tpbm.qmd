@@ -8,7 +8,7 @@ toc: true
 
 [按参数查证据](tpbm-parameters.qmd){.btn .btn-primary} [对比研究](tpbm-compare.qmd){.btn .btn-outline-secondary} [按问题读论文](tpbm-questions.qmd)
 
-查到相近实验后，可把波长、剂量、假刺激和结果并排看。对比卡标出原文方法或图表的位置。
+<ol class="zk-steps" aria-label="使用步骤"><li>选一个专题或实验问题；</li><li>查相关文献、笔记与参数；</li><li>加入对比，核对原文方法和图表。</li></ol>
 
 ## 经颅光刺激专题
 

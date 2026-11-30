@@ -28,7 +28,7 @@ listing:
 
 ## 完整文献目录 {#catalog-view-title}
 
-默认显示全部文献。可搜题名、作者、期刊、年份或 DOI，也可按方向和细分主题筛选。
+<ol class="zk-steps" aria-label="使用步骤"><li>输入题名、作者或 DOI；</li><li>按研究方向、主题或阅读进度筛选；</li><li>打开文献，查看原文和相关笔记。</li></ol>
 
 ```{=html}
 <div id="catalog-browser">

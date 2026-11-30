@@ -1,34 +1,21 @@
 ---
 title: "学术成果"
-subtitle: "成员发表的论文"
+subtitle: "成员的期刊论文与预印本"
 toc: false
 page-layout: full
 ---
 
-::: {.publication-entry}
-### Transcranial low-level laser stimulation in the near-infrared-II region (1064 nm) for brain safety in healthy humans
+<ol class="zk-steps" aria-label="使用步骤"><li>按成员、发表状态或关键词筛选；</li><li>打开原文，或查看文献卡片与笔记；</li><li>在同一条记录中切换预印本和正式版。</li></ol>
 
-Zhilin Li; Yongheng Zhao; Yiqing Hu; Yang Li; Keyao Zhang; Zhibing Gao; Lirou Tan; Hai Jia; Jing Cong; Hanli Liu; Xiaoli Li; Aihua Cao; Zaixu Cui; Chenguang Zhao.  
-*Brain Stimulation*, 17(6), 1307-1316 (2024).
+```{=html}
+<div class="publication-controls" role="search" aria-label="筛选学术成果">
+<label>检索成果<input id="publication-query" type="search" placeholder="题名、作者、期刊或 DOI"></label>
+<label>成员<select id="publication-member"><option value="">全部成员</option><option value="zhao-chenguang">赵晨光</option><option value="li-zhilin">李智林</option><option value="jia-hai">贾海</option></select></label>
+<label>发表状态<select id="publication-status"><option value="">全部状态</option><option value="published">已发表</option><option value="preprint">预印本</option></select></label>
+</div>
+<p id="publication-count" role="status"></p>
+```
 
-[文献卡片](../library/papers/li-2024-tpbm-safety.qmd) · [DOI: 10.1016/j.brs.2024.11.010](https://doi.org/10.1016/j.brs.2024.11.010) · [成员关联：李智林](../people/li-zhilin.qmd)
-:::
+{{< include _entries.md >}}
 
-::: {.publication-entry}
-### Suppression of distracting inputs by visual-spatial cues is driven by anticipatory alpha activity
-
-Chenguang Zhao; Yuanjun Kong; Dongwei Li; Jing Huang; Lujiao Kong; Xiaoli Li; Ole Jensen; Yan Song.  
-*PLOS Biology*, 21(3), e3002014 (2023).
-
-[文献卡片](../library/papers/zhao-2023-alpha-attention.qmd) · [DOI: 10.1371/journal.pbio.3002014](https://doi.org/10.1371/journal.pbio.3002014) · [成员关联：赵晨光](../people/zhao-chenguang.qmd)
-:::
-
-::: {.publication-entry}
-### A Model Combining Multi Branch Spectral-Temporal CNN, Efficient Channel Attention, and LightGBM for MI-BCI Classification
-
-Hai Jia; Shiqi Yu; Shunjie Yin; Lanxin Liu; Chanlin Yi; Kaiqing Xue; Fali Li; Dezhong Yao; Peng Xu; Tao Zhang.  
-*IEEE Transactions on Neural Systems and Rehabilitation Engineering*, 31, 1311-1320 (2023).
-
-[文献卡片](../library/papers/jia-2023-mi-bci.qmd) · [DOI: 10.1109/tnsre.2023.3243992](https://doi.org/10.1109/tnsre.2023.3243992) · [成员关联：贾海](../people/jia-hai.qmd)
-:::
-
+<script src="../assets/publications.js"></script>

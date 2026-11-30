@@ -31,7 +31,7 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
     </section>
   </div>
   <section id="parameter-picked" class="selection-tray" aria-label="已选实验组对比"></section>
-  <details id="parameter-help" class="tool-help"><summary>参数、疗程与原文定位怎么看？</summary><p>结果按具体实验组和治疗阶段列出；尚未拆组的文献另列。展开卡片可以查看全部参数及出处。</p><p>每周次数、持续周数和总次数可分别筛选，方案规定与实际完成分开。峰值/平均值、头皮/脑内剂量、点亮/运行时间的区别在“参数口径”中选择。</p></details>
+  <details id="parameter-help" class="tool-help"><summary>参数、疗程与原文定位怎么看？</summary><ol class="zk-steps" aria-label="使用步骤"><li>展开实验组，查看参数、治疗阶段和出处；</li><li>按每周次数、周数或总次数筛选，区分方案与实际完成；</li><li>在“参数口径”中选择峰值或平均值、头皮或脑内剂量、点亮或运行时间。</li></ol></details>
 </section></div>
 <script type="module" src="../assets/tpbm-parameters.js?v=20261130-daily1"></script>
 ```

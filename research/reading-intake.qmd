@@ -5,7 +5,7 @@ toc: false
 css: ../assets/reading-intake.css
 ---
 
-用 DOI 查重、补题录，也可以读取本机 PDF，按实验组整理参数和结果。免费使用，无需模型。
+<ol class="zk-steps" aria-label="使用步骤"><li>输入 DOI 或读取本机 PDF；</li><li>核对书目，按实验组整理参数和结果；</li><li>下载草稿，稍后继续编辑。</li></ol>
 
 [查证据](ask.qmd) · [查参数](tpbm-parameters.qmd) · [研究对比](tpbm-compare.qmd)
 

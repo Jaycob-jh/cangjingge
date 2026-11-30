@@ -13,6 +13,10 @@ page-layout: full
 [浏览光刺激文献](../library/index.html?topic=02&subtopic=02.04){.btn .btn-outline-secondary}
 :::
 
+## 怎样找专题
+
+<ol class="zk-steps" aria-label="使用步骤"><li>选择感兴趣的研究问题；</li><li>读相关文献和论文笔记；</li><li>查实验参数，或把研究加入对比。</li></ol>
+
 ## 经颅光刺激专题
 
 ::: {.zk-grid}
