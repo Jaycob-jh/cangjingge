@@ -457,3 +457,25 @@ main.content h1, main.content h2, main.content h3 { overflow-wrap: anywhere; }
 .publication-meta{font-size:.85rem;color:#52666a;margin-bottom:.5rem}
 .publication-badge{display:inline-block;background:#e9f1ef;color:#275f57;border-radius:.25rem;padding:.15rem .5rem;margin-right:.4rem}
 @media(max-width:600px){.publication-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.publication-controls label:first-child{grid-column:1/-1}}
+
+/* Profile publications use the shared curated DOI/member registry. */
+.zk-member-publications{margin:2.5rem 0}
+.zk-member-publications-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.75rem}
+.zk-member-publications-heading h2{font-size:1.5rem;margin:0}
+.zk-member-publications-heading>a{font-size:.9rem}
+.zk-publication-jump{display:flex;flex-wrap:wrap;gap:.65rem;margin:1rem 0 1.5rem}
+.zk-publication-jump a{display:inline-flex;gap:.5rem;align-items:center;padding:.5rem .8rem;border:1px solid #cedbd7;border-radius:.35rem;text-decoration:none}
+.zk-publication-jump span{font-size:.85em;color:#617570}
+.zk-member-publication-group{scroll-margin-top:6rem;margin:1.5rem 0 2rem}
+.zk-member-publication-group>h3{font-family:inherit;font-size:1.15rem;margin:0 0 1rem}
+.zk-member-publication-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.zk-member-publication{padding:1.25rem;border:1px solid #d4dfdc;border-radius:.4rem;background:#fff;min-width:0;overflow-wrap:anywhere}
+.zk-member-publication h4{font-family:inherit;font-size:1rem;line-height:1.55;margin:0 0 .65rem}
+.zk-member-publication h4 a{text-decoration:none}
+.zk-member-publication p{font-size:.85rem;line-height:1.6;margin:.4rem 0;color:#5f7570}
+.zk-member-publication-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin-top:.65rem;font-size:.9rem}
+.zk-member-publication-links a{padding:.3rem 0}
+.zk-publication-versions,.zk-publication-introduction{font-size:.85rem;margin-top:.8rem}
+.zk-publication-versions summary,.zk-publication-introduction summary{cursor:pointer;padding:.25rem 0}
+.zk-publication-versions ul{padding-left:1.2rem;margin:.5rem 0 0}
+@media(max-width:767px){.zk-member-publication-grid{grid-template-columns:1fr}.zk-member-publication{padding:1rem}.zk-member-publications{margin:1.75rem 0}.zk-publication-jump a{padding:.5rem .65rem}}

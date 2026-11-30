@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Quarto team/profile pages from a single human-editable JSON file.
+"""Generate profiles from people.json and link their curated publications and notes.
 
 No network, paid services, or third-party Python dependencies are needed.
 Run `python scripts/build_people.py` before `quarto render`.
@@ -10,6 +10,7 @@ import html
 import json
 from pathlib import Path
 import re
+from member_publications import load_publication_context, profile_publications
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data' / 'people.json'
@@ -46,7 +47,7 @@ def render_items(items: list, empty: str) -> str:
         return f'<p class="zk-field-pending">{esc(empty)}</p>'
     return '<ul class="zk-profile-list">' + ''.join(f'<li>{esc(x)}</li>' for x in items) + '</ul>'
 
-def optional_profile_sections(member: dict) -> str:
+def optional_profile_sections(member: dict, linked_publications: bool = False) -> str:
     sections = [
         ("TOPICS", "参与的知识专题", member.get('topics', [])),
         ("CONTRIBUTIONS", "文献整理与札记", member.get('contributions', [])),
@@ -56,7 +57,7 @@ def optional_profile_sections(member: dict) -> str:
     ]
     return "\n".join(
         f'<section class="zk-profile-section"><span class="zk-eyebrow">{marker}</span><h2>{title}</h2>{render_items(items, "")}</section>'
-        for marker, title, items in sections if items
+        for marker, title, items in sections if items and not (marker == "PUBLICATIONS" and linked_publications)
     )
 
 
@@ -70,12 +71,14 @@ def profile_sources(member: dict) -> str:
     return '<details class="zk-profile-sources"><summary>资料与图片来源</summary>' + links + '</details>'
 
 
-def profile_page(member: dict, group: dict) -> str:
+def profile_page(member: dict, group: dict, publication_context=None) -> str:
     name, slug = esc(member['name']), member['id']
     pos = esc(member['position'])
     en = esc(member.get('name_en') or '')
     bio = esc(member.get('bio') or '')
-    sections = optional_profile_sections(member)
+    context = publication_context if publication_context is not None else load_publication_context(ROOT)
+    publications = profile_publications(member, *context)
+    sections = optional_profile_sections(member, bool(publications))
     photo = portrait(member, large=True)
     position_head = esc(group['subtitle'])
     about = f'''<div class="zk-profile-page zk-wide" role="main">
@@ -93,6 +96,7 @@ def profile_page(member: dict, group: dict) -> str:
   </div>
 </header>
 {f'<div class="zk-profile-sections">{sections}</div>' if sections else ''}
+{publications}
 {profile_sources(member)}
 </div>'''
     return frontmatter(member['name'], member['position']) + '```{=html}\n' + about + '\n```\n'
@@ -120,6 +124,7 @@ def person_card(member: dict) -> str:
 
 def main() -> None:
     data = json.loads(DATA.read_text(encoding='utf-8'))
+    publication_context = load_publication_context(ROOT)
     groups = {g['id']: g for g in data['groups']}
     members = data['members']
     if len({m['id'] for m in members}) != len(members):
@@ -180,7 +185,7 @@ def main() -> None:
     OUT.mkdir(exist_ok=True)
     (OUT / 'index.qmd').write_text(frontmatter('阁中学人', 'People · 知识共建者')+'```{=html}\n'+'\n'.join(html_parts)+'\n```\n',encoding='utf-8')
     for member in members:
-        (OUT / f"{member['id']}.qmd").write_text(profile_page(member, groups[member['group']]),encoding='utf-8')
+        (OUT / f"{member['id']}.qmd").write_text(profile_page(member, groups[member['group']], publication_context),encoding='utf-8')
     print(f'已由 data/people.json 生成 {len(members)} 份成员页 + 团队目录')
 
 if __name__ == '__main__':
