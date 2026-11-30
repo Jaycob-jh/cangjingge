@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "studies": [
     {
       "id": "tian-2016",
@@ -5050,6 +5050,10 @@
         "s": {
           "label": "结果｜记忆、药物和伴随因素",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#:~:text=Neuropsychological%20test%20results"
+        },
+        "schedule": {
+          "label": "结果｜病例1和病例2的照射安排",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s004"
         }
       },
       "fields": {
@@ -5082,8 +5086,8 @@
           "source": "m"
         },
         "duration": {
-          "value": "P1 初期每周 8 次后继续，转每晚居家；P2 每点 7→10 分钟，逐周增加，测验于 9 个月",
-          "source": "p2"
+          "value": "病例1最初8周每周1次，门诊治疗7个月后改在家中照射。病例2从每点7分钟逐周增加至10分钟，9个月时复测。",
+          "source": "schedule"
         },
         "dose": {
           "value": "P1 初期 8→20 J/cm²/点；圆形居家头通常 13.3 J/cm²/点；文中脑皮层剂量属估计",
@@ -5340,7 +5344,7 @@
         },
         {
           "source": "r2",
-          "text": "图 4：亚急性至约 3 个月，假刺激组 13 对连接增强；后期两组变化差未达 FDR 显著。"
+          "text": "图4和补充表 S2：亚急性期至约3个月，真光组10对脑区连接增强，假刺激组13对增强。两组在这段时间的连接变化差异未达 FDR 校正显著。"
         },
         {
           "source": "s",
@@ -5838,8 +5842,8 @@
           "source": "d"
         },
         "design": {
-          "value": "随机双盲平行假刺激，既有治疗稳定，按 BOCF、LOCF、完成者分别分析",
-          "source": "d"
+          "value": "随机、双盲、平行假刺激对照；分别按 BOCF、LOCF 和完成者分析。3名受试者中途改变精神科治疗，这3人的终点取变更前最后一次评估。",
+          "source": "m"
         },
         "wavelength": {
           "value": "823 nm",
@@ -6711,7 +6715,7 @@
           "source": "m"
         },
         "irradiance": {
-          "value": "100mW；表1孔径处3.57W/cm²，不当皮层辐照度",
+          "value": "功率100 mW。表1的孔径处和照射处辐照度均印为0.0357 mW/cm²；用表内功率0.1 W除以光斑面积0.028 cm²，得到约3.57 W/cm²。两者不符，辐照度待核。",
           "source": "t"
         },
         "spot": {
@@ -6731,7 +6735,7 @@
           "source": "m"
         },
         "readout": {
-          "value": "开放场、Barnes迷宫、高架十字、避暗及炎症指标",
+          "value": "开放场、Barnes迷宫、高架十字迷宫、跳台抑制性回避任务及炎症指标",
           "source": "r"
         },
         "timing": {

@@ -1,5 +1,5 @@
-import {parseScopeQuery} from './parameter-scope.mjs?v=20261201-timing';
-import {parseCourseQuery} from './tpbm-course.mjs?v=20261201-timing';
+import {parseScopeQuery} from './parameter-scope.mjs?v=20261201-site-time';
+import {parseCourseQuery} from './tpbm-course.mjs?v=20261201-site-time';
 const targetNames = {'前额叶':'prefrontal','运动皮层':'motor cortex','顶叶':'parietal','枕叶':'occipital','海马':'hippocamp','头皮':'scalp'};
 const targetAliases = {...targetNames, '中央后回':'postcentral', '楔前叶':'precuneus', '背外侧前额叶':'dorsolateral prefrontal', '颅骨':'skull', '额部':'forehead', '前额':'forehead', '额':'forehead', 'M1':'motor cortex', ...Object.fromEntries(['Fp1','Fp2','Fpz','F3','F4','Fz','C3','C4','Cz'].map(k=>[k,k.toLowerCase()]))};
 const sideTerms = {
@@ -57,12 +57,13 @@ export function normalizeQueryText(text) {
     .replace(/(?:小于等于|小于或等于|不大于|不多于)/g,'≤')
     .replace(/少于|不到/g,'<').replace(/多于/g,'>');
   text=text.replace(new RegExp('百分之(['+cn+'0-9.]+)','g'),(_,v)=>number(v)+'%');
-  const unit='纳米|毫瓦|瓦特|瓦|焦耳|分钟|秒|小时|赫兹|次|周|星期|天|日|nm|mW|W|Hz|%';
+  const unit='纳米|毫瓦|瓦特|瓦|焦耳|分钟|分(?=[零〇一二两三四五六七八九十百千0-9])|秒|小时|赫兹|次|周|星期|天|日|nm|mW|W|Hz|%';
   text=text.replace(new RegExp('(['+cn+']+)(?:\\s*([到至–—~～-])\\s*(['+cn+']+))?(?=\\s*(?:'+unit+'))','g'),(_,a,op,b)=>number(a)+(b?'–'+number(b):''));
   text=text.replace(/半小时/g,'30分钟').replace(/单次照射|单次刺激/g,'1次照射');
   text=text.replace(/平方厘米/g,'cm2').replace(/毫瓦/g,'mW').replace(/瓦特|瓦/g,'W').replace(/焦耳/g,'J');
   text=text.replace(/每\s*cm2\s*(\d+(?:\.\d+)?)\s*(mW|W|J)/gi,'$1$2/cm2').replace(/(mW|W|J)\s*每\s*cm2/gi,'$1/cm2');
   text=text.replace(/(\d+(?:\.\d+)?)\s*小时/g,(_,v)=>String(Number(v)*60)+'分钟');
+  text=text.replace(/(\d+)\s*分(?:钟)?\s*(\d+(?:\.\d+)?)\s*秒/g,(_,minutes,seconds)=>String(Number(minutes)*60+Number(seconds))+'秒');
   const convert=(value,scale)=>value.split(/\s*[-–—~～至到]\s*/).map(v=>String(Number((Number(v)*scale).toPrecision(12)))).join('–');
   text=text.replace(/(\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?)\s*W(?![a-z])/g,(_,v)=>convert(v,1000)+'mW')
     .replace(/(\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?)\s*(?:秒|seconds?\b|s\b)/gi,(_,v)=>convert(v,1/60)+'分钟');

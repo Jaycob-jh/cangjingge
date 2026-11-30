@@ -1,6 +1,6 @@
-import {scopeOptions,entryScopeMatches,parseScopeQuery,maskScopeLanguage,scopedCardHints} from './parameter-scope.mjs?v=20261201-timing';
-import {common,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings} from './tpbm-query.mjs?v=20261201-timing';
-import {parseCourseQuery,sourceURL,courseNumeric,courseSelectors,courseKeys} from './tpbm-course.mjs?v=20261201-timing';
+import {scopeOptions,entryScopeMatches,parseScopeQuery,maskScopeLanguage,scopedCardHints} from './parameter-scope.mjs?v=20261201-site-time';
+import {common,range,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings} from './tpbm-query.mjs?v=20261201-site-time';
+import {parseCourseQuery,sourceURL,courseNumeric,courseSelectors,courseKeys} from './tpbm-course.mjs?v=20261201-site-time';
 const fields={subject:'Subject_Type',health:'Health_Status',mode:'Light_Mode',control:'Control_Type',temperature:'Temperature_Measured',target:'Target',wave:'Wavelength_nm',power:'Power_mW',irradiance:'Irradiance_mW_cm2',dose:'Fluence_J_cm2',duration:'Duration_min',frequency:'Pulse_Frequency_Hz',duty:'Duty_Cycle_pct',spot:'Spot_Area_cm2',sessions:'Total_Sessions'};
 Object.assign(fields,Object.fromEntries([...Object.entries(courseNumeric),...Object.entries(courseSelectors)].map(([k,v])=>[k,v[1]])));
 const numeric=new Set(['wave','power','irradiance','dose','duration','frequency','duty','spot','sessions',...Object.keys(courseNumeric)]);
@@ -117,10 +117,20 @@ function documentParameterClues(study,indexPaper,variant){
 export function rowMatches(paper,entries,filters){
  const requested=new Set(Object.keys(filters).filter(k=>!Object.hasOwn(scopeOptions,k)));
  for(const[key,spec]of Object.entries(scopeOptions))if(filters[key])requested.add(spec.quantity);
- return [...requested].every(key=>key==='paper'
-  ? [paper.title,paper.id,paper.doi,paper.author].join(' ').toLowerCase().includes(filters[key].toLowerCase())
-  : entries.some(item=>item.field===fields[key] && entryScopeMatches(item,key,filters) && (!filters[key] || (numeric.has(key)?numericMatches(item.value,filters[key]):key==='target'?targetMatches(item.value,filters[key]):categoryMatches(fields[key],item.value,filters[key])))));
-
+ return [...requested].every(key=>{
+  const filter=filters[key];
+  if(key==='paper')return [paper.title,paper.id,paper.doi,paper.author].join(' ').toLowerCase().includes(filter.toLowerCase());
+  return entries.some(item=>{
+   if(item.field!==fields[key] || !entryScopeMatches(item,key,filters))return false;
+   if(item.summary_only){
+    const asked=filter && range(filter),reported=range(item.value);
+    return Boolean(asked && reported && asked[0]===reported[0] && asked[1]===reported[1]);
+   }
+   if(!filter)return true;
+   if(numeric.has(key))return numericMatches(item.value,filter);
+   return key==='target'?targetMatches(item.value,filter):categoryMatches(fields[key],item.value,filter);
+  });
+ });
 }
 function cardContainsSimpleParameter(study,variant){
  const keys=Object.keys(variant);if(keys.length!==1)return false;const key=keys[0],query=variant[key];

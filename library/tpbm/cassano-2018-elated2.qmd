@@ -24,7 +24,7 @@ Transcranial Photobiomodulation for the Treatment of Major Depressive Disorder. 
 ```{=html}
 <dl class="tp-study-fields">
 <div><dt>研究对象</dt><dd>21 人随机，真光 10、假照射 11；13 人完成八周<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s008" target="_blank" rel="noopener">对象及分析集</a></dd></div>
-<div><dt>研究设计</dt><dd>随机双盲平行假刺激，既有治疗稳定，按 BOCF、LOCF、完成者分别分析<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s008" target="_blank" rel="noopener">对象及分析集</a></dd></div>
+<div><dt>研究设计</dt><dd>随机、双盲、平行假刺激对照；分别按 BOCF、LOCF 和完成者分析。3名受试者中途改变精神科治疗，这3人的终点取变更前最后一次评估。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005" target="_blank" rel="noopener">方法，照射与剂量</a></dd></div>
 <div><dt>波长</dt><dd>823 nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005" target="_blank" rel="noopener">方法，照射与剂量</a></dd></div>
 <div><dt>连续光 / 脉冲</dt><dd>连续光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005" target="_blank" rel="noopener">方法，照射与剂量</a></dd></div>
 <div><dt>照射位置</dt><dd>双侧同时照射 F3/F4 或其附近，部分 Fp1/Fp2，位置见表 1<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005" target="_blank" rel="noopener">方法，照射与剂量</a></dd></div>

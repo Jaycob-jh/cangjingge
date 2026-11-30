@@ -6,12 +6,18 @@ const origin=p=>p.doi?'https://doi.org/'+encodeURI(p.doi):'https://pubmed.ncbi.n
 export function sourceURL(item,paper){return /^https:\/\//i.test(item.source_url||'')?item.source_url:/^PMC\d+$/.test(item.source_pmc||'')?'https://pmc.ncbi.nlm.nih.gov/articles/'+item.source_pmc+'/':/^\d+$/.test(item.source_pmid||'')?'https://pubmed.ncbi.nlm.nih.gov/'+item.source_pmid+'/':origin(paper);}
 
 export function courseValue(item){
+ if(item.summary_only)return item.value+(item.field==='Duration_min'?' 分钟':'')+'（各阶段范围）';
  if(item.field==='Duration_min'){
   const minutes=Number(item.value),seconds=minutes*60;
-  const wholeSeconds=minutes>0&&minutes<1&&Math.abs(seconds-Math.round(seconds))<1e-8;
-  const time=wholeSeconds?Math.round(seconds)+' 秒':item.value+' 分钟';
-  const basis={on:'累计点亮',elapsed:'总历时',on_and_elapsed:'全程出光'}[item.durationBasis];
+  const shortTime=minutes>0 && minutes<1;
+  const mixed=minutes>=1 && !Number.isInteger(minutes) && Math.abs(seconds-Math.round(seconds))<1e-7;
+  const time=shortTime?Number(seconds.toPrecision(8))+' 秒':mixed?Math.floor(Math.round(seconds)/60)+' 分 '+Math.round(seconds)%60+' 秒':item.value+' 分钟';
+  const basis={on:'累计点亮',elapsed:'总历时',per_site:'每个照射点',on_and_elapsed:'全程出光'}[item.durationBasis];
   return (basis?basis+' ':'')+time+(item.kind==='Calculated'?'（按方案计算）':'');
+ }
+ if(item.field==='Fluence_J_cm2' && item.dosePlane){
+  const plane={surface:'表面',brain:'脑内',brain_estimated:'估算脑内',brain_measured:'实测脑内'}[item.dosePlane];
+  if(plane)return plane+' '+item.value;
  }
  const labels={Session_Count_Basis:{Planned:'方案规定',Completed:'实际完成'},Intervention_Arm:{Active:'主动光',Sham:'假刺激',Comparator:'其他对照'},Subject_Type:{Human:'人体',Animal:'动物',Cell:'细胞'},Health_Status:{Healthy:'健康',Disease:'疾病',Mixed:'混合人群'},Light_Mode:{CW:'连续光',PW:'脉冲光'}};
  return labels[item.field]?.[item.value]||item.value;
@@ -47,6 +53,7 @@ export function parseCourseQuery(text){
  if(total)filters.sessions=op(total[1])+total[2].replace(/\s+/g,'');
  if(!total){const counts=[...masked.matchAll(new RegExp('('+cmp+')?\\s*('+num+')\\s*次','g'))];if(counts.length===1)filters.sessions=op(counts[0][1])+counts[0][2].replace(/\s+/g,'');else if(counts.length>1 && spans.length)errors.push('多个总次数请分别查询');}
  const completedCount=new RegExp('(?:实际|已经|已)\\s*(?:完成|接受|做过|照射)(?:了)?(?:的)?\\s*(?:(?:总次数(?:为)?\\s*)?(?:'+cmp+')?\\s*'+num+'\\s*次|总次数)|实际(?:的)?\\s*总次数','i').test(text);
+ if(/(?:实际|已经|已)\s*(?:完成|接受)(?:了)?\s*(?:至少|约)?\s*\d+(?:\.\d+)?\s*(?:分钟|min\b|秒|小时)/i.test(text))errors.push('实际完成情况按次数登记。查询时长请用方案时间，或改查实际完成几次。');
  const plannedPrefix='(?:(?:计划|方案)(?:规定)?|规定)';
  const plannedCount=new RegExp(plannedPrefix+'(?:的)?\\s*(?:(?:总共|总计|总次数(?:为)?|共)\\s*)?(?:'+cmp+')?\\s*'+num+'\\s*次|'+plannedPrefix+'(?:的)?\\s*总次数','i').test(text);
  if(completedCount&&plannedCount)errors.push('实际完成与方案规定次数口径不能混合，请分别查询');

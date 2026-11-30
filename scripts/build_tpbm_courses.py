@@ -54,8 +54,10 @@ def validate(data,studies,base):
         completed=basis_entries[0]['value']=='Completed'
         if arm['emission']=='none' and fields&{'Wavelength_nm','Fluence_J_cm2','Irradiance_mW_cm2','Power_mW'}: raise ValueError('不出光假刺激不能借用主动组出光参数')
         for item in entries:
+            if 'summary_only' in item and (item['summary_only'] is not True or item['field'] not in {'Fluence_J_cm2','Duration_min'} or not re.fullmatch(r'\d+(?:\.\d+)?[–-]\d+(?:\.\d+)?',item['value'])):
+                raise ValueError('跨阶段范围只作说明，须为剂量或时长的数值范围')
             if 'durationBasis' in item:
-                if item['field']!='Duration_min' or item['durationBasis'] not in {'elapsed','on','on_and_elapsed'}:
+                if item['field']!='Duration_min' or item['durationBasis'] not in {'elapsed','on','on_and_elapsed','per_site'}:
                     raise ValueError('时长口径必须对应时长字段及已核实的类型')
                 if arm['emission']=='none' and item['durationBasis']!='elapsed' and float(item['value'])>0:
                     raise ValueError('不出光的组不能记录正的点亮时长')

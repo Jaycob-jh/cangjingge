@@ -389,7 +389,8 @@
           "source_note": "正文按时长递增约40/50/60 J/cm²，范围表示方案内不同暴露；不是8周恒定60。摘要另报上限65.2，未替换原有记录。",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "elated2-active-plan"
+          "course_plan_id": "elated2-active-plan",
+          "summary_only": true
         },
         {
           "field": "Duration_min",
@@ -400,7 +401,8 @@
           "source_note": "设备运行20至30分钟，随方案调整，不是恒定30分钟。",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "elated2-active-plan"
+          "course_plan_id": "elated2-active-plan",
+          "summary_only": true
         },
         {
           "field": "Light_Mode",
@@ -5576,11 +5578,13 @@
           "value": "4",
           "source_url": "https://doi.org/10.1016/j.neurobiolaging.2017.06.025",
           "where": "原文PDF第2页§2.2–2.3、图1｜分组和6周治疗",
-          "source_note": "",
+          "source_note": "方法 2.3：在新鲜离体头皮和颅骨上测透射，折算每次到达皮层表面的面剂量。",
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "salehpour2017-660-4"
+          "course_plan_id": "salehpour2017-660-4",
+          "dosePlane": "brain_estimated",
+          "doseBasis": "average"
         },
         {
           "field": "Light_Mode",
@@ -5720,11 +5724,13 @@
           "value": "8",
           "source_url": "https://doi.org/10.1016/j.neurobiolaging.2017.06.025",
           "where": "原文PDF第2页§2.2–2.3、图1｜分组和6周治疗",
-          "source_note": "",
+          "source_note": "方法 2.3：在新鲜离体头皮和颅骨上测透射，折算每次到达皮层表面的面剂量。",
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "salehpour2017-660-8"
+          "course_plan_id": "salehpour2017-660-8",
+          "dosePlane": "brain_estimated",
+          "doseBasis": "average"
         },
         {
           "field": "Light_Mode",
@@ -5864,11 +5870,13 @@
           "value": "4",
           "source_url": "https://doi.org/10.1016/j.neurobiolaging.2017.06.025",
           "where": "原文PDF第2页§2.2–2.3、图1｜分组和6周治疗",
-          "source_note": "",
+          "source_note": "方法 2.3：在新鲜离体头皮和颅骨上测透射，折算每次到达皮层表面的面剂量。",
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "salehpour2017-810-4"
+          "course_plan_id": "salehpour2017-810-4",
+          "dosePlane": "brain_estimated",
+          "doseBasis": "average"
         },
         {
           "field": "Light_Mode",
@@ -6008,11 +6016,13 @@
           "value": "8",
           "source_url": "https://doi.org/10.1016/j.neurobiolaging.2017.06.025",
           "where": "原文PDF第2页§2.2–2.3、图1｜分组和6周治疗",
-          "source_note": "",
+          "source_note": "方法 2.3：在新鲜离体头皮和颅骨上测透射，折算每次到达皮层表面的面剂量。",
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "salehpour2017-810-8"
+          "course_plan_id": "salehpour2017-810-8",
+          "dosePlane": "brain_estimated",
+          "doseBasis": "average"
         },
         {
           "field": "Light_Mode",
@@ -6168,6 +6178,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "naeser2023-office-plan"
+        },
+        {
+          "field": "Duration_min",
+          "value": "22–40",
+          "where": "方法 Treatment parameters｜首轮门诊全程约22至40分钟",
+          "source_url": "https://doi.org/10.3233/adr-220022",
+          "kind": "Direct",
+          "source_note": "作者报告的近似范围。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2023-office-plan",
+          "durationBasis": "elapsed"
         }
       ]
     },
@@ -33167,7 +33189,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "covid2023-head"
+          "course_plan_id": "covid2023-head",
+          "durationBasis": "on_and_elapsed"
         },
         {
           "field": "Wavelength_nm",
@@ -33220,6 +33243,40 @@
           "source_url": "https://doi.org/10.1002/jbio.202200391",
           "source_note": "",
           "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "covid2023-head"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "12",
+          "where": "原文 PDF 第1页摘要及第3页方法｜头盔组",
+          "source_url": "https://doi.org/10.1002/jbio.202200391",
+          "kind": "Direct",
+          "source_note": "两组的方案均为12次。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "covid2023-head"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "20.2",
+          "where": "原文 PDF 第1页摘要及第3页方法｜头盔组",
+          "source_url": "https://doi.org/10.1002/jbio.202200391",
+          "kind": "Direct",
+          "source_note": "原文给出治疗表面每次面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "covid2023-head",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "100",
+          "where": "原文 PDF 第1页摘要及第3页方法｜头盔组",
+          "source_url": "https://doi.org/10.1002/jbio.202200391",
+          "kind": "Direct",
+          "source_note": "",
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "covid2023-head"
@@ -33311,7 +33368,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "covid2023-body"
+          "course_plan_id": "covid2023-body",
+          "durationBasis": "on_and_elapsed"
         },
         {
           "field": "Irradiance_mW_cm2",
@@ -33375,6 +33433,40 @@
           "source_url": "https://doi.org/10.1002/jbio.202200391",
           "source_note": "",
           "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "covid2023-body"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "12",
+          "where": "原文 PDF 第1页摘要及第3页方法｜全身光床组",
+          "source_url": "https://doi.org/10.1002/jbio.202200391",
+          "kind": "Direct",
+          "source_note": "两组的方案均为12次。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "covid2023-body"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "20.2",
+          "where": "原文 PDF 第1页摘要及第3页方法｜全身光床组",
+          "source_url": "https://doi.org/10.1002/jbio.202200391",
+          "kind": "Direct",
+          "source_note": "原文给出治疗表面每次面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "covid2023-body",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "100",
+          "where": "原文 PDF 第1页摘要及第3页方法｜全身光床组",
+          "source_url": "https://doi.org/10.1002/jbio.202200391",
+          "kind": "Direct",
+          "source_note": "",
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "covid2023-body"
@@ -33466,7 +33558,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "aphasia2023-cluster"
+          "course_plan_id": "aphasia2023-cluster",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",
@@ -33508,6 +33601,51 @@
           "source_url": "https://doi.org/10.1089/photob.2022.0024",
           "source_note": "",
           "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "aphasia2023-cluster"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1",
+          "where": "原文 PDF 第3页｜方法 Part 1 与图1，八处各照60秒",
+          "source_url": "https://doi.org/10.1089/photob.2022.0024",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "aphasia2023-cluster",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "200",
+          "where": "原文 PDF 第3页｜方法 Part 1 与图1，手持灯头",
+          "source_url": "https://doi.org/10.1089/photob.2022.0024",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "aphasia2023-cluster"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "12",
+          "where": "原文 PDF 第3页｜方法 Part 1 与图1，手持灯头",
+          "source_url": "https://doi.org/10.1089/photob.2022.0024",
+          "kind": "Direct",
+          "source_note": "每点60秒，原文为每分钟12 J/cm²。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "aphasia2023-cluster"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "4.9",
+          "where": "原文 PDF 第3页｜方法 Part 1 与图1，手持灯头",
+          "source_url": "https://doi.org/10.1089/photob.2022.0024",
+          "kind": "Direct",
+          "source_note": "",
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "aphasia2023-cluster"
@@ -33599,7 +33737,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "aphasia2023-helmet"
+          "course_plan_id": "aphasia2023-helmet",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",
@@ -33619,6 +33758,28 @@
           "source_url": "https://doi.org/10.1089/photob.2022.0024",
           "source_note": "",
           "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "aphasia2023-helmet"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "24",
+          "where": "原文 PDF 第3页｜方法 Part 2 与图2，头盔联合言语训练",
+          "source_url": "https://doi.org/10.1089/photob.2022.0024",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "aphasia2023-helmet"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "28.8",
+          "where": "原文 PDF 第3页｜方法 Part 2 与图2，头盔联合言语训练",
+          "source_url": "https://doi.org/10.1089/photob.2022.0024",
+          "kind": "Direct",
+          "source_note": "头盔阶段。",
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "aphasia2023-helmet"
@@ -34397,7 +34558,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "naeser2019-a"
+          "course_plan_id": "naeser2019-a",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Fluence_J_cm2",
@@ -34439,6 +34601,29 @@
           "source_url": "https://doi.org/10.1089/photob.2019.4630",
           "source_note": "",
           "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2019-a"
+        },
+        {
+          "field": "Duration_min",
+          "value": "12.183333333333334",
+          "where": "原文 PDF 第5页，表2｜方案A，每个灯头位置的时长",
+          "source_url": "https://doi.org/10.1089/photob.2019.4630",
+          "kind": "Converted",
+          "source_note": "表2分别报告每点和整次的时间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2019-a",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "146",
+          "where": "原文 PDF 第5页，表2｜方案A，脉冲模式",
+          "source_url": "https://doi.org/10.1089/photob.2019.4630",
+          "kind": "Direct",
+          "source_note": "",
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "naeser2019-a"
@@ -34563,7 +34748,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "naeser2019-b"
+          "course_plan_id": "naeser2019-b",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Fluence_J_cm2",
@@ -34605,6 +34791,29 @@
           "source_url": "https://doi.org/10.1089/photob.2019.4630",
           "source_note": "",
           "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2019-b"
+        },
+        {
+          "field": "Duration_min",
+          "value": "36.55",
+          "where": "原文 PDF 第5页，表2｜方案B，每个灯头位置的时长",
+          "source_url": "https://doi.org/10.1089/photob.2019.4630",
+          "kind": "Converted",
+          "source_note": "表2分别报告每点和整次的时间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2019-b",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "146",
+          "where": "原文 PDF 第5页，表2｜方案B，脉冲模式",
+          "source_url": "https://doi.org/10.1089/photob.2019.4630",
+          "kind": "Direct",
+          "source_note": "",
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "naeser2019-b"
@@ -34729,7 +34938,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "naeser2019-c"
+          "course_plan_id": "naeser2019-c",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Fluence_J_cm2",
@@ -34774,6 +34984,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "naeser2019-c"
+        },
+        {
+          "field": "Duration_min",
+          "value": "9.75",
+          "where": "原文 PDF 第5页，表2｜方案C，每个灯头位置的时长",
+          "source_url": "https://doi.org/10.1089/photob.2019.4630",
+          "kind": "Converted",
+          "source_note": "表2分别报告每点和整次的时间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2019-c",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -34895,7 +35117,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "naeser2019-d"
+          "course_plan_id": "naeser2019-d",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Fluence_J_cm2",
@@ -34940,6 +35163,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "naeser2019-d"
+        },
+        {
+          "field": "Duration_min",
+          "value": "19.5",
+          "where": "原文 PDF 第5页，表2｜方案D，每个灯头位置的时长",
+          "source_url": "https://doi.org/10.1089/photob.2019.4630",
+          "kind": "Converted",
+          "source_note": "表2分别报告每点和整次的时间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2019-d",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -35050,7 +35285,9 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "depression2019-4"
+          "course_plan_id": "depression2019-4",
+          "dosePlane": "brain",
+          "doseBasis": "average"
         },
         {
           "field": "Pulse_Frequency_Hz",
@@ -35194,7 +35431,9 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "depression2019-8"
+          "course_plan_id": "depression2019-8",
+          "dosePlane": "brain",
+          "doseBasis": "average"
         },
         {
           "field": "Pulse_Frequency_Hz",
@@ -35338,7 +35577,9 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "depression2019-16"
+          "course_plan_id": "depression2019-16",
+          "dosePlane": "brain",
+          "doseBasis": "average"
         },
         {
           "field": "Pulse_Frequency_Hz",
@@ -35844,11 +36085,12 @@
           "value": "33.3",
           "where": "原文PDF第3页",
           "source_url": "https://doi.org/10.1016/j.brainresbull.2018.10.010",
-          "source_note": "",
+          "source_note": "方法，PDF 第3页：此值指头皮处每次面剂量。",
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "restraint2018-vehicle"
+          "course_plan_id": "restraint2018-vehicle",
+          "dosePlane": "surface"
         },
         {
           "field": "Protocol_Note",
@@ -35966,11 +36208,12 @@
           "value": "33.3",
           "where": "原文PDF第3页",
           "source_url": "https://doi.org/10.1016/j.brainresbull.2018.10.010",
-          "source_note": "",
+          "source_note": "方法，PDF 第3页：此值指头皮处每次面剂量。",
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "restraint2018-coq10"
+          "course_plan_id": "restraint2018-coq10",
+          "dosePlane": "surface"
         },
         {
           "field": "Protocol_Note",
@@ -36414,7 +36657,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "older2017-cognition"
+          "course_plan_id": "older2017-cognition",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Irradiance_mW_cm2",
@@ -36448,6 +36692,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "older2017-cognition"
+        },
+        {
+          "field": "Duration_min",
+          "value": "4",
+          "where": "原文 PDF 第3页｜两个额部照射点，各累计4分钟",
+          "source_url": "https://doi.org/10.1007/s10103-017-2221-y",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "older2017-cognition",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -36558,7 +36814,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "beagle2017-repeat"
+          "course_plan_id": "beagle2017-repeat",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",
@@ -36570,6 +36827,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "beagle2017-repeat"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "where": "原文 PDF 第3页｜前后颅中线每处2分钟，重复访视采用同一照射方法",
+          "source_url": "https://doi.org/10.1089/pho.2016.4238",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "beagle2017-repeat",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -36658,7 +36927,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "beagle2017-scan1"
+          "course_plan_id": "beagle2017-scan1",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",
@@ -36670,6 +36940,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "beagle2017-scan1"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "where": "原文 PDF 第3页｜前后颅中线每处2分钟，重复访视采用同一照射方法",
+          "source_url": "https://doi.org/10.1089/pho.2016.4238",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "beagle2017-scan1",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -36758,7 +37040,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "beagle2017-scan2"
+          "course_plan_id": "beagle2017-scan2",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Protocol_Note",
@@ -36770,6 +37053,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "beagle2017-scan2"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "where": "原文 PDF 第3页｜前后颅中线每处2分钟，重复访视采用同一照射方法",
+          "source_url": "https://doi.org/10.1089/pho.2016.4238",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "beagle2017-scan2",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -44691,7 +44986,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "spatialaging2021-young-whole"
+          "course_plan_id": "spatialaging2021-young-whole",
+          "durationBasis": "on"
         },
         {
           "field": "Protocol_Note",
@@ -44703,6 +44999,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "spatialaging2021-young-whole"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.5",
+          "where": "方法 Laser Therapy Protocol 与图1｜五点各30秒",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/",
+          "kind": "Converted",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "spatialaging2021-young-whole",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -44813,7 +45121,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "spatialaging2021-young-pretreatment"
+          "course_plan_id": "spatialaging2021-young-pretreatment",
+          "durationBasis": "on"
         },
         {
           "field": "Total_Sessions",
@@ -44836,6 +45145,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "spatialaging2021-young-pretreatment"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.5",
+          "where": "方法 Laser Therapy Protocol 与图1｜五点各30秒",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/",
+          "kind": "Converted",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "spatialaging2021-young-pretreatment",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -44946,7 +45267,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "spatialaging2021-young-behavior-with-rest"
+          "course_plan_id": "spatialaging2021-young-behavior-with-rest",
+          "durationBasis": "on"
         },
         {
           "field": "Protocol_Note",
@@ -44958,6 +45280,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "spatialaging2021-young-behavior-with-rest"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.5",
+          "where": "方法 Laser Therapy Protocol 与图1｜五点各30秒",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/",
+          "kind": "Converted",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "spatialaging2021-young-behavior-with-rest",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -45068,7 +45402,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "spatialaging2021-young-behavior-washout"
+          "course_plan_id": "spatialaging2021-young-behavior-washout",
+          "durationBasis": "on"
         },
         {
           "field": "Protocol_Note",
@@ -45080,6 +45415,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "spatialaging2021-young-behavior-washout"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.5",
+          "where": "方法 Laser Therapy Protocol 与图1｜五点各30秒",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/",
+          "kind": "Converted",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "spatialaging2021-young-behavior-washout",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -45279,7 +45626,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "spatialaging2021-aged-whole"
+          "course_plan_id": "spatialaging2021-aged-whole",
+          "durationBasis": "on"
         },
         {
           "field": "Protocol_Note",
@@ -45291,6 +45639,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "spatialaging2021-aged-whole"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.5",
+          "where": "方法 Laser Therapy Protocol 与图1｜五点各30秒",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/",
+          "kind": "Converted",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "spatialaging2021-aged-whole",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -45401,7 +45761,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "spatialaging2021-aged-pretreatment"
+          "course_plan_id": "spatialaging2021-aged-pretreatment",
+          "durationBasis": "on"
         },
         {
           "field": "Total_Sessions",
@@ -45424,6 +45785,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "spatialaging2021-aged-pretreatment"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.5",
+          "where": "方法 Laser Therapy Protocol 与图1｜五点各30秒",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/",
+          "kind": "Converted",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "spatialaging2021-aged-pretreatment",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -45534,7 +45907,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "spatialaging2021-aged-behavior-with-rest"
+          "course_plan_id": "spatialaging2021-aged-behavior-with-rest",
+          "durationBasis": "on"
         },
         {
           "field": "Protocol_Note",
@@ -45546,6 +45920,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "spatialaging2021-aged-behavior-with-rest"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.5",
+          "where": "方法 Laser Therapy Protocol 与图1｜五点各30秒",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/",
+          "kind": "Converted",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "spatialaging2021-aged-behavior-with-rest",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -45656,7 +46042,8 @@
           "kind": "Converted",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "spatialaging2021-aged-behavior-washout"
+          "course_plan_id": "spatialaging2021-aged-behavior-washout",
+          "durationBasis": "on"
         },
         {
           "field": "Protocol_Note",
@@ -45668,6 +46055,18 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "spatialaging2021-aged-behavior-washout"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.5",
+          "where": "方法 Laser Therapy Protocol 与图1｜五点各30秒",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/",
+          "kind": "Converted",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "spatialaging2021-aged-behavior-washout",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -45823,7 +46222,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "naeser2014-whole"
+          "course_plan_id": "naeser2014-whole",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Light_Mode",
@@ -45978,7 +46378,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "naeser2014-completed"
+          "course_plan_id": "naeser2014-completed",
+          "durationBasis": "elapsed"
         },
         {
           "field": "Light_Mode",
@@ -46100,7 +46501,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "naeser2014-set-a"
+          "course_plan_id": "naeser2014-set-a",
+          "durationBasis": "per_site"
         },
         {
           "field": "Light_Mode",
@@ -46255,7 +46657,8 @@
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
-          "course_plan_id": "naeser2014-set-b"
+          "course_plan_id": "naeser2014-set-b",
+          "durationBasis": "per_site"
         },
         {
           "field": "Light_Mode",
@@ -49848,6 +50251,1706 @@
           "course_plan_id": "wang2019-eeg-sham"
         }
       ]
+    },
+    {
+      "id": "naeser2011-p1-initial",
+      "study_id": "naeser-2011-tbi-cases",
+      "paper_id": "21182447",
+      "doi": "10.1089/pho.2010.2814",
+      "title": "Improved Cognitive Function After Transcranial, Light-Emitting Diode Treatments in Chronic, Traumatic Brain Injury: Two Case Reports",
+      "author": "Naeser 等",
+      "year": 2011,
+      "label": "病例1 · 最初两次门诊",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "病例1｜首次照射及一周后重复",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "病例1｜首次照射及一周后重复",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "病例1｜首次照射及一周后重复",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "病例1｜首次照射及一周后重复",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "首次照射后隔一周按同样设置再照一次。所列剂量及时间均为单处。",
+          "where": "病例1｜首次照射及一周后重复",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "633",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "870",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "19.39",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "25.8",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Target",
+          "value": "双侧额部",
+          "where": "病例1｜首次照射及一周后重复",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "8",
+          "where": "病例1｜首次照射及一周后重复",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "每个头部照射点的表面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Duration_min",
+          "value": "5.166666666666667",
+          "where": "病例1｜首次照射及一周后重复",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Converted",
+          "source_note": "原文为每点5分10秒。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "1",
+          "where": "病例1｜首次照射及一周后重复",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-initial"
+        }
+      ]
+    },
+    {
+      "id": "naeser2011-p1-escalation",
+      "study_id": "naeser-2011-tbi-cases",
+      "paper_id": "21182447",
+      "doi": "10.1089/pho.2010.2814",
+      "title": "Improved Cognitive Function After Transcranial, Light-Emitting Diode Treatments in Chronic, Traumatic Brain Injury: Two Case Reports",
+      "author": "Naeser 等",
+      "year": 2011,
+      "label": "病例1 · 第3至8周递增终点",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "病例1｜第3至8周剂量递增",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "病例1｜第3至8周剂量递增",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "病例1｜第3至8周剂量递增",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "病例1｜第3至8周剂量递增",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "第3至8周每周一次，逐步达到所列终点剂量。作者没有给出每周的中间剂量。",
+          "where": "病例1｜第3至8周剂量递增",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "633",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "870",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "19.39",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "25.8",
+          "where": "方法｜LED Devices，方形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Target",
+          "value": "双侧额部、发际中线、双侧颞部",
+          "where": "病例1｜第3至8周剂量递增",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "20",
+          "where": "病例1｜第3至8周剂量递增",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "每个头部照射点的表面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Duration_min",
+          "value": "12.9",
+          "where": "病例1｜第3至8周剂量递增",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Converted",
+          "source_note": "原文为每点12分54秒。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "1",
+          "where": "病例1｜第3至8周剂量递增",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-escalation"
+        }
+      ]
+    },
+    {
+      "id": "naeser2011-p1-home",
+      "study_id": "naeser-2011-tbi-cases",
+      "paper_id": "21182447",
+      "doi": "10.1089/pho.2010.2814",
+      "title": "Improved Cognitive Function After Transcranial, Light-Emitting Diode Treatments in Chronic, Traumatic Brain Injury: Two Case Reports",
+      "author": "Naeser 等",
+      "year": 2011,
+      "label": "病例1 · 改用家用圆形灯头",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "病例1与图1｜居家照射",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "病例1与图1｜居家照射",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "病例1与图1｜居家照射",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "病例1与图1｜居家照射",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "门诊每周治疗7个月后改用家用装置。每晚所选部位可变，有时连续3周后停1周。",
+          "where": "病例1与图1｜居家照射",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "633",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "870",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "22.48",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "22.2",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Target",
+          "value": "额部和头皮，每晚选择六处",
+          "where": "病例1与图1｜居家照射",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "13.3",
+          "where": "病例1与图1｜居家照射",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "每个头部照射点的表面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "where": "病例1与图1｜居家照射",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s005",
+          "kind": "Direct",
+          "source_note": "原文为每点10分钟。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-home",
+          "durationBasis": "per_site"
+        }
+      ]
+    },
+    {
+      "id": "naeser2011-p2-week1",
+      "study_id": "naeser-2011-tbi-cases",
+      "paper_id": "21182447",
+      "doi": "10.1089/pho.2010.2814",
+      "title": "Improved Cognitive Function After Transcranial, Light-Emitting Diode Treatments in Chronic, Traumatic Brain Injury: Two Case Reports",
+      "author": "Naeser 等",
+      "year": 2011,
+      "label": "病例2 · 第1周",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "病例2｜居家方案第1周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "病例2｜居家方案第1周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "病例2｜居家方案第1周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "病例2｜居家方案第1周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每处的头部参数。另一个灯头用于足底。",
+          "where": "病例2｜居家方案第1周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "633",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "870",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "22.48",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "22.2",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Target",
+          "value": "双侧额部、高额区、高顶区和颞顶区",
+          "where": "病例2｜居家方案第1周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "9.3",
+          "where": "病例2｜居家方案第1周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "每个头部照射点的表面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Duration_min",
+          "value": "7",
+          "where": "病例2｜居家方案第1周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "原文为每点7分钟。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "where": "病例2｜居家方案第1周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week1"
+        }
+      ]
+    },
+    {
+      "id": "naeser2011-p2-week2",
+      "study_id": "naeser-2011-tbi-cases",
+      "paper_id": "21182447",
+      "doi": "10.1089/pho.2010.2814",
+      "title": "Improved Cognitive Function After Transcranial, Light-Emitting Diode Treatments in Chronic, Traumatic Brain Injury: Two Case Reports",
+      "author": "Naeser 等",
+      "year": 2011,
+      "label": "病例2 · 第2周",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "病例2｜居家方案第2周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "病例2｜居家方案第2周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "病例2｜居家方案第2周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "病例2｜居家方案第2周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "睡前照射。足底为另一个照射部位。",
+          "where": "病例2｜居家方案第2周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "633",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "870",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "22.48",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "22.2",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Target",
+          "value": "双侧额部、高额区、高顶区和颞顶区",
+          "where": "病例2｜居家方案第2周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "10.6",
+          "where": "病例2｜居家方案第2周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "每个头部照射点的表面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Duration_min",
+          "value": "8",
+          "where": "病例2｜居家方案第2周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "原文为每点8分钟。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "where": "病例2｜居家方案第2周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week2"
+        }
+      ]
+    },
+    {
+      "id": "naeser2011-p2-week3",
+      "study_id": "naeser-2011-tbi-cases",
+      "paper_id": "21182447",
+      "doi": "10.1089/pho.2010.2814",
+      "title": "Improved Cognitive Function After Transcranial, Light-Emitting Diode Treatments in Chronic, Traumatic Brain Injury: Two Case Reports",
+      "author": "Naeser 等",
+      "year": 2011,
+      "label": "病例2 · 第3周",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "病例2｜居家方案第3周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "病例2｜居家方案第3周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "病例2｜居家方案第3周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "病例2｜居家方案第3周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "头部每处9分钟。同一病例另有足底照射。",
+          "where": "病例2｜居家方案第3周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "633",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "870",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "22.48",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "22.2",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Target",
+          "value": "双侧额部、高额区、高顶区和颞顶区",
+          "where": "病例2｜居家方案第3周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "12",
+          "where": "病例2｜居家方案第3周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "每个头部照射点的表面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Duration_min",
+          "value": "9",
+          "where": "病例2｜居家方案第3周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "原文为每点9分钟。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "where": "病例2｜居家方案第3周",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-week3"
+        }
+      ]
+    },
+    {
+      "id": "naeser2011-p2-maintenance",
+      "study_id": "naeser-2011-tbi-cases",
+      "paper_id": "21182447",
+      "doi": "10.1089/pho.2010.2814",
+      "title": "Improved Cognitive Function After Transcranial, Light-Emitting Diode Treatments in Chronic, Traumatic Brain Injury: Two Case Reports",
+      "author": "Naeser 等",
+      "year": 2011,
+      "label": "病例2 · 第4周起",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "病例2与图3｜递增后的设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "病例2与图3｜递增后的设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "病例2与图3｜递增后的设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "病例2与图3｜递增后的设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每处递增至10分钟。图3显示两个灯头照头部，一个灯头照足底。",
+          "where": "病例2与图3｜递增后的设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "633",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "870",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "22.48",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "22.2",
+          "where": "方法｜LED Devices，圆形灯头",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s003",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Target",
+          "value": "双侧额部、高额区、高顶区和颞顶区",
+          "where": "病例2与图3｜递增后的设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "13.3",
+          "where": "病例2与图3｜递增后的设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "每个头部照射点的表面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "where": "病例2与图3｜递增后的设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "原文为每点10分钟。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "where": "病例2与图3｜递增后的设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#s006",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p2-maintenance"
+        }
+      ]
+    },
+    {
+      "id": "elated2-active-dose-20",
+      "study_id": "cassano-2018-elated2",
+      "paper_id": "30346890",
+      "doi": "10.1089/pho.2018.4490",
+      "title": "Transcranial Photobiomodulation for the Treatment of Major Depressive Disorder. The ELATED-2 Pilot Trial",
+      "author": "Cassano 等",
+      "year": 2018,
+      "label": "主动组 · 起始设置",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-20"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-20"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-20"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-20"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "823",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-20"
+        },
+        {
+          "field": "Target",
+          "value": "双侧F3/F4或相邻额部",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-20"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-20"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "40",
+          "where": "方法 Study design and treatment｜起始设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "原文近似面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-20"
+        },
+        {
+          "field": "Duration_min",
+          "value": "20",
+          "where": "方法 Study design and treatment｜起始设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-20",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "该设置按方案及个体耐受性使用。每位受试者在该设置完成的次数未逐一报告。",
+          "where": "方法 Study design and treatment｜起始设置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-20"
+        }
+      ]
+    },
+    {
+      "id": "elated2-active-dose-25",
+      "study_id": "cassano-2018-elated2",
+      "paper_id": "30346890",
+      "doi": "10.1089/pho.2018.4490",
+      "title": "Transcranial Photobiomodulation for the Treatment of Major Depressive Disorder. The ELATED-2 Pilot Trial",
+      "author": "Cassano 等",
+      "year": 2018,
+      "label": "主动组 · 完成第3周后可选",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-25"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-25"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-25"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-25"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "823",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-25"
+        },
+        {
+          "field": "Target",
+          "value": "双侧F3/F4或相邻额部",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-25"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-25"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "50",
+          "where": "方法 Study design and treatment｜完成第3周后可选",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "原文近似面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-25"
+        },
+        {
+          "field": "Duration_min",
+          "value": "25",
+          "where": "方法 Study design and treatment｜完成第3周后可选",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-25",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "该设置按方案及个体耐受性使用。每位受试者在该设置完成的次数未逐一报告。",
+          "where": "方法 Study design and treatment｜完成第3周后可选",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-25"
+        }
+      ]
+    },
+    {
+      "id": "elated2-active-dose-30",
+      "study_id": "cassano-2018-elated2",
+      "paper_id": "30346890",
+      "doi": "10.1089/pho.2018.4490",
+      "title": "Transcranial Photobiomodulation for the Treatment of Major Depressive Disorder. The ELATED-2 Pilot Trial",
+      "author": "Cassano 等",
+      "year": 2018,
+      "label": "主动组 · 完成第5周后可选",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-30"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-30"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-30"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-30"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "823",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-30"
+        },
+        {
+          "field": "Target",
+          "value": "双侧F3/F4或相邻额部",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-30"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "where": "方法｜Study design and treatment：每周2次、8周、16次方案",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-30"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "60",
+          "where": "方法 Study design and treatment｜完成第5周后可选",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "原文近似面剂量。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-30"
+        },
+        {
+          "field": "Duration_min",
+          "value": "30",
+          "where": "方法 Study design and treatment｜完成第5周后可选",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-30",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "该设置按方案及个体耐受性使用。每位受试者在该设置完成的次数未逐一报告。",
+          "where": "方法 Study design and treatment｜完成第5周后可选",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s005",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "elated2-active-dose-30"
+        }
+      ]
+    },
+    {
+      "id": "naeser2011-p1-eight-completed",
+      "study_id": "naeser-2011-tbi-cases",
+      "paper_id": "21182447",
+      "doi": "10.1089/pho.2010.2814",
+      "title": "Improved Cognitive Function After Transcranial, Light-Emitting Diode Treatments in Chronic, Traumatic Brain Injury: Two Case Reports",
+      "author": "Naeser 等",
+      "year": 2011,
+      "label": "病例1 · 最初8周实际完成",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "摘要与病例1｜最初八次门诊",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#abstract1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-eight-completed"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "摘要与病例1｜最初八次门诊",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#abstract1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-eight-completed"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "kind": "Direct",
+          "where": "摘要与病例1｜最初八次门诊",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#abstract1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-eight-completed"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "8",
+          "kind": "Direct",
+          "where": "摘要与病例1｜最初八次门诊",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#abstract1",
+          "source_note": "原文直接报告八次。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-eight-completed"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "1",
+          "kind": "Direct",
+          "where": "摘要与病例1｜最初八次门诊",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#abstract1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-eight-completed"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "摘要报告病例1接受了八次每周治疗。正文按周描述这段门诊照射，随后继续治疗。",
+          "kind": "Direct",
+          "where": "摘要与病例1｜最初八次门诊",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#abstract1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "naeser2011-p1-eight-completed"
+        }
+      ]
     }
   ],
   "documents": {
@@ -50343,5 +52446,5 @@
       "identity_source": "original_pmc_article"
     }
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }

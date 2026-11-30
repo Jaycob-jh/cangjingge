@@ -80,4 +80,36 @@ test('A field-specific Methods link takes precedence over article-level identifi
  assert.equal(sourceURL({source_pmid:paper.id},paper),'https://pubmed.ncbi.nlm.nih.gov/39990627/');
  assert.equal(sourceURL({},paper),'https://doi.org/'+paper.doi);
 });
+test('Each placement has its own time, separate from the session and other subjects',()=>{
+ const has=(pmid,q,id)=>groupsFor('PMID '+pmid+' '+q).includes('course:'+id);
+ assert(has('31621498','每个照射点9分45秒 13 J/cm²','naeser2019-c'));
+ assert(has('31621498','整次19分30秒 13 J/cm²','naeser2019-c'));
+ assert(has('31621498','设备运行19分30秒 13 J/cm²','naeser2019-c'));
+ assert(!has('31621498','每个照射点19分30秒 13 J/cm²','naeser2019-c'));
+ assert(has('21182447','每个部位8分钟 10.6 J/cm²','naeser2011-p2-week2'));
+ assert(!has('21182447','每个部位8分钟 12 J/cm²','naeser2011-p2-week2'));
+ assert.equal(groupsFor('PMID 21182447 每点8分钟 12 J/cm²').length,0);
+ assert(has('36999917','每个照射点1分钟 850nm','aphasia2023-cluster'));
+ assert.equal(groupsFor('PMID 36999917 每个照射点1分钟 810nm').length,0);
+ assert.equal(common('每个部位九分四十五秒').duration,'9.75');
+ assert.equal(parseEvidenceQuestion('9分钟/部位').filters.durationBasis,'per_site');
+ for(const mixed of ['每点累计点亮12分11秒','累计点亮9分钟/部位','每个照射点整次用时10分钟']){
+  assert(parseEvidenceQuestion('PMID 31621498 '+mixed).ambiguous,mixed);
+ }
+
+});
+test('Fractionated study doses match the documented pair, not a range made from all visits',()=>{
+ const groups=q=>groupsFor('PMID 30346890 '+q);
+ assert(groups('25分钟 50 J/cm²').includes('course:elated2-active-dose-25'));
+ assert.equal(groups('20分钟 60 J/cm²').length,0);
+ assert.equal(groups('24分钟 48 J/cm²').length,0);
+ assert(!groups('实际完成25分钟 50 J/cm²').some(id=>id.startsWith('course:elated2-active-dose-')));
+});
+test('Animal cortical dose and dose at the scalp remain independently searchable',()=>{
+ const one=q=>groupsFor('PMID 28735143 660nm '+q);
+ assert(one('估算脑内剂量4 J/cm²').includes('course:salehpour2017-660-4'));
+ assert(!one('头皮剂量4 J/cm²').includes('course:salehpour2017-660-4'));
+ assert(!one('实测脑内剂量4 J/cm²').includes('course:salehpour2017-660-4'));
+ assert(groupsFor('PMID 30385146 头皮剂量33.3 J/cm²').includes('course:restraint2018-vehicle'));
+});
 console.log(JSON.stringify({passed,reports},null,2));
