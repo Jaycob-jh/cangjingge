@@ -1,11 +1,34 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {common} from '../../assets/tpbm-query.mjs';
-import {composeCourseIndex} from '../../assets/tpbm-course.mjs';
+import {composeCourseIndex,parseCourseQuery} from '../../assets/tpbm-course.mjs';
 import {retrieveEvidence,restoreParameterRows} from '../../assets/tpbm-evidence.mjs';
 const read=f=>JSON.parse(readFileSync(new URL('../../'+f,import.meta.url),'utf8'));
 const base=read('assets/tpbm-parameters.json'),before=JSON.stringify(base),courses=read('assets/tpbm-course-arms.json');
 const index=composeCourseIndex(base,courses),studies=read('data/tpbm-studies.json');
+const completedAtLeast=parseCourseQuery('人体823纳米实际完成至少12次');
+assert.deepEqual(completedAtLeast.filters,{sessions:'>=12',countBasis:'Completed'},'completed comparator keeps actual-count basis');
+assert.equal(completedAtLeast.errors.length,0,'completed comparator is supported');
+for(const query of ['共2次/周','每周共2次']){
+ const rate=parseCourseQuery(query);
+ assert.equal(rate.filters.perWeek,'2',query+' parses a weekly rate');
+ assert.equal(rate.filters.sessions,undefined,query+' is not a total-session count');
+ assert.equal(rate.errors.length,0,query+' is not ambiguous');
+}
+const mixed=parseCourseQuery('实际完成至少12次，方案规定16次');
+assert(mixed.errors.some(error=>error.includes('口径不能混合')),'mixed planned/completed count basis is rejected');
+for (const [question, expected] of [
+ ['每周大于等于2次，持续小于等于8周', {perWeek:'>=2', courseWeeks:'<=8'}],
+ ['实际完成少于12次', {sessions:'<12', countBasis:'Completed'}],
+ ['计划不少于12次', {sessions:'>=12', countBasis:'Planned'}]
+]) {
+ const result=retrieveEvidence(index, studies, question);
+ assert(result.recognized, question);
+ assert.deepEqual(result.filters, expected, question);
+}
+const compareCounts=retrieveEvidence(index,studies,'6次或8次');
+assert(compareCounts.recognized);
+assert.deepEqual(compareCounts.variants.map(v=>v.sessions),['6','8']);
 const positive=[
  ['人体808纳米每周两次持续三周共六次剂量84J/cm2','cassano2015-active'],
  ['823纳米每周2次持续8周总16次','elated2-active-plan'],
@@ -19,6 +42,12 @@ const positive=[
  ['假刺激组每周2次持续3周共6次','cassano2015-sham'],
 ];
 for(const[q,id]of positive){const r=retrieveEvidence(index,studies,q);assert(r.recognized,q);assert(r.groups.some(g=>g.group==='course:'+id),q);}
+const completedAtLeastResult=retrieveEvidence(index,studies,'人体823纳米实际完成至少12次');
+assert(completedAtLeastResult.recognized,'completed comparator query recognized');
+assert(completedAtLeastResult.groups.some(g=>g.group==='course:elated2-active-completed-01'),'completed comparator finds ELATED2 completed arm');
+assert(!completedAtLeastResult.groups.some(g=>['course:elated2-active-plan','course:elated2secondary-whole',''].includes(g.group)),'completed comparator cannot borrow planned or paper-level records');
+const mixedResult=retrieveEvidence(index,studies,'人体823纳米实际完成至少12次，方案规定16次');
+assert.equal(mixedResult.groups.length,0,'mixed planned/completed query returns no groups');
 const negative=[
  '823纳米每周2次持续8周剂量60J/cm2', // Escalating doses are not eight constant weeks at 60.
  '810纳米每周2次持续12周24.6J/cm2', // First two weeks cannot supply whole-course frequency.

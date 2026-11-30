@@ -13,7 +13,7 @@ export function parseCourseQuery(text){
  const cmp='至少|不低于|不小于|超过|大于|不超过|至多|最多|不高于|低于|小于|>=|<=|≥|≤|>|<';
  const op=s=>!s?'':/^(?:至少|不低于|不小于|>=|≥)$/.test(s)?'>=':/^(?:超过|大于|>)$/.test(s)?'>':/^(?:低于|小于|<)$/.test(s)?'<':'<=';
  const rate=(key,period)=>{
-  const re=new RegExp('('+cmp+')?\\s*每(?:'+period+')\\s*('+cmp+')?\\s*('+num+')\\s*次|('+cmp+')?\\s*('+num+')\\s*次\\s*(?:/|每)\\s*(?:'+period+')','g');
+  const re=new RegExp('('+cmp+')?\\s*每(?:'+period+')\\s*(?:共|总共|合计)?\\s*('+cmp+')?\\s*('+num+')\\s*次|('+cmp+')?\\s*(?:共|总共|合计)?\\s*('+num+')\\s*次\\s*(?:/|每)\\s*(?:'+period+')','g');
   const values=[];for(const m of text.matchAll(re)){values.push(op(m[1]||m[2]||m[4])+(m[3]||m[5]).replace(/\s+/g,''));spans.push([m.index,m.index+m[0].length]);}
   if(new Set(values).size>1)errors.push('同一查询包含多个'+(key==='perWeek'?'每周':'每日')+'次数，请分别查询或填写范围');
   if(values.length)filters[key]=values[0];
@@ -33,11 +33,15 @@ export function parseCourseQuery(text){
  }
  if(new Set(durations).size>1)errors.push('同一查询包含多个疗程时长，请分别查询');
  if(durations.length)filters.courseWeeks=durations[0];
- const total=text.match(new RegExp('(?:总共|一共|共计|合计|总计|累计|总次数(?:为)?|总疗程|共)\\s*('+cmp+')?\\s*('+num+')\\s*次'));
+ const total=masked.match(new RegExp('(?:总共|一共|共计|合计|总计|累计|总次数(?:为)?|总疗程|共)\\s*('+cmp+')?\\s*('+num+')\\s*次'));
  if(total)filters.sessions=op(total[1])+total[2].replace(/\s+/g,'');
- if(spans.length&&!total){const counts=[...masked.matchAll(new RegExp('('+cmp+')?\\s*('+num+')\\s*次','g'))];if(counts.length===1)filters.sessions=op(counts[0][1])+counts[0][2].replace(/\s+/g,'');else if(counts.length>1)errors.push('多个总次数请分别查询');}
- if(/(?:实际|已经|已)(?:完成|接受|做过|照射)(?:了)?\s*(?:\d|总次数)|实际(?:完成)?(?:的)?总次数/.test(text))filters.countBasis='Completed';
- else if(/(?:计划|方案|规定)(?:的)?(?:总共|总计|总次数|共)?\s*(?:\d|至少|最多)|方案总次数/.test(text))filters.countBasis='Planned';
+ if(!total){const counts=[...masked.matchAll(new RegExp('('+cmp+')?\\s*('+num+')\\s*次','g'))];if(counts.length===1)filters.sessions=op(counts[0][1])+counts[0][2].replace(/\s+/g,'');else if(counts.length>1 && spans.length)errors.push('多个总次数请分别查询');}
+ const completedCount=new RegExp('(?:实际|已经|已)\\s*(?:完成|接受|做过|照射)(?:了)?(?:的)?\\s*(?:(?:总次数(?:为)?\\s*)?(?:'+cmp+')?\\s*'+num+'\\s*次|总次数)|实际(?:的)?\\s*总次数','i').test(text);
+ const plannedPrefix='(?:(?:计划|方案)(?:规定)?|规定)';
+ const plannedCount=new RegExp(plannedPrefix+'(?:的)?\\s*(?:(?:总共|总计|总次数(?:为)?|共)\\s*)?(?:'+cmp+')?\\s*'+num+'\\s*次|'+plannedPrefix+'(?:的)?\\s*总次数','i').test(text);
+ if(completedCount&&plannedCount)errors.push('实际完成与方案规定次数口径不能混合，请分别查询');
+ else if(completedCount)filters.countBasis='Completed';
+ else if(plannedCount)filters.countBasis='Planned';
  if(/假刺激组|假光组|sham\s+arm/i.test(text))filters.armType='Sham';
  else if(/主动(?:光|刺激)?组|真光组|active\s+arm/i.test(text))filters.armType='Active';
  for(const[a,b]of spans.slice().sort((a,b)=>b[0]-a[0]))masked=masked.slice(0,a)+' '.repeat(b-a)+masked.slice(b);

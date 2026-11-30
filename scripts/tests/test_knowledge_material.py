@@ -4,6 +4,8 @@ import json,sys,tempfile,unittest
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from register_knowledge_material import register,checked_root,REPO
 
+from knowledge_wiki import update_wiki, INDEX, PAGE
+
 class KnowledgeIntake(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory(prefix='knowledge-test-',dir='I:/Agents-workspace/Outputs/cangjingge')
@@ -75,4 +77,65 @@ class KnowledgeIntake(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'锁'):
             self.add()
         self.assertEqual(list(self.root.glob('materials/*')),[])
+    def test_topic_index_grows_across_sources(self):
+        one = self.add(topics=['热效应'], url='https://example.org/one')
+        self.source.write_text('Another paper', 'utf-8')
+        two = self.add(topics=['热效应', '睡眠'], url='https://example.org/two')
+        index = (self.root / INDEX).read_text('utf-8')
+        self.assertEqual(index.count('[热效应]'), 1)
+        self.assertIn('[睡眠]', index)
+        pages = [p.read_text('utf-8') for p in (self.root / 'topics').glob('*.md')]
+        self.assertTrue(any(one['material_id'] in p and two['material_id'] in p for p in pages))
+        self.assertTrue(all((self.root/'materials'/r['material_id']/PAGE).exists() for r in (one,two)))
+
+    def test_same_conversation_may_support_distinct_materials(self):
+        context = 'codex://threads/example'
+        a = self.add(context_urls=[context])
+        self.source.write_text('different item', 'utf-8')
+        b = self.add(context_urls=[context])
+        self.assertNotEqual(a['material_id'], b['material_id'])
+        for r in (a, b):
+            self.assertIn(context, (Path(r['path']).parents[1]/PAGE).read_text('utf-8'))
+
+    def test_insights_preserve_manual_edits_and_cite_exact_revision(self):
+        a = self.add(topics=['睡眠'])
+        args = dict(revision=a['revision'], kind='学习笔记', text='Test point', locator='section 2', topics=['方法'])
+        first = update_wiki(self.root, **args)
+        p = Path(first['page'])
+        manual = p.read_text('utf-8').replace('Test point', 'Hai edited this point') + '\nMy own section.\n'
+        p.write_text(manual, 'utf-8')
+        self.assertEqual(update_wiki(self.root, **args)['status'], 'already_recorded')
+        self.assertEqual(p.read_text('utf-8'), manual)
+        update_wiki(self.root, **{**args, 'topics':['方法','新专题']})
+        self.assertEqual(p.read_text('utf-8'), manual)
+        self.source.write_text('Next edition', 'utf-8')
+        b = self.add(material_id=a['material_id'], topics=['睡眠'])
+        update_wiki(self.root, **{**args, 'revision':b['revision'], 'kind':'待核问题', 'text':'Next question'})
+        before = p.read_bytes()
+        update_wiki(self.root)
+        self.assertEqual(p.read_bytes(), before)
+        self.assertIn(a['revision'], p.read_text('utf-8'))
+        self.assertIn(b['revision'], p.read_text('utf-8'))
+        self.assertIn('Hai edited this point', p.read_text('utf-8'))
+        self.assertIn('新专题', (self.root/INDEX).read_text('utf-8'))
+
+    def test_can_rebuild_missing_navigation_from_old_records(self):
+        a = self.add()
+        args = dict(revision=a['revision'], kind='原文证据', text='Result', locator='Fig. 1', topics=['证据'])
+        first = update_wiki(self.root, **args)
+        Path(first['index']).unlink()
+        Path(first['page']).unlink()
+        result = update_wiki(self.root)
+        self.assertEqual(result['materials'], 1)
+        self.assertIn('Fig. 1', Path(first['page']).read_text('utf-8'))
+        self.assertIn('[证据]', Path(first['index']).read_text('utf-8'))
+
+    def test_unknown_source_or_missing_locator_cannot_create_point(self):
+        a = self.add()
+        args = dict(revision=a['revision'], kind='原文证据', text='Result', locator='p. 5')
+        for change in [dict(revision='bad'),dict(locator=''),dict(text=''),dict(url='javascript:bad')]:
+            with self.assertRaises(ValueError):
+                update_wiki(self.root, **{**args, **change})
+        self.assertFalse(list(self.root.glob('materials/*/points/*/*.json')))
+
 if __name__=='__main__':unittest.main()

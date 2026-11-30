@@ -51,3 +51,16 @@ python scripts/register_knowledge_material.py --title "原笔记标题" --kind n
 ## 维护检查
 
 保留人工文字和原分类；只更新核实过的字段。发布前检查 DOI 唯一性、问题/文献/研究卡互链、来源定位、私有边界及手机/电脑页面，再执行 `python scripts/build_site.py`，按 main /docs 发布。每日荐读也沿用同一套记录和关联，不只追加孤立笔记。
+
+## 从主题找回以前学过的内容
+
+在本机打开 `I:/Agents-workspace/Outputs/cangjingge/knowledge-wiki/知识索引.md`，点主题，再点材料。同一篇论文可出现在几个主题里，各处都指向同一页。材料页串起各次来源、阅读要点、原文和已有的藏经阁研究卡。可以直接在材料页和主题页写自己的补充，再次登记只在末尾加新内容。
+
+Hai 在对话里传 PDF、DOI、网页、课程笔记或一段想法即可。维护时先找原有材料，保存新来源，再把真正新增的要点写到材料页。来自同一 Craft 页面或 Codex 对话的不同材料可以共用 `--context-url`，每份材料按自己的 DOI、来源或文件识别。个人想法和待核问题各有标记，原文证据附图表、页码或章节。
+
+```powershell
+python scripts/knowledge_wiki.py refresh
+python scripts/knowledge_wiki.py note --revision <登记返回的版本> --kind 学习笔记 --text "新学到的一点" --locator "课程第三节，第五页" --topic 睡眠
+```
+
+每条要点在仓库外记录使用的材料版本、出处和日期。人工改过的 Markdown 沿用原文字句。再次提交同一内容会复用已有记录，后续补充或修正另起一条。新建主题后仍能从旧主题找到同一份资料。

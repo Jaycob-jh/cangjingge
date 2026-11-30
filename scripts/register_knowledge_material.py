@@ -1,5 +1,7 @@
 """Append source snapshots to the owner's local knowledge inbox; never publish or replace notes."""
 from pathlib import Path
+from contextlib import contextmanager
+from knowledge_wiki import add_source_page
 import argparse, datetime, hashlib, json, os, re
 from urllib.parse import urlsplit, urlunsplit
 from literature_common import normalize_doi
@@ -42,8 +44,21 @@ def aliases(identity, sha):
         'sha256:' + sha if sha else None,
     ]))
 
+@contextmanager
+def intake_lock(root):
+    lock = root / '.intake.lock'
+    try:
+        fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        raise ValueError('另一登记正在进行，或上次中断留下锁；先核对，勿覆盖。')
+    try:
+        os.close(fd)
+        yield
+    finally:
+        lock.unlink()
+
 def register(*, title, kind='learning', file=None, doi='', pmid='', url='',
-             craft_id='', readcube_id='', topics=(), material_id=None, root=DEFAULT):
+             craft_id='', readcube_id='', topics=(), context_urls=(), material_id=None, root=DEFAULT):
     root = checked_root(root)
     if not title.strip() or kind not in KINDS:
         raise ValueError('需要题名和有效的材料类型。')
@@ -60,13 +75,7 @@ def register(*, title, kind='learning', file=None, doi='', pmid='', url='',
     if material_id and not re.fullmatch(r'm-[0-9a-f]{20}', material_id):
         raise ValueError('材料 ID 格式无效。')
     root.mkdir(parents=True, exist_ok=True)
-    lock = root / '.intake.lock'
-    try:
-        fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
-    except FileExistsError:
-        raise ValueError('另一登记正在进行，或上次中断留下锁；先核对，勿覆盖。')
-    try:
-        os.close(fd)
+    with intake_lock(root):
         current = []
         for p in sorted((root / 'materials').glob('m-*/revisions/*.json')):
             record = json.loads(p.read_text('utf-8'))
@@ -100,6 +109,9 @@ def register(*, title, kind='learning', file=None, doi='', pmid='', url='',
                        source={'sha256':sha, 'original_name':Path(file).name if file else '',
                                'snapshot':'sources/' + sha + '/source.bin' if raw is not None else None},
                        existing_links=links)
+        contexts = sorted({source_url(url) for url in context_urls if url.strip()})
+        if contexts:
+            payload['context_urls'] = contexts  # The same discussion can cover several different works.
         revision = digest(packed(payload))
         folder = root / 'materials' / mid
         target = folder / 'revisions' / (revision + '.json')
@@ -114,6 +126,7 @@ def register(*, title, kind='learning', file=None, doi='', pmid='', url='',
                 with blob.open('xb') as f:
                     f.write(raw)
         if target.exists():
+            add_source_page(root, json.loads(target.read_text('utf-8')))
             return dict(material_id=mid, revision=revision, status='already_recorded', path=str(target))
         payload.update(revision=revision, recorded_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
         with target.open('x', encoding='utf-8', newline='\n') as f:
@@ -123,10 +136,10 @@ def register(*, title, kind='learning', file=None, doi='', pmid='', url='',
         with (root / 'events.jsonl').open('a', encoding='utf-8', newline='\n') as f:
             f.write(json.dumps(dict(at=payload['recorded_at'], material_id=mid, revision=revision,
                                    action='source_registered'), ensure_ascii=False) + '\n')
+        add_source_page(root, payload)
         return dict(material_id=mid, revision=revision, status='new_revision' if previous else 'new_material',
                     path=str(target), existing_links=links)
-    finally:
-        lock.unlink()
+
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -135,12 +148,13 @@ def main():
     for name in ['file','doi','pmid','url','craft-id','readcube-id','material-id']:
         p.add_argument('--'+name)
     p.add_argument('--topic', action='append', default=[])
+    p.add_argument('--context-url', action='append', default=[], help='讨论或课程的入口，可用于多份材料')
     p.add_argument('--root', type=Path, default=DEFAULT)
     a=p.parse_args()
     try:
         result=register(title=a.title, kind=a.kind, file=a.file, doi=a.doi or '', pmid=a.pmid or '',
                         url=a.url or '', craft_id=a.craft_id or '', readcube_id=a.readcube_id or '',
-                        material_id=a.material_id, topics=a.topic, root=a.root)
+                        material_id=a.material_id, topics=a.topic, context_urls=a.context_url, root=a.root)
     except (ValueError, OSError) as e:
         p.exit(1, str(e)+'\n')
     print(json.dumps(result, ensure_ascii=False, indent=2))

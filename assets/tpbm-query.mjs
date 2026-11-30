@@ -1,5 +1,5 @@
 import {parseScopeQuery} from './parameter-scope.mjs';
-import {parseCourseQuery} from './tpbm-course.mjs?v=20261129-daily1';
+import {parseCourseQuery} from './tpbm-course.mjs?v=20261201-course';
 const targetNames = {'前额叶':'prefrontal','运动皮层':'motor cortex','顶叶':'parietal','枕叶':'occipital','海马':'hippocamp','头皮':'scalp'};
 const targetAliases = {...targetNames, '中央后回':'postcentral', '楔前叶':'precuneus', '背外侧前额叶':'dorsolateral prefrontal', '颅骨':'skull', '额部':'forehead', '前额':'forehead', '额':'forehead', 'M1':'motor cortex', ...Object.fromEntries(['Fp1','Fp2','Fpz','F3','F4','Fz','C3','C4','Cz'].map(k=>[k,k.toLowerCase()]))};
 const sideTerms = {
@@ -53,6 +53,9 @@ export function normalizeQueryText(text) {
     const [a,b]=value.split('点');return String(integer(a||'零'))+(b?'.'+[...b].map(c=>digits[c]).join(''):'');
   };
   text=String(text).normalize('NFKC').replace(/连续激光/g,'连续光').replace(/脉冲激光/g,'脉冲光');
+  text=text.replace(/(?:大于等于|大于或等于|不少于)/g,'≥')
+    .replace(/(?:小于等于|小于或等于|不大于|不多于)/g,'≤')
+    .replace(/少于|不到/g,'<').replace(/多于/g,'>');
   text=text.replace(new RegExp('百分之(['+cn+'0-9.]+)','g'),(_,v)=>number(v)+'%');
   const unit='纳米|毫瓦|瓦特|瓦|焦耳|分钟|秒|小时|赫兹|次|周|星期|天|日|nm|mW|W|Hz|%';
   text=text.replace(new RegExp('(['+cn+']+)(?:\\s*([到至–—~～-])\\s*(['+cn+']+))?(?=\\s*(?:'+unit+'))','g'),(_,a,op,b)=>number(a)+(b?'–'+number(b):''));
