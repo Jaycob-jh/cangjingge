@@ -1,0 +1,54 @@
+---
+title: "急性缺血性卒中，90 天独立生活的比例有差异吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Hacke · 2014 · 临床**
+
+Transcranial laser therapy in acute stroke treatment: results of neurothera effectiveness and safety trial 3, a phase III clinical end point device trial
+
+*Stroke* · [DOI: 10.1161/strokeaha.114.005795](https://doi.org/10.1161/strokeaha.114.005795) · [阅读全文](https://doi.org/10.1161/STROKEAHA.114.005795)
+
+阅读范围：正式论文的方法和结果，核对图 1、图 2、表 2。
+
+[加入研究对比](../../research/tpbm-compare.html?selected=hacke-2014-nest3) · [按问题读](../../research/tpbm-questions.qmd)
+
+```{=html}
+<section id="study-reading-links" data-study="hacke-2014-nest3"></section>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>发病 24 小时内、未经溶栓的缺血性卒中患者，随机 630 人。<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=3" target="_blank" rel="noopener">图 1、图 2 · 3189</a></dd></div>
+<div><dt>研究设计</dt><dd>多中心双盲随机平行试验。常规治疗上加真光或假刺激。<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=2" target="_blank" rel="noopener">方法 · 印刷页 3188</a></dd></div>
+<div><dt>波长</dt><dd>808 nm<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=2" target="_blank" rel="noopener">方法 · 印刷页 3188</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>主报告方法未列连续或脉冲模式。<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=2" target="_blank" rel="noopener">方法 · 印刷页 3188</a></dd></div>
+<div><dt>照射位置</dt><dd>定位帽固定 20 个头皮位置，不按个体病灶调整。<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=2" target="_blank" rel="noopener">方法 · 印刷页 3188</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>主报告方法未列头皮辐照度。<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=2" target="_blank" rel="noopener">方法 · 印刷页 3188</a></dd></div>
+<div><dt>光斑</dt><dd>主报告方法未列光斑面积。<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=2" target="_blank" rel="noopener">方法 · 印刷页 3188</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>一次处理，20 个位点各 2 分钟。<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=2" target="_blank" rel="noopener">方法 · 印刷页 3188</a></dd></div>
+<div><dt>剂量</dt><dd>主报告方法未列各位点能量密度。<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=2" target="_blank" rel="noopener">方法 · 印刷页 3188</a></dd></div>
+<div><dt>对照怎么做</dt><dd>相同操作流程，假刺激设备不发出激光能量。<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=2" target="_blank" rel="noopener">方法 · 印刷页 3188</a></dd></div>
+<div><dt>观察指标</dt><dd>主要结局取第 90 天 mRS 0–2 级。<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=3" target="_blank" rel="noopener">图 1、图 2 · 3189</a></dd></div>
+<div><dt>测量时间</dt><dd>发病 24 小时以内治疗，第 90 天判定功能结局。<br><a href="https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=2" target="_blank" rel="noopener">方法 · 印刷页 3188</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 中期 566 人中真光 140/282、假刺激 140/284 达到 mRS 0–2 级，分别为 49.6% 和 49.3%。（[图 1、图 2 · 3189](https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=3)）
+- 全体随机人群的调整比值比约 1.02，95% CI 0.71–1.49。（[表 2 · 3190](https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=4)）
+
+## 对实验设计有什么用
+
+以同一时间点的组间差估计额外恢复。中期达标比例与最终的调整分析使用不同样本。
+
+## 接着读
+
+- [卒中康复中，怎样判断照光带来的额外改善？](../../research/questions/stroke-functional-recovery.qmd)
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

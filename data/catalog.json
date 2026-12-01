@@ -73074,6 +73074,29 @@
       ],
       "reading_status": "摘要已读",
       "url": "https://doi.org/10.1186/s12916-026-04978-7"
+    },
+    {
+      "title": "The effects of hemodynamic lag on functional connectivity and behavior after stroke",
+      "authors": [
+        "Siegel JS",
+        "Snyder AZ",
+        "Ramsey L",
+        "Shulman GL",
+        "Corbetta M"
+      ],
+      "year": 2016,
+      "doi": "10.1177/0271678x15614846",
+      "journal": "J Cereb Blood Flow Metab",
+      "volume": "36",
+      "issue": "12",
+      "pages": "2162-2176",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05"
+      ],
+      "reading_status": "全文已读",
+      "id": "paper-e4e9dfa73e9752a2"
     }
   ]
 }

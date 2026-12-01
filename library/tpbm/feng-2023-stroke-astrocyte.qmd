@@ -41,6 +41,7 @@ Photobiomodulation treatment inhibits neurotoxic astrocytic polarization and pro
 ## 结果怎么看
 
 - 图3：PT组MAP2/Synaptophysin荧光下降，PBM相对PT提高；n=6，mean±SEM，图注#p<0.05。纵轴以假手术组归一，不是临床恢复百分比。（[图3·MAP2与Synaptophysin](https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F3)）
+- 图 4：相对卒中对照，第 7 天加光照组梗死周围皮层的 C3d 下降，S100A10 升高。（[图 4 · 胶质细胞标记](https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F4)）
 
 ## 对实验设计有什么用
 
@@ -49,5 +50,6 @@ Photobiomodulation treatment inhibits neurotoxic astrocytic polarization and pro
 ## 接着读
 
 - [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+- [卒中康复中，怎样判断照光带来的额外改善？](../../research/questions/stroke-functional-recovery.qmd)
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

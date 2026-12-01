@@ -646,7 +646,8 @@
       "cardoso-2021-aging-learning-course",
       "johnson-2024-rhae-neuromuscular",
       "feng-2023-stroke-astrocyte",
-      "chaudhari-2023-pvt-repeated"
+      "chaudhari-2023-pvt-repeated",
+      "hassan-2026-chronic-stroke"
     ],
     "evidence": [
       {
@@ -854,6 +855,16 @@
           "e",
           "m",
           "p"
+        ]
+      },
+      {
+        "study": "hassan-2026-chronic-stroke",
+        "heading": "八周的规定次数与随访结局",
+        "text": "两组各 20 人，三次每周，共八周。两组 NIHSS 平均都下降 0.6 分；控制基线后，两组随访评分仍相近。原文只报告总体完成率，无法落实逐人出勤次数。",
+        "sources": [
+          "m",
+          "r",
+          "att"
         ]
       }
     ],
@@ -1226,6 +1237,53 @@
       "固定既有治疗、就诊频率和评估日程，随机比较真实与匹配假照射。",
       "预先指定主终点、主分析和缺失处理，逐项列出各分析分母与退出原因。",
       "记录温热、期待及参与者和评估者的分组猜测，核对盲法表现。"
+    ]
+  },
+  {
+    "id": "stroke-functional-recovery",
+    "title": "卒中康复中，怎样判断照光带来的额外改善？",
+    "intro": "比较急性期、慢性期的人体对照试验，再看动物组织指标。",
+    "answer": "在相同康复背景和随访日比较两组。急性期 NEST-3 和慢性期小样本试验使用不同量表，两项研究均未显示所试方案的额外功能获益。大鼠实验提供了值得追踪的组织指标。",
+    "studies": [
+      "hacke-2014-nest3",
+      "feng-2023-stroke-astrocyte",
+      "hassan-2026-chronic-stroke"
+    ],
+    "evidence": [
+      {
+        "study": "hacke-2014-nest3",
+        "heading": "在 90 天看独立生活比例",
+        "text": "中期真光和假刺激各有 140 人达标。用同一随访日的两组比例，可扣除两组共有的恢复。",
+        "sources": [
+          "r",
+          "r2"
+        ]
+      },
+      {
+        "study": "feng-2023-stroke-astrocyte",
+        "heading": "在第七天看组织保护",
+        "text": "大鼠病灶周围树突与突触前标记均高于卒中对照组。把这些读数与动物行为分开记录。",
+        "sources": [
+          "p",
+          "r",
+          "glia"
+        ]
+      },
+      {
+        "study": "hassan-2026-chronic-stroke",
+        "heading": "八周的规定次数与随访结局",
+        "text": "两组各 20 人，三次每周，共八周。两组 NIHSS 平均都下降 0.6 分；控制基线后，两组随访评分仍相近。原文只报告总体完成率，无法落实逐人出勤次数。",
+        "sources": [
+          "m",
+          "r",
+          "att"
+        ]
+      }
+    ],
+    "takeaways": [
+      "按发病到治疗的时间区分急性期和慢性期。",
+      "先选能体现患者功能的主要终点，再解释组织和影像指标。",
+      "统一随访日，报告组间差、区间和实际出勤。"
     ]
   }
 ]

@@ -57,6 +57,14 @@
         },
         {
           "catalog_id": "paper-4e950972d9d83304"
+        },
+        {
+          "catalog_id": "paper-f8e6581f6bdf9387",
+          "context": "定位和操作一致，假组不出光。"
+        },
+        {
+          "catalog_id": "paper-75047c70dc581deb",
+          "context": "相同康复、相同放置与时长，假组发光器关闭。"
         }
       ]
     },
@@ -289,6 +297,14 @@
         },
         {
           "catalog_id": "paper-4e950972d9d83304"
+        },
+        {
+          "catalog_id": "paper-75047c70dc581deb",
+          "context": "慢性卒中的八周方案，含第九周主要终点。"
+        },
+        {
+          "catalog_id": "paper-f8e6581f6bdf9387",
+          "context": "急性卒中单次处理，20 个头皮位点属于同一访视。"
         }
       ]
     },

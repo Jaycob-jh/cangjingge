@@ -1,0 +1,42 @@
+---
+title: "卒中康复中，怎样判断照光带来的额外改善？"
+toc: true
+---
+
+在相同康复背景和随访日比较两组。急性期 NEST-3 和慢性期小样本试验使用不同量表，两项研究均未显示所试方案的额外功能获益。大鼠实验提供了值得追踪的组织指标。
+
+[对比本页研究](../tpbm-compare.html?question=stroke-functional-recovery) · [全部问题](../tpbm-questions.qmd)
+
+## 把研究放在一起看
+
+### Hacke · 2014：在 90 天看独立生活比例
+
+中期真光和假刺激各有 140 人达标。用同一随访日的两组比例，可扣除两组共有的恢复。
+
+[研究参数与结果](../../library/tpbm/hacke-2014-nest3.qmd) · [图 1、图 2 · 3189](https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=3) · [表 2 · 3190](https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=4)
+
+### Feng · 2022/2023：在第七天看组织保护
+
+大鼠病灶周围树突与突触前标记均高于卒中对照组。把这些读数与动物行为分开记录。
+
+[研究参数与结果](../../library/tpbm/feng-2023-stroke-astrocyte.qmd) · [图1·第1–7天照射](https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F1) · [图3·MAP2与Synaptophysin](https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F3) · [图 4 · 胶质细胞标记](https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F4)
+
+### Hassan · 2026：八周的规定次数与随访结局
+
+两组各 20 人，三次每周，共八周。两组 NIHSS 平均都下降 0.6 分；控制基线后，两组随访评分仍相近。原文只报告总体完成率，无法落实逐人出勤次数。
+
+[研究参数与结果](../../library/tpbm/hassan-2026-chronic-stroke.qmd) · [方法 2.4 · 两组干预](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=2.4.%20Interventions) · [表 2 · NIHSS 及次要终点](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#t2-sha9) · [结果 3.4 · 出勤说明](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=Treatment%20compliance)
+
+## 做实验时看什么
+
+- 按发病到治疗的时间区分急性期和慢性期。
+- 先选能体现患者功能的主要终点，再解释组织和影像指标。
+- 统一随访日，报告组间差、区间和实际出勤。
+
+## 相关研究
+
+- [Hacke · 2014：急性缺血性卒中，90 天独立生活的比例有差异吗？](../../library/tpbm/hacke-2014-nest3.qmd)
+- [Feng · 2022/2023：卒中后七天光照，组织标记与恢复能说明到哪一步？](../../library/tpbm/feng-2023-stroke-astrocyte.qmd)
+- [Hassan · 2026：慢性缺血性卒中，标准康复加八周照光改善多少？](../../library/tpbm/hassan-2026-chronic-stroke.qmd)
+
+[修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

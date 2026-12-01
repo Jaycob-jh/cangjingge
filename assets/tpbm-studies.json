@@ -6993,7 +6993,8 @@
       "journal": "Neurochemistry international",
       "kind": "动物研究",
       "questions": [
-        "repeated-clinical"
+        "repeated-clinical",
+        "stroke-functional-recovery"
       ],
       "measures": [
         "组织学",
@@ -7021,6 +7022,10 @@
         "d": {
           "label": "方法·研究对象",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#S3"
+        },
+        "glia": {
+          "label": "图 4 · 胶质细胞标记",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798860/#F4"
         }
       },
       "fields": {
@@ -7077,6 +7082,10 @@
         {
           "text": "图3：PT组MAP2/Synaptophysin荧光下降，PBM相对PT提高；n=6，mean±SEM，图注#p<0.05。纵轴以假手术组归一，不是临床恢复百分比。",
           "source": "r"
+        },
+        {
+          "text": "图 4：相对卒中对照，第 7 天加光照组梗死周围皮层的 C3d 下降，S100A10 升高。",
+          "source": "glia"
         }
       ],
       "interpretation": "动物组织标记支持后续机制实验，不能替代行为恢复终点。方法中的光斑量纲、头皮与组织测量面仍须分清。"
@@ -7417,6 +7426,231 @@
         }
       ],
       "interpretation": "它提供了剂量与静息漂移的直接比较，不能据此把150mW/cm²称所有任务、人群的最优参数。峰频稳定、功率增加、行为更好和夜间睡得更好应分别验证。"
+    },
+    {
+      "id": "hacke-2014-nest3",
+      "doi": "10.1161/strokeaha.114.005795",
+      "short": "Hacke · 2014",
+      "title": "Transcranial laser therapy in acute stroke treatment: results of neurothera effectiveness and safety trial 3, a phase III clinical end point device trial",
+      "title_zh": "急性缺血性卒中，90 天独立生活的比例有差异吗？",
+      "year": 2014,
+      "journal": "Stroke",
+      "kind": "临床",
+      "questions": [
+        "stroke-functional-recovery"
+      ],
+      "measures": [
+        "临床量表"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "未明确",
+      "fulltext": "https://doi.org/10.1161/STROKEAHA.114.005795",
+      "reading": "正式论文的方法和结果，核对图 1、图 2、表 2",
+      "sources": {
+        "m": {
+          "label": "方法 · 印刷页 3188",
+          "url": "https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=2"
+        },
+        "r": {
+          "label": "图 1、图 2 · 3189",
+          "url": "https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=3"
+        },
+        "r2": {
+          "label": "表 2 · 3190",
+          "url": "https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.114.005795#page=4"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "发病 24 小时内、未经溶栓的缺血性卒中患者，随机 630 人。",
+          "source": "r"
+        },
+        "design": {
+          "value": "多中心双盲随机平行试验。常规治疗上加真光或假刺激。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "808 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "主报告方法未列连续或脉冲模式。",
+          "source": "m"
+        },
+        "target": {
+          "value": "定位帽固定 20 个头皮位置，不按个体病灶调整。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "主报告方法未列头皮辐照度。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "主报告方法未列光斑面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "一次处理，20 个位点各 2 分钟。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "主报告方法未列各位点能量密度。",
+          "source": "m"
+        },
+        "control": {
+          "value": "相同操作流程，假刺激设备不发出激光能量。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "主要结局取第 90 天 mRS 0–2 级。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "发病 24 小时以内治疗，第 90 天判定功能结局。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "中期 566 人中真光 140/282、假刺激 140/284 达到 mRS 0–2 级，分别为 49.6% 和 49.3%。",
+          "source": "r"
+        },
+        {
+          "text": "全体随机人群的调整比值比约 1.02，95% CI 0.71–1.49。",
+          "source": "r2"
+        }
+      ],
+      "interpretation": "以同一时间点的组间差估计额外恢复。中期达标比例与最终的调整分析使用不同样本。"
+    },
+    {
+      "id": "hassan-2026-chronic-stroke",
+      "doi": "10.37616/2212-5043.1481",
+      "short": "Hassan · 2026",
+      "title": "The Effect of Transcranial Near-infrared Laser Therapy on Chronic Ischemic Stroke Patients: A Randomized, Single-blind, Sham-controlled Trial",
+      "title_zh": "慢性缺血性卒中，标准康复加八周照光改善多少？",
+      "year": 2026,
+      "journal": "Journal of the Saudi Heart Association",
+      "kind": "临床",
+      "questions": [
+        "stroke-functional-recovery",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "临床量表"
+      ],
+      "wavelengths": [
+        "980"
+      ],
+      "mode_filter": "连续光",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+      "reading": "正式版正文，核对干预 2.4、评估 2.5、图 1 及表 1–3",
+      "sources": {
+        "m": {
+          "label": "方法 2.4 · 两组干预",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=2.4.%20Interventions"
+        },
+        "d": {
+          "label": "方法 2.2 · 纳入条件",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=2.2.%20Participants"
+        },
+        "t": {
+          "label": "方法 2.5 · 随访时间",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=2.5.%20Outcome%20measures"
+        },
+        "r": {
+          "label": "表 2 · NIHSS 及次要终点",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#t2-sha9"
+        },
+        "flow": {
+          "label": "图 1 · 入组及随访",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#f1-sha9"
+        },
+        "att": {
+          "label": "结果 3.4 · 出勤说明",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=Treatment%20compliance"
+        },
+        "blind": {
+          "label": "方法 2.3 · 随机与盲法",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=2.3.%20Randomization%20and%20blinding"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "慢性缺血性卒中超过 6 个月、入组 NIHSS 7–22，40 人随机分组。",
+          "source": "d"
+        },
+        "design": {
+          "value": "两组各 20 人；受试者、评估者及数据分析者盲，治疗医师知分组。",
+          "source": "blind"
+        },
+        "wavelength": {
+          "value": "980 ± 5 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续光",
+          "source": "m"
+        },
+        "target": {
+          "value": "前额接触照射，近似 Brodmann 9–10 区。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "设备输出 6 W；头皮辐照度未报告。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "干预段未列出光斑面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每次 20 分钟，每周 3 次，共 8 周，方案 24 次。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "每次设备输出能量原文为 7.2 kJ；未给头皮或皮层能量密度。",
+          "source": "m"
+        },
+        "control": {
+          "value": "对照组相同时长和放置方式，发光器关闭；两组均接受个体化康复。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "主要结局 NIHSS；另测 mRS、Barthel 指数及 MMSE。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "基线及第 9 周（结束疗程后一周）。",
+          "source": "t"
+        }
+      },
+      "results": [
+        {
+          "text": "第 9 周 NIHSS 真光 11.8±4.1、假刺激 11.2±3.8；基线校正差 0.6 分，95% CI −1.8 至 3.0。两组平均变化均为 −0.6 分。",
+          "source": "r"
+        },
+        {
+          "text": "文中报告总体完成率超过 95%，未逐人或逐组报告实际照射次数。",
+          "source": "att"
+        }
+      ],
+      "interpretation": "记录两组共同康复内容，再看校正基线后的组间差和区间。方案规定的次数和报到随访的人数是不同数据。"
     }
-  ]
+  ],
+  "question_titles": {
+    "wavelength-pulse": "波长和脉冲怎么选？",
+    "heat-control": "怎样区分光照与加热效应？",
+    "brain-signals": "脑电、血氧和功能连接为什么会给出不同结果？",
+    "cognition": "注意与记忆改善，应该看哪些指标？",
+    "repeated-clinical": "单次与重复照射，哪些变化能持续？",
+    "penetration": "相同头皮剂量，进入脑内的光一样多吗？",
+    "sleep-homeostasis": "光刺激后，主观睡眠与脑电指标是否同步变化？",
+    "stress-recovery": "应激后，行为改善一定伴随激素下降吗？",
+    "parkinson-motor": "帕金森病运动改善，怎样分清光照与其他干预？",
+    "early-response": "早期脑反应，能预测十二周后的认知获益吗？",
+    "depression-controls": "抑郁分数下降，怎样判断照光的额外作用？",
+    "stroke-functional-recovery": "卒中康复中，怎样判断照光带来的额外改善？"
+  }
 }

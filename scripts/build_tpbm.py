@@ -1,7 +1,6 @@
 """Build sourced study cards and question pages from the public curation data."""
 from pathlib import Path
 import json
-import shutil
 from html import escape
 from literature_common import normalize_doi
 
@@ -86,7 +85,9 @@ def main():
     index += [':::','']
     (ROOT/'research/tpbm-questions.qmd').write_text('\n'.join(index),encoding='utf8')
     (ROOT/'library/tpbm-index.md').write_text('\n'.join(f"- [{s['short']}：{s['title_zh']}](../library/tpbm/{s['id']}.qmd)" for s in sorted(studies,key=lambda s:s['year'],reverse=True))+'\n',encoding='utf8')
-    shutil.copyfile(ROOT/'data/tpbm-studies.json',ROOT/'assets/tpbm-studies.json')
+    data['question_titles'] = {q['id']: q['title'] for q in questions}
+    target = ROOT / 'assets/tpbm-studies.json'
+    target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf8')
     connect_parameter_cards(studies)
     print(f'TPBM: {len(studies)} sourced studies, {len(questions)} question pages')
 

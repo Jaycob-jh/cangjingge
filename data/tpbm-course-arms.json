@@ -22214,6 +22214,28 @@
           "course_plan_id": "implant2022-pre-630"
         },
         {
+          "field": "Duration_min",
+          "value": "20",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案每次20分钟；与卒中后认知7天阶段分开。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-pre-630"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "17",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案约17 mW/cm²，植入式颅骨接口LED阵列。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-pre-630"
+        },
+        {
           "field": "Target",
           "value": "植入式颅骨接口、同侧皮层区域",
           "where": "原文｜Animal Experiments and Experimental Procedures",
@@ -22319,6 +22341,28 @@
           "where": "原文｜Animal Experiments and Experimental Procedures",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
           "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-pre-850"
+        },
+        {
+          "field": "Duration_min",
+          "value": "20",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案每次20分钟；与卒中后认知7天阶段分开。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-pre-850"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "17",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案约17 mW/cm²，植入式颅骨接口LED阵列。",
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
@@ -22436,6 +22480,28 @@
           "course_plan_id": "implant2022-pre-940"
         },
         {
+          "field": "Duration_min",
+          "value": "20",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案每次20分钟；与卒中后认知7天阶段分开。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-pre-940"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "17",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案约17 mW/cm²，植入式颅骨接口LED阵列。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-pre-940"
+        },
+        {
           "field": "Target",
           "value": "植入式颅骨接口、同侧皮层区域",
           "where": "原文｜Animal Experiments and Experimental Procedures",
@@ -22541,6 +22607,28 @@
           "where": "原文｜Animal Experiments and Experimental Procedures",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
           "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-post-630"
+        },
+        {
+          "field": "Duration_min",
+          "value": "20",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案每次20分钟；与卒中后认知7天阶段分开。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-post-630"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "17",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案约17 mW/cm²，植入式颅骨接口LED阵列。",
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
@@ -22658,6 +22746,28 @@
           "course_plan_id": "implant2022-post-850"
         },
         {
+          "field": "Duration_min",
+          "value": "20",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案每次20分钟；与卒中后认知7天阶段分开。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-post-850"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "17",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案约17 mW/cm²，植入式颅骨接口LED阵列。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-post-850"
+        },
+        {
           "field": "Target",
           "value": "植入式颅骨接口、同侧皮层区域",
           "where": "原文｜Animal Experiments and Experimental Procedures",
@@ -22763,6 +22873,28 @@
           "where": "原文｜Animal Experiments and Experimental Procedures",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
           "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-post-940"
+        },
+        {
+          "field": "Duration_min",
+          "value": "20",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案每次20分钟；与卒中后认知7天阶段分开。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "implant2022-post-940"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "17",
+          "where": "原文｜Animal Experiments and Experimental Procedures",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008794/#:~:text=Male%20C57BL/6%20mice%20were%20purchased%20from%20Hana%20Biotech%20%28Ansan%2C%20Korea%29.%20Mice%20were%20housed%20under%20a%2012%E2%80%90h%20lig",
+          "source_note": "图3b/e及正文：急性期三波长方案约17 mW/cm²，植入式颅骨接口LED阵列。",
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
@@ -51951,6 +52083,274 @@
           "course_plan_id": "naeser2011-p1-eight-completed"
         }
       ]
+    },
+    {
+      "id": "hassan2026-980-active",
+      "study_id": "hassan-2026-chronic-stroke",
+      "paper_id": "42110828",
+      "doi": "10.37616/2212-5043.1481",
+      "title": "The Effect of Transcranial Near-infrared Laser Therapy on Chronic Ischemic Stroke Patients: A Randomized, Single-blind, Sham-controlled Trial",
+      "author": "Hassan",
+      "year": 2026,
+      "label": "慢性卒中主动TPBM · 980nm · 8周24次",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "PDF第4页§2.2–2.4；第5页图1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "慢性缺血性卒中患者；主动组随机分配20人。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "PDF第4页§2.2；第5页图1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "缺血性卒中发病超过6个月。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "PDF第4页§2.3–2.4；第5页图1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "随机、单盲、假刺激对照；主动组接受980nm连续波激光。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "原文直接报告方案为每周3次、连续8周、总计24次。完成情况另列描述，不将>95%依从性换算为实际总次数。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "连续8周。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "8",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "连续8周。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "24",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "原文明确写total 24 sessions；这是计划次数，不是逐人实际完成次数。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "980",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "980nm ± 5nm。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "Class IV continuous-wave laser。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        },
+        {
+          "field": "Duration_min",
+          "value": "20",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "每次照射20分钟。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        },
+        {
+          "field": "Target",
+          "value": "前额皮肤（约Brodmann区9–10）",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "激光探头与前额皮肤直接接触。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "图1：主动组分配20人、接受分配干预20人、失访0人、分析20人；结果§3.4报告治疗依从性为>95% sessions completed。原文未按组给出逐人实际次数或实际总次数。",
+          "kind": "Direct",
+          "where": "PDF第5页图1；第6页§3.4",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "完成者/依从性描述不替代Completed数值字段。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-active"
+        }
+      ]
+    },
+    {
+      "id": "hassan2026-980-sham",
+      "study_id": "hassan-2026-chronic-stroke",
+      "paper_id": "42110828",
+      "doi": "10.37616/2212-5043.1481",
+      "title": "The Effect of Transcranial Near-infrared Laser Therapy on Chronic Ischemic Stroke Patients: A Randomized, Single-blind, Sham-controlled Trial",
+      "author": "Hassan",
+      "year": 2026,
+      "label": "慢性卒中假刺激 · 同步8周24次",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "PDF第4页§2.2–2.4；第5页图1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "慢性缺血性卒中患者；假刺激组随机分配20人。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "PDF第4页§2.2；第5页图1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "缺血性卒中发病超过6个月。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "PDF第4页§2.3–2.4 Sham Control；第5页图1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "设备放置和时序相同，发射器关闭。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM / Sham Control",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "假刺激明确采用相同设备放置和时序；主动方案直接报告总计24次。完成情况另列描述，不将>95%依从性换算为实际总次数。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-sham"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM / Sham Control",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "假刺激采用相同设备放置和时序，主动方案为每周3次。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-sham"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "8",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM / Sham Control",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "假刺激采用相同时序，主动方案连续8周。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-sham"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "24",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM / Sham Control",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "假刺激明确采用与主动组相同的时序；24次为计划次数，不是逐人实际完成次数。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "20",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Active TPBM / Sham Control",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "假刺激采用相同设备放置和时序；主动方案每次20分钟。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-sham"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "PDF第4页§2.4 Sham Control",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "激光发射器关闭。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-sham"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "图1：假刺激组分配20人、接受分配干预20人、失访0人、分析20人；结果§3.4报告治疗依从性为>95% sessions completed。原文未按组给出逐人实际次数或实际总次数。",
+          "kind": "Direct",
+          "where": "PDF第5页图1；第6页§3.4",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+          "source_note": "完成者/依从性描述不替代Completed数值字段。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hassan2026-980-sham"
+        }
+      ]
     }
   ],
   "documents": {
@@ -52437,6 +52837,12 @@
       "pmcid": "PMC11587703",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/",
       "identity_source": "original_pmc_article"
+    },
+    "42110828": {
+      "doi": "10.37616/2212-5043.1481",
+      "pmcid": "PMC13155446",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/",
+      "identity_source": "https://pubmed.ncbi.nlm.nih.gov/42110828/"
     },
     "36539162": {
       "pmid": "36539162",

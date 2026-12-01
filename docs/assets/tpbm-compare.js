@@ -5,13 +5,15 @@
   const scriptURL = document.currentScript.src;
   const base = new URL('../', scriptURL);
   const labels = {population:'研究对象',design:'研究设计',wavelength:'波长',mode:'连续光 / 脉冲',target:'照射位置',irradiance:'辐照度 / 功率',spot:'光斑',duration:'时间与疗程',dose:'剂量',control:'对照怎么做',readout:'观察指标',timing:'测量时间',results:'主要结果',interpretation:'比较时注意'};
-  const questions = {'wavelength-pulse':'波长与脉冲','heat-control':'热效应与对照','brain-signals':'脑活动与连接',cognition:'注意与记忆','repeated-clinical':'疗程与临床','penetration':'光怎样进入脑内','sleep-homeostasis':'睡眠与腺苷'};
+  const shortTitles = {'wavelength-pulse':'波长与脉冲','heat-control':'热效应与对照','brain-signals':'脑活动与连接',cognition:'注意与记忆','repeated-clinical':'疗程与临床','penetration':'光怎样进入脑内','sleep-homeostasis':'睡眠与腺苷'};
   const node = (tag, text, cls) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text; if(cls)n.className=cls; return n; };
   const button = (label, action, cls='') => {const b=node('button',label,cls);b.type='button';b.addEventListener('click',action);return b;};
   const link = (label,url) => {const a=node('a',label);a.href=url;return a;};
   const urlFor = s => new URL(`library/tpbm/${s.id}.html`,base).href;
   fetch(new URL('tpbm-studies.json',scriptURL)).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(data=>{
     const studies=data.studies, byid=new Map(studies.map(s=>[s.id,s]));
+    const questionOptions = Object.entries(data.question_titles || shortTitles)
+      .map(([id, title]) => [id, shortTitles[id] || title]);
     let selected=[], state={}, shown=[];
     const arrival=new URL(performance.getEntriesByType('navigation')[0]?.name || location.href);
     const readURL=(initial=false)=>{const p=new URLSearchParams(location.search);selected=[...new Set((p.get('selected')||'').split(','))].filter(x=>byid.has(x)).slice(0,5);state={};for(const k of ['q','kind','wave','measure','mode','question'])state[k]=k==='q'?(p.get('query')||p.get('q')||(initial?arrival.searchParams.get('q'):'')||''):(p.get(k)||'');};
@@ -20,7 +22,7 @@
     const inputs={};
     const field=(key,title,options)=>{const lab=node('label',title);let input;if(options){input=node('select');input.append(new Option('全部',''));for(const [v,t] of options)input.append(new Option(t,v));}else{input=node('input');input.type='search';input.placeholder='作者、题名、DOI、参数或结果';}input.name=key;input.value=state[key];input.addEventListener(options?'change':'input',()=>{state[key]=input.value;syncURL();renderCards();});inputs[key]=input;lab.append(input);filters.append(lab);};
     const opts=key=>[...new Set(studies.flatMap(s=>Array.isArray(s[key])?s[key]:[s[key]]))].sort().map(x=>[x,x]);
-    field('q','搜索研究');field('question','研究问题',Object.entries(questions));field('kind','研究类型',opts('kind'));field('wave','波长（nm）',opts('wavelengths'));field('measure','观察指标',opts('measures'));field('mode','出光方式',opts('mode_filter'));
+    field('q','搜索研究');field('question','研究问题',questionOptions);field('kind','研究类型',opts('kind'));field('wave','波长（nm）',opts('wavelengths'));field('measure','观察指标',opts('measures'));field('mode','出光方式',opts('mode_filter'));
     filters.append(button('清除筛选',()=>{for(const k in inputs){state[k]='';inputs[k].value='';}syncURL();renderCards();}));root.append(filters);
     const status=node('p',undefined,'tp-status');status.setAttribute('role','status');root.append(status);
     const tray=node('section',undefined,'tp-tray');tray.setAttribute('aria-label','已选研究');root.append(tray);

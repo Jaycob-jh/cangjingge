@@ -7,7 +7,7 @@
 ```{=html}
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">17 篇论文</p>
+<p data-topic-count aria-live="polite">19 篇论文</p>
 <div class="topic-papers">
 <article class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s12264-026-01754-8">Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation</a></h3>
@@ -32,6 +32,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-66f1daf11364734f">查看书目</a> · <a href="../notes/posts/guimaraes-2026-supraorbital-fixed-order.html">论文笔记</a> · <a href="../library/tpbm/guimaraes-2026-supraorbital-fixed-order.html">参数与图表</a> · <a href="tpbm-compare.html?selected=guimaraes-2026-supraorbital-fixed-order">加入对比</a>
 </p>
+</article>
+<article class="topic-paper">
+<h3><a href="https://doi.org/10.37616/2212-5043.1481">The Effect of Transcranial Near-infrared Laser Therapy on Chronic Ischemic Stroke Patients: A Randomized, Single-blind, Sham-controlled Trial</a></h3>
+<p>2026 · Hassan M; Al Balah O; Hegazy A · Journal of the Saudi Heart Association</p>
+<p class="topic-doi">10.37616/2212-5043.1481</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-75047c70dc581deb">查看书目</a> · <a href="../notes/posts/hassan-2026-chronic-stroke.html">论文笔记</a> · <a href="../library/tpbm/hassan-2026-chronic-stroke.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hassan-2026-chronic-stroke">加入对比</a>
+</p>
+<p>相同康复、相同放置与时长，假组发光器关闭。</p>
 </article>
 <article class="topic-paper">
 <h3><a href="https://doi.org/10.7507/1001-5515.202512019">[A simulation study of photothermal effects in transcranial photobiomodulation]</a></h3>
@@ -138,6 +147,15 @@
 <a href="../library/record.html#paper-622870a2e5956ca4">查看书目</a>
 </p>
 <p>测量方法参考：光学脑成像中的温升，不是光刺激干预。</p>
+</article>
+<article class="topic-paper">
+<h3><a href="https://doi.org/10.1161/strokeaha.114.005795">Transcranial laser therapy in acute stroke treatment: results of neurothera effectiveness and safety trial 3, a phase III clinical end point device trial</a></h3>
+<p>2014 · Hacke W; Schellinger PD; Albers GW · Stroke</p>
+<p class="topic-doi">10.1161/strokeaha.114.005795</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-f8e6581f6bdf9387">查看书目</a> · <a href="../notes/posts/hacke-2014-nest3.html">论文笔记</a> · <a href="../library/tpbm/hacke-2014-nest3.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hacke-2014-nest3">加入对比</a>
+</p>
+<p>定位和操作一致，假组不出光。</p>
 </article>
 <article class="topic-paper">
 <h3><a href="https://doi.org/10.1089/pho.2010.2793">The Thermal Effects of Therapeutic Lasers with 810 and 904 nm Wavelengths on Human Skin</a></h3>
