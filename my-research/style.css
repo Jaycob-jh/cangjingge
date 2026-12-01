@@ -6,3 +6,14 @@
 .eye-slash{display:none}
 .password-field input[type=text]+button .eye-slash{display:inline}
 #password-hint{margin:.35rem 0 1rem;font-size:.92rem}
+
+[hidden]{display:none!important}
+#overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.panel{padding:1.25rem;background:white;border:1px solid #ced8d1;border-radius:12px;min-width:0}
+.panel h2{margin:0;font-size:1.35rem}.panel p,#draft-help{color:#415f54}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem}.actions a{padding:.45rem .75rem;border:1px solid #8ba99d;border-radius:5px}
+#activity{list-style:none;padding:0}#activity li{padding:.4rem 0;border-bottom:1px solid #e1e8e3}#activity small{display:block;color:#415f54}
+#back-home{margin-bottom:.75rem}#notebook article button{margin:.15rem .1rem}.panel a,button{overflow-wrap:anywhere}
+@media(max-width:680px){#overview{grid-template-columns:1fr}}
+
+#topic-select{font:inherit;padding:.4rem;color:inherit;margin:.25rem .35rem .25rem 0;max-width:100%}.actions+label{margin-top:1rem}

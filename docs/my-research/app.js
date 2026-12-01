@@ -21106,7 +21106,84 @@ function updatePasswordHint() {
 }
 passwordField.addEventListener("input", updatePasswordHint);
 passwordField.addEventListener("change", updatePasswordHint);
+var activityRequest = 0;
+function showNotebook(open) {
+  el("overview").hidden = open;
+  el("notebook").hidden = !open;
+  el("page-title").textContent = open ? "\u6211\u7684\u7814\u7A76" : "\u85CF\u7ECF\u9601\u7BA1\u7406\u540E\u53F0";
+}
+async function refreshActivity() {
+  if (!active) return;
+  const request = ++activityRequest, box = el("activity");
+  box.textContent = "\u6B63\u5728\u8BFB\u53D6\u63D0\u4EA4\u8BB0\u5F55\u2026";
+  try {
+    const response = await fetch("https://api.github.com/repos/Jaycob-jh/cangjingge/commits?sha=main&per_page=5", { credentials: "omit", referrerPolicy: "no-referrer" });
+    if (!response.ok) throw Error();
+    const commits = await response.json();
+    if (!active || request !== activityRequest) return;
+    box.replaceChildren();
+    for (const entry of commits) {
+      if (!/^[0-9a-f]{40}$/.test(entry.sha)) continue;
+      const item = document.createElement("li"), link = document.createElement("a"), by = document.createElement("small");
+      link.href = "https://github.com/Jaycob-jh/cangjingge/commit/" + entry.sha;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = entry.commit.message.split("\n")[0];
+      const date = new Date(entry.commit.author.date);
+      by.textContent = [entry.author?.login || entry.commit.author.name, date.toLocaleString("zh-CN")].join(" \xB7 ");
+      item.append(link, by);
+      box.append(item);
+    }
+    if (!box.childElementCount) box.textContent = "\u6682\u65E0\u63D0\u4EA4\u8BB0\u5F55";
+  } catch {
+    if (active && request === activityRequest) box.textContent = "\u6682\u65F6\u8BFB\u4E0D\u5230\u8BB0\u5F55\uFF0C\u53EF\u6253\u5F00\u4E0B\u65B9\u300C\u5168\u90E8\u4FEE\u6539\u8BB0\u5F55\u300D\u3002";
+  }
+}
+el("reload-activity").onclick = refreshActivity;
+el("open-notes").onclick = () => {
+  showNotebook(true);
+  msg("");
+};
+el("start-draft").onclick = () => {
+  if (!leave()) return;
+  display(blank());
+  showNotebook(true);
+  el("title").focus();
+  msg("\u65B0\u7C97\u7A3F");
+};
+el("back-home").onclick = () => {
+  showNotebook(false);
+  msg(dirty ? "\u7C97\u7A3F\u5C1A\u672A\u4FDD\u5B58\uFF0C\u53EF\u8FD4\u56DE\u79C1\u6709\u7B14\u8BB0\u7EE7\u7EED\u7F16\u8F91\u3002" : "");
+  refreshActivity();
+};
+el("copy-draft").onclick = run(async () => {
+  const title = el("title").value.trim(), body = el("body").value;
+  if (!body.trim()) throw Error("\u8BF7\u5148\u586B\u5199\u6B63\u6587\u6216\u6253\u5F00\u4E00\u4EFD\u7C97\u7A3F");
+  try {
+    await navigator.clipboard.writeText("\u8BF7\u6574\u7406\u8FD9\u4EFD\u79C1\u6709\u7814\u7A76\u7C97\u7A3F\uFF0C\u4FDD\u7559\u6765\u6E90\u3001\u6570\u5B57\u548C\u5F85\u6838\u95EE\u9898\u3002\n\n" + title + "\n\n" + body);
+  } catch {
+    throw Error("\u6D4F\u89C8\u5668\u672A\u5141\u8BB8\u590D\u5236\u3002\u53EF\u4EE5\u5BFC\u51FA Markdown \u540E\u53D1\u5230\u5BF9\u8BDD\u3002");
+  }
+  msg("\u5DF2\u590D\u5236\u3002\u5728 Codex \u5BF9\u8BDD\u4E2D\u7C98\u8D34\uFF0C\u8865\u5145\u4F60\u5E0C\u671B\u600E\u4E48\u6539\u3002");
+});
+el("load-md").onclick = () => el("draft-file").click();
+el("draft-file").onchange = run(async () => {
+  const file = el("draft-file").files[0], current = note;
+  el("draft-file").value = "";
+  if (!file) return;
+  if (file.size > 2e6) throw Error("\u8BF7\u9009\u62E9\u5C0F\u4E8E 2 MB \u7684 Markdown \u6587\u672C");
+  if (dirty && !confirm("\u5F53\u524D\u6709\u672A\u4FDD\u5B58\u7684\u6587\u5B57\uFF0C\u8F7D\u5165\u6587\u4EF6\u5E76\u66FF\u6362\u7F16\u8F91\u6846\u91CC\u7684\u6B63\u6587\uFF1F")) return;
+  const before = el("body").value, body = await file.text();
+  if (!active || current !== note || el("body").value !== before) return;
+  el("body").value = body;
+  if (!el("title").value) el("title").value = file.name.replace(/\.(?:md|markdown)$/i, "");
+  dirty = true;
+  msg("\u6574\u7406\u7A3F\u5DF2\u8F7D\u5165\uFF0C\u6838\u5BF9\u540E\u70B9\u300C\u4FDD\u5B58\u300D\u3002");
+});
 function clearDesk() {
+  activityRequest++;
+  el("activity").replaceChildren();
+  showNotebook(false);
   active = false;
   sequence++;
   dirty = false;
@@ -21130,7 +21207,7 @@ async function enter() {
     return;
   }
   try {
-    await rpc("cjg_account");
+    if (await rpc("cjg_account") !== "owner") throw Error("\u8BE5\u8D26\u53F7\u6CA1\u6709\u540E\u53F0\u6743\u9650");
   } catch (e) {
     clearDesk();
     el("logout").hidden = false;
@@ -21145,6 +21222,8 @@ async function enter() {
   el("desk").hidden = false;
   el("logout").hidden = false;
   display(n || blank());
+  showNotebook(Boolean(id));
+  if (!id) refreshActivity();
   await search();
   msg(id && !n ? "\u627E\u4E0D\u5230\u8FD9\u7BC7\u7B14\u8BB0" : "\u5DF2\u767B\u5F55");
 }
@@ -21242,3 +21321,6 @@ db.auth.onAuthStateChange((event) => {
   }
 });
 run(enter)();
+el("topic-select").onchange = (ev) => {
+  el("edit-topic").href = "https://github.com/Jaycob-jh/cangjingge/edit/main/research/topic-" + encodeURIComponent(ev.target.value) + ".qmd";
+};
