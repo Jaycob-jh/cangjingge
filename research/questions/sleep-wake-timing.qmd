@@ -1,0 +1,40 @@
+---
+title: "同一套光照参数，用在睡眠和清醒时，结果一样吗？"
+toc: true
+---
+
+在青年雄鼠中，睡眠照光组比清醒照光组更快达到训练标准。老龄鼠实验也观察到睡眠照光组相对无光对照的差异，但两项研究报告的组间检验不同。
+
+[对比本页研究](../tpbm-compare.html?question=sleep-wake-timing) · [全部问题](../tpbm-questions.qmd)
+
+```{=html}
+<div id="topic-updates" data-topic-watch="question-sleep-wake-timing"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
+## 把研究放在一起看
+
+### Semyachkina-Glushkovskaya · 2023/2024：青年小鼠：直接比较两个照光组
+
+睡眠照光组达到学习标准需 7 次训练，清醒照光组需 11 次。两组直接比较 p = 0.009736，每组 8 只。
+
+[研究参数与结果](../../library/tpbm/semyachkina-2023-sleep-drainage.qmd) · [图 3｜正式 PDF 第 6 页；结果第 10 页，训练次数](https://publications.pik-potsdam.de/rest/items/item_30773_1/component/file_30774/content?download=true#page=6)
+
+### Terskov Andrey 等 · 2025：老龄小鼠：分别看各照光组相对对照的变化
+
+图 3d，睡眠照光组脑内 Aβ 荧光为 4.80 ± 0.45，清醒照光组为 7.12 ± 0.83，对照组为 7.62 ± 0.48（任意单位，均值 ± SEM）。作者报告睡眠组相对对照有差异，清醒组相对对照未达显著。
+
+[研究参数与结果](../../library/tpbm/sleep-aging-2025.qmd) · [图 3d、e · 脑与脑膜 Aβ 荧光](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Fig3) · [结果 · 24 月龄小鼠组间读数](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec14)
+
+## 做实验时看什么
+
+- 分别记录触发时的睡眠阶段和照射期间的实际睡眠阶段。
+- 预先安排睡眠照光与清醒照光的直接比较，同时保留无光对照。
+- 荧光强度、学习训练次数和临床睡眠质量回答不同的问题。
+
+## 相关研究
+
+- [Semyachkina-Glushkovskaya · 2023/2024：在睡眠和清醒时照光，学习和脑排液的变化一样吗？](../../library/tpbm/semyachkina-2023-sleep-drainage.qmd)
+- [Terskov Andrey 等 · 2025：老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？](../../library/tpbm/sleep-aging-2025.qmd)
+
+[修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

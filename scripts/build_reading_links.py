@@ -6,6 +6,7 @@ import html
 import argparse
 import posixpath
 from urllib.parse import urlsplit
+from build_catalog import catalog_pmid
 from literature_common import normalize_doi
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,7 +32,7 @@ def note_title(text, fallback):
     return match[1].strip().strip('\"\'') if match else fallback
 
 
-def compile_links(catalog, studies, questions, topics, notes, publications=None, members=None):
+def compile_links(catalog, studies, questions, topics, notes, publications=None, members=None, parameter_identities=()):
     bydoi = {normalize_doi(r['doi']): r for r in catalog if r.get('doi')}
     byid = {r['id']: r for r in catalog}
     study_bydoi = {normalize_doi(s['doi']): s for s in studies}
@@ -57,6 +58,12 @@ def compile_links(catalog, studies, questions, topics, notes, publications=None,
             record = byid[entry['catalog_id']] if 'catalog_id' in entry else study_byid[entry['study_id']]
             if record.get('doi'):
                 topics_bydoi.setdefault(normalize_doi(record['doi']), []).append({'kind': 'topic', 'title': topic['title'], 'href': f'research/topic-{topic["id"]}.html'})
+    parameter_ids = {}
+    for doi, pmid in parameter_identities:
+        key = normalize_doi(doi)
+        record = bydoi.get(key)
+        if record and catalog_pmid(record) == pmid:
+            parameter_ids[key] = pmid
     qtitles = {q['id']: q['title'] for q in questions}
 
     def related(doi):
@@ -67,6 +74,9 @@ def compile_links(catalog, studies, questions, topics, notes, publications=None,
                 {'kind': 'study', 'title': '参数与图表', 'href': f'library/tpbm/{study["id"]}.html'},
                 {'kind': 'compare', 'title': '加入对比', 'href': f'research/tpbm-compare.html?selected={study["id"]}'},
             ])
+        if doi in parameter_ids:
+            links.append({'kind': 'parameters', 'title': '查看实验参数',
+                          'href': 'research/tpbm-parameters.html?filters=1&f_paper=' + parameter_ids[doi]})
         publication = publication_bydoi.get(doi)
         if publication:
             links.append({'kind': 'publication', 'title': '成果与版本', 'href': 'publications/index.html#' + publication['id']})
@@ -116,7 +126,12 @@ def main():
     notes = [(p.stem, p.read_text('utf-8-sig')) for p in sorted((ROOT/'notes/posts').glob('*.qmd'))]
     publications = json.loads((ROOT/'data/publications.json').read_text('utf-8'))['records']
     members = json.loads((ROOT/'data/people.json').read_text('utf-8'))['members']
-    index = compile_links(catalog, studies, questions, topics, notes, publications, members)
+    parameters = json.loads((ROOT/'assets/tpbm-parameters.json').read_text('utf-8'))
+    excluded = {r['pmid'] for r in parameters.get('exclusions', [])}
+    arms = json.loads((ROOT/'data/tpbm-course-arms.json').read_text('utf-8'))['arms']
+    identities = {(p['doi'], p['id']) for p in parameters['papers'] if p['id'] not in excluded and p.get('doi') and any(p['groups'].values())}
+    identities.update((a['doi'], a['paper_id']) for a in arms if a.get('doi') and a['entries'])
+    index = compile_links(catalog, studies, questions, topics, notes, publications, members, identities)
     for links in [*index['records'].values(), *index['studies'].values(), *index['pages'].values()]:
         for link in links:
             path = urlsplit(link['href'])

@@ -1,6 +1,6 @@
 import {scopeOptions,entryScopeMatches,parseScopeQuery,maskScopeLanguage,scopedCardHints} from './parameter-scope.mjs?v=20261201-site-time';
-import {common,range,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings} from './tpbm-query.mjs?v=20261201-site-time';
-import {parseCourseQuery,sourceURL,courseNumeric,courseSelectors,courseKeys} from './tpbm-course.mjs?v=20261201-site-time';
+import {common,range,splitTimingConditions,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings} from './tpbm-query.mjs?v=20261201-protocol-report-timing';
+import {parameterExclusion,parseCourseQuery,sourceURL,courseNumeric,courseSelectors,courseKeys} from './tpbm-course.mjs?v=20261201-timing-scope';
 const fields={subject:'Subject_Type',health:'Health_Status',mode:'Light_Mode',control:'Control_Type',temperature:'Temperature_Measured',target:'Target',wave:'Wavelength_nm',power:'Power_mW',irradiance:'Irradiance_mW_cm2',dose:'Fluence_J_cm2',duration:'Duration_min',frequency:'Pulse_Frequency_Hz',duty:'Duty_Cycle_pct',spot:'Spot_Area_cm2',sessions:'Total_Sessions'};
 Object.assign(fields,Object.fromEntries([...Object.entries(courseNumeric),...Object.entries(courseSelectors)].map(([k,v])=>[k,v[1]])));
 const numeric=new Set(['wave','power','irradiance','dose','duration','frequency','duty','spot','sessions',...Object.keys(courseNumeric)]);
@@ -35,7 +35,8 @@ function words(text){
  return text.split(/\s+/).filter(Boolean);
 }
 export function parseEvidenceQuestion(question,corpus=''){
- question=normalizeQueryText(question);
+ const {searchable,conditions} = splitTimingConditions(question);
+ question=normalizeQueryText(searchable);
  const unsupportedExclusion=/不要(?!求)|排除|不含|除了|非连续|非脉冲/.test(question);
  const course=parseCourseQuery(question),unsupportedSchedule=course.errors.length>0;
  const filters=common(question.replace(/细胞机制/g,'机制')),warnings=queryWarnings(question),required=concepts.filter(([q])=>q.test(question));
@@ -56,7 +57,7 @@ export function parseEvidenceQuestion(question,corpus=''){
  if(modeCompare){variants=variants.flatMap(v=>{const cw={...v,mode:'CW'};delete cw.frequency;return[{...v,mode:'PW'},cw];});warnings.push('连续光与脉冲光分别检索；频率条件只用于脉冲光。不同研究的结果需结合对象、剂量和对照阅读。');}
  variants=[...new Map(variants.map(v=>[JSON.stringify(v),v])).values()];
  if(variants.length>9)ambiguous=true;
- const tokens=words(remainder(masked,filters));const literals=[],unknown=[];
+ const tokens=words(remainder(masked,filters));const literals=[],unknown=[...conditions];
  const normalized=normalizeText(corpus);
  for(const token of tokens){if(!/^\d+$/.test(token)&&token!=='年'&&normalized.includes(normalizeText(token)))literals.push(token);else unknown.push(token);}
  if(unsupportedExclusion)unknown.push('排除条件请改为需要的正向条件，或手动筛选');
@@ -64,7 +65,7 @@ export function parseEvidenceQuestion(question,corpus=''){
  if(ambiguous)unknown.push('多个数值的关系尚未明确');
  if(/哪个更有效|哪种更有效/.test(question))warnings.push('列出研究证据，不根据不同实验直接评选最优方案。');
  if(unknown.length)warnings.push('尚未识别这些限定：'+unknown.join('、')+'。请改写或使用参数筛选；本次不返回可能忽略限定的答案。');
- return {filters,variants,warnings,required,ambiguous,unsupportedExclusion,unsupportedSchedule,literals:[...new Set(literals)],unknown};
+ return {filters,variants,warnings,required,timingConditions:conditions,ambiguous,unsupportedExclusion,unsupportedSchedule,literals:[...new Set(literals)],unknown};
 }
 export function restoreParameterRows(index,keys){
  const wanted=new Set(keys.slice(0,50)),rows=[];
@@ -99,7 +100,7 @@ function documentParameterClues(study,indexPaper,variant){
   if(key==='paper'){if(![study.title,study.doi,indexPaper?.id||''].join(' ').toLowerCase().includes(value.toLowerCase()))return null;continue;}
   if(Object.hasOwn(scopeOptions,key))return null;
   const fieldKey=fieldNames[key],field=study.fields[fieldKey];if(!field||/待核|尚待|口径不明/.test(field.value)){const clue=documentEntryClue(indexPaper,key,value);if(!clue)return null;clues.push(clue);continue;}
-  const text=normalizeQueryText(field.value);let matches=false;
+  const text=normalizeQueryText(splitTimingConditions(field.value).searchable);let matches=false;
   if(key==='subject')matches=({Human:['健康人','临床','人体研究'],Animal:['动物研究'],Simulation:['计算模型'],Ex_Vivo:['离体组织']}[value]||[]).includes(study.kind);
   else if(key==='health')matches=value==='Healthy'?/健康|healthy/i.test(text):value==='Disease'&&study.kind==='临床';
   else if(key==='target')matches=targetMatches(text,value)||(/左或右|右或左|left\s+or\s+right|right\s+or\s+left/i.test(text)&&targetMatches(text,value.replace(/^(?:左侧?|右侧?|left\b|right\b)\s*/i,'')));
@@ -146,8 +147,14 @@ function cardContainsSimpleParameter(study,variant){
 export function retrieveEvidence(index,studyIndex,question){
  const studies=studyIndex.studies||[];const texts=new Map(studies.map(s=>[s.id,scientificText(s)]));
  const parsed=parseEvidenceQuestion(question,[...texts.values(),...index.papers.map(p=>p.title)].join(' '));const{filters,variants,warnings,required,literals,unknown}=parsed;
+ const outsideScope=parameterExclusion(index,filters.paper);
+ if(outsideScope)return {filters,variants,warnings:[outsideScope.reason],groups:[],cards:[],pending:[],recognized:false,outsideScope};
  const hasConditions=variants.some(v=>Object.keys(v).length>0);
- if(unknown.length)return{filters,variants,warnings,groups:[],cards:[],pending:[],recognized:false};
+ if(unknown.length){
+   const canCarryFilters = variants.length===1 && Object.keys(filters).length>0
+     && unknown.every(term=>parsed.timingConditions.includes(term));
+   return {filters,variants,warnings,groups:[],cards:[],pending:[],recognized:false,canCarryFilters};
+ }
  const matchesConcept=(text,study)=>required.every(([,re,scope])=>re.test(scope==='measure'&&study?[...study.measures,study.fields.readout?.value||''].join(' '):text)) && literals.every(term=>normalizeText(text).includes(normalizeText(term)));
  const byDOI=new Map(studies.map(s=>[doi(s.doi),s]));const groups=[],pending=[];
  for(const paper of index.papers){

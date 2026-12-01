@@ -12,7 +12,10 @@
   const scriptURL = document.currentScript.src;
   try {
     const {readingIndex, renderReadingLinks} = await import(new URL('reading-links.js', scriptURL));
-    const response = await fetch(new URL("catalog.json", scriptURL));
+    const {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery} = await import(new URL('catalog-search.mjs', scriptURL));
+    const catalogURL = new URL("catalog.json", scriptURL);
+    catalogURL.search = new URL(scriptURL).search;
+    const response = await fetch(catalogURL);
     if (!response.ok) throw new Error("目录文件暂时不可用，请刷新重试。");
     const catalog = await response.json();
     const reading = await readingIndex;
@@ -52,7 +55,13 @@
       document.title = record.title + " – 藏经阁 Cangjingge";
       detail.append(node("p", record.authors.join("; ") || "作者信息整理中"), node("p", citation(record)));
       if (record.doi) detail.append(link("DOI: " + record.doi, doiUrl(record.doi)));
-      else if (record.url) detail.append(link("查看原始资料", record.url));
+      const pmid = record.pmid || extractPubmedIds(record.url)[0];
+      if (pmid) {
+        const pubmed = link('PubMed ' + pmid, 'https://pubmed.ncbi.nlm.nih.gov/' + pmid + '/');
+        if (record.doi) detail.append(' · ');
+        detail.append(pubmed);
+      }
+      if (!record.doi && !pmid && record.url) detail.append(link("查看原始资料", record.url));
       detail.append(node("p", [typeName(record.type), "阅读进度：" + record.reading_status].filter(Boolean).join(" · ")), topicLinks(record));
       if (record.summary) detail.append(node("h2", "阅读摘要"), node("p", record.summary));
       if (record.curated_path) detail.append(link("阅读已整理卡片", record.curated_path));
@@ -89,20 +98,19 @@
     let page = 1;
     const pageSize = 20;
     const viewTitle = document.querySelector("#catalog-view-title > h2");
-    const fold = s => s.normalize("NFKC").toLocaleLowerCase();
-    const searchable = new Map(catalog.records.map(r => [r.id, fold([r.title, ...r.authors, r.doi || "", r.journal, r.year || ""].join(" "))]));
+    const searchable = buildSearchIndex(catalog.records);
     const render = () => {
       const selectedTopic = get("subtopic").value || get("topic").value;
       if (viewTitle) viewTitle.textContent = selectedTopic ? topicName(selectedTopic) + "文献" : "完整文献目录";
-      const terms = fold(get("query").value.trim()).split(/\s+/).filter(Boolean);
+      const parsedQuery = parseQuery(get("query").value);
       let rows = catalog.records.filter(r =>
-        terms.every(t => searchable.get(r.id).includes(t)) &&
+        matchesQuery(searchable.get(r.id), parsedQuery) &&
         hasTopic(r, get("topic").value) && hasTopic(r, get("subtopic").value) &&
         (!get("stage").value || r.reading_status === get("stage").value));
       if (get("sort").value === "title") rows.sort((a, b) => a.title.localeCompare(b.title));
       const pages = Math.max(1, Math.ceil(rows.length / pageSize));
       page = Math.min(page, pages);
-      const filtered = terms.length || ["topic", "subtopic", "stage"].some(id => get(id).value);
+      const filtered = get("query").value.trim() || ["topic", "subtopic", "stage"].some(id => get(id).value);
       get("count").textContent = filtered ? "匹配 " + rows.length.toLocaleString() + " 条" : "";
       get("count").hidden = !filtered;
       const cards = rows.slice((page - 1) * pageSize, page * pageSize).map(r => {

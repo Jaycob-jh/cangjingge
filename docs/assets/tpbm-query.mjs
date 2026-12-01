@@ -44,6 +44,35 @@ function range(value) {
   const min = Number(match[1]), max = Number(match[2] ?? match[1]);
   return Number.isFinite(max) && min <= max ? [min,max] : null;
 }
+// A time relative to sleep, treatment or measurement is a separate condition.
+const timeNumber = '(?:半|[0-9０-９零〇一二两三四五六七八九十百千点.．]+)';
+const timeUnit = '(?:毫秒|分钟|小时|星期|个月|周|天|日|秒|milliseconds?\\b|ms\\b|minutes?\\b|min\\b|seconds?\\b|s\\b|weeks?\\b|days?\\b|hours?\\b)';
+const timeRangeSeparator = '\\s*[-–—~～至到]\\s*';
+const quantity = timeNumber + '(?:(?:\\s*' + timeUnit + ')?' + timeRangeSeparator + timeNumber + ')?\\s*' + timeUnit;
+const measurement = '(?:随访|复查|复测|评估|测量|采集|记录)';
+const sleepTiming = '(?:入睡前|睡前|入睡后|醒后|起床后)';
+const interventionTiming = '(?:照射|照光|刺激)(?:结束)?[前后]';
+const beforeQuantity = [
+  sleepTiming, '伤后', '术后', interventionTiming, '停光后', '休息', '随访期?', '洗脱期?',
+  '脉冲宽度', '脉宽', '(?:两次照射|两次刺激)间隔', '基线(?:脑电|EEG)?(?:记录|采集)?',
+].join('|');
+const timeQualifier = '\\s*(?:' + measurement + '|等待|间隔)?\\s*(?:约为|约|为|长达|至少|最多|不超过)?\\s*';
+const timingPatterns = [
+  '(?:' + beforeQuantity + ')' + timeQualifier + quantity + '(?:开始|(?:的)?基线)?',
+  quantity + '\\s*(?:后(?:再|进行)?' + measurement + '|(?:的)?(?:基线(?:记录|脑电|EEG)|洗脱期|随访期|脉宽)|龄)',
+  sleepTiming,
+];
+const relativeTiming = new RegExp(timingPatterns.join('|'), 'giu');
+
+export function splitTimingConditions(question) {
+  const conditions = [];
+  const searchable = String(question).replace(relativeTiming, phrase => {
+    conditions.push(phrase);
+    return ' ';
+  });
+  return {searchable, conditions: [...new Set(conditions)]};
+}
+
 export function normalizeQueryText(text) {
   const cn='零〇一二两三四五六七八九十百千点';
   const number=value=>{
@@ -62,15 +91,17 @@ export function normalizeQueryText(text) {
   text=text.replace(/半小时/g,'30分钟').replace(/单次照射|单次刺激/g,'1次照射');
   text=text.replace(/平方厘米/g,'cm2').replace(/毫瓦/g,'mW').replace(/瓦特|瓦/g,'W').replace(/焦耳/g,'J');
   text=text.replace(/每\s*cm2\s*(\d+(?:\.\d+)?)\s*(mW|W|J)/gi,'$1$2/cm2').replace(/(mW|W|J)\s*每\s*cm2/gi,'$1/cm2');
-  text=text.replace(/(\d+(?:\.\d+)?)\s*小时/g,(_,v)=>String(Number(v)*60)+'分钟');
-  text=text.replace(/(\d+)\s*分(?:钟)?\s*(\d+(?:\.\d+)?)\s*秒/g,(_,minutes,seconds)=>String(Number(minutes)*60+Number(seconds))+'秒');
   const convert=(value,scale)=>value.split(/\s*[-–—~～至到]\s*/).map(v=>String(Number((Number(v)*scale).toPrecision(12)))).join('–');
+  text=text.replace(/(\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?)\s*(?:小时|hours?\b)/gi,(_,v)=>convert(v,60)+'分钟');
+  text=text.replace(/(\d+)\s*分(?:钟)?\s*(\d+(?:\.\d+)?)\s*秒/g,(_,minutes,seconds)=>String(Number(minutes)*60+Number(seconds))+'秒');
   text=text.replace(/(\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?)\s*W(?![a-z])/g,(_,v)=>convert(v,1000)+'mW')
     .replace(/(\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?)\s*(?:秒|seconds?\b|s\b)/gi,(_,v)=>convert(v,1/60)+'分钟');
+  // Once both endpoints use minutes, keep the complete interval as one filter.
+  text=text.replace(/(\d+(?:\.\d+)?)\s*(?:分钟|minutes?\b|min\b)\s*[-–—~～至到]\s*(\d+(?:\.\d+)?)\s*(?:分钟|minutes?\b|min\b)/gi,'$1–$2分钟');
   return text;
 }
 function common(text) {
-  text = normalizeQueryText(text);
+  text = normalizeQueryText(splitTimingConditions(text).searchable);
   // Convert an entire reported range, not only its upper endpoint.
   const convert = (value, scale) => value.split(/\s*[-–—~～至到]\s*/).map(n => String(Number((Number(n)*scale).toPrecision(12)))).join('–');
   text = text.replace(/(\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?)\s*W(?![a-z])/g, (_,n) => convert(n,1000)+'mW')
@@ -160,7 +191,8 @@ export function numericMatches(actualValue, requested) {
 }
 
 export function queryWarnings(text) {
-  const warnings = [];
+  const {conditions} = splitTimingConditions(text);
+  const warnings = conditions.length ? ['请回原文核对「' + conditions.join('」「') + '」，当前筛选尚未覆盖这些时间条件。'] : [];
   if (/不要(?!求)|排除|非连续|非脉冲|不含|除了/.test(text)) warnings.push('排除条件尚未自动应用，请核对筛选；当前结果不保证满足排除要求。');
   if (/最佳|最优|哪个更好|哪种更好|推荐.*参数|应该.*(?:剂量|波长)/.test(text)) warnings.push('检索可列出研究用过的参数；研究条件不同，不能据此自动判定最佳方案。');
   if (/显著|疗效|改善|提升|有效|机制|结果/.test(text)) warnings.push('结果见各研究卡，请结合对象、剂量和对照阅读。');

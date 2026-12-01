@@ -1,10 +1,10 @@
 import {recordBadges,recordHighlights,recordFields,recordComparison,sourceURL} from './research-ui.mjs?v=20261201-site-time';
-import {courseNumeric,courseSelectors,composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261201-site-time';
+import {parameterExclusion,courseNumeric,courseSelectors,composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261201-timing-scope';
 import {scopeOptions,scopedCardHints} from './parameter-scope.mjs?v=20261201-site-time';
-import {parseEvidenceQuestion,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261201-site-time';
+import {parseEvidenceQuestion,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261201-protocol-report-timing';
 import {loadLocalQwen} from './local-qwen.mjs';
-import {common, range, targetMatches, categoryMatches, numericMatches, queryWarnings} from './tpbm-query.mjs?v=20261201-site-time';
-import {collectProtocolReport,protocolLabels,protocolValue,protocolReportMarkdown as protocolReportToMarkdown} from './tpbm-protocol.mjs?v=20261201-protocol-report';
+import {common, range, targetMatches, categoryMatches, numericMatches, queryWarnings} from './tpbm-query.mjs?v=20261201-protocol-report-timing';
+import {collectProtocolReport,protocolLabels,protocolValue,protocolReportMarkdown as protocolReportToMarkdown} from './tpbm-protocol.mjs?v=20261201-protocol-report-timing';
 const $ = id => document.getElementById(id);
 const node = (tag, text) => {
   const element = document.createElement(tag);
@@ -123,11 +123,11 @@ async function withTimeout(work, milliseconds) {
 const selected = new Map();
 let offset = 20, pendingOffset = 15, filterRevision = 0;
 const status = $('parameter-model-status');
-function apply(filters) {
+function apply(filters, question) {
   const valid = normalize(filters);
   if (!Object.keys(valid).length) return false;
   for (const [key,input] of Object.entries(inputs)) input.value = valid[key] || '';
-  revealActivePanels();refresh();
+  revealActivePanels();refresh(question);
   return true;
 }
 function needsSeparateFilters(question) {
@@ -139,10 +139,11 @@ function needsSeparateFilters(question) {
 }
 $('parameter-query').addEventListener('submit', event => {
   event.preventDefault();
-  if(needsSeparateFilters($('parameter-prompt').value))return;
-  status.textContent = apply(common($('parameter-prompt').value))
-    ? '已填入可识别条件，请核对或补充。' : '未识别到支持的条件，可直接修改筛选。';
-  status.textContent += ' ' + queryWarnings($('parameter-prompt').value).join(' ');
+  const question = $('parameter-prompt').value.trim();
+  if(needsSeparateFilters(question))return;
+  status.textContent = apply(common(question), question)
+    ? '已填入可识别条件，请核对或补充。' : '没有可填入的参数，已保留屏幕上的筛选。';
+  status.textContent += ' ' + queryWarnings(question).join(' ');
 });
 $('parameter-ai').onclick = async event => {
   const question = $('parameter-prompt').value.trim();
@@ -176,12 +177,13 @@ $('parameter-ai').onclick = async event => {
     }), 45000);
     const filters = JSON.parse(result.choices[0].message.content);
     if (changed()) { status.textContent = '筛选已编辑，本次模型结果未应用。'; return; }
-    if (!filters || Array.isArray(filters) || typeof filters !== 'object' || !apply(groundModel(question, filters))) throw Error('No valid filters');
+    if (!filters || Array.isArray(filters) || typeof filters !== 'object' || !apply(groundModel(question, filters), question)) throw Error('No valid filters');
     status.textContent = 'Qwen 已填入条件，请检查是否漏掉限定词。' + queryWarnings(question).join(' ');
   } catch (error) {
     if (changed()) { status.textContent = '已保留当前筛选。'; return; }
-    const applied = apply(common(question));
-    status.textContent = applied ? '本次未能使用 Qwen，已用常见条件解析，可手动修正。' : '本次未能使用 Qwen，请手动填写筛选。';
+    const applied = apply(common(question), question);
+    status.textContent = applied ? '本次未能使用 Qwen，已用常见条件解析，可手动修正。' : '本次未能使用 Qwen，已保留屏幕上的筛选。';
+    status.textContent += ' ' + queryWarnings(question).join(' ');
   } finally { button.disabled = false; }
 };
 function entriesFor(paper, group, entries, pending) {
@@ -257,6 +259,14 @@ function downloadProtocolReport(report){
  if(protocolExportStatus)protocolExportStatus.textContent='已导出 Markdown 核对报告。';
 }
 if(protocolExportButton)protocolExportButton.onclick=()=>{if(lastProtocolReport)downloadProtocolReport(lastProtocolReport);};
+$('protocol-check-input').addEventListener('input', () => {
+ if (!lastProtocolReport) return;
+ lastProtocolReport=null;
+ protocolExportButton.disabled=true;
+ protocolExportStatus.textContent='';
+ $('protocol-check-results').replaceChildren();
+ $('protocol-check-status').textContent='方案已修改，重新核对后可导出报告。';
+});
 function comparisonActions(row){
       const actions=node('div');actions.className='record-actions';
       const button=node('button',selected.has(row.key)?'已加入对比':'加入对比 ＋');button.type='button';button.dataset.parameterPick=row.key;button.disabled=selected.has(row.key)||selected.size>=5;
@@ -267,6 +277,10 @@ function protocolCheck(query){
  const result=$('protocol-check-results'),status=$('protocol-check-status');result.replaceChildren();lastProtocolReport=null;if(protocolExportButton)protocolExportButton.disabled=true;if(protocolExportStatus)protocolExportStatus.textContent='';
  if(!data){status.textContent='研究索引还在载入，请稍后再试。';return;}
  const report=collectProtocolReport(data,String(query||'').trim());
+ if(report.outsideScope){
+   status.textContent='这篇论文不纳入经颅光刺激参数比较。'+report.outsideScope.reason;
+   result.append(link('查看 PubMed 记录','https://pubmed.ncbi.nlm.nih.gov/'+report.outsideScope.pmid+'/'));return;
+ }
  if(!report.keys.length){status.textContent=report.unparsed.length?`无法解析：${report.unparsed.join('、')}。请改写为对象、波长、靶点、剂量或疗程。`:'没有识别到可核对的条件，请写出对象、波长、靶点、剂量或疗程。';return;}
  lastProtocolReport=report;if(protocolExportButton)protocolExportButton.disabled=false;
  const{keys,rows,exact,near,pending,unparsed}=report;
@@ -345,7 +359,11 @@ function render() {
   if(hints.length){hintBox.append(node('h2','文献中的参数说明 · '+hints.length+' 条'),node('p','以下按文献列出，尚未拆成独立实验组。请按出处核对具体条件。'));for(const hint of hints.slice(0,12)){const card=node('article');card.append(node('h3',hint.study.title_zh||hint.study.title),node('p',hint.text));if(hint.source)card.append(link(hint.source.label,hint.source.url),' · ');card.append(link('研究详情','../library/tpbm/'+hint.study.id+'.html'),' · ',link('加入研究对比','tpbm-compare.html?selected='+encodeURIComponent(hint.study.id)));hintBox.append(card);}}
   const results = $('parameter-results');
   renderList(results, rows, offset, () => {offset+=20;render();},true);
-  if (!invalid.length && !rows.length) {
+  const excluded = parameterExclusion(data, filters.paper);
+  if (excluded) {
+    results.replaceChildren(node('p','这篇论文不纳入经颅光刺激参数比较。'+excluded.reason),
+      link('查看 PubMed 记录','https://pubmed.ncbi.nlm.nih.gov/'+excluded.pmid+'/'));
+  } else if (!invalid.length && !rows.length) {
     results.prepend(node('p', hints.length?'未找到同口径的独立实验组；下方有原文线索。':pending.length
       ? '当前条件只找到含待核证据的记录，见下方。'
       : '当前条件没有匹配。可减少条件，或试用更宽的靶点词。'));
@@ -391,25 +409,32 @@ function restorePage(url, restorePrompt=true) {
   for(const input of Object.values(inputs))input.value='';
   const incoming=url.searchParams.get('query');
   if(restorePrompt)$('parameter-prompt').value=incoming?.slice(0,400)||'';
+  status.textContent=incoming ? queryWarnings(incoming).join(' ') : '';
   if(url.searchParams.get('filters')==='1') {
     const saved=normalize(Object.fromEntries(Object.keys(inputs).map(key=>[key,url.searchParams.get('f_'+key)||''])));
     for(const[key,value]of Object.entries(saved))inputs[key].value=value;
-  } else if(incoming&&!needsSeparateFilters(incoming))apply(common(incoming));
+  } else if(incoming&&!needsSeparateFilters(incoming))apply(common(incoming), incoming);
   revealActivePanels();restoreSelection(url);render();
 }
 window.addEventListener('popstate',()=>{if(data)restorePage(new URL(location.href));});
-function refresh() {
+function refresh(submittedQuery) {
   filterRevision++; offset=20; pendingOffset=15;
   const url=new URL(location.href);url.searchParams.set('filters','1');
+  if(typeof submittedQuery==='string') {
+    if(submittedQuery)url.searchParams.set('query',submittedQuery);
+    else url.searchParams.delete('query');
+  }
   for(const [key,input]of Object.entries(inputs)){url.searchParams.delete(key);url.searchParams.delete('f_'+key);if(input.value.trim())url.searchParams.set('f_'+key,input.value.trim());}
   history.replaceState(null,'',url);render();
 }
 form.addEventListener('input', refresh);
-form.addEventListener('reset', () => setTimeout(refresh,0));
+form.addEventListener('reset', () => setTimeout(() => {
+  $('parameter-prompt').value='';status.textContent='';refresh('');
+},0));
 form.addEventListener('submit', event => event.preventDefault());
 $('parameter-prompt').value ||= new URL(location.href).searchParams.get('query')?.slice(0,400)||'';
 try {
-  const responses = await Promise.all(['tpbm-parameters.json','tpbm-studies.json','tpbm-course-arms.json'].map(f=>fetch('../assets/'+f+'?v=20261201-site-time')));
+  const responses = await Promise.all(['tpbm-parameters.json','tpbm-studies.json','tpbm-course-arms.json'].map(f=>fetch('../assets/'+f+'?v=20261201-timing-scope')));
   if(responses.some(r=>!r.ok))throw Error('Index unavailable');
   const [base,studies,courses]=await Promise.all(responses.map(r=>r.json()));data=composeCourseIndex(base,courses);studyData=studies;
   restorePage(new URL(location.href),false);

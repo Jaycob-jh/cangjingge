@@ -26,6 +26,7 @@
 - [Motsenyat · 2025：人体 fMRI 中，40 Hz 会带来更大的脑脊液信号吗？](../library/tpbm/motsenyat-2025-pulse-csf.qmd)
 - [Chang 等 · 2025：同样的照射，目标灰质的光量能差几倍？](../library/tpbm/chang-2025-individual-fluence.qmd)
 - [Saltmarche 等 · 2025：加上运动训练后，怎样解读光照的长期结果？](../library/tpbm/saltmarche-2025-parkinson-exercise.qmd)
+- [Terskov Andrey 等 · 2025：老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？](../library/tpbm/sleep-aging-2025.qmd)
 - [Li · 2024：单次照光后，2-back 的辨别力变化了吗？](../library/tpbm/li-2024-executive-safety.qmd)
 - [Chan 等 · 2024：功能连接更强，能直接理解为恢复更好吗？](../library/tpbm/chan-2024-tbi-rsfc.qmd)
 - [Semyachkina-Glushkovskaya · 2023/2024：在睡眠和清醒时照光，学习和脑排液的变化一样吗？](../library/tpbm/semyachkina-2023-sleep-drainage.qmd)

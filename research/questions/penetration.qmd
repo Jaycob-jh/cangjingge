@@ -74,6 +74,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd) · [图4·配对gamma变化](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-fig-0004) · [方法2.4·光学参数与假刺激](https://pmc.ncbi.nlm.nih.gov/articles/PMC13784810/#jbio70408-sec-0006)
 
+### Terskov Andrey 等 · 2025：同样的 1050 nm 光能穿过多少颅骨？
+
+离体颅骨测量每年龄组 5 只。方法节报告 1050 nm 总透射率随年龄从约 60% 降到约 40%。测量位置在颅骨，不能直接换算为脑内剂量。
+
+[研究参数与结果](../../library/tpbm/sleep-aging-2025.qmd) · [方法 · EEG 触发、光源、颅骨透射和测温](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9)
+
 ## 做实验时看什么
 
 - 头皮剂量、模型预测的脑内剂量和实测脑信号分别保存。
@@ -92,5 +98,6 @@ toc: true
 - [Yang 等 · 2026：同一束光，从小鼠换到人头模会怎样？](../../library/tpbm/yang-2026-mouse-human-fluence.qmd)
 - [Zhang · 2025/2026：相同光源换个位置，灰质入口的光能差多少？](../../library/tpbm/zhang-2025-incidence-sites.qmd)
 - [Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd)
+- [Terskov Andrey 等 · 2025：老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？](../../library/tpbm/sleep-aging-2025.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

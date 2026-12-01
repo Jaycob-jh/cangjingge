@@ -152,7 +152,8 @@
       "liu-2026-photothermal-fem",
       "longo-2020",
       "guimaraes-2026-supraorbital-fixed-order",
-      "wang-2019-eeg-rhythms"
+      "wang-2019-eeg-rhythms",
+      "sleep-aging-2025"
     ],
     "evidence": [
       {
@@ -209,6 +210,14 @@
           "r",
           "g",
           "m",
+          "p"
+        ]
+      },
+      {
+        "study": "sleep-aging-2025",
+        "heading": "热电偶放在哪里，隔多久读一次？",
+        "text": "研究者分别测量照射区颅骨和脑表面温度。脑表面两次均值为 37.11 °C 与 37.12 °C，文中记为差异未达显著（n = 5）。",
+        "sources": [
           "p"
         ]
       }
@@ -457,7 +466,8 @@
       "nizamutdinov-2021",
       "naeser-2014-chronic-tbi-course",
       "cardoso-2021-aging-learning-course",
-      "chaudhari-2023-pvt-repeated"
+      "chaudhari-2023-pvt-repeated",
+      "sleep-aging-2025"
     ],
     "evidence": [
       {
@@ -608,6 +618,15 @@
           "e",
           "m",
           "p"
+        ]
+      },
+      {
+        "study": "sleep-aging-2025",
+        "heading": "老龄小鼠达到学习标准需要几次训练？",
+        "text": "图 4e，睡眠照光组达到训练标准平均需 22.03 次，清醒照光组 26.25 次，对照组 26.38 次。这里计的是行为训练次数。",
+        "sources": [
+          "f4",
+          "r"
         ]
       }
     ],
@@ -889,7 +908,8 @@
       "chang-2025-individual-fluence",
       "yang-2026-mouse-human-fluence",
       "zhang-2025-incidence-sites",
-      "guimaraes-2026-supraorbital-fixed-order"
+      "guimaraes-2026-supraorbital-fixed-order",
+      "sleep-aging-2025"
     ],
     "evidence": [
       {
@@ -981,6 +1001,14 @@
         "sources": [
           "r",
           "m"
+        ]
+      },
+      {
+        "study": "sleep-aging-2025",
+        "heading": "同样的 1050 nm 光能穿过多少颅骨？",
+        "text": "离体颅骨测量每年龄组 5 只。方法节报告 1050 nm 总透射率随年龄从约 60% 降到约 40%。测量位置在颅骨，不能直接换算为脑内剂量。",
+        "sources": [
+          "p"
         ]
       }
     ],
@@ -1318,6 +1346,40 @@
     "takeaways": [
       "预先指定联合组与各单独干预组的直接比较。",
       "按组登记光与其他干预的参数，区分设备频率。"
+    ]
+  },
+  {
+    "id": "sleep-wake-timing",
+    "title": "同一套光照参数，用在睡眠和清醒时，结果一样吗？",
+    "intro": "两项小鼠研究都用脑电判断何时启动 1050 nm LED。先看比较的组别，再看测的是示踪物、脑内 Aβ，还是学习表现。",
+    "answer": "在青年雄鼠中，睡眠照光组比清醒照光组更快达到训练标准。老龄鼠实验也观察到睡眠照光组相对无光对照的差异，但两项研究报告的组间检验不同。",
+    "studies": [
+      "semyachkina-2023-sleep-drainage",
+      "sleep-aging-2025"
+    ],
+    "evidence": [
+      {
+        "study": "semyachkina-2023-sleep-drainage",
+        "heading": "青年小鼠：直接比较两个照光组",
+        "text": "睡眠照光组达到学习标准需 7 次训练，清醒照光组需 11 次。两组直接比较 p = 0.009736，每组 8 只。",
+        "sources": [
+          "l"
+        ]
+      },
+      {
+        "study": "sleep-aging-2025",
+        "heading": "老龄小鼠：分别看各照光组相对对照的变化",
+        "text": "图 3d，睡眠照光组脑内 Aβ 荧光为 4.80 ± 0.45，清醒照光组为 7.12 ± 0.83，对照组为 7.62 ± 0.48（任意单位，均值 ± SEM）。作者报告睡眠组相对对照有差异，清醒组相对对照未达显著。",
+        "sources": [
+          "f3",
+          "r"
+        ]
+      }
+    ],
+    "takeaways": [
+      "分别记录触发时的睡眠阶段和照射期间的实际睡眠阶段。",
+      "预先安排睡眠照光与清醒照光的直接比较，同时保留无光对照。",
+      "荧光强度、学习训练次数和临床睡眠质量回答不同的问题。"
     ]
   }
 ]

@@ -1,9 +1,9 @@
 import {recordBadges,recordHighlights,recordFields} from './research-ui.mjs?v=20261201-site-time';
-import {composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261201-site-time';
+import {composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261201-timing-scope';
 import {scopeOptions} from './parameter-scope.mjs?v=20261201-site-time';
 import {loadLocalQwen} from './local-qwen.mjs';
 import {makeEvidencePacket,validateEvidenceSelection} from './evidence-grounding.mjs';
-import {retrieveEvidence,restoreParameterRows} from './tpbm-evidence.mjs?v=20261201-site-time';
+import {retrieveEvidence,restoreParameterRows} from './tpbm-evidence.mjs?v=20261201-protocol-report-timing';
 const $=id=>document.getElementById(id), node=(tag,text)=>{const e=document.createElement(tag);if(text)e.textContent=text;return e;};
 const link=(text,url)=>{const e=node('a',text);e.href=url;return e;};
 const labels={population:'研究对象',design:'研究设计',wavelength:'波长',mode:'照射模式',target:'靶点',irradiance:'辐照度',spot:'光斑',duration:'时间',dose:'剂量',control:'对照',readout:'测量',timing:'测量时间',perWeek:'每周次数',perDay:'每日次数',courseWeeks:'持续周数',countBasis:'次数口径',armType:'照射组别',sessions:'总次数',power:'功率',wave:'波长',frequency:'脉冲频率',duty:'占空比',subject:'对象',health:'健康状态',temperature:'测温'};
@@ -40,6 +40,10 @@ function run(){
  $('evidence-selected').replaceChildren();$('evidence-ai-status').textContent='';
  $('evidence-ai').disabled=modelBusy||!result.cards.length;
  status.textContent=result.recognized ? `找到 ${result.cards.length} 篇全文卡、${result.groups.length} 条有原文定位的参数记录。${result.documentCandidates?.length?'另有 '+result.documentCandidates.length+' 篇文献可核对。':''}` : '问题中有尚未识别的限定，见下方。可以改写，或直接打开参数筛选。';
+ if(result.outsideScope){
+   status.textContent='这篇论文属于另一类研究，已从经颅光刺激参数比较中排除。';
+   results.append(link('查看 PubMed 记录','https://pubmed.ncbi.nlm.nih.gov/'+result.outsideScope.pmid+'/'));
+ }
  if(result.warnings.length){const warnings=node('details');warnings.className='evidence-search-notes';warnings.open=!result.recognized;warnings.append(node('summary','检索说明'),node('p',[...new Set(result.warnings)].join(' ')));results.append(warnings);}
  const url=new URL(location.href);url.searchParams.set('query',question);history.replaceState(null,'',url);
  const variants=result.variants||[result.filters];
@@ -50,12 +54,16 @@ function run(){
   const parameters=new URL('tpbm-parameters.html',location.href);parameters.searchParams.set('query',question);parameters.searchParams.set('filters','1');
   for(const[k,v]of Object.entries(filters))parameters.searchParams.set('f_'+k,v);
   const text=variants.length>1?'分别筛选 '+Object.entries(filters).map(([k,v])=>(fieldLabels[k]||k)+' '+({CW:'连续光',PW:'脉冲光',Human:'人体',Animal:'动物',Sham:'假刺激'}[v]||v)).join('、'):'打开参数筛选，继续调整条件';
-  const row=node('p');row.append(link(result.recognized?text:'打开参数筛选，手动填写条件',result.recognized?parameters.href:'tpbm-parameters.html'));refinements.append(row);
+  const row=node('p');
+  if(result.recognized)row.append(link(text,parameters.href));
+  else if(result.canCarryFilters)row.append(link('只按已识别的实验参数查找',parameters.href));
+  else row.append(link('打开参数筛选，手动填写条件','tpbm-parameters.html'));
+  refinements.append(row);
  }
  const groupsAnchor=node('div');results.append(groupsAnchor);
  const ids=result.cards.slice(0,5).map(s=>s.id);
  if(ids.length>1)refinements.append(link('对比这 '+ids.length+' 篇论文','tpbm-compare.html?selected='+encodeURIComponent(ids.join(','))));
- if(!result.cards.length&&!result.groups.length&&!result.documentCandidates?.length)results.append(node('p','没有找到已整理的匹配证据。可修改问题，或查看下方待核记录。'));
+ if(result.recognized&&!result.cards.length&&!result.groups.length&&!result.documentCandidates?.length)results.append(node('p','没有找到已整理的匹配证据。可修改问题，或查看下方待核记录。'));
  const studiesSection=node('section');studiesSection.id='evidence-studies';
  for(const study of result.cards.slice(0,12)){
   const card=node('article');card.className='evidence-study-card';card.append(node('p',study.short+' · '+study.journal),node('h2',study.title_zh||study.title));
@@ -106,7 +114,7 @@ function run(){
 form.addEventListener('submit',e=>{e.preventDefault();run();});
 for(const button of document.querySelectorAll('[data-question]'))button.onclick=()=>{input.value=button.dataset.question;run();};
 input.value=input.value||new URL(location.href).searchParams.get('query')||'';
-try{const responses=await Promise.all(['tpbm-parameters.json','tpbm-studies.json','tpbm-course-arms.json'].map(p=>fetch('../assets/'+p+'?v=20261201-site-time')));if(responses.some(r=>!r.ok))throw Error('index');const [base,studyIndex,courses]=await Promise.all(responses.map(r=>r.json()));index=composeCourseIndex(base,courses);studies=studyIndex;for(const row of restoreParameterRows(index,new URL(location.href).searchParams.getAll('picked')))picked.set(row.key,row);run();}catch{status.textContent='证据索引加载失败，请刷新后重试。';}
+try{const responses=await Promise.all(['tpbm-parameters.json','tpbm-studies.json','tpbm-course-arms.json'].map(p=>fetch('../assets/'+p+'?v=20261201-timing-scope')));if(responses.some(r=>!r.ok))throw Error('index');const [base,studyIndex,courses]=await Promise.all(responses.map(r=>r.json()));index=composeCourseIndex(base,courses);studies=studyIndex;for(const row of restoreParameterRows(index,new URL(location.href).searchParams.getAll('picked')))picked.set(row.key,row);run();}catch{status.textContent='证据索引加载失败，请刷新后重试。';}
 
 $('evidence-ai').onclick=async()=>{
  const question=input.value.trim(),version=revision,packet=makeEvidencePacket(currentResult?.cards||[],{fieldHints:currentResult?.scopeHints||[]});

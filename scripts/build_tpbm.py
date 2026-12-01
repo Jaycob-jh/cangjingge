@@ -22,7 +22,18 @@ def connect_parameter_cards(studies):
         if card and not paper.get('card'):
             paper['card'] = card
             added += 1
-    if added:
+    exclusions = json.loads((ROOT/'data/tpbm-parameter-exclusions.json').read_text(encoding='utf-8'))
+    identities = {paper['id']: paper for paper in parameters['papers']}
+    screened = set()
+    for review in exclusions:
+        paper = identities.get(review['pmid'])
+        if not paper or normalize_doi(paper['doi']) != normalize_doi(review['doi']) or not review['reason'].strip():
+            raise ValueError('参数检索范围记录的文献身份或依据无效')
+        if review['pmid'] in screened or paper.get('card'):
+            raise ValueError('排除项重复或与全文对比卡冲突：' + review['pmid'])
+        screened.add(review['pmid'])
+    if added or exclusions != parameters.get('exclusions'):
+        parameters['exclusions'] = exclusions
         path.write_text(json.dumps(parameters, ensure_ascii=False, separators=(',', ':'))+'\n', encoding='utf8')
     print(f'Parameter index: {added} missing study-card links added')
 

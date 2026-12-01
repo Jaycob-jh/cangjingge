@@ -7,4 +7,4 @@ toc: false
 
 [返回完整文献目录](index.qmd)
 
-<script src="../assets/catalog.js"></script>
+<script src="../assets/catalog.js?v=20261201-search-identifiers"></script>

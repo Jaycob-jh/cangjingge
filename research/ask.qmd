@@ -19,5 +19,5 @@ css: [../assets/research-workspace.css, ../assets/evidence-search.css]
 <p id="evidence-status" role="status">正在加载证据……</p>
 <div id="evidence-selected"></div><section id="evidence-picked" class="selection-tray" aria-label="已选参数对比"></section><div id="evidence-results"></div>
 <details class="tool-help"><summary>这些结果怎样用？</summary><ol class="zk-steps" aria-label="使用步骤"><li>展开证据，查看结果和实验组；</li><li>点出处，核对原文方法或图表；</li><li>比较对象、对照、剂量与测量时间。</li></ol></details>
-</div><script type="module" src="../assets/evidence-search.js?v=20261201-public"></script>
+</div><script type="module" src="../assets/evidence-search.js?v=20261201-protocol-report-timing"></script>
 ```

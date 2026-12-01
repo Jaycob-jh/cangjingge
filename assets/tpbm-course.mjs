@@ -92,5 +92,14 @@ export function composeCourseIndex(base,course){
   const key='course:'+arm.id;if(Object.hasOwn(paper.groups,key))throw Error('疗程组已有人工记录，未替换');
   paper.groups[key]=structuredClone(arm.entries);paper.group_labels={...paper.group_labels,[key]:arm.label};
  }
+ const excluded = new Set((base.exclusions || []).map(review=>review.pmid));
+ if(course.arms.some(arm=>excluded.has(arm.paper_id)))throw Error('已核实验组与文献范围记录冲突');
+ copy.papers = copy.papers.filter(paper=>!excluded.has(paper.id));
  return copy;
+}
+
+export function parameterExclusion(index, value) {
+ if (!value) return;
+ const key=String(value).trim().toLowerCase().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/|pmid\s*:\s*)/,'');
+ return index.exclusions?.find(review=>review.pmid===key || review.doi.toLowerCase()===key);
 }

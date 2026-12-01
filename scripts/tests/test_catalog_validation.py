@@ -16,6 +16,19 @@ class CatalogValidation(unittest.TestCase):
   for alias in [' https://doi.org/10.1234/EXAMPLE ','doi:10.1234/EXAMPLE','10.1234/example']:
    data=fixture();data['records'].append({**data['records'][0],'id':'two','doi':alias})
    with self.assertRaisesRegex(ValueError,'Duplicate DOI'):validate_catalog(data)
+ def test_explicit_pmid_and_public_url_agree_and_are_unique(self):
+  data=fixture()
+  article=data['records'][0]
+  article['pmid']='42258987'
+  article['url']='https://pubmed.ncbi.nlm.nih.gov/42258987/?utm_source=share'
+  validate_catalog(data)
+  data['records'].append({'id':'two','title':'Other','url':article['url'],'topics':[]})
+  with self.assertRaisesRegex(ValueError,'Duplicate PMID'):validate_catalog(data)
+  data['records'].pop()
+  article['pmid']='42258986'
+  with self.assertRaisesRegex(ValueError,'Conflicting PubMed'):validate_catalog(data)
+  article['pmid']='not an identifier'
+  with self.assertRaisesRegex(ValueError,'Invalid PMID'):validate_catalog(data)
  def test_unknown_topic(self):
   data=fixture();data['records'][0]['topics']=['02.05']
   with self.assertRaisesRegex(ValueError,'Unknown topic'):validate_catalog(data)

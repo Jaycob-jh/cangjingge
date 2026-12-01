@@ -1,12 +1,23 @@
 #!/usr/bin/env python3
 """Publish only the curated catalog schema; source provenance and merge statistics stay outside Git."""
 from pathlib import Path
-import argparse, json
+import argparse, json, re
 from literature_common import normalize_doi
 
 ROOT=Path(__file__).resolve().parents[1]
 FIELDS={'id','title','authors','year','doi','journal','volume','issue','pages','type',
-        'topics','reading_status','summary','curated_path','url','aliases'}
+        'topics','reading_status','summary','curated_path','url','aliases','pmid'}
+
+def catalog_pmid(record):
+    value = record.get('pmid')
+    if value is not None and (not isinstance(value, str) or not re.fullmatch(r'[1-9][0-9]{0,8}', value)):
+        raise ValueError('Invalid PMID: ' + record['id'])
+    pubmed_url = re.fullmatch(r'https?://pubmed\.ncbi\.nlm\.nih\.gov/([1-9][0-9]{0,8})/?(?:[?#].*)?', record.get('url') or '', re.I)
+    linked = pubmed_url[1] if pubmed_url else None
+    if value and linked and value != linked:
+        raise ValueError('Conflicting PubMed URL and PMID: ' + record['id'])
+    return value or linked
+
 
 def validate_catalog(catalog, root=ROOT):
     """Validate public metadata before export without modifying source records."""
@@ -27,7 +38,7 @@ def validate_catalog(catalog, root=ROOT):
         while current is not None:
             if current not in topics or current in seen: raise ValueError('Unknown or cyclic topic parent')
             seen.add(current); current=parents[current]
-    ids=set(); dois=set()
+    ids=set(); dois=set(); pmids=set()
     for r in catalog['records']:
         if set(r)-FIELDS or r['id'] in ids or not r['title'].strip():
             raise ValueError('Catalog schema/identity error')
@@ -36,6 +47,11 @@ def validate_catalog(catalog, root=ROOT):
             doi=normalize_doi(r['doi'])
             if doi in dois: raise ValueError('Duplicate DOI: '+doi)
             dois.add(doi)
+        pmid = catalog_pmid(r)
+        if pmid:
+            if pmid in pmids:
+                raise ValueError('Duplicate PMID: ' + pmid)
+            pmids.add(pmid)
         if set(r['topics'])-topics: raise ValueError('Unknown topic')
         if r.get('url') and not r['url'].startswith(('https://','http://')):
             raise ValueError('Invalid public reference URL')
@@ -62,13 +78,20 @@ def extend_search():
     index=[r for r in index if not str(r.get('objectID','')).startswith('catalog:')
            and str(r.get('href','')).split('#')[0]!='library/record.html']
     topics={t['id']:t['name'] for t in catalog['topics']}
+    pages = {row['href']: row for row in index}
     count=0
     for r in catalog['records']:
-        if r.get('curated_path'): continue  # Quarto already indexes these pages.
+        pmid = catalog_pmid(r)
+        label = 'PMID ' + pmid if pmid else ''
+        if r.get('curated_path'):
+            row = pages.get('library/' + r['curated_path'])
+            if row and label and label not in row['text']:
+                row['text'] += ' · ' + label
+            continue
         # Quarto appends ?q= to its results; keep our identifier in the fragment.
         index.append({'objectID':'catalog:'+r['id'],'href':'library/record.html#'+r['id'],
           'title':r['title'],'section':'','text':' · '.join(str(x) for x in
-          [*r['authors'],r['journal'],r['year'],r.get('doi'),*[topics[t] for t in r['topics']]] if x)})
+          [*r['authors'],r['journal'],r['year'],r.get('doi'),label,*[topics[t] for t in r['topics']]] if x)})
         count+=1
     path.write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(f'全站搜索已加入 {count} 条目录文献；保留原有卡片、札记与专题索引。')

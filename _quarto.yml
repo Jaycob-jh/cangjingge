@@ -4,6 +4,7 @@ project:
   resources:
     - "my-research/**"
     - "assets/catalog.js"
+    - "assets/catalog-search.mjs"
     - "assets/publications.js"
     - "assets/topic-literature.js"
     - "assets/topic-updates.js"

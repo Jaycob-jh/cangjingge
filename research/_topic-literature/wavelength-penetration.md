@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="wavelength-penetration"></div>
 <section class="topic-bibliography" aria-label="波长与光穿透相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">20 篇论文</p>
+<p data-topic-count aria-live="polite">21 篇论文</p>
 <div class="topic-papers">
 <article id="paper-dd4e9ba3f0afa7f6e088" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/brx2.70048">Bridging animal and human: a 3D computational framework of light propagation in head models for transcranial photobiomodulation in Alzheimer&#x27;s disease</a></h3>
@@ -75,6 +75,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-2acc5d358f8deb4c">查看书目</a>
 </p>
+</article>
+<article id="paper-374f6068b6e97c517340" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s12200-025-00168-0">Sleep is a therapeutic window for photostimulation of drainage of aging brain</a></h3>
+<p>2025 · Andrey T; Viktoria A; Alexander S · Frontiers of optoelectronics</p>
+<p class="topic-doi">10.1007/s12200-025-00168-0</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-12df8da7f25bd3a0">查看书目</a> · <a href="../library/tpbm/sleep-aging-2025.html">参数与图表</a> · <a href="tpbm-compare.html?selected=sleep-aging-2025">加入对比</a>
+</p>
+<p>离体颅骨在 1050 nm 下的透射随鼠龄下降，原文方法节给出三个年龄组的读数。</p>
 </article>
 <article id="paper-711d1228292c5aa78259" class="topic-paper">
 <h3><a href="https://doi.org/10.3389/fneur.2024.1398894">Can infrared light really be doing what we claim it is doing? Infrared light penetration principles, practices, and limitations</a></h3>

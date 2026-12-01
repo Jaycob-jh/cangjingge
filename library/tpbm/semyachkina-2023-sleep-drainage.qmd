@@ -53,5 +53,6 @@ Technology of the photobiostimulation of the brain's drainage system during slee
 - [波长和脉冲怎么选？](../../research/questions/wavelength-pulse.qmd)
 - [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
 - [光刺激后，主观睡眠与脑电指标是否同步变化？](../../research/questions/sleep-homeostasis.qmd)
+- [同一套光照参数，用在睡眠和清醒时，结果一样吗？](../../research/questions/sleep-wake-timing.qmd)
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

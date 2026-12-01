@@ -6335,7 +6335,8 @@
       "questions": [
         "sleep-homeostasis",
         "cognition",
-        "wavelength-pulse"
+        "wavelength-pulse",
+        "sleep-wake-timing"
       ],
       "measures": [
         "EEG",
@@ -7823,6 +7824,124 @@
         }
       ],
       "interpretation": "用同一个终点直接比较联合与单项治疗，并报告交互检验，才能区分相加与协同。"
+    },
+    {
+      "id": "sleep-aging-2025",
+      "short": "Terskov Andrey 等 · 2025",
+      "year": 2025,
+      "title": "Sleep is a therapeutic window for photostimulation of drainage of aging brain",
+      "title_zh": "老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？",
+      "doi": "10.1007/s12200-025-00168-0",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/",
+      "journal": "Frontiers of Optoelectronics",
+      "kind": "动物研究",
+      "questions": [
+        "sleep-wake-timing",
+        "cognition",
+        "penetration",
+        "heat-control"
+      ],
+      "measures": [
+        "EEG",
+        "荧光成像",
+        "行为"
+      ],
+      "wavelengths": [
+        "1050"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "核对正式全文的方法、结果、图 3 和图 4 图注，聚焦 24 月龄小鼠的十天照射实验",
+      "sources": {
+        "s": {
+          "label": "方法 · 动物与分组",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec3"
+        },
+        "p": {
+          "label": "方法 · EEG 触发、光源、颅骨透射和测温",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9"
+        },
+        "f3": {
+          "label": "图 3d、e · 脑与脑膜 Aβ 荧光",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Fig3"
+        },
+        "f4": {
+          "label": "图 4e、f · 条件学习与取食行为",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Fig4"
+        },
+        "r": {
+          "label": "结果 · 24 月龄小鼠组间读数",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec14"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "雄性 C57BL/6 小鼠。主要比较取 24 月龄组，颅骨透射另测 3、12、24 月龄。",
+          "source": "s"
+        },
+        "design": {
+          "value": "比较 NREM 触发照光、清醒照光及对照。图 3 和图 4 每组各 8 只。 分组表另列慢性睡眠剥夺批次，图 3、4 的读数按原图组名呈现。",
+          "source": "r"
+        },
+        "wavelength": {
+          "value": "LED 中心波长 1050 nm，谱宽 50 nm。",
+          "source": "p"
+        },
+        "mode": {
+          "value": "LED 用 1 kHz 脉宽调制驱动，占空比 2%。",
+          "source": "p"
+        },
+        "target": {
+          "value": "顶骨与顶间骨区域，光源经垫圈固定在颅骨上。",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "光源输出 50 mW，连续输出时的参考辐照度为 500 mW/cm²。实验采用 2% 占空比，平均辐照度为 10 mW/cm²。",
+          "source": "p"
+        },
+        "spot": {
+          "value": "颅骨表面孔径 3.5 mm，照射面积约 0.1 cm²。",
+          "source": "p"
+        },
+        "duration": {
+          "value": "触发后设备运行 17 分钟，方案每日照射，连续 10 天。另设单次照光的成像实验。",
+          "source": "p"
+        },
+        "dose": {
+          "value": "原文报告每个 17 分钟程序在颅骨表面给光 10 J/cm²。",
+          "source": "p"
+        },
+        "control": {
+          "value": "作者分别列出对照、假处理、清醒照光和睡眠照光组。图 3、4 的正文给出了各照光组相对对照的比较。",
+          "source": "r"
+        },
+        "readout": {
+          "value": "测脑内及脑膜 Aβ 荧光强度。条件学习另见图 4e、f，分别计达到训练标准所需次数和探头取食次数。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "EEG 每 30 秒判定一次，其中 6 秒满足 NREM 条件即启动程序。图 3、4 对应十天疗程。",
+          "source": "p"
+        }
+      },
+      "results": [
+        {
+          "text": "图 3d，睡眠照光组脑内 Aβ 荧光为 4.80 ± 0.45，清醒照光组为 7.12 ± 0.83，对照组为 7.62 ± 0.48（任意单位，均值 ± SEM）。作者报告睡眠组相对对照有差异，清醒组相对对照未达显著。",
+          "source": "f3"
+        },
+        {
+          "text": "图 4e，睡眠照光组达到训练标准平均需 22.03 次，清醒照光组 26.25 次，对照组 26.38 次。这里计的是行为训练次数。",
+          "source": "f4"
+        },
+        {
+          "text": "离体颅骨测量每年龄组 5 只。方法节报告 1050 nm 总透射率随年龄从约 60% 降到约 40%。测量位置在颅骨，不能直接换算为脑内剂量。",
+          "source": "p"
+        },
+        {
+          "text": "每组 5 只的测温实验中，颅骨表面及脑表面两处的差异均未达统计学显著。脑表面每隔 5 分钟记录一次，无法据此判断更短时的温度波动。",
+          "source": "p"
+        }
+      ],
+      "interpretation": "复现实验时分别记录 EEG 触发时刻和 LED 运行时长。判断睡眠时照光是否更有效，要直接比较睡眠照光组与清醒照光组。"
     }
   ],
   "question_titles": {
@@ -7838,6 +7957,7 @@
     "early-response": "早期脑反应，能预测十二周后的认知获益吗？",
     "depression-controls": "抑郁分数下降，怎样判断照光的额外作用？",
     "stroke-functional-recovery": "卒中康复中，怎样判断照光带来的额外改善？",
-    "combined-treatment": "联合干预比单独照光多带来什么？"
+    "combined-treatment": "联合干预比单独照光多带来什么？",
+    "sleep-wake-timing": "同一套光照参数，用在睡眠和清醒时，结果一样吗？"
   }
 }

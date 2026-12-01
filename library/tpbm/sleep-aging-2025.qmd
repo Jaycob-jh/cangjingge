@@ -1,0 +1,59 @@
+---
+title: "老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Terskov Andrey 等 · 2025 · 动物研究**
+
+Sleep is a therapeutic window for photostimulation of drainage of aging brain
+
+*Frontiers of Optoelectronics* · [DOI: 10.1007/s12200-025-00168-0](https://doi.org/10.1007/s12200-025-00168-0) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/)
+
+阅读范围：核对正式全文的方法、结果、图 3 和图 4 图注，聚焦 24 月龄小鼠的十天照射实验。
+
+[加入研究对比](../../research/tpbm-compare.html?selected=sleep-aging-2025) · [按问题读](../../research/tpbm-questions.qmd)
+
+```{=html}
+<section id="study-reading-links" data-study="sleep-aging-2025"></section>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>雄性 C57BL/6 小鼠。主要比较取 24 月龄组，颅骨透射另测 3、12、24 月龄。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec3" target="_blank" rel="noopener">方法 · 动物与分组</a></dd></div>
+<div><dt>研究设计</dt><dd>比较 NREM 触发照光、清醒照光及对照。图 3 和图 4 每组各 8 只。 分组表另列慢性睡眠剥夺批次，图 3、4 的读数按原图组名呈现。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec14" target="_blank" rel="noopener">结果 · 24 月龄小鼠组间读数</a></dd></div>
+<div><dt>波长</dt><dd>LED 中心波长 1050 nm，谱宽 50 nm。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9" target="_blank" rel="noopener">方法 · EEG 触发、光源、颅骨透射和测温</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>LED 用 1 kHz 脉宽调制驱动，占空比 2%。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9" target="_blank" rel="noopener">方法 · EEG 触发、光源、颅骨透射和测温</a></dd></div>
+<div><dt>照射位置</dt><dd>顶骨与顶间骨区域，光源经垫圈固定在颅骨上。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9" target="_blank" rel="noopener">方法 · EEG 触发、光源、颅骨透射和测温</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>光源输出 50 mW，连续输出时的参考辐照度为 500 mW/cm²。实验采用 2% 占空比，平均辐照度为 10 mW/cm²。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9" target="_blank" rel="noopener">方法 · EEG 触发、光源、颅骨透射和测温</a></dd></div>
+<div><dt>光斑</dt><dd>颅骨表面孔径 3.5 mm，照射面积约 0.1 cm²。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9" target="_blank" rel="noopener">方法 · EEG 触发、光源、颅骨透射和测温</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>触发后设备运行 17 分钟，方案每日照射，连续 10 天。另设单次照光的成像实验。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9" target="_blank" rel="noopener">方法 · EEG 触发、光源、颅骨透射和测温</a></dd></div>
+<div><dt>剂量</dt><dd>原文报告每个 17 分钟程序在颅骨表面给光 10 J/cm²。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9" target="_blank" rel="noopener">方法 · EEG 触发、光源、颅骨透射和测温</a></dd></div>
+<div><dt>对照怎么做</dt><dd>作者分别列出对照、假处理、清醒照光和睡眠照光组。图 3、4 的正文给出了各照光组相对对照的比较。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec14" target="_blank" rel="noopener">结果 · 24 月龄小鼠组间读数</a></dd></div>
+<div><dt>观察指标</dt><dd>测脑内及脑膜 Aβ 荧光强度。条件学习另见图 4e、f，分别计达到训练标准所需次数和探头取食次数。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec14" target="_blank" rel="noopener">结果 · 24 月龄小鼠组间读数</a></dd></div>
+<div><dt>测量时间</dt><dd>EEG 每 30 秒判定一次，其中 6 秒满足 NREM 条件即启动程序。图 3、4 对应十天疗程。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9" target="_blank" rel="noopener">方法 · EEG 触发、光源、颅骨透射和测温</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 3d，睡眠照光组脑内 Aβ 荧光为 4.80 ± 0.45，清醒照光组为 7.12 ± 0.83，对照组为 7.62 ± 0.48（任意单位，均值 ± SEM）。作者报告睡眠组相对对照有差异，清醒组相对对照未达显著。（[图 3d、e · 脑与脑膜 Aβ 荧光](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Fig3)）
+- 图 4e，睡眠照光组达到训练标准平均需 22.03 次，清醒照光组 26.25 次，对照组 26.38 次。这里计的是行为训练次数。（[图 4e、f · 条件学习与取食行为](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Fig4)）
+- 离体颅骨测量每年龄组 5 只。方法节报告 1050 nm 总透射率随年龄从约 60% 降到约 40%。测量位置在颅骨，不能直接换算为脑内剂量。（[方法 · EEG 触发、光源、颅骨透射和测温](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9)）
+- 每组 5 只的测温实验中，颅骨表面及脑表面两处的差异均未达统计学显著。脑表面每隔 5 分钟记录一次，无法据此判断更短时的温度波动。（[方法 · EEG 触发、光源、颅骨透射和测温](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9)）
+
+## 对实验设计有什么用
+
+复现实验时分别记录 EEG 触发时刻和 LED 运行时长。判断睡眠时照光是否更有效，要直接比较睡眠照光组与清醒照光组。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+- [同一套光照参数，用在睡眠和清醒时，结果一样吗？](../../research/questions/sleep-wake-timing.qmd)
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

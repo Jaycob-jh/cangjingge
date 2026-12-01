@@ -110,6 +110,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/chaudhari-2023-pvt-repeated.qmd) · [图4·两组反应时与各自线性拟合](https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f004) · [图9·S8减S1的EEG网络功率](https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f009) · [方法§2.1–2.4·分组与EEG质控](https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#sec2-bioengineering-10-01043) · [图1·8次方案、单次20分钟流程](https://pmc.ncbi.nlm.nih.gov/articles/PMC10525861/#bioengineering-10-01043-f001)
 
+### Terskov Andrey 等 · 2025：老龄小鼠达到学习标准需要几次训练？
+
+图 4e，睡眠照光组达到训练标准平均需 22.03 次，清醒照光组 26.25 次，对照组 26.38 次。这里计的是行为训练次数。
+
+[研究参数与结果](../../library/tpbm/sleep-aging-2025.qmd) · [图 4e、f · 条件学习与取食行为](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Fig4) · [结果 · 24 月龄小鼠组间读数](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec14)
+
 ## 做实验时看什么
 
 - 预先选定一个主要行为指标，避免看完结果再挑任务。
@@ -136,5 +142,6 @@ toc: true
 - [Naeser · 2014：18次照光后认知分数提高，怎样排除练习效应？](../../library/tpbm/naeser-2014-chronic-tbi-course.qmd)
 - [Cardoso · 2021/2022：练十天迷宫都变快，光照组多改善了多少？](../../library/tpbm/cardoso-2021-aging-learning-course.qmd)
 - [Chaudhari · 2023：照光四周后反应更快，斜率怎样比较？](../../library/tpbm/chaudhari-2023-pvt-repeated.qmd)
+- [Terskov Andrey 等 · 2025：老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？](../../library/tpbm/sleep-aging-2025.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

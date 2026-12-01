@@ -50,6 +50,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/wang-2019-eeg-rhythms.qmd) · [图4·α、β时序功率及校正检验](https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#f4) · [图5·gamma未显著](https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#f5) · [方法§2.1–2.3·样本、固定顺序及遮光假刺激](https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#:~:text=Each%20subject%20received%20both%20active) · [表2·光源与出射参数](https://pmc.ncbi.nlm.nih.gov/articles/PMC6563945/#t2)
 
+### Terskov Andrey 等 · 2025：热电偶放在哪里，隔多久读一次？
+
+研究者分别测量照射区颅骨和脑表面温度。脑表面两次均值为 37.11 °C 与 37.12 °C，文中记为差异未达显著（n = 5）。
+
+[研究参数与结果](../../library/tpbm/sleep-aging-2025.qmd) · [方法 · EEG 触发、光源、颅骨透射和测温](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9)
+
 ## 做实验时看什么
 
 - 记录温度随时间的变化、测点与测量精度，不只报刺激前后各一个温度。
@@ -66,5 +72,6 @@ toc: true
 - [Figueiro Longo · 2020：急性脑损伤后，影像变化是否伴随症状改善？](../../library/tpbm/longo-2020.qmd)
 - [Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd)
 - [Wang · 2019：α、β功率增大，已经说明人更清醒了吗？](../../library/tpbm/wang-2019-eeg-rhythms.qmd)
+- [Terskov Andrey 等 · 2025：老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？](../../library/tpbm/sleep-aging-2025.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

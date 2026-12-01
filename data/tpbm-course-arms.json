@@ -9977,8 +9977,21 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "sleep2025-csd-3m-sleep"
+        },
+        {
+          "field": "Duration_min",
+          "value": "17",
+          "where": "方法 · PBM during wakefulness and sleep（17 分钟程序与十天组）",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9",
+          "kind": "Direct",
+          "source_note": "每次 LED 程序运行时长，含脉冲熄灭时间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "sleep2025-csd-3m-sleep",
+          "durationBasis": "elapsed"
         }
-      ]
+      ],
+      "study_id": "sleep-aging-2025"
     },
     {
       "id": "sleep2025-csd-3m-awake",
@@ -10110,8 +10123,21 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "sleep2025-csd-3m-awake"
+        },
+        {
+          "field": "Duration_min",
+          "value": "17",
+          "where": "方法 · PBM during wakefulness and sleep（17 分钟程序与十天组）",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9",
+          "kind": "Direct",
+          "source_note": "每次 LED 程序运行时长，含脉冲熄灭时间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "sleep2025-csd-3m-awake",
+          "durationBasis": "elapsed"
         }
-      ]
+      ],
+      "study_id": "sleep-aging-2025"
     },
     {
       "id": "sleep2025-csd-12m-sleep",
@@ -10243,8 +10269,21 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "sleep2025-csd-12m-sleep"
+        },
+        {
+          "field": "Duration_min",
+          "value": "17",
+          "where": "方法 · PBM during wakefulness and sleep（17 分钟程序与十天组）",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9",
+          "kind": "Direct",
+          "source_note": "每次 LED 程序运行时长，含脉冲熄灭时间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "sleep2025-csd-12m-sleep",
+          "durationBasis": "elapsed"
         }
-      ]
+      ],
+      "study_id": "sleep-aging-2025"
     },
     {
       "id": "sleep2025-csd-12m-awake",
@@ -10376,8 +10415,21 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "sleep2025-csd-12m-awake"
+        },
+        {
+          "field": "Duration_min",
+          "value": "17",
+          "where": "方法 · PBM during wakefulness and sleep（17 分钟程序与十天组）",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9",
+          "kind": "Direct",
+          "source_note": "每次 LED 程序运行时长，含脉冲熄灭时间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "sleep2025-csd-12m-awake",
+          "durationBasis": "elapsed"
         }
-      ]
+      ],
+      "study_id": "sleep-aging-2025"
     },
     {
       "id": "sleep2025-csd-24m-sleep",
@@ -10509,8 +10561,21 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "sleep2025-csd-24m-sleep"
+        },
+        {
+          "field": "Duration_min",
+          "value": "17",
+          "where": "方法 · PBM during wakefulness and sleep（17 分钟程序与十天组）",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9",
+          "kind": "Direct",
+          "source_note": "每次 LED 程序运行时长，含脉冲熄灭时间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "sleep2025-csd-24m-sleep",
+          "durationBasis": "elapsed"
         }
-      ]
+      ],
+      "study_id": "sleep-aging-2025"
     },
     {
       "id": "sleep2025-csd-24m-awake",
@@ -10642,8 +10707,21 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "sleep2025-csd-24m-awake"
+        },
+        {
+          "field": "Duration_min",
+          "value": "17",
+          "where": "方法 · PBM during wakefulness and sleep（17 分钟程序与十天组）",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9",
+          "kind": "Direct",
+          "source_note": "每次 LED 程序运行时长，含脉冲熄灭时间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "sleep2025-csd-24m-awake",
+          "durationBasis": "elapsed"
         }
-      ]
+      ],
+      "study_id": "sleep-aging-2025"
     },
     {
       "id": "tbi2025-1064-active",

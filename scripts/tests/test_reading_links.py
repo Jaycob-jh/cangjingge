@@ -7,6 +7,15 @@ from build_reading_links import primary_doi, compile_links
 
 
 class ReadingLinks(unittest.TestCase):
+    def test_parameter_link_requires_same_verified_pmid_and_doi(self):
+        doi = '10.1234/example'
+        article = {'id': 'card', 'doi': doi, 'pmid': '42258987'}
+        def links(references):
+            index = compile_links([article], [], [], [], [], parameter_identities=references)
+            return index['records'].get('card', [])
+        self.assertEqual(links([(doi, '42258986'), ('10.1234/other', '42258987')]), [])
+        self.assertEqual(links([(doi, '42258987')])[0]['href'], 'research/tpbm-parameters.html?filters=1&f_paper=42258987')
+
     def test_citations_after_heading_are_not_primary(self):
         self.assertIsNone(primary_doi('---\ntitle: Guide\n---\nGeneral guide\n## References\n[paper](https://doi.org/10.1234/cited)'))
 
