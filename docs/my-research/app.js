@@ -21110,7 +21110,7 @@ var activityRequest = 0;
 function showNotebook(open) {
   el("overview").hidden = open;
   el("notebook").hidden = !open;
-  el("page-title").textContent = open ? "\u6211\u7684\u7814\u7A76" : "\u85CF\u7ECF\u9601\u7BA1\u7406\u540E\u53F0";
+  el("page-title").textContent = open ? "\u6211\u7684\u7814\u7A76" : "\u7BA1\u7406\u540E\u53F0";
 }
 async function refreshActivity() {
   if (!active) return;
@@ -21136,7 +21136,7 @@ async function refreshActivity() {
     }
     if (!box.childElementCount) box.textContent = "\u6682\u65E0\u63D0\u4EA4\u8BB0\u5F55";
   } catch {
-    if (active && request === activityRequest) box.textContent = "\u6682\u65F6\u8BFB\u4E0D\u5230\u8BB0\u5F55\uFF0C\u53EF\u6253\u5F00\u4E0B\u65B9\u300C\u5168\u90E8\u4FEE\u6539\u8BB0\u5F55\u300D\u3002";
+    if (active && request === activityRequest) box.textContent = "GitHub \u8BB0\u5F55\u6682\u672A\u8F7D\u5165\uFF0C\u53EF\u7A0D\u540E\u5237\u65B0\u6216\u67E5\u770B\u5168\u90E8\u8BB0\u5F55\u3002";
   }
 }
 el("reload-activity").onclick = refreshActivity;
