@@ -1,1 +1,8 @@
 *{box-sizing:border-box}body{margin:0;background:#f7f8f4;color:#193735;font:16px/1.6 system-ui,sans-serif}header,main{max-width:68rem;margin:auto;padding:1rem clamp(1rem,4vw,3rem)}header{display:flex;justify-content:space-between;border-bottom:1px solid #cdd8cf}a{color:#185f54}h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15}form,aside,article{background:white;border:1px solid #ced8d1;border-radius:12px;padding:1rem}form{max-width:26rem}label{display:block;font-weight:600}input,textarea{display:block;width:100%;padding:.65rem;margin:.3rem 0 1rem;border:1px solid #809a90;border-radius:5px;font:inherit}button{background:#edf3ef;color:#154d40;cursor:pointer;padding:.5rem .85rem;border:1px solid #7d998d;border-radius:5px;font:inherit}button[type=submit],#save{background:#1b5648;color:white}.grid{display:grid;grid-template-columns:minmax(13rem,1fr) 3fr;gap:1rem}textarea{resize:vertical}li,pre{overflow-wrap:anywhere}pre{white-space:pre-wrap}ul{padding-left:1.2rem}button:focus-visible,a:focus-visible{outline:3px solid #ab732b}#status{min-height:1.65rem}@media(max-width:680px){.grid{grid-template-columns:1fr}ul{max-height:12rem;overflow:auto}}
+.password-field{position:relative;margin:.3rem 0 .35rem}
+.password-field input{margin:0;padding-inline-end:3.25rem;min-height:3rem}
+#toggle-password{position:absolute;inset-inline-end:2px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:4px;background:transparent;color:#366258}
+#toggle-password:hover{background:#edf3ef}
+.eye-slash{display:none}
+.password-field input[type=text]+button .eye-slash{display:inline}
+#password-hint{margin:.35rem 0 1rem;font-size:.92rem}

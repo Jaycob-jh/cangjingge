@@ -21078,12 +21078,43 @@ async function search() {
     list.append(li);
   }
 }
+var passwordField = el("password");
+var visibilityButton = el("toggle-password");
+function setPasswordVisible(visible) {
+  passwordField.type = visible ? "text" : "password";
+  const label = visible ? "\u9690\u85CF\u5BC6\u7801" : "\u663E\u793A\u5BC6\u7801";
+  visibilityButton.setAttribute("aria-label", label);
+  visibilityButton.title = label;
+}
+visibilityButton.addEventListener("click", () => {
+  setPasswordVisible(passwordField.type === "password");
+});
+var signupMinimum = 12;
+var showShortfall = false;
+function updatePasswordHint() {
+  const length = passwordField.value.length;
+  const remaining = signupMinimum - length;
+  const hint = el("password-hint");
+  if (remaining <= 0) {
+    showShortfall = false;
+    hint.textContent = `\u5DF2\u8F93\u5165 ${length} \u4F4D\uFF0C\u5DF2\u8FBE\u5230\u6CE8\u518C\u957F\u5EA6\u3002`;
+  } else if (showShortfall) {
+    hint.textContent = `\u5DF2\u8F93\u5165 ${length} \u4F4D\uFF0C\u8FD8\u5DEE ${remaining} \u4F4D\u624D\u80FD\u6CE8\u518C\u3002`;
+  } else {
+    hint.textContent = length ? `\u5DF2\u8F93\u5165 ${length} \u4F4D\uFF0C\u6CE8\u518C\u81F3\u5C11\u9700\u8981 ${signupMinimum} \u4F4D\u3002` : `\u6CE8\u518C\u81F3\u5C11\u9700\u8981 ${signupMinimum} \u4F4D\u3002`;
+  }
+}
+passwordField.addEventListener("input", updatePasswordHint);
+passwordField.addEventListener("change", updatePasswordHint);
 function clearDesk() {
   active = false;
   sequence++;
   dirty = false;
   note = null;
   for (const id of ["body", "title", "query", "password"]) el(id).value = "";
+  setPasswordVisible(false);
+  showShortfall = false;
+  updatePasswordHint();
   el("list").replaceChildren();
   el("history").replaceChildren();
   el("desk").hidden = true;
@@ -21108,6 +21139,7 @@ async function enter() {
   const id = new URL(location.href).searchParams.get("id");
   const n = id ? await rpc("cjg_read", { note_id: id }) : null;
   active = true;
+  setPasswordVisible(false);
   el("password").value = "";
   el("auth").hidden = true;
   el("desk").hidden = false;
@@ -21127,10 +21159,19 @@ function credentials() {
 el("register").onclick = run(async () => {
   if (!el("auth").reportValidity()) return;
   const value = credentials();
-  if (value.password.length < 12) throw Error("\u8BF7\u8BBE\u7F6E\u81F3\u5C11 12 \u4F4D\u7684\u5BC6\u7801");
+  showShortfall = true;
+  updatePasswordHint();
+  if (value.password.length < signupMinimum) {
+    msg("");
+    passwordField.focus();
+    return;
+  }
+  msg("\u6B63\u5728\u63D0\u4EA4\u6CE8\u518C\u2026");
   const { error } = await db.auth.signUp({ ...value, options: { emailRedirectTo: new URL(location.pathname, location.origin).href } });
   if (error) throw error;
   el("password").value = "";
+  setPasswordVisible(false);
+  updatePasswordHint();
   msg("\u8BF7\u5230\u90AE\u7BB1\u786E\u8BA4\u6CE8\u518C\uFF0C\u518D\u7528\u85CF\u7ECF\u9601\u5BC6\u7801\u767B\u5F55\u3002");
 });
 el("logout").onclick = run(async () => {
