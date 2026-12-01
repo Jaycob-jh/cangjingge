@@ -84,6 +84,10 @@
         },
         {
           "catalog_id": "paper-fcee789cba9c3145"
+        },
+        {
+          "catalog_id": "paper-bc6b1c265b3245a3",
+          "context": "研究用假照射作对照，并在小鼠脑内测温。摘要报告温升小于 0.5 °C。"
         }
       ]
     },
@@ -165,6 +169,10 @@
         },
         {
           "catalog_id": "paper-85ac2fd1813940b6"
+        },
+        {
+          "catalog_id": "paper-bc6b1c265b3245a3",
+          "context": "小鼠听觉皮层研究同时记录 830 nm 光的透射与温升。"
         }
       ]
     },
@@ -424,6 +432,10 @@
         },
         {
           "catalog_id": "paper-85ac2fd1813940b6"
+        },
+        {
+          "catalog_id": "paper-628516b7152b9f63",
+          "context": "病例随访跨度为 6 至 34 个月，设备、照射位置和方式有个体差异。"
         }
       ]
     },
@@ -479,6 +491,30 @@
         },
         {
           "catalog_id": "paper-09ce92fd93b9f4c9"
+        },
+        {
+          "catalog_id": "paper-628516b7152b9f63",
+          "context": "睡眠是帕金森病病例记录中的一项，设备和照射部位因人而异。"
+        },
+        {
+          "catalog_id": "paper-809f5780c7d052cf",
+          "context": "夜间照光与脑内液体清除的动物研究综述。"
+        },
+        {
+          "catalog_id": "paper-f02f7e510804c8e0",
+          "context": "综述讨论睡眠状态可能怎样影响脑膜淋巴管对照光的反应。"
+        },
+        {
+          "catalog_id": "paper-dafac56b308c5105",
+          "context": "系统综述覆盖多种睡眠干预，其中一项为脑部光生物调节研究。"
+        },
+        {
+          "catalog_id": "paper-aa941d2289dcd3a5",
+          "context": "相关对照研究使用颈圈照射。可比较主观睡眠与体动记录，两者的结果并不相同。"
+        },
+        {
+          "catalog_id": "paper-cc2219bca9ae021e",
+          "context": "另一种光照途径：晨间视觉蓝光与琥珀光对照，观察睡眠时相和脑功能连接。"
         }
       ]
     }

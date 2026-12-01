@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="sleep-light"></div>
 <section class="topic-bibliography" aria-label="睡眠与光刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">15 篇论文</p>
+<p data-topic-count aria-live="polite">21 篇论文</p>
 <div class="topic-papers">
 <article id="paper-876df65bd55d4c3d8f84" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s12264-026-01754-8">Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation</a></h3>
@@ -19,6 +19,24 @@
 </p>
 <p>睁眼静息的困倦相关脑电漂移；没有夜间睡眠分期或睡眠疗效结果。</p>
 </article>
+<article id="paper-daab5f58d7e5a145f1d2" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/bs.irn.2026.01.017">Light on nonmotor symptoms in Parkinson&#x27;s disease patients: The impact on quality of life.</a></h3>
+<p>2026 · Hamilton C; Nicklason F · International review of neurobiology</p>
+<p class="topic-doi">10.1016/bs.irn.2026.01.017</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-628516b7152b9f63">查看书目</a>
+</p>
+<p>睡眠是帕金森病病例记录中的一项，设备和照射部位因人而异。</p>
+</article>
+<article id="paper-82469524f4d2b781011f" class="topic-paper">
+<h3><a href="https://doi.org/10.7150/thno.120374">Neuro-lymphaphotonics opens new horizons of the future technologies for the therapy of brain diseases.</a></h3>
+<p>2026 · Liu S; Semyachkina-Glushkovskaya O; Yu T · Theranostics</p>
+<p class="topic-doi">10.7150/thno.120374</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-f02f7e510804c8e0">查看书目</a>
+</p>
+<p>综述讨论睡眠状态可能怎样影响脑膜淋巴管对照光的反应。</p>
+</article>
 <article id="paper-c7b15653c8ff2b62e48c" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s10103-026-04913-5">Photobiomodulation and sleep quality: systematic review and meta-analysis</a></h3>
 <p>2026 · Wellington Marcos Vital de Azevedo; Kevlin de Souza; Maria Luiza Defante · Lasers in Medical Science</p>
@@ -26,6 +44,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-f305c570ac6e11df">查看书目</a>
 </p>
+</article>
+<article id="paper-43581943a69ffbc9e420" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.gerinurse.2026.104055">The effects of non-pharmacological interventions on sleep disturbances in people with subjective cognitive decline: A systematic review.</a></h3>
+<p>2026 · Xia Y; Wang S; Luo Y · Geriatric nursing (New York, N.Y.)</p>
+<p class="topic-doi">10.1016/j.gerinurse.2026.104055</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-dafac56b308c5105">查看书目</a>
+</p>
+<p>系统综述覆盖多种睡眠干预，其中一项为脑部光生物调节研究。</p>
 </article>
 <article id="paper-ad3ad5579b7d3ed49d64" class="topic-paper">
 <h3><a href="https://doi.org/10.1038/s41380-026-03875-y">Transcranial photobiomodulation to enhance sleep by elevating adenosine signaling: a translational study</a></h3>
@@ -85,6 +112,15 @@
 </p>
 <p>睡眠/清醒状态比较；图 4d 与正文分组不一致，物体位置记忆结论待澄清。</p>
 </article>
+<article id="paper-62efc5fe57b5ee02498e" class="topic-paper">
+<h3><a href="https://doi.org/10.5664/jcsm.10648">A randomized, sham-controlled trial of a novel near-infrared phototherapy device on sleep and daytime function.</a></h3>
+<p>2023 · Kennedy KER; Wills CCA; Holt C · Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine</p>
+<p class="topic-doi">10.5664/jcsm.10648</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-aa941d2289dcd3a5">查看书目</a>
+</p>
+<p>相关对照研究使用颈圈照射。可比较主观睡眠与体动记录，两者的结果并不相同。</p>
+</article>
 <article id="paper-806ba398a9ad8a9d79f4" class="topic-paper">
 <h3><a href="https://doi.org/10.3390/ijms24043221">Brain Waste Removal System and Sleep: Photobiomodulation as an Innovative Strategy for Night Therapy of Brain Diseases</a></h3>
 <p>2023 · Oxana Semyachkina-Glushkovskaya; Ivan Fedosov; Thomas Penzel · International Journal of Molecular Sciences</p>
@@ -92,6 +128,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-8817d13613db48de">查看书目</a>
 </p>
+</article>
+<article id="paper-9bba39f6f62adb8ae1d5" class="topic-paper">
+<h3><a href="https://doi.org/10.4103/1673-5374.350191">Lights at night: does photobiomodulation improve sleep?</a></h3>
+<p>2023 · Valverde A; Hamilton C; Moro C · Neural regeneration research</p>
+<p class="topic-doi">10.4103/1673-5374.350191</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-809f5780c7d052cf">查看书目</a>
+</p>
+<p>夜间照光与脑内液体清除的动物研究综述。</p>
 </article>
 <article id="paper-e7919caff901d3c8b3ec" class="topic-paper">
 <h3><a href="https://doi.org/10.3233/jad-215715">Brain Photobiomodulation Improves Sleep Quality in Subjective Cognitive Decline: A Randomized, Sham-Controlled Study</a></h3>
@@ -108,6 +153,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-af9961320d928983">查看书目</a>
 </p>
+</article>
+<article id="paper-f2ccfda948983f047cf1" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.nbd.2019.104679">A randomized, double-blind, placebo-controlled trial of blue wavelength light exposure on sleep and recovery of brain structure, function, and cognition following mild traumatic brain injury.</a></h3>
+<p>2020 · Killgore WDS; Vanuk JR; Shane BR · Neurobiology of disease</p>
+<p class="topic-doi">10.1016/j.nbd.2019.104679</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-cc2219bca9ae021e">查看书目</a>
+</p>
+<p>另一种光照途径：晨间视觉蓝光与琥珀光对照，观察睡眠时相和脑功能连接。</p>
 </article>
 <article id="paper-7622eab39a89577a4a3a" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brainres.2017.12.040">Transcranial near-infrared photobiomodulation attenuates memory impairment and hippocampal oxidative stress in sleep-deprived mice</a></h3>
