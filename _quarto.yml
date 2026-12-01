@@ -2,6 +2,7 @@ project:
   type: website
   output-dir: docs
   resources:
+    - "my-research/**"
     - "assets/catalog.js"
     - "assets/publications.js"
     - "assets/topic-literature.js"
