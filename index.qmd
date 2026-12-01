@@ -9,7 +9,7 @@ title-block-banner: false
 ::: {.zk-home-intro}
 # 神经调控文献库
 
-查经颅光刺激、磁刺激和电刺激的论文，也可按问题读 fMRI、脑网络和脑电研究。
+查神经调控论文和经颅光刺激实验参数，也能按研究问题找相关的公开论文。
 
 [查文献](library/index.qmd){.btn .btn-primary}
 [查实验参数](research/tpbm-parameters.qmd){.btn .btn-outline-secondary}
