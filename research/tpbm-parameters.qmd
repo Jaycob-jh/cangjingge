@@ -27,7 +27,7 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
     </div>
     <form id="protocol-check-form">
       <label for="protocol-check-input">方案条件</label>
-      <div class="tool-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="protocol-check-input" maxlength="400" placeholder="例如：健康成人，右额，810 nm，脉冲光，每周 3 次，持续 8 周"><button type="submit" class="tool-primary">开始核对</button></div>
+      <div class="tool-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="protocol-check-input" maxlength="400" placeholder="例如：健康成人，右额，810 nm，脉冲光，每周 3 次，持续 8 周"><button type="submit" class="tool-primary" disabled>开始核对</button></div>
       <p id="protocol-check-status" class="tool-feedback" role="status"></p>
     </form>
     <div id="protocol-check-results" aria-live="polite"></div>
@@ -49,5 +49,5 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
   <section id="parameter-picked" class="selection-tray" aria-label="已选实验组对比"></section>
   <details id="parameter-help" class="tool-help"><summary>参数、疗程与原文定位怎么看？</summary><ol class="zk-steps" aria-label="使用步骤"><li>展开实验组，查看参数、治疗阶段和出处；</li><li>按每周次数、周数或总次数筛选，区分方案与实际完成；</li><li>在“参数口径”中选择峰值或平均值、头皮或脑内剂量、点亮或运行时间。</li></ol></details>
 </section></div>
-<script type="module" src="../assets/tpbm-parameters.js?v=20261202-wavelength"></script>
+<script type="module" src="../assets/tpbm-parameters.js?v=20261202-index-ready"></script>
 ```

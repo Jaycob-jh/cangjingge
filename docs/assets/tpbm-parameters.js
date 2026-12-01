@@ -1,4 +1,4 @@
-import {recordBadges,recordHighlights,recordFields,recordComparison,sourceURL} from './research-ui.mjs?v=20261202-wavelength';
+import {recordBadges,recordHighlights,recordFields,recordComparison,sourceURL} from './research-ui.mjs?v=20261202-index-ready';
 import {parameterExclusion,courseNumeric,courseSelectors,composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261202-wavelength';
 import {scopeOptions,scopedCardHints} from './parameter-scope.mjs?v=20261202-wavelength';
 import {parseEvidenceQuestion,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261202-wavelength';
@@ -259,7 +259,14 @@ function downloadProtocolReport(report){
  if(protocolExportStatus)protocolExportStatus.textContent='已导出 Markdown 核对报告。';
 }
 if(protocolExportButton)protocolExportButton.onclick=()=>{if(lastProtocolReport)downloadProtocolReport(lastProtocolReport);};
+let pendingProtocolQuery = null;
+let indexFailed = false;
+const indexError = '研究索引加载失败，请刷新页面重试。';
 $('protocol-check-input').addEventListener('input', () => {
+ if (pendingProtocolQuery !== null) {
+  pendingProtocolQuery = null;
+  $('protocol-check-status').textContent = '';
+ }
  if (!lastProtocolReport) return;
  lastProtocolReport=null;
  protocolExportButton.disabled=true;
@@ -275,7 +282,12 @@ function comparisonActions(row){
 }
 function protocolCheck(query){
  const result=$('protocol-check-results'),status=$('protocol-check-status');result.replaceChildren();lastProtocolReport=null;if(protocolExportButton)protocolExportButton.disabled=true;if(protocolExportStatus)protocolExportStatus.textContent='';
- if(!data){status.textContent='研究索引还在载入，请稍后再试。';return;}
+ if (!data) {
+  if (indexFailed) { status.textContent = indexError; return; }
+  pendingProtocolQuery = query;
+  status.textContent = '正在加载研究索引，完成后自动核对。';
+  return;
+ }
  const report=collectProtocolReport(data,String(query||'').trim());
  if(report.outsideScope){
    status.textContent='这篇论文不纳入经颅光刺激参数比较。'+report.outsideScope.reason;
@@ -298,7 +310,12 @@ function protocolCheck(query){
  }
  if(rows.length>12)result.append(node('p',`先显示 12 条最接近的同组记录，共 ${rows.length} 条。`));
 }
-const protocolForm=$('protocol-check-form');if(protocolForm)protocolForm.addEventListener('submit',event=>{event.preventDefault();protocolCheck($('protocol-check-input').value.trim());});
+const protocolForm = $('protocol-check-form');
+protocolForm.addEventListener('submit', event => {
+ event.preventDefault();
+ protocolCheck($('protocol-check-input').value.trim());
+});
+protocolForm.querySelector('[type="submit"]').disabled = false;
 function renderList(target, rows, limit, more, allowCompare) {
   target.replaceChildren();
   const grid = node('div');
@@ -438,6 +455,14 @@ try {
   if(responses.some(r=>!r.ok))throw Error('Index unavailable');
   const [base,studies,courses]=await Promise.all(responses.map(r=>r.json()));data=composeCourseIndex(base,courses);studyData=studies;
   restorePage(new URL(location.href),false);
+  if (pendingProtocolQuery !== null) {
+   const query = pendingProtocolQuery;
+   pendingProtocolQuery = null;
+   protocolCheck(query);
+  }
 } catch {
-  $('parameter-status').textContent = '参数索引加载失败，请刷新页面。';
+  indexFailed = true;
+  $('parameter-status').textContent = indexError;
+  $('protocol-check-status').textContent = indexError;
+  pendingProtocolQuery = null;
 }
