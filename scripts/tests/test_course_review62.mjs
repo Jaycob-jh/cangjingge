@@ -12,7 +12,7 @@ const positive=[
  ['动物825纳米每周3次持续12周照射2分钟','sco2024-sco-laser'],
  ['人体每周3次持续12周照射20分钟','japan2024-frontal'],
  ['动物1050纳米每天1次持续14天30J/cm2','glioma2024-glioma-sleep'],
- ['动物660纳米共2次照射20分钟','zcorzo2024-mixed-male-660'],
+ ['动物660纳米共2次','zcorzo2024-mixed-male-660'],
  ['动物830纳米每天1次持续3天照射12分钟','psd2023-young'],
  ['动物1267纳米持续2周32J/cm2','lymph2023-32'],
  ['动物1267纳米持续1周32J/cm2','insulin2023-dm'],
@@ -64,6 +64,7 @@ const positive=[
  ['人体1064纳米共2次照射8分钟','abm2016-left'],
 ];
 const negative=[
+ ['动物660纳米共2次照射20分钟','zcorzo2024-mixed-male-660'],
  ['人体850纳米每周3次持续3周共9次','dyscalculia2025-active'],
  ['人体850纳米每周3次持续3周实际完成8次','dyscalculia2025-active'],
  ['动物每天1次持续7天照射2.5分钟','blivet2018-combined-2-5'],
@@ -103,5 +104,7 @@ for(const id of ['tbi2022-completed-5','tbi2022-completed-6','tbi2022-completed-
  const a=courses.arms.find(a=>a.id===id);assert(!a.entries.some(e=>e.field==='Sessions_Per_Week'),'planned rate inherited into variable actual schedule');
  const key=a.paper_id+':course:'+a.id;assert.equal(restoreParameterRows(index,[key])[0].key,key);
 }
+const conflicting = retrieveEvidence(index,studies,'动物660纳米共2次照射20分钟');
+assert(conflicting.pending.some(r=>r.group==='course:zcorzo2024-mixed-male-660'), 'retain source discrepancy for review');
 assert.equal(JSON.stringify(base),saved,'original manual data changed');
 console.log(JSON.stringify({papersCovered:57,positiveQueries:positive.length,negativeArmChecks:negative.length,reviewedNonCourses:5,manualBasePreserved:true,actualRatesNotInvented:true}));

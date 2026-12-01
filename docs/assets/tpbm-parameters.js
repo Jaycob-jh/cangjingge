@@ -1,4 +1,4 @@
-import {recordBadges,recordHighlights,recordFields,recordComparison} from './research-ui.mjs?v=20261201-site-time';
+import {recordBadges,recordHighlights,recordFields,recordComparison,sourceURL} from './research-ui.mjs?v=20261201-site-time';
 import {courseNumeric,courseSelectors,composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261201-site-time';
 import {scopeOptions,scopedCardHints} from './parameter-scope.mjs?v=20261201-site-time';
 import {parseEvidenceQuestion,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261201-site-time';
@@ -192,6 +192,43 @@ function match(row, filters) {
 const origin = paper => paper.doi ? 'https://doi.org/' + encodeURI(paper.doi) : 'https://pubmed.ncbi.nlm.nih.gov/' + paper.id + '/';
 function rowTitle(row) { return row.paper.group_labels?.[row.group] || row.group || '文献层记录 · 组别未拆分'; }
 function evidence(row){return recordFields(row,data.fields);}
+function markdownText(value) {
+ return String(value ?? '').replace(/\s+/g, ' ').trim()
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  .replace(/[\\*_\[\]\x60|]/g, '\\$&');
+}
+
+function downloadEvidence(rows) {
+ const lines = ['# 实验参数对比', ''];
+ for (const row of rows) {
+  lines.push('## ' + markdownText(row.paper.title), '',
+   markdownText(row.paper.author) + ' · ' + markdownText(row.paper.year),
+   '', '**记录**　' + markdownText(rowTitle(row)));
+  if (row.paper.doi) lines.push('', 'DOI　' + markdownText(row.paper.doi));
+  if (row.paper.id && /^\d+$/.test(row.paper.id)) lines.push('', 'PMID　' + row.paper.id);
+  lines.push('');
+  for (const item of row.entries) {
+   if (item.pending || item.source_review_required) continue;
+   const label = item.field === 'Duration_min' ? '照射时长' : data.fields[item.field] || item.field;
+   const note = [item.source_note, {Converted:'换算值', Calculated:'计算值'}[item.kind]].filter(Boolean).join(' · ');
+   const locator = markdownText(item.where || '原文');
+   const address = new URL(sourceURL(item, row.paper)).href.replace(/>/g, '%3E');
+   lines.push('- ' + markdownText(label) + '　' + markdownText(courseValue(item))
+    + (note ? '（' + markdownText(note) + '）' : '') + '　[' + locator + '](<' + address + '>)');
+  }
+  lines.push('');
+ }
+ const file = new Blob([lines.join('\n')], {type:'text/markdown;charset=utf-8'});
+ const url = URL.createObjectURL(file);
+ const anchor = document.createElement('a');
+ anchor.href = url;
+ anchor.download = '藏经阁-实验参数对比.md';
+ document.body.append(anchor);
+ anchor.click();
+ anchor.remove();
+ window.setTimeout(() => URL.revokeObjectURL(url), 30000);
+}
+
 function renderPicked(){
  const tray=$('parameter-picked');tray.replaceChildren();if(!selected.size)return;
  tray.append(node('h2','已选对比 · '+selected.size+' / 5'));
@@ -203,7 +240,10 @@ function renderPicked(){
  const detail=node('details');detail.className='selection-comparison';detail.append(node('summary','逐项对比参数与出处'),recordComparison([...selected.values()],data.fields));tray.append(detail);
  const actions=node('div');actions.className='selection-actions';
  const share=node('button','复制对比链接');share.type='button';share.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);share.textContent='链接已复制';}catch{const field=node('input');field.readOnly=true;field.value=location.href;field.setAttribute('aria-label','对比链接');actions.append(field);field.select();share.textContent='请复制链接';}};
- const clear=node('button','清空');clear.type='button';clear.onclick=()=>{selected.clear();saveSelection();syncPicked();};actions.append(share,clear);
+ const download=node('button','导出证据笔记');
+ download.type='button';
+ download.onclick=()=>downloadEvidence([...selected.values()]);
+ const clear=node('button','清空');clear.type='button';clear.onclick=()=>{selected.clear();saveSelection();syncPicked();};actions.append(download,share,clear);
  const ids=[...new Set([...selected.values()].map(row=>row.paper.card).filter(Boolean))];if(ids.length)actions.append(link('对比这些论文的设计与结果','tpbm-compare.html?selected='+encodeURIComponent(ids.join(','))));tray.append(actions);
 }
 function syncPicked(){renderPicked();for(const b of document.querySelectorAll('[data-parameter-pick]')){const added=selected.has(b.dataset.parameterPick);b.textContent=added?'已加入对比':'加入对比 ＋';b.disabled=added||selected.size>=5;}}

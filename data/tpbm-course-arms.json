@@ -17977,8 +17977,8 @@
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10786747/#:~:text=The%20therapy%20lasted%20for%201%20habituation%20day%20and%205%20consecutive%20PBM%20active%20days.%20On%20these%20days%2C%20subjects%20",
           "source_note": "三个10分钟段；不是总含间隔历时或累计亮灯时间",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "zcorzo2024-810-male"
         },
         {
@@ -18166,8 +18166,8 @@
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10786747/#Tab1",
           "source_note": "表1按波长列810nm 30分钟、660nm 20分钟；Treatment protocol另写每日三个10分钟段，Apparatus写每日14个40秒开/10秒关循环。三处时长描述不完全一致；此值保留表1报告，不据此换算亮灯时间、总历时或实际完成次数。",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "zcorzo2024-mixed-male-810"
         },
         {
@@ -18277,8 +18277,8 @@
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10786747/#Tab1",
           "source_note": "表1按波长列810nm 30分钟、660nm 20分钟；Treatment protocol另写每日三个10分钟段，Apparatus写每日14个40秒开/10秒关循环。三处时长描述不完全一致；此值保留表1报告，不据此换算亮灯时间、总历时或实际完成次数。",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "zcorzo2024-mixed-male-660"
         },
         {
@@ -18399,8 +18399,8 @@
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10786747/#:~:text=The%20therapy%20lasted%20for%201%20habituation%20day%20and%205%20consecutive%20PBM%20active%20days.%20On%20these%20days%2C%20subjects%20",
           "source_note": "三个10分钟段；不是总含间隔历时或累计亮灯时间",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "zcorzo2024-810-female"
         },
         {
@@ -18588,8 +18588,8 @@
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10786747/#Tab1",
           "source_note": "表1按波长列810nm 30分钟、660nm 20分钟；Treatment protocol另写每日三个10分钟段，Apparatus写每日14个40秒开/10秒关循环。三处时长描述不完全一致；此值保留表1报告，不据此换算亮灯时间、总历时或实际完成次数。",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "zcorzo2024-mixed-female-810"
         },
         {
@@ -18699,8 +18699,8 @@
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10786747/#Tab1",
           "source_note": "表1按波长列810nm 30分钟、660nm 20分钟；Treatment protocol另写每日三个10分钟段，Apparatus写每日14个40秒开/10秒关循环。三处时长描述不完全一致；此值保留表1报告，不据此换算亮灯时间、总历时或实际完成次数。",
           "kind": "Direct",
-          "pending": false,
-          "source_review_required": false,
+          "pending": true,
+          "source_review_required": true,
           "course_plan_id": "zcorzo2024-mixed-female-660"
         },
         {
@@ -52351,6 +52351,199 @@
           "course_plan_id": "hassan2026-980-sham"
         }
       ]
+    },
+    {
+      "doi": "10.1177/15578550251362096",
+      "title": "Transcranial Photobiomodulation and Firefighter Health and Wellness: A Single-Arm, Open-Label Pilot Study.",
+      "author": "Tate",
+      "year": "2025",
+      "id": "tate2025-firefighter-plan",
+      "study_id": "",
+      "paper_id": "40719008",
+      "label": "消防员单臂研究 · 经颅及鼻内联合照射方案",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "表 3（PDF 第 5 页）｜设备与共同疗程",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=5",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-plan"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "表 3（PDF 第 5 页）｜设备与共同疗程",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=5",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-plan"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "表 3（PDF 第 5 页）｜设备与共同疗程",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=5",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-plan"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3–4",
+          "where": "表 3（PDF 第 5 页）｜设备与共同疗程",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=5",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-plan"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "8",
+          "where": "表 3（PDF 第 5 页）｜设备与共同疗程",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=5",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-plan"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "810",
+          "where": "表 3（PDF 第 5 页）｜设备与共同疗程",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=5",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-plan"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "where": "表 3（PDF 第 5 页）｜设备与共同疗程",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=5",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-plan"
+        },
+        {
+          "field": "Control_Type",
+          "value": "None",
+          "where": "表 3（PDF 第 5 页）｜设备与共同疗程",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=5",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-plan"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "隔日照射，表 3 给出的预计次数约为 28 次。",
+          "where": "表 3（PDF 第 5 页）｜设备与共同疗程",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=5",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-plan"
+        },
+        {
+          "field": "Duration_min",
+          "value": "20",
+          "where": "表 3（PDF 第 5 页）｜设备与共同疗程",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=5",
+          "kind": "Converted",
+          "source_note": "表 3 中每次运行 1200 秒。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-plan",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "where": "表 3（PDF 第 5 页）｜设备与共同疗程",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=5",
+          "kind": "Converted",
+          "source_note": "表 3 按占空比列出每次累计点亮 600 秒。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-plan",
+          "durationBasis": "on"
+        }
+      ]
+    },
+    {
+      "doi": "10.1177/15578550251362096",
+      "title": "Transcranial Photobiomodulation and Firefighter Health and Wellness: A Single-Arm, Open-Label Pilot Study.",
+      "author": "Tate",
+      "year": "2025",
+      "id": "tate2025-firefighter-completed",
+      "study_id": "",
+      "paper_id": "40719008",
+      "label": "消防员单臂研究 · 实际照射次数",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "结果 Demographics（PDF 第 3 页）｜实际完成次数分布",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=3",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-completed"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "结果 Demographics（PDF 第 3 页）｜实际完成次数分布",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=3",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-completed"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "where": "结果 Demographics（PDF 第 3 页）｜实际完成次数分布",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=3",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-completed"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "实际完成中位数 27 次，范围 23–29 次。1 名参与者因设备故障完成 23 次。",
+          "where": "结果 Demographics（PDF 第 3 页）｜实际完成次数分布",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096#page=3",
+          "kind": "Direct",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "tate2025-firefighter-completed"
+        }
+      ]
     }
   ],
   "documents": {
@@ -52880,6 +53073,9 @@
     ],
     "10.1007/s10103-021-03370-6": [
       "https://link.springer.com/article/10.1007/s10103-021-03370-6/tables/1"
+    ],
+    "10.1177/15578550251362096": [
+      "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096"
     ]
   }
 }
