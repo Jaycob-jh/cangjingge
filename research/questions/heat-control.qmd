@@ -7,6 +7,11 @@ toc: true
 
 [对比本页研究](../tpbm-compare.html?question=heat-control) · [全部问题](../tpbm-questions.qmd)
 
+```{=html}
+<div id="topic-updates" data-topic-watch="question-heat-control"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
 ## 把研究放在一起看
 
 ### Wang · 2017：光照与皮肤加热的血氧反应并不相同

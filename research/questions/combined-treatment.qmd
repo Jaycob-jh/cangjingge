@@ -1,0 +1,39 @@
+---
+title: "联合干预比单独照光多带来什么？"
+toc: true
+---
+
+酒精渴求试验中，联合与单独照光的组间差异未达显著。偏头痛动物实验中，三种干预均优于模型组；这项比较回答的是各组相对模型的变化。
+
+[对比本页研究](../tpbm-compare.html?question=combined-treatment) · [全部问题](../tpbm-questions.qmd)
+
+```{=html}
+<div id="topic-updates" data-topic-watch="question-combined-treatment"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
+## 把研究放在一起看
+
+### Kwon · 2026：两种刺激一起用，比单独照光更能降低酒精渴求吗？
+
+校正基线后有组别效应（p=0.008）。与单独耳刺激相比，照光组和联合组的渴求降幅更大（Holm 校正 p=0.045、0.001）；联合组与单独照光组差异 p=0.45。
+
+[研究参数与结果](../../library/tpbm/kwon-2026-craving.qmd) · [方法 §2.2 · 随机分组与设备](https://pmc.ncbi.nlm.nih.gov/articles/PMC13264161/#sec2.2) · [图 2 · PACS 三组比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC13264161/#fig2)
+
+### Kazmi · 2026：偏头痛小鼠照光或用药后，避光行为怎样变化？
+
+图 5c 中，照光、用药和联合三组的亮区停留时间占比均高于模型组（各 p<0.001，每组 10 只）。图中标出的比较不足以判断两种治疗有协同作用。
+
+[研究参数与结果](../../library/tpbm/kazmi-2026-migraine.qmd) · [方法 §2.4 · 光照设置与表面剂量](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#sec-0010) · [图 5 · 明暗箱实验](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0005)
+
+## 做实验时看什么
+
+- 预先指定联合组与各单独干预组的直接比较。
+- 按组登记光与其他干预的参数，区分设备频率。
+
+## 相关研究
+
+- [Kwon · 2026：两种刺激一起用，比单独照光更能降低酒精渴求吗？](../../library/tpbm/kwon-2026-craving.qmd)
+- [Kazmi · 2026：偏头痛小鼠照光或用药后，避光行为怎样变化？](../../library/tpbm/kazmi-2026-migraine.qmd)
+
+[修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

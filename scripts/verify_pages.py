@@ -51,6 +51,22 @@ def main():
                 path = DOCS/unquote(urlparse(link['href']).path)
                 if not path.is_file():
                     errors.append('阅读入口链接无效：'+link['href'])
+    watch_file = DOCS/'assets/topic-updates.json'
+    if not watch_file.is_file():
+        errors.append('缺少专题与问题关注索引 topic-updates.json')
+    else:
+        subscriptions = json.loads(watch_file.read_text(encoding='utf-8'))
+        for key, topic in subscriptions.items():
+            page = DOCS/'research'/topic.get('path', f'topic-{key}.html')
+            markup = page.read_text(encoding='utf-8') if page.is_file() else ''
+            if f'data-topic-watch="{key}"' not in markup:
+                errors.append(f'缺少关注入口：{key}')
+            for paper in topic['papers'].values():
+                if 'href' in paper:
+                    if not (page.parent/paper['href']).is_file():
+                        errors.append(f'研究详情链接失效：{paper["href"]}')
+                elif not paper.get('anchor') or f'id="{paper["anchor"]}"' not in markup:
+                    errors.append(f'专题论文锚点失效：{key} / {paper["title"]}')
     for path in pages:
         parser=Links()
         text = path.read_text(encoding='utf-8')

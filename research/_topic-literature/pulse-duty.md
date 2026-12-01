@@ -5,11 +5,12 @@
 [修改论文列表](https://github.com/Jaycob-jh/cangjingge/edit/main/data/topic-literature.json)
 
 ```{=html}
+<div id="topic-updates" data-topic-watch="pulse-duty"></div>
 <section class="topic-bibliography" aria-label="脉冲频率与占空比相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">14 篇论文</p>
+<p data-topic-count aria-live="polite">16 篇论文</p>
 <div class="topic-papers">
-<article class="topic-paper">
+<article id="paper-26e511b03ee613f10154" class="topic-paper">
 <h3><a href="https://doi.org/10.1186/s12984-026-02122-3">A specific transcranial near-infrared stimulation parameter combination targeting the motor cortex improves cortical excitability and hemodynamics</a></h3>
 <p>2026 · Xiaowei Ma; Li Liu; Ruijing Liang · Journal of NeuroEngineering and Rehabilitation</p>
 <p class="topic-doi">10.1186/s12984-026-02122-3</p>
@@ -17,7 +18,7 @@
 <a href="../library/record.html#paper-3284eaa3fac63ef7">查看书目</a> · <a href="../notes/posts/ma-2026-light-motor-cortex.html">论文笔记</a> · <a href="../library/tpbm/ma-2026.html">参数与图表</a> · <a href="tpbm-compare.html?selected=ma-2026">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-45c9e0d43b5f8cc0458b" class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.apn.5.2.026010">EEG dynamic microstate patterns induced by pulsed wave transcranial photobiomodulation therapy</a></h3>
 <p>2026 · Jiangshan He; Hui Xie; Yuqiang Yang · Advanced Photonics Nexus</p>
 <p class="topic-doi">10.1117/1.apn.5.2.026010</p>
@@ -25,7 +26,7 @@
 <a href="../library/record.html#paper-78ac822c5d8ba23b">查看书目</a> · <a href="../notes/posts/he-2026-pulse-eeg-microstates.html">论文笔记</a> · <a href="../library/tpbm/he-2026-pulse-eeg-microstates.html">参数与图表</a> · <a href="tpbm-compare.html?selected=he-2026-pulse-eeg-microstates">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-804ace61e60273a7dd37" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s11357-026-02278-9">Frequency-specific photobiomodulation at theta and gamma enhances cognitive networks and mitigates age-related decline</a></h3>
 <p>2026 · Arias N; Rodríguez-Fernández L; Zorzo C · GeroScience</p>
 <p class="topic-doi">10.1007/s11357-026-02278-9</p>
@@ -33,7 +34,7 @@
 <a href="../library/record.html#paper-dc679bd9950efcfa">查看书目</a> · <a href="../notes/posts/arias-2026-pulse-rat-cfos.html">论文笔记</a> · <a href="../library/tpbm/arias-2026-theta-gamma-rats.html">参数与图表</a> · <a href="tpbm-compare.html?selected=arias-2026-theta-gamma-rats">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-ee6468bc989233c8be19" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2025.102988">Modulating cerebrospinal fluid dynamics using pulsed photobiomodulation</a></h3>
 <p>2026 · Ariel Motsenyat; Xiaole Z. Zhong; Hannah Van Lankveld · Brain Stimulation</p>
 <p class="topic-doi">10.1016/j.brs.2025.102988</p>
@@ -41,7 +42,7 @@
 <a href="../library/record.html#paper-065cca04b254ef22">查看书目</a> · <a href="../notes/posts/motsenyat-2025-pulse-csf-fmri.html">论文笔记</a> · <a href="../library/tpbm/motsenyat-2025-pulse-csf.html">参数与图表</a> · <a href="tpbm-compare.html?selected=motsenyat-2025-pulse-csf">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-3be54110dbee082bb23d" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s10103-026-05108-8">Near-infrared transcranial photobiomodulation reduces cognitive deficits in rat model of Alzheimer’s disease: the possible role of synaptic plasticity and neurotrophic factors</a></h3>
 <p>2026 · Seyed Zanyar Athari; Narmin Farazi; Freshteh Farajdokht · Lasers in Medical Science</p>
 <p class="topic-doi">10.1007/s10103-026-05108-8</p>
@@ -50,7 +51,7 @@
 </p>
 <p>大鼠剂量比较：8/16/32 J/cm² 指估算皮层剂量；没有睡眠终点。</p>
 </article>
-<article class="topic-paper">
+<article id="paper-bc0050d499d3ff4ed71c" class="topic-paper">
 <h3><a href="https://doi.org/10.1101/2025.05.26.656199">Pulsed forehead photobiomodulation alters EEG power independent of pulsation frequency entrainment</a></h3>
 <p>2026 · Alicia A. Mathew; Hannah Van Lankveld; Xiaole Z. Zhong · bioRxiv · 预印本</p>
 <p class="topic-doi">10.1101/2025.05.26.656199</p>
@@ -58,7 +59,16 @@
 <a href="../library/record.html#paper-51ed3821c9ed3edc">查看书目</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-5f9ec3b63b93154d94b6" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.neurot.2026.e00937">The effectiveness of transcranial photobiomodulation therapy (tPBM) and transauricular vagus nerve stimulation (taVNS) on reducing alcohol craving.</a></h3>
+<p>2026 · Kwon M; Park M; Kim M · Neurotherapeutics</p>
+<p class="topic-doi">10.1016/j.neurot.2026.e00937</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-03deeb3c27650267">查看书目</a> · <a href="../library/tpbm/kwon-2026-craving.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kwon-2026-craving">加入对比</a>
+</p>
+<p>三组居家干预比较单独照光、单独耳迷走神经刺激和两者联合。光频率随同一次治疗的三个阶段改变。</p>
+</article>
+<article id="paper-f1e5897162cd354407ed" class="topic-paper">
 <h3><a href="https://doi.org/10.1364/boe.505618">Technology of the photobiostimulation of the brain&#x27;s drainage system during sleep for improvement of learning and memory in male mice</a></h3>
 <p>2024 · O. Semyachkina-Glushkovskaya; I. Fedosov; A. Zaikin · Biomed Opt Express</p>
 <p class="topic-doi">10.1364/boe.505618</p>
@@ -67,7 +77,7 @@
 </p>
 <p>睡眠/清醒状态比较；图 4d 与正文分组不一致，物体位置记忆结论待澄清。</p>
 </article>
-<article class="topic-paper">
+<article id="paper-eb8ad077ec9e06f72f0c" class="topic-paper">
 <h3><a href="https://doi.org/10.1089/pho.2023.0178">The Effect of Intranasal Plus Transcranial Photobiomodulation on Neuromuscular Control in Individuals with Repetitive Head Acceleration Events</a></h3>
 <p>2024 · Johnson PK; Fino PC; Wilde EA · Photobiomodulation, photomedicine, and laser surgery</p>
 <p class="topic-doi">10.1089/pho.2023.0178</p>
@@ -75,7 +85,7 @@
 <a href="../library/record.html#paper-5f037dc858180369">查看书目</a> · <a href="../library/tpbm/johnson-2024-rhae-neuromuscular.html">参数与图表</a> · <a href="tpbm-compare.html?selected=johnson-2024-rhae-neuromuscular">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-0de95fed8e5887e66ff1" class="topic-paper">
 <h3><a href="https://doi.org/10.3390/photonics10030315">Effects of Pulsed Red and Near-Infrared Light on Neuroblastoma Cells—Pilot Study on Frequency and Duty Cycle</a></h3>
 <p>2023 · Luyao Tang; Haokuan Qin; Shangfei Lin · Photonics</p>
 <p class="topic-doi">10.3390/photonics10030315</p>
@@ -84,7 +94,7 @@
 </p>
 <p>细胞实验：比较频率与占空比，不是经颅人体实验。</p>
 </article>
-<article class="topic-paper">
+<article id="paper-d8b7e44091f8506ae24b" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s10103-023-03865-4">Pulsed transcranial photobiomodulation generates distinct beneficial neurocognitive effects compared with continuous wave transcranial light</a></h3>
 <p>2023 · L. Tang; H. Jiang; M. Sun · Lasers Med Sci</p>
 <p class="topic-doi">10.1007/s10103-023-03865-4</p>
@@ -92,7 +102,7 @@
 <a href="../library/record.html#paper-412feaf0a1b3dcf3">查看书目</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-d5ecbf4f586ed46b4ab8" class="topic-paper">
 <h3><a href="https://doi.org/10.1038/s41598-019-42693-x">Pulsed Near Infrared Transcranial and Intranasal Photobiomodulation Significantly Modulates Neural Oscillations: a pilot exploratory study</a></h3>
 <p>2019 · R. Zomorrodi; G. Loheswaran; A. Pushparaj · Sci Rep</p>
 <p class="topic-doi">10.1038/s41598-019-42693-x</p>
@@ -100,7 +110,7 @@
 <a href="../library/record.html#paper-a1a42ae6efb39e79">查看书目</a> · <a href="../library/tpbm/zomorrodi-2019.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zomorrodi-2019">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-351a408b059531ee4ceb" class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.jbo.23.12.120901">Review of light parameters and photobiomodulation efficacy: dive into complexity</a></h3>
 <p>2018 · R. Zein; W. Selting; M. R. Hamblin · J Biomed Opt</p>
 <p class="topic-doi">10.1117/1.jbo.23.12.120901</p>
@@ -109,7 +119,7 @@
 </p>
 <p>参数综述：比较脉冲模式、功率、照射时间与重复次数；具体方案仍需回到对应原始实验。</p>
 </article>
-<article class="topic-paper">
+<article id="paper-7622eab39a89577a4a3a" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brainres.2017.12.040">Transcranial near-infrared photobiomodulation attenuates memory impairment and hippocampal oxidative stress in sleep-deprived mice</a></h3>
 <p>2018 · F. Salehpour; F. Farajdokht; M. Erfani · Brain Res</p>
 <p class="topic-doi">10.1016/j.brainres.2017.12.040</p>
@@ -118,7 +128,16 @@
 </p>
 <p>睡眠剥夺动物研究：测记忆和海马组织，没有测恢复睡眠；原文剂量口径待核。</p>
 </article>
-<article class="topic-paper">
+<article id="paper-518dc219cc3ddce65bec" class="topic-paper">
+<h3><a href="https://doi.org/10.1089/neu.2011.2062">Near infrared transcranial laser therapy applied at various modes to mice following traumatic brain injury significantly reduces long-term neurological deficits.</a></h3>
+<p>2012 · Oron A; Oron U; Streeter J · J Neurotrauma</p>
+<p class="topic-doi">10.1089/neu.2011.2062</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-95f407c66827b1f4">查看书目</a>
+</p>
+<p>脑外伤小鼠比较连续光与脉冲光，另考察伤后开始照射的时间。</p>
+</article>
+<article id="paper-416c29392dda36185f49" class="topic-paper">
 <h3><a href="https://doi.org/10.1371/journal.pone.0026212">Comparison of therapeutic effects between pulsed and continuous wave 810-nm wavelength laser irradiation for traumatic brain injury in mice</a></h3>
 <p>2011 · T. Ando; W. Xuan; T. Xu · PLoS One</p>
 <p class="topic-doi">10.1371/journal.pone.0026212</p>
@@ -129,5 +148,5 @@
 </div>
 <p data-topic-empty hidden>没有匹配论文，试试更短的词或 DOI。</p>
 </section>
-<script src="../assets/topic-literature.js"></script>
+<script src="../assets/topic-literature.js"></script><script defer src="../assets/topic-updates.js"></script>
 ```

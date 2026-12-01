@@ -69,4 +69,9 @@ page-layout: full
 比较急性期、慢性期的人体对照试验，再看动物组织指标。
 :::
 
+::: {.zk-card}
+### [联合干预比单独照光多带来什么？](questions/combined-treatment.qmd)
+先找单独照光组，再看联合组是否在相同终点上多改善。
+:::
+
 :::

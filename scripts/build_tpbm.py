@@ -74,7 +74,9 @@ def main():
     for q in questions:
         assert set(q['studies']) <= set(byid)
         index += ['::: {.zk-card}',f"### [{q['title']}](questions/{q['id']}.qmd)",q['intro'],':::','']
-        lines=['---','title: '+json.dumps(q['title'],ensure_ascii=False),'toc: true','---','',q['answer'],'',f"[对比本页研究](../tpbm-compare.html?question={q['id']}) · [全部问题](../tpbm-questions.qmd)",'','## 把研究放在一起看','']
+        lines=['---','title: '+json.dumps(q['title'],ensure_ascii=False),'toc: true','---','',q['answer'],'',f"[对比本页研究](../tpbm-compare.html?question={q['id']}) · [全部问题](../tpbm-questions.qmd)",'']
+        lines += ['```{=html}', f'<div id="topic-updates" data-topic-watch="question-{escape(q["id"])}"></div>', '<script defer src="../../assets/topic-updates.js"></script>', '```', '']
+        lines += ['## 把研究放在一起看', '']
         for block in q['evidence']:
             s=byid[block['study']]
             lines += [f"### {s['short']}：{block['heading']}",'',block['text'],'',f"[研究参数与结果](../../library/tpbm/{s['id']}.qmd) · "+' · '.join(link(s,k) for k in block['sources']),'']

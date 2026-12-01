@@ -20,6 +20,22 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
     <div class="tool-examples" aria-label="试试这些条件"><span>试一试</span><button type="button" data-parameter-example="健康成人右额1064纳米，照八分钟，有假刺激">右额 · 1064 nm</button><button type="button" data-parameter-example="人体823纳米每周2次持续8周共16次">每周2次 · 8周</button><button type="button" data-parameter-example="动物808纳米每天1次持续7天">动物 · 七天疗程</button></div>
     <details class="tool-model"><summary>本机模型辅助 <span>可选</span></summary><p>普通搜索直接可用。Qwen 在浏览器本机解析语句；首次需下载约869 MB，之后复用缓存。需要支持WebGPU的浏览器。</p><button id="parameter-ai" type="button">用 Qwen 解析这句话</button></details>
   </section>
+  <section id="protocol-check" class="protocol-check" aria-labelledby="protocol-check-title">
+    <div class="protocol-check-heading">
+      <div><p class="tool-eyebrow">研究设计核对</p><h2 id="protocol-check-title">逐项核对一个实验方案</h2></div>
+      <p>把你的方案写成一句话。系统会在同一个实验组内逐项标出相符、不同、未报告和待核，不把不同组的参数拼在一起。</p>
+    </div>
+    <form id="protocol-check-form">
+      <label for="protocol-check-input">方案条件</label>
+      <div class="tool-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="protocol-check-input" maxlength="400" placeholder="例如：健康成人，右额，810 nm，脉冲光，每周 3 次，持续 8 周"><button type="submit" class="tool-primary">开始核对</button></div>
+      <p id="protocol-check-status" class="tool-feedback" role="status"></p>
+    </form>
+    <div id="protocol-check-results" aria-live="polite"></div>
+    <div class="protocol-check-actions">
+      <button id="protocol-check-export" type="button" class="tool-secondary" disabled>导出核对报告</button>
+      <p id="protocol-check-export-status" class="tool-feedback" role="status"></p>
+    </div>
+  </section>
   <div class="parameter-layout">
     <details id="parameter-filter-panel" class="tool-filter-panel" open><summary>筛选条件 <span id="parameter-filter-count">可直接修改</span></summary><form id="parameter-filters" aria-label="手动筛选"></form></details>
     <section class="parameter-main" aria-label="检索结果">
@@ -33,5 +49,5 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
   <section id="parameter-picked" class="selection-tray" aria-label="已选实验组对比"></section>
   <details id="parameter-help" class="tool-help"><summary>参数、疗程与原文定位怎么看？</summary><ol class="zk-steps" aria-label="使用步骤"><li>展开实验组，查看参数、治疗阶段和出处；</li><li>按每周次数、周数或总次数筛选，区分方案与实际完成；</li><li>在“参数口径”中选择峰值或平均值、头皮或脑内剂量、点亮或运行时间。</li></ol></details>
 </section></div>
-<script type="module" src="../assets/tpbm-parameters.js?v=20261201-evidence"></script>
+<script type="module" src="../assets/tpbm-parameters.js?v=20261201-protocol-report"></script>
 ```

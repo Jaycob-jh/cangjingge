@@ -5,11 +5,12 @@
 [修改论文列表](https://github.com/Jaycob-jh/cangjingge/edit/main/data/topic-literature.json)
 
 ```{=html}
+<div id="topic-updates" data-topic-watch="wavelength-penetration"></div>
 <section class="topic-bibliography" aria-label="波长与光穿透相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">17 篇论文</p>
+<p data-topic-count aria-live="polite">20 篇论文</p>
 <div class="topic-papers">
-<article class="topic-paper">
+<article id="paper-dd4e9ba3f0afa7f6e088" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/brx2.70048">Bridging animal and human: a 3D computational framework of light propagation in head models for transcranial photobiomodulation in Alzheimer&#x27;s disease</a></h3>
 <p>2026 · Songqi Yang; Bowen Zhang; Mojiao Li · Brain‐X</p>
 <p class="topic-doi">10.1002/brx2.70048</p>
@@ -17,7 +18,7 @@
 <a href="../library/record.html#paper-9e8e4dcbd1887237">查看书目</a> · <a href="../notes/posts/yang-2026-mouse-human-light-delivery.html">论文笔记</a> · <a href="../library/tpbm/yang-2026-mouse-human-fluence.html">参数与图表</a> · <a href="tpbm-compare.html?selected=yang-2026-mouse-human-fluence">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-83143582a1ec88802a69" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.acra.2025.04.076">Effect of Incidence Sites on Light Distribution at Different Wavelengths During Transcranial Photobiomodulation</a></h3>
 <p>2026 · Bowen Zhang; Songqi Yang; Meihua Piao · Academic Radiology</p>
 <p class="topic-doi">10.1016/j.acra.2025.04.076</p>
@@ -25,7 +26,7 @@
 <a href="../library/record.html#paper-1b50fe080b9be52a">查看书目</a> · <a href="../notes/posts/zhang-2025-incidence-site-fluence.html">论文笔记</a> · <a href="../library/tpbm/zhang-2025-incidence-sites.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhang-2025-incidence-sites">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-38f36b92726aae751cde" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurom.2025.06.003">High-Resolution Computational Modeling of Transcranial Photobiomodulation: Light Propagation and Thermal Effects</a></h3>
 <p>2026 · A. R. Guillen; D. Q. Truong; P. C. Faria · Neuromodulation</p>
 <p class="topic-doi">10.1016/j.neurom.2025.06.003</p>
@@ -33,7 +34,7 @@
 <a href="../library/record.html#paper-a0638dd939dd0976">查看书目</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-334adcbca444d7518a5c" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/jbio.70408">Supraorbital Near‐Infrared Stimulation and Portable EEG: An Exploratory Fixed‐Order Study of Spectral Markers and Signal Quality</a></h3>
 <p>2026 · Guimarães Elaine Cristina; Alves Leandro Procópio; Neto Osmar Pinto · Journal of Biophotonics</p>
 <p class="topic-doi">10.1002/jbio.70408</p>
@@ -41,7 +42,7 @@
 <a href="../library/record.html#paper-66f1daf11364734f">查看书目</a> · <a href="../notes/posts/guimaraes-2026-supraorbital-fixed-order.html">论文笔记</a> · <a href="../library/tpbm/guimaraes-2026-supraorbital-fixed-order.html">参数与图表</a> · <a href="tpbm-compare.html?selected=guimaraes-2026-supraorbital-fixed-order">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-e336b6b0140199c18618" class="topic-paper">
 <h3><a href="https://doi.org/10.1364/boe.570066">Noninvasive prediction of photon fluence rate in targeted brain regions for personalized transcranial photobiomodulation dosage: model development and &amp;lt;i&amp;gt;in silico&amp;lt;/i&amp;gt; evaluation</a></h3>
 <p>2025 · Chang YC; Lin BY; Hsieh YP · Biomedical optics express</p>
 <p class="topic-doi">10.1364/boe.570066</p>
@@ -49,7 +50,25 @@
 <a href="../library/record.html#paper-92e09487e5df1715">查看书目</a> · <a href="../notes/posts/chang-2025-individual-optical-dose.html">论文笔记</a> · <a href="../library/tpbm/chang-2025-individual-fluence.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chang-2025-individual-fluence">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-7c80e3d0ef7c4280ae3c" class="topic-paper">
+<h3><a href="https://doi.org/10.1089/photob.2025.0021">Photobiomodulation Promotes Motor Recovery Following Decompressive Craniectomy for Traumatic Brain Injury.</a></h3>
+<p>2025 · Bartelt DC; Osborn SG; Sowers LP · Photobiomodul Photomed Laser Surg</p>
+<p class="topic-doi">10.1089/photob.2025.0021</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-6f3b6f25e5b83e95">查看书目</a>
+</p>
+<p>研究者先用离体大鼠头皮和颅骨测量 660 与 850 nm 的透射衰减，再用走梁实验评估脑外伤去骨瓣后的运动恢复。</p>
+</article>
+<article id="paper-8ca253ba8ad2f23bf3c2" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/btm2.10727">Photobiomodulation improves functional recovery after mild traumatic brain injury.</a></h3>
+<p>2025 · Stevens AR; Hadis M; Thareja A · Bioeng Transl Med</p>
+<p class="topic-doi">10.1002/btm2.10727</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-fcee789cba9c3145">查看书目</a>
+</p>
+<p>轻度脑外伤动物模型比较照射条件和行为恢复，另检查损伤后的胶质细胞反应。</p>
+</article>
+<article id="paper-cb5100ecea134bbc710d" class="topic-paper">
 <h3><a href="https://doi.org/10.1364/boe.567345">Simulation-based dosimetry of transcranial and intranasal photobiomodulation of the human brain: the roles of wavelength, power density, and skin tone</a></h3>
 <p>2025 · H. Van Lankveld; A. Q. Mai; L. Lim · Biomed Opt Express</p>
 <p class="topic-doi">10.1364/boe.567345</p>
@@ -57,7 +76,7 @@
 <a href="../library/record.html#paper-2acc5d358f8deb4c">查看书目</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-711d1228292c5aa78259" class="topic-paper">
 <h3><a href="https://doi.org/10.3389/fneur.2024.1398894">Can infrared light really be doing what we claim it is doing? Infrared light penetration principles, practices, and limitations</a></h3>
 <p>2024 · T. A. Henderson · Front Neurol</p>
 <p class="topic-doi">10.3389/fneur.2024.1398894</p>
@@ -66,7 +85,7 @@
 </p>
 <p>综述与观点：讨论头皮、颅骨和脑组织的光衰减，以及动物到人体的尺度差异。</p>
 </article>
-<article class="topic-paper">
+<article id="paper-ae3c802cd8594b887d28" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s10103-024-04024-z">Dosimetry in cranial photobiomodulation therapy: effect of cranial thickness and bone density</a></h3>
 <p>2024 · S. Castano-Castano; C. Zorzo; J. A. Martinez-Esteban · Lasers Med Sci</p>
 <p class="topic-doi">10.1007/s10103-024-04024-z</p>
@@ -74,7 +93,16 @@
 <a href="../library/record.html#paper-5a3409516e94d617">查看书目</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-f1861b2d59e0353be408" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/jbio.202200260">The effects of transcranial laser photobiomodulation and neuromuscular electrical stimulation in the treatment of post-stroke dysfunctions.</a></h3>
+<p>2023 · Paolillo FR; Luccas GAA; Parizotto NA · J Biophotonics</p>
+<p class="topic-doi">10.1002/jbio.202200260</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-3a0ede792c08386a">查看书目</a>
+</p>
+<p>卒中试验两组都用肢体神经肌肉电刺激，只切换经颅激光的开关。50 Hz 属于肢体电刺激。另有离体组织的光穿透观察。</p>
+</article>
+<article id="paper-f14b0e4d23ddbd1f722b" class="topic-paper">
 <h3><a href="https://doi.org/10.3390/metabo12020103">Photobiomodulation at Different Wavelengths Boosts Mitochondrial Redox Metabolism and Hemoglobin Oxygenation: Lasers vs. Light-Emitting Diodes In Vivo</a></h3>
 <p>2022 · T. Pruitt; C. Carter; X. Wang · Metabolites</p>
 <p class="topic-doi">10.3390/metabo12020103</p>
@@ -82,7 +110,7 @@
 <a href="../library/record.html#paper-b6a5009e9a08a1c5">查看书目</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-2898ec47e2c022768849" class="topic-paper">
 <h3><a href="https://doi.org/10.34172/jlms.2021.86">Utilization of the 1064 nm Wavelength in Photobiomodulation: A Systematic Review and Meta-Analysis</a></h3>
 <p>2021 · W. T. Penberthy; C. E. Vorwaller · J Lasers Med Sci</p>
 <p class="topic-doi">10.34172/jlms.2021.86</p>
@@ -90,7 +118,7 @@
 <a href="../library/record.html#paper-feaf985879a1455d">查看书目</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-3b204392b9a27453022b" class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.nph.7.1.015009">Transcranial photobiomodulation with near-infrared light from childhood to elderliness: simulation of dosimetry</a></h3>
 <p>2020 · Y. Yuan; P. Cassano; M. Pias · Neurophotonics</p>
 <p class="topic-doi">10.1117/1.nph.7.1.015009</p>
@@ -98,7 +126,7 @@
 <a href="../library/record.html#paper-b9bffc02098dd235">查看书目</a> · <a href="../notes/posts/yuan-2020-age-source-dose.html">论文笔记</a> · <a href="../library/tpbm/yuan-2020.html">参数与图表</a> · <a href="tpbm-compare.html?selected=yuan-2020">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-43133ec60570615e2ea0" class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.nph.6.1.015004">Selective photobiomodulation for emotion regulation: model-based dosimetry study</a></h3>
 <p>2019 · P. Cassano; A. P. Tran; H. Katnani · Neurophotonics</p>
 <p class="topic-doi">10.1117/1.nph.6.1.015004</p>
@@ -106,7 +134,7 @@
 <a href="../library/record.html#paper-2d98023da269a860">查看书目</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-351a408b059531ee4ceb" class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.jbo.23.12.120901">Review of light parameters and photobiomodulation efficacy: dive into complexity</a></h3>
 <p>2018 · R. Zein; W. Selting; M. R. Hamblin · J Biomed Opt</p>
 <p class="topic-doi">10.1117/1.jbo.23.12.120901</p>
@@ -115,7 +143,7 @@
 </p>
 <p>参数综述：汇总多种细胞和组织的波长、辐照度与剂量；不用于直接确定人体脑内阈值。</p>
 </article>
-<article class="topic-paper">
+<article id="paper-0b637258ea0ab1ce8363" class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.jbo.20.8.088001">Monte Carlo analysis of the enhanced transcranial penetration using distributed near-infrared emitter array.</a></h3>
 <p>2015 · Lan Yue; Mark S. Humayun · Journal of biomedical optics</p>
 <p class="topic-doi">10.1117/1.jbo.20.8.088001</p>
@@ -123,7 +151,7 @@
 <a href="../library/record.html#paper-a4e697433e87f6cb">查看书目</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-58fb3372adc1f10a45b3" class="topic-paper">
 <h3><a href="https://doi.org/10.2147/ndt.s78182">Near-infrared photonic energy penetration: can infrared phototherapy effectively reach the human brain?</a></h3>
 <p>2015 · T. A. Henderson; L. D. Morries · Neuropsychiatr Dis Treat</p>
 <p class="topic-doi">10.2147/ndt.s78182</p>
@@ -131,7 +159,7 @@
 <a href="../library/record.html#paper-c040954a95bb220b">查看书目</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-21a58e701bf9a2e2619d" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/lsm.22343">Quantitative analysis of transcranial and intraparenchymal light penetration in human cadaver brain tissue</a></h3>
 <p>2015 · C. E. Tedford; S. DeLapp; S. Jacques · Lasers Surg Med</p>
 <p class="topic-doi">10.1002/lsm.22343</p>
@@ -139,7 +167,7 @@
 <a href="../library/record.html#paper-5156ab13e0d99ed5">查看书目</a> · <a href="../notes/posts/tedford-2015-cadaver-light-attenuation.html">论文笔记</a> · <a href="../library/tpbm/tedford-2015-cadaver-attenuation.html">参数与图表</a> · <a href="tpbm-compare.html?selected=tedford-2015-cadaver-attenuation">加入对比</a>
 </p>
 </article>
-<article class="topic-paper">
+<article id="paper-4e6e60ee9e10dd04b043" class="topic-paper">
 <h3><a href="https://doi.org/10.1371/journal.pone.0047460">Transcranial red and near infrared light transmission in a cadaveric model</a></h3>
 <p>2012 · Jagdeo JR; Adams LE; Brody NI · PloS one</p>
 <p class="topic-doi">10.1371/journal.pone.0047460</p>
@@ -150,5 +178,5 @@
 </div>
 <p data-topic-empty hidden>没有匹配论文，试试更短的词或 DOI。</p>
 </section>
-<script src="../assets/topic-literature.js"></script>
+<script src="../assets/topic-literature.js"></script><script defer src="../assets/topic-updates.js"></script>
 ```

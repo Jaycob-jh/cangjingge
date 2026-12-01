@@ -73097,6 +73097,555 @@
       ],
       "reading_status": "全文已读",
       "id": "paper-e4e9dfa73e9752a2"
+    },
+    {
+      "title": "Testing the Acute Effects of Transcranial Photobiomodulation (tPBM) on Error and Conflict Monitoring: A Randomized Controlled Study.",
+      "authors": [
+        "Wheeler A",
+        "Baldwin TW",
+        "Young E",
+        "Brown M",
+        "Larson MJ"
+      ],
+      "journal": "Psychophysiology",
+      "volume": "63",
+      "issue": "12",
+      "pages": "",
+      "id": "paper-7a3d0ba81ab585d0",
+      "doi": "10.1111/psyp.70473",
+      "year": 2026,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "03",
+        "03.05"
+      ],
+      "summary": "健康成人接受一次 10 分钟照光或假刺激并完成 go/no-go 任务。行为和脑电均未显示执行功能获益。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113608/"
+    },
+    {
+      "title": "Transcranial photobiomodulation reduces predator-induced anxiety-like behavior (risk assessment) in male Rattus norvegicus threatened by Bothrops jararaca pit vipers.",
+      "authors": [
+        "Macacare OT",
+        "de Oliveira Tunis G",
+        "Hernandes PM",
+        "Coimbra NC"
+      ],
+      "journal": "Photochem Photobiol",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "id": "paper-2f41a7c52913653f",
+      "doi": "10.1111/php.70164",
+      "year": 2026,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "summary": "雄性大鼠在五个部位接受单次光照，研究比较面对捕食者或其气味时的风险评估行为。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42881548/"
+    },
+    {
+      "title": "Safety of 810 nm photobiomodulation in the developing brain: no evidence of glial reactivity or pro-inflammatory cytokine expression in rats.",
+      "authors": [
+        "Gutiérrez-Menéndez A",
+        "Rodríguez-Fernández L",
+        "Zorzo C",
+        "Martínez JA",
+        "Diez-Solinska A",
+        "Arias JL"
+      ],
+      "journal": "Lasers Med Sci",
+      "volume": "40",
+      "issue": "1",
+      "pages": "409",
+      "id": "paper-002538e95a8d7099",
+      "doi": "10.1007/s10103-025-04684-5",
+      "year": 2025,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "summary": "发育期动物接受 810 nm 照射后，研究者检查前额叶与海马的胶质反应和炎症指标。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41047433/"
+    },
+    {
+      "title": "Low-Level Light Therapy Effect on Metabolites Measured by MR Spectroscopy in Patients with Moderate Traumatic Brain Injury: A Double-Blind, Randomized, Placebo-Controlled Clinical Trial.",
+      "authors": [
+        "Ratai EM",
+        "Wenke MR",
+        "Mercaldo N",
+        "Chan ST",
+        "Figueiro Longo MG",
+        "Welt J",
+        "Avesta A",
+        "Lee J",
+        "Lev MH",
+        "Parry BA",
+        "Drake L",
+        "Anderson RR",
+        "Rauch T",
+        "Diaz-Arrastia R",
+        "Hamblin MR",
+        "Vakoc BJ",
+        "Gupta R"
+      ],
+      "journal": "AJNR Am J Neuroradiol",
+      "volume": "47",
+      "issue": "3",
+      "pages": "699-707",
+      "id": "paper-75d8c1d7d38c6f68",
+      "doi": "10.3174/ajnr.a8996",
+      "year": 2026,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.07"
+      ],
+      "summary": "中度脑外伤试验的二次分析，用磁共振波谱比较恢复期代谢物。分析样本来自原试验。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40925680/"
+    },
+    {
+      "title": "Gut Microbiota-Targeted Photobiomodulation Ameliorates Alzheimer's Pathology via the Gut-Brain Axis: Comparable Efficacy to Transcranial Irradiation.",
+      "authors": [
+        "Cao S",
+        "Shi X",
+        "Chen Y",
+        "Liu T",
+        "Hu J",
+        "Dong X",
+        "Chen H",
+        "Dai J",
+        "Yin H"
+      ],
+      "journal": "Microorganisms",
+      "volume": "13",
+      "issue": "12",
+      "pages": "",
+      "id": "paper-9e7275b92eb220ad",
+      "doi": "10.3390/microorganisms13122659",
+      "year": 2025,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "summary": "小鼠实验把经颅照射和针对肠道的照射分组比较，同时测量认知、菌群和病理变化。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41471864/"
+    },
+    {
+      "title": "Photobiomodulation improves functional recovery after mild traumatic brain injury.",
+      "authors": [
+        "Stevens AR",
+        "Hadis M",
+        "Thareja A",
+        "Anderson FG",
+        "Milward MR",
+        "Di Pietro V",
+        "Belli A",
+        "Palin W",
+        "Davies DJ",
+        "Ahmed Z"
+      ],
+      "journal": "Bioeng Transl Med",
+      "volume": "10",
+      "issue": "2",
+      "pages": "e10727",
+      "id": "paper-fcee789cba9c3145",
+      "doi": "10.1002/btm2.10727",
+      "year": 2025,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "summary": "轻度脑外伤动物模型比较照射条件和行为恢复，另检查损伤后的胶质细胞反应。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40060762/"
+    },
+    {
+      "title": "Transcranial low-level infrared laser irradiation ameliorates depression induced by reserpine in rats.",
+      "authors": [
+        "Mohammed HS"
+      ],
+      "journal": "Lasers Med Sci",
+      "volume": "31",
+      "issue": "8",
+      "pages": "1651-1656",
+      "id": "paper-6036cfec5a908fbc",
+      "doi": "10.1007/s10103-016-2033-5",
+      "year": 2016,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "summary": "利血平大鼠实验比较红外激光功率，再用选定条件观察抑郁样行为。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27437987/"
+    },
+    {
+      "title": "Pre-conditioning with transcranial low-level light therapy reduces neuroinflammation and protects blood-brain barrier after focal cerebral ischemia in mice.",
+      "authors": [
+        "Lee HI",
+        "Park JH",
+        "Park MY",
+        "Kim NG",
+        "Park KJ",
+        "Choi BT",
+        "Shin YI",
+        "Shin HK"
+      ],
+      "journal": "Restor Neurol Neurosci",
+      "volume": "34",
+      "issue": "2",
+      "pages": "201-14",
+      "id": "paper-4469b37519669682",
+      "doi": "10.3233/rnn-150559",
+      "year": 2016,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "summary": "小鼠在诱发局灶性脑缺血前两天接受预照射，研究的是损伤前处理。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26889965/"
+    },
+    {
+      "title": "Long-term safety of single and multiple infrared transcranial laser treatments in Sprague-Dawley rats.",
+      "authors": [
+        "McCarthy TJ",
+        "De Taboada L",
+        "Hildebrandt PK",
+        "Ziemer EL",
+        "Richieri SP",
+        "Streeter J"
+      ],
+      "journal": "Photomed Laser Surg",
+      "volume": "28",
+      "issue": "5",
+      "pages": "663-7",
+      "id": "paper-19cdf341e59296b7",
+      "doi": "10.1089/pho.2009.2581",
+      "year": 2010,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "summary": "大鼠比较单日与隔日多次照射，观察一年后的血液及脑组织指标。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20961232/"
+    },
+    {
+      "title": "Near infrared transcranial laser therapy applied at various modes to mice following traumatic brain injury significantly reduces long-term neurological deficits.",
+      "authors": [
+        "Oron A",
+        "Oron U",
+        "Streeter J",
+        "De Taboada L",
+        "Alexandrovich A",
+        "Trembovler V",
+        "Shohami E"
+      ],
+      "journal": "J Neurotrauma",
+      "volume": "29",
+      "issue": "2",
+      "pages": "401-7",
+      "id": "paper-95f407c66827b1f4",
+      "doi": "10.1089/neu.2011.2062",
+      "year": 2012,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "summary": "脑外伤小鼠比较连续光与脉冲光，另考察伤后开始照射的时间。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22040267/"
+    },
+    {
+      "title": "Low-level light therapy improves cortical metabolic capacity and memory retention.",
+      "authors": [
+        "Rojas JC",
+        "Bruchey AK",
+        "Gonzalez-Lima F"
+      ],
+      "journal": "J Alzheimers Dis",
+      "volume": "32",
+      "issue": "3",
+      "pages": "741-52",
+      "id": "paper-94f520a3fb4b1300",
+      "doi": "10.3233/jad-2012-120817",
+      "year": 2012,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "summary": "大鼠恐惧消退实验检查低强度光照后的前额叶代谢及记忆保持。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22850314/"
+    },
+    {
+      "title": "Transcranial laser therapy attenuates amyloid-β peptide neuropathology in amyloid-β protein precursor transgenic mice.",
+      "authors": [
+        "De Taboada L",
+        "Yu J",
+        "El-Amouri S",
+        "Gattoni-Celli S",
+        "Richieri S",
+        "McCarthy T",
+        "Streeter J",
+        "Kindy MS"
+      ],
+      "journal": "J Alzheimers Dis",
+      "volume": "23",
+      "issue": "3",
+      "pages": "521-35",
+      "id": "paper-3dc6ce0842c6c0a8",
+      "doi": "10.3233/jad-2010-100894",
+      "year": 2011,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "summary": "转基因小鼠从 3 月龄起每周照射三次，比较不同剂量与淀粉样蛋白病理。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21116053/"
+    },
+    {
+      "title": "The effectiveness of transcranial photobiomodulation therapy (tPBM) and transauricular vagus nerve stimulation (taVNS) on reducing alcohol craving.",
+      "authors": [
+        "Kwon M",
+        "Park M",
+        "Kim M",
+        "Kang J",
+        "Ahn WY",
+        "Chung D",
+        "Choi JS",
+        "Jung YC"
+      ],
+      "journal": "Neurotherapeutics",
+      "volume": "23",
+      "issue": "4",
+      "pages": "e00937",
+      "id": "paper-03deeb3c27650267",
+      "doi": "10.1016/j.neurot.2026.e00937",
+      "year": 2026,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.05"
+      ],
+      "summary": "三组居家干预比较单独照光、单独耳迷走神经刺激和两者联合。光频率随同一次治疗的三个阶段改变。",
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42258987/"
+    },
+    {
+      "title": "Transcranial Photobiomodulation Attenuates Neurogenic Inflammation and Sensory Hypersensitivity in a Nitroglycerin-Induced Migraine Model: Toward a Nonpharmacological Therapy.",
+      "authors": [
+        "Kazmi S",
+        "Vatandoust SM",
+        "Athari SZ",
+        "Ebrahimian A",
+        "Moradi A",
+        "Mahmoudi J",
+        "Sadigh-Eteghad S",
+        "Rajabi M",
+        "Akhbari-Shojaei S",
+        "Neshan-Alipour R",
+        "Nozad A",
+        "Hosseinkhani M",
+        "Hosseini L",
+        "Hamblin MR",
+        "Farajdokht F"
+      ],
+      "journal": "Pain Res Manag",
+      "volume": "2026",
+      "issue": "1",
+      "pages": "e1530362",
+      "id": "paper-977ee45b56c2be34",
+      "doi": "10.1155/prm/1530362",
+      "year": 2026,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "summary": "偏头痛小鼠分别接受单独照光、用药或两者联合。原文区分头皮剂量与估算皮层剂量。",
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42888961/"
+    },
+    {
+      "title": "The effects of transcranial laser photobiomodulation and neuromuscular electrical stimulation in the treatment of post-stroke dysfunctions.",
+      "authors": [
+        "Paolillo FR",
+        "Luccas GAA",
+        "Parizotto NA",
+        "Paolillo AR",
+        "de Castro Neto JC",
+        "Bagnato VS"
+      ],
+      "journal": "J Biophotonics",
+      "volume": "16",
+      "issue": "4",
+      "pages": "e202200260",
+      "id": "paper-3a0ede792c08386a",
+      "doi": "10.1002/jbio.202200260",
+      "year": 2023,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.04"
+      ],
+      "summary": "卒中试验两组都用肢体神经肌肉电刺激，只切换经颅激光的开关。50 Hz 属于肢体电刺激。另有离体组织的光穿透观察。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36520347/"
+    },
+    {
+      "title": "Treatment of chronic symptoms following mild traumatic brain injury with transcranial LED: a sham run-in pilot study of photobiomodulation therapy.",
+      "authors": [
+        "Karr JE",
+        "Iverson GL",
+        "Boudreau N",
+        "Zafonte R"
+      ],
+      "journal": "Brain Inj",
+      "volume": "38",
+      "issue": "6",
+      "pages": "425-435",
+      "id": "paper-5658e08d3840bf9d",
+      "doi": "10.1080/02699052.2024.2309258",
+      "year": 2024,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.04"
+      ],
+      "summary": "9 名轻度脑外伤后持续症状患者先经历假刺激期。6 周干预后，2 人在神经心理测验中改善，主观问卷与客观测验结果并不一致。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38329020/"
+    },
+    {
+      "title": "Transcranial Laser Therapy Does Not Improve Cognitive and Post-Traumatic Stress Disorder-Related Behavioral Traits in Rats Exposed to Repetitive Low-Level Blast Injury.",
+      "authors": [
+        "Perez Garcia G",
+        "Perez GM",
+        "Otero-Pagan A",
+        "Abutarboush R",
+        "Kawoos U",
+        "De Gasperi R",
+        "Gama Sosa MA",
+        "Pryor D",
+        "Hof PR",
+        "Cook DG",
+        "Gandy S",
+        "Ahlers ST",
+        "Elder GA"
+      ],
+      "journal": "Neurotrauma Rep",
+      "volume": "2",
+      "issue": "1",
+      "pages": "548-563",
+      "id": "paper-8d67878b780c7428",
+      "doi": "10.1089/neur.2021.0005",
+      "year": 2021,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "05",
+        "05.04"
+      ],
+      "summary": "大鼠反复受到爆震暴露后第 34 周开始照射，每周 5 次、持续 6 周。所测认知和创伤应激相关行为未见改善。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34901948/"
+    },
+    {
+      "title": "Photobiomodulation Promotes Motor Recovery Following Decompressive Craniectomy for Traumatic Brain Injury.",
+      "authors": [
+        "Bartelt DC",
+        "Osborn SG",
+        "Sowers LP",
+        "Bassuk A",
+        "Howard MA",
+        "Andrews BT",
+        "Yin TC"
+      ],
+      "journal": "Photobiomodul Photomed Laser Surg",
+      "volume": "43",
+      "issue": "9",
+      "pages": "394-399",
+      "id": "paper-6f3b6f25e5b83e95",
+      "doi": "10.1089/photob.2025.0021",
+      "year": 2025,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "05",
+        "05.04"
+      ],
+      "summary": "研究者先用离体大鼠头皮和颅骨测量 660 与 850 nm 的透射衰减，再用走梁实验评估脑外伤去骨瓣后的运动恢复。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40628498/"
+    },
+    {
+      "title": "Transcranial light affects plasma monoamine levels and expression of brain encephalopsin in the mouse.",
+      "authors": [
+        "Flyktman A",
+        "Mänttäri S",
+        "Nissilä J",
+        "Timonen M",
+        "Saarela S"
+      ],
+      "journal": "J Exp Biol",
+      "volume": "218",
+      "issue": "Pt 10",
+      "pages": "1521-6",
+      "id": "paper-f936581dabc1a4a5",
+      "doi": "10.1242/jeb.111864",
+      "year": 2015,
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.06"
+      ],
+      "summary": "照射时相的动物研究。小鼠分为晨间照光、晚间照光和对照组；终点为脑内 OPN3 和不同组织的单胺浓度，未测睡眠分期。",
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25805701/"
     }
   ]
 }

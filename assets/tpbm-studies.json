@@ -7637,6 +7637,192 @@
         }
       ],
       "interpretation": "记录两组共同康复内容，再看校正基线后的组间差和区间。方案规定的次数和报到随访的人数是不同数据。"
+    },
+    {
+      "id": "kwon-2026-craving",
+      "doi": "10.1016/j.neurot.2026.e00937",
+      "short": "Kwon · 2026",
+      "title": "The effectiveness of transcranial photobiomodulation therapy (tPBM) and transauricular vagus nerve stimulation (taVNS) on reducing alcohol craving.",
+      "title_zh": "两种刺激一起用，比单独照光更能降低酒精渴求吗？",
+      "year": 2026,
+      "journal": "Neurotherapeutics",
+      "kind": "临床",
+      "questions": [
+        "combined-treatment"
+      ],
+      "measures": [
+        "PACS"
+      ],
+      "wavelengths": [
+        "850"
+      ],
+      "mode_filter": "脉冲光",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13264161/",
+      "reading": "原刊全文、方法及结果图表",
+      "sources": {
+        "p": {
+          "label": "方法 §2.2 · 随机分组与设备",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13264161/#sec2.2"
+        },
+        "d": {
+          "label": "表 1 · 分析样本",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13264161/#tbl1"
+        },
+        "r": {
+          "label": "图 2 · PACS 三组比较",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13264161/#fig2"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "有亚临床饮酒问题的成人。60 人随机分组，每组 20 人，58 人进入分析。",
+          "source": "d"
+        },
+        "design": {
+          "value": "开放、随机、平行三组。",
+          "source": "p"
+        },
+        "wavelength": {
+          "value": "850 nm",
+          "source": "p"
+        },
+        "mode": {
+          "value": "10、15、18 Hz 分三个阶段。",
+          "source": "p"
+        },
+        "target": {
+          "value": "依次为顶枕、全头、额部；按 10–20 系统布置。",
+          "source": "p"
+        },
+        "duration": {
+          "value": "各阶段 5 分钟，每次共 15 分钟，每周 5 次，共 5 周，计划 25 次。",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "方法未列光辐照度。",
+          "source": "p"
+        },
+        "spot": {
+          "value": "19 个通道，方法未列单通道光斑面积。",
+          "source": "p"
+        },
+        "dose": {
+          "value": "方法未列光能量密度。",
+          "source": "p"
+        },
+        "control": {
+          "value": "单独耳迷走神经电刺激主动对照；联合组同步施加两种刺激。",
+          "source": "p"
+        },
+        "readout": {
+          "value": "主要指标为宾夕法尼亚酒精渴求量表（PACS）。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "基线与第 5 周。",
+          "source": "r"
+        }
+      },
+      "results": [
+        {
+          "text": "校正基线后有组别效应（p=0.008）。与单独耳刺激相比，照光组和联合组的渴求降幅更大（Holm 校正 p=0.045、0.001）；联合组与单独照光组差异 p=0.45。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "联合组与照光组的直接比较回答加用耳刺激是否带来额外获益。没有假刺激组，且三阶段的频率和位置同时改变。"
+    },
+    {
+      "id": "kazmi-2026-migraine",
+      "doi": "10.1155/prm/1530362",
+      "short": "Kazmi · 2026",
+      "title": "Transcranial Photobiomodulation Attenuates Neurogenic Inflammation and Sensory Hypersensitivity in a Nitroglycerin-Induced Migraine Model: Toward a Nonpharmacological Therapy.",
+      "title_zh": "偏头痛小鼠照光或用药后，避光行为怎样变化？",
+      "year": 2026,
+      "journal": "Pain Res Manag",
+      "kind": "动物研究",
+      "questions": [
+        "combined-treatment"
+      ],
+      "measures": [
+        "明暗箱行为"
+      ],
+      "wavelengths": [
+        "810"
+      ],
+      "mode_filter": "脉冲光",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/",
+      "reading": "原刊全文、方法及结果图表",
+      "sources": {
+        "p": {
+          "label": "方法 §2.4 · 光照设置与表面剂量",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#sec-0010"
+        },
+        "d": {
+          "label": "图 1 · 实验组与时间顺序",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0001"
+        },
+        "r": {
+          "label": "图 5 · 明暗箱实验",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0005"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "雄性 C57BL/6 小鼠；硝酸甘油诱导偏头痛样表现。",
+          "source": "d"
+        },
+        "design": {
+          "value": "假处理、模型、模型加舒马曲坦、模型加光、模型加光及药物五组。",
+          "source": "d"
+        },
+        "wavelength": {
+          "value": "方法报告 810 nm。",
+          "source": "p"
+        },
+        "mode": {
+          "value": "10 Hz 脉冲，占空比 88%。",
+          "source": "p"
+        },
+        "target": {
+          "value": "枕骨，lambda 后方。",
+          "source": "p"
+        },
+        "duration": {
+          "value": "每天 5 秒，连续 9 天。",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "平均辐照度 4.75 W/cm²，最大光输出功率 200 mW。",
+          "source": "p"
+        },
+        "spot": {
+          "value": "0.0364 cm²。",
+          "source": "p"
+        },
+        "dose": {
+          "value": "头皮表面 23.75 J/cm²，皮层表面约 8 J/cm² 为估算。",
+          "source": "p"
+        },
+        "control": {
+          "value": "假处理组和模型组按相同安排固定、放置探头，设备关闭。",
+          "source": "p"
+        },
+        "readout": {
+          "value": "明暗箱：首次进入暗箱及返回明箱的潜伏期、亮区停留时间。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "9 天干预流程，具体测试顺序见图 1。",
+          "source": "d"
+        }
+      },
+      "results": [
+        {
+          "text": "图 5c 中，照光、用药和联合三组的亮区停留时间占比均高于模型组（各 p<0.001，每组 10 只）。图中标出的比较不足以判断两种治疗有协同作用。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "用同一个终点直接比较联合与单项治疗，并报告交互检验，才能区分相加与协同。"
     }
   ],
   "question_titles": {
@@ -7651,6 +7837,7 @@
     "parkinson-motor": "帕金森病运动改善，怎样分清光照与其他干预？",
     "early-response": "早期脑反应，能预测十二周后的认知获益吗？",
     "depression-controls": "抑郁分数下降，怎样判断照光的额外作用？",
-    "stroke-functional-recovery": "卒中康复中，怎样判断照光带来的额外改善？"
+    "stroke-functional-recovery": "卒中康复中，怎样判断照光带来的额外改善？",
+    "combined-treatment": "联合干预比单独照光多带来什么？"
   }
 }

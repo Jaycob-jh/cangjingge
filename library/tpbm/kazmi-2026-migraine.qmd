@@ -1,0 +1,53 @@
+---
+title: "偏头痛小鼠照光或用药后，避光行为怎样变化？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Kazmi · 2026 · 动物研究**
+
+Transcranial Photobiomodulation Attenuates Neurogenic Inflammation and Sensory Hypersensitivity in a Nitroglycerin-Induced Migraine Model: Toward a Nonpharmacological Therapy.
+
+*Pain Res Manag* · [DOI: 10.1155/prm/1530362](https://doi.org/10.1155/prm/1530362) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/)
+
+阅读范围：原刊全文、方法及结果图表。
+
+[加入研究对比](../../research/tpbm-compare.html?selected=kazmi-2026-migraine) · [按问题读](../../research/tpbm-questions.qmd)
+
+```{=html}
+<section id="study-reading-links" data-study="kazmi-2026-migraine"></section>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>雄性 C57BL/6 小鼠；硝酸甘油诱导偏头痛样表现。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0001" target="_blank" rel="noopener">图 1 · 实验组与时间顺序</a></dd></div>
+<div><dt>研究设计</dt><dd>假处理、模型、模型加舒马曲坦、模型加光、模型加光及药物五组。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0001" target="_blank" rel="noopener">图 1 · 实验组与时间顺序</a></dd></div>
+<div><dt>波长</dt><dd>方法报告 810 nm。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#sec-0010" target="_blank" rel="noopener">方法 §2.4 · 光照设置与表面剂量</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>10 Hz 脉冲，占空比 88%。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#sec-0010" target="_blank" rel="noopener">方法 §2.4 · 光照设置与表面剂量</a></dd></div>
+<div><dt>照射位置</dt><dd>枕骨，lambda 后方。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#sec-0010" target="_blank" rel="noopener">方法 §2.4 · 光照设置与表面剂量</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>平均辐照度 4.75 W/cm²，最大光输出功率 200 mW。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#sec-0010" target="_blank" rel="noopener">方法 §2.4 · 光照设置与表面剂量</a></dd></div>
+<div><dt>光斑</dt><dd>0.0364 cm²。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#sec-0010" target="_blank" rel="noopener">方法 §2.4 · 光照设置与表面剂量</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每天 5 秒，连续 9 天。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#sec-0010" target="_blank" rel="noopener">方法 §2.4 · 光照设置与表面剂量</a></dd></div>
+<div><dt>剂量</dt><dd>头皮表面 23.75 J/cm²，皮层表面约 8 J/cm² 为估算。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#sec-0010" target="_blank" rel="noopener">方法 §2.4 · 光照设置与表面剂量</a></dd></div>
+<div><dt>对照怎么做</dt><dd>假处理组和模型组按相同安排固定、放置探头，设备关闭。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#sec-0010" target="_blank" rel="noopener">方法 §2.4 · 光照设置与表面剂量</a></dd></div>
+<div><dt>观察指标</dt><dd>明暗箱：首次进入暗箱及返回明箱的潜伏期、亮区停留时间。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0005" target="_blank" rel="noopener">图 5 · 明暗箱实验</a></dd></div>
+<div><dt>测量时间</dt><dd>9 天干预流程，具体测试顺序见图 1。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0001" target="_blank" rel="noopener">图 1 · 实验组与时间顺序</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 5c 中，照光、用药和联合三组的亮区停留时间占比均高于模型组（各 p<0.001，每组 10 只）。图中标出的比较不足以判断两种治疗有协同作用。（[图 5 · 明暗箱实验](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0005)）
+
+## 对实验设计有什么用
+
+用同一个终点直接比较联合与单项治疗，并报告交互检验，才能区分相加与协同。
+
+## 接着读
+
+- [联合干预比单独照光多带来什么？](../../research/questions/combined-treatment.qmd)
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

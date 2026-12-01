@@ -7,6 +7,11 @@ toc: true
 
 [对比本页研究](../tpbm-compare.html?question=wavelength-pulse) · [全部问题](../tpbm-questions.qmd)
 
+```{=html}
+<div id="topic-updates" data-topic-watch="question-wavelength-pulse"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
 ## 把研究放在一起看
 
 ### Ma · 2026：同一个人比较四种光照条件

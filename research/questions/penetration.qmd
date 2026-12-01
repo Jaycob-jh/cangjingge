@@ -7,6 +7,11 @@ toc: true
 
 [对比本页研究](../tpbm-compare.html?question=penetration) · [全部问题](../tpbm-questions.qmd)
 
+```{=html}
+<div id="topic-updates" data-topic-watch="question-penetration"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
 ## 把研究放在一起看
 
 ### Jagdeo · 2012：直接测量不同部位的透过光

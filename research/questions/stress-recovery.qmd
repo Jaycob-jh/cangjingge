@@ -7,6 +7,11 @@ toc: true
 
 [对比本页研究](../tpbm-compare.html?question=stress-recovery) · [全部问题](../tpbm-questions.qmd)
 
+```{=html}
+<div id="topic-updates" data-topic-watch="question-stress-recovery"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
 ## 把研究放在一起看
 
 ### Meynaghizadeh-Zargar 等 · 2019：联合干预增加激素效应，行为未必增加

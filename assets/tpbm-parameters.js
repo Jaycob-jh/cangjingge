@@ -4,6 +4,7 @@ import {scopeOptions,scopedCardHints} from './parameter-scope.mjs?v=20261201-sit
 import {parseEvidenceQuestion,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261201-site-time';
 import {loadLocalQwen} from './local-qwen.mjs';
 import {common, range, targetMatches, categoryMatches, numericMatches, queryWarnings} from './tpbm-query.mjs?v=20261201-site-time';
+import {collectProtocolReport,protocolLabels,protocolValue,protocolReportMarkdown as protocolReportToMarkdown} from './tpbm-protocol.mjs?v=20261201-protocol-report';
 const $ = id => document.getElementById(id);
 const node = (tag, text) => {
   const element = document.createElement(tag);
@@ -247,6 +248,43 @@ function renderPicked(){
  const ids=[...new Set([...selected.values()].map(row=>row.paper.card).filter(Boolean))];if(ids.length)actions.append(link('对比这些论文的设计与结果','tpbm-compare.html?selected='+encodeURIComponent(ids.join(','))));tray.append(actions);
 }
 function syncPicked(){renderPicked();for(const b of document.querySelectorAll('[data-parameter-pick]')){const added=selected.has(b.dataset.parameterPick);b.textContent=added?'已加入对比':'加入对比 ＋';b.disabled=added||selected.size>=5;}}
+let lastProtocolReport=null;
+const protocolExportButton=$('protocol-check-export');
+const protocolExportStatus=$('protocol-check-export-status');
+function downloadProtocolReport(report){
+ const blob=new Blob([protocolReportToMarkdown(report)],{type:'text/markdown;charset=utf-8'}),url=URL.createObjectURL(blob),anchor=document.createElement('a');
+ anchor.href=url;anchor.download='藏经阁-实验方案核对报告.md';document.body.append(anchor);anchor.click();anchor.remove();window.setTimeout(()=>URL.revokeObjectURL(url),30000);
+ if(protocolExportStatus)protocolExportStatus.textContent='已导出 Markdown 核对报告。';
+}
+if(protocolExportButton)protocolExportButton.onclick=()=>{if(lastProtocolReport)downloadProtocolReport(lastProtocolReport);};
+function comparisonActions(row){
+      const actions=node('div');actions.className='record-actions';
+      const button=node('button',selected.has(row.key)?'已加入对比':'加入对比 ＋');button.type='button';button.dataset.parameterPick=row.key;button.disabled=selected.has(row.key)||selected.size>=5;
+      button.onclick=()=>{selected.set(row.key,row);saveSelection();syncPicked();};actions.append(button);
+      if(row.paper.card)actions.append(link('研究详情','../library/tpbm/'+row.paper.card+'.html'));return actions;
+}
+function protocolCheck(query){
+ const result=$('protocol-check-results'),status=$('protocol-check-status');result.replaceChildren();lastProtocolReport=null;if(protocolExportButton)protocolExportButton.disabled=true;if(protocolExportStatus)protocolExportStatus.textContent='';
+ if(!data){status.textContent='研究索引还在载入，请稍后再试。';return;}
+ const report=collectProtocolReport(data,String(query||'').trim());
+ if(!report.keys.length){status.textContent=report.unparsed.length?`无法解析：${report.unparsed.join('、')}。请改写为对象、波长、靶点、剂量或疗程。`:'没有识别到可核对的条件，请写出对象、波长、靶点、剂量或疗程。';return;}
+ lastProtocolReport=report;if(protocolExportButton)protocolExportButton.disabled=false;
+ const{keys,rows,exact,near,pending,unparsed}=report;
+ status.textContent=`已在同一实验组逐项核对 ${keys.length} 个条件。`+(exact.length?`找到 ${exact.length} 条完全匹配。`:'没有一条记录同时满足全部条件。')+(unparsed.length?` 未解析条件：${unparsed.join('、')}；以下结果未按这些条件筛选。`:'');
+ const summary=node('div');summary.className='protocol-check-summary';summary.append(node('span',`条件 ${keys.length}`));if(exact.length){const x=node('span',`完全匹配 ${exact.length}`);x.className='exact';summary.append(x);}if(near.length){const x=node('span',`部分匹配 ${near.length}`);x.className='near';summary.append(x);}if(pending.length){const x=node('span',`含待核 ${pending.length}`);x.className='pending';summary.append(x);}result.append(summary);
+ const ordered=[...exact,...near,...pending].slice(0,12);
+ if(!ordered.length){const empty=node('p','没有找到可逐项核对的实验组。可以减少条件，或直接查看下面的手动筛选。');empty.className='protocol-check-empty';result.append(empty);return;}
+ for(const row of ordered){const card=node('article');card.className='protocol-check-card';const title=row.paper.group_labels?.[row.group]||row.group||'文献层记录 · 组别未拆分';const h=node('h3',title);const badge=node('span',row.fullyMatched?'完全匹配':row.hasPending?'含待核':'部分匹配');badge.className='protocol-check-badge '+(row.fullyMatched?'exact':row.hasPending?'pending':'near');h.append(' ',badge);card.append(h,node('p',[row.paper.author,row.paper.year,row.paper.title].filter(Boolean).join(' · ')));
+  const list=node('ul');for(const c of row.checks){const li=node('li');li.className=c.state;const state={match:'相符',different:'不同',missing:'本组尚无记录',pending:'待核'}[c.state];const requested=`${protocolLabels[c.key]||c.key}：${protocolValue(c.key,c.value)}`;const stored=c.actual?`；文献记载：${c.actual}`:'';const note=c.note?`；${c.note}`:'';li.append(node('strong',state),node('span',requested+stored+note),link(c.sourceLabel||'原文出处',c.source));list.append(li);}card.append(list);
+  if(!row.hasPending && !row.ungrouped){
+   const verified=row.paper.groups[row.group].filter(e=>!e.pending && !e.source_review_required);
+   if(verified.length)card.append(comparisonActions(entriesFor(row.paper,row.group,verified,false)));
+  }
+  result.append(card);
+ }
+ if(rows.length>12)result.append(node('p',`先显示 12 条最接近的同组记录，共 ${rows.length} 条。`));
+}
+const protocolForm=$('protocol-check-form');if(protocolForm)protocolForm.addEventListener('submit',event=>{event.preventDefault();protocolCheck($('protocol-check-input').value.trim());});
 function renderList(target, rows, limit, more, allowCompare) {
   target.replaceChildren();
   const grid = node('div');
@@ -258,10 +296,7 @@ function renderList(target, rows, limit, more, allowCompare) {
     const meta=node('p',[row.paper.author,'PMID '+row.paper.id].filter(Boolean).join(' · '));meta.className='record-meta';article.append(title,meta,recordHighlights(row));
     const details=node('details');details.className='record-details';details.append(node('summary','全部参数与原文定位（'+row.entries.length+'）'),evidence(row));article.append(details);
     if(allowCompare){
-      const actions=node('div');actions.className='record-actions';
-      const button=node('button',selected.has(row.key)?'已加入对比':'加入对比 ＋');button.type='button';button.dataset.parameterPick=row.key;button.disabled=selected.has(row.key)||selected.size>=5;
-      button.onclick=()=>{selected.set(row.key,row);saveSelection();syncPicked();};actions.append(button);
-      if(row.paper.card)actions.append(link('研究详情','../library/tpbm/'+row.paper.card+'.html'));article.append(actions);
+      article.append(comparisonActions(row));
     }
     grid.append(article);
   }

@@ -15,6 +15,9 @@ page-layout: full
 
 <ol id="怎样找专题" class="zk-steps" aria-label="使用步骤"><li>选择感兴趣的研究问题；</li><li>读相关文献和论文笔记；</li><li>查实验参数，或把研究加入对比。</li></ol>
 
+<div data-topic-following></div>
+<script defer src="../assets/topic-updates.js"></script>
+
 ## 经颅光刺激专题
 
 ::: {.zk-grid}

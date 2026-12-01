@@ -9,6 +9,11 @@ toc: true
 
 [对比本页研究](../tpbm-compare.html?question=early-response) · [全部问题](../tpbm-questions.qmd)
 
+```{=html}
+<div id="topic-updates" data-topic-watch="question-early-response"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
 ## 把研究放在一起看
 
 ### Pruitt · 2020：测到血氧和氧化代谢上升，就能预测认知改善吗？

@@ -18,6 +18,8 @@
 - [Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？](../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd)
 - [Li · 2026：照光是在提高α功率，还是减慢静息漂移？](../library/tpbm/li-2026-resting-dose-drift.qmd)
 - [Hassan · 2026：慢性缺血性卒中，标准康复加八周照光改善多少？](../library/tpbm/hassan-2026-chronic-stroke.qmd)
+- [Kwon · 2026：两种刺激一起用，比单独照光更能降低酒精渴求吗？](../library/tpbm/kwon-2026-craving.qmd)
+- [Kazmi · 2026：偏头痛小鼠照光或用药后，避光行为怎样变化？](../library/tpbm/kazmi-2026-migraine.qmd)
 - [Bibb · 2025：主动光、磁刺激与各自假刺激下的运动区 fMRI](../library/tpbm/bibb-2025.qmd)
 - [Coelho · 2025：代谢物升高，有特定剂量效应吗？](../library/tpbm/coelho-2025.qmd)
 - [Mehdizadeh · 2025：慢性失眠患者照光后，清醒 δ 功率如何变化？](../library/tpbm/mehdizadeh-2025.qmd)

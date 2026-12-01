@@ -7,6 +7,11 @@ Jung 等的一周先导试验观察到主观睡眠量表改善。人体体动指
 
 [对比本页研究](../tpbm-compare.html?question=sleep-homeostasis) · [全部问题](../tpbm-questions.qmd)
 
+```{=html}
+<div id="topic-updates" data-topic-watch="question-sleep-homeostasis"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
 ## 把研究放在一起看
 
 ### Jung · 2026：人体量表与客观睡眠指标分别看

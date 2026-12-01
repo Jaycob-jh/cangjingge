@@ -7,6 +7,11 @@ toc: true
 
 [对比本页研究](../tpbm-compare.html?question=brain-signals) · [全部问题](../tpbm-questions.qmd)
 
+```{=html}
+<div id="topic-updates" data-topic-watch="question-brain-signals"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
 ## 把研究放在一起看
 
 ### Wang · 2022：同一次照射，血氧与代谢信号的连接方向不同
