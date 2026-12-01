@@ -23,7 +23,7 @@ anchor-sections: false
   <h3>赵晨光</h3>
   <p class="zk-pi-position">PI / 团队负责人</p>
   <p class="zk-pi-summary">赵晨光，北京脑科学与类脑研究所副研究员、藏经阁团队负责人。主要研究视觉注意、神经血氧耦合与经颅光生物调节，结合 EEG–fNIRS 等多模态记录方法探索非侵入性神经调控的作用机制。</p>
-  <span class="zk-pi-link">查看个人主页 <span aria-hidden="true">↗</span></span></div>
+  <span class="zk-pi-link">查看个人主页</span></div>
 </a>
 </section>
 <section class="zk-team-group" aria-label="博士后">
@@ -31,7 +31,7 @@ anchor-sections: false
 <div class="zk-team-portrait-grid">
 <a href="li-zhilin.html" class="zk-member-card" aria-label="查看李智林的个人主页">
   <div class="zk-portrait has-photo"><img src="../assets/people/li-zhilin.jpg" alt="李智林" loading="lazy"></div>
-  <div class="zk-member-meta"><h3>李智林<span class="zk-member-arrow" aria-hidden="true">↗</span></h3><p>博士后</p></div>
+  <div class="zk-member-meta"><h3>李智林</h3><p>博士后</p></div>
 </a>
 </div></section>
 <section class="zk-team-group" aria-label="研究生">
@@ -39,7 +39,7 @@ anchor-sections: false
 <div class="zk-team-portrait-grid">
 <a href="jia-hai.html" class="zk-member-card" aria-label="查看贾海的个人主页">
   <div class="zk-portrait has-photo"><img src="../assets/people/jia-hai.jpg" alt="贾海" loading="lazy"></div>
-  <div class="zk-member-meta"><h3>贾海<span class="zk-member-arrow" aria-hidden="true">↗</span></h3><p>博士研究生</p></div>
+  <div class="zk-member-meta"><h3>贾海</h3><p>博士研究生</p></div>
 </a>
 </div></section>
 <section class="zk-team-group" aria-label="团队成员">
@@ -47,16 +47,16 @@ anchor-sections: false
 <div class="zk-team-portrait-grid">
 <a href="zhang-long.html" class="zk-member-card" aria-label="查看张龙的个人主页">
   <div class="zk-portrait is-placeholder" aria-label="张龙姓名标识"><span class="zk-portrait-monogram" aria-hidden="true">张</span></div>
-  <div class="zk-member-meta"><h3>张龙<span class="zk-member-arrow" aria-hidden="true">↗</span></h3><p>团队成员</p></div>
+  <div class="zk-member-meta"><h3>张龙</h3><p>团队成员</p></div>
 </a>
 <a href="li-minghao.html" class="zk-member-card" aria-label="查看李铭浩的个人主页">
   <div class="zk-portrait is-placeholder" aria-label="李铭浩姓名标识"><span class="zk-portrait-monogram" aria-hidden="true">李</span></div>
-  <div class="zk-member-meta"><h3>李铭浩<span class="zk-member-arrow" aria-hidden="true">↗</span></h3><p>团队成员</p></div>
+  <div class="zk-member-meta"><h3>李铭浩</h3><p>团队成员</p></div>
 </a>
 </div></section>
 <div class="zk-team-bottom">
   <div><span class="zk-eyebrow">CONTRIBUTE TO THE ARCHIVE</span><h2>收录文献、研读证据、共建专题</h2><p>通过 GitHub 提交文献、笔记和专题，参与内容维护与修订。</p></div>
-  <a class="zk-outline-link" href="../join/">共建指南 <span aria-hidden="true">↗</span></a>
+  <a class="zk-outline-link" href="../join/">共建指南</a>
 </div>
 </div>
 ```

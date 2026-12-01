@@ -22,11 +22,9 @@ title-block-banner: false
 
 Li 等 · *Brain Stimulation* · 2024
 
-想找相近实验，可按靶点、波长或剂量筛选。想了解一个问题，可从光如何进入脑组织、照射后怎样测升温或睡眠开始。
+研究者用 MRI、脑电、血液指标和认知测验，评估健康人接受照射后的变化。
 
-[经颅光刺激专题](research/tpbm.qmd)
-
-[按参数查证据](research/tpbm-parameters.qmd) · [研究对比台](research/tpbm-compare.qmd) · [按问题读](research/tpbm-questions.qmd)
+[阅读专题](research/tpbm.qmd) · [比较研究](research/tpbm-compare.qmd)
 :::
 :::::
 
@@ -34,8 +32,8 @@ Li 等 · *Brain Stimulation* · 2024
 
 :::: {.zk-grid .zk-home-links}
 ::: {.zk-card}
-### [查文献](library/index.qmd)
-按题名、作者或 DOI 找论文，也可以按主题筛选。
+### [查研究证据](research/ask.qmd)
+输入问题，查实验组、研究结果和原文出处。
 :::
 
 ::: {.zk-card}

@@ -110,7 +110,7 @@ def render_links(member: dict) -> str:
         url = str(link.get('url', ''))
         if not (url.startswith('https://') or url.startswith('mailto:')):
             raise ValueError('成员链接仅支持 https:// 或 mailto:')
-        out.append(f'<li><a href="{esc(url)}" rel="noopener noreferrer">{esc(link.get("label", url))} ↗</a></li>')
+        out.append(f'<li><a href="{esc(url)}" rel="noopener noreferrer">{esc(link.get("label", url))}</a></li>')
     return '<ul class="zk-profile-list">'+''.join(out)+'</ul>'
 
 def person_card(member: dict) -> str:
@@ -119,7 +119,7 @@ def person_card(member: dict) -> str:
     pos = esc(member['position'])
     return f'''<a href="{slug}.html" class="zk-member-card" aria-label="查看{name}的个人主页">
   {portrait(member)}
-  <div class="zk-member-meta"><h3>{name}<span class="zk-member-arrow" aria-hidden="true">↗</span></h3><p>{pos}</p></div>
+  <div class="zk-member-meta"><h3>{name}</h3><p>{pos}</p></div>
 </a>'''
 
 def main() -> None:
@@ -156,7 +156,7 @@ def main() -> None:
             '  <h3>'+esc(m['name'])+'</h3>',
             '  <p class="zk-pi-position">'+esc(m['position'])+'</p>',
             '  <p class="zk-pi-summary">'+esc(m.get('bio') or '')+'</p>',
-            '  <span class="zk-pi-link">查看个人主页 <span aria-hidden="true">↗</span></span></div>',
+            '  <span class="zk-pi-link">查看个人主页</span></div>',
             '</a>',
         ])
     html_parts.append('</section>')
@@ -178,7 +178,7 @@ def main() -> None:
     html_parts.extend([
         '<div class="zk-team-bottom">',
         '  <div><span class="zk-eyebrow">CONTRIBUTE TO THE ARCHIVE</span><h2>收录文献、研读证据、共建专题</h2><p>通过 GitHub 提交文献、笔记和专题，参与内容维护与修订。</p></div>',
-        '  <a class="zk-outline-link" href="../join/">共建指南 <span aria-hidden="true">↗</span></a>',
+        '  <a class="zk-outline-link" href="../join/">共建指南</a>',
         '</div>',
         '</div>',
     ])

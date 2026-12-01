@@ -17,7 +17,7 @@ listing:
 
 ## 最近更新
 
-[按问题读荐读](questions.qmd)，或在下方找单篇笔记。
+下方按日期列出单篇笔记。想把几篇论文放在一起读，可[按研究问题浏览](questions.qmd)。
 
 <ol class="zk-steps" aria-label="使用步骤"><li>选主题，或搜索题名与关键词；</li><li>打开笔记，读方法和结果；</li><li>沿出处查看原文图表。</li></ol>
 

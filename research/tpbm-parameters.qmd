@@ -14,7 +14,7 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
   <section class="tool-query-panel" aria-label="查找研究">
     <form id="parameter-query">
       <label for="parameter-prompt">想找怎样的实验？</label>
-      <div class="tool-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="parameter-prompt" maxlength="400" placeholder="例如：健康成人，右额，1064 nm，8分钟，有假刺激"><button type="submit" class="tool-primary">查找研究 <span aria-hidden="true">↗</span></button></div>
+      <div class="tool-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="parameter-prompt" maxlength="400" placeholder="例如：健康成人，右额，1064 nm，8分钟，有假刺激"><button type="submit" class="tool-primary">查找研究</button></div>
       <p id="parameter-model-status" class="tool-feedback" role="status"></p>
     </form>
     <div class="tool-examples" aria-label="试试这些条件"><span>试一试</span><button type="button" data-parameter-example="健康成人右额1064纳米，照八分钟，有假刺激">右额 · 1064 nm</button><button type="button" data-parameter-example="人体823纳米每周2次持续8周共16次">每周2次 · 8周</button><button type="button" data-parameter-example="动物808纳米每天1次持续7天">动物 · 七天疗程</button></div>
@@ -33,5 +33,5 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
   <section id="parameter-picked" class="selection-tray" aria-label="已选实验组对比"></section>
   <details id="parameter-help" class="tool-help"><summary>参数、疗程与原文定位怎么看？</summary><ol class="zk-steps" aria-label="使用步骤"><li>展开实验组，查看参数、治疗阶段和出处；</li><li>按每周次数、周数或总次数筛选，区分方案与实际完成；</li><li>在“参数口径”中选择峰值或平均值、头皮或脑内剂量、点亮或运行时间。</li></ol></details>
 </section></div>
-<script type="module" src="../assets/tpbm-parameters.js?v=20261201-site-time"></script>
+<script type="module" src="../assets/tpbm-parameters.js?v=20261201-public"></script>
 ```

@@ -55,7 +55,7 @@ website:
         href: index.qmd
       - text: "查文献"
         href: library/index.qmd
-      - text: "问问题"
+      - text: "查研究证据"
         href: research/ask.qmd
       - text: "论文笔记"
         href: notes/index.qmd
@@ -78,8 +78,8 @@ website:
     type: overlay
     limit: 20
   page-footer:
-    left: "© 2026 藏经阁 · 文献与知识共建"
-    right: "Quarto × GitHub Pages · 开放共享、尊重版权"
+    left: "© 2026 藏经阁 Cangjingge"
+    right: "[投稿与勘误](https://jaycob-jh.github.io/cangjingge/join/)"
   back-to-top-navigation: true
 
 format:

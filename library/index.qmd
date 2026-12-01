@@ -1,5 +1,5 @@
 ---
-title: "典籍目录"
+title: "查文献"
 subtitle: "按主题查找论文、书籍和报告"
 toc: false
 page-layout: full
@@ -20,15 +20,8 @@ listing:
   page-size: 20
 ---
 
-::: {.zk-feature-topic}
-## 经颅光刺激
+## 检索目录 {#catalog-view-title}
 
-[按研究问题读论文](../research/tpbm-questions.qmd) · [筛选经颅光刺激文献](index.html?topic=02&subtopic=02.04) · [筛选光刺激热安全文献](index.html?topic=02&subtopic=02.09)
-:::
-
-## 完整文献目录 {#catalog-view-title}
-
-<ol class="zk-steps" aria-label="使用步骤"><li>输入题名、作者或 DOI；</li><li>按研究方向、主题或阅读进度筛选；</li><li>打开文献，查看原文和相关笔记。</li></ol>
 
 ```{=html}
 <div id="catalog-browser">
@@ -39,6 +32,8 @@ listing:
 <label>阅读进度<select id="catalog-stage" class="form-select"><option value="">全部进度</option><option>已编目</option><option>摘要已读</option><option>全文已读</option><option>精读已整理</option><option>方法参考</option></select></label>
 <label>排序方式<select id="catalog-sort" class="form-select"><option value="year">年份降序</option><option value="title">题名字母顺序</option></select></label>
 </div>
+<div class="zk-shortcuts" id="经颅光刺激"><a href="index.html?topic=02&amp;subtopic=02.04">经颅光刺激文献</a><a href="index.html?topic=02&amp;subtopic=02.09">热安全文献</a><a href="../research/tpbm-questions.html">按问题读光刺激研究</a></div>
+<details class="catalog-help"><summary>目录怎么用</summary><ol class="zk-steps" aria-label="使用步骤"><li>输入题名、作者或 DOI；</li><li>按研究方向、主题或阅读进度筛选；</li><li>打开文献，查看原文和相关笔记。</li></ol></details>
 <p id="catalog-count" aria-live="polite">正在载入文献目录……</p>
 <div id="catalog-results"></div>
 <nav class="zk-catalog-pagination" aria-label="文献分页"><button id="catalog-prev" class="btn btn-outline-primary" type="button">上一页</button><span id="catalog-page"></span><button id="catalog-next" class="btn btn-outline-primary" type="button">下一页</button></nav>

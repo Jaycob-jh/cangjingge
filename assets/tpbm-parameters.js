@@ -133,7 +133,7 @@ function needsSeparateFilters(question) {
   const parsed=parseEvidenceQuestion(question);
   if(parsed.variants.length<2&&!parsed.ambiguous&&!parsed.unsupportedExclusion&&!parsed.unsupportedSchedule)return false;
   const target=new URL('ask.html',location.href);target.searchParams.set('query',question);
-  status.replaceChildren(node('span','问题包含多组条件或尚未支持的限定，当前筛选已保留。 '),link('按组查证据 →',target.href));
+  status.replaceChildren(node('span','问题包含多组条件或尚未支持的限定，当前筛选已保留。 '),link('按组查证据',target.href));
   return true;
 }
 $('parameter-query').addEventListener('submit', event => {
@@ -204,7 +204,7 @@ function renderPicked(){
  const actions=node('div');actions.className='selection-actions';
  const share=node('button','复制对比链接');share.type='button';share.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);share.textContent='链接已复制';}catch{const field=node('input');field.readOnly=true;field.value=location.href;field.setAttribute('aria-label','对比链接');actions.append(field);field.select();share.textContent='请复制链接';}};
  const clear=node('button','清空');clear.type='button';clear.onclick=()=>{selected.clear();saveSelection();syncPicked();};actions.append(share,clear);
- const ids=[...new Set([...selected.values()].map(row=>row.paper.card).filter(Boolean))];if(ids.length)actions.append(link('对比这些论文的设计与结果 ↗','tpbm-compare.html?selected='+encodeURIComponent(ids.join(','))));tray.append(actions);
+ const ids=[...new Set([...selected.values()].map(row=>row.paper.card).filter(Boolean))];if(ids.length)actions.append(link('对比这些论文的设计与结果','tpbm-compare.html?selected='+encodeURIComponent(ids.join(','))));tray.append(actions);
 }
 function syncPicked(){renderPicked();for(const b of document.querySelectorAll('[data-parameter-pick]')){const added=selected.has(b.dataset.parameterPick);b.textContent=added?'已加入对比':'加入对比 ＋';b.disabled=added||selected.size>=5;}}
 function renderList(target, rows, limit, more, allowCompare) {
@@ -221,7 +221,7 @@ function renderList(target, rows, limit, more, allowCompare) {
       const actions=node('div');actions.className='record-actions';
       const button=node('button',selected.has(row.key)?'已加入对比':'加入对比 ＋');button.type='button';button.dataset.parameterPick=row.key;button.disabled=selected.has(row.key)||selected.size>=5;
       button.onclick=()=>{selected.set(row.key,row);saveSelection();syncPicked();};actions.append(button);
-      if(row.paper.card)actions.append(link('研究详情 ↗','../library/tpbm/'+row.paper.card+'.html'));article.append(actions);
+      if(row.paper.card)actions.append(link('研究详情','../library/tpbm/'+row.paper.card+'.html'));article.append(actions);
     }
     grid.append(article);
   }
