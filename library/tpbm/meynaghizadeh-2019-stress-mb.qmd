@@ -12,12 +12,10 @@ Effects of transcranial photobiomodulation and methylene blue on biochemical and
 
 阅读范围：期刊全文 PDF，方法、图 2–6、图 8。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=meynaghizadeh-2019-stress-mb) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="meynaghizadeh-2019-stress-mb"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=meynaghizadeh-2019-stress-mb){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -50,5 +48,10 @@ Effects of transcranial photobiomodulation and methylene blue on biochemical and
 ## 接着读
 
 - [应激后，行为改善一定伴随激素下降吗？](../../research/questions/stress-recovery.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="meynaghizadeh-2019-stress-mb"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

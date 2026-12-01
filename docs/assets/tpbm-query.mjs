@@ -1,5 +1,5 @@
-import {parseScopeQuery} from './parameter-scope.mjs?v=20261201-site-time';
-import {parseCourseQuery} from './tpbm-course.mjs?v=20261201-site-time';
+import {parseScopeQuery,skullCalibration} from './parameter-scope.mjs?v=20261202-wavelength';
+import {parseCourseQuery} from './tpbm-course.mjs?v=20261202-wavelength';
 const targetNames = {'前额叶':'prefrontal','运动皮层':'motor cortex','顶叶':'parietal','枕叶':'occipital','海马':'hippocamp','头皮':'scalp'};
 const targetAliases = {...targetNames, '中央后回':'postcentral', '楔前叶':'precuneus', '背外侧前额叶':'dorsolateral prefrontal', '颅骨':'skull', '额部':'forehead', '前额':'forehead', '额':'forehead', 'M1':'motor cortex', ...Object.fromEntries(['Fp1','Fp2','Fpz','F3','F4','Fz','C3','C4','Cz'].map(k=>[k,k.toLowerCase()]))};
 const sideTerms = {
@@ -132,9 +132,11 @@ function common(text) {
       out[key] = op + m[2];
     }
   }
+  const scoped = parseScopeQuery(text);
+  const anatomyText = Object.values(scoped.filters).includes('ex_vivo_skull') ? text.replace(skullCalibration, ' ') : text;
   if (/成人|患者|人体|人脑|人类|健康人|被试|受试者|志愿者|human/i.test(text)) out.subject = 'Human';
   if (/小鼠|大鼠|动物|mouse|rat\b/i.test(text)) out.subject = 'Animal';
-  if (/离体|ex vivo/i.test(text)) out.subject = 'Ex_Vivo';
+  if (/离体|ex vivo/i.test(anatomyText)) out.subject = 'Ex_Vivo';
   if (/细胞|cell/i.test(text)) out.subject = 'Cell';
   if (/仿真|模拟|simulation/i.test(text)) out.subject = 'Simulation';
   if (/患者|疾病|disease/i.test(text)) out.health = 'Disease';
@@ -149,7 +151,7 @@ function common(text) {
   for (const term of Object.keys(targetAliases).sort((a,b) => b.length-a.length)) {
     const side='(?:右侧?|左侧?|双侧|两侧|right\\b|left\\b|bilateral\\b)\\s*';
     const latin=/^[A-Za-z]/.test(term);
-    const found = text.match(new RegExp((latin?'(?<![A-Za-z0-9])':'')+(term==='额'?side:'(?:'+side+')?')+term+(latin?'(?![A-Za-z0-9])':''),latin?'i':''));
+    const found = anatomyText.match(new RegExp((latin?'(?<![A-Za-z0-9])':'')+(term==='额'?side:'(?:'+side+')?')+term+(latin?'(?![A-Za-z0-9])':''),latin?'i':''));
     if (found) { out.target = found[0]; break; }
   }
   if (!out.target) {
@@ -163,7 +165,7 @@ function common(text) {
   if(total)out.sessions=total[1];
   else if(/每(?:天|日|周|星期).{0,10}\d+\s*次/.test(text))delete out.sessions;
   if(course.hasSchedule)delete out.sessions;Object.assign(out,course.filters);
-  const scoped=parseScopeQuery(text);Object.assign(out,scoped.filters);
+  Object.assign(out,scoped.filters);
   if(out.target==='头皮'&&(scoped.filters.dosePlane||scoped.filters.irradiancePlane)&&/头皮(?:表面)?(?:的)?\s*(?:剂量|能量密度|辐照度|\d)/.test(text))delete out.target;
   return Object.fromEntries(Object.entries(out).filter(([,v]) => v));
 }

@@ -12,6 +12,8 @@ toc: true
 
 核对波长、光斑、入射位置和角度，以及组织是否离体、带血或带皮肤。比较靶点剂量时保留模型假设和个体条件。
 
+同样写“20 mW/cm²”，先看探头放在哪里。Stevens 等先用离体大鼠颅骨测透射光，再把校准过的设备用于动物实验。[比较三篇脑外伤实验的测量位置](questions/tbi-wavelength-dose.qmd) · [查看 Stevens 的颅骨内侧标定记录](tpbm-parameters.html?filters=1&f_paper=40060762&f_irradiance=20&f_irradiancePlane=ex_vivo_skull)
+
 ## 从这些研究开始
 
 ### Jagdeo · 2012

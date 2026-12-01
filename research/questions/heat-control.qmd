@@ -56,6 +56,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/sleep-aging-2025.qmd) · [方法 · EEG 触发、光源、颅骨透射和测温](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9)
 
+### Stevens · 2024/2025：离体颅骨内表面的温升
+
+图 1d、e 在离体标本上测了两种波长持续照射 60 秒的温升，每组 4 份标本。活体疗程每个点停留 10 秒，比较时需区分这两个场景。
+
+[研究参数与结果](../../library/tpbm/stevens-2024-transmitted-dose.qmd) · [图 1a–e · 颅内侧光强、光斑和温度](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0001) · [方法 2.3 · 单波长和联合组](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0007)
+
 ## 做实验时看什么
 
 - 记录温度随时间的变化、测点与测量精度，不只报刺激前后各一个温度。
@@ -73,5 +79,6 @@ toc: true
 - [Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd)
 - [Wang · 2019：α、β功率增大，已经说明人更清醒了吗？](../../library/tpbm/wang-2019-eeg-rhythms.qmd)
 - [Terskov Andrey 等 · 2025：老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？](../../library/tpbm/sleep-aging-2025.qmd)
+- [Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？](../../library/tpbm/stevens-2024-transmitted-dose.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

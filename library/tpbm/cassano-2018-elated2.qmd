@@ -12,12 +12,10 @@ Transcranial Photobiomodulation for the Treatment of Major Depressive Disorder. 
 
 阅读范围：正式全文方法、结果、表 1–2 和图 1–4，实际查看图 4，未读补充技术材料。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=cassano-2018-elated2) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="cassano-2018-elated2"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=cassano-2018-elated2){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -51,5 +49,10 @@ Transcranial Photobiomodulation for the Treatment of Major Depressive Disorder. 
 
 - [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
 - [抑郁分数下降，怎样判断照光的额外作用？](../../research/questions/depression-controls.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="cassano-2018-elated2"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

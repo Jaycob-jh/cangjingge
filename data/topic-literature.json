@@ -81,6 +81,9 @@
         {
           "catalog_id": "paper-c6a3e132bbe1fa97",
           "context": "研究考察功率密度和照射模式。作者将最高功率密度连续照射组的神经和组织损伤归因为热损伤。"
+        },
+        {
+          "catalog_id": "paper-fcee789cba9c3145"
         }
       ]
     },
@@ -156,6 +159,12 @@
         {
           "study_id": "sleep-aging-2025",
           "context": "离体颅骨在 1050 nm 下的透射随鼠龄下降，原文方法节给出三个年龄组的读数。"
+        },
+        {
+          "catalog_id": "paper-a6b98ede7a4ca274"
+        },
+        {
+          "catalog_id": "paper-85ac2fd1813940b6"
         }
       ]
     },
@@ -409,6 +418,12 @@
         {
           "catalog_id": "paper-355e6ef40d88cf52",
           "context": "在兔栓塞性卒中模型中比较不同照射方案。栓塞后的给光时点、每次照射时长和行为评估时点分别记录。"
+        },
+        {
+          "catalog_id": "paper-fcee789cba9c3145"
+        },
+        {
+          "catalog_id": "paper-85ac2fd1813940b6"
         }
       ]
     },
@@ -461,6 +476,9 @@
         {
           "study_id": "sleep-aging-2025",
           "context": "在 24 月龄小鼠中比较 NREM 触发照光与清醒照光。图 3 给出脑内 Aβ 荧光，图 4 给出学习表现。"
+        },
+        {
+          "catalog_id": "paper-09ce92fd93b9f4c9"
         }
       ]
     }

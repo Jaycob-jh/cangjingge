@@ -12,12 +12,10 @@ Bridging animal and human: a 3D computational framework of light propagation in 
 
 阅读范围：Wiley 正式版全文，方法 §2.3–2.7、表 1–2、图 4、6–7。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=yang-2026-mouse-human-fluence) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="yang-2026-mouse-human-fluence"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=yang-2026-mouse-human-fluence){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -51,5 +49,10 @@ Bridging animal and human: a 3D computational framework of light propagation in 
 ## 接着读
 
 - [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="yang-2026-mouse-human-fluence"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

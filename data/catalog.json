@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "topics": [
     {
       "id": "01",
@@ -75884,6 +75884,179 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/16942425/",
       "pmid": "16942425",
       "id": "paper-c6a3e132bbe1fa97"
+    },
+    {
+      "id": "paper-88d4c76d2464f9ce",
+      "title": "Photobiomodulation reduces hippocampal apoptotic cell death and produces a Raman spectroscopic \"signature\".",
+      "authors": [
+        "Davies DJ",
+        "Hadis M",
+        "Di Pietro V",
+        "Lazzarino G",
+        "Forcione M",
+        "Harris G",
+        "Stevens AR",
+        "Soon WC",
+        "Goldberg Oppenheimer P",
+        "Milward M",
+        "Belli A",
+        "Palin WM"
+      ],
+      "year": 2022,
+      "journal": "PloS one",
+      "volume": "17",
+      "issue": "3",
+      "pages": "e0264533",
+      "type": "journalArticle",
+      "reading_status": "摘要已读",
+      "summary": "Davies 等用 660 nm 照射离体大鼠海马切片，观察细胞凋亡和拉曼光谱。光直接到达组织，未经过头皮和颅骨。",
+      "topics": [
+        "02",
+        "02.06",
+        "04",
+        "04.01",
+        "07",
+        "07.06"
+      ],
+      "doi": "10.1371/journal.pone.0264533",
+      "pmid": "35239693",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35239693/"
+    },
+    {
+      "id": "paper-55acfda47d73fdcf",
+      "title": "Effects of intravascular photobiomodulation on cognitive impairment and crossed cerebellar diaschisis in patients with traumatic brain injury: a longitudinal study.",
+      "authors": [
+        "Lin YP",
+        "Ku CH",
+        "Chang CC",
+        "Chang ST"
+      ],
+      "year": 2023,
+      "journal": "Lasers in medical science",
+      "volume": "38",
+      "issue": "1",
+      "pages": "108",
+      "type": "journalArticle",
+      "reading_status": "摘要已读",
+      "summary": "30 名脑外伤患者接受常规物理治疗和血管内 632.8 nm 照射。研究按小脑灌注表现分组，两组都接受照光。",
+      "topics": [
+        "02",
+        "02.08",
+        "05",
+        "05.04"
+      ],
+      "doi": "10.1007/s10103-023-03764-8",
+      "pmid": "37076743",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37076743/"
+    },
+    {
+      "id": "paper-c455dacb4f7ba015",
+      "title": "A Wearable Multimodal Vital Sign Detection and Photobiomodulation Device for Early Brain Injury Treatment: A Feasibility Study.",
+      "authors": [
+        "Kantor D",
+        "Blaivas M",
+        "Kantor E",
+        "Greer J",
+        "Mitra K",
+        "Raj MGS",
+        "Moore C",
+        "Dong Y",
+        "Freeman WD"
+      ],
+      "year": 2025,
+      "journal": "Military medicine",
+      "volume": "190",
+      "issue": "Supplement_2",
+      "pages": "387-393",
+      "type": "journalArticle",
+      "reading_status": "摘要已读",
+      "summary": "设备研究招募 28 名健康志愿者模拟分诊，核对脉率和血氧等传感器读数。光治疗触发属于模拟流程。",
+      "topics": [
+        "05",
+        "05.04",
+        "06",
+        "06.03"
+      ],
+      "doi": "10.1093/milmed/usaf201",
+      "pmid": "40984082",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40984082/"
+    },
+    {
+      "id": "paper-09ce92fd93b9f4c9",
+      "title": "Treatment of Post-Concussion Sleep Disturbances in Children and Adults: A Scoping Review.",
+      "authors": [
+        "Thompson S",
+        "Moors B",
+        "Hayduk-Costa G",
+        "Trier J"
+      ],
+      "year": 2026,
+      "journal": "The Journal of head trauma rehabilitation",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "type": "journalArticle",
+      "reading_status": "摘要已读",
+      "summary": "这篇范围综述纳入 19 项脑震荡后睡眠干预研究。作者把蓝光治疗和光生物调节分列，各 2 项。",
+      "topics": [
+        "07",
+        "07.03",
+        "05",
+        "05.04"
+      ],
+      "doi": "10.1097/htr.0000000000001203",
+      "pmid": "42509620",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42509620/"
+    },
+    {
+      "id": "paper-4eefa4259b75990f",
+      "title": "Non-invasive neuromodulation after repetitive head impacts: current evidence and a precision framework for circuit-based rehabilitation.",
+      "authors": [
+        "Vanneste S"
+      ],
+      "year": 2026,
+      "journal": "Expert review of neurotherapeutics",
+      "volume": "",
+      "issue": "",
+      "pages": "1-18",
+      "type": "journalArticle",
+      "reading_status": "摘要已读",
+      "summary": "叙述性综述梳理重复头部撞击后的非侵入性神经调控，区分直接研究和从其他脑损伤人群借用的依据。",
+      "topics": [
+        "02",
+        "02.08",
+        "05",
+        "05.04"
+      ],
+      "doi": "10.1080/14737175.2026.2753645",
+      "pmid": "42910692",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42910692/"
+    },
+    {
+      "id": "paper-195caeb8d6832405",
+      "title": "Transcranial light-emitting diode therapy for neuropsychological improvement after traumatic brain injury: a new perspective for diffuse axonal lesion management.",
+      "authors": [
+        "Dos Santos JGRP",
+        "Paiva WS",
+        "Teixeira MJ"
+      ],
+      "year": 2018,
+      "journal": "Medical devices (Auckland, N.Z.)",
+      "volume": "11",
+      "issue": "",
+      "pages": "139-146",
+      "type": "journalArticle",
+      "reading_status": "摘要已读",
+      "summary": "综述讨论弥漫性轴索损伤后认知困难以及经颅 LED 研究，提出后续可检验的方案。",
+      "topics": [
+        "02",
+        "02.04",
+        "05",
+        "05.04"
+      ],
+      "doi": "10.2147/mder.s155356",
+      "pmid": "29731669",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29731669/"
     }
   ]
 }

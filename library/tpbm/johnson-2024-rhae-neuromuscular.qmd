@@ -12,12 +12,10 @@ The Effect of Intranasal Plus Transcranial Photobiomodulation on Neuromuscular C
 
 阅读范围：公开正文方法、主要结果、表1–4及讨论；疗程与组件复核，未读独立补充材料。。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=johnson-2024-rhae-neuromuscular) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="johnson-2024-rhae-neuromuscular"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=johnson-2024-rhae-neuromuscular){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -50,5 +48,10 @@ The Effect of Intranasal Plus Transcranial Photobiomodulation on Neuromuscular C
 ## 接着读
 
 - [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="johnson-2024-rhae-neuromuscular"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

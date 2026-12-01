@@ -348,17 +348,25 @@ body:has(.hero-section) #title-block-header { display: none; }
 
 /* Literature titles get the main column; stage labels stay readable. */
 .zk-catalog-controls { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .8rem 1rem; margin: 1rem 0; }
-.zk-catalog-controls label { font-size: .9rem; min-width: 0; }
-.zk-catalog-controls input, .zk-catalog-controls select { margin-top: .35rem; }
+.zk-catalog-controls label { font-size: .9rem; min-width: 0; overflow-wrap: anywhere; }
+.zk-catalog-controls input, .zk-catalog-controls select { width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; margin-top: .35rem; }
 .zk-catalog-card { padding: 1.25rem 0; border-bottom: 1px solid var(--zk-border); overflow-wrap: anywhere; }
 .zk-catalog-card h3 { font-size: 1.15rem; line-height: 1.5; margin: 0 0 .6rem; }
 .zk-catalog-card p { margin: .35rem 0; }
 .zk-catalog-authors, .zk-catalog-meta { font-size: .85rem; color: var(--zk-muted); }
-.zk-catalog-meta { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+.zk-catalog-meta { display: flex; flex-wrap: wrap; gap: .4rem 1rem; min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+.zk-catalog-meta > * { min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-break: break-word; }
 .zk-catalog-tags { display: flex; flex-wrap: wrap; gap: .35rem .6rem; margin-top: .6rem; font-size: .8rem; }
 .zk-catalog-tags a { background: #e5f5f0; border-radius: .2rem; padding: .15rem .4rem; }
 .zk-catalog-pagination { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin: 1.5rem 0; }
 #catalog-record { overflow-wrap: anywhere; }
+.zk-catalog-status { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "count clear" "filters filters"; align-items: center; gap: .45rem .8rem; min-width: 0; max-width: 100%; margin: 1rem 0 .8rem; }
+.zk-catalog-status #catalog-count { grid-area: count; margin: 0; color: var(--zk-muted); }
+.zk-catalog-active-filters { display: flex; flex-wrap: wrap; gap: .4rem; min-width: 0; max-width: 100%; grid-area: filters; }
+.zk-catalog-filter-chip { display: inline-flex; align-items: center; gap: .25rem; min-width: 0; max-width: 100%; min-height: 2.25rem; padding: .25rem .7rem; border: 1px solid #b8d8cf; border-radius: 999px; background: #eef8f5; color: var(--figure-teal-text); font: inherit; font-size: .88rem; line-height: 1.25; overflow-wrap: anywhere; word-break: break-word; cursor: pointer; }
+.zk-catalog-filter-chip:hover { background: #dff1eb; border-color: var(--figure-teal-text); }
+.zk-catalog-filter-chip:focus-visible { outline: 3px solid #bc833a; outline-offset: 2px; }
+.zk-catalog-status #catalog-clear { grid-area: clear; justify-self: end; min-height: 2.35rem; white-space: nowrap; }
 .zk-reading-links { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin: .7rem 0; font-size: .9rem; }
 .zk-reading-links a { overflow-wrap: anywhere; }
 @media (max-width: 767px) { .zk-reading-links a { display: inline-flex; align-items: center; min-height: 44px; } }
@@ -381,6 +389,13 @@ main.content h1, main.content h2, main.content h3 { overflow-wrap: anywhere; }
   .zk-catalog-controls > label:nth-child(2), .zk-catalog-controls > label:nth-child(3) { grid-column: 1 / -1; }
   .zk-catalog-controls input, .zk-catalog-controls select { min-height: 44px; }
   .zk-catalog-pagination button { min-height: 44px; }
+  .zk-catalog-status { grid-template-columns: minmax(0, 1fr) auto; }
+  .zk-catalog-status #catalog-clear { min-height: 44px; }
+}
+@media (max-width: 420px) {
+  .zk-catalog-filter-chip { max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+  .zk-catalog-pagination { gap: .45rem; }
+  .zk-catalog-pagination button { flex: 1 1 0; padding-inline: .55rem; }
 }
 #listing-papers th:nth-child(n+2),
 #listing-papers td:nth-child(n+2) { white-space: nowrap; }

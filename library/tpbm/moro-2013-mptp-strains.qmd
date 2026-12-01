@@ -12,12 +12,10 @@ Photobiomodulation preserves behaviour and midbrain dopaminergic cells from MPTP
 
 阅读范围：正式版 PDF 方法与结果、图 1–4；实际查看图 2、4，PDF 第 2、4–6 页。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=moro-2013-mptp-strains) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="moro-2013-mptp-strains"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=moro-2013-mptp-strains){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -50,5 +48,10 @@ Photobiomodulation preserves behaviour and midbrain dopaminergic cells from MPTP
 ## 接着读
 
 - [帕金森病运动改善，怎样分清光照与其他干预？](../../research/questions/parkinson-motor.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="moro-2013-mptp-strains"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

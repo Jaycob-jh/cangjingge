@@ -152,6 +152,12 @@ MMSE 组别与时间交互 F(1,40) = 20，p < 0.001。 把总体量表、反应�
 
 [研究参数与结果](../../library/tpbm/hassan-2026-chronic-stroke.qmd) · [方法 2.4 · 两组干预](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=2.4.%20Interventions) · [表 2 · NIHSS 及次要终点](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#t2-sha9) · [结果 3.4 · 出勤说明](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=Treatment%20compliance)
 
+### Chen · 2025：1064 nm 的对照是关灯
+
+开颅造模后，受伤小鼠接受两周 1064 nm 照射。图 1 的 Y 迷宫比较来自照光与关灯两组，可判断该方案是否改变行为。实验没有设置 810 nm 组。
+
+[研究参数与结果](../../library/tpbm/chen-2025-tbi-led.qmd) · [方法 · 皮层撞击模型](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec4) · [方法 · 1064 nm LED 照射](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec5) · [图 1A–M · 时间线、运动和 Y 迷宫](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig1)
+
 ## 做实验时看什么
 
 - 把即时反应、疗程末结果和停用后保持分别设定测量时间。
@@ -185,5 +191,6 @@ MMSE 组别与时间交互 F(1,40) = 20，p < 0.001。 把总体量表、反应�
 - [Feng · 2022/2023：卒中后七天光照，组织标记与恢复能说明到哪一步？](../../library/tpbm/feng-2023-stroke-astrocyte.qmd)
 - [Chaudhari · 2023：照光四周后反应更快，斜率怎样比较？](../../library/tpbm/chaudhari-2023-pvt-repeated.qmd)
 - [Hassan · 2026：慢性缺血性卒中，标准康复加八周照光改善多少？](../../library/tpbm/hassan-2026-chronic-stroke.qmd)
+- [Chen · 2025：1064 nm 照光两周后，脑外伤小鼠的行为有哪些变化？](../../library/tpbm/chen-2025-tbi-led.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

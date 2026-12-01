@@ -74,6 +74,13 @@
     const get = id => document.getElementById("catalog-" + id);
     const params = new URLSearchParams(location.search);
     const controls = ["query", "topic", "subtopic", "stage", "sort"];
+    const filterLabels = {
+      query: value => "检索：" + value.trim(),
+      topic: value => "方向：" + topicName(value),
+      subtopic: value => "主题：" + topicName(value),
+      stage: value => "进度：" + value,
+      sort: value => value === "title" ? "排序：题名" : ""
+    };
     const hasTopic = (r, id) => !id || r.topics.some(t => t === id || t.startsWith(id + "."));
     const topicCount = id => catalog.records.filter(r => hasTopic(r, id)).length;
     for (const t of catalog.topics.filter(t => !t.parent)) get("topic").add(new Option(t.name + " (" + topicCount(t.id) + ")", t.id));
@@ -95,11 +102,12 @@
     }
     subtopics();
     if (params.get("subtopic")) get("subtopic").value = params.get("subtopic");
-    let page = 1;
+    const requestedPage = Number(params.get("page"));
+    let page = Number.isInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
     const pageSize = 20;
     const viewTitle = document.querySelector("#catalog-view-title > h2");
     const searchable = buildSearchIndex(catalog.records);
-    const render = () => {
+    const render = ({focusResult = false, focusFilter = false, focusQuery = false} = {}) => {
       const selectedTopic = get("subtopic").value || get("topic").value;
       if (viewTitle) viewTitle.textContent = selectedTopic ? topicName(selectedTopic) + "文献" : "完整文献目录";
       const parsedQuery = parseQuery(get("query").value);
@@ -107,12 +115,33 @@
         matchesQuery(searchable.get(r.id), parsedQuery) &&
         hasTopic(r, get("topic").value) && hasTopic(r, get("subtopic").value) &&
         (!get("stage").value || r.reading_status === get("stage").value));
-      if (get("sort").value === "title") rows.sort((a, b) => a.title.localeCompare(b.title));
+      if (get("sort").value === "title") {
+        rows.sort((a, b) => a.title.localeCompare(b.title));
+      } else {
+        rows.sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
+      }
       const pages = Math.max(1, Math.ceil(rows.length / pageSize));
       page = Math.min(page, pages);
-      const filtered = get("query").value.trim() || ["topic", "subtopic", "stage"].some(id => get(id).value);
-      get("count").textContent = filtered ? "匹配 " + rows.length.toLocaleString() + " 条" : "";
-      get("count").hidden = !filtered;
+      const activeFilters = controls.filter(id => {
+        const value = get(id).value;
+        return (id === "query" ? value.trim() : value) && !(id === "sort" && value === "year");
+      });
+      const filtered = activeFilters.length > 0;
+      get("count").textContent = filtered
+        ? "匹配 " + rows.length.toLocaleString() + " 条，共 " + catalog.records.length.toLocaleString() + " 条"
+        : "共 " + catalog.records.length.toLocaleString() + " 条文献";
+      get("count").hidden = false;
+      const active = get("active-filters");
+      active.replaceChildren(...activeFilters.map(id => {
+        const label = filterLabels[id](get(id).value);
+        const chip = node("button", label + " ×", "zk-catalog-filter-chip");
+        chip.type = "button";
+        chip.dataset.filter = id;
+        chip.setAttribute("aria-label", "移除" + label);
+        return chip;
+      }));
+      active.hidden = activeFilters.length === 0;
+      get("clear").hidden = activeFilters.length === 0;
       const cards = rows.slice((page - 1) * pageSize, page * pageSize).map(r => {
         const card = node("article", undefined, "zk-catalog-card");
         const heading = node("h3");
@@ -131,15 +160,45 @@
       get("next").disabled = page === pages;
       const query = new URLSearchParams();
       for (const id of controls) if (get(id).value && !(id === "sort" && get(id).value === "year")) query.set(id, get(id).value);
+      if (page > 1) query.set("page", String(page));
       history.replaceState(null, "", location.pathname + (query.size ? "?" + query : ""));
+      if (focusResult) get("results").querySelector(".zk-catalog-card h3 a")?.focus();
+      if (focusFilter) {
+        const target = get("active-filters").querySelector("[data-filter]") ||
+          (!get("clear").hidden ? get("clear") : get("query"));
+        target.focus();
+      }
+      if (focusQuery) get("query").focus();
     };
     for (const id of controls) get(id).addEventListener(id === "query" ? "input" : "change", () => {
       page = 1;
       if (id === "topic") { get("subtopic").value = ""; subtopics(); }
       render();
     });
-    get("prev").addEventListener("click", () => { page--; render(); });
-    get("next").addEventListener("click", () => { page++; render(); });
+    get("prev").addEventListener("click", () => { page--; render({focusResult: true}); });
+    get("next").addEventListener("click", () => { page++; render({focusResult: true}); });
+    get("active-filters").addEventListener("click", event => {
+      const chip = event.target.closest("[data-filter]");
+      if (!chip) return;
+      const id = chip.dataset.filter;
+      get(id).value = id === "sort" ? "year" : "";
+      if (id === "topic") {
+        get("subtopic").value = "";
+        subtopics();
+      }
+      page = 1;
+      render({focusFilter: true});
+    });
+    get("clear").addEventListener("click", () => {
+      get("query").value = "";
+      get("topic").value = "";
+      get("subtopic").value = "";
+      get("stage").value = "";
+      get("sort").value = "year";
+      subtopics();
+      page = 1;
+      render({focusQuery: true});
+    });
     render();
   } catch (error) {
     if (detail) detail.replaceChildren(node("p", "目录载入失败，请刷新页面重试。"));

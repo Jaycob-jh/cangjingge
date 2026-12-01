@@ -80,6 +80,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/sleep-aging-2025.qmd) · [方法 · EEG 触发、光源、颅骨透射和测温](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630529/#Sec9)
 
+### Stevens · 2024/2025：用离体标定抵消部分透射差异
+
+两种光均调到颅骨内侧 20 mW/cm²，所需的设备输出档位不同。新物体识别和走梁给出的改善幅度也不同；每组行为数据来自 4 只大鼠。联合组每种光只用 1 分钟。
+
+[研究参数与结果](../../library/tpbm/stevens-2024-transmitted-dose.qmd) · [图 1a–e · 颅内侧光强、光斑和温度](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0001) · [图 2a–d · 照射点、物体识别和走梁](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0002) · [结果 3.2 · 行为测量和组间比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0016)
+
 ## 做实验时看什么
 
 - 头皮剂量、模型预测的脑内剂量和实测脑信号分别保存。
@@ -99,5 +105,6 @@ toc: true
 - [Zhang · 2025/2026：相同光源换个位置，灰质入口的光能差多少？](../../library/tpbm/zhang-2025-incidence-sites.qmd)
 - [Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd)
 - [Terskov Andrey 等 · 2025：老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？](../../library/tpbm/sleep-aging-2025.qmd)
+- [Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？](../../library/tpbm/stevens-2024-transmitted-dose.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

@@ -1,0 +1,58 @@
+---
+title: "1064 nm 照光两周后，脑外伤小鼠的行为有哪些变化？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Chen · 2025 · 动物研究**
+
+Transcranial photobiomodulation promotes traumatic brain injury recovery via modulating glial cell polarization and neuroinflammation: a study of 1064 nm light-emitting diodes
+
+*Journal of translational medicine* · [DOI: 10.1186/s12967-025-07170-2](https://doi.org/10.1186/s12967-025-07170-2) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/)
+
+阅读范围：正式全文的方法与结果，核对图 1 的行为分组和图 2 的组织学测量。2025 年 11 月 7 日在线发表。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=chen-2025-tbi-led){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>8–10 周龄 C57BL/6N 小鼠，三组各 12 只。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec3" target="_blank" rel="noopener">方法 · 动物分组</a></dd></div>
+<div><dt>研究设计</dt><dd>随机分为假手术、脑外伤后装置关闭、脑外伤后 1064 nm 照光三组。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec3" target="_blank" rel="noopener">方法 · 动物分组</a></dd></div>
+<div><dt>波长</dt><dd>1064 nm LED。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec5" target="_blank" rel="noopener">方法 · 1064 nm LED 照射</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec5" target="_blank" rel="noopener">方法 · 1064 nm LED 照射</a></dd></div>
+<div><dt>照射位置</dt><dd>双侧顶颞部剃毛后，从头皮照射。造模在左侧颅骨开窗。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec5" target="_blank" rel="noopener">方法 · 1064 nm LED 照射</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>装置辐照度调为 25 mW/cm²，使用积分球光谱仪确认。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec5" target="_blank" rel="noopener">方法 · 1064 nm LED 照射</a></dd></div>
+<div><dt>光斑</dt><dd>照射小节标出顶颞部范围，未列光斑面积。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec5" target="_blank" rel="noopener">方法 · 1064 nm LED 照射</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>伤后 4 小时起，每天一次，每次 12 分钟，计划连续 14 天。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec5" target="_blank" rel="noopener">方法 · 1064 nm LED 照射</a></dd></div>
+<div><dt>剂量</dt><dd>作者报告每次 18 J/cm²。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec5" target="_blank" rel="noopener">方法 · 1064 nm LED 照射</a></dd></div>
+<div><dt>对照怎么做</dt><dd>脑外伤组照常放入光箱并关闭光源，假手术组仅开窗。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec3" target="_blank" rel="noopener">方法 · 动物分组</a></dd></div>
+<div><dt>观察指标</dt><dd>转棒记录跌落潜伏期，Y 迷宫记录交替率、入臂数和运动速度。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig1" target="_blank" rel="noopener">图 1A–M · 时间线、运动和 Y 迷宫</a></dd></div>
+<div><dt>测量时间</dt><dd>图 1A 标出照射与行为测试日程，Y 迷宫在第 17 天测试。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig1" target="_blank" rel="noopener">图 1A–M · 时间线、运动和 Y 迷宫</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 第 17 天，照光组的 Y 迷宫交替率高于受伤关灯组。总入臂数和平均速度的三组差异均未达显著。（[图 1A–M · 时间线、运动和 Y 迷宫](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig1)）
+- 组织切片中，照光组与受伤关灯组的神经元凋亡标志物读数有差异。图 2 给出取材和组别。（[图 2 · 组织损伤与凋亡指标](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig2)）
+
+## 对实验设计有什么用
+
+这项研究直接回答特定 1064 nm 方案相对关灯的效果。与 810 nm 比较需要同一模型下的另一照光组，同时交代开颅条件和到达组织的剂量。
+
+## 接着读
+
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+- [脑外伤动物实验比波长，光强应该在哪里匹配？](../../research/questions/tbi-wavelength-dose.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="chen-2025-tbi-led"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

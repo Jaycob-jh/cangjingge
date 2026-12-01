@@ -12,12 +12,10 @@ Transcranial infrared laser stimulation produces beneficial cognitive and emotio
 
 阅读范围：全文方法、结果与图表。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=barrett-2013) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="barrett-2013"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=barrett-2013){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -51,5 +49,10 @@ Transcranial infrared laser stimulation produces beneficial cognitive and emotio
 
 - [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
 - [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="barrett-2013"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

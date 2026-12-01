@@ -10,7 +10,7 @@ assert.match(page, /id="protocol-check"/);
 assert.match(page, /id="protocol-check-form"/);
 assert.match(page, /id="protocol-check-results"/);
 assert.match(page, /id="protocol-check-export"/);
-assert.match(page, /protocol-report/);
+assert.match(page, /<script type="module" src="\.\.\/assets\/tpbm-parameters\.js\?v=[^"]+"/);
 assert.match(script, /function protocolCheck\(query\)/);
 assert.match(protocol, /export function protocolReportMarkdown\(report\)/);
 assert.match(script, /downloadProtocolReport\(report\)/);

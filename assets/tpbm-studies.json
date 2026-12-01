@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "studies": [
     {
       "id": "tian-2016",
@@ -7942,6 +7942,337 @@
         }
       ],
       "interpretation": "复现实验时分别记录 EEG 触发时刻和 LED 运行时长。判断睡眠时照光是否更有效，要直接比较睡眠照光组与清醒照光组。"
+    },
+    {
+      "id": "wu-2012-tbi-wavelengths",
+      "short": "Wu · 2012",
+      "year": 2012,
+      "title": "Low-Level Laser Therapy for Closed-Head Traumatic Brain Injury in Mice: Effect of Different Wavelengths",
+      "title_zh": "头表剂量相同，四种波长在脑外伤小鼠中的结果如何？",
+      "doi": "10.1002/lsm.22003",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/",
+      "journal": "Lasers in surgery and medicine",
+      "kind": "动物研究",
+      "questions": [
+        "tbi-wavelength-dose",
+        "wavelength-pulse"
+      ],
+      "measures": [
+        "神经功能评分"
+      ],
+      "wavelengths": [
+        "665",
+        "730",
+        "810",
+        "980"
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式全文的方法、神经功能评分及图 2、3。首发于 2012 年 1 月 24 日",
+      "sources": {
+        "p": {
+          "label": "方法 · 激光剂量与分组",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10"
+        },
+        "a": {
+          "label": "方法 · 动物",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S7"
+        },
+        "n": {
+          "label": "方法 · 评分标准",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S9"
+        },
+        "f2": {
+          "label": "图 2A–D · 四个波长分别与假刺激比较",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#F2"
+        },
+        "f3": {
+          "label": "图 3 · 28 天评分曲线下面积",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#F3"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "成年雄性 BALB/c 小鼠，20–25 g。",
+          "source": "a"
+        },
+        "design": {
+          "value": "闭合性脑外伤后 1 小时评分 6–8 分的小鼠进入研究。按初始伤情匹配分组，每组 8–12 只。",
+          "source": "p"
+        },
+        "wavelength": {
+          "value": "665、730、810、980 nm 各一个主动组。",
+          "source": "p"
+        },
+        "mode": {
+          "value": "连续激光，单次照射。",
+          "source": "p"
+        },
+        "target": {
+          "value": "从头顶照射，光斑中心对准缝合的切口。",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "四台激光器均调到 150 mW/cm²。",
+          "source": "p"
+        },
+        "spot": {
+          "value": "光斑直径 1 cm。",
+          "source": "p"
+        },
+        "duration": {
+          "value": "伤后 4 小时开始，照射 4 分钟。",
+          "source": "p"
+        },
+        "dose": {
+          "value": "入射能量密度 36 J/cm²，各主动组相同。",
+          "source": "p"
+        },
+        "control": {
+          "value": "受伤的假刺激组接受相同固定和操作，设备不出光。",
+          "source": "p"
+        },
+        "readout": {
+          "value": "十项神经任务，每失败一项记 1 分，分数越低表示表现越好。",
+          "source": "n"
+        },
+        "timing": {
+          "value": "随访至伤后第 28 天。",
+          "source": "f2"
+        }
+      },
+      "results": [
+        {
+          "source": "f2",
+          "text": "第 28 天，665 nm 组平均 0.78 分，810 nm 组 0.35 分，假刺激组 2.0 分。730 和 980 nm 组在各测量时点与假刺激均未检出显著差异。"
+        },
+        {
+          "source": "f3",
+          "text": "将 28 天评分合成每只动物的曲线下面积后，665 和 810 nm 两组之间未检出显著差异。"
+        }
+      ],
+      "interpretation": "四个波长都固定了头表辐照度。若想解释波长本身的作用，还需测各波长穿过头皮和颅骨后实际到达的光强。"
+    },
+    {
+      "id": "stevens-2024-transmitted-dose",
+      "short": "Stevens · 2024/2025",
+      "year": 2025,
+      "title": "Photobiomodulation improves functional recovery after mild traumatic brain injury",
+      "title_zh": "先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？",
+      "doi": "10.1002/btm2.10727",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/",
+      "journal": "Bioengineering & translational medicine",
+      "kind": "动物研究",
+      "questions": [
+        "tbi-wavelength-dose",
+        "penetration",
+        "wavelength-pulse",
+        "heat-control"
+      ],
+      "measures": [
+        "行为",
+        "离体光学测量",
+        "热成像"
+      ],
+      "wavelengths": [
+        "660",
+        "810"
+      ],
+      "mode_filter": "未明确",
+      "reading": "期刊全文的方法及图 1、2。2024 年 10 月 11 日在线发表，编入 2025 年 3 月卷期",
+      "sources": {
+        "a": {
+          "label": "方法 2.2 · 动物与轻型脑外伤",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0006"
+        },
+        "p": {
+          "label": "方法 2.3 · 单波长和联合组",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0007"
+        },
+        "f1": {
+          "label": "图 1a–e · 颅内侧光强、光斑和温度",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0001"
+        },
+        "f2": {
+          "label": "图 2a–d · 照射点、物体识别和走梁",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0002"
+        },
+        "r": {
+          "label": "结果 3.2 · 行为测量和组间比较",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0016"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "12–15 周龄雄性 Wistar 大鼠，闭合性轻型脑外伤模型。",
+          "source": "a"
+        },
+        "design": {
+          "value": "随机分配照射方案。设 660、810、660＋810 nm、假刺激等条件；图 2 的行为比较每组 4 只。",
+          "source": "p"
+        },
+        "wavelength": {
+          "value": "660 或 810 nm 单独使用，联合组在同一疗程分别用两种波长。",
+          "source": "p"
+        },
+        "mode": {
+          "value": "作者写明激光在各点的停留时间，正文方法未列载波脉冲频率或占空比。",
+          "source": "p"
+        },
+        "target": {
+          "value": "前囟周围共 12 个头皮位置，两侧各 6 个。",
+          "source": "f2"
+        },
+        "irradiance": {
+          "value": "离体头皮和颅骨校准后，两种光在颅骨内表面的平均辐照度均为 20 mW/cm²。",
+          "source": "f1"
+        },
+        "spot": {
+          "value": "颅骨内侧测得两种光束的 D4σ 直径为 0.70–0.72 cm。",
+          "source": "f1"
+        },
+        "duration": {
+          "value": "伤后 10 分钟起，第 0、1、2 天每天照射。单波长组每次 2 分钟；联合组每种波长各 1 分钟。",
+          "source": "p"
+        },
+        "dose": {
+          "value": "方法给出单波长组每次 2.4 J，联合组每种波长各 1.2 J。单位为能量 J。",
+          "source": "p"
+        },
+        "control": {
+          "value": "假刺激组按相同顺序移动探头，暴露于环境光。另有未受伤对照。",
+          "source": "p"
+        },
+        "readout": {
+          "value": "新物体识别测记忆；走梁以失足数除以完成步数。",
+          "source": "f2"
+        },
+        "timing": {
+          "value": "行为随访到约 4 周；图 1 温度曲线来自离体头骨。",
+          "source": "r"
+        }
+      },
+      "results": [
+        {
+          "source": "f1",
+          "text": "达到同一颅内侧光强时，660 nm 用设备 70% 的输出档，810 nm 用 63%。离体连续测温 60 秒，两种条件最大温升均低于 2 °C。"
+        },
+        {
+          "source": "r",
+          "text": "与受伤对照比较，第 4 周新物体识别的相对改善为 810 nm 组 100.5%、660 nm 组 46.2%、联合组 61.5%。图 2c 给出各组随时间的表现。"
+        },
+        {
+          "source": "f2",
+          "text": "走梁时两个单波长组均有改善。联合组的改善在文中报告为 42.3%，p = 0.08。"
+        }
+      ],
+      "interpretation": "比较波长时，先写清匹配光强的位置，再分开看记忆和运动。联合组把两分钟分给两种波长；解释结果时要保留每种光各自的时间。"
+    },
+    {
+      "id": "chen-2025-tbi-led",
+      "short": "Chen · 2025",
+      "year": 2025,
+      "title": "Transcranial photobiomodulation promotes traumatic brain injury recovery via modulating glial cell polarization and neuroinflammation: a study of 1064 nm light-emitting diodes",
+      "title_zh": "1064 nm 照光两周后，脑外伤小鼠的行为有哪些变化？",
+      "doi": "10.1186/s12967-025-07170-2",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/",
+      "journal": "Journal of translational medicine",
+      "kind": "动物研究",
+      "questions": [
+        "tbi-wavelength-dose",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "行为",
+        "免疫荧光"
+      ],
+      "wavelengths": [
+        "1064"
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式全文的方法与结果，核对图 1 的行为分组和图 2 的组织学测量。2025 年 11 月 7 日在线发表",
+      "sources": {
+        "a": {
+          "label": "方法 · 动物分组",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec3"
+        },
+        "t": {
+          "label": "方法 · 皮层撞击模型",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec4"
+        },
+        "p": {
+          "label": "方法 · 1064 nm LED 照射",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Sec5"
+        },
+        "f1": {
+          "label": "图 1A–M · 时间线、运动和 Y 迷宫",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig1"
+        },
+        "f2": {
+          "label": "图 2 · 组织损伤与凋亡指标",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig2"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "8–10 周龄 C57BL/6N 小鼠，三组各 12 只。",
+          "source": "a"
+        },
+        "design": {
+          "value": "随机分为假手术、脑外伤后装置关闭、脑外伤后 1064 nm 照光三组。",
+          "source": "a"
+        },
+        "wavelength": {
+          "value": "1064 nm LED。",
+          "source": "p"
+        },
+        "mode": {
+          "value": "连续光。",
+          "source": "p"
+        },
+        "target": {
+          "value": "双侧顶颞部剃毛后，从头皮照射。造模在左侧颅骨开窗。",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "装置辐照度调为 25 mW/cm²，使用积分球光谱仪确认。",
+          "source": "p"
+        },
+        "spot": {
+          "value": "照射小节标出顶颞部范围，未列光斑面积。",
+          "source": "p"
+        },
+        "duration": {
+          "value": "伤后 4 小时起，每天一次，每次 12 分钟，计划连续 14 天。",
+          "source": "p"
+        },
+        "dose": {
+          "value": "作者报告每次 18 J/cm²。",
+          "source": "p"
+        },
+        "control": {
+          "value": "脑外伤组照常放入光箱并关闭光源，假手术组仅开窗。",
+          "source": "a"
+        },
+        "readout": {
+          "value": "转棒记录跌落潜伏期，Y 迷宫记录交替率、入臂数和运动速度。",
+          "source": "f1"
+        },
+        "timing": {
+          "value": "图 1A 标出照射与行为测试日程，Y 迷宫在第 17 天测试。",
+          "source": "f1"
+        }
+      },
+      "results": [
+        {
+          "source": "f1",
+          "text": "第 17 天，照光组的 Y 迷宫交替率高于受伤关灯组。总入臂数和平均速度的三组差异均未达显著。"
+        },
+        {
+          "source": "f2",
+          "text": "组织切片中，照光组与受伤关灯组的神经元凋亡标志物读数有差异。图 2 给出取材和组别。"
+        }
+      ],
+      "interpretation": "这项研究直接回答特定 1064 nm 方案相对关灯的效果。与 810 nm 比较需要同一模型下的另一照光组，同时交代开颅条件和到达组织的剂量。"
     }
   ],
   "question_titles": {
@@ -7958,6 +8289,7 @@
     "depression-controls": "抑郁分数下降，怎样判断照光的额外作用？",
     "stroke-functional-recovery": "卒中康复中，怎样判断照光带来的额外改善？",
     "combined-treatment": "联合干预比单独照光多带来什么？",
-    "sleep-wake-timing": "同一套光照参数，用在睡眠和清醒时，结果一样吗？"
+    "sleep-wake-timing": "同一套光照参数，用在睡眠和清醒时，结果一样吗？",
+    "tbi-wavelength-dose": "脑外伤动物实验比波长，光强应该在哪里匹配？"
   }
 }

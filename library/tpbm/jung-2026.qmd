@@ -12,12 +12,10 @@ Transcranial photobiomodulation to enhance sleep by elevating adenosine signalin
 
 阅读范围：原刊 15 页全文，核对图 1–5、表 1–3。人体与小鼠参数分别记录。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=jung-2026) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="jung-2026"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=jung-2026){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -52,5 +50,10 @@ Transcranial photobiomodulation to enhance sleep by elevating adenosine signalin
 
 - [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
 - [光刺激后，主观睡眠与脑电指标是否同步变化？](../../research/questions/sleep-homeostasis.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="jung-2026"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

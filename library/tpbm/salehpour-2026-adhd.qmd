@@ -12,12 +12,10 @@ Transcranial photobiomodulation improves prefrontal oxygenation and impulse cont
 
 阅读范围：期刊正式版全文，图 3、9、10；补表 S1–S2 列用药。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=salehpour-2026-adhd) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="salehpour-2026-adhd"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=salehpour-2026-adhd){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -50,5 +48,10 @@ Transcranial photobiomodulation improves prefrontal oxygenation and impulse cont
 ## 接着读
 
 - [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="salehpour-2026-adhd"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

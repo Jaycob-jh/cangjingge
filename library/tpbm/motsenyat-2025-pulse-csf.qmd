@@ -12,12 +12,10 @@ Modulating cerebrospinal fluid dynamics using pulsed photobiomodulation
 
 阅读范围：期刊正式版全文及原刊补充材料，表 1–5、图 7、补表 S2。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=motsenyat-2025-pulse-csf) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="motsenyat-2025-pulse-csf"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=motsenyat-2025-pulse-csf){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -51,5 +49,10 @@ Modulating cerebrospinal fluid dynamics using pulsed photobiomodulation
 
 - [波长和脉冲怎么选？](../../research/questions/wavelength-pulse.qmd)
 - [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="motsenyat-2025-pulse-csf"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

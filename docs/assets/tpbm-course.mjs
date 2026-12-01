@@ -15,8 +15,9 @@ export function courseValue(item){
   const basis={on:'累计点亮',elapsed:'总历时',per_site:'每个照射点',on_and_elapsed:'全程出光'}[item.durationBasis];
   return (basis?basis+' ':'')+time+(item.kind==='Calculated'?'（按方案计算）':'');
  }
+ if (item.field === 'Irradiance_mW_cm2' && item.irradiancePlane === 'ex_vivo_skull') return '离体颅骨内侧 '+item.value;
  if(item.field==='Fluence_J_cm2' && item.dosePlane){
-  const plane={surface:'表面',brain:'脑内',brain_estimated:'估算脑内',brain_measured:'实测脑内'}[item.dosePlane];
+  const plane={surface:'表面',brain:'脑内',brain_estimated:'估算脑内',brain_measured:'实测脑内',ex_vivo_skull:'离体颅骨内侧'}[item.dosePlane];
   if(plane)return plane+' '+item.value;
  }
  const labels={Session_Count_Basis:{Planned:'方案规定',Completed:'实际完成'},Intervention_Arm:{Active:'主动光',Sham:'假刺激',Comparator:'其他对照'},Subject_Type:{Human:'人体',Animal:'动物',Cell:'细胞'},Health_Status:{Healthy:'健康',Disease:'疾病',Mixed:'混合人群'},Light_Mode:{CW:'连续光',PW:'脉冲光'}};

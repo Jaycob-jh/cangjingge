@@ -12,12 +12,10 @@ Transcranial photobiomodulation improves sleep quality, reduces daytime sleepine
 
 阅读范围：期刊正式版全文；公开链接为期刊落地页与图表页码。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=mehdizadeh-2025) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="mehdizadeh-2025"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=mehdizadeh-2025){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -51,5 +49,10 @@ Transcranial photobiomodulation improves sleep quality, reduces daytime sleepine
 ## 接着读
 
 - [光刺激后，主观睡眠与脑电指标是否同步变化？](../../research/questions/sleep-homeostasis.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="mehdizadeh-2025"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

@@ -12,12 +12,10 @@ Repeated Transcranial Photobiomodulation with Light-Emitting Diodes Improves Psy
 
 阅读范围：公开正式版正文方法、结果和讨论；实际查看图1、图4及图9，核对表1；未读补充算法细节和补图。。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=chaudhari-2023-pvt-repeated) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="chaudhari-2023-pvt-repeated"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=chaudhari-2023-pvt-repeated){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -52,5 +50,10 @@ Repeated Transcranial Photobiomodulation with Light-Emitting Diodes Improves Psy
 - [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
 - [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
 - [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="chaudhari-2023-pvt-repeated"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

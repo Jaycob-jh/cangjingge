@@ -25,11 +25,9 @@ export function renderReadingLinks(target, links = [], compact = false) {
 const study = document.getElementById('study-reading-links');
 if (study) {
   try {
-    const links = (await readingIndex).studies[study.dataset.study] || [];
+    const related = (await readingIndex).studies[study.dataset.study] || [];
+    const links = related.filter(link => link.kind !== 'question');
     if (links.length) {
-      const heading = document.createElement('h2');
-      heading.textContent = '相关解读与专题';
-      study.append(heading);
       renderReadingLinks(study, links);
     }
   } catch {

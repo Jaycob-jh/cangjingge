@@ -34,9 +34,13 @@ listing:
 </div>
 <div class="zk-shortcuts" id="经颅光刺激"><a href="index.html?topic=02&amp;subtopic=02.04">经颅光刺激文献</a><a href="index.html?topic=02&amp;subtopic=02.09">热安全文献</a><a href="../research/tpbm-questions.html">按问题读光刺激研究</a></div>
 <details class="catalog-help"><summary>目录怎么用</summary><ol class="zk-steps" aria-label="使用步骤"><li>输入题名、作者、期刊、年份、DOI、PMID 或文献 ID；</li><li>按研究方向、主题或阅读进度筛选；</li><li>打开文献，查看书目、原文和相关笔记。</li></ol></details>
-<p id="catalog-count" aria-live="polite">正在载入文献目录……</p>
+<div class="zk-catalog-status" aria-live="polite">
+<p id="catalog-count">正在载入文献目录……</p>
+<div id="catalog-active-filters" class="zk-catalog-active-filters" hidden></div>
+<button id="catalog-clear" class="btn btn-outline-secondary" type="button" hidden>清空筛选</button>
+</div>
 <div id="catalog-results"></div>
-<nav class="zk-catalog-pagination" aria-label="文献分页"><button id="catalog-prev" class="btn btn-outline-primary" type="button">上一页</button><span id="catalog-page"></span><button id="catalog-next" class="btn btn-outline-primary" type="button">下一页</button></nav>
+<nav class="zk-catalog-pagination" aria-label="文献分页"><button id="catalog-prev" class="btn btn-outline-primary" type="button">上一页</button><span id="catalog-page" aria-live="polite"></span><button id="catalog-next" class="btn btn-outline-primary" type="button">下一页</button></nav>
 <noscript>完整目录需要 JavaScript；下方可直接浏览已整理卡片。</noscript>
 </div>
 ```
@@ -54,4 +58,4 @@ listing:
 
 推荐新文献时，可提供 DOI 或原文链接。
 
-<script src="../assets/catalog.js?v=20261201-search-identifiers"></script>
+<script src="../assets/catalog.js?v=20261202-wavelength"></script>

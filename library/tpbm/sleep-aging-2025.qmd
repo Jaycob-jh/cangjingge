@@ -12,12 +12,10 @@ Sleep is a therapeutic window for photostimulation of drainage of aging brain
 
 阅读范围：核对正式全文的方法、结果、图 3 和图 4 图注，聚焦 24 月龄小鼠的十天照射实验。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=sleep-aging-2025) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="sleep-aging-2025"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=sleep-aging-2025){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -55,5 +53,10 @@ Sleep is a therapeutic window for photostimulation of drainage of aging brain
 - [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
 - [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
 - [同一套光照参数，用在睡眠和清醒时，结果一样吗？](../../research/questions/sleep-wake-timing.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="sleep-aging-2025"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

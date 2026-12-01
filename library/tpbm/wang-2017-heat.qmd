@@ -12,12 +12,10 @@ Impact of heat on metabolic and hemodynamic changes in transcranial infrared las
 
 阅读范围：全文方法、结果与图表。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=wang-2017-heat) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="wang-2017-heat"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=wang-2017-heat){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -50,5 +48,10 @@ Impact of heat on metabolic and hemodynamic changes in transcranial infrared las
 
 - [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
 - [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="wang-2017-heat"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

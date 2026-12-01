@@ -1,0 +1,58 @@
+---
+title: "头表剂量相同，四种波长在脑外伤小鼠中的结果如何？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Wu · 2012 · 动物研究**
+
+Low-Level Laser Therapy for Closed-Head Traumatic Brain Injury in Mice: Effect of Different Wavelengths
+
+*Lasers in surgery and medicine* · [DOI: 10.1002/lsm.22003](https://doi.org/10.1002/lsm.22003) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/)
+
+阅读范围：正式全文的方法、神经功能评分及图 2、3。首发于 2012 年 1 月 24 日。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=wu-2012-tbi-wavelengths){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>成年雄性 BALB/c 小鼠，20–25 g。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S7" target="_blank" rel="noopener">方法 · 动物</a></dd></div>
+<div><dt>研究设计</dt><dd>闭合性脑外伤后 1 小时评分 6–8 分的小鼠进入研究。按初始伤情匹配分组，每组 8–12 只。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10" target="_blank" rel="noopener">方法 · 激光剂量与分组</a></dd></div>
+<div><dt>波长</dt><dd>665、730、810、980 nm 各一个主动组。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10" target="_blank" rel="noopener">方法 · 激光剂量与分组</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续激光，单次照射。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10" target="_blank" rel="noopener">方法 · 激光剂量与分组</a></dd></div>
+<div><dt>照射位置</dt><dd>从头顶照射，光斑中心对准缝合的切口。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10" target="_blank" rel="noopener">方法 · 激光剂量与分组</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>四台激光器均调到 150 mW/cm²。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10" target="_blank" rel="noopener">方法 · 激光剂量与分组</a></dd></div>
+<div><dt>光斑</dt><dd>光斑直径 1 cm。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10" target="_blank" rel="noopener">方法 · 激光剂量与分组</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>伤后 4 小时开始，照射 4 分钟。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10" target="_blank" rel="noopener">方法 · 激光剂量与分组</a></dd></div>
+<div><dt>剂量</dt><dd>入射能量密度 36 J/cm²，各主动组相同。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10" target="_blank" rel="noopener">方法 · 激光剂量与分组</a></dd></div>
+<div><dt>对照怎么做</dt><dd>受伤的假刺激组接受相同固定和操作，设备不出光。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10" target="_blank" rel="noopener">方法 · 激光剂量与分组</a></dd></div>
+<div><dt>观察指标</dt><dd>十项神经任务，每失败一项记 1 分，分数越低表示表现越好。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S9" target="_blank" rel="noopener">方法 · 评分标准</a></dd></div>
+<div><dt>测量时间</dt><dd>随访至伤后第 28 天。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#F2" target="_blank" rel="noopener">图 2A–D · 四个波长分别与假刺激比较</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 第 28 天，665 nm 组平均 0.78 分，810 nm 组 0.35 分，假刺激组 2.0 分。730 和 980 nm 组在各测量时点与假刺激均未检出显著差异。（[图 2A–D · 四个波长分别与假刺激比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#F2)）
+- 将 28 天评分合成每只动物的曲线下面积后，665 和 810 nm 两组之间未检出显著差异。（[图 3 · 28 天评分曲线下面积](https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#F3)）
+
+## 对实验设计有什么用
+
+四个波长都固定了头表辐照度。若想解释波长本身的作用，还需测各波长穿过头皮和颅骨后实际到达的光强。
+
+## 接着读
+
+- [波长和脉冲怎么选？](../../research/questions/wavelength-pulse.qmd)
+- [脑外伤动物实验比波长，光强应该在哪里匹配？](../../research/questions/tbi-wavelength-dose.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="wu-2012-tbi-wavelengths"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

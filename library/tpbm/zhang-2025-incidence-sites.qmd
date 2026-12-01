@@ -12,12 +12,10 @@ Effect of Incidence Sites on Light Distribution at Different Wavelengths During 
 
 阅读范围：期刊正式版全文 14 页，方法、图 1–2、表 2、结果和讨论；实际查看图 2 与表 2，未读补充材料。2025-05-26 首发，2026-05 卷期。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=zhang-2025-incidence-sites) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="zhang-2025-incidence-sites"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=zhang-2025-incidence-sites){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -50,5 +48,10 @@ Effect of Incidence Sites on Light Distribution at Different Wavelengths During 
 ## 接着读
 
 - [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="zhang-2025-incidence-sites"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

@@ -12,12 +12,10 @@ A simulation study of photothermal effects in transcranial photobiomodulation
 
 阅读范围：期刊正式版全文，方法 §1.1–1.4、图 4–5、表 3。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=liu-2026-photothermal-fem) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="liu-2026-photothermal-fem"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=liu-2026-photothermal-fem){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -52,5 +50,10 @@ A simulation study of photothermal effects in transcranial photobiomodulation
 
 - [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
 - [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="liu-2026-photothermal-fem"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

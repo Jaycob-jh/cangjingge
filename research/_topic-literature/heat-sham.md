@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">23 篇论文</p>
+<p data-topic-count aria-live="polite">24 篇论文</p>
 <div class="topic-papers">
 <article id="paper-876df65bd55d4c3d8f84" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s12264-026-01754-8">Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation</a></h3>
@@ -49,6 +49,14 @@
 <p class="topic-doi">10.7507/1001-5515.202512019</p>
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-2b18497f0b9e73ce">查看书目</a> · <a href="../notes/posts/liu-2026-light-heat-finite-element.html">论文笔记</a> · <a href="../library/tpbm/liu-2026-photothermal-fem.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2026-photothermal-fem">加入对比</a>
+</p>
+</article>
+<article id="paper-8ca253ba8ad2f23bf3c2" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/btm2.10727">Photobiomodulation improves functional recovery after mild traumatic brain injury.</a></h3>
+<p>2025 · Stevens AR; Hadis M; Thareja A · Bioeng Transl Med</p>
+<p class="topic-doi">10.1002/btm2.10727</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-fcee789cba9c3145">查看书目</a> · <a href="../library/tpbm/stevens-2024-transmitted-dose.html">参数与图表</a> · <a href="tpbm-compare.html?selected=stevens-2024-transmitted-dose">加入对比</a>
 </p>
 </article>
 <article id="paper-374f6068b6e97c517340" class="topic-paper">

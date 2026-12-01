@@ -10865,7 +10865,8 @@
           "source_review_required": false,
           "course_plan_id": "tbi2025-1064-active"
         }
-      ]
+      ],
+      "study_id": "chen-2025-tbi-led"
     },
     {
       "id": "tbi2025-1064-off",
@@ -10965,7 +10966,8 @@
           "source_review_required": false,
           "course_plan_id": "tbi2025-1064-off"
         }
-      ]
+      ],
+      "study_id": "chen-2025-tbi-led"
     },
     {
       "id": "aging2025-1275-5",
@@ -16148,8 +16150,33 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "mtbi2025-660"
+        },
+        {
+          "field": "Total_Energy_J",
+          "value": "2.4",
+          "where": "方法 2.3 · 单波长和联合组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0007",
+          "source_note": "方法所列每次能量，联合组按波长分别记。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mtbi2025-660"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "20",
+          "where": "图 1a–e · 颅内侧光强、光斑和温度",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0001",
+          "source_note": "在离体标本的颅骨内侧标定，未在活体脑内测量。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mtbi2025-660",
+          "irradianceBasis": "average",
+          "irradiancePlane": "ex_vivo_skull"
         }
-      ]
+      ],
+      "study_id": "stevens-2024-transmitted-dose"
     },
     {
       "id": "mtbi2025-810",
@@ -16259,8 +16286,33 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "mtbi2025-810"
+        },
+        {
+          "field": "Total_Energy_J",
+          "value": "2.4",
+          "where": "方法 2.3 · 单波长和联合组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0007",
+          "source_note": "方法所列每次能量，联合组按波长分别记。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mtbi2025-810"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "20",
+          "where": "图 1a–e · 颅内侧光强、光斑和温度",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0001",
+          "source_note": "在离体标本的颅骨内侧标定，未在活体脑内测量。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mtbi2025-810",
+          "irradianceBasis": "average",
+          "irradiancePlane": "ex_vivo_skull"
         }
-      ]
+      ],
+      "study_id": "stevens-2024-transmitted-dose"
     },
     {
       "id": "mtbi2025-combined-660",
@@ -16370,8 +16422,33 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "mtbi2025-combined-660"
+        },
+        {
+          "field": "Total_Energy_J",
+          "value": "1.2",
+          "where": "方法 2.3 · 单波长和联合组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0007",
+          "source_note": "方法所列每次能量，联合组按波长分别记。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mtbi2025-combined-660"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "20",
+          "where": "图 1a–e · 颅内侧光强、光斑和温度",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0001",
+          "source_note": "在离体标本的颅骨内侧标定，未在活体脑内测量。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mtbi2025-combined-660",
+          "irradianceBasis": "average",
+          "irradiancePlane": "ex_vivo_skull"
         }
-      ]
+      ],
+      "study_id": "stevens-2024-transmitted-dose"
     },
     {
       "id": "mtbi2025-combined-810",
@@ -16481,8 +16558,33 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "mtbi2025-combined-810"
+        },
+        {
+          "field": "Total_Energy_J",
+          "value": "1.2",
+          "where": "方法 2.3 · 单波长和联合组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0007",
+          "source_note": "方法所列每次能量，联合组按波长分别记。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mtbi2025-combined-810"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "20",
+          "where": "图 1a–e · 颅内侧光强、光斑和温度",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0001",
+          "source_note": "在离体标本的颅骨内侧标定，未在活体脑内测量。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mtbi2025-combined-810",
+          "irradianceBasis": "average",
+          "irradiancePlane": "ex_vivo_skull"
         }
-      ]
+      ],
+      "study_id": "stevens-2024-transmitted-dose"
     },
     {
       "id": "mmt2025-active",
@@ -54459,6 +54561,765 @@
           "course_plan_id": "kazmi-2026-migraine-drug"
         }
       ]
+    },
+    {
+      "id": "wu2012-tbi-665",
+      "study_id": "wu-2012-tbi-wavelengths",
+      "paper_id": "22275301",
+      "doi": "10.1002/lsm.22003",
+      "title": "Low-Level Laser Therapy for Closed-Head Traumatic Brain Injury in Mice: Effect of Different Wavelengths",
+      "author": "Wu",
+      "year": 2012,
+      "label": "闭合性脑外伤 · 665 nm",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "665",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665"
+        },
+        {
+          "field": "Duration_min",
+          "value": "4",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665",
+          "durationBasis": "on_and_elapsed"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "36",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "150",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665",
+          "irradiancePlane": "surface"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665"
+        },
+        {
+          "field": "Target",
+          "value": "头顶，缝合切口上方",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "伤后 4 小时开始照射。",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-665"
+        }
+      ]
+    },
+    {
+      "id": "wu2012-tbi-730",
+      "study_id": "wu-2012-tbi-wavelengths",
+      "paper_id": "22275301",
+      "doi": "10.1002/lsm.22003",
+      "title": "Low-Level Laser Therapy for Closed-Head Traumatic Brain Injury in Mice: Effect of Different Wavelengths",
+      "author": "Wu",
+      "year": 2012,
+      "label": "闭合性脑外伤 · 730 nm",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "730",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730"
+        },
+        {
+          "field": "Duration_min",
+          "value": "4",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730",
+          "durationBasis": "on_and_elapsed"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "36",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "150",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730",
+          "irradiancePlane": "surface"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730"
+        },
+        {
+          "field": "Target",
+          "value": "头顶，缝合切口上方",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "伤后 4 小时开始照射。",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-730"
+        }
+      ]
+    },
+    {
+      "id": "wu2012-tbi-810",
+      "study_id": "wu-2012-tbi-wavelengths",
+      "paper_id": "22275301",
+      "doi": "10.1002/lsm.22003",
+      "title": "Low-Level Laser Therapy for Closed-Head Traumatic Brain Injury in Mice: Effect of Different Wavelengths",
+      "author": "Wu",
+      "year": 2012,
+      "label": "闭合性脑外伤 · 810 nm",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "810",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810"
+        },
+        {
+          "field": "Duration_min",
+          "value": "4",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810",
+          "durationBasis": "on_and_elapsed"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "36",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "150",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810",
+          "irradiancePlane": "surface"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810"
+        },
+        {
+          "field": "Target",
+          "value": "头顶，缝合切口上方",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "伤后 4 小时开始照射。",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-810"
+        }
+      ]
+    },
+    {
+      "id": "wu2012-tbi-980",
+      "study_id": "wu-2012-tbi-wavelengths",
+      "paper_id": "22275301",
+      "doi": "10.1002/lsm.22003",
+      "title": "Low-Level Laser Therapy for Closed-Head Traumatic Brain Injury in Mice: Effect of Different Wavelengths",
+      "author": "Wu",
+      "year": 2012,
+      "label": "闭合性脑外伤 · 980 nm",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "980",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980"
+        },
+        {
+          "field": "Duration_min",
+          "value": "4",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980",
+          "durationBasis": "on_and_elapsed"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "36",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "150",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980",
+          "irradiancePlane": "surface"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980"
+        },
+        {
+          "field": "Target",
+          "value": "头顶，缝合切口上方",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "伤后 4 小时开始照射。",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-980"
+        }
+      ]
+    },
+    {
+      "id": "wu2012-tbi-sham",
+      "study_id": "wu-2012-tbi-wavelengths",
+      "paper_id": "22275301",
+      "doi": "10.1002/lsm.22003",
+      "title": "Low-Level Laser Therapy for Closed-Head Traumatic Brain Injury in Mice: Effect of Different Wavelengths",
+      "author": "Wu",
+      "year": 2012,
+      "label": "闭合性脑外伤 · 无光对照",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-sham"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "Light_Off",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "接受相同固定与操作，不出光。",
+          "where": "方法 · 激光剂量与分组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "wu2012-tbi-sham"
+        }
+      ]
     }
   ],
   "documents": {
@@ -54960,7 +55821,7 @@
       "identity_source": "original_pmc_article"
     }
   },
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source_editions": {
     "10.1007/s10103-025-04699-y": [
       "https://www.researchgate.net/profile/Masoud-Mehdizadeh-2/publication/396826645_Transcranial_photobiomodulation_improves_sleep_quality_reduces_daytime_sleepiness_and_modulates_delta_power_in_chronic_insomnia_a_randomized_controlled_trial/links/694bc4c027359023a00fb8dc/Transcranial-photobiomodulation-improves-sleep-quality-reduces-daytime-sleepiness-and-modulates-delta-power-in-chronic-insomnia-a-randomized-controlled-trial.pdf"

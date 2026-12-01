@@ -12,12 +12,10 @@ Effect of Transcranial Low-Level Light Therapy vs Sham Therapy Among Patients Wi
 
 阅读范围：全文方法、结果与图表。
 
-[加入研究对比](../../research/tpbm-compare.html?selected=longo-2020) · [按问题读](../../research/tpbm-questions.qmd)
-
-```{=html}
-<section id="study-reading-links" data-study="longo-2020"></section>
-<script type="module" src="../../assets/reading-links.js"></script>
-```
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=longo-2020){.btn .btn-outline-secondary}
+:::
 
 ## 怎么做
 
@@ -51,5 +49,10 @@ Effect of Transcranial Low-Level Light Therapy vs Sham Therapy Among Patients Wi
 
 - [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
 - [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="longo-2020"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
 
 [修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

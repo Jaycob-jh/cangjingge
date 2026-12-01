@@ -65,9 +65,8 @@ def main():
             f"**{s['short']} · {s['kind']}**", '', s['title'], '',
             f"*{s['journal']}* · [DOI: {s['doi']}](https://doi.org/{s['doi']}) · [阅读全文]({s['fulltext']})", '',
             f"阅读范围：{s['reading']}。", '',
-            f"[加入研究对比](../../research/tpbm-compare.html?selected={s['id']}) · [按问题读](../../research/tpbm-questions.qmd)", '',
-            '```{=html}', f'<section id="study-reading-links" data-study="{s["id"]}"></section>',
-            '<script type="module" src="../../assets/reading-links.js"></script>', '```', '',
+            '::: {.tp-study-actions}', '[看主要结果](#结果怎么看){.btn .btn-primary}',
+            f"[加入研究对比](../../research/tpbm-compare.html?selected={s['id']}){{.btn .btn-outline-secondary}}", ':::', '',
             '## 怎么做', '', '```{=html}', '<dl class="tp-study-fields">']
         for key,label in LABELS.items():
             f=s['fields'][key]
@@ -79,6 +78,8 @@ def main():
         lines += ['', '## 对实验设计有什么用', '', s['interpretation'], '', '## 接着读', '']
         for q in questions:
             if q['id'] in s['questions']: lines += [f"- [{q['title']}](../../research/questions/{q['id']}.qmd)"]
+        lines += ['', '```{=html}', f'<div id="study-reading-links" data-study="{s["id"]}"></div>',
+                  '<script type="module" src="../../assets/reading-links.js"></script>', '```']
         lines += ['', '[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)', '']
         (ROOT/f"library/tpbm/{s['id']}.qmd").write_text('\n'.join(lines),encoding='utf8')
     index = ['---','title: "经颅光刺激：按问题读"','toc: false','page-layout: full','---','','<ol class="zk-steps" aria-label="使用步骤"><li>选择要解决的实验问题；</li><li>读关键研究，查看原文图表；</li><li>将相关研究加入对比。</li></ol>','','[打开研究对比台](tpbm-compare.qmd){.btn .btn-primary}','','::: {.zk-grid}']

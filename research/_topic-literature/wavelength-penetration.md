@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="wavelength-penetration"></div>
 <section class="topic-bibliography" aria-label="波长与光穿透相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">21 篇论文</p>
+<p data-topic-count aria-live="polite">23 篇论文</p>
 <div class="topic-papers">
 <article id="paper-dd4e9ba3f0afa7f6e088" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/brx2.70048">Bridging animal and human: a 3D computational framework of light propagation in head models for transcranial photobiomodulation in Alzheimer&#x27;s disease</a></h3>
@@ -64,7 +64,7 @@
 <p>2025 · Stevens AR; Hadis M; Thareja A · Bioeng Transl Med</p>
 <p class="topic-doi">10.1002/btm2.10727</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-fcee789cba9c3145">查看书目</a>
+<a href="../library/record.html#paper-fcee789cba9c3145">查看书目</a> · <a href="../library/tpbm/stevens-2024-transmitted-dose.html">参数与图表</a> · <a href="tpbm-compare.html?selected=stevens-2024-transmitted-dose">加入对比</a>
 </p>
 <p>轻度脑外伤动物模型比较照射条件和行为恢复，另检查损伤后的胶质细胞反应。</p>
 </article>
@@ -84,6 +84,14 @@
 <a href="../library/record.html#paper-12df8da7f25bd3a0">查看书目</a> · <a href="../library/tpbm/sleep-aging-2025.html">参数与图表</a> · <a href="tpbm-compare.html?selected=sleep-aging-2025">加入对比</a>
 </p>
 <p>离体颅骨在 1050 nm 下的透射随鼠龄下降，原文方法节给出三个年龄组的读数。</p>
+</article>
+<article id="paper-0a7ddf6790e3dcb06aa0" class="topic-paper">
+<h3><a href="https://doi.org/10.1186/s12967-025-07170-2">Transcranial photobiomodulation promotes traumatic brain injury recovery via modulating glial cell polarization and neuroinflammation: a study of 1064 nm light-emitting diodes</a></h3>
+<p>2025 · Chen G; Xu Z; Ma H · Journal of translational medicine</p>
+<p class="topic-doi">10.1186/s12967-025-07170-2</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-85ac2fd1813940b6">查看书目</a> · <a href="../library/tpbm/chen-2025-tbi-led.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chen-2025-tbi-led">加入对比</a>
+</p>
 </article>
 <article id="paper-711d1228292c5aa78259" class="topic-paper">
 <h3><a href="https://doi.org/10.3389/fneur.2024.1398894">Can infrared light really be doing what we claim it is doing? Infrared light penetration principles, practices, and limitations</a></h3>
@@ -174,6 +182,14 @@
 <p class="topic-doi">10.1002/lsm.22343</p>
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-5156ab13e0d99ed5">查看书目</a> · <a href="../notes/posts/tedford-2015-cadaver-light-attenuation.html">论文笔记</a> · <a href="../library/tpbm/tedford-2015-cadaver-attenuation.html">参数与图表</a> · <a href="tpbm-compare.html?selected=tedford-2015-cadaver-attenuation">加入对比</a>
+</p>
+</article>
+<article id="paper-16394e48109bad1d7116" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/lsm.22003">Low-level laser therapy for closed-head traumatic brain injury in mice: effect of different wavelengths</a></h3>
+<p>2012 · Wu Q; Xuan W; Ando T · Lasers in surgery and medicine</p>
+<p class="topic-doi">10.1002/lsm.22003</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-a6b98ede7a4ca274">查看书目</a> · <a href="../library/tpbm/wu-2012-tbi-wavelengths.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wu-2012-tbi-wavelengths">加入对比</a>
 </p>
 </article>
 <article id="paper-4e6e60ee9e10dd04b043" class="topic-paper">
