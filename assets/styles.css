@@ -359,6 +359,8 @@ body:has(.hero-section) #title-block-header { display: none; }
 .zk-catalog-tags { display: flex; flex-wrap: wrap; gap: .35rem .6rem; margin-top: .6rem; font-size: .8rem; }
 .zk-catalog-tags a { background: #e5f5f0; border-radius: .2rem; padding: .15rem .4rem; }
 .zk-catalog-pagination { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin: 1.5rem 0; }
+.zk-catalog-pagination[hidden] { display: none !important; }
+.zk-catalog-pagination-top { display: none; }
 #catalog-record { overflow-wrap: anywhere; }
 .zk-catalog-status { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "count clear" "filters filters"; align-items: center; gap: .45rem .8rem; min-width: 0; max-width: 100%; margin: 1rem 0 .8rem; }
 .zk-catalog-status #catalog-count { grid-area: count; margin: 0; color: var(--zk-muted); }
@@ -381,6 +383,7 @@ main.content h1, main.content h2, main.content h3 { overflow-wrap: anywhere; }
 #专题索引 > ul > li > a { display: block; height: 100%; border: 1px solid var(--zk-line); padding: 1.25rem; background: #f5f7fa; border-radius: .3rem; }
 @media (min-width: 1200px) { .zk-catalog-controls { grid-template-columns: repeat(4,minmax(0,1fr)); } }
 @media (max-width: 767px) {
+  .zk-catalog-pagination-top:not([hidden]) { display: flex; margin: .7rem 0 1rem; }
   #专题索引 > ul { grid-template-columns: minmax(0,1fr); }
   .quarto-listing-container-grid .list { row-gap: 1rem; }
 }

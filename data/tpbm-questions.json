@@ -176,7 +176,8 @@
       "guimaraes-2026-supraorbital-fixed-order",
       "wang-2019-eeg-rhythms",
       "sleep-aging-2025",
-      "stevens-2024-transmitted-dose"
+      "stevens-2024-transmitted-dose",
+      "liu-2026-neonatal-hypoxia"
     ],
     "evidence": [
       {
@@ -252,6 +253,14 @@
           "f1",
           "p"
         ]
+      },
+      {
+        "study": "liu-2026-neonatal-hypoxia",
+        "heading": "体表温度测在哪里？",
+        "text": "810 nm 照射时用红外温度计测头皮，读数在各自基线 ±0.3 °C 范围内。该研究未测脑内温度。",
+        "sources": [
+          "p"
+        ]
       }
     ],
     "takeaways": [
@@ -292,7 +301,8 @@
       "guimaraes-2026-supraorbital-fixed-order",
       "wang-2019-eeg-rhythms",
       "chaudhari-2023-pvt-repeated",
-      "li-2026-resting-dose-drift"
+      "li-2026-resting-dose-drift",
+      "lee-2025-tbi-crossover"
     ],
     "evidence": [
       {
@@ -467,6 +477,15 @@
           "m",
           "p"
         ]
+      },
+      {
+        "study": "lee-2025-tbi-crossover",
+        "heading": "工作记忆反应加快时，前额血氧有什么变化？",
+        "text": "图 3b、c：最高负荷时真光与假光的反应时有差异，平均氧合血红蛋白的条件主效应未达显著。两项结果分别对应行为与测量信号。",
+        "sources": [
+          "r",
+          "f"
+        ]
       }
     ],
     "takeaways": [
@@ -499,7 +518,9 @@
       "naeser-2014-chronic-tbi-course",
       "cardoso-2021-aging-learning-course",
       "chaudhari-2023-pvt-repeated",
-      "sleep-aging-2025"
+      "sleep-aging-2025",
+      "liu-2026-neonatal-hypoxia",
+      "lee-2025-tbi-crossover"
     ],
     "evidence": [
       {
@@ -659,6 +680,24 @@
         "sources": [
           "f4",
           "r"
+        ]
+      },
+      {
+        "study": "liu-2026-neonatal-hypoxia",
+        "heading": "先看它游多快，再看它游向哪里",
+        "text": "水迷宫撤去平台后的目标象限停留比例，能与找到平台所需的时间分开读。第 3 周运动测验与成年期水迷宫来自不同发育阶段。",
+        "sources": [
+          "tests",
+          "f6"
+        ]
+      },
+      {
+        "study": "lee-2025-tbi-crossover",
+        "heading": "工作记忆反应加快时，前额血氧有什么变化？",
+        "text": "图 3b、c：最高负荷时真光与假光的反应时有差异，平均氧合血红蛋白的条件主效应未达显著。两项结果分别对应行为与测量信号。",
+        "sources": [
+          "r",
+          "f"
         ]
       }
     ],

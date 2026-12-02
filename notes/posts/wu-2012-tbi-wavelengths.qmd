@@ -1,0 +1,20 @@
+---
+title: "小鼠走得更稳，神经功能评分能说明什么？"
+doi: "10.1002/lsm.22003"
+date: 2026-12-02
+categories: [经颅光刺激]
+---
+
+Wu 等，2012 年 1 月 24 日在线发表于《Lasers in Surgery and Medicine》。阅读了正式论文的造模、照射、评分方法及图 2、3。
+
+## 同样照四分钟，比较什么
+
+研究者给闭合性脑外伤小鼠做十项神经功能测试，每失败一项记 1 分。选取初始得分 6–8 分的小鼠，按伤情匹配分组。伤后 4 小时分别给予 665、730、810 或 980 nm 连续光，各用 150 mW/cm² 照 4 分钟，头表剂量都是 36 J/cm²。受伤的假刺激组接受同样固定。[方法与评分](https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#S9)
+
+## 图 2 看末次评分，图 3 看整段恢复
+
+第 28 天，665 nm、810 nm 和假刺激组平均分别为 0.78、0.35、2.0 分。730 和 980 nm 组与假刺激的差异未达显著。图 3 把整段随访的分数汇总后，665 与 810 nm 的直接比较也未达显著。[图 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#F2) · [图 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC3397203/#F3)
+
+这项量表主要反映动作、反射和平衡。想知道小鼠能否记住某个地点，需要另设空间记忆任务，并考虑运动能力对成绩的影响。
+
+[本期问题](../issues/2026-12-02-injury-behavior-memory.qmd) · [原刊 DOI](https://doi.org/10.1002/lsm.22003) · [实验参数与原文图表](../../library/tpbm/wu-2012-tbi-wavelengths.qmd) · [编辑这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/wu-2012-tbi-wavelengths.qmd)

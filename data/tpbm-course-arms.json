@@ -55320,6 +55320,480 @@
           "course_plan_id": "wu2012-tbi-sham"
         }
       ]
+    },
+    {
+      "id": "liu2026-neonatal-active",
+      "study_id": "liu-2026-neonatal-hypoxia",
+      "paper_id": "42050654",
+      "doi": "10.1186/s12993-026-00334-0",
+      "title": "Low-level laser therapy enhances neuroprotection and functional recovery after neonatal hypoxic-ischemic injury via potential activation of Nrf2/HO-1 and Akt pathways",
+      "author": "Liu",
+      "year": 2026,
+      "label": "缺氧缺血 · 810 nm 照射",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "方法 · 分组与发育年龄",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec3",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-active"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-active"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-active"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "方法 · 损伤与假手术",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec4",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "810",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-active"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "24",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-active"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-active",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-active"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每日 09:00 和 19:00，连续三天。头皮光斑约 1 cm²。原文未逐只报告实际完成次数。",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-active"
+        }
+      ]
+    },
+    {
+      "id": "liu2026-neonatal-injured",
+      "study_id": "liu-2026-neonatal-hypoxia",
+      "paper_id": "42050654",
+      "doi": "10.1186/s12993-026-00334-0",
+      "title": "Low-level laser therapy enhances neuroprotection and functional recovery after neonatal hypoxic-ischemic injury via potential activation of Nrf2/HO-1 and Akt pathways",
+      "author": "Liu",
+      "year": 2026,
+      "label": "缺氧缺血 · 同操作不照光",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "方法 · 分组与发育年龄",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec3",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-injured"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-injured"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-injured"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "原文说明采用同样操作且不出光，没有逐只列出操作次数。",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-injured"
+        }
+      ]
+    },
+    {
+      "id": "liu2026-neonatal-sham-surgery",
+      "study_id": "liu-2026-neonatal-hypoxia",
+      "paper_id": "42050654",
+      "doi": "10.1186/s12993-026-00334-0",
+      "title": "Low-level laser therapy enhances neuroprotection and functional recovery after neonatal hypoxic-ischemic injury via potential activation of Nrf2/HO-1 and Akt pathways",
+      "author": "Liu",
+      "year": 2026,
+      "label": "假手术 · 同操作不照光",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "方法 · 分组与发育年龄",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec3",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-sham-surgery"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-sham-surgery"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-sham-surgery"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "原文说明采用同样操作且不出光，没有逐只列出操作次数。",
+          "where": "方法 · 经颅照射与头皮测温",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu2026-neonatal-sham-surgery"
+        }
+      ]
+    },
+    {
+      "id": "lee2025-tbi-active",
+      "study_id": "lee-2025-tbi-crossover",
+      "paper_id": "40485299",
+      "doi": "10.1089/neu.2025.0048",
+      "title": "Transcranial Photobiomodulation Improves Cognitive Function, Post-Concussion, and PTSD Symptoms in Mild Traumatic Brain Injury",
+      "author": "Lee",
+      "year": 2025,
+      "label": "交叉试验 · 真光阶段",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "作者稿 PDF 第 10 页 · 招募与脱落",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "作者稿 PDF 第 10 页 · 招募与脱落",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "18",
+          "where": "作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "6",
+          "where": "作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "参与者交叉接受两种条件，期间洗脱一周。17 人完成全部评估，未列每人实际完成的照射次数。",
+          "where": "作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "810",
+          "where": "作者稿 PDF 第 14 页 · 照射与关灯设备",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active"
+        },
+        {
+          "field": "Duration_min",
+          "value": "12",
+          "where": "作者稿 PDF 第 14 页 · 照射与关灯设备",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "30",
+          "where": "作者稿 PDF 第 14 页 · 照射与关灯设备",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "作者稿 PDF 第 14 页 · 照射与关灯设备",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active"
+        },
+        {
+          "field": "Total_Energy_J",
+          "value": "324",
+          "where": "作者稿 PDF 第 14 页 · 照射与关灯设备",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-active"
+        }
+      ]
+    },
+    {
+      "id": "lee2025-tbi-sham",
+      "study_id": "lee-2025-tbi-crossover",
+      "paper_id": "40485299",
+      "doi": "10.1089/neu.2025.0048",
+      "title": "Transcranial Photobiomodulation Improves Cognitive Function, Post-Concussion, and PTSD Symptoms in Mild Traumatic Brain Injury",
+      "author": "Lee",
+      "year": 2025,
+      "label": "交叉试验 · 假刺激阶段",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "作者稿 PDF 第 10 页 · 招募与脱落",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "作者稿 PDF 第 10 页 · 招募与脱落",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=10",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-sham"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "18",
+          "where": "作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-sham"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "6",
+          "where": "作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "参与者交叉接受两种条件，期间洗脱一周。17 人完成全部评估，未列每人实际完成的照射次数。",
+          "where": "作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-sham"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "Light_Off",
+          "where": "作者稿 PDF 第 14 页 · 照射与关灯设备",
+          "source_url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lee2025-tbi-sham"
+        }
+      ]
     }
   ],
   "documents": {

@@ -39,8 +39,13 @@ listing:
 <div id="catalog-active-filters" class="zk-catalog-active-filters" hidden></div>
 <button id="catalog-clear" class="btn btn-outline-secondary" type="button" hidden>清空筛选</button>
 </div>
+<nav class="zk-catalog-pagination zk-catalog-pagination-top" data-catalog-pagination="top" aria-label="文献分页（结果前）" hidden>
+<button class="btn btn-outline-primary" data-catalog-page="prev" type="button" aria-label="上一页">上一页</button>
+<span data-catalog-page-number aria-hidden="true"></span>
+<button class="btn btn-outline-primary" data-catalog-page="next" type="button" aria-label="下一页">下一页</button>
+</nav>
 <div id="catalog-results"></div>
-<nav class="zk-catalog-pagination" aria-label="文献分页"><button id="catalog-prev" class="btn btn-outline-primary" type="button">上一页</button><span id="catalog-page" aria-live="polite"></span><button id="catalog-next" class="btn btn-outline-primary" type="button">下一页</button></nav>
+<nav class="zk-catalog-pagination" data-catalog-pagination="bottom" aria-label="文献分页（结果后）"><button id="catalog-prev" data-catalog-page="prev" class="btn btn-outline-primary" type="button" aria-label="上一页">上一页</button><span id="catalog-page" data-catalog-page-number aria-live="polite"></span><button id="catalog-next" data-catalog-page="next" class="btn btn-outline-primary" type="button" aria-label="下一页">下一页</button></nav>
 <noscript>完整目录需要 JavaScript；下方可直接浏览已整理卡片。</noscript>
 </div>
 ```
@@ -58,4 +63,4 @@ listing:
 
 推荐新文献时，可提供 DOI 或原文链接。
 
-<script src="../assets/catalog.js?v=20261202-wavelength"></script>
+<script src="../assets/catalog.js?v=20261202-pages"></script>

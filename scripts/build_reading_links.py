@@ -118,6 +118,13 @@ def compile_links(catalog, studies, questions, topics, notes, publications=None,
     return {'records': records, 'studies': study_links, 'pages': pages}
 
 
+def uncatalogued_public_dois(catalog, studies, notes):
+    known = {normalize_doi(record['doi']) for record in catalog if record.get('doi')}
+    candidates = [(normalize_doi(study['doi']), 'library/tpbm/' + study['id']) for study in studies]
+    candidates.extend((primary_doi(text), 'notes/posts/' + slug) for slug, text in notes)
+    return sorted((doi, source) for doi, source in candidates if doi and doi not in known)
+
+
 def main():
     catalog = json.loads((ROOT/'data/catalog.json').read_text('utf-8'))['records']
     studies = json.loads((ROOT/'data/tpbm-studies.json').read_text('utf-8'))['studies']
@@ -131,6 +138,8 @@ def main():
     arms = json.loads((ROOT/'data/tpbm-course-arms.json').read_text('utf-8'))['arms']
     identities = {(p['doi'], p['id']) for p in parameters['papers'] if p['id'] not in excluded and p.get('doi') and any(p['groups'].values())}
     identities.update((a['doi'], a['paper_id']) for a in arms if a.get('doi') and a['entries'])
+    for doi, source in uncatalogued_public_dois(catalog, studies, notes):
+        print(f'公开目录待补：{doi}（{source}）')
     index = compile_links(catalog, studies, questions, topics, notes, publications, members, identities)
     for links in [*index['records'].values(), *index['studies'].values(), *index['pages'].values()]:
         for link in links:

@@ -1,0 +1,20 @@
+---
+title: "真光后工作记忆反应更快，前额血氧也变了吗？"
+doi: "10.1089/neu.2025.0048"
+date: 2026-12-02
+categories: [经颅光刺激]
+---
+
+Lee 等，2025 年 6 月 9 日在线发表于《Journal of Neurotrauma》。对照期刊题录，阅读香港理工大学公开作者稿的第 10–18 页及图 1–3。下列页码为该 PDF 的页码。
+
+## 同一个人比较两种条件
+
+23 名慢性轻型脑外伤患者进入试验，随机决定先真后假或先假后真。每个阶段计划 6 周、18 次，中间洗脱 1 周。17 人完成基线和两个阶段后的评估。设备用 810 nm 连续光分簇照射，每次总历时 12 分钟。工作记忆任务中，另用 770 和 840 nm 测额部血氧。前一项是干预，后两项是测量。[流程，第 11 页](https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11) · [装置，第 13–14 页](https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=13)
+
+## 对照图 3b 和 3c
+
+在最高工作记忆负荷（跨度 9）下，同一批人在真光后的反应比假光后更快，配对检验 p=0.02，d=0.66。图 3c 显示各负荷的氧合血红蛋白变化。汇总 16 个通道后，刺激条件主效应 p=0.26。该样本支持特定负荷的行为差异，未检出相应的平均血氧差异。[图 3](https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=43) · [统计结果，第 16 页](https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=16)
+
+设计交叉实验时，应预先指定要比较的任务负荷，分别登记各阶段的照射出勤和评估人数。该试验的评估者知道分组；两种条件的计划次数有原文依据，逐人的实际次数未列出。
+
+[本期问题](../issues/2026-12-02-injury-behavior-memory.qmd) · [原刊 DOI](https://doi.org/10.1089/neu.2025.0048) · [实验参数与原文图表](../../library/tpbm/lee-2025-tbi-crossover.qmd) · [编辑这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/lee-2025-tbi-crossover.qmd)

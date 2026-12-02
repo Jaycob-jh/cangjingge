@@ -3,10 +3,23 @@ from pathlib import Path
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from build_reading_links import primary_doi, compile_links
+from build_reading_links import primary_doi, compile_links, uncatalogued_public_dois
 
 
 class ReadingLinks(unittest.TestCase):
+    def test_report_missing_papers_without_treating_citations_as_primary(self):
+        catalog = [{'doi': '10.1234/known'}]
+        studies = [{'id': 'card', 'doi': '10.1234/missing'}]
+        notes = [
+            ('known', '---\ndoi: "https://doi.org/10.1234/KNOWN"\n---'),
+            ('new', '---\ndoi: 10.1234/new\n---'),
+            ('guide', 'A guide\n## References\nhttps://doi.org/10.1234/citation'),
+        ]
+        self.assertEqual(uncatalogued_public_dois(catalog, studies, notes), [
+            ('10.1234/missing', 'library/tpbm/card'),
+            ('10.1234/new', 'notes/posts/new'),
+        ])
+
     def test_parameter_link_requires_same_verified_pmid_and_doi(self):
         doi = '10.1234/example'
         article = {'id': 'card', 'doi': doi, 'pmid': '42258987'}

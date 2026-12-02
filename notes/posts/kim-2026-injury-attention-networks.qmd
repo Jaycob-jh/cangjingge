@@ -1,0 +1,20 @@
+---
+title: "脑外伤后复测注意网络，哪些连接经得住多重比较？"
+doi: "10.1093/braincomms/fcag072"
+date: 2026-12-02
+categories: [fMRI 脑网络]
+---
+
+Kim 等，2026 年 3 月 16 日在线发表于《Brain Communications》。阅读期刊全文的方法、结果、图 2、3 和表 3。研究观察受伤后的变化，未施加光刺激。
+
+## 同时复测患者和对照
+
+41 名轻型脑外伤患者及 35 名对照接受影像和认知评估。患者两次 MRI 分别在伤后平均 20.0 天、102.5 天完成。研究者比较默认模式网络与注意网络的静息态功能连接，同时测扩散 MRI 和认知表现。[图 1，分析流程](https://pmc.ncbi.nlm.nih.gov/articles/PMC13009404/#fcag072-F1)
+
+## 图 2 的 18 对连接怎样读
+
+图 2 列出未校正时有组别主效应的 18 对连接。校正多重比较后，这些组别主效应均未保留；只有右侧默认模式网络 B 与右侧腹侧注意网络 B 之间的连接仍有时间主效应。时间主效应同时用到了患者和对照，不能据此判断患者特有的恢复速度。图 3 用散点展示特定连接和基线卡片分类任务分数的关系。[图 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13009404/#fcag072-F2) · [表 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13009404/#fcag072-T3) · [图 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13009404/#fcag072-F3)
+
+这为光刺激试验提供了可借鉴的分析方法。两组在相同时间复测，预先选定连接，直接检验“真光组随时间的变化是否与假光组不同”，再报告校正后的结果。
+
+[本期问题](../issues/2026-12-02-injury-behavior-memory.qmd) · [原刊 DOI](https://doi.org/10.1093/braincomms/fcag072) · [编辑这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/kim-2026-injury-attention-networks.qmd)

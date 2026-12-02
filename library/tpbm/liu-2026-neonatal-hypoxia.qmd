@@ -1,0 +1,58 @@
+---
+title: "新生大鼠照光三天后，怎样分别测早期运动和成年期记忆？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Liu · 2026 · 动物研究**
+
+Low-level laser therapy enhances neuroprotection and functional recovery after neonatal hypoxic-ischemic injury via potential activation of Nrf2/HO-1 and Akt pathways
+
+*Behavioral and Brain Functions* · [DOI: 10.1186/s12993-026-00334-0](https://doi.org/10.1186/s12993-026-00334-0) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/)
+
+阅读范围：期刊全文方法、结果及图 6、图 7；阅读公开全文图注与对应结果段。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=liu-2026-neonatal-hypoxia){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>出生第 7 天的雌雄 Sprague-Dawley 大鼠。75 只入组，造模期间或紧随其后死亡 6 只。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec3" target="_blank" rel="noopener">方法 · 分组与发育年龄</a></dd></div>
+<div><dt>研究设计</dt><dd>分为假手术、缺氧缺血、缺氧缺血加光照三组。早期组织取材和行为测试使用不同亚组。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec3" target="_blank" rel="noopener">方法 · 分组与发育年龄</a></dd></div>
+<div><dt>波长</dt><dd>810 nm LED。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5" target="_blank" rel="noopener">方法 · 经颅照射与头皮测温</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>方法未注明连续或脉冲。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5" target="_blank" rel="noopener">方法 · 经颅照射与头皮测温</a></dd></div>
+<div><dt>照射位置</dt><dd>头皮中线及双侧顶骨上方，未剃毛。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5" target="_blank" rel="noopener">方法 · 经颅照射与头皮测温</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>24 mW/cm²，用功率计核查输出。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5" target="_blank" rel="noopener">方法 · 经颅照射与头皮测温</a></dd></div>
+<div><dt>光斑</dt><dd>头皮光斑约 1 cm²。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5" target="_blank" rel="noopener">方法 · 经颅照射与头皮测温</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>一次 10 分钟，每天 09:00 和 19:00 各一次，连续 3 天。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5" target="_blank" rel="noopener">方法 · 经颅照射与头皮测温</a></dd></div>
+<div><dt>剂量</dt><dd>方法列出辐照度与每次时长，未直接列出 J/cm²。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5" target="_blank" rel="noopener">方法 · 经颅照射与头皮测温</a></dd></div>
+<div><dt>对照怎么做</dt><dd>损伤对照和假手术组都按同样方式操作，均不照光。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5" target="_blank" rel="noopener">方法 · 经颅照射与头皮测温</a></dd></div>
+<div><dt>观察指标</dt><dd>握持时间、旷场活动和空间记忆分别测量。撤去水迷宫平台后，记录大鼠在原平台象限游了多久。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec8" target="_blank" rel="noopener">方法 · 行为测验</a></dd></div>
+<div><dt>测量时间</dt><dd>第 3 周测握持与旷场，第 18–20 周测水迷宫。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec8" target="_blank" rel="noopener">方法 · 行为测验</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 与损伤对照相比，照光组幼年期抓握时间更长、旷场穿格更多。成年期照光组寻找平台用时更短，撤去平台后在目标象限停留比例更高。（[图 6 · 握持、旷场与水迷宫](https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Fig6)）
+- 额叶组织的突触前蛋白表达在损伤后下降，照光组部分恢复。该检测每组 3 份样本。（[图 7 · 额叶突触蛋白](https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Fig7)）
+
+## 对实验设计有什么用
+
+找平台的速度同时受游泳能力和学习影响。比较撤去平台后的目标象限停留比例，再单列运动指标，能更清楚地解释动物记住了什么。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="liu-2026-neonatal-hypoxia"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

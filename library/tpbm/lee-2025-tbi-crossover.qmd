@@ -1,0 +1,59 @@
+---
+title: "轻型脑外伤后，真光和假光的记忆表现、前额血氧有何差别？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Lee · 2025 · 临床**
+
+Transcranial Photobiomodulation Improves Cognitive Function, Post-Concussion, and PTSD Symptoms in Mild Traumatic Brain Injury
+
+*Journal of Neurotrauma* · [DOI: 10.1089/neu.2025.0048](https://doi.org/10.1089/neu.2025.0048) · [阅读全文](https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf)
+
+阅读范围：核对期刊题录及机构库公开作者稿；PDF 第 10–18 页、图 1–3。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=lee-2025-tbi-crossover){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>慢性轻型脑外伤患者，23 人招募，17 人完成三次评估并纳入分析。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=10" target="_blank" rel="noopener">作者稿 PDF 第 10 页 · 招募与脱落</a></dd></div>
+<div><dt>研究设计</dt><dd>交叉试验，先真后假分配 12 人，先假后真分配 11 人。两个条件之间洗脱一周。评估者知晓分配。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11" target="_blank" rel="noopener">作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法</a></dd></div>
+<div><dt>波长</dt><dd>干预为 810 nm。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14" target="_blank" rel="noopener">作者稿 PDF 第 14 页 · 照射与关灯设备</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光 LED，按簇依次启用。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14" target="_blank" rel="noopener">作者稿 PDF 第 14 页 · 照射与关灯设备</a></dd></div>
+<div><dt>照射位置</dt><dd>覆盖额、顶、颞等头表位置。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14" target="_blank" rel="noopener">作者稿 PDF 第 14 页 · 照射与关灯设备</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>30 mW/cm²。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14" target="_blank" rel="noopener">作者稿 PDF 第 14 页 · 照射与关灯设备</a></dd></div>
+<div><dt>光斑</dt><dd>设备共 81 个 LED，每个约 1 cm²。原文未给出合并后的有效光斑面积。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14" target="_blank" rel="noopener">作者稿 PDF 第 14 页 · 照射与关灯设备</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每次总历时 12 分钟，共 12 个一分钟循环，每循环点亮一或两簇。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14" target="_blank" rel="noopener">作者稿 PDF 第 14 页 · 照射与关灯设备</a></dd></div>
+<div><dt>剂量</dt><dd>作者列出 324 J/次和 21.6 J/cm²。光簇轮流点亮，各点的累计剂量需另核。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14" target="_blank" rel="noopener">作者稿 PDF 第 14 页 · 照射与关灯设备</a></dd></div>
+<div><dt>对照怎么做</dt><dd>外观相同的假设备不出光，保留起止提示音。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14" target="_blank" rel="noopener">作者稿 PDF 第 14 页 · 照射与关灯设备</a></dd></div>
+<div><dt>观察指标</dt><dd>记录工作记忆任务反应时和额叶血氧。770、840 nm 是 fNIRS 的测量波长。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=13" target="_blank" rel="noopener">作者稿 PDF 第 13 页 · fNIRS 测量波长</a></dd></div>
+<div><dt>测量时间</dt><dd>基线及每个六周阶段结束时测量。<br><a href="https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11" target="_blank" rel="noopener">作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 工作记忆最高负荷（跨度 9）时，真光后反应比假光快，配对检验 p=0.02，d=0.66。16 通道平均氧合血红蛋白的条件主效应 p=0.26。（[作者稿 PDF 第 16 页 · 最高负荷反应时与血氧的统计检验](https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=16)）
+- 图 3d 中，词表总学习成绩在真光后高于假光（配对 p=0.04）。延迟 10 和 30 分钟后的回忆在两种条件间均未检出显著差异，详见作者稿第 17 页。（[作者稿 PDF 第 43 页 · 图 3 · 真光、假光与基线三种比较](https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=43)）
+- 主观睡眠质量分项的真光与假光比较 p<0.01。PSQI 总分的条件主效应未达显著。（[作者稿 PDF 第 18 页 · 主观睡眠质量与总分](https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=18)）
+
+## 对实验设计有什么用
+
+把真光与假光的同任务差值列在一起，逐一检查行为和成像结果。17 人完成了三个评估时点，原文没有逐人提供实际照射出勤数。
+
+## 接着读
+
+- [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="lee-2025-tbi-crossover"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

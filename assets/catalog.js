@@ -105,6 +105,10 @@
     const requestedPage = Number(params.get("page"));
     let page = Number.isInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
     const pageSize = 20;
+    const previousButtons = [...document.querySelectorAll('[data-catalog-page="prev"]')];
+    const nextButtons = [...document.querySelectorAll('[data-catalog-page="next"]')];
+    const pageNumbers = [...document.querySelectorAll("[data-catalog-page-number]")];
+    const topPagination = document.querySelector('[data-catalog-pagination="top"]');
     const viewTitle = document.querySelector("#catalog-view-title > h2");
     const searchable = buildSearchIndex(catalog.records);
     const render = ({focusResult = false, focusFilter = false, focusQuery = false} = {}) => {
@@ -155,9 +159,10 @@
         return card;
       });
       get("results").replaceChildren(...(cards.length ? cards : [node("p", "没有匹配文献，可更换检索词或分类。")]));
-      get("page").textContent = page + " / " + pages;
-      get("prev").disabled = page === 1;
-      get("next").disabled = page === pages;
+      pageNumbers.forEach(status => { status.textContent = page + " / " + pages; });
+      previousButtons.forEach(button => { button.disabled = page === 1; });
+      nextButtons.forEach(button => { button.disabled = page === pages; });
+      if (topPagination) topPagination.hidden = pages <= 1;
       const query = new URLSearchParams();
       for (const id of controls) if (get(id).value && !(id === "sort" && get(id).value === "year")) query.set(id, get(id).value);
       if (page > 1) query.set("page", String(page));
@@ -175,8 +180,8 @@
       if (id === "topic") { get("subtopic").value = ""; subtopics(); }
       render();
     });
-    get("prev").addEventListener("click", () => { page--; render({focusResult: true}); });
-    get("next").addEventListener("click", () => { page++; render({focusResult: true}); });
+    previousButtons.forEach(button => button.addEventListener("click", () => { page--; render({focusResult: true}); }));
+    nextButtons.forEach(button => button.addEventListener("click", () => { page++; render({focusResult: true}); }));
     get("active-filters").addEventListener("click", event => {
       const chip = event.target.closest("[data-filter]");
       if (!chip) return;

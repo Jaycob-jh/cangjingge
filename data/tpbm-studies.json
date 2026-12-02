@@ -8273,6 +8273,236 @@
         }
       ],
       "interpretation": "这项研究直接回答特定 1064 nm 方案相对关灯的效果。与 810 nm 比较需要同一模型下的另一照光组，同时交代开颅条件和到达组织的剂量。"
+    },
+    {
+      "id": "liu-2026-neonatal-hypoxia",
+      "short": "Liu · 2026",
+      "year": 2026,
+      "title": "Low-level laser therapy enhances neuroprotection and functional recovery after neonatal hypoxic-ischemic injury via potential activation of Nrf2/HO-1 and Akt pathways",
+      "title_zh": "新生大鼠照光三天后，怎样分别测早期运动和成年期记忆？",
+      "doi": "10.1186/s12993-026-00334-0",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/",
+      "journal": "Behavioral and Brain Functions",
+      "kind": "动物研究",
+      "questions": [
+        "cognition",
+        "heat-control"
+      ],
+      "measures": [
+        "行为",
+        "组织学"
+      ],
+      "wavelengths": [
+        "810"
+      ],
+      "mode_filter": "未报告",
+      "reading": "期刊全文方法、结果及图 6、图 7；阅读公开全文图注与对应结果段",
+      "sources": {
+        "animals": {
+          "label": "方法 · 分组与发育年龄",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec3"
+        },
+        "model": {
+          "label": "方法 · 损伤与假手术",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec4"
+        },
+        "p": {
+          "label": "方法 · 经颅照射与头皮测温",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5"
+        },
+        "tests": {
+          "label": "方法 · 行为测验",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec8"
+        },
+        "f6": {
+          "label": "图 6 · 握持、旷场与水迷宫",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Fig6"
+        },
+        "f7": {
+          "label": "图 7 · 额叶突触蛋白",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Fig7"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "出生第 7 天的雌雄 Sprague-Dawley 大鼠。75 只入组，造模期间或紧随其后死亡 6 只。",
+          "source": "animals"
+        },
+        "design": {
+          "value": "分为假手术、缺氧缺血、缺氧缺血加光照三组。早期组织取材和行为测试使用不同亚组。",
+          "source": "animals"
+        },
+        "wavelength": {
+          "value": "810 nm LED。",
+          "source": "p"
+        },
+        "mode": {
+          "value": "方法未注明连续或脉冲。",
+          "source": "p"
+        },
+        "target": {
+          "value": "头皮中线及双侧顶骨上方，未剃毛。",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "24 mW/cm²，用功率计核查输出。",
+          "source": "p"
+        },
+        "spot": {
+          "value": "头皮光斑约 1 cm²。",
+          "source": "p"
+        },
+        "duration": {
+          "value": "一次 10 分钟，每天 09:00 和 19:00 各一次，连续 3 天。",
+          "source": "p"
+        },
+        "dose": {
+          "value": "方法列出辐照度与每次时长，未直接列出 J/cm²。",
+          "source": "p"
+        },
+        "control": {
+          "value": "损伤对照和假手术组都按同样方式操作，均不照光。",
+          "source": "p"
+        },
+        "readout": {
+          "value": "握持时间、旷场活动和空间记忆分别测量。撤去水迷宫平台后，记录大鼠在原平台象限游了多久。",
+          "source": "tests"
+        },
+        "timing": {
+          "value": "第 3 周测握持与旷场，第 18–20 周测水迷宫。",
+          "source": "tests"
+        }
+      },
+      "results": [
+        {
+          "source": "f6",
+          "text": "与损伤对照相比，照光组幼年期抓握时间更长、旷场穿格更多。成年期照光组寻找平台用时更短，撤去平台后在目标象限停留比例更高。"
+        },
+        {
+          "source": "f7",
+          "text": "额叶组织的突触前蛋白表达在损伤后下降，照光组部分恢复。该检测每组 3 份样本。"
+        }
+      ],
+      "interpretation": "找平台的速度同时受游泳能力和学习影响。比较撤去平台后的目标象限停留比例，再单列运动指标，能更清楚地解释动物记住了什么。"
+    },
+    {
+      "id": "lee-2025-tbi-crossover",
+      "short": "Lee · 2025",
+      "year": 2025,
+      "title": "Transcranial Photobiomodulation Improves Cognitive Function, Post-Concussion, and PTSD Symptoms in Mild Traumatic Brain Injury",
+      "title_zh": "轻型脑外伤后，真光和假光的记忆表现、前额血氧有何差别？",
+      "doi": "10.1089/neu.2025.0048",
+      "fulltext": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf",
+      "journal": "Journal of Neurotrauma",
+      "kind": "临床",
+      "questions": [
+        "cognition",
+        "brain-signals"
+      ],
+      "measures": [
+        "行为",
+        "fNIRS"
+      ],
+      "wavelengths": [
+        "810"
+      ],
+      "mode_filter": "连续光",
+      "reading": "核对期刊题录及机构库公开作者稿；PDF 第 10–18 页、图 1–3",
+      "sources": {
+        "a": {
+          "label": "作者稿 PDF 第 10 页 · 招募与脱落",
+          "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=10"
+        },
+        "p": {
+          "label": "作者稿 PDF 第 11 页 · 交叉顺序、疗程与盲法",
+          "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=11"
+        },
+        "light": {
+          "label": "作者稿 PDF 第 14 页 · 照射与关灯设备",
+          "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=14"
+        },
+        "m": {
+          "label": "作者稿 PDF 第 13 页 · fNIRS 测量波长",
+          "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=13"
+        },
+        "r": {
+          "label": "作者稿 PDF 第 16 页 · 最高负荷反应时与血氧的统计检验",
+          "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=16"
+        },
+        "s": {
+          "label": "作者稿 PDF 第 18 页 · 主观睡眠质量与总分",
+          "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=18"
+        },
+        "f": {
+          "label": "作者稿 PDF 第 43 页 · 图 3 · 真光、假光与基线三种比较",
+          "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=43"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "慢性轻型脑外伤患者，23 人招募，17 人完成三次评估并纳入分析。",
+          "source": "a"
+        },
+        "design": {
+          "value": "交叉试验，先真后假分配 12 人，先假后真分配 11 人。两个条件之间洗脱一周。评估者知晓分配。",
+          "source": "p"
+        },
+        "wavelength": {
+          "value": "干预为 810 nm。",
+          "source": "light"
+        },
+        "mode": {
+          "value": "连续光 LED，按簇依次启用。",
+          "source": "light"
+        },
+        "target": {
+          "value": "覆盖额、顶、颞等头表位置。",
+          "source": "light"
+        },
+        "irradiance": {
+          "value": "30 mW/cm²。",
+          "source": "light"
+        },
+        "spot": {
+          "value": "设备共 81 个 LED，每个约 1 cm²。原文未给出合并后的有效光斑面积。",
+          "source": "light"
+        },
+        "duration": {
+          "value": "每次总历时 12 分钟，共 12 个一分钟循环，每循环点亮一或两簇。",
+          "source": "light"
+        },
+        "dose": {
+          "value": "作者列出 324 J/次和 21.6 J/cm²。光簇轮流点亮，各点的累计剂量需另核。",
+          "source": "light"
+        },
+        "control": {
+          "value": "外观相同的假设备不出光，保留起止提示音。",
+          "source": "light"
+        },
+        "readout": {
+          "value": "记录工作记忆任务反应时和额叶血氧。770、840 nm 是 fNIRS 的测量波长。",
+          "source": "m"
+        },
+        "timing": {
+          "value": "基线及每个六周阶段结束时测量。",
+          "source": "p"
+        }
+      },
+      "results": [
+        {
+          "source": "r",
+          "text": "工作记忆最高负荷（跨度 9）时，真光后反应比假光快，配对检验 p=0.02，d=0.66。16 通道平均氧合血红蛋白的条件主效应 p=0.26。"
+        },
+        {
+          "source": "f",
+          "text": "图 3d 中，词表总学习成绩在真光后高于假光（配对 p=0.04）。延迟 10 和 30 分钟后的回忆在两种条件间均未检出显著差异，详见作者稿第 17 页。"
+        },
+        {
+          "source": "s",
+          "text": "主观睡眠质量分项的真光与假光比较 p<0.01。PSQI 总分的条件主效应未达显著。"
+        }
+      ],
+      "interpretation": "把真光与假光的同任务差值列在一起，逐一检查行为和成像结果。17 人完成了三个评估时点，原文没有逐人提供实际照射出勤数。"
     }
   ]
 }
