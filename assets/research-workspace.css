@@ -104,3 +104,9 @@ body:has(.selection-tray:not(:empty)){padding-bottom:140px}
 .tool-steps li{padding-left:.15em;margin:.15rem 0;overflow-wrap:anywhere}
 .tool-steps li::marker{content:counter(list-item) "、";color:#547166;font-weight:600}
 @media(max-width:600px){.tool-steps{font-size:13px;line-height:1.65;margin-top:10px}.tool-steps li{margin:5px 0}}
+
+.record-highlights .record-value-link{color:#18477b;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#96b4d3}
+.record-value-link:hover,.record-value-link:focus-visible{color:#0a315e;text-decoration-color:currentColor}
+.record-evidence-type{display:inline-block;margin-inline-start:.5em;padding:.05em .45em;border-radius:4px;background:#edf2f7;color:#44556a;font-size:.72rem}
+.record-highlights .record-outcome{grid-column:1/-1;border-top:1px solid #dde5ee;padding-top:.6rem}
+.record-outcome dd{font-weight:400}

@@ -1,5 +1,5 @@
-import {recordBadges,recordHighlights,recordFields,recordComparison,sourceURL} from './research-ui.mjs?v=20261202-index-ready';
-import {parameterExclusion,courseNumeric,courseSelectors,composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261202-wavelength';
+import {recordBadges,recordHighlights,recordFields,recordComparison,sourceURL} from './research-ui.mjs?v=20261202-field-links';
+import {parameterExclusion,courseNumeric,courseSelectors,composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261202-field-links';
 import {scopeOptions,scopedCardHints} from './parameter-scope.mjs?v=20261202-wavelength';
 import {parseEvidenceQuestion,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261202-wavelength';
 import {loadLocalQwen} from './local-qwen.mjs';
@@ -90,7 +90,7 @@ function normalize(filters) {
   return clean;
 }
 function groundModel(question, proposed) {
-  const explicit = common(question);
+  const explicit = searchConditions(question);
   // Parameter and comparison filters require a corresponding phrase or unit in the query.
   // The model can locate a more specific free-text target without inventing a term.
   const target = proposed.target;
@@ -130,6 +130,12 @@ function apply(filters, question) {
   revealActivePanels();refresh(question);
   return true;
 }
+function searchConditions(question) {
+  const text = question.normalize('NFKC').trim();
+  const pmid = text.match(/^(?:https?:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/)?(\d{7,9})\/?$/i);
+  if (pmid) return {paper: pmid[1]};
+  return common(text);
+}
 function needsSeparateFilters(question) {
   const parsed=parseEvidenceQuestion(question);
   if(parsed.variants.length<2&&!parsed.ambiguous&&!parsed.unsupportedExclusion&&!parsed.unsupportedSchedule)return false;
@@ -141,7 +147,7 @@ $('parameter-query').addEventListener('submit', event => {
   event.preventDefault();
   const question = $('parameter-prompt').value.trim();
   if(needsSeparateFilters(question))return;
-  status.textContent = apply(common(question), question)
+  status.textContent = apply(searchConditions(question), question)
     ? '已填入可识别条件，请核对或补充。' : '没有可填入的参数，已保留屏幕上的筛选。';
   status.textContent += ' ' + queryWarnings(question).join(' ');
 });
@@ -181,7 +187,7 @@ $('parameter-ai').onclick = async event => {
     status.textContent = 'Qwen 已填入条件，请检查是否漏掉限定词。' + queryWarnings(question).join(' ');
   } catch (error) {
     if (changed()) { status.textContent = '已保留当前筛选。'; return; }
-    const applied = apply(common(question), question);
+    const applied = apply(searchConditions(question), question);
     status.textContent = applied ? '本次未能使用 Qwen，已用常见条件解析，可手动修正。' : '本次未能使用 Qwen，已保留屏幕上的筛选。';
     status.textContent += ' ' + queryWarnings(question).join(' ');
   } finally { button.disabled = false; }
@@ -430,7 +436,7 @@ function restorePage(url, restorePrompt=true) {
   if(url.searchParams.get('filters')==='1') {
     const saved=normalize(Object.fromEntries(Object.keys(inputs).map(key=>[key,url.searchParams.get('f_'+key)||''])));
     for(const[key,value]of Object.entries(saved))inputs[key].value=value;
-  } else if(incoming&&!needsSeparateFilters(incoming))apply(common(incoming), incoming);
+  } else if(incoming&&!needsSeparateFilters(incoming))apply(searchConditions(incoming), incoming);
   revealActivePanels();restoreSelection(url);render();
 }
 window.addEventListener('popstate',()=>{if(data)restorePage(new URL(location.href));});
@@ -451,7 +457,7 @@ form.addEventListener('reset', () => setTimeout(() => {
 form.addEventListener('submit', event => event.preventDefault());
 $('parameter-prompt').value ||= new URL(location.href).searchParams.get('query')?.slice(0,400)||'';
 try {
-  const responses = await Promise.all(['tpbm-parameters.json','tpbm-studies.json','tpbm-course-arms.json'].map(f=>fetch('../assets/'+f+'?v=20261202-wavelength')));
+  const responses = await Promise.all(['tpbm-parameters.json','tpbm-studies.json','tpbm-course-arms.json'].map(f=>fetch('../assets/'+f+'?v=20261202-field-links')));
   if(responses.some(r=>!r.ok))throw Error('Index unavailable');
   const [base,studies,courses]=await Promise.all(responses.map(r=>r.json()));data=composeCourseIndex(base,courses);studyData=studies;
   restorePage(new URL(location.href),false);

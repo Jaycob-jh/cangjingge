@@ -5,7 +5,7 @@ import re
 from urllib.parse import urlparse
 
 ROOT=Path(__file__).resolve().parents[1]
-EXTRA={'Sessions_Per_Week','Sessions_Per_Day','Course_Weeks','Session_Count_Basis','Intervention_Arm','Protocol_Note','Completion_Summary','Treatment_Interval','Completed_Sessions_Mean','Completed_Sessions_SD'}
+EXTRA={'Behavioral_Outcome','Sessions_Per_Week','Sessions_Per_Day','Course_Weeks','Session_Count_Basis','Intervention_Arm','Protocol_Note','Completion_Summary','Treatment_Interval','Completed_Sessions_Mean','Completed_Sessions_SD'}
 SESSION_COUNT_BASES={'Planned','Completed'}
 COMPLETED_SESSION_COUNT_FIELDS={'Completed_Sessions_Mean','Completed_Sessions_SD'}
 

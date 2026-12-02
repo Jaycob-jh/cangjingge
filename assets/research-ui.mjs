@@ -10,21 +10,71 @@ export function recordBadges(row){
  if(row.pending)n.append(el('span','待核','record-badge pending'));
  if(row.paper.year)n.append(el('span',row.paper.year,'record-year'));return n;
 }
-export function recordHighlights(row){
- const n=el('dl',undefined,'record-highlights');
- const dose=join(row,'Fluence_J_cm2',' J/cm²'),ir=join(row,'Irradiance_mW_cm2',' mW/cm²');
- const plan=[join(row,'Sessions_Per_Week','次/周'),join(row,'Sessions_Per_Day','次/日'),join(row,'Course_Weeks','周'),join(row,'Total_Sessions','次')].filter(Boolean).join(' · ');
- const fields=[['波长',join(row,'Wavelength_nm',' nm')],['照射时长',join(row,'Duration_min')],[dose?'能量密度':'辐照度',dose||ir],['疗程 / 次数',plan||join(row,'Treatment_Interval')]];
- for(const[label,value]of fields){const cell=el('div');cell.append(el('dt',label),el('dd',value||'未记录'));n.append(cell);}return n;
+function evidenceType(item) {
+  if (item.pending || item.source_review_required) return '待核';
+  return {Direct:'直接报告', Converted:'单位换算', Calculated:'计算值'}[item.kind] || '';
 }
-export function recordFields(row,labels){
- const list=el('ul',undefined,'record-fields');
- for(const item of row.entries){
-  const li=el('li');li.append(el('span',item.field==='Duration_min'?'照射时长':labels[item.field]||item.field,'record-field-name'),el('span',courseValue(item),'record-field-value'));
-  const a=el('a',item.where||'原文定位','record-source');a.href=sourceURL(item,row.paper);li.append(a);
-  const kind={Converted:'换算值',Calculated:'计算值'}[item.kind];const note=[item.source_note,kind,item.source_review_required?'待原文核对':''].filter(Boolean).join(' · ');
-  if(note)li.append(el('span',note,'record-source-note'));list.append(li);
- }return list;
+function citation(item, paper) {
+  const href = sourceURL(item, paper);
+  const pinpoint = Boolean(new URL(href).hash);
+  const label = pinpoint ? item.where || '原文位置' : item.where ? '打开论文 · ' + item.where : '打开论文';
+  const a = el('a', label, 'record-source');
+  a.href = href;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  return a;
+}
+export function recordHighlights(row) {
+  const grid = el('dl', undefined, 'record-highlights');
+  const hasDose = row.entries.some(item => item.field === 'Fluence_J_cm2');
+  const schedule = {Sessions_Per_Week:'次/周', Sessions_Per_Day:'次/日', Course_Weeks:'周', Total_Sessions:'次'};
+  const hasSchedule = row.entries.some(item => Object.hasOwn(schedule, item.field));
+  const cells = [
+    ['波长', {Wavelength_nm:' nm'}],
+    ['照射时长', {Duration_min:''}],
+    hasDose ? ['能量密度', {Fluence_J_cm2:' J/cm²'}] : ['辐照度', {Irradiance_mW_cm2:' mW/cm²'}],
+    ['疗程 / 次数', hasSchedule ? schedule : {Treatment_Interval:''}],
+  ];
+  for (const [label, units] of cells) {
+    const cell = el('div'), value = el('dd');
+    const matches = row.entries.filter(item => Object.hasOwn(units, item.field));
+    for (const item of matches) {
+      const a = citation(item, row.paper);
+      const text = courseValue(item) + units[item.field];
+      const typeLabel = evidenceType(item);
+      a.title = [label, typeLabel, a.textContent].filter(Boolean).join(' · ');
+      a.setAttribute('aria-label', text + ' · ' + a.title);
+      a.textContent = text;
+      a.className = 'record-value-link';
+      if (value.childNodes.length) value.append(' · ');
+      value.append(a);
+      if (item.kind !== 'Direct' && typeLabel) value.append(el('small', typeLabel, 'record-evidence-type'));
+    }
+    if (!matches.length) value.textContent = '未记录';
+    cell.append(el('dt', label), value);
+    grid.append(cell);
+  }
+  for (const item of row.entries.filter(entry => entry.field === 'Behavioral_Outcome')) {
+    const cell = el('div', undefined, 'record-outcome'), value = el('dd', courseValue(item));
+    value.append(citation(item, row.paper));
+    cell.append(el('dt', '这组的行为结果'), value);
+    grid.append(cell);
+  }
+  return grid;
+}
+export function recordFields(row, labels) {
+  const list = el('ul', undefined, 'record-fields');
+  for (const item of row.entries) {
+    const li = el('li');
+    const label = item.field === 'Duration_min' ? '照射时长' : labels[item.field] || item.field;
+    li.append(el('span', label, 'record-field-name'), el('span', courseValue(item), 'record-field-value'));
+    const type = evidenceType(item);
+    if (type) li.append(el('span', type, 'record-evidence-type'));
+    li.append(citation(item, row.paper));
+    if (item.source_note) li.append(el('span', item.source_note, 'record-source-note'));
+    list.append(li);
+  }
+  return list;
 }
 export function recordComparison(rows,labels){
  const wrap=el('div',undefined,'group-compare-wrap');wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','所选记录的参数对比，可横向滚动');

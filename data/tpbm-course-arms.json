@@ -8836,6 +8836,28 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "gut2025-head"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "where": "期刊 PDF 第 3 页 · 方法 2.2",
+          "source_url": "https://mdpi-res.com/d_attachment/microorganisms/microorganisms-13-02659/article_deploy/microorganisms-13-02659.pdf#page=3",
+          "source_note": "原文：“A continuous-wave 810 nm LED was used as the light source.” 辐照度在照射部位表面校准。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gut2025-head"
+        },
+        {
+          "field": "Behavioral_Outcome",
+          "value": "进入目标象限 5.8 ± 1.48 次，停留 26.94 ± 4.67 秒。两项均高于 AD 假刺激组。",
+          "where": "图 1E、F · 水迷宫",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#microorganisms-13-02659-f001",
+          "source_note": "每组 5 只小鼠，均值 ± 标准差。AD 假刺激组为 2.0 ± 1.22 次、12.23 ± 6.72 秒。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gut2025-head"
         }
       ]
     },
@@ -8976,6 +8998,28 @@
           "where": "方法｜2.2. LED Sources",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#:~:text=A%20continuous-wave%20810%20nm%20LED%20was%20used%20as%20the%20light%20source.%20The%20output%20power%20was%20adjusted%20t",
           "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gut2025-abdomen"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "where": "期刊 PDF 第 3 页 · 方法 2.2",
+          "source_url": "https://mdpi-res.com/d_attachment/microorganisms/microorganisms-13-02659/article_deploy/microorganisms-13-02659.pdf#page=3",
+          "source_note": "原文：“A continuous-wave 810 nm LED was used as the light source.” 辐照度在照射部位表面校准。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gut2025-abdomen"
+        },
+        {
+          "field": "Behavioral_Outcome",
+          "value": "进入目标象限 3.8 ± 1.48 次，与 AD 假刺激组差异未达显著（p = 0.18）。停留 24.92 ± 8.15 秒，高于假刺激组（p < 0.05）。",
+          "where": "图 1E、F · 水迷宫",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#microorganisms-13-02659-f001",
+          "source_note": "每组 5 只小鼠，均值 ± 标准差。AD 假刺激组为 2.0 ± 1.22 次、12.23 ± 6.72 秒。",
           "kind": "Direct",
           "pending": false,
           "source_review_required": false,
@@ -56326,6 +56370,9 @@
     ],
     "10.1177/15578550251362096": [
       "https://journals.sagepub.com/doi/pdf/10.1177/15578550251362096"
+    ],
+    "10.3390/microorganisms13122659": [
+      "https://mdpi-res.com/d_attachment/microorganisms/microorganisms-13-02659/article_deploy/microorganisms-13-02659.pdf"
     ]
   }
 }

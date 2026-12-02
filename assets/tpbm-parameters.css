@@ -1,9 +1,9 @@
 /* Parameter workspace: compact filters and group-level evidence. */
 .parameter-layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;align-items:start;margin-top:28px}
 .protocol-check{margin-top:28px;padding:24px;border:1px solid #dce5e1;border-radius:14px;background:#fbfdfc}
-.protocol-check-heading{display:flex;justify-content:space-between;gap:28px;align-items:flex-start;margin-bottom:16px}
-.protocol-check-heading h2{margin:4px 0 0;font-size:22px}
-.protocol-check-heading>p{max-width:620px;margin:4px 0 0;color:#526660;font-size:14px}
+.protocol-check>summary{font-weight:650;cursor:pointer;color:#233e68}
+.protocol-check:not([open]){padding-block:12px}
+.protocol-check-heading p{font-size:.9rem;color:#45576a;margin:1rem 0}
 #protocol-check-form{margin:0}
 #protocol-check-results{margin-top:18px}
 .protocol-check-actions{display:flex;align-items:center;gap:12px;margin-top:16px;min-height:36px}
