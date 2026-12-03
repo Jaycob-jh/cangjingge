@@ -11,6 +11,13 @@ toc-depth: 2
 
 ## 关键实验时间线
 
+### 1986｜Muller 与 Wilson｜人体脑组织中的 630 nm 光
+
+以正常与恶性人脑组织中的在体光穿透为研究主题，为后续讨论脑组织内光衰减提供早期文献。题录已核对，穿透深度数值与测量方法待原文核查。
+
+- [An update on the penetration depth of 630 nm light in normal and malignant human brain tissue in vivo](https://doi.org/10.1088/0031-9155/31/11/012) · [藏经阁书目](../library/record.html?id=paper-48a96c8868f8005b)
+
+
 ### 2012｜Jagdeo 等｜离体头部组织
 
 比较红光与近红外光穿过人尸头部不同部位和组织条件后的信号。测得的透射取决于组织组成与测量几何。

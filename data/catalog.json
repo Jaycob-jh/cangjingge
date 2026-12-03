@@ -77930,6 +77930,29 @@
       "doi": "10.1016/j.nicl.2023.103428",
       "pmid": "37167841",
       "url": "https://pubmed.ncbi.nlm.nih.gov/37167841/"
+    },
+    {
+      "id": "paper-48a96c8868f8005b",
+      "title": "An update on the penetration depth of 630 nm light in normal and malignant human brain tissue in vivo",
+      "authors": [
+        "P J Muller",
+        "B C Wilson"
+      ],
+      "year": 1986,
+      "doi": "10.1088/0031-9155/31/11/012",
+      "pmid": "3786415",
+      "journal": "Physics in Medicine and Biology",
+      "volume": "31",
+      "issue": "11",
+      "pages": "1295–1297",
+      "type": "journal-article",
+      "topics": [
+        "02",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3786415/",
+      "summary": "研究主题为正常与恶性人脑组织中 630 nm 光的在体穿透深度。现有资料为题录；PubMed 无摘要，穿透深度数值和测量方法待全文核对。"
     }
   ]
 }
