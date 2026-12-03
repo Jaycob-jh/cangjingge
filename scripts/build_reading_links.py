@@ -1,5 +1,6 @@
 """Connect existing public content by primary DOI, without rewriting its fields."""
 from pathlib import Path
+from collections import Counter
 import json
 import re
 import html
@@ -58,8 +59,16 @@ def compile_links(catalog, studies, questions, topics, notes, publications=None,
             record = byid[entry['catalog_id']] if 'catalog_id' in entry else study_byid[entry['study_id']]
             if record.get('doi'):
                 topics_bydoi.setdefault(normalize_doi(record['doi']), []).append({'kind': 'topic', 'title': topic['title'], 'href': f'research/topic-{topic["id"]}.html'})
+    def parameter_link(pmid):
+        return {'kind': 'parameters', 'title': '查看实验参数',
+                'href': 'research/tpbm-parameters.html?filters=1&f_paper=' + pmid}
+
+    pmid_only = set()
     parameter_ids = {}
     for doi, pmid in parameter_identities:
+        if not doi:
+            pmid_only.add(pmid)
+            continue
         key = normalize_doi(doi)
         record = bydoi.get(key)
         if record and catalog_pmid(record) == pmid:
@@ -75,8 +84,7 @@ def compile_links(catalog, studies, questions, topics, notes, publications=None,
                 {'kind': 'compare', 'title': '加入对比', 'href': f'research/tpbm-compare.html?selected={study["id"]}'},
             ])
         if doi in parameter_ids:
-            links.append({'kind': 'parameters', 'title': '查看实验参数',
-                          'href': 'research/tpbm-parameters.html?filters=1&f_paper=' + parameter_ids[doi]})
+            links.append(parameter_link(parameter_ids[doi]))
         publication = publication_bydoi.get(doi)
         if publication:
             links.append({'kind': 'publication', 'title': '成果与版本', 'href': 'publications/index.html#' + publication['id']})
@@ -91,6 +99,9 @@ def compile_links(catalog, studies, questions, topics, notes, publications=None,
         return list({link['href']: link for link in links}.values())
 
     records = {r['id']: related(normalize_doi(r['doi'])) for r in catalog if r.get('doi')}
+    for record in catalog:
+        if not record.get('doi') and (pmid := catalog_pmid(record)) in pmid_only:
+            records[record['id']] = [parameter_link(pmid)]
     records = {key: links for key, links in records.items() if links}
     study_links = {}
     for study in studies:
@@ -135,12 +146,21 @@ def main():
     members = json.loads((ROOT/'data/people.json').read_text('utf-8'))['members']
     parameters = json.loads((ROOT/'assets/tpbm-parameters.json').read_text('utf-8'))
     excluded = {r['pmid'] for r in parameters.get('exclusions', [])}
-    arms = json.loads((ROOT/'data/tpbm-course-arms.json').read_text('utf-8'))['arms']
+    ledger = json.loads((ROOT/'data/tpbm-course-arms.json').read_text('utf-8'))
+    arms = ledger['arms']
     identities = {(p['doi'], p['id']) for p in parameters['papers'] if p['id'] not in excluded and p.get('doi') and any(p['groups'].values())}
     identities.update((a['doi'], a['paper_id']) for a in arms if a.get('doi') and a['entries'])
+    for arm in arms:
+        if not arm.get('doi'):
+            pmid = arm['paper_id']
+            doc = ledger['documents'][pmid]
+            if doc.get('identity_source') == 'original_pmc_article' and doc.get('pmid') == pmid:
+                identities.add(('', pmid))
     for doi, source in uncatalogued_public_dois(catalog, studies, notes):
         print(f'公开目录待补：{doi}（{source}）')
     index = compile_links(catalog, studies, questions, topics, notes, publications, members, identities)
+    index['armCounts'] = dict(Counter(arm['paper_id'] for arm in arms))
+    index['parameterFields'] = parameters['fields']
     for links in [*index['records'].values(), *index['studies'].values(), *index['pages'].values()]:
         for link in links:
             path = urlsplit(link['href'])

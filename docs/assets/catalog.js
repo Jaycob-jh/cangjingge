@@ -43,6 +43,31 @@
       }
       return wrap;
     };
+    const appendEvidence = (target, record) => {
+      const parameters = reading.records[record.id]?.find(item => item.kind === 'parameters');
+      if (!parameters) return;
+      const pmid = new URL(parameters.href, scriptURL).searchParams.get('f_paper');
+      const count = reading.armCounts?.[pmid];
+      if (!count) return;
+      const box = node('details', undefined, 'catalog-evidence');
+      box.append(node('summary', '看实验组证据（' + count + ' 组或阶段）'));
+      const body = node('div');
+      box.append(body);
+      let loading = false;
+      box.addEventListener('toggle', async () => {
+        if (!box.open || loading) return;
+        loading = true;
+        body.textContent = '正在读取实验组…';
+        try {
+          const {showArms} = await import(new URL('catalog-evidence.mjs', scriptURL));
+          await showArms(body, record, pmid, reading.parameterFields);
+        } catch {
+          body.textContent = '证据暂未载入，可收起后重试，或打开「查看实验参数」。';
+          loading = false;
+        }
+      });
+      target.append(box);
+    };
     if (detail) {
       const recordId = new URLSearchParams(location.search).get("id") || location.hash.slice(1);
       const record = catalog.records.find(r => r.id === recordId || r.aliases?.includes(recordId));
@@ -63,6 +88,7 @@
       }
       if (!record.doi && !pmid && record.url) detail.append(link("查看原始资料", record.url));
       detail.append(node("p", [typeName(record.type), "阅读进度：" + record.reading_status].filter(Boolean).join(" · ")), topicLinks(record));
+      appendEvidence(detail, record);
       if (record.summary) detail.append(node("h2", "阅读摘要"), node("p", record.summary));
       if (record.curated_path) detail.append(link("阅读已整理卡片", record.curated_path));
       if (reading.records[record.id]?.length) {
@@ -154,7 +180,9 @@
         const footer = node("div", undefined, "zk-catalog-meta");
         footer.append(node("span", [typeName(r.type), r.reading_status].filter(Boolean).join(' · ')));
         if (r.doi) footer.append(link(r.doi, doiUrl(r.doi)));
-        card.append(footer, topicLinks(r));
+        card.append(footer);
+        appendEvidence(card, r);
+        card.append(topicLinks(r));
         renderReadingLinks(card, reading.records[r.id], true);
         return card;
       });

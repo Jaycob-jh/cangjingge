@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "topics": [
     {
       "id": "01",
@@ -45813,7 +45813,8 @@
         "02",
         "02.04"
       ],
-      "reading_status": "已编目"
+      "reading_status": "已编目",
+      "pmid": "42110828"
     },
     {
       "id": "paper-d74f208405970071",
@@ -66660,7 +66661,8 @@
       "pages": "352979",
       "type": "article",
       "topics": [],
-      "reading_status": "已编目"
+      "reading_status": "已编目",
+      "pmid": "26356811"
     },
     {
       "id": "paper-c6297ce916d98f96",
@@ -72857,7 +72859,8 @@
         "03",
         "03.03"
       ],
-      "reading_status": "全文已读"
+      "reading_status": "全文已读",
+      "pmid": "43104210"
     },
     {
       "id": "paper-fe1835e633750bac",

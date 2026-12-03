@@ -29,6 +29,14 @@ class ReadingLinks(unittest.TestCase):
         self.assertEqual(links([(doi, '42258986'), ('10.1234/other', '42258987')]), [])
         self.assertEqual(links([(doi, '42258987')])[0]['href'], 'research/tpbm-parameters.html?filters=1&f_paper=42258987')
 
+    def test_pmid_only_parameter_link_does_not_cross_records(self):
+        pmid = '34291201'
+        records = [{'id': 'exact', 'pmid': pmid}, {'id': 'other', 'pmid': '34291202'},
+                   {'id': 'conflict', 'pmid': pmid, 'doi': '10.1234/other'}]
+        links = compile_links(records, [], [], [], [], parameter_identities=[('', pmid)])['records']
+        self.assertEqual(set(links), {'exact'})
+        self.assertTrue(links['exact'][0]['href'].endswith('f_paper=' + pmid))
+
     def test_citations_after_heading_are_not_primary(self):
         self.assertIsNone(primary_doi('---\ntitle: Guide\n---\nGeneral guide\n## References\n[paper](https://doi.org/10.1234/cited)'))
 
