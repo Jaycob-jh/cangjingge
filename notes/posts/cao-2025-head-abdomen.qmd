@@ -1,0 +1,22 @@
+---
+title: "同样的光照在头部或腹部，小鼠的水迷宫表现一样吗？"
+doi: "10.3390/microorganisms13122659"
+date: 2026-12-04
+categories: [经颅光刺激]
+---
+
+Cao 等，2025-11-22 首发于《Microorganisms》。阅读开放获取的期刊全文，核对方法 2.2–2.4 和图 1。
+
+## 怎么比较
+
+研究者让 APP/PS1 模型小鼠接受经颅照射、腹部照射或相同束缚下的关灯处理。真光组均用 810 nm 连续 LED，照射部位表面 25 mW/cm²，每天 20 分钟，共 4 周。 [方法 2.2 · LED 与辐照度](https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#sec2dot2-microorganisms-13-02659)
+
+## 原文读数
+
+图 1E、F 各组有 5 只小鼠。假刺激、照头、照腹三组进入目标象限平均为 2.0、5.8、3.8 次，停留时间分别为 12.23、26.94、24.92 秒。照腹组与假刺激组相比，停留时间延长（p < 0.05），进入次数的差异未达显著（p = 0.18）。 [图 1A、E、F · 时间线与水迷宫](https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#microorganisms-13-02659-f001)
+
+## 对实验设计有什么用
+
+预先选定一个水迷宫主要指标，并直接检验两种照射位置的差值。两组分别与假刺激的显著性不同，不能据此判定两种位置之间有差异或等效。
+
+[本期问题](../issues/2026-12-04-head-or-body.qmd) · [期刊原文](https://doi.org/10.3390/microorganisms13122659) · [研究对比卡](../../library/tpbm/cao-2025-head-abdomen.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/cao-2025-head-abdomen.qmd)

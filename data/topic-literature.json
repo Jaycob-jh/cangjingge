@@ -92,6 +92,9 @@
         {
           "catalog_id": "paper-f56657c04080982c",
           "context": "头皮红外测温在基线 ±0.3 °C 以内。损伤对照和假手术组接受相同操作，均不照光。"
+        },
+        {
+          "catalog_id": "paper-1050208c5d7fe57a"
         }
       ]
     },
@@ -193,6 +196,9 @@
         {
           "catalog_id": "paper-48a96c8868f8005b",
           "context": "1986 年人体脑组织光穿透研究，波长 630 nm，涉及正常与恶性脑组织。题录已核；原文测量方法、深度数值及图表待补。"
+        },
+        {
+          "catalog_id": "paper-cf76d9f5ed5a17cd"
         }
       ]
     },
@@ -258,6 +264,9 @@
         {
           "catalog_id": "paper-c6a3e132bbe1fa97",
           "context": "在完整大鼠脑比较 808 nm 连续光与脉冲光，同时改变功率密度和照射次数。结合神经检查与组织学结果解读。"
+        },
+        {
+          "catalog_id": "paper-1050208c5d7fe57a"
         }
       ]
     },
@@ -464,6 +473,12 @@
         {
           "catalog_id": "paper-86318a16cb665410",
           "context": "两种条件各计划六周、18 次，中间洗脱一周。"
+        },
+        {
+          "catalog_id": "paper-cf76d9f5ed5a17cd"
+        },
+        {
+          "catalog_id": "paper-1050208c5d7fe57a"
         }
       ]
     },

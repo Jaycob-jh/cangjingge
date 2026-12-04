@@ -1,0 +1,22 @@
+---
+title: "头盔和腹带一起开，能分清哪处照光有用吗？"
+doi: "10.3233/jad-220467"
+date: 2026-12-04
+categories: [经颅光刺激]
+---
+
+Blivet 等，2022-09-26 首发于《Journal of Alzheimer's disease : JAD》。阅读期刊原文的公开全文，核对设备表 1、出勤表 4 和结果表 5。
+
+## 怎么比较
+
+53 名轻中度阿尔茨海默病患者随机分到真设备（27 人）和假设备（26 人）。真设备同时启动头盔和腹带，包含红光、近红外光和静磁场。两组均计划 8 周内做 40 次，每次 25 分钟。假设备关闭近红外，仍保留较弱的红光和磁场。 [期刊第 813 页 · 表 1 各发光元件](https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications)
+
+## 原文读数
+
+表 5 中，8 周时 ADAS-Cog 总分变化的组间比较为 p = 0.488，有可配对数据的患者为 20 人和 23 人。理解分项的组间比较为 p = 0.029。表 4 的实际出勤中位数分别是 37 次（12–40）和 38 次（1–40），有记录者分别为 26 和 24 人。 [第 819 页 · 表 5 认知结果](https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Evolution%20of%20cognitive%20performance%20scores) · [第 817 页 · 表 4 出勤](https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Number%20of%20sessions%20attended)
+
+## 对实验设计有什么用
+
+比较联合设备与假设备，可以评估这套包含光和静磁场的干预。若想估计头部和腹部各自的贡献，需要增加单独照头和单独照腹两组，并控制静磁场等共同干预。
+
+[本期问题](../issues/2026-12-04-head-or-body.qmd) · [期刊原文](https://doi.org/10.3233/jad-220467) · [研究对比卡](../../library/tpbm/blivet-2022-head-abdomen.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [假刺激怎么设置](../../research/topic-heat-sham.qmd) · [脉冲与占空比](../../research/topic-pulse-duty.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/blivet-2022-head-abdomen.qmd)

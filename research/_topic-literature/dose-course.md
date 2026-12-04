@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">58 篇论文</p>
+<p data-topic-count aria-live="polite">60 篇论文</p>
 <div class="topic-papers">
 <article id="paper-876df65bd55d4c3d8f84" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s12264-026-01754-8">Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation</a></h3>
@@ -145,7 +145,7 @@
 <p>2025 · Cao S; Shi X; Chen Y · Microorganisms</p>
 <p class="topic-doi">10.3390/microorganisms13122659</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-9e7275b92eb220ad">查看书目</a>
+<a href="../library/record.html#paper-9e7275b92eb220ad">查看书目</a> · <a href="../notes/posts/cao-2025-head-abdomen.html">论文笔记</a> · <a href="../library/tpbm/cao-2025-head-abdomen.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cao-2025-head-abdomen">加入对比</a>
 </p>
 <p>小鼠实验把经颅照射和针对肠道的照射分组比较，同时测量认知、菌群和病理变化。</p>
 </article>
@@ -271,6 +271,14 @@
 <p class="topic-doi">10.3390/bioengineering10091043</p>
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-8b73c7e32c910982">查看书目</a> · <a href="../notes/posts/chaudhari-2023-pvt-repeated.html">论文笔记</a> · <a href="../library/tpbm/chaudhari-2023-pvt-repeated.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chaudhari-2023-pvt-repeated">加入对比</a>
+</p>
+</article>
+<article id="paper-464ac35e66443ec57765" class="topic-paper">
+<h3><a href="https://doi.org/10.3233/jad-220467">A Randomized, Double-Blind, and Sham-Controlled Trial of an Innovative Brain-Gut Photobiomodulation Therapy: Safety and Patient Compliance</a></h3>
+<p>2022 · Blivet G; Relano-Gines A; Wachtel M · Journal of Alzheimer&#x27;s disease : JAD</p>
+<p class="topic-doi">10.3233/jad-220467</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-1050208c5d7fe57a">查看书目</a> · <a href="../notes/posts/blivet-2022-head-abdomen.html">论文笔记</a> · <a href="../library/tpbm/blivet-2022-head-abdomen.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blivet-2022-head-abdomen">加入对比</a>
 </p>
 </article>
 <article id="paper-e7919caff901d3c8b3ec" class="topic-paper">
@@ -429,6 +437,14 @@
 <p class="topic-doi">10.1155/2015/352979</p>
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-8cf907a048b3a7f0">查看书目</a> · <a href="../notes/posts/cassano-2015-depression-crossover.html">论文笔记</a> · <a href="../library/tpbm/cassano-2015.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cassano-2015">加入对比</a>
+</p>
+</article>
+<article id="paper-3c2fc096538c7e319329" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.neuroscience.2014.05.023">Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.</a></h3>
+<p>2014 · Johnstone DM; el Massri N; Moro C · Neuroscience</p>
+<p class="topic-doi">10.1016/j.neuroscience.2014.05.023</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-cf76d9f5ed5a17cd">查看书目</a> · <a href="../notes/posts/johnstone-2014-head-body.html">论文笔记</a> · <a href="../library/tpbm/johnstone-2014-head-body.html">参数与图表</a> · <a href="tpbm-compare.html?selected=johnstone-2014-head-body">加入对比</a>
 </p>
 </article>
 <article id="paper-829c37e3b4765eed6636" class="topic-paper">

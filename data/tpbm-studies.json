@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "studies": [
     {
       "id": "tian-2016",
@@ -8503,6 +8503,300 @@
         }
       ],
       "interpretation": "把真光与假光的同任务差值列在一起，逐一检查行为和成像结果。17 人完成了三个评估时点，原文没有逐人提供实际照射出勤数。"
+    },
+    {
+      "id": "johnstone-2014-head-body",
+      "short": "Johnstone · 2014",
+      "year": 2014,
+      "title": "Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.",
+      "title_zh": "遮住小鼠头部，只照背部，黑质细胞还会变化吗？",
+      "doi": "10.1016/j.neuroscience.2014.05.023",
+      "fulltext": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf",
+      "journal": "Neuroscience",
+      "kind": "动物研究",
+      "questions": [
+        "penetration",
+        "parkinson-motor"
+      ],
+      "measures": [
+        "组织学",
+        "透射测量"
+      ],
+      "wavelengths": [
+        "670"
+      ],
+      "mode_filter": "连续光",
+      "reading": "阅读期刊全文正文，重点核对方法、表 1 和图 1–2。",
+      "sources": {
+        "p": {
+          "label": "期刊第 94 页 · 光源、注射与照射日程",
+          "url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2"
+        },
+        "m": {
+          "label": "第 95 页 · 遮光与黑质光检测",
+          "url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=3"
+        },
+        "r": {
+          "label": "表 1、图 2 · 黑质 TH 阳性细胞计数",
+          "url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=4"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "MPTP 小鼠及盐水对照。",
+          "source": "p"
+        },
+        "design": {
+          "value": "按三种损伤剂量分层比较照头、遮头照背和假刺激。",
+          "source": "p"
+        },
+        "wavelength": {
+          "value": "670 nm LED。",
+          "source": "p"
+        },
+        "mode": {
+          "value": "连续光。",
+          "source": "p"
+        },
+        "target": {
+          "value": "头部或遮头后的背部，分组比较。",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "标称 50 mW/cm²。",
+          "source": "p"
+        },
+        "spot": {
+          "value": "方法未列独立光斑面积。",
+          "source": "p"
+        },
+        "duration": {
+          "value": "每次 90 秒，每次注射后即刻、6 小时后各照一次。",
+          "source": "p"
+        },
+        "dose": {
+          "value": "作者报告每次 4 J/cm²；该值与标称辐照度、时长的乘积存在差异，保留原报数值待核。",
+          "source": "p"
+        },
+        "control": {
+          "value": "相同束缚下设备关灯。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "黑质致密部 TH 阳性细胞的立体计数。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "最后一次注射 7 天后取材。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "source": "r",
+          "text": "表 1 的 50 mg/kg 模型中，假刺激、照背和照头三组的黑质 TH 阳性细胞平均计数分别为 7,976、10,481 和 11,756。两种照射各自与假刺激比较均有差异。提高模型损伤剂量后，照背未再显示同样的保护结果。TH 染色反映细胞是否表达该标记，不能单凭计数区分表达恢复和细胞存活。"
+        }
+      ],
+      "interpretation": "保留遮光的远端照射对照，同步测靶区是否真的收到光。这样能检验远端效应，传递信号的组织和分子还需要单独验证。"
+    },
+    {
+      "id": "blivet-2022-head-abdomen",
+      "short": "Blivet · 2022",
+      "year": 2022,
+      "title": "A Randomized, Double-Blind, and Sham-Controlled Trial of an Innovative Brain-Gut Photobiomodulation Therapy: Safety and Patient Compliance.",
+      "title_zh": "头盔和腹带一起开，能分清哪处照光有用吗？",
+      "doi": "10.3233/jad-220467",
+      "fulltext": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "kind": "患者",
+      "questions": [
+        "combined-treatment",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "临床量表",
+        "认知"
+      ],
+      "wavelengths": [
+        "660",
+        "850"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "阅读期刊原文的公开全文，核对设备表 1、出勤表 4 和结果表 5。",
+      "sources": {
+        "p": {
+          "label": "期刊第 813 页 · 表 1 各发光元件",
+          "url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications"
+        },
+        "m": {
+          "label": "第 814–815 页 · 图 2 及假设备",
+          "url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical"
+        },
+        "a": {
+          "label": "第 817 页 · 表 4 出勤",
+          "url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Number%20of%20sessions%20attended"
+        },
+        "r": {
+          "label": "第 819 页 · 表 5 认知结果",
+          "url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Evolution%20of%20cognitive%20performance%20scores"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "轻中度阿尔茨海默病患者，随机 53 人。",
+          "source": "m"
+        },
+        "design": {
+          "value": "头盔与腹带联合治疗，双盲随机假设备对照。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "红 LED 660 nm；近红外 LED 与激光二极管均为 850 nm。",
+          "source": "p"
+        },
+        "mode": {
+          "value": "脉冲 10 Hz，占空比 50%。",
+          "source": "p"
+        },
+        "target": {
+          "value": "头盔与腹带同时使用。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "表 1 中激光、近红外 LED、红 LED 的最大辐照度分别为 21.36、28.76、25.46 mW/cm²。",
+          "source": "p"
+        },
+        "spot": {
+          "value": "对应三类元件光束面积分别为 102.6、94.8、929.6 mm²。",
+          "source": "p"
+        },
+        "duration": {
+          "value": "每次 25 分钟，8 周计划 40 次。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "三类元件列出的最大能量密度依次为 16.02、21.57、19.10 J/cm²。",
+          "source": "p"
+        },
+        "control": {
+          "value": "假设备关闭近红外，红光降至 10%，磁场降低 50%。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "ADAS-Cog 总分、理解分项及其他神经心理测验。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "治疗结束及停治 4 周后复测。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "source": "r",
+          "text": "表 5 中，8 周时 ADAS-Cog 总分变化的组间比较为 p = 0.488，有可配对数据的患者为 20 人和 23 人。理解分项的组间比较为 p = 0.029。"
+        }
+      ],
+      "interpretation": "比较联合设备与假设备，可以评估这套包含光和静磁场的干预。若想估计头部和腹部各自的贡献，需要增加单独照头和单独照腹两组，并控制静磁场等共同干预。"
+    },
+    {
+      "id": "cao-2025-head-abdomen",
+      "short": "Cao · 2025",
+      "year": 2025,
+      "title": "Gut Microbiota-Targeted Photobiomodulation Ameliorates Alzheimer's Pathology via the Gut-Brain Axis: Comparable Efficacy to Transcranial Irradiation.",
+      "title_zh": "同样的光照在头部或腹部，小鼠的水迷宫表现一样吗？",
+      "doi": "10.3390/microorganisms13122659",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/",
+      "journal": "Microorganisms",
+      "kind": "动物研究",
+      "questions": [
+        "cognition",
+        "combined-treatment"
+      ],
+      "measures": [
+        "行为",
+        "组织学"
+      ],
+      "wavelengths": [
+        "810"
+      ],
+      "mode_filter": "连续光",
+      "reading": "阅读开放获取的期刊全文，核对方法 2.2–2.4 和图 1。",
+      "sources": {
+        "p": {
+          "label": "方法 2.2 · LED 与辐照度",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#sec2dot2-microorganisms-13-02659"
+        },
+        "a": {
+          "label": "方法 2.1 · 动物与分组",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#sec2dot1-microorganisms-13-02659"
+        },
+        "m": {
+          "label": "方法 2.3 · 头部、腹部及假刺激",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#sec2dot3-microorganisms-13-02659"
+        },
+        "r": {
+          "label": "图 1A、E、F · 时间线与水迷宫",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#microorganisms-13-02659-f001"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "APP/PS1 小鼠及野生型对照。",
+          "source": "a"
+        },
+        "design": {
+          "value": "照头、照腹与假刺激分别设置。",
+          "source": "p"
+        },
+        "wavelength": {
+          "value": "810 nm LED。",
+          "source": "p"
+        },
+        "mode": {
+          "value": "连续光。",
+          "source": "p"
+        },
+        "target": {
+          "value": "头部照射或腹部远端照射。",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "照射部位表面 25 mW/cm²。",
+          "source": "p"
+        },
+        "spot": {
+          "value": "方法未给两组可直接比较的有效光斑面积。",
+          "source": "p"
+        },
+        "duration": {
+          "value": "每日 20 分钟，持续 4 周。",
+          "source": "p"
+        },
+        "dose": {
+          "value": "方法报告表面辐照度，未给脑内实测剂量。",
+          "source": "p"
+        },
+        "control": {
+          "value": "AD 假刺激组接受等时束缚、设备不出光。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "水迷宫目标象限进入次数及停留时长。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "干预后进行水迷宫测试，时间线见图 1A。",
+          "source": "r"
+        }
+      },
+      "results": [
+        {
+          "source": "r",
+          "text": "图 1E、F 各组有 5 只小鼠。假刺激、照头、照腹三组进入目标象限平均为 2.0、5.8、3.8 次，停留时间分别为 12.23、26.94、24.92 秒。照腹组与假刺激组相比，停留时间延长（p < 0.05），进入次数的差异未达显著（p = 0.18）。"
+        }
+      ],
+      "interpretation": "预先选定一个水迷宫主要指标，并直接检验两种照射位置的差值。两组分别与假刺激的显著性不同，不能据此判定两种位置之间有差异或等效。"
     }
   ]
 }

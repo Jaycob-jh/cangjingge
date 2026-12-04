@@ -1,0 +1,22 @@
+---
+title: "胃慢波和哪些脑区的静息活动同步？"
+doi: "10.7554/elife.33321"
+date: 2026-12-04
+categories: [fMRI 脑网络]
+---
+
+Rebollo 等，2018-03-21 首发于《eLife》。阅读期刊全文，核对图 1、表 1 和 MRI 采集方法。
+
+## 怎么比较
+
+30 名健康人在静息状态下同步记录胃电和 15 分钟 fMRI。研究者按每个人的胃慢波频率滤波，计算胃电与各脑区 BOLD 信号的相位差是否稳定，再用时间错开的两路信号构造对照。 [图 1 · 同步记录与相位差](https://elifesciences.org/articles/33321#fig1)
+
+## 原文读数
+
+表 1 中有 12 个脑区通过校正后的检验，包括双侧次级躯体感觉区。右侧次级躯体感觉区的簇水平 p = 0.0131。图 1 解释了为什么两条曲线即使有固定延迟，也能表现出相位同步。 [表 1 · 胃慢波同步的 12 个脑区](https://elifesciences.org/articles/33321#table1)
+
+## 对实验设计有什么用
+
+胃电给影像提供了一个可测的外周时间参照。若把这种方法用于照光试验，应在各组同步采集胃电与 fMRI，再比较组间变化；静息同步本身不能判定信号传递方向。
+
+[本期问题](../issues/2026-12-04-head-or-body.qmd) · [期刊原文](https://doi.org/10.7554/elife.33321) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/rebollo-2018-gastric-network.qmd)

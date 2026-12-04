@@ -86,6 +86,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/stevens-2024-transmitted-dose.qmd) · [图 1a–e · 颅内侧光强、光斑和温度](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0001) · [图 2a–d · 照射点、物体识别和走梁](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0002) · [结果 3.2 · 行为测量和组间比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0016)
 
+### Johnstone · 2014：遮住小鼠头部，只照背部，黑质细胞还会变化吗？
+
+保留遮光的远端照射对照，同步测靶区是否真的收到光。这样能检验远端效应，传递信号的组织和分子还需要单独验证。
+
+[研究参数与结果](../../library/tpbm/johnstone-2014-head-body.qmd) · [期刊第 94 页 · 光源、注射与照射日程](https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2) · [表 1、图 2 · 黑质 TH 阳性细胞计数](https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=4)
+
 ## 做实验时看什么
 
 - 头皮剂量、模型预测的脑内剂量和实测脑信号分别保存。
@@ -106,5 +112,6 @@ toc: true
 - [Guimarães · 2026：先真光、后假光，gamma差异能算照光效应吗？](../../library/tpbm/guimaraes-2026-supraorbital-fixed-order.qmd)
 - [Terskov Andrey 等 · 2025：老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？](../../library/tpbm/sleep-aging-2025.qmd)
 - [Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？](../../library/tpbm/stevens-2024-transmitted-dose.qmd)
+- [Johnstone · 2014：遮住小鼠头部，只照背部，黑质细胞还会变化吗？](../../library/tpbm/johnstone-2014-head-body.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

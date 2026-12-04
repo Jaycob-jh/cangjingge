@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "topics": [
     {
       "id": "01",
@@ -77953,6 +77953,65 @@
       "reading_status": "已编目",
       "url": "https://pubmed.ncbi.nlm.nih.gov/3786415/",
       "summary": "研究主题为正常与恶性人脑组织中 630 nm 光的在体穿透深度。现有资料为题录；PubMed 无摘要，穿透深度数值和测量方法待全文核对。"
+    },
+    {
+      "id": "paper-cf76d9f5ed5a17cd",
+      "title": "Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.",
+      "authors": [
+        "Johnstone DM",
+        "el Massri N",
+        "Moro C",
+        "Spana S",
+        "Wang XS",
+        "Torres N",
+        "Chabrol C",
+        "De Jaeger X",
+        "Reinhart F",
+        "Purushothuman S",
+        "Benabid AL",
+        "Stone J",
+        "Mitrofanis J"
+      ],
+      "year": 2014,
+      "journal": "Neuroscience",
+      "volume": "274",
+      "issue": "",
+      "pages": "93-101",
+      "type": "journalArticle",
+      "reading_status": "全文已读",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "doi": "10.1016/j.neuroscience.2014.05.023",
+      "pmid": "24857852",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24857852/"
+    },
+    {
+      "id": "paper-29c6a6e95cb9cb92",
+      "title": "Stomach-brain synchrony reveals a novel, delayed-connectivity resting-state network in humans.",
+      "authors": [
+        "Rebollo I",
+        "Devauchelle AD",
+        "Béranger B",
+        "Tallon-Baudry C"
+      ],
+      "year": 2018,
+      "journal": "eLife",
+      "volume": "7",
+      "issue": "",
+      "pages": "",
+      "type": "journalArticle",
+      "reading_status": "全文已读",
+      "topics": [
+        "01",
+        "01.04",
+        "01.05"
+      ],
+      "doi": "10.7554/elife.33321",
+      "pmid": "29561263",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29561263/"
     }
   ]
 }

@@ -520,7 +520,8 @@
       "chaudhari-2023-pvt-repeated",
       "sleep-aging-2025",
       "liu-2026-neonatal-hypoxia",
-      "lee-2025-tbi-crossover"
+      "lee-2025-tbi-crossover",
+      "cao-2025-head-abdomen"
     ],
     "evidence": [
       {
@@ -699,6 +700,15 @@
           "r",
           "f"
         ]
+      },
+      {
+        "study": "cao-2025-head-abdomen",
+        "heading": "同样的光照在头部或腹部，小鼠的水迷宫表现一样吗？",
+        "text": "预先选定一个水迷宫主要指标，并直接检验两种照射位置的差值。两组分别与假刺激的显著性不同，不能据此判定两种位置之间有差异或等效。",
+        "sources": [
+          "p",
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -738,7 +748,8 @@
       "feng-2023-stroke-astrocyte",
       "chaudhari-2023-pvt-repeated",
       "hassan-2026-chronic-stroke",
-      "chen-2025-tbi-led"
+      "chen-2025-tbi-led",
+      "blivet-2022-head-abdomen"
     ],
     "evidence": [
       {
@@ -967,6 +978,15 @@
           "p",
           "f1"
         ]
+      },
+      {
+        "study": "blivet-2022-head-abdomen",
+        "heading": "头盔和腹带一起开，能分清哪处照光有用吗？",
+        "text": "比较联合设备与假设备，可以评估这套包含光和静磁场的干预。若想估计头部和腹部各自的贡献，需要增加单独照头和单独照腹两组，并控制静磁场等共同干预。",
+        "sources": [
+          "p",
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -992,7 +1012,8 @@
       "zhang-2025-incidence-sites",
       "guimaraes-2026-supraorbital-fixed-order",
       "sleep-aging-2025",
-      "stevens-2024-transmitted-dose"
+      "stevens-2024-transmitted-dose",
+      "johnstone-2014-head-body"
     ],
     "evidence": [
       {
@@ -1101,6 +1122,15 @@
         "sources": [
           "f1",
           "f2",
+          "r"
+        ]
+      },
+      {
+        "study": "johnstone-2014-head-body",
+        "heading": "遮住小鼠头部，只照背部，黑质细胞还会变化吗？",
+        "text": "保留遮光的远端照射对照，同步测靶区是否真的收到光。这样能检验远端效应，传递信号的组织和分子还需要单独验证。",
+        "sources": [
+          "p",
           "r"
         ]
       }
@@ -1254,7 +1284,8 @@
     "studies": [
       "moro-2013-mptp-strains",
       "herkes-2023-parkinson-helmet",
-      "saltmarche-2025-parkinson-exercise"
+      "saltmarche-2025-parkinson-exercise",
+      "johnstone-2014-head-body"
     ],
     "evidence": [
       {
@@ -1282,6 +1313,15 @@
         "sources": [
           "r",
           "g"
+        ]
+      },
+      {
+        "study": "johnstone-2014-head-body",
+        "heading": "遮住小鼠头部，只照背部，黑质细胞还会变化吗？",
+        "text": "保留遮光的远端照射对照，同步测靶区是否真的收到光。这样能检验远端效应，传递信号的组织和分子还需要单独验证。",
+        "sources": [
+          "p",
+          "r"
         ]
       }
     ],
@@ -1414,7 +1454,9 @@
     "answer": "酒精渴求试验中，联合与单独照光的组间差异未达显著。偏头痛动物实验中，三种干预均优于模型组；这项比较回答的是各组相对模型的变化。",
     "studies": [
       "kwon-2026-craving",
-      "kazmi-2026-migraine"
+      "kazmi-2026-migraine",
+      "blivet-2022-head-abdomen",
+      "cao-2025-head-abdomen"
     ],
     "evidence": [
       {
@@ -1430,6 +1472,24 @@
         "study": "kazmi-2026-migraine",
         "heading": "偏头痛小鼠照光或用药后，避光行为怎样变化？",
         "text": "图 5c 中，照光、用药和联合三组的亮区停留时间占比均高于模型组（各 p<0.001，每组 10 只）。图中标出的比较不足以判断两种治疗有协同作用。",
+        "sources": [
+          "p",
+          "r"
+        ]
+      },
+      {
+        "study": "blivet-2022-head-abdomen",
+        "heading": "头盔和腹带一起开，能分清哪处照光有用吗？",
+        "text": "比较联合设备与假设备，可以评估这套包含光和静磁场的干预。若想估计头部和腹部各自的贡献，需要增加单独照头和单独照腹两组，并控制静磁场等共同干预。",
+        "sources": [
+          "p",
+          "r"
+        ]
+      },
+      {
+        "study": "cao-2025-head-abdomen",
+        "heading": "同样的光照在头部或腹部，小鼠的水迷宫表现一样吗？",
+        "text": "预先选定一个水迷宫主要指标，并直接检验两种照射位置的差值。两组分别与假刺激的显著性不同，不能据此判定两种位置之间有差异或等效。",
         "sources": [
           "p",
           "r"

@@ -1,0 +1,22 @@
+---
+title: "遮住小鼠头部，只照背部，黑质细胞还会变化吗？"
+doi: "10.1016/j.neuroscience.2014.05.023"
+date: 2026-12-04
+categories: [经颅光刺激]
+---
+
+Johnstone 等，2014-05-21 首发于《Neuroscience》。阅读期刊全文正文，重点核对方法、表 1 和图 1–2。
+
+## 怎么比较
+
+研究者把接受同一 MPTP 剂量的小鼠分为头部照光、遮住头部后照背部、关灯假刺激三组。两种真光都用 670 nm LED，每次 90 秒。遮住头部照背时，在黑质测点未检出光信号。 [期刊第 94 页 · 光源、注射与照射日程](https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2)
+
+## 原文读数
+
+表 1 的 50 mg/kg 模型中，假刺激、照背和照头三组的黑质 TH 阳性细胞平均计数分别为 7,976、10,481 和 11,756。两种照射各自与假刺激比较均有差异。提高模型损伤剂量后，照背未再显示同样的保护结果。TH 染色反映细胞是否表达该标记，不能单凭计数区分表达恢复和细胞存活。 [表 1、图 2 · 黑质 TH 阳性细胞计数](https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=4)
+
+## 对实验设计有什么用
+
+保留遮光的远端照射对照，同步测靶区是否真的收到光。这样能检验远端效应，传递信号的组织和分子还需要单独验证。
+
+[本期问题](../issues/2026-12-04-head-or-body.qmd) · [期刊原文](https://doi.org/10.1016/j.neuroscience.2014.05.023) · [研究对比卡](../../library/tpbm/johnstone-2014-head-body.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/johnstone-2014-head-body.qmd)

@@ -55838,6 +55838,1982 @@
           "course_plan_id": "lee2025-tbi-sham"
         }
       ]
+    },
+    {
+      "id": "johnstone2014-50-head",
+      "paper_id": "24857852",
+      "doi": "10.1016/j.neuroscience.2014.05.023",
+      "title": "Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.",
+      "author": "Johnstone",
+      "year": 2014,
+      "label": "50 mg/kg 模型 · 头部",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-head"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-head"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-head"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-head"
+        },
+        {
+          "field": "Target",
+          "value": "头部",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-head"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-head"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "模型累计 MPTP 50 mg/kg，连续 2 天注射。每次注射后即刻和 6 小时后按方案处理。逐鼠实际照射次数未列。",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-head"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-head"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-head"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "50",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-head"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "4",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": true,
+          "source_review_required": true,
+          "source_note": "原文报告4 J/cm²，同时列50 mW/cm²与90秒，二者乘积为4.5 J/cm²。保留原报值，剂量一致性待核。",
+          "course_plan_id": "johnstone2014-50-head"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1.5",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-head"
+        }
+      ],
+      "study_id": "johnstone-2014-head-body"
+    },
+    {
+      "id": "johnstone2014-50-back",
+      "paper_id": "24857852",
+      "doi": "10.1016/j.neuroscience.2014.05.023",
+      "title": "Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.",
+      "author": "Johnstone",
+      "year": 2014,
+      "label": "50 mg/kg 模型 · 遮头后照背部",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-back"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-back"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-back"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-back"
+        },
+        {
+          "field": "Target",
+          "value": "遮头后照背部",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-back"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-back"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "模型累计 MPTP 50 mg/kg，连续 2 天注射。每次注射后即刻和 6 小时后按方案处理。逐鼠实际照射次数未列。",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-back"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-back"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-back"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "50",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-back"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "4",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": true,
+          "source_review_required": true,
+          "source_note": "原文报告4 J/cm²，同时列50 mW/cm²与90秒，二者乘积为4.5 J/cm²。保留原报值，剂量一致性待核。",
+          "course_plan_id": "johnstone2014-50-back"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1.5",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-back"
+        }
+      ],
+      "study_id": "johnstone-2014-head-body"
+    },
+    {
+      "id": "johnstone2014-50-sham",
+      "paper_id": "24857852",
+      "doi": "10.1016/j.neuroscience.2014.05.023",
+      "title": "Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.",
+      "author": "Johnstone",
+      "year": 2014,
+      "label": "50 mg/kg 模型 · 关灯并束缚",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-sham"
+        },
+        {
+          "field": "Target",
+          "value": "关灯并束缚",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-sham"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "模型累计 MPTP 50 mg/kg，连续 2 天注射。每次注射后即刻和 6 小时后按方案处理。逐鼠实际照射次数未列。",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-50-sham"
+        }
+      ],
+      "study_id": "johnstone-2014-head-body"
+    },
+    {
+      "id": "johnstone2014-75-head",
+      "paper_id": "24857852",
+      "doi": "10.1016/j.neuroscience.2014.05.023",
+      "title": "Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.",
+      "author": "Johnstone",
+      "year": 2014,
+      "label": "75 mg/kg 模型 · 头部",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-head"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-head"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-head"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-head"
+        },
+        {
+          "field": "Target",
+          "value": "头部",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-head"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-head"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "模型累计 MPTP 75 mg/kg，连续 3 天注射。每次注射后即刻和 6 小时后按方案处理。逐鼠实际照射次数未列。",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-head"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-head"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-head"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "50",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-head"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "4",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": true,
+          "source_review_required": true,
+          "source_note": "原文报告4 J/cm²，同时列50 mW/cm²与90秒，二者乘积为4.5 J/cm²。保留原报值，剂量一致性待核。",
+          "course_plan_id": "johnstone2014-75-head"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1.5",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-head"
+        }
+      ],
+      "study_id": "johnstone-2014-head-body"
+    },
+    {
+      "id": "johnstone2014-75-back",
+      "paper_id": "24857852",
+      "doi": "10.1016/j.neuroscience.2014.05.023",
+      "title": "Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.",
+      "author": "Johnstone",
+      "year": 2014,
+      "label": "75 mg/kg 模型 · 遮头后照背部",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-back"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-back"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-back"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-back"
+        },
+        {
+          "field": "Target",
+          "value": "遮头后照背部",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-back"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-back"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "模型累计 MPTP 75 mg/kg，连续 3 天注射。每次注射后即刻和 6 小时后按方案处理。逐鼠实际照射次数未列。",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-back"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-back"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-back"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "50",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-back"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "4",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": true,
+          "source_review_required": true,
+          "source_note": "原文报告4 J/cm²，同时列50 mW/cm²与90秒，二者乘积为4.5 J/cm²。保留原报值，剂量一致性待核。",
+          "course_plan_id": "johnstone2014-75-back"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1.5",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-back"
+        }
+      ],
+      "study_id": "johnstone-2014-head-body"
+    },
+    {
+      "id": "johnstone2014-75-sham",
+      "paper_id": "24857852",
+      "doi": "10.1016/j.neuroscience.2014.05.023",
+      "title": "Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.",
+      "author": "Johnstone",
+      "year": 2014,
+      "label": "75 mg/kg 模型 · 关灯并束缚",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-sham"
+        },
+        {
+          "field": "Target",
+          "value": "关灯并束缚",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-sham"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "模型累计 MPTP 75 mg/kg，连续 3 天注射。每次注射后即刻和 6 小时后按方案处理。逐鼠实际照射次数未列。",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-75-sham"
+        }
+      ],
+      "study_id": "johnstone-2014-head-body"
+    },
+    {
+      "id": "johnstone2014-100-head",
+      "paper_id": "24857852",
+      "doi": "10.1016/j.neuroscience.2014.05.023",
+      "title": "Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.",
+      "author": "Johnstone",
+      "year": 2014,
+      "label": "100 mg/kg 模型 · 头部",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-head"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-head"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-head"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-head"
+        },
+        {
+          "field": "Target",
+          "value": "头部",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-head"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-head"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "模型累计 MPTP 100 mg/kg，连续 4 天注射。每次注射后即刻和 6 小时后按方案处理。逐鼠实际照射次数未列。",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-head"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-head"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-head"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "50",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-head"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "4",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": true,
+          "source_review_required": true,
+          "source_note": "原文报告4 J/cm²，同时列50 mW/cm²与90秒，二者乘积为4.5 J/cm²。保留原报值，剂量一致性待核。",
+          "course_plan_id": "johnstone2014-100-head"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1.5",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-head"
+        }
+      ],
+      "study_id": "johnstone-2014-head-body"
+    },
+    {
+      "id": "johnstone2014-100-back",
+      "paper_id": "24857852",
+      "doi": "10.1016/j.neuroscience.2014.05.023",
+      "title": "Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.",
+      "author": "Johnstone",
+      "year": 2014,
+      "label": "100 mg/kg 模型 · 遮头后照背部",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-back"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-back"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-back"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-back"
+        },
+        {
+          "field": "Target",
+          "value": "遮头后照背部",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-back"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-back"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "模型累计 MPTP 100 mg/kg，连续 4 天注射。每次注射后即刻和 6 小时后按方案处理。逐鼠实际照射次数未列。",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-back"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-back"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-back"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "50",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-back"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "4",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": true,
+          "source_review_required": true,
+          "source_note": "原文报告4 J/cm²，同时列50 mW/cm²与90秒，二者乘积为4.5 J/cm²。保留原报值，剂量一致性待核。",
+          "course_plan_id": "johnstone2014-100-back"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1.5",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-back"
+        }
+      ],
+      "study_id": "johnstone-2014-head-body"
+    },
+    {
+      "id": "johnstone2014-100-sham",
+      "paper_id": "24857852",
+      "doi": "10.1016/j.neuroscience.2014.05.023",
+      "title": "Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.",
+      "author": "Johnstone",
+      "year": 2014,
+      "label": "100 mg/kg 模型 · 关灯并束缚",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-sham"
+        },
+        {
+          "field": "Target",
+          "value": "关灯并束缚",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-sham"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "模型累计 MPTP 100 mg/kg，连续 4 天注射。每次注射后即刻和 6 小时后按方案处理。逐鼠实际照射次数未列。",
+          "where": "期刊第 94 页 · 光源、注射与照射日程",
+          "source_url": "https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "johnstone2014-100-sham"
+        }
+      ],
+      "study_id": "johnstone-2014-head-body"
+    },
+    {
+      "id": "blivet2022-active-head",
+      "paper_id": "36189591",
+      "doi": "10.3233/jad-220467",
+      "title": "A Randomized, Double-Blind, and Sham-Controlled Trial of an Innovative Brain-Gut Photobiomodulation Therapy: Safety and Patient Compliance.",
+      "author": "Blivet",
+      "year": 2022,
+      "label": "真设备 · 头盔（与另一组件同步）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Target",
+          "value": "头盔",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Duration_min",
+          "value": "25",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "40",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "8",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "5",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同一批人同时使用头盔和腹带，组件不独立计人数。",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "真设备：26 人有出勤记录，中位数 37 次（12–40），3 人完成 40 次。",
+          "where": "第 817 页 · 表 4 出勤",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Number%20of%20sessions%20attended",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "660",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "850",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "10",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "50",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-head"
+        }
+      ],
+      "study_id": "blivet-2022-head-abdomen"
+    },
+    {
+      "id": "blivet2022-active-abdomen",
+      "paper_id": "36189591",
+      "doi": "10.3233/jad-220467",
+      "title": "A Randomized, Double-Blind, and Sham-Controlled Trial of an Innovative Brain-Gut Photobiomodulation Therapy: Safety and Patient Compliance.",
+      "author": "Blivet",
+      "year": 2022,
+      "label": "真设备 · 腹带（与另一组件同步）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Target",
+          "value": "腹带",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Duration_min",
+          "value": "25",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "40",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "8",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "5",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同一批人同时使用头盔和腹带，组件不独立计人数。",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "真设备：26 人有出勤记录，中位数 37 次（12–40），3 人完成 40 次。",
+          "where": "第 817 页 · 表 4 出勤",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Number%20of%20sessions%20attended",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "660",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "850",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "10",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "50",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-active-abdomen"
+        }
+      ],
+      "study_id": "blivet-2022-head-abdomen"
+    },
+    {
+      "id": "blivet2022-sham-head",
+      "paper_id": "36189591",
+      "doi": "10.3233/jad-220467",
+      "title": "A Randomized, Double-Blind, and Sham-Controlled Trial of an Innovative Brain-Gut Photobiomodulation Therapy: Safety and Patient Compliance.",
+      "author": "Blivet",
+      "year": 2022,
+      "label": "假设备 · 头盔（与另一组件同步）",
+      "emission": "weak",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        },
+        {
+          "field": "Target",
+          "value": "头盔",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        },
+        {
+          "field": "Duration_min",
+          "value": "25",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "40",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "8",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "5",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同一批人同时使用头盔和腹带，组件不独立计人数。",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "假设备：24 人有出勤记录，中位数 38 次（1–40），5 人完成 40 次。",
+          "where": "第 817 页 · 表 4 出勤",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Number%20of%20sessions%20attended",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "近红外关闭，红光保留至真设备的 10%，磁场降低 50%。",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-head"
+        }
+      ],
+      "study_id": "blivet-2022-head-abdomen"
+    },
+    {
+      "id": "blivet2022-sham-abdomen",
+      "paper_id": "36189591",
+      "doi": "10.3233/jad-220467",
+      "title": "A Randomized, Double-Blind, and Sham-Controlled Trial of an Innovative Brain-Gut Photobiomodulation Therapy: Safety and Patient Compliance.",
+      "author": "Blivet",
+      "year": 2022,
+      "label": "假设备 · 腹带（与另一组件同步）",
+      "emission": "weak",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        },
+        {
+          "field": "Target",
+          "value": "腹带",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        },
+        {
+          "field": "Duration_min",
+          "value": "25",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "40",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "8",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "5",
+          "where": "期刊第 813 页 · 表 1 各发光元件",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同一批人同时使用头盔和腹带，组件不独立计人数。",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "假设备：24 人有出勤记录，中位数 38 次（1–40），5 人完成 40 次。",
+          "where": "第 817 页 · 表 4 出勤",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Number%20of%20sessions%20attended",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "近红外关闭，红光保留至真设备的 10%，磁场降低 50%。",
+          "where": "第 814–815 页 · 图 2 及假设备",
+          "source_url": "https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blivet2022-sham-abdomen"
+        }
+      ],
+      "study_id": "blivet-2022-head-abdomen"
+    },
+    {
+      "id": "gut2025-ad-sham",
+      "paper_id": "41471864",
+      "doi": "10.3390/microorganisms13122659",
+      "title": "Gut Microbiota-Targeted Photobiomodulation Ameliorates Alzheimer's Pathology via the Gut-Brain Axis: Comparable Efficacy to Transcranial Irradiation.",
+      "author": "Cao",
+      "year": 2025,
+      "label": "AD 模型 · 等时束缚假照射",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "方法 2.3 · 头部、腹部及假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#sec2dot3-microorganisms-13-02659",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "gut2025-ad-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "方法 2.3 · 头部、腹部及假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#sec2dot3-microorganisms-13-02659",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "gut2025-ad-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "方法 2.3 · 头部、腹部及假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#sec2dot3-microorganisms-13-02659",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "gut2025-ad-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 2.3 · 头部、腹部及假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#sec2dot3-microorganisms-13-02659",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "gut2025-ad-sham"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "与真光组同样处理、等时束缚，不出光。",
+          "where": "方法 2.3 · 头部、腹部及假刺激",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#sec2dot3-microorganisms-13-02659",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "gut2025-ad-sham"
+        }
+      ],
+      "study_id": "cao-2025-head-abdomen"
+    },
+    {
+      "id": "kazemi2025-pbmt1-lesion",
+      "paper_id": "40447286",
+      "doi": "10.1093/jnen/nlaf051",
+      "title": "Photobiomodulation therapy: Location-dependent effects on memory and recovery in male adult rats with spinal cord injury.",
+      "author": "Kazemi",
+      "year": 2025,
+      "label": "PBMT-1 · 脊髓损伤处（外周照射）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "方法 PBMT administration 与图 3 · 损伤后疗程",
+          "source_url": "https://academic.oup.com/jnen/article/84/9/780/8154250#:~:text=PBMT%20commenced%2030",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "kazemi2025-pbmt1-lesion"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "方法 PBMT administration 与图 3 · 损伤后疗程",
+          "source_url": "https://academic.oup.com/jnen/article/84/9/780/8154250#:~:text=PBMT%20commenced%2030",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "kazemi2025-pbmt1-lesion"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法 PBMT administration 与图 3 · 损伤后疗程",
+          "source_url": "https://academic.oup.com/jnen/article/84/9/780/8154250#:~:text=PBMT%20commenced%2030",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "kazemi2025-pbmt1-lesion"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 PBMT administration 与图 3 · 损伤后疗程",
+          "source_url": "https://academic.oup.com/jnen/article/84/9/780/8154250#:~:text=PBMT%20commenced%2030",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "kazemi2025-pbmt1-lesion"
+        },
+        {
+          "field": "Target",
+          "value": "脊髓损伤处五点",
+          "where": "方法 PBMT administration 与图 3 · 损伤后疗程",
+          "source_url": "https://academic.oup.com/jnen/article/84/9/780/8154250#:~:text=PBMT%20commenced%2030",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "kazemi2025-pbmt1-lesion"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "4",
+          "where": "方法 PBMT administration 与图 3 · 损伤后疗程",
+          "source_url": "https://academic.oup.com/jnen/article/84/9/780/8154250#:~:text=PBMT%20commenced%2030",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "kazemi2025-pbmt1-lesion"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "where": "方法 PBMT administration 与图 3 · 损伤后疗程",
+          "source_url": "https://academic.oup.com/jnen/article/84/9/780/8154250#:~:text=PBMT%20commenced%2030",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "kazemi2025-pbmt1-lesion"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "损伤后30分钟开始，每日一次，持续四周。原文未列逐鼠实际出勤；七周是观察期。原文标称功率100 KW与其他光学参数不一致，功率及相关剂量字段待核。PBMT-2、PBMT-3的组件还待图表完整核对。",
+          "where": "方法 PBMT administration 与图 3 · 损伤后疗程",
+          "source_url": "https://academic.oup.com/jnen/article/84/9/780/8154250#:~:text=PBMT%20commenced%2030",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "kazemi2025-pbmt1-lesion"
+        }
+      ]
     }
   ],
   "documents": {
@@ -56339,7 +58315,7 @@
       "identity_source": "original_pmc_article"
     }
   },
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "source_editions": {
     "10.1007/s10103-025-04699-y": [
       "https://www.researchgate.net/profile/Masoud-Mehdizadeh-2/publication/396826645_Transcranial_photobiomodulation_improves_sleep_quality_reduces_daytime_sleepiness_and_modulates_delta_power_in_chronic_insomnia_a_randomized_controlled_trial/links/694bc4c027359023a00fb8dc/Transcranial-photobiomodulation-improves-sleep-quality-reduces-daytime-sleepiness-and-modulates-delta-power-in-chronic-insomnia-a-randomized-controlled-trial.pdf"
@@ -56373,6 +58349,9 @@
     ],
     "10.3390/microorganisms13122659": [
       "https://mdpi-res.com/d_attachment/microorganisms/microorganisms-13-02659/article_deploy/microorganisms-13-02659.pdf"
+    ],
+    "10.1093/jnen/nlaf051": [
+      "https://academic.oup.com/jnen/article/84/9/780/8154250"
     ]
   }
 }

@@ -128,6 +128,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/lee-2025-tbi-crossover.qmd) · [作者稿 PDF 第 16 页 · 最高负荷反应时与血氧的统计检验](https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=16) · [作者稿 PDF 第 43 页 · 图 3 · 真光、假光与基线三种比较](https://ira.lib.polyu.edu.hk/bitstream/10397/114440/1/Lee_Transcranial_Photobiomodulation_Improves%20.pdf#page=43)
 
+### Cao · 2025：同样的光照在头部或腹部，小鼠的水迷宫表现一样吗？
+
+预先选定一个水迷宫主要指标，并直接检验两种照射位置的差值。两组分别与假刺激的显著性不同，不能据此判定两种位置之间有差异或等效。
+
+[研究参数与结果](../../library/tpbm/cao-2025-head-abdomen.qmd) · [方法 2.2 · LED 与辐照度](https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#sec2dot2-microorganisms-13-02659) · [图 1A、E、F · 时间线与水迷宫](https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#microorganisms-13-02659-f001)
+
 ## 做实验时看什么
 
 - 预先选定一个主要行为指标，避免看完结果再挑任务。
@@ -157,5 +163,6 @@ toc: true
 - [Terskov Andrey 等 · 2025：老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？](../../library/tpbm/sleep-aging-2025.qmd)
 - [Liu · 2026：新生大鼠照光三天后，怎样分别测早期运动和成年期记忆？](../../library/tpbm/liu-2026-neonatal-hypoxia.qmd)
 - [Lee · 2025：轻型脑外伤后，真光和假光的记忆表现、前额血氧有何差别？](../../library/tpbm/lee-2025-tbi-crossover.qmd)
+- [Cao · 2025：同样的光照在头部或腹部，小鼠的水迷宫表现一样吗？](../../library/tpbm/cao-2025-head-abdomen.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

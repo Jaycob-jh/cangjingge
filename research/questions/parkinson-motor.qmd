@@ -32,6 +32,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/saltmarche-2025-parkinson-exercise.qmd) · [PDF 第 9–10 页｜表 2，主次终点和组间比较](https://gaitwayneurophysio.com/wp-content/uploads/2025/11/jcm-14-07463-v4.pdf#page=9) · [PDF 第 11 页｜图 4a，各阶段 TUG 分布](https://gaitwayneurophysio.com/wp-content/uploads/2025/11/jcm-14-07463-v4.pdf#page=11)
 
+### Johnstone · 2014：遮住小鼠头部，只照背部，黑质细胞还会变化吗？
+
+保留遮光的远端照射对照，同步测靶区是否真的收到光。这样能检验远端效应，传递信号的组织和分子还需要单独验证。
+
+[研究参数与结果](../../library/tpbm/johnstone-2014-head-body.qmd) · [期刊第 94 页 · 光源、注射与照射日程](https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=2) · [表 1、图 2 · 黑质 TH 阳性细胞计数](https://static1.squarespace.com/static/5d709c993d0bf500016e9b95/t/5e5ca25d17c29a501a61d692/1583129204203/Johnstone%2Bet%2Bal2014.pdf#page=4)
+
 ## 做实验时看什么
 
 - 固定药物评估间隔和运动训练量，预先指定主要运动终点；基线和随访评分采用同一版本。
@@ -43,5 +49,6 @@ toc: true
 - [Moro 等 · 2013：同样照光，为什么两种小鼠的运动结果不同？](../../library/tpbm/moro-2013-mptp-strains.qmd)
 - [Herkes 等 · 2023：戴头盔照十二周，运动改善有没有超过假刺激？](../../library/tpbm/herkes-2023-parkinson-helmet.qmd)
 - [Saltmarche 等 · 2025：加上运动训练后，怎样解读光照的长期结果？](../../library/tpbm/saltmarche-2025-parkinson-exercise.qmd)
+- [Johnstone · 2014：遮住小鼠头部，只照背部，黑质细胞还会变化吗？](../../library/tpbm/johnstone-2014-head-body.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

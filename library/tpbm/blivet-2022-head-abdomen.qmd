@@ -1,0 +1,57 @@
+---
+title: "头盔和腹带一起开，能分清哪处照光有用吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Blivet · 2022 · 患者**
+
+A Randomized, Double-Blind, and Sham-Controlled Trial of an Innovative Brain-Gut Photobiomodulation Therapy: Safety and Patient Compliance.
+
+*Journal of Alzheimer's disease : JAD* · [DOI: 10.3233/jad-220467](https://doi.org/10.3233/jad-220467) · [阅读全文](https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance)
+
+阅读范围：阅读期刊原文的公开全文，核对设备表 1、出勤表 4 和结果表 5。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=blivet-2022-head-abdomen){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>轻中度阿尔茨海默病患者，随机 53 人。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical" target="_blank" rel="noopener">第 814–815 页 · 图 2 及假设备</a></dd></div>
+<div><dt>研究设计</dt><dd>头盔与腹带联合治疗，双盲随机假设备对照。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical" target="_blank" rel="noopener">第 814–815 页 · 图 2 及假设备</a></dd></div>
+<div><dt>波长</dt><dd>红 LED 660 nm；近红外 LED 与激光二极管均为 850 nm。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications" target="_blank" rel="noopener">期刊第 813 页 · 表 1 各发光元件</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>脉冲 10 Hz，占空比 50%。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications" target="_blank" rel="noopener">期刊第 813 页 · 表 1 各发光元件</a></dd></div>
+<div><dt>照射位置</dt><dd>头盔与腹带同时使用。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical" target="_blank" rel="noopener">第 814–815 页 · 图 2 及假设备</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>表 1 中激光、近红外 LED、红 LED 的最大辐照度分别为 21.36、28.76、25.46 mW/cm²。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications" target="_blank" rel="noopener">期刊第 813 页 · 表 1 各发光元件</a></dd></div>
+<div><dt>光斑</dt><dd>对应三类元件光束面积分别为 102.6、94.8、929.6 mm²。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications" target="_blank" rel="noopener">期刊第 813 页 · 表 1 各发光元件</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每次 25 分钟，8 周计划 40 次。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical" target="_blank" rel="noopener">第 814–815 页 · 图 2 及假设备</a></dd></div>
+<div><dt>剂量</dt><dd>三类元件列出的最大能量密度依次为 16.02、21.57、19.10 J/cm²。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Technical%20specifications" target="_blank" rel="noopener">期刊第 813 页 · 表 1 各发光元件</a></dd></div>
+<div><dt>对照怎么做</dt><dd>假设备关闭近红外，红光降至 10%，磁场降低 50%。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical" target="_blank" rel="noopener">第 814–815 页 · 图 2 及假设备</a></dd></div>
+<div><dt>观察指标</dt><dd>ADAS-Cog 总分、理解分项及其他神经心理测验。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Evolution%20of%20cognitive%20performance%20scores" target="_blank" rel="noopener">第 819 页 · 表 5 认知结果</a></dd></div>
+<div><dt>测量时间</dt><dd>治疗结束及停治 4 周后复测。<br><a href="https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=The%20sham%20device%20was%20identical" target="_blank" rel="noopener">第 814–815 页 · 图 2 及假设备</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 表 5 中，8 周时 ADAS-Cog 总分变化的组间比较为 p = 0.488，有可配对数据的患者为 20 人和 23 人。理解分项的组间比较为 p = 0.029。（[第 819 页 · 表 5 认知结果](https://www.academia.edu/88354313/A_Randomized_Double_Blind_and_Sham_Controlled_Trial_of_an_Innovative_Brain_Gut_Photobiomodulation_Therapy_Safety_and_Patient_Compliance#:~:text=Evolution%20of%20cognitive%20performance%20scores)）
+
+## 对实验设计有什么用
+
+比较联合设备与假设备，可以评估这套包含光和静磁场的干预。若想估计头部和腹部各自的贡献，需要增加单独照头和单独照腹两组，并控制静磁场等共同干预。
+
+## 接着读
+
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+- [联合干预比单独照光多带来什么？](../../research/questions/combined-treatment.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="blivet-2022-head-abdomen"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)
