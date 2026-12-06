@@ -177,7 +177,8 @@
       "wang-2019-eeg-rhythms",
       "sleep-aging-2025",
       "stevens-2024-transmitted-dose",
-      "liu-2026-neonatal-hypoxia"
+      "liu-2026-neonatal-hypoxia",
+      "blanco-2017-executive-wcst"
     ],
     "evidence": [
       {
@@ -259,6 +260,15 @@
         "heading": "体表温度测在哪里？",
         "text": "810 nm 照射时用红外温度计测头皮，读数在各自基线 ±0.3 °C 范围内。该研究未测脑内温度。",
         "sources": [
+          "p"
+        ]
+      },
+      {
+        "study": "blanco-2017-executive-wcst",
+        "heading": "低剂量对照不等于关灯",
+        "text": "真刺激每处照 4 分钟；对照每分钟短照 5 秒再移向墙面。文章没有本批受试者的温升实测，不能用装置描述替代温度对照。",
+        "sources": [
+          "protocol",
           "p"
         ]
       }
@@ -521,7 +531,9 @@
       "sleep-aging-2025",
       "liu-2026-neonatal-hypoxia",
       "lee-2025-tbi-crossover",
-      "cao-2025-head-abdomen"
+      "cao-2025-head-abdomen",
+      "blanco-2017-executive-wcst",
+      "shahdadian-2022"
     ],
     "evidence": [
       {
@@ -708,6 +720,26 @@
         "sources": [
           "p",
           "r"
+        ]
+      },
+      {
+        "study": "blanco-2017-executive-wcst",
+        "heading": "先看任务是否真的改善",
+        "text": "图 3A 中正确率 85.5% 对 79.7%；首次学会规则没有差异。低剂量对照每分钟仍照光 5 秒。",
+        "sources": [
+          "r",
+          "result",
+          "protocol"
+        ]
+      },
+      {
+        "study": "shahdadian-2022",
+        "heading": "静息脑电变化与任务获益分开",
+        "text": "图 4 的 alpha/beta 功率增加，图 5 的部分 beta 全局指标下降。这项闭眼静息实验未测认知任务表现。",
+        "sources": [
+          "protocol",
+          "r",
+          "r2"
         ]
       }
     ],

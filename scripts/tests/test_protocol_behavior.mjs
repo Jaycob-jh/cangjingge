@@ -26,7 +26,8 @@ assert(paperOnly.rows.length>0,'the PMID query returns the cited paper');
 assert(paperOnly.rows.every(row=>row.paper.id==='40551353'),'no other paper leaks into a PMID-constrained report');
 
 const ungrouped=collectProtocolReport(index,'健康成人 右前额 1064 nm 8分钟');
-assert.equal(ungrouped.exact.length,0,'an ungrouped bibliographic record is not a full protocol match');
+assert(ungrouped.exact.every(row=>!row.ungrouped),'an ungrouped bibliographic record is not a full protocol match');
+assert(ungrouped.exact.some(row=>row.paper.id==='36317341'&&row.group==='course:shahdadian2022-active-visit'),'the newly verified same-arm protocol remains an exact match');
 assert(ungrouped.rows.some(row=>row.ungrouped&&row.matched===ungrouped.keys.length),'the ungrouped candidate remains visible as a near hit');
 
 // A real pending record must stay pending and retain its field-level source.

@@ -68,6 +68,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/liu-2026-neonatal-hypoxia.qmd) · [方法 · 经颅照射与头皮测温](https://pmc.ncbi.nlm.nih.gov/articles/PMC13274093/#Sec5)
 
+### Blanco · 2015/2017：低剂量对照不等于关灯
+
+真刺激每处照 4 分钟；对照每分钟短照 5 秒再移向墙面。文章没有本批受试者的温升实测，不能用装置描述替代温度对照。
+
+[研究参数与结果](../../library/tpbm/blanco-2017-executive-wcst.qmd) · [方法·交替照射与低剂量对照；作者稿第 5 页](https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5) · [方法·设备与每处参数；作者稿第 6 页](https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6)
+
 ## 做实验时看什么
 
 - 记录温度随时间的变化、测点与测量精度，不只报刺激前后各一个温度。
@@ -87,5 +93,6 @@ toc: true
 - [Terskov Andrey 等 · 2025：老龄小鼠在睡眠或清醒时照光，脑内 Aβ 和学习表现有何差异？](../../library/tpbm/sleep-aging-2025.qmd)
 - [Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？](../../library/tpbm/stevens-2024-transmitted-dose.qmd)
 - [Liu · 2026：新生大鼠照光三天后，怎样分别测早期运动和成年期记忆？](../../library/tpbm/liu-2026-neonatal-hypoxia.qmd)
+- [Blanco · 2015/2017：照光后少犯错，是规则切换变好了吗？](../../library/tpbm/blanco-2017-executive-wcst.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

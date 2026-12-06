@@ -1,0 +1,20 @@
+---
+title: "大脑察觉冲突之后，下一题真的调整了吗？"
+doi: "10.1126/science.1089910"
+date: 2026-12-06
+categories: [fMRI 脑网络]
+---
+
+Kerns 等，《Science》，2004-02-13。阅读作者公开上传的期刊正文与图注，正文页码 1023–1026；补充材料未取得。研究对象为 23 名参与者，采用 Stroop 任务 fMRI，没有光刺激干预。
+
+## 核心比较
+
+研究者排除颜色或文字重复的试次，再比较上一题一致或冲突时，当前题的表现。图 1A：同样是当前冲突题，前一题也冲突时，反应平均快 56 ms（p < 0.01）。这是跨试次调整，不是简单的总体反应更快。
+
+图 2B、D 把上一题的前扣带皮层活动，与下一题的行为和前额叶活动相连。其关系支持“察觉冲突后调整控制”的解释，也可能受共同来源影响，尚不等于证明前扣带向前额叶发送了因果指令。[作者公开原文 · PDF 第 3–4 页，图 1–2](https://www.researchgate.net/profile/Angus-Macdonald-11/publication/8693688_Anterior_Cingulate_Conflict_Monitoring_and_Adjustments_in_Control/links/02bfe512d3eff61e88000000/Anterior-Cingulate-Conflict-Monitoring-and-Adjustments-in-Control.pdf#page=3)
+
+## 怎样用到照光实验
+
+除正确率和反应时外，另算冲突后的行为调整，并控制刺激重复。同步影像时检验区域间的跨试次关系；EEG 的 N2、错误相关电位与 fMRI 区域活动分别分析。它们可以共同回答一个研究问题，不能直接当作同一个指标。
+
+[本期问题](../issues/2026-12-06-neural-change-executive-control.qmd) · [原刊 DOI](https://doi.org/10.1126/science.1089910) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/14963333/) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/kerns-2004-conflict-adjustment.qmd)

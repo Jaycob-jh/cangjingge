@@ -1,0 +1,24 @@
+---
+title: "脑电功率升高，网络效率就会一起升高吗？"
+doi: "10.1088/1741-2552/ac9ede"
+date: 2026-12-06
+categories: [经颅光刺激]
+---
+
+Shahdadian 等，2022-11-17 首发于《Journal of Neural Engineering》。阅读期刊全文及图 4、5，图在期刊页码 7（所读 PDF 第 8 页）；未重新核查补充材料。
+
+## 怎么做
+
+49 人入组，45 人进入分析。每人随机顺序完成真、假两次访视，至少间隔 5 天。真刺激为右额 Fp2/AF8 附近的 1064 nm 连续激光，头表 250 mW/cm²、8 分钟、120 J/cm²。假条件设置低档输出并用黑帽阻光。闭眼静息时记录 64 导 EEG；这项实验没有认知任务。[方法 2.1–2.2 与表 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2)
+
+## 两张图要分开读
+
+**图 4**显示相对基线、再扣除假刺激后的功率变化，色标范围为 −20% 至 +20%。后四分钟，额区及左顶枕区 alpha、中央顶区 beta 出现显著增加。统计标记覆盖的位置才表示簇检验显著；alpha 的部分变化保留到刺激后，beta 的显著功率增加没有延续到恢复期。[图 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edef4)
+
+**图 5**使用虚部相干构建传感器网络。横轴是保留连接的稀疏度，5% 一档；灰条表示真、假比较 p < 0.05 的阈值。在部分时段与阈值，beta 同步、全局效率或小世界性反而下降。图 4 的功率增加，不能直接译成“整个网络更高效”。[图 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edef5)
+
+## 对实验设计有什么用
+
+把脑电功率、连接指标和任务表现设为三个终点。若要说执行功能改善，需要同一试验的行为结果；还应预先确定频段、时间窗和连接阈值，说明多重比较怎样处理。表 2 的皮层剂量是估算，不能当脑内实测值。
+
+[本期问题](../issues/2026-12-06-neural-change-executive-control.qmd) · [期刊 DOI](https://doi.org/10.1088/1741-2552/ac9ede) · [已有研究卡](../../library/tpbm/shahdadian-2022.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/shahdadian-2022-eeg-power-network.qmd)

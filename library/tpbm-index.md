@@ -66,6 +66,7 @@
 - [Wang · 2017：把皮肤加热，能复现光刺激的代谢与血氧反应吗？](../library/tpbm/wang-2017-heat.qmd)
 - [Saltmarche · 2017：经颅加鼻内疗程结束后，认知评分怎样变化？](../library/tpbm/saltmarche-2017.qmd)
 - [Wang · 2017：照光后，代谢与血氧的时间曲线一样吗？](../library/tpbm/wang-2017-cco-hbo.qmd)
+- [Blanco · 2015/2017：照光后少犯错，是规则切换变好了吗？](../library/tpbm/blanco-2017-executive-wcst.qmd)
 - [Tian · 2016：照射额中与右额，双侧血氧怎样变化？](../library/tpbm/tian-2016.qmd)
 - [Xuan · 2016：多照几天，恢复就会更好吗？](../library/tpbm/xuan-2016-repeated-tbi.qmd)
 - [Cassano · 2015：早期抑郁试验怎样安排照射和假刺激？](../library/tpbm/cassano-2015.qmd)

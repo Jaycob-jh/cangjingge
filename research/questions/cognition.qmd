@@ -134,6 +134,18 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/cao-2025-head-abdomen.qmd) · [方法 2.2 · LED 与辐照度](https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#sec2dot2-microorganisms-13-02659) · [图 1A、E、F · 时间线与水迷宫](https://pmc.ncbi.nlm.nih.gov/articles/PMC12734975/#microorganisms-13-02659-f001)
 
+### Blanco · 2015/2017：先看任务是否真的改善
+
+图 3A 中正确率 85.5% 对 79.7%；首次学会规则没有差异。低剂量对照每分钟仍照光 5 秒。
+
+[研究参数与结果](../../library/tpbm/blanco-2017-executive-wcst.qmd) · [图 3·正确率和规则学习；作者稿第 15 页](https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=15) · [结果·组间统计；作者稿第 6–7 页](https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6) · [方法·交替照射与低剂量对照；作者稿第 5 页](https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5)
+
+### Shahdadian · 2022：静息脑电变化与任务获益分开
+
+图 4 的 alpha/beta 功率增加，图 5 的部分 beta 全局指标下降。这项闭眼静息实验未测认知任务表现。
+
+[研究参数与结果](../../library/tpbm/shahdadian-2022.qmd) · [方法·实验流程](https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edes2-2) · [图 4·EEG功率](https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edef4) · [图 5·全局网络指标](https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edef5)
+
 ## 做实验时看什么
 
 - 预先选定一个主要行为指标，避免看完结果再挑任务。
@@ -164,5 +176,7 @@ toc: true
 - [Liu · 2026：新生大鼠照光三天后，怎样分别测早期运动和成年期记忆？](../../library/tpbm/liu-2026-neonatal-hypoxia.qmd)
 - [Lee · 2025：轻型脑外伤后，真光和假光的记忆表现、前额血氧有何差别？](../../library/tpbm/lee-2025-tbi-crossover.qmd)
 - [Cao · 2025：同样的光照在头部或腹部，小鼠的水迷宫表现一样吗？](../../library/tpbm/cao-2025-head-abdomen.qmd)
+- [Blanco · 2015/2017：照光后少犯错，是规则切换变好了吗？](../../library/tpbm/blanco-2017-executive-wcst.qmd)
+- [Shahdadian · 2022：脑电功率增加时，网络效率也一定增加吗？](../../library/tpbm/shahdadian-2022.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

@@ -1,0 +1,24 @@
+---
+title: "照光后少犯错，是规则切换变好了吗？"
+doi: "10.1111/jnp.12074"
+date: 2026-12-06
+categories: [经颅光刺激]
+---
+
+Blanco、Maddox 和 Gonzalez-Lima，2015-05-28 首发，收入《Journal of Neuropsychology》2017 年卷期。阅读公开作者稿全文，核对方法、图 1–3；图 3 在作者稿 PDF 第 15 页。
+
+## 怎么做
+
+30 名健康大学生分为真刺激和低剂量对照，各 15 人。分组采用交替分配。1064 nm 连续激光在右额 Fp2、F4 附近两处交替照射，每处累计 4 分钟，整次 8 分钟。头表辐照度 250 mW/cm²，每处能量密度 60 J/cm²。随后完成 128 试次的卡片分类任务，连续答对 10 次便切换分类规则。
+
+对照组每分钟也照 5 秒，余下 55 秒把光束移向墙面。因此它是低剂量对照，不能写成全程关灯。原文没有本批受试者的温升实测表。[方法与图 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4662930/)
+
+## 关键图怎么读
+
+**图 3A**：真刺激组正确率 85.5%，对照组 79.7%，相差 5.8 个百分点；p = 0.048，d = 0.755。柱子的误差线是标准误。**图 3B**：首次学习规则所需试次数没有组间差异（p = 0.882），第二条规则的表现更支持切换后的优势；组别与规则的交互不显著（p = 0.195），不能说每次切换都改善。[图 3 · 作者稿第 15 页](https://pmc.ncbi.nlm.nih.gov/articles/PMC4662930/#F3)
+
+## 对实验设计有什么用
+
+把总正确率、首次学会规则和切换后的错误分别计算。若复现，应随机分配并核查盲法；低剂量对照的累计照光也要记录。这里的八个一分钟区块是一次访视中的照射安排，不是八次疗程。
+
+[本期问题](../issues/2026-12-06-neural-change-executive-control.qmd) · [原文 DOI](https://doi.org/10.1111/jnp.12074) · [参数与结果](../../library/tpbm/blanco-2017-executive-wcst.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/blanco-2017-executive-wcst.qmd)

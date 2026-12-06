@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">60 篇论文</p>
+<p data-topic-count aria-live="polite">62 篇论文</p>
 <div class="topic-papers">
 <article id="paper-876df65bd55d4c3d8f84" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s12264-026-01754-8">Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation</a></h3>
@@ -83,7 +83,7 @@
 <p>2026 · Wheeler A; Baldwin TW; Young E · Psychophysiology</p>
 <p class="topic-doi">10.1111/psyp.70473</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-7a3d0ba81ab585d0">查看书目</a>
+<a href="../library/record.html#paper-7a3d0ba81ab585d0">查看书目</a> · <a href="../notes/posts/wheeler-2026-error-conflict.html">论文笔记</a>
 </p>
 <p>健康成人接受一次 10 分钟照光或假刺激并完成 go/no-go 任务。行为和脑电均未显示执行功能获益。</p>
 </article>
@@ -297,6 +297,15 @@
 <a href="../library/record.html#paper-dec95f850b31dbf8">查看书目</a> · <a href="../notes/posts/cardoso-2021-aging-learning-course.html">论文笔记</a> · <a href="../library/tpbm/cardoso-2021-aging-learning-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cardoso-2021-aging-learning-course">加入对比</a>
 </p>
 </article>
+<article id="paper-5943180d4325d0e8e5df" class="topic-paper">
+<h3><a href="https://doi.org/10.1088/1741-2552/ac9ede">Neuromodulation of brain power topography and network topology by prefrontal transcranial photobiomodulation</a></h3>
+<p>2022 · S. Shahdadian; X. Wang; H. Wanniarachchi · J Neural Eng</p>
+<p class="topic-doi">10.1088/1741-2552/ac9ede</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-5fe1f47305e3fcb1">查看书目</a> · <a href="../notes/posts/shahdadian-2022-eeg-power-network.html">论文笔记</a> · <a href="../library/tpbm/shahdadian-2022.html">参数与图表</a> · <a href="tpbm-compare.html?selected=shahdadian-2022">加入对比</a>
+</p>
+<p>45 人闭眼静息交叉实验；功率和网络指标变化分开读，未做认知任务。</p>
+</article>
 <article id="paper-d465a65e9fc854015336" class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.nph.9.3.035005">Repeated transcranial photobiomodulation improves working memory of healthy older adults: behavioral outcomes of poststimulation including a three-week follow-up</a></h3>
 <p>2022 · X. Qu; L. Li; X. Zhou · Neurophotonics</p>
@@ -387,6 +396,15 @@
 <a href="../library/record.html#paper-4bb6d6b17fc2259f">查看书目</a> · <a href="../notes/posts/salehpour-2018-sleep-deprivation-memory.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2018-sleep-deprivation.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2018-sleep-deprivation">加入对比</a>
 </p>
 <p>睡眠剥夺动物研究：测记忆和海马组织，没有测恢复睡眠；原文剂量口径待核。</p>
+</article>
+<article id="paper-3147cfabfa24f79d26c9" class="topic-paper">
+<h3><a href="https://doi.org/10.1111/jnp.12074">Improving executive function using transcranial infrared laser stimulation</a></h3>
+<p>2017 · N. J. Blanco; W. T. Maddox; F. Gonzalez-Lima · J Neuropsychol</p>
+<p class="topic-doi">10.1111/jnp.12074</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-2553e3630e08f1b3">查看书目</a> · <a href="../notes/posts/blanco-2017-executive-wcst.html">论文笔记</a> · <a href="../library/tpbm/blanco-2017-executive-wcst.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blanco-2017-executive-wcst">加入对比</a>
+</p>
+<p>经典卡片分类实验：每处照四分钟，八个区块是一访视，低剂量对照仍照光。</p>
 </article>
 <article id="paper-8ba67afe4b2449e43e15" class="topic-paper">
 <h3><a href="https://doi.org/10.21767/2171-6625.1000176">Photobiomodulation with Near Infrared Light Helmet in a Pilot, Placebo Controlled Clinical Trial in Dementia Patients Testing Memory and Cognition</a></h3>

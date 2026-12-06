@@ -57814,6 +57814,903 @@
           "course_plan_id": "kazemi2025-pbmt1-lesion"
         }
       ]
+    },
+    {
+      "id": "blanco2017-active-fp2",
+      "paper_id": "26017772",
+      "doi": "10.1111/jnp.12074",
+      "title": "Improving executive function using transcranial infrared laser stimulation",
+      "author": "Blanco",
+      "year": 2017,
+      "label": "真刺激 · FP2 附近组件（同一组15人）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Target",
+          "value": "右额 FP2 附近",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "250",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "13.6",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "60",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Duration_min",
+          "value": "4",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Measurement_Type",
+          "value": "Behavioral",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同一主动组的两个照射组件，不是两组独立受试者。整次8分钟，两处每分钟交替，每处累计4分钟。不是八次疗程。",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-fp2"
+        }
+      ],
+      "study_id": "blanco-2017-executive-wcst"
+    },
+    {
+      "id": "blanco2017-active-f4",
+      "paper_id": "26017772",
+      "doi": "10.1111/jnp.12074",
+      "title": "Improving executive function using transcranial infrared laser stimulation",
+      "author": "Blanco",
+      "year": 2017,
+      "label": "真刺激 · F4 附近组件（同一组15人）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Target",
+          "value": "右额 F4 附近",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "250",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "13.6",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "60",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Duration_min",
+          "value": "4",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Measurement_Type",
+          "value": "Behavioral",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同一主动组的两个照射组件，不是两组独立受试者。整次8分钟，两处每分钟交替，每处累计4分钟。不是八次疗程。",
+          "where": "方法 General Procedure、LLLT apparatus；作者稿第5–6页；图1",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-active-f4"
+        }
+      ],
+      "study_id": "blanco-2017-executive-wcst"
+    },
+    {
+      "id": "blanco2017-sham-visit",
+      "paper_id": "26017772",
+      "doi": "10.1111/jnp.12074",
+      "title": "Improving executive function using transcranial infrared laser stimulation",
+      "author": "Blanco",
+      "year": 2017,
+      "label": "低剂量对照 · 一次访视（15人）",
+      "emission": "brief",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法 General Procedure；作者稿第5页",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-sham-visit"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法 General Procedure；作者稿第5页",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-sham-visit"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "方法 General Procedure；作者稿第5页",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-sham-visit"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法 General Procedure；作者稿第5页",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-sham-visit"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "where": "方法 General Procedure；作者稿第5页",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-sham-visit"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "where": "方法 General Procedure；作者稿第5页",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-sham-visit"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "Brief_Light",
+          "where": "方法 General Procedure；作者稿第5页",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-sham-visit"
+        },
+        {
+          "field": "Target",
+          "value": "右额两处交替",
+          "where": "方法 General Procedure；作者稿第5页",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-sham-visit"
+        },
+        {
+          "field": "Duration_min",
+          "value": "8",
+          "where": "方法 General Procedure；作者稿第5页",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-sham-visit",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每一分钟向额部照光5秒，随后55秒移向墙面。八分钟是整次历时，不能作为累计点亮时间，也不能当作八次疗程。",
+          "where": "方法 General Procedure；作者稿第5页",
+          "source_url": "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "blanco2017-sham-visit"
+        }
+      ],
+      "study_id": "blanco-2017-executive-wcst"
+    },
+    {
+      "id": "shahdadian2022-active-visit",
+      "paper_id": "36317341",
+      "doi": "10.1088/1741-2552/ac9ede",
+      "title": "Neuromodulation of brain power topography and network topology by prefrontal transcranial photobiomodulation",
+      "author": "Shahdadian",
+      "year": 2022,
+      "label": "真刺激 · 一次访视",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        },
+        {
+          "field": "Duration_min",
+          "value": "8",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit",
+          "durationBasis": "on_and_elapsed"
+        },
+        {
+          "field": "Measurement_Type",
+          "value": "Neural",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "250",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "120",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        },
+        {
+          "field": "Target",
+          "value": "右额 Fp2/AF8 附近",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "随机顺序交叉，两次访视至少间隔5天；每条件一次访视，不能当作两次主动治疗。假刺激0.1W是设备档位，黑帽阻光，不作为头皮功率。",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-active-visit"
+        }
+      ],
+      "study_id": "shahdadian-2022"
+    },
+    {
+      "id": "shahdadian2022-sham-visit",
+      "paper_id": "36317341",
+      "doi": "10.1088/1741-2552/ac9ede",
+      "title": "Neuromodulation of brain power topography and network topology by prefrontal transcranial photobiomodulation",
+      "author": "Shahdadian",
+      "year": 2022,
+      "label": "黑帽阻光假刺激 · 一次访视",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-sham-visit"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-sham-visit"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-sham-visit"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-sham-visit"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-sham-visit"
+        },
+        {
+          "field": "Duration_min",
+          "value": "8",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-sham-visit",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Measurement_Type",
+          "value": "Neural",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-sham-visit"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "随机顺序交叉，两次访视至少间隔5天；每条件一次访视，不能当作两次主动治疗。假刺激0.1W是设备档位，黑帽阻光，不作为头皮功率。",
+          "where": "方法2.2、图1、表2",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edet2",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "shahdadian2022-sham-visit"
+        }
+      ],
+      "study_id": "shahdadian-2022"
+    },
+    {
+      "id": "deoliveira2024-active-completed",
+      "paper_id": "39423445",
+      "doi": "10.1016/j.jphotobiol.2024.113041",
+      "title": "Transcranial photobiomodulation increases cognition and serum BDNF levels in adults over 50 years: A randomized, double-blind, placebo-controlled trial",
+      "author": "de Oliveira",
+      "year": 2024,
+      "label": "tPBM · 已分析完成者（原文结果段）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-active-completed"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-active-completed"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-active-completed"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-active-completed"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "24",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-active-completed"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "该组分析 40 人；原文明确所有已分析参与者完成24次。",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-active-completed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "只核到公开原文结果节选。24次为作者直接报告的完成次数，适用已分析完成者；不是随机入组全部人员的出勤。频次、周数、各光谱组件仍待全文，不据旧表推算。",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-active-completed"
+        }
+      ]
+    },
+    {
+      "id": "deoliveira2024-placebo-completed",
+      "paper_id": "39423445",
+      "doi": "10.1016/j.jphotobiol.2024.113041",
+      "title": "Transcranial photobiomodulation increases cognition and serum BDNF levels in adults over 50 years: A randomized, double-blind, placebo-controlled trial",
+      "author": "de Oliveira",
+      "year": 2024,
+      "label": "安慰对照 · 已分析完成者（原文结果段）",
+      "emission": "unreported",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-placebo-completed"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-placebo-completed"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-placebo-completed"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-placebo-completed"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "24",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-placebo-completed"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "该组分析 36 人；原文明确所有已分析参与者完成24次。",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-placebo-completed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "只核到公开原文结果节选。24次为作者直接报告的完成次数，适用已分析完成者；不是随机入组全部人员的出勤。频次、周数、各光谱组件仍待全文，不据旧表推算。 该节选未说明对照是否完全不出光。",
+          "where": "Results 首段、图3流程对应文字；原刊公开节选",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S101113442400201X#:~:text=All%20analyzed%20participants",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "deoliveira2024-placebo-completed"
+        }
+      ]
     }
   ],
   "documents": {
@@ -58315,7 +59212,7 @@
       "identity_source": "original_pmc_article"
     }
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "source_editions": {
     "10.1007/s10103-025-04699-y": [
       "https://www.researchgate.net/profile/Masoud-Mehdizadeh-2/publication/396826645_Transcranial_photobiomodulation_improves_sleep_quality_reduces_daytime_sleepiness_and_modulates_delta_power_in_chronic_insomnia_a_randomized_controlled_trial/links/694bc4c027359023a00fb8dc/Transcranial-photobiomodulation-improves-sleep-quality-reduces-daytime-sleepiness-and-modulates-delta-power-in-chronic-insomnia-a-randomized-controlled-trial.pdf"
@@ -58352,6 +59249,12 @@
     ],
     "10.1093/jnen/nlaf051": [
       "https://academic.oup.com/jnen/article/84/9/780/8154250"
+    ],
+    "10.1111/jnp.12074": [
+      "https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888"
+    ],
+    "10.1016/j.jphotobiol.2024.113041": [
+      "https://www.sciencedirect.com/science/article/pii/S101113442400201X"
     ]
   }
 }

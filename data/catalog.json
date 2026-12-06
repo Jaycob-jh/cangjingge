@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "topics": [
     {
       "id": "01",
@@ -73386,7 +73386,8 @@
       ],
       "summary": "健康成人接受一次 10 分钟照光或假刺激并完成 go/no-go 任务。行为和脑电均未显示执行功能获益。",
       "reading_status": "摘要已读",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43113608/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113608/",
+      "pmid": "43113608"
     },
     {
       "title": "Transcranial photobiomodulation reduces predator-induced anxiety-like behavior (risk assessment) in male Rattus norvegicus threatened by Bothrops jararaca pit vipers.",
@@ -78012,6 +78013,35 @@
       "doi": "10.7554/elife.33321",
       "pmid": "29561263",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29561263/"
+    },
+    {
+      "id": "paper-40180d599d0ec6d0",
+      "title": "Anterior cingulate conflict monitoring and adjustments in control.",
+      "authors": [
+        "Kerns JG",
+        "Cohen JD",
+        "MacDonald AW 3rd",
+        "Cho RY",
+        "Stenger VA",
+        "Carter CS"
+      ],
+      "year": 2004,
+      "journal": "Science",
+      "volume": "303",
+      "issue": "5660",
+      "pages": "1023-1026",
+      "type": "journalArticle",
+      "reading_status": "全文已读",
+      "topics": [
+        "01",
+        "01.04",
+        "01.07",
+        "04",
+        "04.02"
+      ],
+      "doi": "10.1126/science.1089910",
+      "pmid": "14963333",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14963333/"
     }
   ]
 }

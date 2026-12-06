@@ -48,6 +48,7 @@ Neuromodulation of brain power topography and network topology by prefrontal tra
 ## 接着读
 
 - [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
 
 ```{=html}
 <div id="study-reading-links" data-study="shahdadian-2022"></div>
