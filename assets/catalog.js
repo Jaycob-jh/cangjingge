@@ -97,6 +97,13 @@
       }
       return;
     }
+    const publicSearch = [...document.querySelectorAll('[data-public-search]')];
+    const updatePublicSearch = query => {
+      const term = query.trim();
+      const urls = {pubmed:new URL('https://pubmed.ncbi.nlm.nih.gov/'),scholar:new URL('https://scholar.google.com/scholar'),europepmc:new URL('https://europepmc.org/search')};
+      if(term){urls.pubmed.searchParams.set('term',term);urls.scholar.searchParams.set('q',term);urls.europepmc.searchParams.set('query',term);}
+      for(const a of publicSearch)a.href=urls[a.dataset.publicSearch].href;
+    };
     const get = id => document.getElementById("catalog-" + id);
     const params = new URLSearchParams(location.search);
     const controls = ["query", "topic", "subtopic", "stage", "sort"];
@@ -138,6 +145,7 @@
     const viewTitle = document.querySelector("#catalog-view-title > h2");
     const searchable = buildSearchIndex(catalog.records);
     const render = ({focusResult = false, focusFilter = false, focusQuery = false} = {}) => {
+      updatePublicSearch(get('query').value);
       const selectedTopic = get("subtopic").value || get("topic").value;
       if (viewTitle) viewTitle.textContent = selectedTopic ? topicName(selectedTopic) + "文献" : "完整文献目录";
       const parsedQuery = parseQuery(get("query").value);

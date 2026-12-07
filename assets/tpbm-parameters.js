@@ -41,42 +41,69 @@ const [opticalBox,opticalGrid]=filterSection('parameter-optical','频率、占�
 const [advanced,advancedGrid]=filterSection('parameter-advanced','测温与数值口径');
 const advancedSummary=advanced.querySelector('summary');
 const activeFilters=$('parameter-filter-chips');activeFilters.className='parameter-active-filters';activeFilters.setAttribute('aria-label','已选条件');
-form.append(primaryGrid,courseBox,opticalBox,advanced);
-function revealActivePanels(){for(const box of [courseBox,opticalBox,advanced])if([...box.querySelectorAll('input,select')].some(i=>i.value))box.open=true;}
-const inputs = {};
+const inputs = {}, visibleConditions = new Set();
+const addTools=node('div');addTools.className='parameter-add-tools';
+const pickerLabel=node('label','添加条件');pickerLabel.htmlFor='parameter-add-condition';
+const picker=node('select');picker.id='parameter-add-condition';picker.add(new Option('选择需要的条件…',''));
+const quick=node('div');quick.className='parameter-quick-conditions';quick.setAttribute('aria-label','常用条件');
+addTools.append(pickerLabel,picker,quick);
+const emptyConditions=node('p','可添加波长、剂量、疗程等条件，也可直接在上方输入一句话。');emptyConditions.className='parameter-empty-conditions';
+form.append(addTools,emptyConditions,primaryGrid,courseBox,opticalBox,advanced);
+function syncConditionEditor(){
+  for(const [key,input]of Object.entries(inputs))input.closest('[data-filter]').hidden=!visibleConditions.has(key)&&!input.value;
+  for(const box of [courseBox,opticalBox,advanced]){
+    box.hidden=![...box.querySelectorAll('[data-filter]')].some(row=>!row.hidden);
+    if(!box.hidden)box.open=true;
+  }
+  primaryGrid.hidden=![...primaryGrid.children].some(row=>!row.hidden);
+  emptyConditions.hidden=Object.values(inputs).some(input=>!input.closest('[data-filter]').hidden);
+  for(const option of picker.options)if(option.value)option.disabled=!inputs[option.value].closest('[data-filter]').hidden;
+  for(const button of quick.children)button.hidden=!inputs[button.dataset.addCondition].closest('[data-filter]').hidden;
+}
+function revealActivePanels(){syncConditionEditor();if(Object.values(inputs).some(input=>input.value))$('parameter-filter-panel').open=true;}
+function addCondition(key){
+  if(!inputs[key])return;
+  visibleConditions.add(key);syncConditionEditor();picker.value='';
+  $('parameter-filter-panel').open=true;inputs[key].focus();
+}
+picker.addEventListener('change',()=>addCondition(picker.value));
 function addField(key, label, field) {
-  const wrap = node('label', label);
-  field.name = key;
-  wrap.append(field);
-  wrap.dataset.filter = key;
+  const wrap=node('div');wrap.className='parameter-condition';wrap.dataset.filter=key;
+  const caption=node('label',label);field.id='parameter-condition-'+key;caption.htmlFor=field.id;field.name=key;
+  const remove=node('button','×');remove.type='button';remove.className='parameter-remove-condition';remove.setAttribute('aria-label','移除条件：'+label);
+  remove.onclick=()=>{field.value='';visibleConditions.delete(key);refresh();syncConditionEditor();picker.focus();};
+  wrap.append(caption,field,remove);
   (courseKeys.has(key)?courseGrid:opticalKeys.has(key)?opticalGrid:coreFields.has(key)?primaryGrid:advancedGrid).append(wrap);
-  inputs[key] = field;
+  inputs[key]=field;
 }
-for (const [key, [label,, choices]] of Object.entries(selectors)) {
-  const select = node('select');
-  select.add(new Option('不限', ''));
-  for (const [value, title] of Object.entries(choices)) select.add(new Option(title, value));
-  addField(key, label, select);
+for(const[key,[label,,choices]]of Object.entries(selectors)){
+  const select=node('select');select.add(new Option('不限',''));
+  for(const[value,title]of Object.entries(choices))select.add(new Option(title,value));
+  addField(key,label,select);
 }
-for (const [key,label] of [['target','靶点'],['paper','题名 / DOI / PMID'], ...Object.entries(numeric).map(([key,[label]]) => [key,label])]) {
-  const field = node('input');
-  field.maxLength = 160;
-  if (key in numeric) field.placeholder = '如 8–10、>=10、<=20';
-  addField(key, label, field);
+for(const[key,label]of [['target','靶点'],['paper','题名 / DOI / PMID'],...Object.entries(numeric).map(([key,[label]])=>[key,label])]){
+  const field=node('input');field.maxLength=160;
+  if(key in numeric)field.placeholder='如 8–10、>=10、<=20';
+  addField(key,label,field);
 }
-const reset = node('button', '清空筛选');
-reset.type = 'reset';
-const filterActions = node('div');
-filterActions.className = 'parameter-actions';
-const showResults = node('button', '查看结果 ↓');
-showResults.type = 'button';
-showResults.onclick = () => {
-  $('parameter-status').tabIndex = -1;
-  $('parameter-status').focus({preventScroll:true});
-  $('parameter-status').scrollIntoView({block:'start'});
-};
-filterActions.append(showResults,reset);
-form.append(filterActions);
+for(const [title,keys]of [
+  ['研究对象与部位',['subject','health','target','paper','mode','control']],
+  ['光学参数',['wave','dose','duration',...opticalKeys]],
+  ['疗程与阶段',[...courseKeys]],
+  ['测温与参数口径',Object.keys(inputs).filter(key=>!coreFields.has(key)&&!courseKeys.has(key)&&!opticalKeys.has(key))]
+]){
+  const group=node('optgroup');group.label=title;
+  for(const key of keys)group.append(new Option(selectors[key]?.[0]||numeric[key]?.[0]||(key==='target'?'靶点':'题名 / DOI / PMID'),key));
+  picker.append(group);
+}
+for(const[key,label]of [['wave','波长'],['dose','剂量'],['perWeek','每周次数'],['temperature','测温']]){
+  const button=node('button','＋ '+label);button.type='button';button.dataset.addCondition=key;button.onclick=()=>addCondition(key);quick.append(button);
+}
+const reset=node('button','清空条件');reset.type='reset';
+const filterActions=node('div');filterActions.className='parameter-actions';
+const showResults=node('button','查看结果');showResults.type='button';
+showResults.onclick=()=>{$('parameter-status').tabIndex=-1;$('parameter-status').focus({preventScroll:true});$('parameter-status').scrollIntoView({block:'start'});};
+filterActions.append(showResults,reset);form.append(filterActions);syncConditionEditor();
 function normalize(filters) {
   const clean = {};
   for (const [key, input] of Object.entries(inputs)) {
@@ -238,22 +265,27 @@ function downloadEvidence(rows) {
  window.setTimeout(() => URL.revokeObjectURL(url), 30000);
 }
 
+let selectionExpanded=false;
 function renderPicked(){
  const tray=$('parameter-picked');tray.replaceChildren();if(!selected.size)return;
- tray.append(node('h2','已选对比 · '+selected.size+' / 5'));
+ const header=node('div');header.className='parameter-picked-header';
+ const body=node('div');body.id='parameter-picked-body';body.hidden=!selectionExpanded;
+ const toggle=node('button',selectionExpanded?'收起对比':'展开对比');toggle.type='button';toggle.setAttribute('aria-controls',body.id);toggle.setAttribute('aria-expanded',String(selectionExpanded));
+ toggle.onclick=()=>{selectionExpanded=!selectionExpanded;body.hidden=!selectionExpanded;toggle.textContent=selectionExpanded?'收起对比':'展开对比';toggle.setAttribute('aria-expanded',String(selectionExpanded));};
+ header.append(node('h2','已选对比 · '+selected.size+' / 5'),toggle);tray.append(header,body);
  const chips=node('div');chips.className='selection-chips';
  for(const row of selected.values()){
   const remove=node('button',(row.paper.author||'')+' · '+rowTitle(row)+' ×');remove.type='button';
   remove.setAttribute('aria-label','移除 '+rowTitle(row));remove.onclick=()=>{selected.delete(row.key);saveSelection();syncPicked();};chips.append(remove);
- }tray.append(chips);
- const detail=node('details');detail.className='selection-comparison';detail.append(node('summary','逐项对比参数与出处'),recordComparison([...selected.values()],data.fields));tray.append(detail);
+ }body.append(chips);
+ const detail=node('details');detail.className='selection-comparison';detail.append(node('summary','逐项对比参数与出处'),recordComparison([...selected.values()],data.fields));body.append(detail);
  const actions=node('div');actions.className='selection-actions';
  const share=node('button','复制对比链接');share.type='button';share.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);share.textContent='链接已复制';}catch{const field=node('input');field.readOnly=true;field.value=location.href;field.setAttribute('aria-label','对比链接');actions.append(field);field.select();share.textContent='请复制链接';}};
  const download=node('button','导出证据笔记');
  download.type='button';
  download.onclick=()=>downloadEvidence([...selected.values()]);
  const clear=node('button','清空');clear.type='button';clear.onclick=()=>{selected.clear();saveSelection();syncPicked();};actions.append(download,share,clear);
- const ids=[...new Set([...selected.values()].map(row=>row.paper.card).filter(Boolean))];if(ids.length)actions.append(link('对比这些论文的设计与结果','tpbm-compare.html?selected='+encodeURIComponent(ids.join(','))));tray.append(actions);
+ const ids=[...new Set([...selected.values()].map(row=>row.paper.card).filter(Boolean))];if(ids.length)actions.append(link('对比这些论文的设计与结果','tpbm-compare.html?selected='+encodeURIComponent(ids.join(','))));body.append(actions);
 }
 function syncPicked(){renderPicked();for(const b of document.querySelectorAll('[data-parameter-pick]')){const added=selected.has(b.dataset.parameterPick);b.textContent=added?'已加入对比':'加入对比 ＋';b.disabled=added||selected.size>=5;}}
 let lastProtocolReport=null;
@@ -344,6 +376,7 @@ function renderList(target, rows, limit, more, allowCompare) {
   } else target.append(grid);
 }
 function render() {
+  syncConditionEditor();
   if (!data) return;
   const raw = Object.fromEntries(Object.entries(inputs).map(([key,input]) => [key,input.value.trim()]));
   const filters = normalize(raw);
@@ -357,7 +390,7 @@ function render() {
     const chip = node('button', label + '：' + display + (invalid.includes(key) ? '（检查格式）' : '') + ' ×');
     chip.type = 'button';
     chip.setAttribute('aria-label', '移除' + label + '：' + value);
-    chip.onclick = () => { inputs[key].value = ''; refresh(); (activeFilters.querySelector('button') || showResults).focus(); };
+    chip.onclick = () => { inputs[key].value = ''; visibleConditions.delete(key); refresh(); (activeFilters.querySelector('button') || showResults).focus(); };
     activeFilters.append(chip);
   }
   if (invalid.length) advanced.open = true;
@@ -403,7 +436,7 @@ function render() {
         const display=selectors[key]?.[2]?.[filters[key]]||filters[key];
         const button = node('button', '去掉“' + label + '：' + display + '”后可查 ' + count + ' 条记录');
         button.type = 'button';
-        button.onclick = () => { inputs[key].value = ''; refresh(); };
+        button.onclick = () => { inputs[key].value = ''; visibleConditions.delete(key); refresh(); };
         suggestions.append(button);
       }
       if (suggestions.childElementCount) {
@@ -429,6 +462,7 @@ function restoreSelection(url) {
 }
 function restorePage(url, restorePrompt=true) {
   filterRevision++;offset=20;pendingOffset=15;
+  visibleConditions.clear();
   for(const input of Object.values(inputs))input.value='';
   const incoming=url.searchParams.get('query');
   if(restorePrompt)$('parameter-prompt').value=incoming?.slice(0,400)||'';
@@ -452,7 +486,7 @@ function refresh(submittedQuery) {
 }
 form.addEventListener('input', refresh);
 form.addEventListener('reset', () => setTimeout(() => {
-  $('parameter-prompt').value='';status.textContent='';refresh('');
+  visibleConditions.clear();$('parameter-prompt').value='';status.textContent='';refresh('');
 },0));
 form.addEventListener('submit', event => event.preventDefault());
 $('parameter-prompt').value ||= new URL(location.href).searchParams.get('query')?.slice(0,400)||'';

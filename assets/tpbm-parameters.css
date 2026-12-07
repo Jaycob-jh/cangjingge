@@ -61,3 +61,39 @@
 @media(max-width:600px){.parameter-results-grid{grid-template-columns:1fr}.parameter-results-grid>article{padding:17px}.parameter-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.parameter-filter-grid input,.parameter-filter-grid select{font-size:16px;min-height:44px}.parameter-filter-grid label[data-filter=target],.parameter-filter-grid label[data-filter=paper]{grid-column:1/-1}.research-tools .parameter-active-filters button{min-height:40px}.parameter-layout{margin-top:20px}}
 @media(max-width:600px){.protocol-check{padding:18px}.protocol-check-heading{display:block}.protocol-check-heading>p{margin-top:10px}.protocol-check-card li{grid-template-columns:1fr;gap:3px}.protocol-check-card li a{white-space:normal}}
 @media(max-width:600px){.protocol-check-actions{display:block}.protocol-check-actions button{width:100%}.protocol-check-actions .tool-feedback{margin-top:8px}}
+
+/* Add only the conditions needed; all existing filter keys and URLs stay valid. */
+.parameter-layout{display:block}
+.tool-filter-panel{margin-bottom:28px}
+#parameter-filters{padding:0 22px 22px}
+.parameter-add-tools{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 18px}
+.parameter-add-tools>label{font-size:14px;font-weight:650;margin:0;color:#233e68}
+.parameter-add-tools>select{width:min(100%,240px);min-height:44px;background:#fff;font-size:14px}
+.parameter-quick-conditions{display:flex;flex-wrap:wrap;gap:8px}
+.research-tools .parameter-quick-conditions button{min-height:44px;padding:8px 13px;border:1px solid #c7d8ed;background:#f2f6ff;color:#254878;font-size:13px;border-radius:8px}
+.parameter-empty-conditions{margin:4px 0;color:#526477;font-size:14px}
+.parameter-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.parameter-condition{display:grid;grid-template-columns:105px minmax(0,1fr) 44px;gap:8px;align-items:center;padding:8px 10px;background:#f7faff;border:1px solid #dce5f2;border-radius:10px;min-width:0}
+.parameter-condition>label{font-size:13px;font-weight:650;line-height:1.5;margin:0;color:#364b67;display:block}
+.parameter-condition>input,.parameter-condition>select{min-height:44px;font-size:14px;padding:8px;width:100%;min-width:0;background:#fff}
+.research-tools .parameter-remove-condition{min-height:44px;width:44px;border:0;background:transparent;color:#516980;font-size:23px;padding:0;border-radius:6px}
+.research-tools .parameter-remove-condition:hover{background:#e3ecf8;color:#193f70}
+.parameter-actions{justify-content:flex-end;max-width:none;margin-top:18px}
+.parameter-actions button{flex:none;min-height:44px;padding:9px 18px;font-size:14px}
+.parameter-results-grid{grid-template-columns:1fr}
+.parameter-results-grid>article{padding:22px 26px}
+.parameter-filter-section{margin-top:16px}
+.parameter-filter-section>summary{font-size:14px}
+#parameter-filters [hidden],.parameter-add-tools [hidden]{display:none!important}
+@media(min-width:1000px){.parameter-results-grid .record-highlights{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){.parameter-filter-grid{grid-template-columns:1fr}.parameter-add-tools{gap:10px}.parameter-quick-conditions{width:100%}.parameter-condition{grid-template-columns:96px minmax(0,1fr) 44px}}
+@media(max-width:540px){#parameter-filters{padding:0 14px 16px}.parameter-add-tools>select{flex:1;min-width:0}.parameter-condition{grid-template-columns:minmax(0,1fr) 44px;padding:10px;gap:5px 8px}.parameter-condition>label{grid-column:1}.parameter-condition>input,.parameter-condition>select{grid-column:1;font-size:16px}.parameter-remove-condition{grid-column:2;grid-row:1/3}.parameter-results-grid>article{padding:18px}.parameter-actions button{flex:1}.parameter-actions{width:100%}}
+
+/* The comparison tray stays compact until the reader opens it. */
+.research-tools #parameter-picked{background:#f2f6ff;color:#233e68;border-color:#bdcfe5;max-height:65vh}
+.parameter-picked-header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#parameter-picked .parameter-picked-header h2{margin:0!important;color:#233e68!important}
+.research-tools #parameter-picked button{min-height:44px;color:#233e68;background:#fff;border:1px solid #b7cae4}
+.research-tools #parameter-picked a,#parameter-picked details>summary{color:#254878!important}
+#parameter-picked-body[hidden]{display:none!important}
+#parameter-picked .selection-chips{margin-top:14px}

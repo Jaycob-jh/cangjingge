@@ -37,3 +37,9 @@
 
 .catalog-evidence button ~ a { display: inline-block; padding: .5rem .2rem; }
 .catalog-evidence [role=status]:not(:empty) { margin-right: .6rem; }
+
+.catalog-external{margin:1rem 0;padding:.8rem 1rem;border:1px solid #d2dff0;background:#f5f8ff;border-radius:10px}
+.catalog-external>summary{color:#254878;font-weight:650;cursor:pointer}
+.catalog-external p{font-size:.9rem;margin:.65rem 0;color:#526477}
+.catalog-external nav{display:flex;gap:10px;flex-wrap:wrap}
+.catalog-external a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .85rem;border:1px solid #bdcfe5;border-radius:7px;background:#fff;text-decoration:none;color:#254878}
