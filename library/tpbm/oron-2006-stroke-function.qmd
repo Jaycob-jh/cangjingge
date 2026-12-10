@@ -1,0 +1,60 @@
+---
+title: "照光后功能改善，梗死体积一定缩小吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Oron · 2006 · 动物研究**
+
+Low-level laser therapy applied transcranially to rats after induction of stroke significantly reduces long-term neurological deficits
+
+*Stroke* · [DOI: 10.1161/01.str.0000242775.14642.b8](https://doi.org/10.1161/01.str.0000242775.14642.b8) · [阅读全文](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf)
+
+阅读范围：期刊全文；方法及图2–3；参数以实验2为主。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=oron-2006-stroke-function){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>实验2：18只雄性Wistar大鼠，三组各分析5只；永久MCAO<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2" target="_blank" rel="noopener">方法·实验2模型与组别；原刊PDF第2页</a></dd></div>
+<div><dt>研究设计</dt><dd>实验2：关灯、CW、70 Hz三组；与实验1的4/24h起点比较分开<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2" target="_blank" rel="noopener">方法·实验2模型与组别；原刊PDF第2页</a></dd></div>
+<div><dt>波长</dt><dd>808 nm<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2" target="_blank" rel="noopener">Laser Treatment·标定参数与温升；PDF第2页</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光或70 Hz脉冲；占空比及脉冲峰均口径未列<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2" target="_blank" rel="noopener">Laser Treatment·标定参数与温升；PDF第2页</a></dd></div>
+<div><dt>照射位置</dt><dd>病灶对侧头部两个点<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2" target="_blank" rel="noopener">Laser Treatment·标定参数与温升；PDF第2页</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>7.5 mW/cm²；按离体新鲜颅骨透射标定的脑组织水平<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2" target="_blank" rel="noopener">Laser Treatment·标定参数与温升；PDF第2页</a></dd></div>
+<div><dt>光斑</dt><dd>光纤端直径4 mm；不是脑内扩散光斑<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2" target="_blank" rel="noopener">Laser Treatment·标定参数与温升；PDF第2页</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每点2分钟；卒中后24h进行一次照射<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2" target="_blank" rel="noopener">Laser Treatment·标定参数与温升；PDF第2页</a></dd></div>
+<div><dt>剂量</dt><dd>每点0.9 J/cm²；同上述标定口径<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2" target="_blank" rel="noopener">Laser Treatment·标定参数与温升；PDF第2页</a></dd></div>
+<div><dt>对照怎么做</dt><dd>同样操作，激光不打开<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2" target="_blank" rel="noopener">Laser Treatment·标定参数与温升；PDF第2页</a></dd></div>
+<div><dt>观察指标</dt><dd>mNSS、贴纸移除及组织学<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3" target="_blank" rel="noopener">图3A–C·第28天行为；PDF第3–4页</a></dd></div>
+<div><dt>测量时间</dt><dd>实验2随访28天；不是28天照射疗程<br><a href="https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2" target="_blank" rel="noopener">方法·实验2模型与组别；原刊PDF第2页</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图3A：连续光组第28天mNSS为2.0±0.2，对照3.8±0.7，p<0.05；脉冲组该评分未达显著。（[图3A–C·第28天行为；PDF第3–4页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3)）
+- 实验1梗死体积：对照10.8±2.5%，照光8.8±3.7%，无显著组间差异；不能与实验2拼作同一组。（[实验1梗死体积、图2·治疗起点；PDF第3页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3)）
+- 方法中约1°C硬膜下温升对应3.6 J/cm²的四倍剂量标定，不是治疗剂量0.9 J/cm²的实测温升。（[Laser Treatment·标定参数与温升；PDF第2页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2)）
+
+## 对实验设计有什么用
+
+组织体积与功能终点分开。两个模型、连续与脉冲组分别保留；4h与24h是不同组的开始时间，不能当作同一只动物的多次照射。
+
+## 接着读
+
+- [波长和脉冲怎么选？](../../research/questions/wavelength-pulse.qmd)
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [细胞保护能否转化为功能恢复？](../../research/questions/ischemia-functional-recovery.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="oron-2006-stroke-function"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

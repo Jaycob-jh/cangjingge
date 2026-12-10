@@ -107,6 +107,14 @@
         {
           "catalog_id": "paper-7a3d0ba81ab585d0",
           "context": "2026-11-30 首发：go/no-go 摘要未显示行为获益，全文与参数待核。"
+        },
+        {
+          "catalog_id": "paper-6873432ae5479f4e",
+          "context": "约1°C温升来自四倍于治疗剂量的标定；不能移用于治疗组。"
+        },
+        {
+          "catalog_id": "paper-0b5b3738dc8bc757",
+          "context": "独立n=3温度曲线只显示20分钟；主体治疗2小时。"
         }
       ]
     },
@@ -211,6 +219,14 @@
         },
         {
           "catalog_id": "paper-cf76d9f5ed5a17cd"
+        },
+        {
+          "catalog_id": "paper-6873432ae5479f4e",
+          "context": "808nm大鼠卒中实验：离体颅骨透射标定与在体脑内测量分开。"
+        },
+        {
+          "catalog_id": "paper-0b5b3738dc8bc757",
+          "context": "750/950nm联合器件与4cm海马光传输；输出值不是脑内实收值。"
         }
       ]
     },
@@ -279,6 +295,10 @@
         },
         {
           "catalog_id": "paper-1050208c5d7fe57a"
+        },
+        {
+          "catalog_id": "paper-6873432ae5479f4e",
+          "context": "连续光与70Hz脉冲；占空比未报告，不从频率补出。"
         }
       ]
     },
@@ -499,6 +519,18 @@
         {
           "catalog_id": "paper-5fe1f47305e3fcb1",
           "context": "45 人闭眼静息交叉实验；功率和网络指标变化分开读，未做认知任务。"
+        },
+        {
+          "catalog_id": "paper-6873432ae5479f4e",
+          "context": "每点2分钟、卒中后24小时开始；28天是随访。"
+        },
+        {
+          "catalog_id": "paper-0b5b3738dc8bc757",
+          "context": "复苏后一次两小时联合照射；细胞、酶与猪实验分开。"
+        },
+        {
+          "catalog_id": "paper-246cf59ae8a7abfb",
+          "context": "摘要报告复苏后1小时内、24小时、约41小时三次处理；全文组级参数待核。"
         }
       ]
     },

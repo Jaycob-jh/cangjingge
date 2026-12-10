@@ -8,8 +8,17 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">62 篇论文</p>
+<p data-topic-count aria-live="polite">65 篇论文</p>
 <div class="topic-papers">
+<article id="paper-33aa8bf929e80485368e" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.brainres.2026.150670">Combined photobiomodulation and hydrogen inhalation are associated with improved short-term outcomes after cardiac arrest in mice.</a></h3>
+<p>2026 · Kim SM; Lee SW; Kim SC · Brain research</p>
+<p class="topic-doi">10.1016/j.brainres.2026.150670</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-246cf59ae8a7abfb">查看书目</a> · <a href="../notes/posts/kim-2026-arrest-light-hydrogen.html">论文笔记</a>
+</p>
+<p>摘要报告复苏后1小时内、24小时、约41小时三次处理；全文组级参数待核。</p>
+</article>
 <article id="paper-876df65bd55d4c3d8f84" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s12264-026-01754-8">Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation</a></h3>
 <p>2026 · Yiwen Li; Yiyang Wang; Xuye Yuan · Neuroscience Bulletin</p>
@@ -248,6 +257,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-bbe63d616472eff5">查看书目</a> · <a href="../notes/posts/herkes-2023-parkinson-helmet-sham.html">论文笔记</a> · <a href="../library/tpbm/herkes-2023-parkinson-helmet.html">参数与图表</a> · <a href="tpbm-compare.html?selected=herkes-2023-parkinson-helmet">加入对比</a>
 </p>
+</article>
+<article id="paper-91e821e4affeb31120cc" class="topic-paper">
+<h3><a href="https://doi.org/10.1186/s13054-023-04745-7">Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest</a></h3>
+<p>2023 · Joseph M. Wider; Erin Gruley; Paul T. Morse · Critical Care</p>
+<p class="topic-doi">10.1186/s13054-023-04745-7</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-0b5b3738dc8bc757">查看书目</a> · <a href="../notes/posts/wider-2023-cardiac-arrest.html">论文笔记</a> · <a href="../library/tpbm/wider-2023-cardiac-arrest.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wider-2023-cardiac-arrest">加入对比</a>
+</p>
+<p>复苏后一次两小时联合照射；细胞、酶与猪实验分开。</p>
 </article>
 <article id="paper-5c247646db02c43e38b7" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neuint.2022.105464">Photobiomodulation treatment inhibits neurotoxic astrocytic polarization and protects neurons in in vitro and in vivo stroke models</a></h3>
@@ -533,6 +551,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-a2c9a4afc4271a1f">查看书目</a>
 </p>
+</article>
+<article id="paper-71440f505a39fafe9ba1" class="topic-paper">
+<h3><a href="https://doi.org/10.1161/01.str.0000242775.14642.b8">Low-level laser therapy applied transcranially to rats after induction of stroke significantly reduces long-term neurological deficits</a></h3>
+<p>2006 · A. Oron; U. Oron; J. Chen · Stroke</p>
+<p class="topic-doi">10.1161/01.str.0000242775.14642.b8</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-6873432ae5479f4e">查看书目</a> · <a href="../notes/posts/oron-2006-stroke-function.html">论文笔记</a> · <a href="../library/tpbm/oron-2006-stroke-function.html">参数与图表</a> · <a href="tpbm-compare.html?selected=oron-2006-stroke-function">加入对比</a>
+</p>
+<p>每点2分钟、卒中后24小时开始；28天是随访。</p>
 </article>
 </div>
 <p data-topic-empty hidden>没有匹配论文，试试更短的词或 DOI。</p>

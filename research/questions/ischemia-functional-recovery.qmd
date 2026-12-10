@@ -1,0 +1,40 @@
+---
+title: "细胞保护能否转化为功能恢复？"
+toc: true
+---
+
+组织指标改善提供细胞层面的证据，功能恢复还需要对应行为终点。两者可方向一致，也可能分离；短期改善与长期恢复要分别测量。
+
+[对比本页研究](../tpbm-compare.html?question=ischemia-functional-recovery) · [全部问题](../tpbm-questions.qmd)
+
+```{=html}
+<div id="topic-updates" data-topic-watch="question-ischemia-functional-recovery"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
+## 把研究放在一起看
+
+### Oron · 2006：功能改善不要求病灶体积同时显著缩小
+
+实验2图3A的连续光组mNSS为2.0±0.2，对照3.8±0.7。另一个实验的病灶体积未见显著差异；不把两实验结果拼成同一组。
+
+[研究参数与结果](../../library/tpbm/oron-2006-stroke-function.qmd) · [图3A–C·第28天行为；PDF第3–4页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3) · [实验1梗死体积、图2·治疗起点；PDF第3页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3)
+
+### Wider · 2023：第4天细胞保存与神经评分方向一致
+
+图5C、D分别给出海马神经元密度和神经缺损评分。750/950 nm来自同一联合组；两种波长不是两批动物。
+
+[研究参数与结果](../../library/tpbm/wider-2023-cardiac-arrest.qmd) · [图5C、D·第4天细胞密度与神经评分](https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5) · [方法·猪模型和复苏后NIR](https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#:~:text=NIR%20treatment%20and%20recovery)
+
+## 做实验时看什么
+
+- 同一动物中配对行为与影像；终末组织学来自哪批动物要单列。
+- 预先指定主要行为终点，组织、生存和网络指标分开报告。
+- 剂量位置、温升测量时长、开始时点与随访不能混成一个参数。
+
+## 相关研究
+
+- [Oron · 2006：照光后功能改善，梗死体积一定缩小吗？](../../library/tpbm/oron-2006-stroke-function.qmd)
+- [Wider · 2023：心脏复苏后，怎样同时看细胞保护和神经功能？](../../library/tpbm/wider-2023-cardiac-arrest.qmd)
+
+[修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

@@ -20,7 +20,8 @@
       "athari-2026-dose-synaptic-memory",
       "jagdeo-2012",
       "wu-2012-tbi-wavelengths",
-      "stevens-2024-transmitted-dose"
+      "stevens-2024-transmitted-dose",
+      "oron-2006-stroke-function"
     ],
     "evidence": [
       {
@@ -153,6 +154,15 @@
           "f2",
           "r"
         ]
+      },
+      {
+        "study": "oron-2006-stroke-function",
+        "heading": "同剂量标定下，任务终点仍要分别看",
+        "text": "实验2比较808 nm连续光和70 Hz脉冲。连续光mNSS显著改善；脉冲组该评分未达显著，但贴纸移除表现改善。原文未提供占空比。",
+        "sources": [
+          "p",
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -178,7 +188,9 @@
       "sleep-aging-2025",
       "stevens-2024-transmitted-dose",
       "liu-2026-neonatal-hypoxia",
-      "blanco-2017-executive-wcst"
+      "blanco-2017-executive-wcst",
+      "oron-2006-stroke-function",
+      "wider-2023-cardiac-arrest"
     ],
     "evidence": [
       {
@@ -270,6 +282,22 @@
         "sources": [
           "protocol",
           "p"
+        ]
+      },
+      {
+        "study": "oron-2006-stroke-function",
+        "heading": "四倍剂量的温升不能移给治疗组",
+        "text": "方法中约1°C硬膜下升温对应3.6 J/cm²，而治疗方案为每点0.9 J/cm²。",
+        "sources": [
+          "p"
+        ]
+      },
+      {
+        "study": "wider-2023-cardiac-arrest",
+        "heading": "短时测温只支持其实际观察窗口",
+        "text": "图4D为独立n=3、0–20分钟温度曲线，不能当作两小时治疗全程的温度记录。",
+        "sources": [
+          "temp"
         ]
       }
     ],
@@ -1045,7 +1073,8 @@
       "guimaraes-2026-supraorbital-fixed-order",
       "sleep-aging-2025",
       "stevens-2024-transmitted-dose",
-      "johnstone-2014-head-body"
+      "johnstone-2014-head-body",
+      "wider-2023-cardiac-arrest"
     ],
     "evidence": [
       {
@@ -1164,6 +1193,15 @@
         "sources": [
           "p",
           "r"
+        ]
+      },
+      {
+        "study": "wider-2023-cardiac-arrest",
+        "heading": "单个二极管输出与海马光强分开",
+        "text": "每波段总输出1W，4cm海马位置的透射为无组织同距离条件的0.12%。单二极管200mW/cm²不能直接写为脑内辐照度。",
+        "sources": [
+          "p",
+          "temp"
         ]
       }
     ],
@@ -1613,6 +1651,41 @@
       "固定头表剂量时，另报每个波长穿过头皮、颅骨后的读数，并注明测量来自活体还是离体样本。",
       "给双波长组分别列每种光的能量与时间，同时列整次总时长。",
       "比较波长优劣时，查看两种光之间的统计检验。各自与关灯组的差异回答另一个问题。"
+    ]
+  },
+  {
+    "id": "ischemia-functional-recovery",
+    "title": "细胞保护能否转化为功能恢复？",
+    "intro": "把组织、行为、生存与网络随访分别比较，保留各自的动物和时间点。",
+    "answer": "组织指标改善提供细胞层面的证据，功能恢复还需要对应行为终点。两者可方向一致，也可能分离；短期改善与长期恢复要分别测量。",
+    "studies": [
+      "oron-2006-stroke-function",
+      "wider-2023-cardiac-arrest"
+    ],
+    "evidence": [
+      {
+        "study": "oron-2006-stroke-function",
+        "heading": "功能改善不要求病灶体积同时显著缩小",
+        "text": "实验2图3A的连续光组mNSS为2.0±0.2，对照3.8±0.7。另一个实验的病灶体积未见显著差异；不把两实验结果拼成同一组。",
+        "sources": [
+          "r",
+          "r1"
+        ]
+      },
+      {
+        "study": "wider-2023-cardiac-arrest",
+        "heading": "第4天细胞保存与神经评分方向一致",
+        "text": "图5C、D分别给出海马神经元密度和神经缺损评分。750/950 nm来自同一联合组；两种波长不是两批动物。",
+        "sources": [
+          "r",
+          "d"
+        ]
+      }
+    ],
+    "takeaways": [
+      "同一动物中配对行为与影像；终末组织学来自哪批动物要单列。",
+      "预先指定主要行为终点，组织、生存和网络指标分开报告。",
+      "剂量位置、温升测量时长、开始时点与随访不能混成一个参数。"
     ]
   }
 ]

@@ -98,6 +98,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/stevens-2024-transmitted-dose.qmd) · [图 1a–e · 颅内侧光强、光斑和温度](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0001) · [图 2a–d · 照射点、物体识别和走梁](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0002) · [结果 3.2 · 行为测量和组间比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0016)
 
+### Oron · 2006：同剂量标定下，任务终点仍要分别看
+
+实验2比较808 nm连续光和70 Hz脉冲。连续光mNSS显著改善；脉冲组该评分未达显著，但贴纸移除表现改善。原文未提供占空比。
+
+[研究参数与结果](../../library/tpbm/oron-2006-stroke-function.qmd) · [Laser Treatment·标定参数与温升；PDF第2页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2) · [图3A–C·第28天行为；PDF第3–4页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3)
+
 ## 做实验时看什么
 
 - 波长、波形、峰值功率、平均功率、占空比和总能量分别记录；只写“40 Hz”不够。
@@ -122,5 +128,6 @@ toc: true
 - [Jagdeo · 2012：红光与近红外穿过颅骨的比例一样吗？](../../library/tpbm/jagdeo-2012.qmd)
 - [Wu · 2012：头表剂量相同，四种波长在脑外伤小鼠中的结果如何？](../../library/tpbm/wu-2012-tbi-wavelengths.qmd)
 - [Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？](../../library/tpbm/stevens-2024-transmitted-dose.qmd)
+- [Oron · 2006：照光后功能改善，梗死体积一定缩小吗？](../../library/tpbm/oron-2006-stroke-function.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

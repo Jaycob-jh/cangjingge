@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">30 篇论文</p>
+<p data-topic-count aria-live="polite">32 篇论文</p>
 <div class="topic-papers">
 <article id="paper-257d9a6e4bd5cecfdcd5" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurom.2026.04.008">Auditory Cortex Photobiomodulation Ameliorates Tinnitus-like Behavior by Reversing Synaptic Excitation/Inhibition Imbalance in Mice.</a></h3>
@@ -135,6 +135,15 @@
 <a href="../library/record.html#paper-5658e08d3840bf9d">查看书目</a>
 </p>
 <p>9 名轻度脑外伤后持续症状患者先经历假刺激期。6 周干预后，2 人在神经心理测验中改善，主观问卷与客观测验结果并不一致。</p>
+</article>
+<article id="paper-91e821e4affeb31120cc" class="topic-paper">
+<h3><a href="https://doi.org/10.1186/s13054-023-04745-7">Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest</a></h3>
+<p>2023 · Joseph M. Wider; Erin Gruley; Paul T. Morse · Critical Care</p>
+<p class="topic-doi">10.1186/s13054-023-04745-7</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-0b5b3738dc8bc757">查看书目</a> · <a href="../notes/posts/wider-2023-cardiac-arrest.html">论文笔记</a> · <a href="../library/tpbm/wider-2023-cardiac-arrest.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wider-2023-cardiac-arrest">加入对比</a>
+</p>
+<p>独立n=3温度曲线只显示20分钟；主体治疗2小时。</p>
 </article>
 <article id="paper-f1861b2d59e0353be408" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/jbio.202200260">The effects of transcranial laser photobiomodulation and neuromuscular electrical stimulation in the treatment of post-stroke dysfunctions.</a></h3>
@@ -263,6 +272,15 @@
 <a href="../library/record.html#paper-c6a3e132bbe1fa97">查看书目</a>
 </p>
 <p>研究考察功率密度和照射模式。作者将最高功率密度连续照射组的神经和组织损伤归因为热损伤。</p>
+</article>
+<article id="paper-71440f505a39fafe9ba1" class="topic-paper">
+<h3><a href="https://doi.org/10.1161/01.str.0000242775.14642.b8">Low-level laser therapy applied transcranially to rats after induction of stroke significantly reduces long-term neurological deficits</a></h3>
+<p>2006 · A. Oron; U. Oron; J. Chen · Stroke</p>
+<p class="topic-doi">10.1161/01.str.0000242775.14642.b8</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-6873432ae5479f4e">查看书目</a> · <a href="../notes/posts/oron-2006-stroke-function.html">论文笔记</a> · <a href="../library/tpbm/oron-2006-stroke-function.html">参数与图表</a> · <a href="tpbm-compare.html?selected=oron-2006-stroke-function">加入对比</a>
+</p>
+<p>约1°C温升来自四倍于治疗剂量的标定；不能移用于治疗组。</p>
 </article>
 </div>
 <p data-topic-empty hidden>没有匹配论文，试试更短的词或 DOI。</p>

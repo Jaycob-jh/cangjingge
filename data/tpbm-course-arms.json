@@ -58711,6 +58711,998 @@
           "course_plan_id": "deoliveira2024-placebo-completed"
         }
       ]
+    },
+    {
+      "id": "oron2006-exp2-cw",
+      "paper_id": "16946145",
+      "doi": "10.1161/01.str.0000242775.14642.b8",
+      "title": "Low-level laser therapy applied transcranially to rats after induction of stroke significantly reduces long-term neurological deficits",
+      "author": "Oron",
+      "year": 2006,
+      "study_id": "oron-2006-stroke-function",
+      "label": "实验2 · 连续光（每组分析5只）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw"
+        },
+        {
+          "field": "Target",
+          "value": "病灶对侧头部两个点",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "7.5",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "以离体新鲜颅骨透射和扩散光斑标定的脑组织水平；不是在体脑内实测。",
+          "course_plan_id": "oron2006-exp2-cw",
+          "irradiancePlane": "brain_estimated"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "0.9",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "每个照射点的标定脑组织水平面剂量；不是头皮剂量。",
+          "course_plan_id": "oron2006-exp2-cw",
+          "dosePlane": "brain_estimated"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "卒中后24小时开始；第28天为随访终点",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw"
+        },
+        {
+          "field": "Measurement_Type",
+          "value": "Behavioral",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "一次照射，每点2分钟、对侧两个位置；28天是随访，不是多次疗程。离体颅骨标定数值与在体实测分开；70Hz占空比和峰均口径未报告。",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-cw"
+        }
+      ]
+    },
+    {
+      "id": "oron2006-exp2-70hz",
+      "paper_id": "16946145",
+      "doi": "10.1161/01.str.0000242775.14642.b8",
+      "title": "Low-level laser therapy applied transcranially to rats after induction of stroke significantly reduces long-term neurological deficits",
+      "author": "Oron",
+      "year": 2006,
+      "study_id": "oron-2006-stroke-function",
+      "label": "实验2 · 70Hz脉冲（每组分析5只）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        },
+        {
+          "field": "Target",
+          "value": "病灶对侧头部两个点",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "7.5",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "以离体新鲜颅骨透射和扩散光斑标定的脑组织水平；不是在体脑内实测。",
+          "course_plan_id": "oron2006-exp2-70hz",
+          "irradiancePlane": "brain_estimated"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "0.9",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "每个照射点的标定脑组织水平面剂量；不是头皮剂量。",
+          "course_plan_id": "oron2006-exp2-70hz",
+          "dosePlane": "brain_estimated"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "卒中后24小时开始；第28天为随访终点",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        },
+        {
+          "field": "Measurement_Type",
+          "value": "Behavioral",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "70",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "一次照射，每点2分钟、对侧两个位置；28天是随访，不是多次疗程。离体颅骨标定数值与在体实测分开；70Hz占空比和峰均口径未报告。",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-70hz"
+        }
+      ]
+    },
+    {
+      "id": "oron2006-exp2-sham",
+      "paper_id": "16946145",
+      "doi": "10.1161/01.str.0000242775.14642.b8",
+      "title": "Low-level laser therapy applied transcranially to rats after induction of stroke significantly reduces long-term neurological deficits",
+      "author": "Oron",
+      "year": 2006,
+      "study_id": "oron-2006-stroke-function",
+      "label": "实验2 · 关灯对照（每组分析5只）",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-sham"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-sham"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "Light_Off",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "一次照射，每点2分钟、对侧两个位置；28天是随访，不是多次疗程。离体颅骨标定数值与在体实测分开；70Hz占空比和峰均口径未报告。",
+          "source_url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2",
+          "where": "方法实验2、Laser Treatment；PDF第2页；图3",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "oron2006-exp2-sham"
+        }
+      ]
+    },
+    {
+      "id": "wider2023-pig-750",
+      "paper_id": "38098060",
+      "doi": "10.1186/s13054-023-04745-7",
+      "title": "Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest",
+      "author": "Wider",
+      "year": 2023,
+      "study_id": "wider-2023-cardiac-arrest",
+      "label": "联合组 · 750nm组件（与另一波段同时；同一9只猪）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-750"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-750"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-750"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-750"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-750"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "750",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-750"
+        },
+        {
+          "field": "Power_mW",
+          "value": "1000",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "图4A：该波段总输出1W，换算为1000mW；不是单个二极管功率。",
+          "course_plan_id": "wider2023-pig-750"
+        },
+        {
+          "field": "Target",
+          "value": "完整头皮上方0.5cm",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-750"
+        },
+        {
+          "field": "Duration_min",
+          "value": "120",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "原文两小时，换算120分钟；未据此推定点亮口径。",
+          "course_plan_id": "wider2023-pig-750",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "恢复自主循环后开始；第4天评估",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-750"
+        },
+        {
+          "field": "Measurement_Type",
+          "value": "Behavioral",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-750"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同一联合组的两个波段组件，不是独立受试者组。每个二极管200mW/cm²与每个波段总输出1W分开；未从装置面积推算头皮或脑内剂量。另组温度图仅20分钟。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-750"
+        }
+      ]
+    },
+    {
+      "id": "wider2023-pig-950",
+      "paper_id": "38098060",
+      "doi": "10.1186/s13054-023-04745-7",
+      "title": "Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest",
+      "author": "Wider",
+      "year": 2023,
+      "study_id": "wider-2023-cardiac-arrest",
+      "label": "联合组 · 950nm组件（与另一波段同时；同一9只猪）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-950"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-950"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-950"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-950"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-950"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "950",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-950"
+        },
+        {
+          "field": "Power_mW",
+          "value": "1000",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "图4A：该波段总输出1W，换算为1000mW；不是单个二极管功率。",
+          "course_plan_id": "wider2023-pig-950"
+        },
+        {
+          "field": "Target",
+          "value": "完整头皮上方0.5cm",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-950"
+        },
+        {
+          "field": "Duration_min",
+          "value": "120",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "原文两小时，换算120分钟；未据此推定点亮口径。",
+          "course_plan_id": "wider2023-pig-950",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "恢复自主循环后开始；第4天评估",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-950"
+        },
+        {
+          "field": "Measurement_Type",
+          "value": "Behavioral",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-950"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同一联合组的两个波段组件，不是独立受试者组。每个二极管200mW/cm²与每个波段总输出1W分开；未从装置面积推算头皮或脑内剂量。另组温度图仅20分钟。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "方法NIR treatment and recovery、图4A、图5A",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-950"
+        }
+      ]
+    },
+    {
+      "id": "wider2023-pig-ca-control",
+      "paper_id": "38098060",
+      "doi": "10.1186/s13054-023-04745-7",
+      "title": "Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest",
+      "author": "Wider",
+      "year": 2023,
+      "study_id": "wider-2023-cardiac-arrest",
+      "label": "CA/CPR不照光对照（分组11，组织学9）",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-ca-control"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-ca-control"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-ca-control"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-ca-control"
+        },
+        {
+          "field": "Measurement_Type",
+          "value": "Behavioral",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-ca-control"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "不照光。假手术组没有经历心脏骤停，不能与CA/CPR不照光组混同。原文对两只动物结局表述不一致，不推算生存率。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-ca-control"
+        }
+      ]
+    },
+    {
+      "id": "wider2023-pig-sham-surgery",
+      "paper_id": "38098060",
+      "doi": "10.1186/s13054-023-04745-7",
+      "title": "Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest",
+      "author": "Wider",
+      "year": 2023,
+      "study_id": "wider-2023-cardiac-arrest",
+      "label": "假手术无骤停对照（10只）",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-sham-surgery"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-sham-surgery"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-sham-surgery"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-sham-surgery"
+        },
+        {
+          "field": "Measurement_Type",
+          "value": "Behavioral",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-sham-surgery"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "不照光。假手术组没有经历心脏骤停，不能与CA/CPR不照光组混同。原文对两只动物结局表述不一致，不推算生存率。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5",
+          "where": "方法分组及图5；第4天终点",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-pig-sham-surgery"
+        }
+      ]
+    },
+    {
+      "id": "wider2023-temperature-calibration",
+      "paper_id": "38098060",
+      "doi": "10.1186/s13054-023-04745-7",
+      "title": "Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest",
+      "author": "Wider",
+      "year": 2023,
+      "study_id": "wider-2023-cardiac-arrest",
+      "label": "独立穿透/测温标定（温度n=3；联合波段）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "独立急性标定：NIR tissue penetration and safety；图4C、D",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-temperature-calibration"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "独立急性标定：NIR tissue penetration and safety；图4C、D",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-temperature-calibration"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "独立急性标定：NIR tissue penetration and safety；图4C、D",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-temperature-calibration"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "750",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "独立急性标定：NIR tissue penetration and safety；图4C、D",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-temperature-calibration"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "950",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "独立急性标定：NIR tissue penetration and safety；图4C、D",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-temperature-calibration"
+        },
+        {
+          "field": "Temperature_Measured",
+          "value": "Yes",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "独立急性标定：NIR tissue penetration and safety；图4C、D",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-temperature-calibration"
+        },
+        {
+          "field": "Target",
+          "value": "完整头皮上的联合LED装置",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "独立急性标定：NIR tissue penetration and safety；图4C、D",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-temperature-calibration"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "图4独立动物标定，不是9只干预猪的治疗参数组。750/950nm联合照射，温度图仅观测0–20分钟；20分钟是测量窗口，不填入照射时长。皮层与海马未见显著温升。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4",
+          "where": "独立急性标定：NIR tissue penetration and safety；图4C、D",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "wider2023-temperature-calibration"
+        }
+      ]
     }
   ],
   "documents": {
@@ -59212,7 +60204,7 @@
       "identity_source": "original_pmc_article"
     }
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "source_editions": {
     "10.1007/s10103-025-04699-y": [
       "https://www.researchgate.net/profile/Masoud-Mehdizadeh-2/publication/396826645_Transcranial_photobiomodulation_improves_sleep_quality_reduces_daytime_sleepiness_and_modulates_delta_power_in_chronic_insomnia_a_randomized_controlled_trial/links/694bc4c027359023a00fb8dc/Transcranial-photobiomodulation-improves-sleep-quality-reduces-daytime-sleepiness-and-modulates-delta-power-in-chronic-insomnia-a-randomized-controlled-trial.pdf"

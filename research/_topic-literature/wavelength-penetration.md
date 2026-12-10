@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="wavelength-penetration"></div>
 <section class="topic-bibliography" aria-label="波长与光穿透相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">29 篇论文</p>
+<p data-topic-count aria-live="polite">31 篇论文</p>
 <div class="topic-papers">
 <article id="paper-257d9a6e4bd5cecfdcd5" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurom.2026.04.008">Auditory Cortex Photobiomodulation Ameliorates Tinnitus-like Behavior by Reversing Synaptic Excitation/Inhibition Imbalance in Mice.</a></h3>
@@ -119,6 +119,15 @@
 <a href="../library/record.html#paper-5a3409516e94d617">查看书目</a>
 </p>
 </article>
+<article id="paper-91e821e4affeb31120cc" class="topic-paper">
+<h3><a href="https://doi.org/10.1186/s13054-023-04745-7">Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest</a></h3>
+<p>2023 · Joseph M. Wider; Erin Gruley; Paul T. Morse · Critical Care</p>
+<p class="topic-doi">10.1186/s13054-023-04745-7</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-0b5b3738dc8bc757">查看书目</a> · <a href="../notes/posts/wider-2023-cardiac-arrest.html">论文笔记</a> · <a href="../library/tpbm/wider-2023-cardiac-arrest.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wider-2023-cardiac-arrest">加入对比</a>
+</p>
+<p>750/950nm联合器件与4cm海马光传输；输出值不是脑内实收值。</p>
+</article>
 <article id="paper-f1861b2d59e0353be408" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/jbio.202200260">The effects of transcranial laser photobiomodulation and neuromuscular electrical stimulation in the treatment of post-stroke dysfunctions.</a></h3>
 <p>2023 · Paolillo FR; Luccas GAA; Parizotto NA · J Biophotonics</p>
@@ -225,6 +234,15 @@
 <a href="../library/record.html#paper-aac81f9be3b1b1e6">查看书目</a>
 </p>
 <p>离体神经组织的透射测量把灰质与白质分开。</p>
+</article>
+<article id="paper-71440f505a39fafe9ba1" class="topic-paper">
+<h3><a href="https://doi.org/10.1161/01.str.0000242775.14642.b8">Low-level laser therapy applied transcranially to rats after induction of stroke significantly reduces long-term neurological deficits</a></h3>
+<p>2006 · A. Oron; U. Oron; J. Chen · Stroke</p>
+<p class="topic-doi">10.1161/01.str.0000242775.14642.b8</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-6873432ae5479f4e">查看书目</a> · <a href="../notes/posts/oron-2006-stroke-function.html">论文笔记</a> · <a href="../library/tpbm/oron-2006-stroke-function.html">参数与图表</a> · <a href="tpbm-compare.html?selected=oron-2006-stroke-function">加入对比</a>
+</p>
+<p>808nm大鼠卒中实验：离体颅骨透射标定与在体脑内测量分开。</p>
 </article>
 <article id="paper-701bf981e190a6c6f3da" class="topic-paper">
 <h3><a href="https://doi.org/10.1080/01495739708936691">A Numerical Simulation of the Diffusion of Near Infrared Light Through Brain Tissue.</a></h3>

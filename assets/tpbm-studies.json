@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "studies": [
     {
       "id": "tian-2016",
@@ -8904,6 +8904,228 @@
         }
       ],
       "interpretation": "低剂量对照仍出光；八个一分钟区块属于一次访视。小样本交替分配结果需要随机试验复核；未记录本批受试者温升实测。"
+    },
+    {
+      "id": "oron-2006-stroke-function",
+      "short": "Oron · 2006",
+      "year": 2006,
+      "title": "Low-level laser therapy applied transcranially to rats after induction of stroke significantly reduces long-term neurological deficits",
+      "title_zh": "照光后功能改善，梗死体积一定缩小吗？",
+      "doi": "10.1161/01.str.0000242775.14642.b8",
+      "fulltext": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf",
+      "journal": "Stroke",
+      "kind": "动物研究",
+      "questions": [
+        "ischemia-functional-recovery",
+        "wavelength-pulse",
+        "heat-control"
+      ],
+      "measures": [
+        "行为",
+        "组织学"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "连续光 / 脉冲光",
+      "reading": "期刊全文；方法及图2–3；参数以实验2为主",
+      "sources": {
+        "d": {
+          "label": "方法·实验2模型与组别；原刊PDF第2页",
+          "url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2"
+        },
+        "p": {
+          "label": "Laser Treatment·标定参数与温升；PDF第2页",
+          "url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2"
+        },
+        "r": {
+          "label": "图3A–C·第28天行为；PDF第3–4页",
+          "url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3"
+        },
+        "r1": {
+          "label": "实验1梗死体积、图2·治疗起点；PDF第3页",
+          "url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "实验2：18只雄性Wistar大鼠，三组各分析5只；永久MCAO",
+          "source": "d"
+        },
+        "design": {
+          "value": "实验2：关灯、CW、70 Hz三组；与实验1的4/24h起点比较分开",
+          "source": "d"
+        },
+        "wavelength": {
+          "value": "808 nm",
+          "source": "p"
+        },
+        "mode": {
+          "value": "连续光或70 Hz脉冲；占空比及脉冲峰均口径未列",
+          "source": "p"
+        },
+        "target": {
+          "value": "病灶对侧头部两个点",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "7.5 mW/cm²；按离体新鲜颅骨透射标定的脑组织水平",
+          "source": "p"
+        },
+        "spot": {
+          "value": "光纤端直径4 mm；不是脑内扩散光斑",
+          "source": "p"
+        },
+        "duration": {
+          "value": "每点2分钟；卒中后24h进行一次照射",
+          "source": "p"
+        },
+        "dose": {
+          "value": "每点0.9 J/cm²；同上述标定口径",
+          "source": "p"
+        },
+        "control": {
+          "value": "同样操作，激光不打开",
+          "source": "p"
+        },
+        "readout": {
+          "value": "mNSS、贴纸移除及组织学",
+          "source": "r"
+        },
+        "timing": {
+          "value": "实验2随访28天；不是28天照射疗程",
+          "source": "d"
+        }
+      },
+      "results": [
+        {
+          "text": "图3A：连续光组第28天mNSS为2.0±0.2，对照3.8±0.7，p<0.05；脉冲组该评分未达显著。",
+          "source": "r"
+        },
+        {
+          "text": "实验1梗死体积：对照10.8±2.5%，照光8.8±3.7%，无显著组间差异；不能与实验2拼作同一组。",
+          "source": "r1"
+        },
+        {
+          "text": "方法中约1°C硬膜下温升对应3.6 J/cm²的四倍剂量标定，不是治疗剂量0.9 J/cm²的实测温升。",
+          "source": "p"
+        }
+      ],
+      "interpretation": "组织体积与功能终点分开。两个模型、连续与脉冲组分别保留；4h与24h是不同组的开始时间，不能当作同一只动物的多次照射。"
+    },
+    {
+      "id": "wider-2023-cardiac-arrest",
+      "short": "Wider · 2023",
+      "year": 2023,
+      "title": "Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest",
+      "title_zh": "心脏复苏后，怎样同时看细胞保护和神经功能？",
+      "doi": "10.1186/s13054-023-04745-7",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/",
+      "journal": "Critical Care",
+      "kind": "动物研究",
+      "questions": [
+        "ischemia-functional-recovery",
+        "penetration",
+        "heat-control"
+      ],
+      "measures": [
+        "行为",
+        "组织学",
+        "脑内测温"
+      ],
+      "wavelengths": [
+        "750",
+        "950"
+      ],
+      "mode_filter": "未报告",
+      "reading": "全文与图4–5；细胞、离体酶及猪实验分开核对，补充材料未重核",
+      "sources": {
+        "d": {
+          "label": "方法·猪模型和复苏后NIR",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#:~:text=NIR%20treatment%20and%20recovery"
+        },
+        "p": {
+          "label": "图4A·各波段总功率与单二极管辐照度",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4"
+        },
+        "r": {
+          "label": "图5C、D·第4天细胞密度与神经评分",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5"
+        },
+        "temp": {
+          "label": "图4C、D·独立穿透与20分钟测温",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4"
+        },
+        "m": {
+          "label": "图2C、D·离体COX的波长响应",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig2"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "猪：假手术10、CA/CPR11、CA/CPR+NIR9；两只未达复苏，CA组织学终点9",
+          "source": "d"
+        },
+        "design": {
+          "value": "随机分组；神经评分盲法；另有独立穿透/测温和细胞实验",
+          "source": "d"
+        },
+        "wavelength": {
+          "value": "750 nm与950 nm联合；不作为两组独立受试者",
+          "source": "p"
+        },
+        "mode": {
+          "value": "LED；未明确报告连续或脉冲模式",
+          "source": "d"
+        },
+        "target": {
+          "value": "完整头皮上方0.5 cm，外涂甘油",
+          "source": "d"
+        },
+        "irradiance": {
+          "value": "每个二极管200 mW/cm²；每波段总输出1 W；不是海马实收值",
+          "source": "p"
+        },
+        "spot": {
+          "value": "装置总面积56 cm²；未把它当作单点光斑",
+          "source": "d"
+        },
+        "duration": {
+          "value": "恢复自主循环后照射2小时",
+          "source": "d"
+        },
+        "dose": {
+          "value": "未单列各位置实收能量密度；不由装置面积拼算脑内剂量",
+          "source": "d"
+        },
+        "control": {
+          "value": "CA/CPR不照光；另设无骤停的假手术组",
+          "source": "d"
+        },
+        "readout": {
+          "value": "海马神经元密度、神经缺损评分；另组穿透与温度",
+          "source": "r"
+        },
+        "timing": {
+          "value": "第4天组织与神经功能；温度图仅显示0–20分钟",
+          "source": "temp"
+        }
+      },
+      "results": [
+        {
+          "text": "图5C：神经元密度照光42,612±4,176、CA/CPR对照26,743±4,651 cells/mm³；p<0.05。",
+          "source": "r"
+        },
+        {
+          "text": "图5D：第4天NDS照光0.9±0.9、CA/CPR对照40.8±18.3；p<0.05。不是长期认知终点。",
+          "source": "r"
+        },
+        {
+          "text": "图4C：4 cm海马位置透射平均为无组织同距离的0.12%；图4D为n=3、0–20分钟测温，皮层和海马未见显著升温。",
+          "source": "temp"
+        }
+      ],
+      "interpretation": "该研究检验特定波长对过强线粒体呼吸的暂时抑制；不要把所有近红外光概括为增加代谢。图5按实际图版C/D定位；方法与结果对两只动物结局的表述不一致，不据此计算死亡率。独立20分钟测温不能代表整段两小时。"
     }
   ],
   "question_titles": {
@@ -8921,6 +9143,7 @@
     "stroke-functional-recovery": "卒中康复中，怎样判断照光带来的额外改善？",
     "combined-treatment": "联合干预比单独照光多带来什么？",
     "sleep-wake-timing": "同一套光照参数，用在睡眠和清醒时，结果一样吗？",
-    "tbi-wavelength-dose": "脑外伤动物实验比波长，光强应该在哪里匹配？"
+    "tbi-wavelength-dose": "脑外伤动物实验比波长，光强应该在哪里匹配？",
+    "ischemia-functional-recovery": "细胞保护能否转化为功能恢复？"
   }
 }

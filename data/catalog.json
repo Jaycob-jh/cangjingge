@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "topics": [
     {
       "id": "01",
@@ -13225,7 +13225,8 @@
         "02.09"
       ],
       "reading_status": "已编目",
-      "id": "paper-0b5b3738dc8bc757"
+      "id": "paper-0b5b3738dc8bc757",
+      "pmid": "38098060"
     },
     {
       "title": "MouseGAN++: Unsupervised Disentanglement and Contrastive Representation for Multiple MRI Modalities Synthesis and Structural Segmentation of Mouse Brain",
@@ -78042,6 +78043,38 @@
       "doi": "10.1126/science.1089910",
       "pmid": "14963333",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14963333/"
+    },
+    {
+      "id": "paper-cdee686434a0936b",
+      "title": "Recovery of sensorimotor function after experimental stroke correlates with restoration of resting-state interhemispheric functional connectivity.",
+      "authors": [
+        "van Meer MP",
+        "van der Marel K",
+        "Wang K",
+        "Otte WM",
+        "El Bouazati S",
+        "Roeling TA",
+        "Viergever MA",
+        "Berkelbach van der Sprenkel JW",
+        "Dijkhuizen RM"
+      ],
+      "year": 2010,
+      "doi": "10.1523/jneurosci.5709-09.2010",
+      "pmid": "20237267",
+      "journal": "Journal of Neuroscience",
+      "volume": "30",
+      "issue": "11",
+      "pages": "3964-3972",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.04",
+        "01.05",
+        "05",
+        "05.04"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20237267/"
     }
   ]
 }

@@ -1,0 +1,60 @@
+---
+title: "心脏复苏后，怎样同时看细胞保护和神经功能？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Wider · 2023 · 动物研究**
+
+Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest
+
+*Critical Care* · [DOI: 10.1186/s13054-023-04745-7](https://doi.org/10.1186/s13054-023-04745-7) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/)
+
+阅读范围：全文与图4–5；细胞、离体酶及猪实验分开核对，补充材料未重核。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=wider-2023-cardiac-arrest){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>猪：假手术10、CA/CPR11、CA/CPR+NIR9；两只未达复苏，CA组织学终点9<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#:~:text=NIR%20treatment%20and%20recovery" target="_blank" rel="noopener">方法·猪模型和复苏后NIR</a></dd></div>
+<div><dt>研究设计</dt><dd>随机分组；神经评分盲法；另有独立穿透/测温和细胞实验<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#:~:text=NIR%20treatment%20and%20recovery" target="_blank" rel="noopener">方法·猪模型和复苏后NIR</a></dd></div>
+<div><dt>波长</dt><dd>750 nm与950 nm联合；不作为两组独立受试者<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4" target="_blank" rel="noopener">图4A·各波段总功率与单二极管辐照度</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>LED；未明确报告连续或脉冲模式<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#:~:text=NIR%20treatment%20and%20recovery" target="_blank" rel="noopener">方法·猪模型和复苏后NIR</a></dd></div>
+<div><dt>照射位置</dt><dd>完整头皮上方0.5 cm，外涂甘油<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#:~:text=NIR%20treatment%20and%20recovery" target="_blank" rel="noopener">方法·猪模型和复苏后NIR</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>每个二极管200 mW/cm²；每波段总输出1 W；不是海马实收值<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4" target="_blank" rel="noopener">图4A·各波段总功率与单二极管辐照度</a></dd></div>
+<div><dt>光斑</dt><dd>装置总面积56 cm²；未把它当作单点光斑<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#:~:text=NIR%20treatment%20and%20recovery" target="_blank" rel="noopener">方法·猪模型和复苏后NIR</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>恢复自主循环后照射2小时<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#:~:text=NIR%20treatment%20and%20recovery" target="_blank" rel="noopener">方法·猪模型和复苏后NIR</a></dd></div>
+<div><dt>剂量</dt><dd>未单列各位置实收能量密度；不由装置面积拼算脑内剂量<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#:~:text=NIR%20treatment%20and%20recovery" target="_blank" rel="noopener">方法·猪模型和复苏后NIR</a></dd></div>
+<div><dt>对照怎么做</dt><dd>CA/CPR不照光；另设无骤停的假手术组<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#:~:text=NIR%20treatment%20and%20recovery" target="_blank" rel="noopener">方法·猪模型和复苏后NIR</a></dd></div>
+<div><dt>观察指标</dt><dd>海马神经元密度、神经缺损评分；另组穿透与温度<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5" target="_blank" rel="noopener">图5C、D·第4天细胞密度与神经评分</a></dd></div>
+<div><dt>测量时间</dt><dd>第4天组织与神经功能；温度图仅显示0–20分钟<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4" target="_blank" rel="noopener">图4C、D·独立穿透与20分钟测温</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图5C：神经元密度照光42,612±4,176、CA/CPR对照26,743±4,651 cells/mm³；p<0.05。（[图5C、D·第4天细胞密度与神经评分](https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5)）
+- 图5D：第4天NDS照光0.9±0.9、CA/CPR对照40.8±18.3；p<0.05。不是长期认知终点。（[图5C、D·第4天细胞密度与神经评分](https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5)）
+- 图4C：4 cm海马位置透射平均为无组织同距离的0.12%；图4D为n=3、0–20分钟测温，皮层和海马未见显著升温。（[图4C、D·独立穿透与20分钟测温](https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4)）
+
+## 对实验设计有什么用
+
+该研究检验特定波长对过强线粒体呼吸的暂时抑制；不要把所有近红外光概括为增加代谢。图5按实际图版C/D定位；方法与结果对两只动物结局的表述不一致，不据此计算死亡率。独立20分钟测温不能代表整段两小时。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+- [细胞保护能否转化为功能恢复？](../../research/questions/ischemia-functional-recovery.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="wider-2023-cardiac-arrest"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

@@ -74,6 +74,18 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/blanco-2017-executive-wcst.qmd) · [方法·交替照射与低剂量对照；作者稿第 5 页](https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=5) · [方法·设备与每处参数；作者稿第 6 页](https://img1.wsimg.com/blobby/go/55340658-f0c9-4b1d-8054-878c9898e2e6/downloads/Improving%20executive%20function%20using%20transcrania.pdf?ver=1705966881888#page=6)
 
+### Oron · 2006：四倍剂量的温升不能移给治疗组
+
+方法中约1°C硬膜下升温对应3.6 J/cm²，而治疗方案为每点0.9 J/cm²。
+
+[研究参数与结果](../../library/tpbm/oron-2006-stroke-function.qmd) · [Laser Treatment·标定参数与温升；PDF第2页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2)
+
+### Wider · 2023：短时测温只支持其实际观察窗口
+
+图4D为独立n=3、0–20分钟温度曲线，不能当作两小时治疗全程的温度记录。
+
+[研究参数与结果](../../library/tpbm/wider-2023-cardiac-arrest.qmd) · [图4C、D·独立穿透与20分钟测温](https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4)
+
 ## 做实验时看什么
 
 - 记录温度随时间的变化、测点与测量精度，不只报刺激前后各一个温度。
@@ -94,5 +106,7 @@ toc: true
 - [Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？](../../library/tpbm/stevens-2024-transmitted-dose.qmd)
 - [Liu · 2026：新生大鼠照光三天后，怎样分别测早期运动和成年期记忆？](../../library/tpbm/liu-2026-neonatal-hypoxia.qmd)
 - [Blanco · 2015/2017：照光后少犯错，是规则切换变好了吗？](../../library/tpbm/blanco-2017-executive-wcst.qmd)
+- [Oron · 2006：照光后功能改善，梗死体积一定缩小吗？](../../library/tpbm/oron-2006-stroke-function.qmd)
+- [Wider · 2023：心脏复苏后，怎样同时看细胞保护和神经功能？](../../library/tpbm/wider-2023-cardiac-arrest.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

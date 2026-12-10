@@ -84,4 +84,9 @@ page-layout: full
 从头表入射、颅骨内侧校准和单波长关灯对照三种设计读起。
 :::
 
+::: {.zk-card}
+### [细胞保护能否转化为功能恢复？](questions/ischemia-functional-recovery.qmd)
+把组织、行为、生存与网络随访分别比较，保留各自的动物和时间点。
+:::
+
 :::

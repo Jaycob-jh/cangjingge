@@ -1,0 +1,26 @@
+---
+title: "照光后功能改善，梗死体积一定缩小吗？"
+doi: "10.1161/01.str.0000242775.14642.b8"
+date: 2026-12-07
+categories: [经颅光刺激]
+---
+
+Oron 等，《Stroke》，2006-08-31 首发。阅读公开期刊原文，核对方法和图 2–3。本研究有两项大鼠永久性大脑中动脉阻塞实验；下面分别说明，参数组主要记录实验 2。
+
+## 怎么做
+
+实验 2 使用雄性 Wistar 大鼠，纳入 18 只，最终三组各分析 5 只。卒中后 24 小时，比较连续激光、70 Hz 脉冲激光与关灯对照。808 nm 光照在病灶对侧头部两个点，每点 2 分钟；7.5 mW/cm² 和 0.9 J/cm² 是按新鲜离体颅骨透射标定的脑组织水平，不是头皮入射值，也不是在体脑内实测。脉冲占空比未列明。[方法 · 原刊 PDF 第 2 页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2)
+
+## 关键结果
+
+**图 3A（实验 2）**：第 28 天，连续光组 mNSS 为 2.0 ± 0.2，对照 3.8 ± 0.7；分数越低表示神经缺损越少，差异 p < 0.05。脉冲组 mNSS 改善未达显著，但贴纸移除时间改善，说明不同功能测试也可能给出不同结果。
+
+**图 2（实验 1）**：24 小时后照射的组出现随访期神经评分改善，4 小时组没有相同结果。实验 1 的梗死体积为对照 10.8 ± 2.5%、照光 8.8 ± 3.7%，差异不显著。它与图 3 来自不同实验，不能拼成同一组数据。[图 2–3及结果 · PDF 第 3–4 页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3)
+
+方法报告约 1 °C 的硬膜下温升，使用的是 **3.6 J/cm²，四倍于治疗标定剂量**。这个温升不能挂到 0.9 J/cm² 组名下。
+
+## 对实验设计有什么用
+
+把梗死体积、组织标记、运动评分和具体任务分别设为终点，并保留组别与随访日期。4 小时和 24 小时是两组治疗起点，不是同一只动物接受两次疗程。
+
+[本期问题](../issues/2026-12-07-ischemia-protection-function.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/oron-2006-stroke-function.qmd) · [参数与结果](../../library/tpbm/oron-2006-stroke-function.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd)
