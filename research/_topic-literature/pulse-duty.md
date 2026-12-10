@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="pulse-duty"></div>
 <section class="topic-bibliography" aria-label="脉冲频率与占空比相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">19 篇论文</p>
+<p data-topic-count aria-live="polite">20 篇论文</p>
 <div class="topic-papers">
 <article id="paper-26e511b03ee613f10154" class="topic-paper">
 <h3><a href="https://doi.org/10.1186/s12984-026-02122-3">A specific transcranial near-infrared stimulation parameter combination targeting the motor cortex improves cortical excitability and hemodynamics</a></h3>
@@ -135,6 +135,15 @@
 <a href="../library/record.html#paper-4bb6d6b17fc2259f">查看书目</a> · <a href="../notes/posts/salehpour-2018-sleep-deprivation-memory.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2018-sleep-deprivation.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2018-sleep-deprivation">加入对比</a>
 </p>
 <p>睡眠剥夺动物研究：测记忆和海马组织，没有测恢复睡眠；原文剂量口径待核。</p>
+</article>
+<article id="paper-8ba67afe4b2449e43e15" class="topic-paper">
+<h3><a href="https://doi.org/10.21767/2171-6625.1000176">Photobiomodulation with Near Infrared Light Helmet in a Pilot, Placebo Controlled Clinical Trial in Dementia Patients Testing Memory and Cognition</a></h3>
+<p>2017 · M. H. Berman; J. P. Halper; T. W. Nichols · J Neurol Neurosci</p>
+<p class="topic-doi">10.21767/2171-6625.1000176</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-da1787330e75729d">查看书目</a> · <a href="../notes/posts/berman-2017-dementia-helmet.html">论文笔记</a> · <a href="../library/tpbm/berman-2017-dementia-helmet.html">参数与图表</a> · <a href="tpbm-compare.html?selected=berman-2017-dementia-helmet">加入对比</a>
+</p>
+<p>头盔 LED 原文列 10 Hz、50% 占空比，阵列与总数描述有出入。</p>
 </article>
 <article id="paper-518dc219cc3ddce65bec" class="topic-paper">
 <h3><a href="https://doi.org/10.1089/neu.2011.2062">Near infrared transcranial laser therapy applied at various modes to mice following traumatic brain injury significantly reduces long-term neurological deficits.</a></h3>

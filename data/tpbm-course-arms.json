@@ -13450,7 +13450,8 @@
           "source_review_required": false,
           "course_plan_id": "icbt2025-active"
         }
-      ]
+      ],
+      "study_id": "barrett-2025-icbt-add-on"
     },
     {
       "id": "icbt2025-sham",
@@ -13563,7 +13564,8 @@
           "course_plan_id": "icbt2025-sham",
           "durationBasis": "on"
         }
-      ]
+      ],
+      "study_id": "barrett-2025-icbt-add-on"
     },
     {
       "id": "bd2025-left",
@@ -36726,7 +36728,8 @@
           "source_review_required": false,
           "course_plan_id": "dementia2017-active"
         }
-      ]
+      ],
+      "study_id": "berman-2017-dementia-helmet"
     },
     {
       "id": "dementia2017-placebo",
@@ -36837,7 +36840,8 @@
           "source_review_required": false,
           "course_plan_id": "dementia2017-placebo"
         }
-      ]
+      ],
+      "study_id": "berman-2017-dementia-helmet"
     },
     {
       "id": "dementia2017-completion",
@@ -36904,7 +36908,8 @@
           "source_review_required": false,
           "course_plan_id": "dementia2017-completion"
         }
-      ]
+      ],
+      "study_id": "berman-2017-dementia-helmet"
     },
     {
       "id": "older2017-cognition",
@@ -37611,7 +37616,8 @@
           "source_review_required": false,
           "course_plan_id": "abm2016-left"
         }
-      ]
+      ],
+      "study_id": "disner-2016-attention-training"
     },
     {
       "id": "abm2016-right",
@@ -37722,7 +37728,8 @@
           "source_review_required": false,
           "course_plan_id": "abm2016-right"
         }
-      ]
+      ],
+      "study_id": "disner-2016-attention-training"
     },
     {
       "id": "abm2016-sham",
@@ -37835,7 +37842,8 @@
           "course_plan_id": "abm2016-sham",
           "durationBasis": "elapsed"
         }
-      ]
+      ],
+      "study_id": "disner-2016-attention-training"
     },
     {
       "id": "abm2016-followup",
@@ -37902,7 +37910,8 @@
           "source_review_required": false,
           "course_plan_id": "abm2016-followup"
         }
-      ]
+      ],
+      "study_id": "disner-2016-attention-training"
     },
     {
       "doi": "10.1007/s10103-012-1193-1",
@@ -59703,6 +59712,287 @@
           "course_plan_id": "wider2023-temperature-calibration"
         }
       ]
+    },
+    {
+      "id": "santos2019-active",
+      "paper_id": "30824206",
+      "doi": "10.1016/j.brs.2019.02.009",
+      "title": "Photobiomodulation in Parkinson's disease: A randomized controlled trial.",
+      "author": "Santos",
+      "year": 2019,
+      "study_id": "santos-2019-parkinson-walking",
+      "label": "主动照射",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "2",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "9",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "18",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active"
+        },
+        {
+          "field": "Duration_min",
+          "value": "9",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Target",
+          "value": "双侧太阳穴交替",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每次流程 9 分钟，6 个区块，各出光 60 秒；实际逐人出勤未列。",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-active"
+        }
+      ]
+    },
+    {
+      "id": "santos2019-brief-sham",
+      "paper_id": "30824206",
+      "doi": "10.1016/j.brs.2019.02.009",
+      "title": "Photobiomodulation in Parkinson's disease: A randomized controlled trial.",
+      "author": "Santos",
+      "year": 2019,
+      "study_id": "santos-2019-parkinson-walking",
+      "label": "短出光假刺激",
+      "emission": "brief",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-brief-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-brief-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-brief-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-brief-sham"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "2",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-brief-sham"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "9",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-brief-sham"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "18",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-brief-sham"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-brief-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "9",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-brief-sham",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Target",
+          "value": "双侧太阳穴交替",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-brief-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每次流程 9 分钟，6 个区块，各出光 5 秒；实际逐人出勤未列。",
+          "source_url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1",
+          "where": "原刊 PDF 第 1 页 · 照射方法",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "source_note": "",
+          "course_plan_id": "santos2019-brief-sham"
+        }
+      ]
     }
   ],
   "documents": {
@@ -60204,7 +60494,7 @@
       "identity_source": "original_pmc_article"
     }
   },
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "source_editions": {
     "10.1007/s10103-025-04699-y": [
       "https://www.researchgate.net/profile/Masoud-Mehdizadeh-2/publication/396826645_Transcranial_photobiomodulation_improves_sleep_quality_reduces_daytime_sleepiness_and_modulates_delta_power_in_chronic_insomnia_a_randomized_controlled_trial/links/694bc4c027359023a00fb8dc/Transcranial-photobiomodulation-improves-sleep-quality-reduces-daytime-sleepiness-and-modulates-delta-power-in-chronic-insomnia-a-randomized-controlled-trial.pdf"

@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">32 篇论文</p>
+<p data-topic-count aria-live="polite">35 篇论文</p>
 <div class="topic-papers">
 <article id="paper-257d9a6e4bd5cecfdcd5" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurom.2026.04.008">Auditory Cortex Photobiomodulation Ameliorates Tinnitus-like Behavior by Reversing Synaptic Excitation/Inhibition Imbalance in Mice.</a></h3>
@@ -77,6 +77,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html#paper-2b18497f0b9e73ce">查看书目</a> · <a href="../notes/posts/liu-2026-light-heat-finite-element.html">论文笔记</a> · <a href="../library/tpbm/liu-2026-photothermal-fem.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2026-photothermal-fem">加入对比</a>
 </p>
+</article>
+<article id="paper-d0fb52436787608a2546" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.bpsgos.2025.100449">Augmenting Internet-Based Cognitive Behavioral Therapy for Major Depressive Disorder With Transcranial Infrared Laser Stimulation</a></h3>
+<p>2025 · Barrett DW; Beevers CG; Gonzalez-Lima F · Biological psychiatry global open science</p>
+<p class="topic-doi">10.1016/j.bpsgos.2025.100449</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-10ec67e3e5634294">查看书目</a> · <a href="../notes/posts/barrett-2025-icbt-add-on.html">论文笔记</a> · <a href="../library/tpbm/barrett-2025-icbt-add-on.html">参数与图表</a> · <a href="tpbm-compare.html?selected=barrett-2025-icbt-add-on">加入对比</a>
+</p>
+<p>右前额照射与短时出光假刺激。表 2 面剂量的计算口径待核。</p>
 </article>
 <article id="paper-8ca253ba8ad2f23bf3c2" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/btm2.10727">Photobiomodulation improves functional recovery after mild traumatic brain injury.</a></h3>
@@ -203,6 +212,15 @@
 <a href="../library/record.html#paper-7cb00b971f39ec9f">查看书目</a> · <a href="../notes/posts/dmochowski-2020-light-fmri.html">论文笔记</a> · <a href="../library/tpbm/dmochowski-2020.html">参数与图表</a> · <a href="tpbm-compare.html?selected=dmochowski-2020">加入对比</a>
 </p>
 </article>
+<article id="paper-120626f72cffd0c72b7e" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.brs.2019.02.009">Photobiomodulation in Parkinson&#x27;s disease: A randomized controlled trial.</a></h3>
+<p>2019 · Santos L; Olmo-Aguado SD; Valenzuela PL · Brain stimulation</p>
+<p class="topic-doi">10.1016/j.brs.2019.02.009</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-a8f200bf2b429934">查看书目</a> · <a href="../notes/posts/santos-2019-parkinson-walking.html">论文笔记</a> · <a href="../library/tpbm/santos-2019-parkinson-walking.html">参数与图表</a> · <a href="tpbm-compare.html?selected=santos-2019-parkinson-walking">加入对比</a>
+</p>
+<p>对照各区块短时出光，未将其归入主动照射组。</p>
+</article>
 <article id="paper-523322e6d586debb4b93" class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.nph.6.2.025013">Transcranial photobiomodulation with 1064-nm laser modulates brain electroencephalogram rhythms</a></h3>
 <p>2019 · X. Wang; J. P. Dmochowski; L. Zeng · Neurophotonics</p>
@@ -245,6 +263,15 @@
 <a href="../library/record.html#paper-622870a2e5956ca4">查看书目</a>
 </p>
 <p>测量方法参考：光学脑成像中的温升，不是光刺激干预。</p>
+</article>
+<article id="paper-db6cfa1bb849534fbd00" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.brs.2016.05.009">Transcranial Laser Stimulation as Neuroenhancement for Attention Bias Modification in Adults with Elevated Depression Symptoms</a></h3>
+<p>2016 · S. G. Disner; C. G. Beevers; F. Gonzalez-Lima · Brain Stimul</p>
+<p class="topic-doi">10.1016/j.brs.2016.05.009</p>
+<p class="topic-paper-links">
+<a href="../library/record.html#paper-d91593e46ae4015d">查看书目</a> · <a href="../notes/posts/disner-2016-attention-training.html">论文笔记</a> · <a href="../library/tpbm/disner-2016-attention-training.html">参数与图表</a> · <a href="tpbm-compare.html?selected=disner-2016-attention-training">加入对比</a>
+</p>
+<p>主动光与右侧短时出光假刺激；图 3–4 关注训练初期的反应。</p>
 </article>
 <article id="paper-370704a5091c9eef2376" class="topic-paper">
 <h3><a href="https://doi.org/10.1161/strokeaha.114.005795">Transcranial laser therapy in acute stroke treatment: results of neurothera effectiveness and safety trial 3, a phase III clinical end point device trial</a></h3>

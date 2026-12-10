@@ -1,0 +1,58 @@
+---
+title: "Barrett 2025｜加光照的差异能维持到停照之后吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Barrett · 2025 · 临床**
+
+Augmenting Internet-Based Cognitive Behavioral Therapy for Major Depressive Disorder With Transcranial Infrared Laser Stimulation
+
+*Biological psychiatry global open science* · [DOI: 10.1016/j.bpsgos.2025.100449](https://doi.org/10.1016/j.bpsgos.2025.100449) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/)
+
+阅读范围：正式期刊全文；方法、表 2–3、图 2–3。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=barrett-2025-icbt-add-on){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>60 名重性抑郁障碍患者进入 iCBT，符合早期反应门槛的 40 人随机；主动 19、假刺激 21<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=TILS%20was%20administered" target="_blank" rel="noopener">方法 · Experimental Design</a></dd></div>
+<div><dt>研究设计</dt><dd>iCBT 前两周筛选早期反应者，第 3–6 周主动或假刺激，第 7–12 周继续 iCBT<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=TILS%20was%20administered" target="_blank" rel="noopener">方法 · Experimental Design</a></dd></div>
+<div><dt>波长</dt><dd>1064 nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Transcranial%20Infrared%20Laser%20Stimulation%20Parameters" target="_blank" rel="noopener">表 2 · 激光参数</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光；假刺激每分钟只短时出光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=5%20seconds" target="_blank" rel="noopener">方法 · 假刺激</a></dd></div>
+<div><dt>照射位置</dt><dd>右前额 Fp2<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Transcranial%20Infrared%20Laser%20Stimulation%20Parameters" target="_blank" rel="noopener">表 2 · 激光参数</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>表 2 报告 250 mW/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Transcranial%20Infrared%20Laser%20Stimulation%20Parameters" target="_blank" rel="noopener">表 2 · 激光参数</a></dd></div>
+<div><dt>光斑</dt><dd>表 2 报告照射区域直径 4 cm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Transcranial%20Infrared%20Laser%20Stimulation%20Parameters" target="_blank" rel="noopener">表 2 · 激光参数</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>第 3–6 周每周一次，每次 8 分钟；其余观察时间未照射<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=TILS%20was%20administered" target="_blank" rel="noopener">方法 · Experimental Design</a></dd></div>
+<div><dt>剂量</dt><dd>表 2 列 60 J/cm²，与整段 8 分钟按所列辐照度换算不一致；口径待核<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Transcranial%20Infrared%20Laser%20Stimulation%20Parameters" target="_blank" rel="noopener">表 2 · 激光参数</a></dd></div>
+<div><dt>对照怎么做</dt><dd>假刺激每个 60 秒区块出光 5 秒；iCBT 相同<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=5%20seconds" target="_blank" rel="noopener">方法 · 假刺激</a></dd></div>
+<div><dt>观察指标</dt><dd>自评抑郁量表，按有无照射的阶段分析<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Average%20QIDS-SR%20scores%20for%20the%202%20groups" target="_blank" rel="noopener">图 2–3 · 照射期与停照期</a></dd></div>
+<div><dt>测量时间</dt><dd>有光第 3–6 周、停光第 7–12 周；76% 为量表回复率<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=TILS%20was%20administered" target="_blank" rel="noopener">方法 · Experimental Design</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 2：照射期主动组抑郁分更低，d = 0.80，未校正 p = 0.016；停照期 p = 0.079。（[图 2–3 · 照射期与停照期](https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Average%20QIDS-SR%20scores%20for%20the%202%20groups)）
+- 图 3A：照射期周数 × 组别交互 p = 0.58，阶段均值差不支持两组下降速度不同。（[图 2–3 · 照射期与停照期](https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Average%20QIDS-SR%20scores%20for%20the%202%20groups)）
+
+## 对实验设计有什么用
+
+分别检验阶段均值、下降速度和停照后的效应。剂量字段保留原文数字和矛盾，暂不转成组级可筛选数值。
+
+## 接着读
+
+- [抑郁分数下降，怎样判断照光的额外作用？](../../research/questions/depression-controls.qmd)
+- [联合干预比单独照光多带来什么？](../../research/questions/combined-treatment.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="barrett-2025-icbt-add-on"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

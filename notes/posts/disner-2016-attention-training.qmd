@@ -1,0 +1,24 @@
+---
+title: "Disner 2016｜注意训练先有反应，照光的收益会更大吗？"
+date: 2026-12-09
+doi: "10.1016/j.brs.2016.05.009"
+categories: [经颅光刺激]
+---
+
+**阅读范围**　早期原始研究。期刊 DOI 对应的公开作者稿全文，核读方法、图 3–4 和结果。2016-05-24 在线。 PMID 27267860。
+
+## 怎么做
+
+51 名抑郁症状偏高的成人接受注意偏向训练，并随机分到左侧照光、右侧照光或右侧假刺激，分别 18、18 和 15 人。第 2 次训练有 45 人参加。一周、两周随访单独计数。主动光 1064 nm，文中方法报告 250 mW/cm²，假刺激每个 60 秒区块仅前 5 秒出光。
+
+## 结果怎么读
+
+图 3 用训练初期的注意偏向变化解释两周抑郁量表变化。光照组别 × 训练反应 × 时间的交互为 F(2,47) = 4.31、p = 0.01。去掉一个高影响观测后，右侧与左侧的交互差异不再显著（p = 0.18）。
+
+## 对实验设计有什么用
+
+在随机分组前测量训练反应，并预先指定它是否会改变干预效果。用处理不平衡用药与高影响观测的敏感性分析来检验侧别结论。
+
+[原文或正式摘要](https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/) · [返回本期](../issues/2026-12-09-depression-add-on.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/disner-2016-attention-training.qmd)
+
+[参数与结果](../../library/tpbm/disner-2016-attention-training.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)

@@ -1,0 +1,57 @@
+---
+title: "Disner 2016｜注意训练先有反应，照光的收益会更大吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Disner · 2016 · 临床**
+
+Transcranial Laser Stimulation as Neuroenhancement for Attention Bias Modification in Adults with Elevated Depression Symptoms
+
+*Brain Stimul* · [DOI: 10.1016/j.brs.2016.05.009](https://doi.org/10.1016/j.brs.2016.05.009) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/)
+
+阅读范围：期刊 DOI 对应 PMC 作者稿全文；方法、图 2–4。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=disner-2016-attention-training){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>51 名抑郁症状偏高成人，左、右、假刺激组分别 18、18、15 人<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=Participants%20completed%20two%20study%20sessions" target="_blank" rel="noopener">方法 · Procedure</a></dd></div>
+<div><dt>研究设计</dt><dd>注意偏向训练中随机加入左侧、右侧或假刺激<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=Participants%20completed%20two%20study%20sessions" target="_blank" rel="noopener">方法 · Procedure</a></dd></div>
+<div><dt>波长</dt><dd>1064 nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=The%20laser%20aperture%20has%20a%20diameter" target="_blank" rel="noopener">方法 · Low-Level Light Therapy，图 2</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>主动连续输出；按 60 秒区块交替两个位置<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=The%20laser%20aperture%20has%20a%20diameter" target="_blank" rel="noopener">方法 · Low-Level Light Therapy，图 2</a></dd></div>
+<div><dt>照射位置</dt><dd>左或右前额，每侧两个照射位置<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=The%20laser%20aperture%20has%20a%20diameter" target="_blank" rel="noopener">方法 · Low-Level Light Therapy，图 2</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>主动组 250 mW/cm²，输出 3.4 W<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=The%20laser%20aperture%20has%20a%20diameter" target="_blank" rel="noopener">方法 · Low-Level Light Therapy，图 2</a></dd></div>
+<div><dt>光斑</dt><dd>作者报告束斑面积 13.6 cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=The%20laser%20aperture%20has%20a%20diameter" target="_blank" rel="noopener">方法 · Low-Level Light Therapy，图 2</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>一次共 8 分钟，每处累计 4 分钟；计划两次，相隔 48 小时<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=The%20laser%20aperture%20has%20a%20diameter" target="_blank" rel="noopener">方法 · Low-Level Light Therapy，图 2</a></dd></div>
+<div><dt>剂量</dt><dd>主动组每照射位置 60 J/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=The%20laser%20aperture%20has%20a%20diameter" target="_blank" rel="noopener">方法 · Low-Level Light Therapy，图 2</a></dd></div>
+<div><dt>对照怎么做</dt><dd>右侧假刺激，每个 60 秒区块出光 5 秒<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=The%20laser%20aperture%20has%20a%20diameter" target="_blank" rel="noopener">方法 · Low-Level Light Therapy，图 2</a></dd></div>
+<div><dt>观察指标</dt><dd>注意偏向、CES-D 抑郁量表<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=Interaction%20between%20LLLT%20condition" target="_blank" rel="noopener">结果 · 图 3–4 和交互模型</a></dd></div>
+<div><dt>测量时间</dt><dd>第 1、2 周为量表随访；第二次实际出席左 17、右 16、假刺激 12 人<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=Of%20the%2051%20participants%20to%20complete" target="_blank" rel="noopener">结果 · Sample attrition</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 3–4：组别 × 训练反应 × 时间交互 F(2,47) = 4.31，p = 0.01；删除高影响观测后，右与左侧的交互差异 p = 0.18。（[结果 · 图 3–4 和交互模型](https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=Interaction%20between%20LLLT%20condition)）
+
+## 对实验设计有什么用
+
+训练初期反应可能修饰组间结果。固定预先分析方案，并检查用药不平衡与高影响值。
+
+## 接着读
+
+- [抑郁分数下降，怎样判断照光的额外作用？](../../research/questions/depression-controls.qmd)
+- [联合干预比单独照光多带来什么？](../../research/questions/combined-treatment.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="disner-2016-attention-training"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

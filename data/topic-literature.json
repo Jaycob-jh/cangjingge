@@ -115,6 +115,18 @@
         {
           "catalog_id": "paper-0b5b3738dc8bc757",
           "context": "独立n=3温度曲线只显示20分钟；主体治疗2小时。"
+        },
+        {
+          "catalog_id": "paper-d91593e46ae4015d",
+          "context": "主动光与右侧短时出光假刺激；图 3–4 关注训练初期的反应。"
+        },
+        {
+          "catalog_id": "paper-10ec67e3e5634294",
+          "context": "右前额照射与短时出光假刺激。表 2 面剂量的计算口径待核。"
+        },
+        {
+          "catalog_id": "paper-a8f200bf2b429934",
+          "context": "对照各区块短时出光，未将其归入主动照射组。"
         }
       ]
     },
@@ -299,6 +311,10 @@
         {
           "catalog_id": "paper-6873432ae5479f4e",
           "context": "连续光与70Hz脉冲；占空比未报告，不从频率补出。"
+        },
+        {
+          "catalog_id": "paper-da1787330e75729d",
+          "context": "头盔 LED 原文列 10 Hz、50% 占空比，阵列与总数描述有出入。"
         }
       ]
     },
@@ -531,6 +547,34 @@
         {
           "catalog_id": "paper-246cf59ae8a7abfb",
           "context": "摘要报告复苏后1小时内、24小时、约41小时三次处理；全文组级参数待核。"
+        },
+        {
+          "catalog_id": "paper-5b585897e27d19e1",
+          "context": "按预设认知终点检验差异，已读摘要。"
+        },
+        {
+          "catalog_id": "paper-d91593e46ae4015d",
+          "context": "计划两次，间隔 48 小时，随访不计入疗程。"
+        },
+        {
+          "catalog_id": "paper-10ec67e3e5634294",
+          "context": "第 3–6 周每周一次，停照后继续 iCBT；出勤和量表回复分开。"
+        },
+        {
+          "catalog_id": "paper-2eec82d85052dbc2",
+          "context": "序贯随机设计；具体阶段的组级参数待全文。"
+        },
+        {
+          "catalog_id": "paper-a8f200bf2b429934",
+          "context": "每周两次，9 周计划 18 次；表 1 区分最快步速和自选步速。"
+        },
+        {
+          "catalog_id": "paper-7a04da908cc453fc",
+          "context": "评估窗口 12 周，实际阶段和剂量待全文。"
+        },
+        {
+          "catalog_id": "paper-438bd23f11366b77",
+          "context": "摘要报告运动、光照及联合组；分组疗程待全文。"
         }
       ]
     },

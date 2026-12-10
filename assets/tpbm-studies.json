@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "studies": [
     {
       "id": "tian-2016",
@@ -1264,6 +1264,10 @@
         "r2": {
           "label": "图 1·画钟与连线",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8219492/#F1-ad-12-4-954"
+        },
+        "memory-t2": {
+          "label": "表 2 · 30 分钟延迟回忆",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8219492/#T2-ad-12-4-954"
         }
       },
       "fields": {
@@ -1320,6 +1324,10 @@
         {
           "text": "表1主动组MMSE由22.8升至27.6；表中p值是各组内前后检验。",
           "source": "r"
+        },
+        {
+          "text": "表 2：30 分钟延迟回忆主动组 3.4 → 5.6（组内 p = 0.015），假刺激组 1.0 → 2.0（组内 p = 0.31）。两组基线不同，表内组内 p 值不能直接用作组间干预效应。",
+          "source": "memory-t2"
         }
       ],
       "interpretation": "组内显著、对照不显著不能替代组间变化检验；睡眠数据来自照护日志，未用睡眠脑电。"
@@ -9126,6 +9134,402 @@
         }
       ],
       "interpretation": "该研究检验特定波长对过强线粒体呼吸的暂时抑制；不要把所有近红外光概括为增加代谢。图5按实际图版C/D定位；方法与结果对两只动物结局的表述不一致，不据此计算死亡率。独立20分钟测温不能代表整段两小时。"
+    },
+    {
+      "id": "berman-2017-dementia-helmet",
+      "short": "Berman · 2017",
+      "year": 2017,
+      "title": "Photobiomodulation with Near Infrared Light Helmet in a Pilot, Placebo Controlled Clinical Trial in Dementia Patients Testing Memory and Cognition",
+      "title_zh": "Berman 2017｜小样本里，认知分数提高说明什么？",
+      "doi": "10.21767/2171-6625.1000176",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459322/",
+      "journal": "J Neurol Neurosci",
+      "kind": "临床",
+      "questions": [
+        "repeated-clinical",
+        "wavelength-pulse"
+      ],
+      "measures": [
+        "认知",
+        "EEG"
+      ],
+      "wavelengths": [
+        "1060",
+        "1080"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "期刊公开作者稿；方法、图 3",
+      "sources": {
+        "m": {
+          "label": "方法 · 装置与照射程序",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459322/#:~:text=Experimental%20device%20and%20procedure"
+        },
+        "r": {
+          "label": "图 3 · 主动与假刺激个体前后测",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459322/#:~:text=Graphs%20comparing%20active%20and%20placebo%20scores"
+        },
+        "a": {
+          "label": "结果 · 样本与探索性统计",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459322/#:~:text=Any%20statistical%20analysis%20of%20a%20small%20pilot%20study"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "11 名认知下降参与者，文中列主动 6 人、对照 3 人、退出 2 人",
+          "source": "a"
+        },
+        "design": {
+          "value": "双盲安慰剂对照试验；公开作者稿未详述分配方法",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "1060–1080 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "LED，10 Hz，50% 占空比",
+          "source": "m"
+        },
+        "target": {
+          "value": "外戴头盔，覆盖头部；未报告具体脑内靶点",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "设备阵列描述不一致，不由标称阵列数推算总辐照度",
+          "source": "m"
+        },
+        "spot": {
+          "value": "头盔多阵列；单个点位的光斑口径未清楚报告",
+          "source": "m"
+        },
+        "duration": {
+          "value": "方案每日 6 分钟，连续 28 天",
+          "source": "m"
+        },
+        "dose": {
+          "value": "未核实可按组比较的头部实收剂量",
+          "source": "m"
+        },
+        "control": {
+          "value": "假刺激头盔；公开作者稿未详述出光与匹配设置",
+          "source": "m"
+        },
+        "readout": {
+          "value": "认知任务和 EEG；图 3 展示认知任务前后比较",
+          "source": "r"
+        },
+        "timing": {
+          "value": "干预前后测；单人实际完成次数未列",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 3 展示个体前后表现；下方统计出处报告，主动组 6 人有 3 人改善，探索性重复测量 p = 0.12。",
+          "source": "a"
+        },
+        {
+          "text": "图 3 的散点按个体呈现认知任务前后测；部分点重叠，结合正文核对参与者人数。",
+          "source": "r"
+        },
+        {
+          "text": "部分指标按接近显著的结果选取，应将结果视为探索，后续试验预先指定主要终点。",
+          "source": "a"
+        }
+      ],
+      "interpretation": "保留计划疗程与样本完成信息的区别。LED 阵列数存在矛盾，设备规模和剂量待核。"
+    },
+    {
+      "id": "disner-2016-attention-training",
+      "short": "Disner · 2016",
+      "year": 2016,
+      "title": "Transcranial Laser Stimulation as Neuroenhancement for Attention Bias Modification in Adults with Elevated Depression Symptoms",
+      "title_zh": "Disner 2016｜注意训练先有反应，照光的收益会更大吗？",
+      "doi": "10.1016/j.brs.2016.05.009",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/",
+      "journal": "Brain Stimul",
+      "kind": "临床",
+      "questions": [
+        "depression-controls",
+        "combined-treatment"
+      ],
+      "measures": [
+        "抑郁量表",
+        "注意偏向"
+      ],
+      "wavelengths": [
+        "1064"
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊 DOI 对应 PMC 作者稿全文；方法、图 2–4",
+      "sources": {
+        "m": {
+          "label": "方法 · Procedure",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=Participants%20completed%20two%20study%20sessions"
+        },
+        "p": {
+          "label": "方法 · Low-Level Light Therapy，图 2",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=The%20laser%20aperture%20has%20a%20diameter"
+        },
+        "r": {
+          "label": "结果 · 图 3–4 和交互模型",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=Interaction%20between%20LLLT%20condition"
+        },
+        "a": {
+          "label": "结果 · Sample attrition",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=Of%20the%2051%20participants%20to%20complete"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "51 名抑郁症状偏高成人，左、右、假刺激组分别 18、18、15 人",
+          "source": "m"
+        },
+        "design": {
+          "value": "注意偏向训练中随机加入左侧、右侧或假刺激",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "1064 nm",
+          "source": "p"
+        },
+        "mode": {
+          "value": "主动连续输出；按 60 秒区块交替两个位置",
+          "source": "p"
+        },
+        "target": {
+          "value": "左或右前额，每侧两个照射位置",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "主动组 250 mW/cm²，输出 3.4 W",
+          "source": "p"
+        },
+        "spot": {
+          "value": "作者报告束斑面积 13.6 cm²",
+          "source": "p"
+        },
+        "duration": {
+          "value": "一次共 8 分钟，每处累计 4 分钟；计划两次，相隔 48 小时",
+          "source": "p"
+        },
+        "dose": {
+          "value": "主动组每照射位置 60 J/cm²",
+          "source": "p"
+        },
+        "control": {
+          "value": "右侧假刺激，每个 60 秒区块出光 5 秒",
+          "source": "p"
+        },
+        "readout": {
+          "value": "注意偏向、CES-D 抑郁量表",
+          "source": "r"
+        },
+        "timing": {
+          "value": "第 1、2 周为量表随访；第二次实际出席左 17、右 16、假刺激 12 人",
+          "source": "a"
+        }
+      },
+      "results": [
+        {
+          "text": "图 3–4：组别 × 训练反应 × 时间交互 F(2,47) = 4.31，p = 0.01；删除高影响观测后，右与左侧的交互差异 p = 0.18。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "训练初期反应可能修饰组间结果。固定预先分析方案，并检查用药不平衡与高影响值。"
+    },
+    {
+      "id": "barrett-2025-icbt-add-on",
+      "short": "Barrett · 2025",
+      "year": 2025,
+      "title": "Augmenting Internet-Based Cognitive Behavioral Therapy for Major Depressive Disorder With Transcranial Infrared Laser Stimulation",
+      "title_zh": "Barrett 2025｜加光照的差异能维持到停照之后吗？",
+      "doi": "10.1016/j.bpsgos.2025.100449",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/",
+      "journal": "Biological psychiatry global open science",
+      "kind": "临床",
+      "questions": [
+        "depression-controls",
+        "combined-treatment"
+      ],
+      "measures": [
+        "抑郁量表"
+      ],
+      "wavelengths": [
+        "1064"
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式期刊全文；方法、表 2–3、图 2–3",
+      "sources": {
+        "m": {
+          "label": "方法 · Experimental Design",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=TILS%20was%20administered"
+        },
+        "p": {
+          "label": "表 2 · 激光参数",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Transcranial%20Infrared%20Laser%20Stimulation%20Parameters"
+        },
+        "r": {
+          "label": "图 2–3 · 照射期与停照期",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Average%20QIDS-SR%20scores%20for%20the%202%20groups"
+        },
+        "c": {
+          "label": "方法 · 假刺激",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=5%20seconds"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "60 名重性抑郁障碍患者进入 iCBT，符合早期反应门槛的 40 人随机；主动 19、假刺激 21",
+          "source": "m"
+        },
+        "design": {
+          "value": "iCBT 前两周筛选早期反应者，第 3–6 周主动或假刺激，第 7–12 周继续 iCBT",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "1064 nm",
+          "source": "p"
+        },
+        "mode": {
+          "value": "连续光；假刺激每分钟只短时出光",
+          "source": "c"
+        },
+        "target": {
+          "value": "右前额 Fp2",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "表 2 报告 250 mW/cm²",
+          "source": "p"
+        },
+        "spot": {
+          "value": "表 2 报告照射区域直径 4 cm",
+          "source": "p"
+        },
+        "duration": {
+          "value": "第 3–6 周每周一次，每次 8 分钟；其余观察时间未照射",
+          "source": "m"
+        },
+        "dose": {
+          "value": "表 2 列 60 J/cm²，与整段 8 分钟按所列辐照度换算不一致；口径待核",
+          "source": "p"
+        },
+        "control": {
+          "value": "假刺激每个 60 秒区块出光 5 秒；iCBT 相同",
+          "source": "c"
+        },
+        "readout": {
+          "value": "自评抑郁量表，按有无照射的阶段分析",
+          "source": "r"
+        },
+        "timing": {
+          "value": "有光第 3–6 周、停光第 7–12 周；76% 为量表回复率",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 2：照射期主动组抑郁分更低，d = 0.80，未校正 p = 0.016；停照期 p = 0.079。",
+          "source": "r"
+        },
+        {
+          "text": "图 3A：照射期周数 × 组别交互 p = 0.58，阶段均值差不支持两组下降速度不同。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "分别检验阶段均值、下降速度和停照后的效应。剂量字段保留原文数字和矛盾，暂不转成组级可筛选数值。"
+    },
+    {
+      "id": "santos-2019-parkinson-walking",
+      "short": "Santos · 2019",
+      "year": 2019,
+      "title": "Photobiomodulation in Parkinson's disease: A randomized controlled trial.",
+      "title_zh": "Santos 2019｜最快步速提高，日常步速也会提高吗？",
+      "doi": "10.1016/j.brs.2019.02.009",
+      "fulltext": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf",
+      "journal": "Brain stimulation",
+      "kind": "临床",
+      "questions": [
+        "parkinson-motor",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "步速",
+        "运动评分"
+      ],
+      "wavelengths": [
+        "670"
+      ],
+      "mode_filter": "间歇照射",
+      "reading": "期刊排版 Article in Press 正文；方法及表 1，未复核附录",
+      "sources": {
+        "m": {
+          "label": "原刊 PDF 第 1 页 · 分组与照射方法",
+          "url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1"
+        },
+        "r": {
+          "label": "原刊 PDF 第 2 页 · 表 1",
+          "url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=2"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "35 名帕金森病患者，主动 17、假刺激 18 人",
+          "source": "m"
+        },
+        "design": {
+          "value": "随机主动或短时照射假刺激，测试于药物起效时完成",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "670 nm LED",
+          "source": "m"
+        },
+        "mode": {
+          "value": "六个间歇区块，主动每区块照 60 秒，假刺激每区块照 5 秒",
+          "source": "m"
+        },
+        "target": {
+          "value": "交替双侧太阳穴",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "设备最高强度 60 mW/cm²；原文未明确报告每组实际照射面的辐照度",
+          "source": "m"
+        },
+        "spot": {
+          "value": "头部双侧；面积参数未在本轮核清",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每次 9 分钟，每周 2 次，9 周共计划 18 次",
+          "source": "m"
+        },
+        "dose": {
+          "value": "文中估算黑质 0.009375 J/cm²；头部入射剂量处有缺字，估值不作实测或组级剂量筛选",
+          "source": "m"
+        },
+        "control": {
+          "value": "假刺激每区块只出光 5 秒，两组戴眼罩",
+          "source": "m"
+        },
+        "readout": {
+          "value": "最快与自选步速、MDS-UPDRS 运动部分",
+          "source": "r"
+        },
+        "timing": {
+          "value": "末次之后 72–96 小时后测；两组分别有 2 人和 3 人缺后测",
+          "source": "r"
+        }
+      },
+      "results": [
+        {
+          "text": "表 1：最快 10 米用时主动组 4.9 → 4.3 秒，假刺激 5.0 → 5.0 秒，组间变化 p = 0.001。主要运动终点 p = 0.470，自选步速 p = 0.215。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "预先分层主要终点和多个次要终点。计划 18 次与每位患者实际出勤保持分开。"
     }
   ],
   "question_titles": {

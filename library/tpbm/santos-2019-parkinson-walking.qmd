@@ -1,0 +1,57 @@
+---
+title: "Santos 2019｜最快步速提高，日常步速也会提高吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Santos · 2019 · 临床**
+
+Photobiomodulation in Parkinson's disease: A randomized controlled trial.
+
+*Brain stimulation* · [DOI: 10.1016/j.brs.2019.02.009](https://doi.org/10.1016/j.brs.2019.02.009) · [阅读全文](https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf)
+
+阅读范围：期刊排版 Article in Press 正文；方法及表 1，未复核附录。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=santos-2019-parkinson-walking){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>35 名帕金森病患者，主动 17、假刺激 18 人<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1" target="_blank" rel="noopener">原刊 PDF 第 1 页 · 分组与照射方法</a></dd></div>
+<div><dt>研究设计</dt><dd>随机主动或短时照射假刺激，测试于药物起效时完成<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1" target="_blank" rel="noopener">原刊 PDF 第 1 页 · 分组与照射方法</a></dd></div>
+<div><dt>波长</dt><dd>670 nm LED<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1" target="_blank" rel="noopener">原刊 PDF 第 1 页 · 分组与照射方法</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>六个间歇区块，主动每区块照 60 秒，假刺激每区块照 5 秒<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1" target="_blank" rel="noopener">原刊 PDF 第 1 页 · 分组与照射方法</a></dd></div>
+<div><dt>照射位置</dt><dd>交替双侧太阳穴<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1" target="_blank" rel="noopener">原刊 PDF 第 1 页 · 分组与照射方法</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>设备最高强度 60 mW/cm²；原文未明确报告每组实际照射面的辐照度<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1" target="_blank" rel="noopener">原刊 PDF 第 1 页 · 分组与照射方法</a></dd></div>
+<div><dt>光斑</dt><dd>头部双侧；面积参数未在本轮核清<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1" target="_blank" rel="noopener">原刊 PDF 第 1 页 · 分组与照射方法</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每次 9 分钟，每周 2 次，9 周共计划 18 次<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1" target="_blank" rel="noopener">原刊 PDF 第 1 页 · 分组与照射方法</a></dd></div>
+<div><dt>剂量</dt><dd>文中估算黑质 0.009375 J/cm²；头部入射剂量处有缺字，估值不作实测或组级剂量筛选<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1" target="_blank" rel="noopener">原刊 PDF 第 1 页 · 分组与照射方法</a></dd></div>
+<div><dt>对照怎么做</dt><dd>假刺激每区块只出光 5 秒，两组戴眼罩<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=1" target="_blank" rel="noopener">原刊 PDF 第 1 页 · 分组与照射方法</a></dd></div>
+<div><dt>观察指标</dt><dd>最快与自选步速、MDS-UPDRS 运动部分<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=2" target="_blank" rel="noopener">原刊 PDF 第 2 页 · 表 1</a></dd></div>
+<div><dt>测量时间</dt><dd>末次之后 72–96 小时后测；两组分别有 2 人和 3 人缺后测<br><a href="https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=2" target="_blank" rel="noopener">原刊 PDF 第 2 页 · 表 1</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 表 1：最快 10 米用时主动组 4.9 → 4.3 秒，假刺激 5.0 → 5.0 秒，组间变化 p = 0.001。主要运动终点 p = 0.470，自选步速 p = 0.215。（[原刊 PDF 第 2 页 · 表 1](https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=2)）
+
+## 对实验设计有什么用
+
+预先分层主要终点和多个次要终点。计划 18 次与每位患者实际出勤保持分开。
+
+## 接着读
+
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+- [帕金森病运动改善，怎样分清光照与其他干预？](../../research/questions/parkinson-motor.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="santos-2019-parkinson-walking"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

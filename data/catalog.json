@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "topics": [
     {
       "id": "01",
@@ -78075,6 +78075,157 @@
       ],
       "reading_status": "摘要已读",
       "url": "https://pubmed.ncbi.nlm.nih.gov/20237267/"
+    },
+    {
+      "id": "paper-ec224564dd594c51",
+      "title": "Default mode network connectivity in stable vs progressive mild cognitive impairment.",
+      "authors": [
+        "Petrella JR",
+        "Sheldon FC",
+        "Prince SE",
+        "Calhoun VD",
+        "Doraiswamy PM"
+      ],
+      "year": 2011,
+      "doi": "10.1212/wnl.0b013e31820af94e",
+      "pmid": "21228297",
+      "journal": "Neurology",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.08",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21228297/",
+      "volume": "76",
+      "issue": "6",
+      "pages": "511-517"
+    },
+    {
+      "id": "paper-e9a84171b6fc9750",
+      "title": "Individualized fMRI connectivity defines signatures of antidepressant and placebo responses in major depression.",
+      "authors": [
+        "Zhao K",
+        "Xie H",
+        "Fonzo GA",
+        "Tong X",
+        "Carlisle N",
+        "Chidharom M",
+        "Etkin A",
+        "Zhang Y"
+      ],
+      "year": 2023,
+      "doi": "10.1038/s41380-023-01958-8",
+      "pmid": "36732585",
+      "journal": "Molecular psychiatry",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.01",
+        "05",
+        "05.01"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36732585/",
+      "volume": "28",
+      "issue": "6",
+      "pages": "2490-2499"
+    },
+    {
+      "id": "paper-a8f200bf2b429934",
+      "title": "Photobiomodulation in Parkinson's disease: A randomized controlled trial.",
+      "authors": [
+        "Santos L",
+        "Olmo-Aguado SD",
+        "Valenzuela PL",
+        "Winge K",
+        "Iglesias-Soler E",
+        "Argüelles-Luis J",
+        "Álvarez-Valle S",
+        "Parcero-Iglesias GJ",
+        "Fernández-Martínez A",
+        "Lucia A"
+      ],
+      "year": 2019,
+      "doi": "10.1016/j.brs.2019.02.009",
+      "pmid": "30824206",
+      "journal": "Brain stimulation",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30824206/",
+      "volume": "12",
+      "issue": "3",
+      "pages": "810-812"
+    },
+    {
+      "id": "paper-438bd23f11366b77",
+      "title": "Parkinson's disease, aerobic exercise and photobiomodulation: a randomised controlled trial.",
+      "authors": [
+        "Santos L",
+        "Burtscher J",
+        "de Taboada L"
+      ],
+      "year": 2026,
+      "doi": "10.1007/s00702-025-03050-7",
+      "pmid": "41171380",
+      "journal": "Journal of neural transmission (Vienna, Austria : 1996)",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41171380/",
+      "volume": "133",
+      "issue": "7",
+      "pages": "1379-1396"
+    },
+    {
+      "id": "paper-17750de48a0a4eda",
+      "title": "Brain structural and functional connectivity in Parkinson's disease with freezing of gait.",
+      "authors": [
+        "Canu E",
+        "Agosta F",
+        "Sarasso E",
+        "Volontè MA",
+        "Basaia S",
+        "Stojkovic T",
+        "Stefanova E",
+        "Comi G",
+        "Falini A",
+        "Kostic VS",
+        "Gatti R",
+        "Filippi M"
+      ],
+      "year": 2015,
+      "doi": "10.1002/hbm.22994",
+      "pmid": "26359798",
+      "journal": "Human brain mapping",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.03",
+        "01.05",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26359798/",
+      "volume": "36",
+      "issue": "12",
+      "pages": "5064-5078"
     }
   ]
 }

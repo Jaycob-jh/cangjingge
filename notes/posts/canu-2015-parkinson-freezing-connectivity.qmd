@@ -1,0 +1,22 @@
+---
+title: "Canu 2015｜冻结步态能用哪类网络指标追踪？"
+date: 2026-12-10
+doi: "10.1002/hbm.22994"
+categories: [fMRI 脑网络]
+---
+
+**阅读范围**　正式期刊 PDF，核读方法、图 3 和表 III，2015-09-11 在线。 PMID 26359798。
+
+## 怎么做
+
+3 T 主样本包括 22 名有冻结步态的帕金森病患者及 35 名健康对照，采集扩散 MRI 和静息态 fMRI。另一样本有无冻结患者的对照用于结构 MRI，不能当作图 3 的 fMRI 组间比较。
+
+## 结果怎么读
+
+图 3 和表 III 显示，患者在感觉运动、默认及视觉联合网络部分区域连接较低。感觉运动网络右侧中央前回簇 489 个体素，峰值 Z = 5.22，采用 FWE 校正。Z 是检验统计量，原研究没有观察到临床或认知特征与功能连接指标的显著关联。
+
+## 对实验设计有什么用
+
+后续干预可同时招募有与无冻结的帕金森病患者，固定用药和采集状态，同时记录冻结、步速及姿势稳定。影像变化应与行为变化分别报告。
+
+[原文或正式摘要](https://iris.hunimed.eu/retrieve/de164a8e-bd68-73f5-e053-d805fe0a7be4/2015%20Hum%20%20Brain%20Mapp.pdf#page=9) · [返回本期](../issues/2026-12-10-parkinson-walking-balance.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/canu-2015-parkinson-freezing-connectivity.qmd)

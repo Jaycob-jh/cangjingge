@@ -39,6 +39,7 @@ Transcranial Near Infrared Light Stimulations Improve Cognition in Patients with
 ## 结果怎么看
 
 - 表1主动组MMSE由22.8升至27.6；表中p值是各组内前后检验。（[表 1·认知前后评分](https://pmc.ncbi.nlm.nih.gov/articles/PMC8219492/#T1-ad-12-4-954)）
+- 表 2：30 分钟延迟回忆主动组 3.4 → 5.6（组内 p = 0.015），假刺激组 1.0 → 2.0（组内 p = 0.31）。两组基线不同，表内组内 p 值不能直接用作组间干预效应。（[表 2 · 30 分钟延迟回忆](https://pmc.ncbi.nlm.nih.gov/articles/PMC8219492/#T2-ad-12-4-954)）
 
 ## 对实验设计有什么用
 

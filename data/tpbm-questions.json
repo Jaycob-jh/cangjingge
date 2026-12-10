@@ -21,7 +21,8 @@
       "jagdeo-2012",
       "wu-2012-tbi-wavelengths",
       "stevens-2024-transmitted-dose",
-      "oron-2006-stroke-function"
+      "oron-2006-stroke-function",
+      "berman-2017-dementia-helmet"
     ],
     "evidence": [
       {
@@ -162,6 +163,14 @@
         "sources": [
           "p",
           "r"
+        ]
+      },
+      {
+        "study": "berman-2017-dementia-helmet",
+        "heading": "小样本里，认知分数提高说明什么？",
+        "text": "图 3 展示个体前后表现；筛选后的认知指标分析中，主动组 6 人有 3 人改善，重复测量 p = 0.12。",
+        "sources": [
+          "a"
         ]
       }
     ],
@@ -809,7 +818,9 @@
       "chaudhari-2023-pvt-repeated",
       "hassan-2026-chronic-stroke",
       "chen-2025-tbi-led",
-      "blivet-2022-head-abdomen"
+      "blivet-2022-head-abdomen",
+      "berman-2017-dementia-helmet",
+      "santos-2019-parkinson-walking"
     ],
     "evidence": [
       {
@@ -1045,6 +1056,22 @@
         "text": "比较联合设备与假设备，可以评估这套包含光和静磁场的干预。若想估计头部和腹部各自的贡献，需要增加单独照头和单独照腹两组，并控制静磁场等共同干预。",
         "sources": [
           "p",
+          "r"
+        ]
+      },
+      {
+        "study": "berman-2017-dementia-helmet",
+        "heading": "小样本里，认知分数提高说明什么？",
+        "text": "图 3 展示个体前后表现；筛选后的认知指标分析中，主动组 6 人有 3 人改善，重复测量 p = 0.12。",
+        "sources": [
+          "a"
+        ]
+      },
+      {
+        "study": "santos-2019-parkinson-walking",
+        "heading": "最快步速提高，日常步速也会提高吗？",
+        "text": "表 1：最快 10 米用时主动组 4.9 → 4.3 秒，假刺激 5.0 → 5.0 秒，组间变化 p = 0.001。主要运动终点 p = 0.470，自选步速 p = 0.215。",
+        "sources": [
           "r"
         ]
       }
@@ -1355,7 +1382,8 @@
       "moro-2013-mptp-strains",
       "herkes-2023-parkinson-helmet",
       "saltmarche-2025-parkinson-exercise",
-      "johnstone-2014-head-body"
+      "johnstone-2014-head-body",
+      "santos-2019-parkinson-walking"
     ],
     "evidence": [
       {
@@ -1391,6 +1419,14 @@
         "text": "保留遮光的远端照射对照，同步测靶区是否真的收到光。这样能检验远端效应，传递信号的组织和分子还需要单独验证。",
         "sources": [
           "p",
+          "r"
+        ]
+      },
+      {
+        "study": "santos-2019-parkinson-walking",
+        "heading": "最快步速提高，日常步速也会提高吗？",
+        "text": "表 1：最快 10 米用时主动组 4.9 → 4.3 秒，假刺激 5.0 → 5.0 秒，组间变化 p = 0.001。主要运动终点 p = 0.470，自选步速 p = 0.215。",
+        "sources": [
           "r"
         ]
       }
@@ -1443,7 +1479,9 @@
     "answer": "随机假刺激试验更直接估计光照的额外作用。ELATED-2 在两种分析中显示组间改善，但结果随缺失处理变化，完成者数量也较少。早期同顺序四人研究和近期单臂试验可补充可行性、疗程与耐受信息。",
     "studies": [
       "cassano-2015",
-      "cassano-2018-elated2"
+      "cassano-2018-elated2",
+      "disner-2016-attention-training",
+      "barrett-2025-icbt-add-on"
     ],
     "evidence": [
       {
@@ -1461,6 +1499,22 @@
         "sources": [
           "r",
           "b"
+        ]
+      },
+      {
+        "study": "disner-2016-attention-training",
+        "heading": "注意训练先有反应，照光的收益会更大吗？",
+        "text": "图 3–4：组别 × 训练反应 × 时间交互 F(2,47) = 4.31，p = 0.01；删除高影响观测后，右与左侧的交互差异 p = 0.18。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "barrett-2025-icbt-add-on",
+        "heading": "加光照的差异能维持到停照之后吗？",
+        "text": "图 2：照射期主动组抑郁分更低，d = 0.80，未校正 p = 0.016；停照期 p = 0.079。",
+        "sources": [
+          "r"
         ]
       }
     ],
@@ -1526,7 +1580,9 @@
       "kwon-2026-craving",
       "kazmi-2026-migraine",
       "blivet-2022-head-abdomen",
-      "cao-2025-head-abdomen"
+      "cao-2025-head-abdomen",
+      "disner-2016-attention-training",
+      "barrett-2025-icbt-add-on"
     ],
     "evidence": [
       {
@@ -1562,6 +1618,22 @@
         "text": "预先选定一个水迷宫主要指标，并直接检验两种照射位置的差值。两组分别与假刺激的显著性不同，不能据此判定两种位置之间有差异或等效。",
         "sources": [
           "p",
+          "r"
+        ]
+      },
+      {
+        "study": "disner-2016-attention-training",
+        "heading": "注意训练先有反应，照光的收益会更大吗？",
+        "text": "图 3–4：组别 × 训练反应 × 时间交互 F(2,47) = 4.31，p = 0.01；删除高影响观测后，右与左侧的交互差异 p = 0.18。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "barrett-2025-icbt-add-on",
+        "heading": "加光照的差异能维持到停照之后吗？",
+        "text": "图 2：照射期主动组抑郁分更低，d = 0.80，未校正 p = 0.016；停照期 p = 0.079。",
+        "sources": [
           "r"
         ]
       }

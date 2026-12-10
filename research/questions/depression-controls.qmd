@@ -26,6 +26,18 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/cassano-2018-elated2.qmd) · [图 4 与主终点三种分析](https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s013) · [分组猜测与盲法](https://pmc.ncbi.nlm.nih.gov/articles/PMC7864111/#s016)
 
+### Disner · 2016：注意训练先有反应，照光的收益会更大吗？
+
+图 3–4：组别 × 训练反应 × 时间交互 F(2,47) = 4.31，p = 0.01；删除高影响观测后，右与左侧的交互差异 p = 0.18。
+
+[研究参数与结果](../../library/tpbm/disner-2016-attention-training.qmd) · [结果 · 图 3–4 和交互模型](https://pmc.ncbi.nlm.nih.gov/articles/PMC5007141/#:~:text=Interaction%20between%20LLLT%20condition)
+
+### Barrett · 2025：加光照的差异能维持到停照之后吗？
+
+图 2：照射期主动组抑郁分更低，d = 0.80，未校正 p = 0.016；停照期 p = 0.079。
+
+[研究参数与结果](../../library/tpbm/barrett-2025-icbt-add-on.qmd) · [图 2–3 · 照射期与停照期](https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Average%20QIDS-SR%20scores%20for%20the%202%20groups)
+
 ## 做实验时看什么
 
 - 固定既有治疗、就诊频率和评估日程，随机比较真实与匹配假照射。
@@ -36,5 +48,7 @@ toc: true
 
 - [Cassano · 2015：早期抑郁试验怎样安排照射和假刺激？](../../library/tpbm/cassano-2015.qmd)
 - [Cassano 等 · 2018：同一项光照试验，为什么三种分析给出不同结果？](../../library/tpbm/cassano-2018-elated2.qmd)
+- [Disner · 2016：Disner 2016｜注意训练先有反应，照光的收益会更大吗？](../../library/tpbm/disner-2016-attention-training.qmd)
+- [Barrett · 2025：Barrett 2025｜加光照的差异能维持到停照之后吗？](../../library/tpbm/barrett-2025-icbt-add-on.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

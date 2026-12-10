@@ -1,0 +1,22 @@
+---
+title: "Petrella 2011｜默认网络能给记忆测验多提供多少信息？"
+date: 2026-12-08
+doi: "10.1212/wnl.0b013e31820af94e"
+categories: [fMRI 脑网络]
+---
+
+**阅读范围**　正式期刊 PDF，核读方法、图 2 和表 2。2011-01-12 在线首发。 PMID 21228297。
+
+## 怎么做
+
+68 人在面孔与姓名配对记忆任务中做 fMRI，包括 25 名对照、31 名轻度认知障碍受试者和 12 名阿尔茨海默病患者。轻度认知障碍组平均随访约 2.4 年。研究比较每个人的默认网络图与参考模板的吻合度。
+
+## 结果怎么读
+
+图 2 中，未转归组的平均模板吻合度高于转归组（p = 0.02）。轻度认知障碍人群中，该指标与临床功能变化相关（r = −0.40，p = 0.035）。纳入基线延迟回忆后，额外预测价值未建立。
+
+## 对实验设计有什么用
+
+先用基线记忆成绩建立参照模型，再检验 fMRI 是否提高预测效果。这个队列没有施加光刺激，可借鉴的是验证网络指标增量价值的做法。
+
+[原文或正式摘要](https://pmc.ncbi.nlm.nih.gov/articles/PMC3053179/#:~:text=GOF%20index%20differed) · [返回本期](../issues/2026-12-08-dementia-cognitive-endpoints.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/petrella-2011-dmn-prognosis.qmd)

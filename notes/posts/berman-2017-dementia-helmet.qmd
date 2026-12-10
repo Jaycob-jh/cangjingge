@@ -1,0 +1,24 @@
+---
+title: "Berman 2017｜小样本里，认知分数提高说明什么？"
+date: 2026-12-08
+doi: "10.21767/2171-6625.1000176"
+categories: [经颅光刺激]
+---
+
+**阅读范围**　原刊对应的公开作者稿 PDF，核读方法和图 3。2017-02-28 首发。 PMID 28593105。
+
+## 怎么做
+
+早期双盲试验纳入 11 名认知下降受试者，报告主动组 6 人、假刺激组 3 人和退出 2 人。装置段报告 1060–1080 nm LED，10 Hz、50% 占空比，每天 6 分钟，连续 28 天。这里是方案，不能填作每人实际完成次数。
+
+## 结果怎么读
+
+图 3 比较各参与者前测与后测。作者报告，在筛选出的指标分析中，6 名主动组参与者有 3 名改善，重复测量分析 p = 0.12。作者按接近显著挑选过部分指标。
+
+## 对实验设计有什么用
+
+先定一个主要终点并报告组间效应及置信区间。原文 LED 总数与阵列数乘每阵列数量有出入，放在设备参数待核栏。
+
+[原文或正式摘要](https://pmc.ncbi.nlm.nih.gov/articles/PMC5459322/#:~:text=Graphs%20comparing%20active%20and%20placebo%20scores) · [返回本期](../issues/2026-12-08-dementia-cognitive-endpoints.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/berman-2017-dementia-helmet.qmd)
+
+[参数与结果](../../library/tpbm/berman-2017-dementia-helmet.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)

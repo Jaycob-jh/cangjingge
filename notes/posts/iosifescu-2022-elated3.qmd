@@ -1,0 +1,24 @@
+---
+title: "Iosifescu 2022｜再随机化以后，光照有多大增益？"
+date: 2026-12-09
+doi: "10.4088/jcp.21m14226"
+categories: [经颅光刺激]
+---
+
+**阅读范围**　代表性原始研究。正式版摘要，2022-08-08 发布。 PMID 35950904。
+
+## 怎么做
+
+两中心双盲试验纳入重性抑郁障碍受试者，54 人招募、49 人进入分析。摘要报告双侧前额叶 830 nm 连续光、20 分钟、每周两次、每阶段六周。第 1 阶段假刺激无反应的 18 人进入第 2 阶段再随机。
+
+## 结果怎么读
+
+主动组较假刺激的变化差在 HDRS-17（p = 0.751）和 QIDS-C（p = 0.620）均未检出。该试验没有随机比较多个剂量，最低有效剂量仍待直接验证。
+
+## 对实验设计有什么用
+
+组别、再随机阶段和分析人群须分开。阶段计划与实际出勤待全文核对。
+
+[原文或正式摘要](https://www.psychiatrist.com/jcp/low-level-transcranial-photobiomodulation-depression/) · [返回本期](../issues/2026-12-09-depression-add-on.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/iosifescu-2022-elated3.qmd)
+
+[剂量与疗程](../../research/topic-dose-course.qmd)

@@ -104,6 +104,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/oron-2006-stroke-function.qmd) · [Laser Treatment·标定参数与温升；PDF第2页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2) · [图3A–C·第28天行为；PDF第3–4页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3)
 
+### Berman · 2017：小样本里，认知分数提高说明什么？
+
+图 3 展示个体前后表现；筛选后的认知指标分析中，主动组 6 人有 3 人改善，重复测量 p = 0.12。
+
+[研究参数与结果](../../library/tpbm/berman-2017-dementia-helmet.qmd) · [结果 · 样本与探索性统计](https://pmc.ncbi.nlm.nih.gov/articles/PMC5459322/#:~:text=Any%20statistical%20analysis%20of%20a%20small%20pilot%20study)
+
 ## 做实验时看什么
 
 - 波长、波形、峰值功率、平均功率、占空比和总能量分别记录；只写“40 Hz”不够。
@@ -129,5 +135,6 @@ toc: true
 - [Wu · 2012：头表剂量相同，四种波长在脑外伤小鼠中的结果如何？](../../library/tpbm/wu-2012-tbi-wavelengths.qmd)
 - [Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？](../../library/tpbm/stevens-2024-transmitted-dose.qmd)
 - [Oron · 2006：照光后功能改善，梗死体积一定缩小吗？](../../library/tpbm/oron-2006-stroke-function.qmd)
+- [Berman · 2017：Berman 2017｜小样本里，认知分数提高说明什么？](../../library/tpbm/berman-2017-dementia-helmet.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)
