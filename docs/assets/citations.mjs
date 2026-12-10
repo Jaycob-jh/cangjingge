@@ -1,0 +1,64 @@
+let catalogPromise;
+export function loadCatalog() {
+  if (!catalogPromise) {
+    catalogPromise = fetch(new URL('catalog.json', import.meta.url)).then(response => {
+      if (!response.ok) throw Error('目录暂未载入');
+      return response.json();
+    }).catch(error => { catalogPromise = undefined; throw error; });
+  }
+  return catalogPromise;
+}
+
+export function recordStage(record, links = []) {
+  const stored = record.reading_status;
+  if (!['已编目', '摘要已读'].includes(stored)) return stored;
+  if (links.some(link => link.kind === 'study')) return '全文已读';
+  return stored === '已编目' && links.some(link => link.kind === 'note') ? '有论文笔记' : stored;
+}
+
+const types = {book:'book', 'edited-book':'book', bookSection:'incollection','book-chapter':'incollection',thesis:'phdthesis',dissertation:'phdthesis',report:'techreport',manual:'manual',preprint:'misc','posted-content':'misc'};
+const articles = ['article','journalArticle','journal-article','correction'];
+export function bibtex(r) {
+  const type = types[r.type] || (articles.includes(r.type) ? 'article' : 'misc');
+  const fields = {title:r.title,author:r.authors?.join(' and '),year:r.year,
+    [type === 'incollection' ? 'booktitle' : 'journal']:r.journal,volume:r.volume,
+    number:r.issue,pages:r.pages,doi:r.doi,url:r.doi ? 'https://doi.org/' + r.doi : r.url};
+  const entries = Object.entries(fields).filter(([, value]) => value).map(([key, value]) => {
+    const safe = String(value).replace(/[{}%&#_$]/g, ch => '\\' + ch);
+    return '  ' + key + ' = {' + (key === 'title' ? '{'+safe+'}' : safe) + '}';
+  });
+  return '@' + type + '{' + r.id + ',\n' + entries.join(',\n') + '\n}';
+}
+export function textCitation(r) {
+  const location = [r.journal, r.year, (r.volume || '') + (r.issue ? '('+r.issue+')' : '')].filter(Boolean).join(', ');
+  const authors = r.authors || [];
+  const byline = authors.slice(0,3).join(', ') + (authors.length > 3 ? ', et al' : '');
+  const marker = articles.includes(r.type) ? 'J' :
+    ({book:'M','edited-book':'M',bookSection:'M','book-chapter':'M',thesis:'D',dissertation:'D',report:'R',preprint:'EB/OL','posted-content':'EB/OL'})[r.type];
+  const title = marker ? r.title.replace(/[.。]+$/,'')+'['+marker+']' : r.title;
+  return [byline, title, location + (r.pages ? ': '+r.pages : '')].filter(Boolean)
+    .map(value => String(value).replace(/[.。]+$/,'')).join('. ') + '.'
+    + (r.doi ? ' https://doi.org/' + r.doi : r.url ? ' ' + r.url : '');
+}
+export function citationTools(record) {
+  const nav = document.createElement('div');
+  nav.className = 'record-citations';
+  const status = document.createElement('span');
+  status.setAttribute('role','status');
+  for (const [label,format] of [['复制文本引用',textCitation],['复制 BibTeX',bibtex]]) {
+    const button = document.createElement('button');
+    button.type='button'; button.textContent=label;
+    button.addEventListener('click', async () => {
+      const text = format(record);
+      try { await navigator.clipboard.writeText(text); status.textContent='已复制'; }
+      catch {
+        const box = document.createElement('textarea');
+        box.value=text; box.readOnly=true; box.setAttribute('aria-label',label);
+        status.replaceChildren('请选择并复制引用',box); box.select();
+      }
+    });
+    nav.append(button);
+  }
+  nav.append(status);
+  return nav;
+}

@@ -33,7 +33,7 @@ Li 等 · *Brain Stimulation* · 2024
 :::: {.zk-grid .zk-home-links}
 ::: {.zk-card}
 ### [查研究证据](research/ask.qmd)
-输入问题，查实验组、研究结果和原文出处。
+输入经颅光刺激问题，查实验组、研究结果和原文出处。
 :::
 
 ::: {.zk-card}
@@ -49,6 +49,10 @@ Li 等 · *Brain Stimulation* · 2024
 
 ## 按方向浏览
 
-[经颅光刺激](research/tpbm.qmd) · [经颅磁刺激](library/index.html?topic=02&subtopic=02.02) · [经颅电刺激](library/index.html?topic=02&subtopic=02.03) · [fMRI 与脑网络](library/index.html?topic=01) · [脑电与认知](research/eeg-cognition.qmd)
+- [经颅光刺激](research/tpbm.qmd) · 查实验组参数、原文图表，比较照射方案。
+- [经颅磁刺激](research/history-tms.qmd) · 从运动诱发电位、TBS 读到临床靶点。[浏览磁刺激文献](library/index.html?topic=02&subtopic=02.02)
+- [经颅电刺激](research/history-tes.qmd) · 读直流、交流刺激和电场研究。[浏览电刺激文献](library/index.html?topic=02&subtopic=02.03)
+- [fMRI 与脑网络](research/history-brain-networks.qmd) · 读网络发现史和[单篇笔记](notes/index.html#category=fMRI%20脑网络)。
+- [脑电与认知](research/eeg-cognition.qmd) · 读注意、运动想象与脑电解码研究。
 
 有论文、笔记或勘误想分享？[查看提交方式](join/index.qmd)。

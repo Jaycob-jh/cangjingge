@@ -3,6 +3,8 @@ title: "头盔和腹带一起开，能分清哪处照光有用吗？"
 doi: "10.3233/jad-220467"
 date: 2026-12-04
 categories: [经颅光刺激]
+description: "表 5 中，8 周时 ADAS-Cog 总分变化的组间比较为 p = 0.488，有可配对数据的患者为 20 人和 23 人。理解分项的组间比较为 p = 0.029。"
+subtitle: "原文发表于 2022 年"
 ---
 
 Blivet 等，2022-09-26 首发于《Journal of Alzheimer's disease : JAD》。阅读期刊原文的公开全文，核对设备表 1、出勤表 4 和结果表 5。

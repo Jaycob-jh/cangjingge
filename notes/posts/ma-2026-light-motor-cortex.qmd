@@ -4,6 +4,7 @@ title: "810 nm 和 1064 nm 光刺激，运动皮层有什么反应？"
 date: 2026-11-06
 description: "22 名健康参与者接受四种主动刺激和一种假刺激，研究比较了运动诱发电位、血氧与手指动作。"
 categories: [经颅光刺激]
+subtitle: "原文发表于 2026 年"
 ---
 
 Ma 等 · *Journal of NeuroEngineering and Rehabilitation* · 2026 · 已接收稿全文阅读

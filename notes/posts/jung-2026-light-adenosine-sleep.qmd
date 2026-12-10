@@ -4,6 +4,7 @@ title: "光刺激、腺苷和睡眠，动物与人体分别测了什么？"
 date: 2026-11-06
 description: "小鼠实验测脑内腺苷和睡眠脑电，人体试验看失眠症状和入睡时间。"
 categories: [经颅光刺激]
+subtitle: "原文发表于 2026 年"
 ---
 
 Jung 等 · *Molecular Psychiatry* · 2026 年 9 月 · 近期研究 · 全文核对

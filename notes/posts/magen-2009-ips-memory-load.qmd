@@ -2,6 +2,8 @@
 title: "顶叶 BOLD 随负荷增加，还能说明记住了更多吗？"
 date: 2026-11-12
 categories: [fMRI 脑网络]
+description: "图 2C 中，呈现项目数从 5 到 7 时，行为容量 K 未再明显增加（t₁₁ = 0.5，p > 0.6），而上部顶内沟在保持期的 BOLD 继续升高（t₁₁ = 1.9，单尾 p < 0.05）。"
+subtitle: "原文发表于 2009 年"
 ---
 
 Magen 等 · 2009-02-14 在线 · [DOI 10.1016/j.neuropsychologia.2009.02.015](https://doi.org/10.1016/j.neuropsychologia.2009.02.015) · PMID 19428411

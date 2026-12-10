@@ -59,7 +59,7 @@ class ReadingLinks(unittest.TestCase):
         links = result['records']['paper']
         self.assertEqual({x['kind'] for x in links}, {'study', 'compare', 'note', 'topic', 'question'})
         self.assertEqual(len(links), 5)
-        self.assertTrue(any(x['href'] == 'library/record.html#paper' for x in result['studies']['study']))
+        self.assertTrue(any(x['href'] == 'library/record.html?id=paper' for x in result['studies']['study']))
         self.assertFalse(any('unrelated' in x['href'] for x in links))
 
 

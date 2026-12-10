@@ -3,6 +3,9 @@ project:
   output-dir: docs
   resources:
     - "my-research/**"
+    - "assets/site-dark.css"
+    - "assets/site-tools.js"
+    - "assets/citations.mjs"
     - "assets/catalog.js"
     - "assets/catalog-search.mjs"
     - "assets/catalog-evidence.mjs"
@@ -60,7 +63,7 @@ website:
         href: index.qmd
       - text: "查文献"
         href: library/index.qmd
-      - text: "查研究证据"
+      - text: "查光刺激证据"
         href: research/ask.qmd
       - text: "论文笔记"
         href: notes/index.qmd
@@ -89,7 +92,10 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: cosmo
+      dark: darkly
+    include-after-body: assets/site-footer.html
     css: assets/styles.css
     lang: zh
     toc: true

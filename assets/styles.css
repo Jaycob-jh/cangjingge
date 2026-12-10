@@ -1,3 +1,4 @@
+@import url("site-dark.css");
 /* 藏经阁 v0.1 — 自包含样式，不需要付费字体或第三方 CDN */
 :root {
   --zk-ink: #172b3e;
@@ -563,3 +564,15 @@ main.content .btn-outline-primary {
 .zk-catalog-controls :focus-visible, .topic-search input:focus-visible { outline-color: var(--figure-teal-text); }
 .zk-home-intro .btn-outline-secondary { color: var(--figure-navy); border-color: var(--figure-navy); }
 .zk-home-intro .btn-outline-secondary:hover { background: var(--figure-navy); color: white; }
+.catalog-search-jump:not([hidden]) {display:block;padding:.6rem 1rem;background:var(--zk-tint);overflow-wrap:anywhere}
+.record-citations {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}
+.record-citations button,.extra-topics summary {background:var(--zk-tint);color:var(--zk-ink);border:1px solid var(--zk-border);border-radius:.4rem;padding:.25rem .6rem;cursor:pointer}
+.extra-topics[open] {flex-basis:100%}
+.extra-topics[open] a {display:inline-block;margin:.25rem}
+.form-select {appearance:none}
+.quarto-listing .listing-category,.quarto-title .quarto-category {text-transform:none}
+.quarto-listing-container-grid .listing-item-img-placeholder {display:none}
+
+.library-category {display:inline-block;padding:.16rem .5rem;border:1px solid var(--zk-border);border-radius:.4rem;font-size:.8rem}
+.list-citation-tools {display:inline-block;vertical-align:top}
+.list-citation-tools summary {cursor:pointer}

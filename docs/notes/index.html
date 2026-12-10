@@ -45,10 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e450a569252bbbf2281781a51a0a7505.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e450a569252bbbf2281781a51a0a7505.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-756296ac877d0ecaedad8a78ea5ecc5d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e450a569252bbbf2281781a51a0a7505.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -143,7 +147,169 @@ window.Quarto = {
 <meta property="og:site_name" content="藏经阁 Cangjingge">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -170,7 +336,7 @@ window.Quarto = {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../research/ask.html"> 
-<span class="menu-text">查研究证据</span></a>
+<span class="menu-text">查光刺激证据</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="../notes/index.html" aria-current="page"> 
@@ -209,6 +375,7 @@ window.Quarto = {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="切换深色模式"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -220,6 +387,7 @@ window.Quarto = {
     
 <!-- main -->
 <main class="content column-page" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -297,7 +465,7 @@ window.Quarto = {
     </div>
 </div>
 <div class="list grid quarto-listing-cols-2">
-<div class="g-col-1" data-index="0" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796832000000" data-listing-file-modified-sort="1796884634893" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="16">
+<div class="g-col-1" data-index="0" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796832000000" data-listing-file-modified-sort="1796907785601" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="16">
 <a href="../notes/posts/battesha-2025-parkinson-balance.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -306,7 +474,7 @@ window.Quarto = {
 Battesha 2025｜平衡改善需要哪一种对照？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　近年代表性原始研究。期刊正式摘要，2025-10-20 在线。 PMID 41114920。
+<p>摘要报告实验组稳定极限与功能水平有利变化（p &lt; 0.05），未列完整组间效应量或各组读数。常规治疗作为对照，光刺激的期待效应与额外接触时间仍需假刺激设计帮助区分。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -319,7 +487,7 @@ Battesha 2025｜平衡改善需要哪一种对照？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796832000000" data-listing-file-modified-sort="1796885127805" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
+<div class="g-col-1" data-index="1" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796832000000" data-listing-file-modified-sort="1796907785603" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
 <a href="../notes/posts/canu-2015-parkinson-freezing-connectivity.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -328,7 +496,7 @@ Battesha 2025｜平衡改善需要哪一种对照？
 Canu 2015｜冻结步态能用哪类网络指标追踪？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　正式期刊 PDF，核读方法、图 3 和表 III，2015-09-11 在线。 PMID 26359798。
+<p>图 3 和表 III 显示，患者在感觉运动、默认及视觉联合网络部分区域连接较低。感觉运动网络右侧中央前回簇 489 个体素，峰值 Z = 5.22，采用 FWE 校正。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -341,7 +509,7 @@ Canu 2015｜冻结步态能用哪类网络指标追踪？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796832000000" data-listing-file-modified-sort="1796884634894" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="72">
+<div class="g-col-1" data-index="2" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796832000000" data-listing-file-modified-sort="1796907785656" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="72">
 <a href="../notes/posts/santos-2019-parkinson-walking.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -350,7 +518,7 @@ Canu 2015｜冻结步态能用哪类网络指标追踪？
 Santos 2019｜最快步速提高，日常步速也会提高吗？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　早期随机研究。读取公开的期刊排版 Article in Press 正文与表 1，补充材料未核。PubMed 记录 2019-02-20 在线，5–6 月编入卷期。 PMID 30824206。
+<p>表 1 中，主动组最快速度下的 10 米用时从 4.9 秒降到 4.3 秒，假刺激组为 5.0 秒到 5.0 秒，组间变化比较 p = 0.001。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -363,7 +531,7 @@ Santos 2019｜最快步速提高，日常步速也会提高吗？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796832000000" data-listing-file-modified-sort="1796884634894" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="24">
+<div class="g-col-1" data-index="3" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796832000000" data-listing-file-modified-sort="1796907785657" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="24">
 <a href="../notes/posts/santos-2025-parkinson-exercise.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -372,7 +540,7 @@ Santos 2019｜最快步速提高，日常步速也会提高吗？
 Santos 2025｜运动加光照，两种收益能相加吗？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　近年原始研究补位。期刊正式摘要，2025-10-31 首发，2026 年 7 月编入卷期。 PMID 41171380。
+<p>摘要报告运动的改善主要见于运动评分与步行，光照信号见于姿势测量。联合组未观察到加成或协同。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -385,7 +553,7 @@ Santos 2025｜运动加光照，两种收益能相加吗？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="4" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796745600000" data-listing-file-modified-sort="1796884634892" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="65">
+<div class="g-col-1" data-index="4" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796745600000" data-listing-file-modified-sort="1796907785600" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="65">
 <a href="../notes/posts/barrett-2025-icbt-add-on.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -394,7 +562,7 @@ Santos 2025｜运动加光照，两种收益能相加吗？
 Barrett 2025｜加光照的差异能维持到停照之后吗？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　近年原始研究补位。正式版开放全文，核读表 2–3 及图 2–3，2025-01-09 在线。 PMID 39990627。
+<p>图 2 中，照射期主动组自评抑郁分更低（d = 0.80，未校正 p = 0.016），停照期组间 p = 0.079。图 3A 的照射期周数 × 组别交互 p = 0.58，图 2 的阶段均值差不能解释为下降更快。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -407,7 +575,7 @@ Barrett 2025｜加光照的差异能维持到停照之后吗？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="5" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796745600000" data-listing-file-modified-sort="1796884634893" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="48">
+<div class="g-col-1" data-index="5" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796745600000" data-listing-file-modified-sort="1796907785609" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="48">
 <a href="../notes/posts/disner-2016-attention-training.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -416,7 +584,7 @@ Barrett 2025｜加光照的差异能维持到停照之后吗？
 Disner 2016｜注意训练先有反应，照光的收益会更大吗？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　早期原始研究。期刊 DOI 对应的公开作者稿全文，核读方法、图 3–4 和结果。2016-05-24 在线。 PMID 27267860。
+<p>图 3 用训练初期的注意偏向变化解释两周抑郁量表变化。光照组别 × 训练反应 × 时间的交互为 F(2,47) = 4.31、p = 0.01。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -429,7 +597,7 @@ Disner 2016｜注意训练先有反应，照光的收益会更大吗？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="6" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796745600000" data-listing-file-modified-sort="1796884634893" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="28">
+<div class="g-col-1" data-index="6" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796745600000" data-listing-file-modified-sort="1796907785615" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="28">
 <a href="../notes/posts/iosifescu-2022-elated3.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -438,7 +606,7 @@ Disner 2016｜注意训练先有反应，照光的收益会更大吗？
 Iosifescu 2022｜再随机化以后，光照有多大增益？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　代表性原始研究。正式版摘要，2022-08-08 发布。 PMID 35950904。
+<p>主动组较假刺激的变化差在 HDRS-17（p = 0.751）和 QIDS-C（p = 0.620）均未检出。该试验没有随机比较多个剂量，最低有效剂量仍待直接验证。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -451,7 +619,7 @@ Iosifescu 2022｜再随机化以后，光照有多大增益？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="7" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796745600000" data-listing-file-modified-sort="1796884634893" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="22">
+<div class="g-col-1" data-index="7" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796745600000" data-listing-file-modified-sort="1796907785675" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="22">
 <a href="../notes/posts/zhao-2023-individualized-placebo-connectivity.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -460,7 +628,7 @@ Iosifescu 2022｜再随机化以后，光照有多大增益？
 Zhao 2023｜脑连接能区分药物和安慰剂相关改善吗？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　正式版首发 2023-02-02。本次使用正式版摘要，并用公开预印本核对设计。 PMID 36732585。
+<p>正式版摘要报告，个体特异连接优于原始连接的预测模型，证据来自交叉验证。药物组与安慰剂组模型的预测表现须分别解释。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -473,7 +641,7 @@ Zhao 2023｜脑连接能区分药物和安慰剂相关改善吗？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="8" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796659200000" data-listing-file-modified-sort="1796885127800" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="43">
+<div class="g-col-1" data-index="8" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796659200000" data-listing-file-modified-sort="1796907785601" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="43">
 <a href="../notes/posts/berman-2017-dementia-helmet.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -482,7 +650,7 @@ Zhao 2023｜脑连接能区分药物和安慰剂相关改善吗？
 Berman 2017｜小样本里，认知分数提高说明什么？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　原刊对应的公开作者稿 PDF，核读方法和图 3。2017-02-28 首发。 PMID 28593105。
+<p>图 3 比较各参与者前测与后测。作者报告，在筛选出的指标分析中，6 名主动组参与者有 3 名改善，重复测量分析 p = 0.12。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -495,7 +663,7 @@ Berman 2017｜小样本里，认知分数提高说明什么？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="9" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796659200000" data-listing-file-modified-sort="1796884634892" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="34">
+<div class="g-col-1" data-index="9" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796659200000" data-listing-file-modified-sort="1796907785608" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="34">
 <a href="../notes/posts/chun-2026-mci-confirmatory.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -504,7 +672,7 @@ Berman 2017｜小样本里，认知分数提高说明什么？
 Chun 2026｜把主要终点预先定好后，组间差多少？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　正式发表版摘要。2026-04-23 在线，6 月刊载。作为近年原始研究补位。 PMID 42024020。
+<p>摘要报告主动组提高 3.87 ± 2.51 分，假刺激组下降 0.74 ± 2.85 分，组间 p &lt; 0.001。摘要还报告较高依从性，未提供逐人的完成次数。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -517,7 +685,7 @@ Chun 2026｜把主要终点预先定好后，组间差多少？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="10" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796659200000" data-listing-file-modified-sort="1796884634892" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
+<div class="g-col-1" data-index="10" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796659200000" data-listing-file-modified-sort="1796907785650" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
 <a href="../notes/posts/nizamutdinov-2021-dementia-helmet.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -526,7 +694,7 @@ Chun 2026｜把主要终点预先定好后，组间差多少？
 Nizamutdinov 2021｜一组变好，另一组不显著，够吗？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　正式期刊 PDF，核读方法及表 2。原刊 PDF 标 2021 年 7 月，确切首发日待核。 PMID 34221541。
+<p>表 2 的 30 分钟延迟回忆，主动组平均 3.4 → 5.6，组内 p = 0.015，假刺激组 1.0 → 2.0，组内 p = 0.31。两组基线水平不同。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -539,7 +707,7 @@ Nizamutdinov 2021｜一组变好，另一组不显著，够吗？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="11" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796659200000" data-listing-file-modified-sort="1796885127801" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="33">
+<div class="g-col-1" data-index="11" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796659200000" data-listing-file-modified-sort="1796907785653" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="33">
 <a href="../notes/posts/petrella-2011-dmn-prognosis.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -548,7 +716,7 @@ Nizamutdinov 2021｜一组变好，另一组不显著，够吗？
 Petrella 2011｜默认网络能给记忆测验多提供多少信息？
 </h5>
 <div class="card-text listing-description delink">
-<strong>阅读范围</strong>　正式期刊 PDF，核读方法、图 2 和表 2。2011-01-12 在线首发。 PMID 21228297。
+<p>图 2 中，未转归组的平均模板吻合度高于转归组（p = 0.02）。轻度认知障碍人群中，该指标与临床功能变化相关（r = −0.40，p = 0.035）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -561,7 +729,7 @@ Petrella 2011｜默认网络能给记忆测验多提供多少信息？
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="12" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796572800000" data-listing-file-modified-sort="1796606364739" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="29">
+<div class="g-col-1" data-index="12" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796572800000" data-listing-file-modified-sort="1796907785620" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="29">
 <a href="../notes/posts/kim-2026-arrest-light-hydrogen.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -570,7 +738,7 @@ Petrella 2011｜默认网络能给记忆测验多提供多少信息？
 照光加吸氢，比单独治疗更好吗？
 </h5>
 <div class="card-text listing-description delink">
-Kim 等，《Brain Research》，PubMed 记录 2026-11-26 在线发表，属于本轮过去 30 天的新原始研究。<strong>摘要阅读</strong>；尚未取得全文和原始图表。
+<p>联合组相对未治疗的骤停组，组织标记和神经、运动指标较好。48 小时存活率为 58.3% 对 26.7%，但多重比较校正后没有建立显著生存差异；联合组也没有稳定优于两种单独治疗。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -583,7 +751,7 @@ Kim 等，《Brain Research》，PubMed 记录 2026-11-26 在线发表，属于�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="13" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796572800000" data-listing-file-modified-sort="1796606364738" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="94">
+<div class="g-col-1" data-index="13" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796572800000" data-listing-file-modified-sort="1796907785651" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="94">
 <a href="../notes/posts/oron-2006-stroke-function.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -592,7 +760,7 @@ Kim 等，《Brain Research》，PubMed 记录 2026-11-26 在线发表，属于�
 照光后功能改善，梗死体积一定缩小吗？
 </h5>
 <div class="card-text listing-description delink">
-Oron 等，《Stroke》，2006-08-31 首发。阅读公开期刊原文，核对方法和图 2–3。本研究有两项大鼠永久性大脑中动脉阻塞实验；下面分别说明，参数组主要记录实验 2。
+<p>图 3A（实验 2）：第 28 天，连续光组 mNSS 为 2.0 ± 0.2，对照 3.8 ± 0.7；分数越低表示神经缺损越少，差异 p &lt; 0.05。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -605,7 +773,7 @@ Oron 等，《Stroke》，2006-08-31 首发。阅读公开期刊原文，核对�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="14" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796572800000" data-listing-file-modified-sort="1796606364739" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="18">
+<div class="g-col-1" data-index="14" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796572800000" data-listing-file-modified-sort="1796907785662" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="18">
 <a href="../notes/posts/van-meer-2010-stroke-network.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -614,7 +782,7 @@ Oron 等，《Stroke》，2006-08-31 首发。阅读公开期刊原文，核对�
 卒中后，脑网络连接怎样伴随功能恢复？
 </h5>
 <div class="card-text listing-description delink">
-van Meer 等，《Journal of Neuroscience》，2010-03-17。<strong>阅读范围：摘要与可访问的原文方法节选</strong>；完整结果、图表和补充材料本轮未能取得，不抄录图表读数。
+<p>研究纳入 17 只雄性 Wistar 大鼠，以 90 分钟右侧大脑中动脉阻塞后再灌注建立模型，结合重复行为测试与静息态 fMRI，观察双侧感觉运动网络的变化。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -627,7 +795,7 @@ van Meer 等，《Journal of Neuroscience》，2010-03-17。<strong>阅读范围
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="15" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796572800000" data-listing-file-modified-sort="1796606364739" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="77">
+<div class="g-col-1" data-index="15" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796572800000" data-listing-file-modified-sort="1796907785671" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="77">
 <a href="../notes/posts/wider-2023-cardiac-arrest.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -636,7 +804,7 @@ van Meer 等，《Journal of Neuroscience》，2010-03-17。<strong>阅读范围
 心脏复苏后，怎样同时看细胞保护和神经功能？
 </h5>
 <div class="card-text listing-description delink">
-Wider 等，《Critical Care》，2023-12-14。阅读全文、图 4–5和相关图注；补充材料未重新核查。研究同时包含离体酶、培养神经元与猪心脏骤停模型，下面按实验层级分开看。
+<p>图 5C、D：复苏后第 4 天，照光组海马神经元密度为 42,612 ± 4,176，对照 26,743 ± 4,651 cells/mm³；神经缺损评分分别为 0.9 ± 0.9 与 40.8 ± 18.3，均报告 p &lt; 0.05。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -649,7 +817,7 @@ Wider 等，《Critical Care》，2023-12-14。阅读全文、图 4–5和相关
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="16" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796486400000" data-listing-file-modified-sort="1796519432635" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="70">
+<div class="g-col-1" data-index="16" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796486400000" data-listing-file-modified-sort="1796907785602" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="70">
 <a href="../notes/posts/blanco-2017-executive-wcst.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -658,7 +826,7 @@ Wider 等，《Critical Care》，2023-12-14。阅读全文、图 4–5和相关
 照光后少犯错，是规则切换变好了吗？
 </h5>
 <div class="card-text listing-description delink">
-Blanco、Maddox 和 Gonzalez-Lima，2015-05-28 首发，收入《Journal of Neuropsychology》2017 年卷期。阅读公开作者稿全文，核对方法、图 1–3；图 3 在作者稿 PDF 第 15 页。
+<p>图 3A：真刺激组正确率 85.5%，对照组 79.7%，相差 5.8 个百分点；p = 0.048，d = 0.755。柱子的误差线是标准误。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -671,7 +839,7 @@ Blanco、Maddox 和 Gonzalez-Lima，2015-05-28 首发，收入《Journal of Neur
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="17" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796486400000" data-listing-file-modified-sort="1796519432636" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="33">
+<div class="g-col-1" data-index="17" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796486400000" data-listing-file-modified-sort="1796907785619" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="33">
 <a href="../notes/posts/kerns-2004-conflict-adjustment.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -680,7 +848,7 @@ Blanco、Maddox 和 Gonzalez-Lima，2015-05-28 首发，收入《Journal of Neur
 大脑察觉冲突之后，下一题真的调整了吗？
 </h5>
 <div class="card-text listing-description delink">
-Kerns 等，《Science》，2004-02-13。阅读作者公开上传的期刊正文与图注，正文页码 1023–1026；补充材料未取得。研究对象为 23 名参与者，采用 Stroop 任务 fMRI，没有光刺激干预。
+<p>研究者排除颜色或文字重复的试次，再比较上一题一致或冲突时，当前题的表现。图 1A：同样是当前冲突题，前一题也冲突时，反应平均快 56 ms（p &lt; 0.01）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -693,7 +861,7 @@ Kerns 等，《Science》，2004-02-13。阅读作者公开上传的期刊正文
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="18" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796486400000" data-listing-file-modified-sort="1796519432636" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="66">
+<div class="g-col-1" data-index="18" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796486400000" data-listing-file-modified-sort="1796907785659" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="66">
 <a href="../notes/posts/shahdadian-2022-eeg-power-network.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -702,7 +870,7 @@ Kerns 等，《Science》，2004-02-13。阅读作者公开上传的期刊正文
 脑电功率升高，网络效率就会一起升高吗？
 </h5>
 <div class="card-text listing-description delink">
-Shahdadian 等，2022-11-17 首发于《Journal of Neural Engineering》。阅读期刊全文及图 4、5，图在期刊页码 7（所读 PDF 第 8 页）；未重新核查补充材料。
+<p>图 4显示相对基线、再扣除假刺激后的功率变化，色标范围为 −20% 至 +20%。后四分钟，额区及左顶枕区 alpha、中央顶区 beta 出现显著增加。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -715,7 +883,7 @@ Shahdadian 等，2022-11-17 首发于《Journal of Neural Engineering》。阅�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="19" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796486400000" data-listing-file-modified-sort="1796519432636" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="47">
+<div class="g-col-1" data-index="19" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796486400000" data-listing-file-modified-sort="1796907785671" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="47">
 <a href="../notes/posts/wheeler-2026-error-conflict.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -724,7 +892,7 @@ Shahdadian 等，2022-11-17 首发于《Journal of Neural Engineering》。阅�
 十分钟照光，能改善抑制反应和错误监测吗？
 </h5>
 <div class="card-text listing-description delink">
-Wheeler 等，《Psychophysiology》2026-11-30 首发；PubMed/Europe PMC 条目日期为 12 月 1 日。本篇为过去 30 天内新发表的原始研究。<strong>摘要阅读</strong>：已核对期刊摘要与公开数据入口，尚未取得论文全文。
+<p>摘要没有报告相对假刺激的行为或脑电获益，并指出真刺激组 no-go 与 go 的 N2 波幅差更小。N2 差异减小本身不等于抑制能力增强。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -737,7 +905,7 @@ Wheeler 等，《Psychophysiology》2026-11-30 首发；PubMed/Europe PMC 条目
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="20" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796313600000" data-listing-file-modified-sort="1796346505833" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="82">
+<div class="g-col-1" data-index="20" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796313600000" data-listing-file-modified-sort="1796907785603" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="82">
 <a href="../notes/posts/blivet-2022-head-abdomen.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -746,7 +914,7 @@ Wheeler 等，《Psychophysiology》2026-11-30 首发；PubMed/Europe PMC 条目
 头盔和腹带一起开，能分清哪处照光有用吗？
 </h5>
 <div class="card-text listing-description delink">
-Blivet 等，2022-09-26 首发于《Journal of Alzheimer’s disease : JAD》。阅读期刊原文的公开全文，核对设备表 1、出勤表 4 和结果表 5。
+<p>表 5 中，8 周时 ADAS-Cog 总分变化的组间比较为 p = 0.488，有可配对数据的患者为 20 人和 23 人。理解分项的组间比较为 p = 0.029。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -759,7 +927,7 @@ Blivet 等，2022-09-26 首发于《Journal of Alzheimer’s disease : JAD》。
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="21" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796313600000" data-listing-file-modified-sort="1796346505833" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49">
+<div class="g-col-1" data-index="21" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796313600000" data-listing-file-modified-sort="1796907902559" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="74">
 <a href="../notes/posts/cao-2025-head-abdomen.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -768,7 +936,7 @@ Blivet 等，2022-09-26 首发于《Journal of Alzheimer’s disease : JAD》。
 同样的光照在头部或腹部，小鼠的水迷宫表现一样吗？
 </h5>
 <div class="card-text listing-description delink">
-Cao 等，2025-11-22 首发于《Microorganisms》。阅读开放获取的期刊全文，核对方法 2.2–2.4 和图 1。
+<p>图 1E、F 各组有 5 只小鼠。假刺激、照头、照腹三组进入目标象限平均为 2.0、5.8、3.8 次，停留时间分别为 12.23、26.94、24.92 秒。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -781,7 +949,7 @@ Cao 等，2025-11-22 首发于《Microorganisms》。阅读开放获取的期刊
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="22" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796313600000" data-listing-file-modified-sort="1796346505833" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="48">
+<div class="g-col-1" data-index="22" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796313600000" data-listing-file-modified-sort="1796907785617" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="48">
 <a href="../notes/posts/johnstone-2014-head-body.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -790,7 +958,7 @@ Cao 等，2025-11-22 首发于《Microorganisms》。阅读开放获取的期刊
 遮住小鼠头部，只照背部，黑质细胞还会变化吗？
 </h5>
 <div class="card-text listing-description delink">
-Johnstone 等，2014-05-21 首发于《Neuroscience》。阅读期刊全文正文，重点核对方法、表 1 和图 1–2。
+<p>表 1 的 50 mg/kg 模型中，假刺激、照背和照头三组的黑质 TH 阳性细胞平均计数分别为 7,976、10,481 和 11,756。两种照射各自与假刺激比较均有差异。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -803,7 +971,7 @@ Johnstone 等，2014-05-21 首发于《Neuroscience》。阅读期刊全文正�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="23" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796313600000" data-listing-file-modified-sort="1796346505833" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
+<div class="g-col-1" data-index="23" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796313600000" data-listing-file-modified-sort="1796907785655" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
 <a href="../notes/posts/rebollo-2018-gastric-network.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -812,7 +980,7 @@ Johnstone 等，2014-05-21 首发于《Neuroscience》。阅读期刊全文正�
 胃慢波和哪些脑区的静息活动同步？
 </h5>
 <div class="card-text listing-description delink">
-Rebollo 等，2018-03-21 首发于《eLife》。阅读期刊全文，核对图 1、表 1 和 MRI 采集方法。
+<p>表 1 中有 12 个脑区通过校正后的检验，包括双侧次级躯体感觉区。右侧次级躯体感觉区的簇水平 p = 0.0131。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -825,7 +993,7 @@ Rebollo 等，2018-03-21 首发于《eLife》。阅读期刊全文，核对图 1
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="24" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796140800000" data-listing-file-modified-sort="1796173999786" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49">
+<div class="g-col-1" data-index="24" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796140800000" data-listing-file-modified-sort="1796907785620" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49">
 <a href="../notes/posts/kim-2026-injury-attention-networks.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -834,7 +1002,7 @@ Rebollo 等，2018-03-21 首发于《eLife》。阅读期刊全文，核对图 1
 脑外伤后复测注意网络，哪些连接经得住多重比较？
 </h5>
 <div class="card-text listing-description delink">
-Kim 等，2026 年 3 月 16 日在线发表于《Brain Communications》。阅读期刊全文的方法、结果、图 2、3 和表 3。研究观察受伤后的变化，未施加光刺激。
+<p>图 2 列出未校正时有组别主效应的 18 对连接。校正多重比较后，这些组别主效应均未保留；只有右侧默认模式网络 B 与右侧腹侧注意网络 B 之间的连接仍有时间主效应。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -847,7 +1015,7 @@ Kim 等，2026 年 3 月 16 日在线发表于《Brain Communications》。阅�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="25" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796140800000" data-listing-file-modified-sort="1796173999785" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="60">
+<div class="g-col-1" data-index="25" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796140800000" data-listing-file-modified-sort="1796907785621" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="60">
 <a href="../notes/posts/lee-2025-tbi-crossover.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -856,7 +1024,7 @@ Kim 等，2026 年 3 月 16 日在线发表于《Brain Communications》。阅�
 真光后工作记忆反应更快，前额血氧也变了吗？
 </h5>
 <div class="card-text listing-description delink">
-Lee 等，2025 年 6 月 9 日在线发表于《Journal of Neurotrauma》。对照期刊题录，阅读香港理工大学公开作者稿的第 10–18 页及图 1–3。下列页码为该 PDF 的页码。
+<p>在最高工作记忆负荷（跨度 9）下，同一批人在真光后的反应比假光后更快，配对检验 p=0.02，d=0.66。图 3c 显示各负荷的氧合血红蛋白变化。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -869,7 +1037,7 @@ Lee 等，2025 年 6 月 9 日在线发表于《Journal of Neurotrauma》。对�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="26" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796140800000" data-listing-file-modified-sort="1796173999786" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="55">
+<div class="g-col-1" data-index="26" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796140800000" data-listing-file-modified-sort="1796907785639" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="55">
 <a href="../notes/posts/liu-2026-neonatal-hypoxia.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -878,7 +1046,7 @@ Lee 等，2025 年 6 月 9 日在线发表于《Journal of Neurotrauma》。对�
 幼年大鼠动得更多，成年后还记得平台在哪里吗？
 </h5>
 <div class="card-text listing-description delink">
-Liu 等，2026 年 4 月 28 日在线发表于《Behavioral and Brain Functions》。阅读期刊全文的动物分组、照射、行为测试及图 6、7。模型是新生期缺氧缺血性脑损伤。
+<p>第 3 周，照光组比损伤对照抓得更久，旷场中穿过的格子更多。第 18–20 周再测水迷宫。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -891,7 +1059,7 @@ Liu 等，2026 年 4 月 28 日在线发表于《Behavioral and Brain Functions�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="27" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796140800000" data-listing-file-modified-sort="1796173999785" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
+<div class="g-col-1" data-index="27" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796140800000" data-listing-file-modified-sort="1796907785672" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
 <a href="../notes/posts/wu-2012-tbi-wavelengths.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -900,7 +1068,7 @@ Liu 等，2026 年 4 月 28 日在线发表于《Behavioral and Brain Functions�
 小鼠走得更稳，神经功能评分能说明什么？
 </h5>
 <div class="card-text listing-description delink">
-Wu 等，2012 年 1 月 24 日在线发表于《Lasers in Surgery and Medicine》。阅读了正式论文的造模、照射、评分方法及图 2、3。
+<p>第 28 天，665 nm、810 nm 和假刺激组平均分别为 0.78、0.35、2.0 分。730 和 980 nm 组与假刺激的差异未达显著。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -913,7 +1081,7 @@ Wu 等，2012 年 1 月 24 日在线发表于《Lasers in Surgery and Medicine�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="28" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796054400000" data-listing-file-modified-sort="1796087552241" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
+<div class="g-col-1" data-index="28" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796054400000" data-listing-file-modified-sort="1796907785610" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
 <a href="../notes/posts/feng-2023-stroke-astrocyte.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -922,7 +1090,7 @@ Wu 等，2012 年 1 月 24 日在线发表于《Lasers in Surgery and Medicine�
 大鼠卒中后照光七天，皮层里究竟测到了什么？
 </h5>
 <div class="card-text listing-description delink">
-Feng 等，2022 年 12 月 17 日在线发表，收入 2023 年《Neurochemistry International》。阅读了公开作者稿的动物与细胞实验方法、结果、图 1、图 3 和图 4。
+<p>图 3 以假手术组为基准，比较每组 6 只动物的组织荧光强度。树突标记 MAP2 在卒中组约为 45.8，加光照组约 86.0（两组比较 p=0.009）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -935,7 +1103,7 @@ Feng 等，2022 年 12 月 17 日在线发表，收入 2023 年《Neurochemistry
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="29" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796054400000" data-listing-file-modified-sort="1796087552182" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="60">
+<div class="g-col-1" data-index="29" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796054400000" data-listing-file-modified-sort="1796908294391" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="60">
 <a href="../notes/posts/hacke-2014-nest3.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -944,7 +1112,7 @@ Feng 等，2022 年 12 月 17 日在线发表，收入 2023 年《Neurochemistry
 急性卒中后照光，三个月后多了多少人能独立生活？
 </h5>
 <div class="card-text listing-description delink">
-Hacke 等，2014 年 10 月 7 日在线发表，后收入《Stroke》11 月刊。NEST-3 是一项多中心、双盲、随机假刺激对照的Ⅲ期试验。阅读了正式论文的方法、图 1、图 2 和表 2。
+<p>90 天时，能独立处理日常事务的患者占真光组 49.6%、假刺激组 49.3%。两组均有 140 人达到这一终点。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -957,7 +1125,7 @@ Hacke 等，2014 年 10 月 7 日在线发表，后收入《Stroke》11 月刊�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="30" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796054400000" data-listing-file-modified-sort="1796087552301" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="69">
+<div class="g-col-1" data-index="30" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1796054400000" data-listing-file-modified-sort="1796907785614" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="69">
 <a href="../notes/posts/hassan-2026-chronic-stroke.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -966,7 +1134,7 @@ Hacke 等，2014 年 10 月 7 日在线发表，后收入《Stroke》11 月刊�
 慢性卒中康复加八周照光，评分比假刺激多改善了吗？
 </h5>
 <div class="card-text listing-description delink">
-Hassan 等，2026 年 3 月 12 日首次发表在《Journal of the Saudi Heart Association》。本期近 30 天检索未找到更贴合该问题的经颅光刺激原始研究，选这项已发表的慢性期试验。阅读了正式全文的干预、统计、结果、讨论、图 1 及表 1–3。
+<p>主要终点在末次治疗后一周，也就是第 9 周。卒中严重程度量表 NIHSS 越低越好。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -979,7 +1147,7 @@ Hassan 等，2026 年 3 月 12 日首次发表在《Journal of the Saudi Heart A
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="31" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796054400000" data-listing-file-modified-sort="1796087552354" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="54">
+<div class="g-col-1" data-index="31" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1796054400000" data-listing-file-modified-sort="1796907785659" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="54">
 <a href="../notes/posts/siegel-2015-stroke-hemodynamic-lag.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -988,7 +1156,7 @@ Hassan 等，2026 年 3 月 12 日首次发表在《Journal of the Saudi Heart A
 卒中后两侧脑区看起来不同步，血流慢了多少？
 </h5>
 <div class="card-text listing-description delink">
-Siegel 等，公开存档标注 2015 年 11 月 4 日在线发表，卷期为 2016 年 12 月。阅读了原文的受试者、时滞分析、结果、图 1 和图 6。这是一项卒中随访研究，受试者没有接受研究性光照。
+<p>图 6b、c 对比同一问题。左右半球运动区连接与运动表现的相关，从校正前 r=0.405 到校正后 r=0.392。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1001,7 +1169,7 @@ Siegel 等，公开存档标注 2015 年 11 月 4 日在线发表，卷期为 20
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="32" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795968000000" data-listing-file-modified-sort="1796002076092" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="27">
+<div class="g-col-1" data-index="32" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795968000000" data-listing-file-modified-sort="1796908065173" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="27">
 <a href="../notes/posts/chaudhari-2023-pvt-repeated.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1010,7 +1178,7 @@ Siegel 等，公开存档标注 2015 年 11 月 4 日在线发表，卷期为 20
 照光四周后反应更快，斜率怎样比较？
 </h5>
 <div class="card-text listing-description delink">
-Chaudhari等 · 2023年9月5日首发 · 重复照射代表性原始研究。22名健康成人随机进入真光或假刺激，各11人。
+<p>四周内真光组反应时下降，假刺激组的组内趋势未达显著。两组起点不同，图中的拟合没有直接检验两组斜率差。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1023,7 +1191,7 @@ Chaudhari等 · 2023年9月5日首发 · 重复照射代表性原始研究。22�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="33" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795968000000" data-listing-file-modified-sort="1796002076092" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="30">
+<div class="g-col-1" data-index="33" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795968000000" data-listing-file-modified-sort="1796907785634" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="30">
 <a href="../notes/posts/li-2026-resting-dose-drift.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1032,7 +1200,7 @@ Chaudhari等 · 2023年9月5日首发 · 重复照射代表性原始研究。22�
 照光是在提高α功率，还是减慢静息漂移？
 </h5>
 <div class="card-text listing-description delink">
-Li等 · <strong>2026年11月27日原刊首发</strong> · 本期近30天新上线原始研究。102人入组，1人因伪迹排除；三个独立样本分别分析37、35、29人。
+<p>IAPF是每个人α频带中最突出的频率。图2C–E显示，假刺激时峰频随安静坐着逐渐下降；150mW/cm²×960秒的下降较小。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1045,7 +1213,7 @@ Li等 · <strong>2026年11月27日原刊首发</strong> · 本期近30天新上�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="34" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795968000000" data-listing-file-modified-sort="1796002013311" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="16">
+<div class="g-col-1" data-index="34" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795968000000" data-listing-file-modified-sort="1796907785655" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="16">
 <a href="../notes/posts/sadaghiani-2010-alpha-alertness-fmri.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1054,7 +1222,7 @@ Li等 · <strong>2026年11月27日原刊首发</strong> · 本期近30天新上�
 α与脑网络相关，为什么会出现相反方向？
 </h5>
 <div class="card-text listing-description delink">
-Sadaghiani等 · 2010年7月28日发表 · 与本期问题相关的同步EEG–fMRI原始研究。27名健康青年参加，1人因头动剔除，分析26人。
+<p>图1的横轴是脑电频率，纵轴是由后到前排列的电极，颜色表示关联的统计量。持续警觉相关网络与较高α及较宽β频段呈正相关。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1067,7 +1235,7 @@ Sadaghiani等 · 2010年7月28日发表 · 与本期问题相关的同步EEG–f
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="35" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795968000000" data-listing-file-modified-sort="1796002076091" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="26">
+<div class="g-col-1" data-index="35" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795968000000" data-listing-file-modified-sort="1796908294392" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="26">
 <a href="../notes/posts/wang-2019-eeg-rhythms.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1076,7 +1244,7 @@ Sadaghiani等 · 2010年7月28日发表 · 与本期问题相关的同步EEG–f
 α、β功率增大，已经说明人更清醒了吗？
 </h5>
 <div class="card-text listing-description delink">
-Wang等 · 2019年6月13日首发 · 早期人体脑电原始研究。20名健康成人参加，剔除3名功率异常者后分析17人。
+<p>照射后段第 8–11 分钟，α 与 β 功率的差异分布较广，部分点接近 20%。γ 频段的差异未通过多重比较校正。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1089,7 +1257,7 @@ Wang等 · 2019年6月13日首发 · 早期人体脑电原始研究。20名健�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="36" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795881600000" data-listing-file-modified-sort="1795914898461" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="44">
+<div class="g-col-1" data-index="36" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795881600000" data-listing-file-modified-sort="1796908065174" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="44">
 <a href="../notes/posts/cardoso-2021-aging-learning-course.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1098,7 +1266,7 @@ Wang等 · 2019年6月13日首发 · 早期人体脑电原始研究。20名健�
 练十天迷宫都变快，光照组多改善了多少？
 </h5>
 <div class="card-text listing-description delink">
-Cardoso 等 · 2021年3月11日首发，2022年卷期 · 近年动物设计参照。研究对象：青年与老年雄性Wistar大鼠，分别设真光和关闭激光对照，四组15、15、18、16只。
+<p>四组大鼠都随练习更快找到目标孔。同龄真光与对照组的差异出现在青年鼠第 8 天、老年鼠第 9 和 10 天。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1111,7 +1279,7 @@ Cardoso 等 · 2021年3月11日首发，2022年卷期 · 近年动物设计参�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="37" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795881600000" data-listing-file-modified-sort="1795914898461" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="18">
+<div class="g-col-1" data-index="37" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795881600000" data-listing-file-modified-sort="1796907785611" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="18">
 <a href="../notes/posts/gratton-2018-individual-session-task-networks.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1120,7 +1288,7 @@ Cardoso 等 · 2021年3月11日首发，2022年卷期 · 近年动物设计参�
 同一个人今天和明天的脑网络，怎样才算真的不同？
 </h5>
 <div class="card-text listing-description delink">
-Gratton 等 · Neuron，2018年4月18日 · 研究对象：Midnight Scan Club十名健康成人中纳入九名，一名因头动排除。
+<p>图3A的相似度矩阵先按人、再按任务及半组排列；同一个人的块内相似度更高。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1133,7 +1301,7 @@ Gratton 等 · Neuron，2018年4月18日 · 研究对象：Midnight Scan Club十
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="38" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795881600000" data-listing-file-modified-sort="1795914898461" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="28">
+<div class="g-col-1" data-index="38" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795881600000" data-listing-file-modified-sort="1796908294391" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="28">
 <a href="../notes/posts/guimaraes-2026-supraorbital-fixed-order.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1142,7 +1310,7 @@ Gratton 等 · Neuron，2018年4月18日 · 研究对象：Midnight Scan Club十
 先真光、后假光，gamma差异能算照光效应吗？
 </h5>
 <div class="card-text listing-description delink">
-Guimarães 等 · <strong>2026年11月19日首发</strong> · 本期近30天新上线原始研究。研究对象：25名20–40岁健康女性。
+<p>真光与假刺激访次的 gamma 对数功率变化相差 0.101 a.u.。所有人都先真后假，两种条件的差异也可能来自访次顺序。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1155,7 +1323,7 @@ Guimarães 等 · <strong>2026年11月19日首发</strong> · 本期近30天新�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="39" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795881600000" data-listing-file-modified-sort="1795914898461" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="23">
+<div class="g-col-1" data-index="39" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795881600000" data-listing-file-modified-sort="1796908065173" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="23">
 <a href="../notes/posts/naeser-2014-chronic-tbi-course.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1164,7 +1332,7 @@ Guimarães 等 · <strong>2026年11月19日首发</strong> · 本期近30天新�
 18次照光后认知分数提高，怎样排除练习效应？
 </h5>
 <div class="card-text listing-description delink">
-Naeser 等 · 2014 · 早期人体探索 · 研究对象：11例慢性轻型脑外伤患者。
+<p>四项认知测验的分数随时间提高。研究没有设置假刺激组，因此无法从这些趋势估计照光带来的额外改善。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1177,7 +1345,7 @@ Naeser 等 · 2014 · 早期人体探索 · 研究对象：11例慢性轻型脑�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="40" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795622400000" data-listing-file-modified-sort="1795659853345" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="50">
+<div class="g-col-1" data-index="40" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795622400000" data-listing-file-modified-sort="1796907785599" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="50">
 <a href="../notes/posts/athari-2026-dose-synaptic-memory.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1186,7 +1354,7 @@ Naeser 等 · 2014 · 早期人体探索 · 研究对象：11例慢性轻型脑�
 8、16、32 J/cm²：记忆和海马突触的反应一样吗？
 </h5>
 <div class="card-text listing-description delink">
-Athari、Farazi 等 · 本期新上线原始研究 · <strong>2026-11-24 首发</strong> · DOI 10.1007/s10103-026-05108-8 · PMID 43077111
+<p>图2：改善集中在低剂量条件。 8 J/cm²组对模型组的T-maze交替率 p=0.0029、Barnes第五天潜伏期 p=0.0376、目标象限停留 p=0.0432。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1199,7 +1367,7 @@ Athari、Farazi 等 · 本期新上线原始研究 · <strong>2026-11-24 首发<
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="41" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795622400000" data-listing-file-modified-sort="1795659812188" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="24">
+<div class="g-col-1" data-index="41" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795622400000" data-listing-file-modified-sort="1796907785612" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="24">
 <a href="../notes/posts/gujar-2010-sleep-default-deactivation.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1208,7 +1376,7 @@ Athari、Farazi 等 · 本期新上线原始研究 · <strong>2026-11-24 首发<
 记住和遗忘时，缺觉者的默认网络有什么不同？
 </h5>
 <div class="card-text listing-description delink">
-Gujar 等 · 2010年卷期 · DOI 10.1162/jocn.2009.21331 · PMID 19702469
+<p>图2：缺觉后的变化有方向差别。 缺觉组背侧前扣带区域去激活较少，楔前叶去激活较多。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1221,7 +1389,7 @@ Gujar 等 · 2010年卷期 · DOI 10.1162/jocn.2009.21331 · PMID 19702469
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="42" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795622400000" data-listing-file-modified-sort="1795659812187" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="78">
+<div class="g-col-1" data-index="42" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795622400000" data-listing-file-modified-sort="1796907785656" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="78">
 <a href="../notes/posts/salehpour-2018-sleep-deprivation-memory.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1230,7 +1398,7 @@ Gujar 等 · 2010年卷期 · DOI 10.1162/jocn.2009.21331 · PMID 19702469
 睡眠被剥夺时，照光能保住记忆吗？
 </h5>
 <div class="card-text listing-description delink">
-Salehpour 等 · 早期原始研究 · 2018-01-04 首发，2018-03 卷期 · DOI 10.1016/j.brainres.2017.12.040 · PMID 29307593
+<p>图 3：看照光能否减轻剥夺造成的损失。 正文报告情景样记忆辨别指数：正常组 +0.32±0.06，剥夺组 −0.15±0.05，剥夺加光组 +0.18±0.06；后两组比较 p&lt;0.01。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1243,7 +1411,7 @@ Salehpour 等 · 早期原始研究 · 2018-01-04 首发，2018-03 卷期 · DOI
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="43" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795622400000" data-listing-file-modified-sort="1795659812188" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="56">
+<div class="g-col-1" data-index="43" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795622400000" data-listing-file-modified-sort="1796907785658" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="56">
 <a href="../notes/posts/semyachkina-2023-sleep-drainage-memory.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1252,7 +1420,7 @@ Salehpour 等 · 早期原始研究 · 2018-01-04 首发，2018-03 卷期 · DOI
 睡眠时照光，学习和脑排液的反应更强吗？
 </h5>
 <div class="card-text listing-description delink">
-Semyachkina-Glushkovskaya 等 · 代表性原始研究 · 2023-12-05 首发，2024-01 卷期 · DOI 10.1364/BOE.505618 · PMID 38223185
+<p>图2：荧光示踪终点不同于实时排液速度。 正文报告睡眠加光与清醒加光的深颈淋巴结荧光分别为2.11±0.05和1.66±0.09 a.u.，两条件比较 p=0.00105。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1265,7 +1433,7 @@ Semyachkina-Glushkovskaya 等 · 代表性原始研究 · 2023-12-05 首发，20
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="44" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795449600000" data-listing-file-modified-sort="1795482851690" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="37">
+<div class="g-col-1" data-index="44" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795449600000" data-listing-file-modified-sort="1796907785602" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="37">
 <a href="../notes/posts/birn-2013-scan-duration-reliability.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1274,7 +1442,7 @@ Semyachkina-Glushkovskaya 等 · 代表性原始研究 · 2023-12-05 首发，20
 两次脑连接不同，先检查测量够不够稳定
 </h5>
 <div class="card-text listing-description delink">
-Birn 等 · 2013-06-06 首发 · DOI 10.1016/j.neuroimage.2013.05.099
+<p>图 3 对应讨论段报告：选定网络连接中，12 分钟相对 6 分钟的同次会话 ICC 约提高 20%（Bonferroni 校正 p&lt;0.05）。跨会话改善较有限，可靠性收益在约 9–12 分钟后逐渐减小。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1287,7 +1455,7 @@ Birn 等 · 2013-06-06 首发 · DOI 10.1016/j.neuroimage.2013.05.099
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="45" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795449600000" data-listing-file-modified-sort="1795482851690" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="34">
+<div class="g-col-1" data-index="45" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795449600000" data-listing-file-modified-sort="1796907785613" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="34">
 <a href="../notes/posts/guu-2025-home-mdd-sleep.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1296,7 +1464,7 @@ Birn 等 · 2013-06-06 首发 · DOI 10.1016/j.neuroimage.2013.05.099
 每天照八周，抑郁和睡眠都会改善吗？
 </h5>
 <div class="card-text listing-description delink">
-Guu 等 · 2024-12-18 首发 / 2025 年卷期 · 近年补位 · DOI 10.1016/j.jad.2024.12.065
+<p>摘要报告两组 HAMD、BDI 均较基线下降，但未检出组间差异。睡眠量表 PSQI 则报告组间差异维持至第 12 周，F(1,46)=6.16、p=0.017。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1309,7 +1477,7 @@ Guu 等 · 2024-12-18 首发 / 2025 年卷期 · 近年补位 · DOI 10.1016/j.j
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="46" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795449600000" data-listing-file-modified-sort="1795482851690" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="73">
+<div class="g-col-1" data-index="46" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795449600000" data-listing-file-modified-sort="1796907785654" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="73">
 <a href="../notes/posts/qu-2022-seven-day-memory.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1318,7 +1486,7 @@ Guu 等 · 2024-12-18 首发 / 2025 年卷期 · 近年补位 · DOI 10.1016/j.j
 照七天比一次更好，哪些指标真的不同？
 </h5>
 <div class="card-text listing-description delink">
-Qu 等 · 正式全文线上日期 2022-09-27 · 2022 年第 3 期 · DOI 10.1117/1.NPh.9.3.035005
+<p>图 2 中，第 7 天相对第 1 天的 1-back、3-back 正确率比较 p=0.03、0.04；3-back 反应时则 p=0.25。收益随指标而变，不能概括成所有记忆指标都优于单次。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1331,7 +1499,7 @@ Qu 等 · 正式全文线上日期 2022-09-27 · 2022 年第 3 期 · DOI 10.111
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="47" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795449600000" data-listing-file-modified-sort="1795483057413" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="67">
+<div class="g-col-1" data-index="47" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795449600000" data-listing-file-modified-sort="1796907785673" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="67">
 <a href="../notes/posts/xuan-2016-three-fourteen-sessions.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1340,7 +1508,7 @@ Qu 等 · 正式全文线上日期 2022-09-27 · 2022 年第 3 期 · DOI 10.111
 多照几天，恢复就会更好吗？
 </h5>
 <div class="card-text listing-description delink">
-Xuan 等 · 2016-03-15 首发 · 2016 年 11–12 月卷期 · DOI 10.1002/jbio.201500336
+<p>图 1 对应的结果段报告：第 2 周，14 次组的神经功能损害评分 NSS 比 3 次组更高（p&lt;0.05）；到第 8 周，14 次组优于未照射损伤组，但仍差于 3 次组（两项 p&lt;0.001）。NSS 越低越好。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1353,7 +1521,7 @@ Xuan 等 · 2016-03-15 首发 · 2016 年 11–12 月卷期 · DOI 10.1002/jbio.
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="48" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795363200000" data-listing-file-modified-sort="1795396438248" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
+<div class="g-col-1" data-index="48" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795363200000" data-listing-file-modified-sort="1796907785611" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
 <a href="../notes/posts/fox-2012-connectivity-based-targets.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1362,7 +1530,7 @@ Xuan 等 · 2016-03-15 首发 · 2016 年 11–12 月卷期 · DOI 10.1002/jbio.
 光能送到某处，为什么还要看它连接哪张网络？
 </h5>
 <div class="card-text listing-description delink">
-Fox 等 · 2012-06 已在线 / 2012-10 卷期 · DOI 10.1016/j.biopsych.2012.04.028
+<p>图 2C、2F 中，文献中较有效的两个靶点与膝下扣带的负相关更强；两组位置比较分别标 p&lt;0.005、p&lt;5×10⁻⁸。柱子的纵轴是静息态相关系数，不是抑郁改善幅度。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1375,7 +1543,7 @@ Fox 等 · 2012-06 已在线 / 2012-10 卷期 · DOI 10.1016/j.biopsych.2012.04.
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="49" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795363200000" data-listing-file-modified-sort="1795396438243" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="48">
+<div class="g-col-1" data-index="49" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795363200000" data-listing-file-modified-sort="1796907785616" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="48">
 <a href="../notes/posts/jagdeo-2012-regional-transmission.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1384,7 +1552,7 @@ Fox 等 · 2012-06 已在线 / 2012-10 卷期 · DOI 10.1016/j.biopsych.2012.04.
 换个照射位置，透过组织的光相差多少？
 </h5>
 <div class="card-text listing-description delink">
-Jagdeo 等 · 2012-10-15 首发 · DOI 10.1371/journal.pone.0047460
+<p>图 3 中，带软组织头部在 830 nm 下的颞、额、枕部透过比例约为 0.9%、2.1%、11.7%。表 2 给出原读数：0.30、0.71、3.90 mW/cm²，空气参照为 33.3 mW/cm²。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1397,7 +1565,7 @@ Jagdeo 等 · 2012-10-15 首发 · DOI 10.1371/journal.pone.0047460
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="50" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795363200000" data-listing-file-modified-sort="1795396438243" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49">
+<div class="g-col-1" data-index="50" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795363200000" data-listing-file-modified-sort="1796907785674" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49">
 <a href="../notes/posts/yuan-2020-age-source-dose.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1406,7 +1574,7 @@ Jagdeo 等 · 2012-10-15 首发 · DOI 10.1371/journal.pone.0047460
 头皮位置相同，不同年龄头模的脑内剂量一样吗？
 </h5>
 <div class="card-text listing-description delink">
-Yuan 等 · 2020-02-24 首发 · DOI 10.1117/1.NPh.7.1.015009
+<p>图 9b 中，810 nm 下颅外组织厚度与目标区平均能量沉积的对数值总体呈负相关。F3、F4 对 dlPFC 的拟合 R² 为 0.9208、0.9589，Fpz 对 vmPFC 为 0.2437。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1419,7 +1587,7 @@ Yuan 等 · 2020-02-24 首发 · DOI 10.1117/1.NPh.7.1.015009
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="51" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795363200000" data-listing-file-modified-sort="1795396438248" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="71">
+<div class="g-col-1" data-index="51" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795363200000" data-listing-file-modified-sort="1796907785674" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="71">
 <a href="../notes/posts/zhang-2025-incidence-site-fluence.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1428,7 +1596,7 @@ Yuan 等 · 2020-02-24 首发 · DOI 10.1117/1.NPh.7.1.015009
 相同光源换个位置，灰质入口的光能差多少？
 </h5>
 <div class="card-text listing-description delink">
-Zhang 等 · 2025-05-26 首发 / 2026-05 卷期 · DOI 10.1016/j.acra.2025.04.076
+<p>表 2（正式版第 1773 页，PDF 第 7 页）中，810 nm 的顶、额、枕、颞部灰质入口归一化通量依次为 1.68×10⁻⁴、1.89×10⁻³、2.37×10⁻³、4.21×10⁻²；以顶为 1，约为 1、11、14、250。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1441,7 +1609,7 @@ Zhang 等 · 2025-05-26 首发 / 2026-05 卷期 · DOI 10.1016/j.acra.2025.04.07
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="52" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795276800000" data-listing-file-modified-sort="1795309666087" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
+<div class="g-col-1" data-index="52" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795276800000" data-listing-file-modified-sort="1796907785605" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
 <a href="../notes/posts/cassano-2015-depression-crossover.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1450,7 +1618,7 @@ Zhang 等 · 2025-05-26 首发 / 2026-05 卷期 · DOI 10.1016/j.acra.2025.04.07
 四人都先照真光，交叉试验还能回答什么？
 </h5>
 <div class="card-text listing-description delink">
-Cassano 等 · 2015-08-19 首发 · DOI 10.1155/2015/352979 · PMID 26356811
+<p>图 2 的个体轨迹显示，两人在第六或第七周达到缓解，部分改善未持续。第八周完整数据仅三人，均值 17.7→10.3；将一项缺失用末次观察填补后，四人的均值为 19.75→13，p=.004。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1463,7 +1631,7 @@ Cassano 等 · 2015-08-19 首发 · DOI 10.1155/2015/352979 · PMID 26356811
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="53" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795276800000" data-listing-file-modified-sort="1795309666090" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="61">
+<div class="g-col-1" data-index="53" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795276800000" data-listing-file-modified-sort="1796907785605" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="61">
 <a href="../notes/posts/cassano-2018-elated2-analysis-sets.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1472,7 +1640,7 @@ Cassano 等 · 2015-08-19 首发 · DOI 10.1155/2015/352979 · PMID 26356811
 同一项光照试验，为什么三种分析给出不同结果？
 </h5>
 <div class="card-text listing-description delink">
-Cassano 等 · 2018 年正式版，PMC / Crossref 所载在线日期 12 月 10 日 · DOI 10.1089/pho.2018.4490 · PMID 30346890
+<p>图 4A 为全样本，4B 为完成者。正文以基线值填补早退者的分析中，HAM-D17 变化为真光 −10.8、假照射 −4.4，p=.047；末次观察填补分析为 −10.8 对 −5.33，p=.119；完成者为 −15.7 对 −6.1，p=.031。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1485,7 +1653,7 @@ Cassano 等 · 2018 年正式版，PMC / Crossref 所载在线日期 12 月 10 �
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="54" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795276800000" data-listing-file-modified-sort="1795361981836" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="98">
+<div class="g-col-1" data-index="54" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795276800000" data-listing-file-modified-sort="1796907785614" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="98">
 <a href="../notes/posts/he-2026-pulse-eeg-microstates.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1494,7 +1662,7 @@ Cassano 等 · 2018 年正式版，PMC / Crossref 所载在线日期 12 月 10 �
 平均剂量相同时，10 Hz 脉冲与连续光的脑电反应一样吗？
 </h5>
 <div class="card-text listing-description delink">
-He 等 · 正式版 2026-03-03 上线 · DOI 10.1117/1.APN.5.2.026010
+<p>表 I：微状态 C 每次维持得更久。 相对照前的持续时间变化，假刺激为 0.007±0.099，连续光为 −0.002±0.113，脉冲为 0.254±0.400；脉冲与另外两组比较的校正 p 均为 0.014。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1507,7 +1675,7 @@ He 等 · 正式版 2026-03-03 上线 · DOI 10.1117/1.APN.5.2.026010
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="55" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795276800000" data-listing-file-modified-sort="1795309666090" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49">
+<div class="g-col-1" data-index="55" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795276800000" data-listing-file-modified-sort="1796907785645" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49">
 <a href="../notes/posts/monteiro-2026-resistant-depression-open.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1516,7 +1684,7 @@ He 等 · 正式版 2026-03-03 上线 · DOI 10.1117/1.APN.5.2.026010
 四周后下降十二分，开放试验怎样解释？
 </h5>
 <div class="card-text listing-description delink">
-Monteiro 等 · 2026-06-02 首发，7 月卷期 · DOI 10.1177/25785478261456433 · PMID 42231103
+<p>摘要中，完成者 MADRS 从 35.5±6.9 至 22.9±11.2，报告平均变化 −12.5±11.3，p&lt;.001。完成者响应率 40.9%、缓解率 9.1%；意向治疗分母用 29 人后为 31.0%、6.9%。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1529,7 +1697,7 @@ Monteiro 等 · 2026-06-02 首发，7 月卷期 · DOI 10.1177/25785478261456433
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="56" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795276800000" data-listing-file-modified-sort="1795309666090" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
+<div class="g-col-1" data-index="56" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795276800000" data-listing-file-modified-sort="1796907785661" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
 <a href="../notes/posts/sikora-2016-placebo-depression-fmri.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1538,7 +1706,7 @@ Monteiro 等 · 2026-06-02 首发，7 月卷期 · DOI 10.1177/25785478261456433
 同样的安慰剂，治疗期待与脑连接有什么关系？
 </h5>
 <div class="card-text listing-description delink">
-Sikora 等 · 2015 年 DOI 年份，2016 年 1 月正式卷期，确切首发日未核实 · DOI 10.1016/j.bpsc.2015.10.002 · PMID 26709390
+<p>两种说明的 QIDS 改善分别为 2.0±3.4 与 0.17±2.4，p=.012。图 4 用显著性网络连接做留一预测，预测与实际安慰剂反应相关 r=.41，置换 p=.018。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1551,7 +1719,7 @@ Sikora 等 · 2015 年 DOI 年份，2016 年 1 月正式卷期，确切首发日
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="57" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795190400000" data-listing-file-modified-sort="1795223617993" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="85">
+<div class="g-col-1" data-index="57" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795190400000" data-listing-file-modified-sort="1796907785608" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="85">
 <a href="../notes/posts/chun-2026-early-fnirs-prediction.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1560,7 +1728,7 @@ Sikora 等 · 2015 年 DOI 年份，2016 年 1 月正式卷期，确切首发日
 前三周的血氧网络，能预测十二周后的认知变化吗？
 </h5>
 <div class="card-text listing-description delink">
-Chun 等 · 2026-02-12 首发；本期用近年研究补位 · DOI 10.3389/fnagi.2026.1716502 · PMID 41767844
+<p>图 4 比较早期网络变化与十二周认知变化；多重校正后，第四期 HbO/HbR 聚类系数的负相关仍显著，其他候选只保留趋势。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1573,7 +1741,7 @@ Chun 等 · 2026-02-12 首发；本期用近年研究补位 · DOI 10.3389/fnagi
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="58" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795190400000" data-listing-file-modified-sort="1795223617993" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
+<div class="g-col-1" data-index="58" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795190400000" data-listing-file-modified-sort="1796907785621" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
 <a href="../notes/posts/lee-2024-baseline-fnirs-prediction.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1582,7 +1750,7 @@ Chun 等 · 2026-02-12 首发；本期用近年研究补位 · DOI 10.3389/fnagi
 照光前做一次记忆任务，能筛出之后的获益者吗？
 </h5>
 <div class="card-text listing-description delink">
-Lee 等 · 2024 年；PubMed 记载电子出版日期为 10 月 8 日 · DOI 10.1109/TNSRE.2024.3469284 · PMID 39331542
+<p>摘要报告，再认记忆任务的数据表现最好：准确率 85.37%，F1 为 0.8421，敏感度 76.19%、特异度 95%。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1595,7 +1763,7 @@ Lee 等 · 2024 年；PubMed 记载电子出版日期为 10 月 8 日 · DOI 10.
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="59" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795190400000" data-listing-file-modified-sort="1795223617993" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="67">
+<div class="g-col-1" data-index="59" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795190400000" data-listing-file-modified-sort="1796907785653" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="67">
 <a href="../notes/posts/pruitt-2020-aging-physiology.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1604,7 +1772,7 @@ Lee 等 · 2024 年；PubMed 记载电子出版日期为 10 月 8 日 · DOI 10.
 测到血氧和氧化代谢上升，就能预测认知改善吗？
 </h5>
 <div class="card-text listing-description delink">
-Pruitt 等 · 2020 年；PMC 所载 3 月在线、11 月卷期 · DOI 10.1002/lsm.23232 · PMID 32173886
+<p>图 3b 中，老年组的 oxi-CCO 变化在真实和假照射下都较低。图 4 逐人扣除假照射后，年轻与老年组的 HbO、oxi-CCO 净变化未检出组间差异；图上可见反应延续到恢复阶段。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1617,7 +1785,7 @@ Pruitt 等 · 2020 年；PMC 所载 3 月在线、11 月卷期 · DOI 10.1002/ls
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="60" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795190400000" data-listing-file-modified-sort="1795223617993" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
+<div class="g-col-1" data-index="60" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795190400000" data-listing-file-modified-sort="1796907785659" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
 <a href="../notes/posts/shen-2017-connectome-prediction-validation.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1626,7 +1794,7 @@ Pruitt 等 · 2020 年；PMC 所载 3 月在线、11 月卷期 · DOI 10.1002/ls
 脑连接与分数相关，怎样检验它能否预测新受试者？
 </h5>
 <div class="card-text listing-description delink">
-Shen 等 · 2017-02-09 在线；2017 年 3 月卷期 · DOI 10.1038/nprot.2016.178 · PMID 28182017
+<p>图 1 最右端的新受试者是核心检验对象，不能用训练样本相关性代替；图 3 将连接与行为的关联计算放在留一循环内。步骤 2 要求标准化参数从训练集估计，调参采用内外两层交叉验证；步骤 4 的连接阈值也只能在训练集探索。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1639,7 +1807,7 @@ Shen 等 · 2017-02-09 在线；2017 年 3 月卷期 · DOI 10.1038/nprot.2016.1
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="61" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795104000000" data-listing-file-modified-sort="1795137242496" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="67">
+<div class="g-col-1" data-index="61" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795104000000" data-listing-file-modified-sort="1796907785614" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="67">
 <a href="../notes/posts/herkes-2023-parkinson-helmet-sham.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1648,7 +1816,7 @@ Shen 等 · 2017-02-09 在线；2017 年 3 月卷期 · DOI 10.1038/nprot.2016.1
 戴头盔照十二周，运动改善有没有超过假刺激？
 </h5>
 <div class="card-text listing-description delink">
-Herkes 等 · 2023-12-01 首发 · DOI 10.1016/j.eclinm.2023.102338 · PMID 38094162
+<p>表 3 中，第一阶段后，假刺激组的改良 MDS-UPDRS-III 均值为 20.4，主动组为 16.5；两组均值差 3.9 分，95% CI −3.5 至 11.3，跨过零。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1661,7 +1829,7 @@ Herkes 等 · 2023-12-01 首发 · DOI 10.1016/j.eclinm.2023.102338 · PMID 3809
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="62" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795104000000" data-listing-file-modified-sort="1795137242496" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="54">
+<div class="g-col-1" data-index="62" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795104000000" data-listing-file-modified-sort="1796907785617" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="54">
 <a href="../notes/posts/johansson-2022-parkinson-exercise-network.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1670,7 +1838,7 @@ Herkes 等 · 2023-12-01 首发 · DOI 10.1016/j.eclinm.2023.102338 · PMID 3809
 只改变运动训练，脑网络也会变化吗？
 </h5>
 <div class="card-text listing-description delink">
-Johansson 等 · 2021-12-24 原刊首发；2022 年卷期 · DOI 10.1002/ana.26291 · PMID 34951063
+<p>图 3A/表 2：骑车组的“前壳核减去后壳核”连接变化在四个右侧运动/感觉运动簇中更大，体素分析 FWE 校正 p=.023–.042。进一步分开看，显著组间变化主要见后壳核；前壳核单独分析未显著。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1683,7 +1851,7 @@ Johansson 等 · 2021-12-24 原刊首发；2022 年卷期 · DOI 10.1002/ana.262
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="63" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795104000000" data-listing-file-modified-sort="1795137242496" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="73">
+<div class="g-col-1" data-index="63" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795104000000" data-listing-file-modified-sort="1796907785645" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="73">
 <a href="../notes/posts/moro-2013-parkinson-strains.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1692,7 +1860,7 @@ Johansson 等 · 2021-12-24 原刊首发；2022 年卷期 · DOI 10.1002/ana.262
 同样照光，为什么两种小鼠的运动结果不同？
 </h5>
 <div class="card-text listing-description delink">
-Moro 等 · 2013-03-27 首发 · DOI 10.1186/1471-2202-14-40 · PMID 23531041
+<p>图 2 中，相对 MPTP 组，照光后 BALB/c 的 TH 阳性细胞数约高 30%，C57BL/6 约高 20%，只有前者达到显著。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1705,7 +1873,7 @@ Moro 等 · 2013-03-27 首发 · DOI 10.1186/1471-2202-14-40 · PMID 23531041
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="64" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795104000000" data-listing-file-modified-sort="1795137242496" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="64">
+<div class="g-col-1" data-index="64" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795104000000" data-listing-file-modified-sort="1796907785653" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="64">
 <a href="../notes/posts/penuela-2026-parkinson-preliminary.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1714,7 +1882,7 @@ Moro 等 · 2013-03-27 首发 · DOI 10.1186/1471-2202-14-40 · PMID 23531041
 主动组下降四分，已经说明比假刺激更有效了吗？
 </h5>
 <div class="card-text listing-description delink">
-Penuela 等 · 2026-11-03 上线；Communications in Kinesiology 8(S1) 研究摘要 · DOI 10.51224/cik.2026.8554
+<p>图 1 的总分框内，主动组从 41.21±11.18 降至 37.14±10.33，组内 p=.0036；假刺激组从 33.90±15.84 至 35.40±16.15，组内 p=.8145。主动组约下降四分，是其自身前后变化。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1727,7 +1895,7 @@ Penuela 等 · 2026-11-03 上线；Communications in Kinesiology 8(S1) 研究摘
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="65" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795017600000" data-listing-file-modified-sort="1795050729803" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="65">
+<div class="g-col-1" data-index="65" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1795017600000" data-listing-file-modified-sort="1796907785606" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="65">
 <a href="../notes/posts/chan-2024-tbi-resting-connectivity.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1736,7 +1904,7 @@ Penuela 等 · 2026-11-03 上线；Communications in Kinesiology 8(S1) 研究摘
 功能连接更强，能直接理解为恢复更好吗？
 </h5>
 <div class="card-text listing-description delink">
-Chan 等 · 2024-05-28 上线 · DOI 10.1148/radiol.230999 · PMID 38805733
+<p>图 3A 与表 2：急性至亚急性阶段，7 对连接的变化在光照组更大，组间变化差的 Fisher z 为 0.37–0.45，FDR 校正 P=.010–.047。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1749,7 +1917,7 @@ Chan 等 · 2024-05-28 上线 · DOI 10.1148/radiol.230999 · PMID 38805733
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="66" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795017600000" data-listing-file-modified-sort="1795050729802" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="90">
+<div class="g-col-1" data-index="66" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795017600000" data-listing-file-modified-sort="1796907785607" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="90">
 <a href="../notes/posts/chermann-2026-concussion-recovery.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1758,7 +1926,7 @@ Chan 等 · 2024-05-28 上线 · DOI 10.1148/radiol.230999 · PMID 38805733
 脑震荡后一周好转，5 Hz 和 10 Hz 的比较能解释多少？
 </h5>
 <div class="card-text listing-description delink">
-Chermann 等 · 2026-09-22 上线；非过去 30 天新文 · DOI 10.3389/fneur.2026.1894623 · PMID 42840704
+<p>表 3 中有设备相关事件的患者为 10/26 与 10/24；全部事件轻度、非严重并已缓解。表 4 及图 2 显示，两组汇总后的集合近点由首次照射前 3.8±4.6 cm 降至照射后 1.2±2.1 cm。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1771,7 +1939,7 @@ Chermann 等 · 2026-09-22 上线；非过去 30 天新文 · DOI 10.3389/fneur.
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="67" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795017600000" data-listing-file-modified-sort="1795050847696" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="64">
+<div class="g-col-1" data-index="67" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795017600000" data-listing-file-modified-sort="1796907785639" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="64">
 <a href="../notes/posts/longo-2020-tbi-sham-recovery.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1780,7 +1948,7 @@ Chermann 等 · 2026-09-22 上线；非过去 30 天新文 · DOI 10.3389/fneur.
 有了假照射组，症状和影像还会给出同一个答案吗？
 </h5>
 <div class="card-text listing-description delink">
-Figueiro Longo 等 · 2020-09-14 上线 · DOI 10.1001/jamanetworkopen.2020.17337 · PMID 32926117
+<p>图 2A 的头痛、眩晕等 RPQ-3 分数随时间下降，但治疗×时间交互 P=.97；总分交互 P=.91。图 3 中，部分扩散指标的变化轨迹有组间差异。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1793,7 +1961,7 @@ Figueiro Longo 等 · 2020-09-14 上线 · DOI 10.1001/jamanetworkopen.2020.1733
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="68" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795017600000" data-listing-file-modified-sort="1795050729802" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="50">
+<div class="g-col-1" data-index="68" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1795017600000" data-listing-file-modified-sort="1796907785649" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="50">
 <a href="../notes/posts/naeser-2011-chronic-tbi-cases.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1802,7 +1970,7 @@ Figueiro Longo 等 · 2020-09-14 上线 · DOI 10.1001/jamanetworkopen.2020.1733
 慢性脑外伤患者的改善，最早是怎样被记录的？
 </h5>
 <div class="card-text listing-description delink">
-Naeser 等 · 2010-12-23 首发；2011 年卷期 · DOI 10.1089/pho.2010.2814 · PMID 21182447
+<p>图 4 是第二例的个体前后测，而非两组比较。9 个月后，Stroop 抑制及抑制准确性由第 9 百分位升至第 63 百分位，作者报告相差 2 个标准差。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1815,7 +1983,7 @@ Naeser 等 · 2010-12-23 首发；2011 年卷期 · DOI 10.1089/pho.2010.2814 ·
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="69" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794931200000" data-listing-file-modified-sort="1794964411286" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="62">
+<div class="g-col-1" data-index="69" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794931200000" data-listing-file-modified-sort="1796907785625" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="62">
 <a href="../notes/posts/li-2021-stress-memory-atp-corticosterone.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1824,7 +1992,7 @@ Naeser 等 · 2010-12-23 首发；2011 年卷期 · DOI 10.1089/pho.2010.2814 ·
 皮质酮没下降，记忆为什么仍能保住？
 </h5>
 <div class="card-text listing-description delink">
-Li 等 · 2021-04-15 上线 · DOI 10.1038/s41380-021-01088-z · PMID 33859360
+<p>图 1B 中，高应激条件下照光保住了对危险情境的记忆（两性比较均 p &lt; 0.01）。图 2B–C 中，照光与束缚对照的血浆及海马皮质酮未见显著差异，图 2D 的海马 ATP 却升高（两性均 p &lt; 0.01）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1837,7 +2005,7 @@ Li 等 · 2021-04-15 上线 · DOI 10.1038/s41380-021-01088-z · PMID 33859360
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="70" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794931200000" data-listing-file-modified-sort="1794964564149" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="73">
+<div class="g-col-1" data-index="70" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794931200000" data-listing-file-modified-sort="1796907785640" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="73">
 <a href="../notes/posts/mazaheri-2026-stress-melatonin-genes.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1846,7 +2014,7 @@ Li 等 · 2021-04-15 上线 · DOI 10.1038/s41380-021-01088-z · PMID 33859360
 炎症基因下降时，焦虑样行为也会同步改善吗？
 </h5>
 <div class="card-text listing-description delink">
-Mazaheri 等 · 2026-10-18 上线，超出本次 30 天窗口一天 · DOI 10.1016/j.ibneur.2026.10.009 · PMID 42999359
+<p>图 2–3 中，照光降低了应激相关的 IL-17A 和 ICAM-1 转录变化。图 7–8 中，褪黑素和联合组相对未治疗应激组增加开放臂停留或进入比例，联合组优于单独照光（分别 p &lt; 0.01、p &lt; 0.05）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1859,7 +2027,7 @@ Mazaheri 等 · 2026-10-18 上线，超出本次 30 天窗口一天 · DOI 10.10
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="71" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794931200000" data-listing-file-modified-sort="1794964564149" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="53">
+<div class="g-col-1" data-index="71" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794931200000" data-listing-file-modified-sort="1796907785641" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="53">
 <a href="../notes/posts/meynaghizadeh-2019-stress-methylene-blue.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1868,7 +2036,7 @@ Mazaheri 等 · 2026-10-18 上线，超出本次 30 天窗口一天 · DOI 10.10
 照光与药物联用后，激素下降更多，行为也改善更多吗？
 </h5>
 <div class="card-text listing-description delink">
-Meynaghizadeh-Zargar 等 · 2019-08-01 上线，2020 年刊期 · DOI 10.1007/s10103-019-02851-z · PMID 31372913
+<p>图 6（PDF 第 7 页）报告，照光组的血清皮质醇低于应激假刺激组（p &lt; 0.01），联合组也更低（p &lt; 0.0001）。图注标出联合与单独干预的差异 p &lt; 0.01，正文结果段写 p &lt; 0.001。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1881,7 +2049,7 @@ Meynaghizadeh-Zargar 等 · 2019-08-01 上线，2020 年刊期 · DOI 10.1007/s1
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="72" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794931200000" data-listing-file-modified-sort="1794964411286" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="37">
+<div class="g-col-1" data-index="72" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794931200000" data-listing-file-modified-sort="1796907785654" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="37">
 <a href="../notes/posts/quaedflieg-2015-stress-recovery-amygdala.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1890,7 +2058,7 @@ Meynaghizadeh-Zargar 等 · 2019-08-01 上线，2020 年刊期 · DOI 10.1007/s1
 同一场应激，立即扫描和半小时后扫描会看到什么？
 </h5>
 <div class="card-text listing-description delink">
-Quaedflieg 等 · 2015-05-06 上线 · DOI 10.1371/journal.pone.0124141 · PMID 25946334
+<p>图 4A 中，皮质醇反应者在急性阶段的杏仁核—内侧前额叶连接上升，非反应者下降。到恢复期，反应者的杏仁核—左背外侧前额叶连接下降，非反应者上升（图 4B）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1903,7 +2071,7 @@ Quaedflieg 等 · 2015-05-06 上线 · DOI 10.1371/journal.pone.0124141 · PMID 
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="73" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794844800000" data-listing-file-modified-sort="1794877919696" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
+<div class="g-col-1" data-index="73" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794844800000" data-listing-file-modified-sort="1796907785606" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
 <a href="../notes/posts/chang-2025-individual-optical-dose.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1912,7 +2080,7 @@ Quaedflieg 等 · 2015-05-06 上线 · DOI 10.1371/journal.pone.0124141 · PMID 
 同样的照射，目标灰质的光量能差几倍？
 </h5>
 <div class="card-text listing-description delink">
-Chang 等 · 2025-11-03 上线 · DOI 10.1364/BOE.570066 · PMID 41394481
+<p>图 7 中，排除 3 个离群个体后，在每组光学属性设定内，151 个头模的目标区平均通量率约相差 3–5 倍。图 8 中，加入层厚信息后，两波长的最低平均相对误差均为 13.4%，省去层厚时约为 21%。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1925,7 +2093,7 @@ Chang 等 · 2025-11-03 上线 · DOI 10.1364/BOE.570066 · PMID 41394481
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="74" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794844800000" data-listing-file-modified-sort="1794877919696" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
+<div class="g-col-1" data-index="74" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794844800000" data-listing-file-modified-sort="1796907785640" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
 <a href="../notes/posts/lynch-2022-individual-network-targeting.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1934,7 +2102,7 @@ Chang 等 · 2025-11-03 上线 · DOI 10.1364/BOE.570066 · PMID 41394481
 同一个头皮位置，下面是同一张功能网络吗？
 </h5>
 <div class="card-text listing-description delink">
-Lynch 等 · 2022-09-15 上线 · DOI 10.1016/j.neuron.2022.08.012 · PMID 36113473
+<p>图 1 显示，按同一解剖区定位可能覆盖不同的个体网络。图 3 中，在 8 名患者的优化模拟里，热点落在额顶网络内的面积比例平均为 71.2% ± 12.4%，最低两人的比例仍约为 55% 和 57%。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1947,7 +2115,7 @@ Lynch 等 · 2022-09-15 上线 · DOI 10.1016/j.neuron.2022.08.012 · PMID 36113
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="75" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794844800000" data-listing-file-modified-sort="1794877919694" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="58">
+<div class="g-col-1" data-index="75" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794844800000" data-listing-file-modified-sort="1796907785662" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="58">
 <a href="../notes/posts/tedford-2015-cadaver-light-attenuation.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1956,7 +2124,7 @@ Lynch 等 · 2022-09-15 上线 · DOI 10.1016/j.neuron.2022.08.012 · PMID 36113
 光穿过头皮和颅骨后，还会衰减多少？
 </h5>
 <div class="card-text listing-description delink">
-Tedford 等 · 2015-03-13 上线 · DOI 10.1002/lsm.22343 · PMID 25772014
+<p>图 5A 汇总 20 处测量，按每处头皮入射 1 W 归一后，有效衰减系数为 2.22 cm⁻¹。换用颅骨内侧读数归一后，图 5B 的拟合系数为 2.43 cm⁻¹，作者观察到归一后曲线更集中。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1969,7 +2137,7 @@ Tedford 等 · 2015-03-13 上线 · DOI 10.1002/lsm.22343 · PMID 25772014
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="76" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794844800000" data-listing-file-modified-sort="1794877919696" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
+<div class="g-col-1" data-index="76" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794844800000" data-listing-file-modified-sort="1796907785674" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
 <a href="../notes/posts/yang-2026-mouse-human-light-delivery.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -1978,7 +2146,7 @@ Tedford 等 · 2015-03-13 上线 · DOI 10.1002/lsm.22343 · PMID 25772014
 同一束光，从小鼠换到人头模会怎样？
 </h5>
 <div class="card-text listing-description delink">
-Yang 等 · 2026-05-10 上线 · DOI 10.1002/brx2.70048
+<p>图 4A 中，人头模额部模拟的体积积分通量约 78%–92% 来自头皮。图 6A 中，从 0.2 到 4.0 cm 的直径比较里，4.0 cm 的海马覆盖最大。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -1991,7 +2159,7 @@ Yang 等 · 2026-05-10 上线 · DOI 10.1002/brx2.70048
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="77" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794758400000" data-listing-file-modified-sort="1794791083938" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="71">
+<div class="g-col-1" data-index="77" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794758400000" data-listing-file-modified-sort="1796907785598" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="71">
 <a href="../notes/posts/ando-2011-pulse-mouse-trauma.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2000,7 +2168,7 @@ Yang 等 · 2026-05-10 上线 · DOI 10.1002/brx2.70048
 同样的平均剂量，连续光和脉冲光的恢复曲线一样吗？
 </h5>
 <div class="card-text listing-description delink">
-Ando 等 · 2011-10-18 上线 · DOI 10.1371/journal.pone.0026212 · PMID 22028832
+<p>图 2B 中，10 Hz 组 28 天神经损伤评分曲线下面积低于连续光和 100 Hz（分别 p = 0.004、0.0018）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2013,7 +2181,7 @@ Ando 等 · 2011-10-18 上线 · DOI 10.1371/journal.pone.0026212 · PMID 220288
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="78" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794758400000" data-listing-file-modified-sort="1795569054689" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="78">
+<div class="g-col-1" data-index="78" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794758400000" data-listing-file-modified-sort="1796907785598" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="78">
 <a href="../notes/posts/arias-2026-pulse-rat-cfos.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2022,7 +2190,7 @@ Ando 等 · 2011-10-18 上线 · DOI 10.1371/journal.pone.0026212 · PMID 220288
 5 Hz 和 40 Hz 会在同一脑区留下相同的细胞反应吗？
 </h5>
 <div class="card-text listing-description delink">
-Arias 等 · 2026-05-04 上线 · DOI 10.1007/s11357-026-02278-9 · PMID 42082819
+<p>图 2A 中，成年组在空间反转任务后的前边缘皮层细胞色素 c 氧化酶（CCO）活性，40 Hz 低于 5 Hz（p = 0.0111）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2035,7 +2203,7 @@ Arias 等 · 2026-05-04 上线 · DOI 10.1007/s11357-026-02278-9 · PMID 4208281
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="79" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794758400000" data-listing-file-modified-sort="1794791083939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49">
+<div class="g-col-1" data-index="79" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794758400000" data-listing-file-modified-sort="1796907785605" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49">
 <a href="../notes/posts/chai-2019-visual-frequency-thalamic-connectivity.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2044,7 +2212,7 @@ Arias 等 · 2026-05-04 上线 · DOI 10.1007/s11357-026-02278-9 · PMID 4208281
 局部反应最大的频率，也是脑区之间最同步的频率吗？
 </h5>
 <div class="card-text listing-description delink">
-Chai 等 · 2019-04-20 上线 · DOI 10.1016/j.neuroimage.2019.04.048 · PMID 31015027
+<p>图 11B 和 12B 显示，V1 的局部 BOLD 拟合峰值对应约 7.7 Hz 的刺激，而丘脑—V1 的功能连接峰值对应约 19.7 Hz。两个峰值分别来自不同扫描和不同指标。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2057,7 +2225,7 @@ Chai 等 · 2019-04-20 上线 · DOI 10.1016/j.neuroimage.2019.04.048 · PMID 31
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="80" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794758400000" data-listing-file-modified-sort="1794791083938" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="57">
+<div class="g-col-1" data-index="80" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794758400000" data-listing-file-modified-sort="1796907785646" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="57">
 <a href="../notes/posts/motsenyat-2025-pulse-csf-fmri.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2066,7 +2234,7 @@ Chai 等 · 2019-04-20 上线 · DOI 10.1016/j.neuroimage.2019.04.048 · PMID 31
 人体 fMRI 中，40 Hz 会带来更大的脑脊液信号吗？
 </h5>
 <div class="card-text listing-description delink">
-Motsenyat 等 · 2025-11-26 上线，2026 年刊期 · DOI 10.1016/j.brs.2025.102988 · PMID 41314512
+<p>图 7 中，经颅照射期间第四脑室的 fMRI 信号平均变化约 +0.3%，照射结束后很快回落。图中频率曲线合并了其他参数。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2079,7 +2247,7 @@ Motsenyat 等 · 2025-11-26 上线，2026 年刊期 · DOI 10.1016/j.brs.2025.10
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="81" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794672000000" data-listing-file-modified-sort="1794704969704" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="43">
+<div class="g-col-1" data-index="81" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794672000000" data-listing-file-modified-sort="1796907785620" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="43">
 <a href="../notes/posts/koning-2023-warmth-brainstem-connectivity.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2088,7 +2256,7 @@ Motsenyat 等 · 2025-11-26 上线，2026 年刊期 · DOI 10.1016/j.brs.2025.10
 把温热感单独做成对照，连接分析会读出什么？
 </h5>
 <div class="card-text listing-description delink">
-Koning 等 · 2023-05-09 在线 · DOI 10.3390/brainsci13050777 · PMID 37239249
+<p>表 2 中，刺激阶段的痛热与温热条件在延髓背侧网状核至 C6 背角的模型连接上有差异（F = 23.68，p = 2.24 × 10⁻⁵），而刺激前未检出条件主效应。文中的方向来自预先指定的模型结构。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2101,7 +2269,7 @@ Koning 等 · 2023-05-09 在线 · DOI 10.3390/brainsci13050777 · PMID 37239249
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="82" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794672000000" data-listing-file-modified-sort="1794705098542" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="64">
+<div class="g-col-1" data-index="82" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794672000000" data-listing-file-modified-sort="1796907785638" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="64">
 <a href="../notes/posts/liu-2026-light-heat-finite-element.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2110,7 +2278,7 @@ Koning 等 · 2023-05-09 在线 · DOI 10.3390/brainsci13050777 · PMID 37239249
 加大辐照度时，头皮和灰质会升温多少？
 </h5>
 <div class="card-text listing-description delink">
-刘欣彤等 · 2026 年 8 月发表 · DOI 10.7507/1001-5515.202512019 · PMID 42656099
+<p>图 4 对应 800 nm、1000 mW/cm² 时，正文报告头皮峰值温升 5.216 °C、灰质 0.491 °C。图 5 对比三个辐照度下各组织的预测最高温，头皮随辐照度上升更明显。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2123,7 +2291,7 @@ Koning 等 · 2023-05-09 在线 · DOI 10.3390/brainsci13050777 · PMID 37239249
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="83" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794672000000" data-listing-file-modified-sort="1794705098541" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
+<div class="g-col-1" data-index="83" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794672000000" data-listing-file-modified-sort="1796907785669" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
 <a href="../notes/posts/wang-2017-light-skin-heat-nirs.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2132,7 +2300,7 @@ Koning 等 · 2023-05-09 在线 · DOI 10.3390/brainsci13050777 · PMID 37239249
 匹配额头温度后，血氧和代谢曲线会重合吗？
 </h5>
 <div class="card-text listing-description delink">
-Wang 等 · 2017-09-19 在线，2018 年刊期 · DOI 10.1117/1.nph.5.1.011004 · PMID 28948191
+<p>图 6A、6E 比较激光与单独加热。加热时邻近测点的氧合血红蛋白（HbO）下降，照光时上升。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2145,7 +2313,7 @@ Wang 等 · 2017-09-19 在线，2018 年刊期 · DOI 10.1117/1.nph.5.1.011004 �
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="84" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794672000000" data-listing-file-modified-sort="1794704969704" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="57">
+<div class="g-col-1" data-index="84" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794672000000" data-listing-file-modified-sort="1796907785670" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="57">
 <a href="../notes/posts/wang-2021-heat-sham-eeg-topography.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2154,7 +2322,7 @@ Wang 等 · 2017-09-19 在线，2018 年刊期 · DOI 10.1117/1.nph.5.1.011004 �
 加热和照光，脑电频带会往同一方向变吗？
 </h5>
 <div class="card-text listing-description delink">
-Wang 等 · 2021-09-23 在线 · DOI 10.1038/s41598-021-97987-w · PMID 34556692
+<p>图 3–5 中，刺激后半段（第 4–8 分钟）的 α 和 β 功率在照光组相对假刺激升高，热组则下降。图 5 中部分电极的条件差异接近 30 个百分点，效应量 d &gt; 0.8，FDR 校正 p &lt; 0.01。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2167,7 +2335,7 @@ Wang 等 · 2021-09-23 在线 · DOI 10.1038/s41598-021-97987-w · PMID 34556692
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="85" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794585600000" data-listing-file-modified-sort="1794618630377" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="74">
+<div class="g-col-1" data-index="85" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794585600000" data-listing-file-modified-sort="1796907785606" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="74">
 <a href="../notes/posts/chao-2019-dementia-default-network.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2176,7 +2344,7 @@ Wang 等 · 2021-09-23 在线 · DOI 10.1038/s41598-021-97987-w · PMID 34556692
 居家照光 12 周，认知评分和脑网络怎么变？
 </h5>
 <div class="card-text listing-description delink">
-Chao · 2019-02-13 期刊上线 · DOI 10.1089/photob.2018.4555 · PMID 31050950
+<p>表 3 和图 3A 中，主动组的 ADAS-Cog 均分由 37.5 降至 32.3，常规照护组由 32.1 升至 39.2（分数越低越好，组别与时间交互 p = 0.007）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2189,7 +2357,7 @@ Chao · 2019-02-13 期刊上线 · DOI 10.1089/photob.2018.4555 · PMID 31050950
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="86" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794585600000" data-listing-file-modified-sort="1794618444480" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="73">
+<div class="g-col-1" data-index="86" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794585600000" data-listing-file-modified-sort="1796907785651" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="73">
 <a href="../notes/posts/papi-2022-mci-cognition-attention.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2198,7 +2366,7 @@ Chao · 2019-02-13 期刊上线 · DOI 10.1089/photob.2018.4555 · PMID 31050950
 照光 5 次，量表和注意任务能读出什么？
 </h5>
 <div class="card-text listing-description delink">
-Papi 等 · 2022-09-28 期刊上线 · DOI 10.5114/pm.2022.119794 · PMID 36254133
+<p>图 4 的 MMSE 组别与时间交互 F(1,40) = 20，p &lt; 0.001。图 5 和图 6 中，主动组的目标反应变快、正确率提高，组别与时间交互分别为 F(1,40) = 17、13，原文均报告 p &lt; 0.001。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2211,7 +2379,7 @@ Papi 等 · 2022-09-28 期刊上线 · DOI 10.5114/pm.2022.119794 · PMID 362541
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="87" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794585600000" data-listing-file-modified-sort="1794618444480" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="72">
+<div class="g-col-1" data-index="87" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794585600000" data-listing-file-modified-sort="1796907785654" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="72">
 <a href="../notes/posts/rashidi-ranjbar-2026-mci-memory-dmn.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2220,7 +2388,7 @@ Papi 等 · 2022-09-28 期刊上线 · DOI 10.5114/pm.2022.119794 · PMID 362541
 假刺激对照下，延迟再认和网络连接都变了吗？
 </h5>
 <div class="card-text listing-description delink">
-Rashidi-Ranjbar 等 · 2025-08-24 预印本上线，2026-06-03 期刊上线 · DOI 10.1177/13872877261453911 · PMID 42231857
+<p>正式版摘要报告主动组相对假刺激的延迟再认改善（CVLT-II，d = 1.09，p = 0.02）和 DMN 内连接增强（d = 1.25，p = 0.014）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2233,7 +2401,7 @@ Rashidi-Ranjbar 等 · 2025-08-24 预印本上线，2026-06-03 期刊上线 · D
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="88" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794585600000" data-listing-file-modified-sort="1794618444480" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="51">
+<div class="g-col-1" data-index="88" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794585600000" data-listing-file-modified-sort="1796907785661" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="51">
 <a href="../notes/posts/sorg-2007-amci-hippocampus-pcc.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2242,7 +2410,7 @@ Rashidi-Ranjbar 等 · 2025-08-24 预印本上线，2026-06-03 期刊上线 · D
 轻度认知障碍中，哪条记忆相关连接偏弱？
 </h5>
 <div class="card-text listing-description delink">
-Sorg 等 · 2007-11-14 期刊上线 · DOI 10.1073/pnas.0708803104 · PMID 18003904
+<p>图 2 中，8 个可重复识别的静息网络里，DMN 和执行注意网络各有部分区域在患者中的网络相关信号较弱（FDR 校正 p &lt; 0.05）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2255,7 +2423,7 @@ Sorg 等 · 2007-11-14 期刊上线 · DOI 10.1073/pnas.0708803104 · PMID 18003
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="89" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794499200000" data-listing-file-modified-sort="1795795373048" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="75">
+<div class="g-col-1" data-index="89" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794499200000" data-listing-file-modified-sort="1796907785610" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="75">
 <a href="../notes/posts/dole-2026-finger-bold-aging.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2264,7 +2432,7 @@ Sorg 等 · 2007-11-14 期刊上线 · DOI 10.1073/pnas.0708803104 · PMID 18003
 老年组的运动任务 BOLD 增强，按键也更快吗？
 </h5>
 <div class="card-text listing-description delink">
-Dole 等 · 2026-11-11 期刊在线，2026-07-09 预印本 · DOI 10.1016/j.neuroimage.2026.122351 · PMID 43014490 · 预印本 DOI 10.64898/2026.07.06.26357423
+<p>期刊摘要报告老年组的右腹侧运动前区及岛叶存在局部 BOLD 增强。预印本图 4A、表 3 中，老年组的主动照后减照前，再减去假刺激对应变化，右额下回／岛叶峰值 t = 4.62，FWE 校正 p = 0.042。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2277,7 +2445,7 @@ Dole 等 · 2026-11-11 期刊在线，2026-07-09 预印本 · DOI 10.1016/j.neur
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="90" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794499200000" data-listing-file-modified-sort="1794532498950" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
+<div class="g-col-1" data-index="90" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794499200000" data-listing-file-modified-sort="1796907785613" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
 <a href="../notes/posts/handwerker-2007-breathhold-bold-aging.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2286,7 +2454,7 @@ Dole 等 · 2026-11-11 期刊在线，2026-07-09 预印本 · DOI 10.1016/j.neur
 屏气测得的血管反应，能解释多少任务 BOLD 差异？
 </h5>
 <div class="card-text listing-description delink">
-Handwerker 等 · 2006-11-08 在线，2007 刊期 · DOI 10.1002/hbm.20307 · PMID 17094119
+<p>图 5 中，四个脑区的眼跳和屏气 BOLD 幅度回归在年轻与年长两组均显著。逐人分析中，50 人里有 48 人检出两项任务幅度的线性关系。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2299,7 +2467,7 @@ Handwerker 等 · 2006-11-08 在线，2007 刊期 · DOI 10.1002/hbm.20307 · PM
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="91" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794499200000" data-listing-file-modified-sort="1794532404365" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="53">
+<div class="g-col-1" data-index="91" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794499200000" data-listing-file-modified-sort="1796907785615" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="53">
 <a href="../notes/posts/iosifescu-2026-dose-bold-power.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2308,7 +2476,7 @@ Handwerker 等 · 2006-11-08 在线，2007 刊期 · DOI 10.1002/hbm.20307 · PM
 同一批人换照射条件，BOLD 波动会同向变化吗？
 </h5>
 <div class="card-text listing-description delink">
-Iosifescu 等 · 2026-08-13 在线 · DOI 10.1016/j.brs.2026.103185 · PMID 42595101
+<p>表 3 和图 2 显示，受照前额叶在第一回波（TE 12.8 ms）的照射中减照射前标准化效应为低剂量 d = −0.70、中剂量 d = +0.52。高剂量脉冲和假刺激的变化未检出显著偏离零。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2321,7 +2489,7 @@ Iosifescu 等 · 2026-08-13 在线 · DOI 10.1016/j.brs.2026.103185 · PMID 4259
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="92" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794499200000" data-listing-file-modified-sort="1794532404365" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="56">
+<div class="g-col-1" data-index="92" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794499200000" data-listing-file-modified-sort="1796907785665" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="56">
 <a href="../notes/posts/wang-2017-cco-hbo-timing.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2330,7 +2498,7 @@ Iosifescu 等 · 2026-08-13 在线 · DOI 10.1016/j.brs.2026.103185 · PMID 4259
 照光后，代谢与血氧的时间曲线一样吗？
 </h5>
 <div class="card-text listing-description delink">
-Wang 等 · 2017-02-09 在线 · DOI 10.1177/0271678x17691783 · PMID 28178891
+<p>图 3 中，相对假刺激，oxCCO 第 2 分钟检出增加，氧合血红蛋白（HbO）第 3 分钟检出增加，脱氧血红蛋白第 4 分钟检出下降。图 4A 的主动条件组平均时间点上，oxCCO 与 HbO 的拟合 R² = 0.968。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2343,7 +2511,7 @@ Wang 等 · 2017-02-09 在线 · DOI 10.1177/0271678x17691783 · PMID 28178891
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="93" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794412800000" data-listing-file-modified-sort="1794445384549" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="60">
+<div class="g-col-1" data-index="93" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794412800000" data-listing-file-modified-sort="1796907785626" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="60">
 <a href="../notes/posts/li-2024-nback-executive-safety.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2352,7 +2520,7 @@ Wang 等 · 2017-02-09 在线 · DOI 10.1177/0271678x17691783 · PMID 28178891
 单次照光后，2-back 的辨别力变化了吗？
 </h5>
 <div class="card-text listing-description delink">
-Li 等 · 2024-11-30 在线 · DOI 10.1016/j.brs.2024.11.010
+<p>图 5B 的三个 2-back 子任务均未检出主动和假刺激组的 d′ 差异。d′ 根据命中率和虚报率估计辨别力。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2365,7 +2533,7 @@ Li 等 · 2024-11-30 在线 · DOI 10.1016/j.brs.2024.11.010
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="94" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794412800000" data-listing-file-modified-sort="1794445384550" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="64">
+<div class="g-col-1" data-index="94" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794412800000" data-listing-file-modified-sort="1796907785640" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="64">
 <a href="../notes/posts/magen-2009-ips-memory-load.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2374,7 +2542,7 @@ Li 等 · 2024-11-30 在线 · DOI 10.1016/j.brs.2024.11.010
 顶叶 BOLD 随负荷增加，还能说明记住了更多吗？
 </h5>
 <div class="card-text listing-description delink">
-Magen 等 · 2009-02-14 在线 · DOI 10.1016/j.neuropsychologia.2009.02.015 · PMID 19428411
+<p>图 2C 中，呈现项目数从 5 到 7 时，行为容量 K 未再明显增加（t₁₁ = 0.5，p &gt; 0.6），而上部顶内沟在保持期的 BOLD 继续升高（t₁₁ = 1.9，单尾 p &lt; 0.05）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2387,7 +2555,7 @@ Magen 等 · 2009-02-14 在线 · DOI 10.1016/j.neuropsychologia.2009.02.015 · 
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="95" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794412800000" data-listing-file-modified-sort="1794445495464" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="78">
+<div class="g-col-1" data-index="95" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794412800000" data-listing-file-modified-sort="1796907785656" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="78">
 <a href="../notes/posts/salehpour-2026-adhd-nback.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2396,7 +2564,7 @@ Magen 等 · 2009-02-14 在线 · DOI 10.1016/j.neuropsychologia.2009.02.015 · 
 成人 ADHD 的 2-back 改善主要体现在哪里？
 </h5>
 <div class="card-text listing-description delink">
-Salehpour 等 · 2026-07-14 首发，2026-10-09 期刊正式版 · DOI 10.1186/s12888-026-08391-5 · PMID 42449279
+<p>图 9A 中，2-back 正确拒绝次数的照后减照前变化，主动组为 +3.58、假刺激组为 +1.73（p = 0.040）。图 9B 中虚报次数分别变化 −0.792 和 +1.38（p = 0.028）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2409,7 +2577,7 @@ Salehpour 等 · 2026-07-14 首发，2026-10-09 期刊正式版 · DOI 10.1186/s
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="96" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794412800000" data-listing-file-modified-sort="1794445384548" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="68">
+<div class="g-col-1" data-index="96" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794412800000" data-listing-file-modified-sort="1796907785675" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="68">
 <a href="../notes/posts/zhao-2022-visual-memory-capacity.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2418,7 +2586,7 @@ Salehpour 等 · 2026-07-14 首发，2026-10-09 期刊正式版 · DOI 10.1186/s
 右额照光后，视觉记忆容量增加多少？
 </h5>
 <div class="card-text listing-description delink">
-Zhao 等 · 2022-12-02 首发 · DOI 10.1126/sciadv.abq3211 · PMID 36459562
+<p>图 1D 中，右额 1064 nm 主动照射相对假刺激，朝向任务的 K 平均增加 0.186 个项目（n = 23，p = 0.009），颜色任务增加 0.188 个项目（n = 18，p = 0.013）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2431,7 +2599,7 @@ Zhao 等 · 2022-12-02 首发 · DOI 10.1126/sciadv.abq3211 · PMID 36459562
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="97" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794326400000" data-listing-file-modified-sort="1794359358899" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="47">
+<div class="g-col-1" data-index="97" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794326400000" data-listing-file-modified-sort="1796907785600" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="47">
 <a href="../notes/posts/bastola-2026-meg-alpha.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2440,7 +2608,7 @@ Zhao 等 · 2022-12-02 首发 · DOI 10.1126/sciadv.abq3211 · PMID 36459562
 右额照光后，跨半球的节律连接怎么变？
 </h5>
 <div class="card-text listing-description delink">
-Bastola 等，2026-01-08 在线 · 25 名健康成人 · 期刊正式版全文
+<p>图 6（PDF 第 9 页）比较主动刺激与假刺激。α 频段中，左侧运动区 BA 4、前运动区 BA 6 到右侧同名区的相位传递熵升高，并通过置换及 FDR 校正。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2453,7 +2621,7 @@ Bastola 等，2026-01-08 在线 · 25 名健康成人 · 期刊正式版全文
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="98" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794326400000" data-listing-file-modified-sort="1794359828848" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="51">
+<div class="g-col-1" data-index="98" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794326400000" data-listing-file-modified-sort="1796907785651" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="51">
 <a href="../notes/posts/oconnor-2026-contralateral-cco.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2462,7 +2630,7 @@ Bastola 等，2026-01-08 在线 · 25 名健康成人 · 期刊正式版全文
 照左额和照右额，对侧代谢一样吗？
 </h5>
 <div class="card-text listing-description delink">
-O’Connor 等，2026-06-18 在线 · 81 名青年成人 · 期刊正式版全文
+<p>图 4B、表 2B 比较扣除对应假刺激均值后，关光 5 分钟时两种主动照射的对侧 CCO 变化。照左额后右侧均值为 0.406 µM，照右额后左侧为 −0.0706 µM（名义 p = 0.036，秩二列相关 r = 0.39）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2475,7 +2643,7 @@ O’Connor 等，2026-06-18 在线 · 81 名青年成人 · 期刊正式版全�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="99" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794326400000" data-listing-file-modified-sort="1794359828852" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="28">
+<div class="g-col-1" data-index="99" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794326400000" data-listing-file-modified-sort="1796907785661" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="28">
 <a href="../notes/posts/stark-2008-homotopic-fmri.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2484,7 +2652,7 @@ O’Connor 等，2026-06-18 在线 · 81 名青年成人 · 期刊正式版全�
 不照光时，左右同名区本来有多同步？
 </h5>
 <div class="card-text listing-description delink">
-Stark 等，2008-12-17 · 62 名健康成人 · 公开作者稿方法和结果、PubMed 摘要
+<p>图 4A 对照不同皮层层级的跨侧同步。三类同名区的平均相关分别为 0.758、0.597 和 0.517，初级感觉运动区最高。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2497,7 +2665,7 @@ Stark 等，2008-12-17 · 62 名健康成人 · 公开作者稿方法和结果�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="100" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794326400000" data-listing-file-modified-sort="1794359358898" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
+<div class="g-col-1" data-index="100" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794326400000" data-listing-file-modified-sort="1796907785662" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
 <a href="../notes/posts/tian-2016-bilateral-oxygenation.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2506,7 +2674,7 @@ Stark 等，2008-12-17 · 62 名健康成人 · 公开作者稿方法和结果�
 右额照光后，两侧血氧都变了吗？
 </h5>
 <div class="card-text listing-description delink">
-Tian 等，2016-01-12 在线 · 每个实验 9 名健康成人，6 人重复参加 · 公开全文（作者稿）
+<p>右额实验中，图 4 的双侧氧合血红蛋白曲线均高于基线。表 1 两通道变化为 1.52 ± 1.63 和 2.32 ± 1.61 µM，只有后一通道通过该研究的基线检验（p &lt; 0.01）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2519,7 +2687,7 @@ Tian 等，2016-01-12 在线 · 每个实验 9 名健康成人，6 人重复参�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="101" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794240000000" data-listing-file-modified-sort="1794272918810" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="30">
+<div class="g-col-1" data-index="101" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794240000000" data-listing-file-modified-sort="1796907785609" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="30">
 <a href="../notes/posts/de-havas-2012-sleep-pressure-fmri.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2528,7 +2696,7 @@ Tian 等，2016-01-12 在线 · 每个实验 9 名健康成人，6 人重复参�
 前一晚没睡够，会改变第二天的连接吗？
 </h5>
 <div class="card-text listing-description delink">
-De Havas 等，2011-08-18 在线，2012 刊期 · 26 名健康成人 · 期刊排版全文
+<p>图 3 有 3 对网络内连接下降，均涉及左下顶叶。图 4 有 20 对默认模式网络与反相关网络节点的负相关减弱。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2541,7 +2709,7 @@ De Havas 等，2011-08-18 在线，2012 刊期 · 26 名健康成人 · 期刊�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="102" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794240000000" data-listing-file-modified-sort="1794272918810" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="30">
+<div class="g-col-1" data-index="102" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794240000000" data-listing-file-modified-sort="1796907785616" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="30">
 <a href="../notes/posts/jia-2026-home-sleep-eeg.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2550,7 +2718,7 @@ De Havas 等，2011-08-18 在线，2012 刊期 · 26 名健康成人 · 期刊�
 波长或频率不同，夜里少醒了吗？
 </h5>
 <div class="card-text listing-description delink">
-Jia 等，2026-10-07 上线 · 200 名健康成人随机分组，172 人提供可分析脑电 · SSRN 公开摘要，全文待补
+<p>按多重比较校正后，各主动组的主要睡眠结局相对假刺激均无显著改善。主动组内部的预设析因分析中，第 3 晚 40 Hz 相比 10 Hz 入睡后清醒时间少 29.8 分钟。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2563,7 +2731,7 @@ Jia 等，2026-10-07 上线 · 200 名健康成人随机分组，172 人提供�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="103" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794240000000" data-listing-file-modified-sort="1794272918810" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="42">
+<div class="g-col-1" data-index="103" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794240000000" data-listing-file-modified-sort="1796907785641" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="42">
 <a href="../notes/posts/mehdizadeh-2025-insomnia-wake-eeg.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2572,7 +2740,7 @@ Jia 等，2026-10-07 上线 · 200 名健康成人随机分组，172 人提供�
 清醒时的 δ 功率能说明夜里睡得怎样吗？
 </h5>
 <div class="card-text listing-description delink">
-Mehdizadeh 等，2025-10-23 · 30 名慢性失眠成人 · 期刊正式版全文
+<p>表 2 中，基线校正后 Fz 的 1–4 Hz 功率，主动组 46.44、假刺激组 80.33 μV²，p &lt; 0.001。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2585,7 +2753,7 @@ Mehdizadeh 等，2025-10-23 · 30 名慢性失眠成人 · 期刊正式版全文
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="104" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794240000000" data-listing-file-modified-sort="1794272918810" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="36">
+<div class="g-col-1" data-index="104" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794240000000" data-listing-file-modified-sort="1796907785656" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="36">
 <a href="../notes/posts/saltmarche-2017-sleep-reports.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2594,7 +2762,7 @@ Mehdizadeh 等，2025-10-23 · 30 名慢性失眠成人 · 期刊正式版全文
 家属说睡得更好，测到了什么？
 </h5>
 <div class="card-text listing-description delink">
-Saltmarche 等，2017-02-10 在线 · 5 名轻至中重度痴呆患者 · 期刊正式版全文
+<p>表 4 把基线、疗程中与停治后的患者及家属反馈并列。报告中有睡眠改善，表中没有统一的睡眠时长、觉醒次数或分期。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2607,7 +2775,7 @@ Saltmarche 等，2017-02-10 在线 · 5 名轻至中重度痴呆患者 · 期刊
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="105" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794153600000" data-listing-file-modified-sort="1794186019774" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="33">
+<div class="g-col-1" data-index="105" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794153600000" data-listing-file-modified-sort="1796907785608" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="33">
 <a href="../notes/posts/coelho-2025-depression-mrs.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2616,7 +2784,7 @@ Saltmarche 等，2017-02-10 在线 · 5 名轻至中重度痴呆患者 · 期刊
 代谢物升高，有特定剂量效应吗？
 </h5>
 <div class="card-text listing-description delink">
-Coelho 等，2025-05-13 · 33 名重性抑郁障碍成人 · 正式版全文
+<p>图 6A（PDF 第 9 页结果）报告单次分析的 NAA 由 7.52 到 8.12 mmol/L（p = 0.0007），但不同条件间未见显著差异。部分多访视分析使用刺激前波谱，不能与即刻前后比较混读。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2629,7 +2797,7 @@ Coelho 等，2025-05-13 · 33 名重性抑郁障碍成人 · 正式版全文
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="106" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794153600000" data-listing-file-modified-sort="1794186019774" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="17">
+<div class="g-col-1" data-index="106" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794153600000" data-listing-file-modified-sort="1796907785619" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="17">
 <a href="../notes/posts/kazmi-2026-microgravity-mood.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2638,7 +2806,7 @@ Coelho 等，2025-05-13 · 33 名重性抑郁障碍成人 · 正式版全文
 分子和行为一起变化，说明谁在起作用？
 </h5>
 <div class="card-text listing-description delink">
-Kazmi 等，2026-10-25 首发 · 雄性小鼠 · 期刊预校样摘要与亮点，全文待补
+<p>摘要报告，与卸载组相比，照光组的焦虑和抑郁样行为及若干线粒体、氧化应激和炎症指标向对照方向变化。该设计提供动物机制线索，摘要未给出可核对的效应量或独立阻断实验。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2651,7 +2819,7 @@ Kazmi 等，2026-10-25 首发 · 雄性小鼠 · 期刊预校样摘要与亮点�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="107" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794153600000" data-listing-file-modified-sort="1794186019774" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
+<div class="g-col-1" data-index="107" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794153600000" data-listing-file-modified-sort="1796907785658" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
 <a href="../notes/posts/schiffer-2009-mood.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2660,7 +2828,7 @@ Kazmi 等，2026-10-25 首发 · 雄性小鼠 · 期刊预校样摘要与亮点�
 单次照光后，症状变化维持多久？
 </h5>
 <div class="card-text listing-description delink">
-Schiffer 等，2009-12-08 · 10 名抑郁患者 · 正式版全文
+<p>图 3 与表 4（PDF 第 9 页）显示 HAM-D 较基线平均下降 13.2 分和 6.5 分。急性光谱的开灯与关灯差异未达显著（图 2，p = 0.16）。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2673,7 +2841,7 @@ Schiffer 等，2009-12-08 · 10 名抑郁患者 · 正式版全文
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="108" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794153600000" data-listing-file-modified-sort="1794186019775" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="26">
+<div class="g-col-1" data-index="108" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794153600000" data-listing-file-modified-sort="1796907785670" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="26">
 <a href="../notes/posts/weigand-2018-subgenual-prediction.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2682,7 +2850,7 @@ Schiffer 等，2009-12-08 · 10 名抑郁患者 · 正式版全文
 基线连接能不能预测临床反应？
 </h5>
 <div class="card-text listing-description delink">
-Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队列 · PubMed 摘要与公开图注
+<p>PubMed 图注报告，第二队列的主动刺激中，连接与症状改善的相关为 r = −0.52，单侧 p &lt; 0.05；假刺激中未见同样的预测证据。这是磁刺激靶点预测研究。</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -2695,7 +2863,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="109" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794067200000" data-listing-file-modified-sort="1794100148517" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="66">
+<div class="g-col-1" data-index="109" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794067200000" data-listing-file-modified-sort="1796907785601" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="66">
 <a href="../notes/posts/bibb-2025-light-somatomotor-fmri.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2717,7 +2885,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="110" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794067200000" data-listing-file-modified-sort="1794100148517" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="70">
+<div class="g-col-1" data-index="110" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794067200000" data-listing-file-modified-sort="1796907785610" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="70">
 <a href="../notes/posts/fekri-2019-light-finger-tapping.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2739,7 +2907,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="111" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794067200000" data-listing-file-modified-sort="1794100148517" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
+<div class="g-col-1" data-index="111" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1794067200000" data-listing-file-modified-sort="1796907785615" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="52">
 <a href="../notes/posts/iravani-2026-light-sma-sequence.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2761,7 +2929,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="112" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794067200000" data-listing-file-modified-sort="1794100148517" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
+<div class="g-col-1" data-index="112" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1794067200000" data-listing-file-modified-sort="1796907785671" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
 <a href="../notes/posts/wiestler-2013-fmri-motor-sequence.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2783,7 +2951,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="113" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793980800000" data-listing-file-modified-sort="1794013717908" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="57">
+<div class="g-col-1" data-index="113" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793980800000" data-listing-file-modified-sort="1796907785609" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="57">
 <a href="../notes/posts/dmochowski-2020-light-fmri.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2805,7 +2973,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="114" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793980800000" data-listing-file-modified-sort="1794013717908" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="54">
+<div class="g-col-1" data-index="114" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793980800000" data-listing-file-modified-sort="1796907785610" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="54">
 <a href="../notes/posts/enam-2026-light-device-dosimetry.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2827,7 +2995,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="115" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1793980800000" data-listing-file-modified-sort="1794013717908" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="62">
+<div class="g-col-1" data-index="115" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1793980800000" data-listing-file-modified-sort="1796907785621" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="62">
 <a href="../notes/posts/kundu-2012-multiecho-connectivity.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2849,7 +3017,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="116" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793980800000" data-listing-file-modified-sort="1794013717908" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="91">
+<div class="g-col-1" data-index="116" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793980800000" data-listing-file-modified-sort="1796907785662" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="91">
 <a href="../notes/posts/van-lankveld-2026-light-bold-cbf.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2871,7 +3039,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="117" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793894400000" data-listing-file-modified-sort="1795795373046" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
+<div class="g-col-1" data-index="117" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793894400000" data-listing-file-modified-sort="1796907785599" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
 <a href="../notes/posts/barrett-2013-light-attention-memory.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2893,7 +3061,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="118" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793894400000" data-listing-file-modified-sort="1795795373046" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="32">
+<div class="g-col-1" data-index="118" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793894400000" data-listing-file-modified-sort="1796907785617" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="32">
 <a href="../notes/posts/jung-2026-light-adenosine-sleep.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2915,7 +3083,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="119" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1793894400000" data-listing-file-modified-sort="1795795373047" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="23">
+<div class="g-col-1" data-index="119" data-categories="Zk1SSSUyMCVFOCU4NCU5MSVFNyVCRCU5MSVFNyVCQiU5Qw==" data-listing-date-sort="1793894400000" data-listing-file-modified-sort="1796907785629" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="23">
 <a href="../notes/posts/li-2026-precuneus-fmri.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2937,7 +3105,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="120" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793894400000" data-listing-file-modified-sort="1795795373047" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="54">
+<div class="g-col-1" data-index="120" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793894400000" data-listing-file-modified-sort="1796907785640" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="54">
 <a href="../notes/posts/ma-2026-light-motor-cortex.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2959,7 +3127,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="121" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793894400000" data-listing-file-modified-sort="1795795373047" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="27">
+<div class="g-col-1" data-index="121" data-categories="JUU3JUJCJThGJUU5JUEyJTg1JUU1JTg1JTg5JUU1JTg4JUJBJUU2JUJGJTgw" data-listing-date-sort="1793894400000" data-listing-file-modified-sort="1796907785650" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="27">
 <a href="../notes/posts/nawrocik-madrid-2026-light-asl.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -2981,7 +3149,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="122" data-categories="JUU4JTg0JTkxJUU3JUJEJTkxJUU3JUJCJTlDJUU0JUI4JThFJUU4JUJGJTlFJUU2JThFJUE1JUU3JUJCJTg0JUU1JUFEJUE2JTJDJUU3JUE1JTlFJUU3JUJCJThGJUU4JUIwJTgzJUU2JThFJUE3JUU0JUI4JThFJUU4JTg0JTkxJUU1JTg4JUJBJUU2JUJGJTgwJTJDJUU2JTkxJTk4JUU4JUE2JTgxJUU5JTk4JTg1JUU4JUFGJUJC" data-listing-date-sort="1793721600000" data-listing-file-modified-sort="1795795373047" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="27">
+<div class="g-col-1" data-index="122" data-categories="JUU4JTg0JTkxJUU3JUJEJTkxJUU3JUJCJTlDJUU0JUI4JThFJUU4JUJGJTlFJUU2JThFJUE1JUU3JUJCJTg0JUU1JUFEJUE2JTJDJUU3JUE1JTlFJUU3JUJCJThGJUU4JUIwJTgzJUU2JThFJUE3JUU0JUI4JThFJUU4JTg0JTkxJUU1JTg4JUJBJUU2JUJGJTgwJTJDJUU2JTkxJTk4JUU4JUE2JTgxJUU5JTk4JTg1JUU4JUFGJUJC" data-listing-date-sort="1793721600000" data-listing-file-modified-sort="1796907785653" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="27">
 <a href="../notes/posts/personalized-neuromodulation.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -3003,7 +3171,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="123" data-categories="JUU1JUI5JUIzJUU1JThGJUIwJUU2JThDJTg3JUU1JThEJTk3JTJDJUU2JTk2JTg3JUU3JThDJUFFJUU3JUIyJUJFJUU4JUFGJUJCJTJDJUU1JUI3JUE1JUU0JUJEJTlDJUU2JUI1JTgxJUU3JUE4JThC" data-listing-date-sort="1793462400000" data-listing-file-modified-sort="1793553216938" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21">
+<div class="g-col-1" data-index="123" data-categories="JUU1JUI5JUIzJUU1JThGJUIwJUU2JThDJTg3JUU1JThEJTk3JTJDJUU2JTk2JTg3JUU3JThDJUFFJUU3JUIyJUJFJUU4JUFGJUJCJTJDJUU1JUI3JUE1JUU0JUJEJTlDJUU2JUI1JTgxJUU3JUE4JThC" data-listing-date-sort="1793462400000" data-listing-file-modified-sort="1796907785655" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21">
 <a href="../notes/posts/reading-guide.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
@@ -3038,8 +3206,30 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> 回到顶部</a></main> <!-- /main -->
+<script>
+{
+  const offset = document.querySelector('meta[name="quarto:offset"]')?.content || './';
+  const script = document.createElement('script');
+  script.src = new URL(offset + 'assets/site-tools.js', document.baseURI);
+  document.head.append(script);
+}
+</script>
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

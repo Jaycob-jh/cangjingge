@@ -45,10 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e450a569252bbbf2281781a51a0a7505.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e450a569252bbbf2281781a51a0a7505.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-756296ac877d0ecaedad8a78ea5ecc5d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e450a569252bbbf2281781a51a0a7505.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -143,7 +147,169 @@ window.Quarto = {
 <meta property="og:site_name" content="藏经阁 Cangjingge">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -170,7 +336,7 @@ window.Quarto = {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../research/ask.html"> 
-<span class="menu-text">查研究证据</span></a>
+<span class="menu-text">查光刺激证据</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../notes/index.html"> 
@@ -209,6 +375,7 @@ window.Quarto = {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="切换深色模式"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -220,6 +387,7 @@ window.Quarto = {
     
 <!-- main -->
 <main class="content column-page" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -248,8 +416,8 @@ window.Quarto = {
 <label>检索文献<input id="catalog-query" class="form-control" type="search" placeholder="题名、作者、期刊、年份、DOI、PMID 或文献 ID"></label>
 <label>研究方向<select id="catalog-topic" class="form-select"><option value="">全部方向</option></select></label>
 <label>细分主题<select id="catalog-subtopic" class="form-select"><option value="">全部细分主题</option></select></label>
-<label>阅读进度<select id="catalog-stage" class="form-select"><option value="">全部进度</option><option>已编目</option><option>摘要已读</option><option>全文已读</option><option>精读已整理</option><option>方法参考</option></select></label>
-<label>排序方式<select id="catalog-sort" class="form-select"><option value="year">年份降序</option><option value="title">题名字母顺序</option></select></label>
+<label>阅读进度<select id="catalog-stage" class="form-select"><option value="">全部进度</option><option>已编目</option><option>摘要已读</option><option>全文已读</option><option>精读已整理</option><option>方法参考</option><option value="has-note">有论文笔记</option></select></label>
+<label>排序方式<select id="catalog-sort" class="form-select"><option value="year">年份从新到旧</option><option value="title">题名字母顺序</option></select></label>
 </div>
 <details class="catalog-external"><summary>在公开数据库继续查</summary><p>沿用上方关键词，打开数据库检索结果。</p><nav aria-label="公开数据库检索"><a data-public-search="pubmed" href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed</a><a data-public-search="scholar" href="https://scholar.google.com/" target="_blank" rel="noopener">Google 学术</a><a data-public-search="europepmc" href="https://europepmc.org/" target="_blank" rel="noopener">Europe PMC</a></nav></details>
 <div class="zk-shortcuts" id="经颅光刺激"><a href="../research/tpbm-parameters.html">按实验参数查</a><a href="index.html?topic=02&amp;subtopic=02.04">经颅光刺激文献</a><a href="index.html?topic=02&amp;subtopic=02.09">热安全文献</a><a href="../research/tpbm-questions.html">按问题读光刺激研究</a></div>
@@ -273,34 +441,16 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="已整理卡片">已整理卡片</h2>
 <p>打开论文卡片可查书目、研究内容和相关笔记。</p>
 <div id="listing-papers" class="quarto-listing quarto-listing-container-table">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-papers-sort" class="form-select" aria-label="排序方式" onchange="window['quarto-listings']['listing-papers'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">排序方式</option>
-      <option value="index" data-direction="asc">默认</option>
-      <option value="listing-date-sort" data-direction="asc">
-        年份 - 日期升序
-      </option>
-      <option value="listing-date-sort" data-direction="desc">
-        年份 - 日期降序
-      </option>
-      <option value="listing-title-sort" data-direction="asc">
-        论文
-      </option>
-    </select>
-  </div>
-</div>
 <table class="quarto-listing-table table">
 <thead>
 <tr>
 
 <th>
-<a class="sort" data-sort="listing-title-sort" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">论文</a>
+论文
 </th>
 
 <th>
-<a class="sort" data-sort="listing-date-sort" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">年份</a>
+年份
 </th>
 
 <th>
@@ -324,7 +474,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="1" data-categories="JUU4JTg0JTkxJUU3JUJEJTkxJUU3JUJCJTlDJUU0JUI4JThFJUU4JUJGJTlFJUU2JThFJUE1JUU3JUJCJTg0JUU1JUFEJUE2JTJDJUU3JUE1JTlFJUU3JUJCJThGJUU4JUIwJTgzJUU2JThFJUE3JUU0JUI4JThFJUU4JTg0JTkxJUU1JTg4JUJBJUU2JUJGJTgwJTJDJUU4JUFFJUE0JUU3JTlGJUE1JUUzJTgwJTgxJUU4JUFFJUIwJUU1JUJGJTg2JUU0JUI4JThFJUU2JTg5JUE3JUU4JUExJThDJUU1JThBJTlGJUU4JTgzJUJEJTJDJUU2JTkxJTk4JUU4JUE2JTgxJUU1JUI3JUIyJUU4JUFGJUJC" data-listing-date-sort="1767225600000" data-listing-file-modified-sort="1796886910144" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="62" data-listing-title-sort="Personalized Network‐Guided Neuromodulation Enhances Human Working Memory" data-listing-filename-sort="khan-2026-personalized-neuromodulation.qmd">
+<tr data-index="1" data-categories="JUU4JTg0JTkxJUU3JUJEJTkxJUU3JUJCJTlDJUU0JUI4JThFJUU4JUJGJTlFJUU2JThFJUE1JUU3JUJCJTg0JUU1JUFEJUE2JTJDJUU3JUE1JTlFJUU3JUJCJThGJUU4JUIwJTgzJUU2JThFJUE3JUU0JUI4JThFJUU4JTg0JTkxJUU1JTg4JUJBJUU2JUJGJTgwJTJDJUU4JUFFJUE0JUU3JTlGJUE1JUUzJTgwJTgxJUU4JUFFJUIwJUU1JUJGJTg2JUU0JUI4JThFJUU2JTg5JUE3JUU4JUExJThDJUU1JThBJTlGJUU4JTgzJUJEJTJDJUU2JTkxJTk4JUU4JUE2JTgxJUU1JUI3JUIyJUU4JUFGJUJC" data-listing-date-sort="1767225600000" data-listing-file-modified-sort="1796908359181" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="54" data-listing-title-sort="Personalized Network‐Guided Neuromodulation Enhances Human Working Memory" data-listing-filename-sort="khan-2026-personalized-neuromodulation.qmd">
 <td>
 <a href="../library/papers/khan-2026-personalized-neuromodulation.html" class="title listing-title">Personalized Network‐Guided Neuromodulation Enhances Human Working Memory</a>
 </td>
@@ -337,7 +487,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="2" data-categories="JUU3JUE1JTlFJUU3JUJCJThGJUU4JUIwJTgzJUU2JThFJUE3JUU0JUI4JThFJUU4JTg0JTkxJUU1JTg4JUJBJUU2JUJGJTgwJTJDJUU4JUFFJUE0JUU3JTlGJUE1JUUzJTgwJTgxJUU4JUFFJUIwJUU1JUJGJTg2JUU0JUI4JThFJUU2JTg5JUE3JUU4JUExJThDJUU1JThBJTlGJUU4JTgzJUJEJTJDdFBCTSUyQyVFNiU5MSU5OCVFOCVBNiU4MSVFNSVCNyVCMiVFOCVBRiVCQg==" data-listing-date-sort="1704067200000" data-listing-file-modified-sort="1796886910144" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="55" data-listing-title-sort="Transcranial low-level laser stimulation in the near-infrared-II region (1064 nm) for brain safety in healthy humans" data-listing-filename-sort="li-2024-tpbm-safety.qmd">
+<tr data-index="2" data-categories="JUU3JUE1JTlFJUU3JUJCJThGJUU4JUIwJTgzJUU2JThFJUE3JUU0JUI4JThFJUU4JTg0JTkxJUU1JTg4JUJBJUU2JUJGJTgwJTJDJUU4JUFFJUE0JUU3JTlGJUE1JUUzJTgwJTgxJUU4JUFFJUIwJUU1JUJGJTg2JUU0JUI4JThFJUU2JTg5JUE3JUU4JUExJThDJUU1JThBJTlGJUU4JTgzJUJEJTJDdFBCTSUyQyVFNiU5MSU5OCVFOCVBNiU4MSVFNSVCNyVCMiVFOCVBRiVCQg==" data-listing-date-sort="1704067200000" data-listing-file-modified-sort="1796908359181" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49" data-listing-title-sort="Transcranial low-level laser stimulation in the near-infrared-II region (1064 nm) for brain safety in healthy humans" data-listing-filename-sort="li-2024-tpbm-safety.qmd">
 <td>
 <a href="../library/papers/li-2024-tpbm-safety.html" class="title listing-title">Transcranial low-level laser stimulation in the near-infrared-II region (1064 nm) for brain safety in healthy humans</a>
 </td>
@@ -350,7 +500,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="3" data-categories="JUU4JTg0JTkxJUU3JTk0JUI1JUUzJTgwJTgxJUU4JTg0JTkxJUU2JThDJUFGJUU4JThEJUExJUU0JUI4JThFJUU2JUJBJTkwJUU1JUFFJTlBJUU0JUJEJThEJTJDJUU4JTg0JTkxJUU1JUJEJUIxJUU1JTgzJThGJUUzJTgwJTgxJUU4JUFFJUExJUU3JUFFJTk3JUU0JUI4JThFJUU2JTk2JUI5JUU2JUIzJTk1JTJDJUU1JUI3JUIyJUU3JUJDJTk2JUU3JTlCJUFF" data-listing-date-sort="1672531200000" data-listing-file-modified-sort="1796886910144" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="53" data-listing-title-sort="A Model Combining Multi Branch Spectral-Temporal CNN, Efficient Channel Attention, and LightGBM for MI-BCI Classification" data-listing-filename-sort="jia-2023-mi-bci.qmd">
+<tr data-index="3" data-categories="JUU4JTg0JTkxJUU3JTk0JUI1JUUzJTgwJTgxJUU4JTg0JTkxJUU2JThDJUFGJUU4JThEJUExJUU0JUI4JThFJUU2JUJBJTkwJUU1JUFFJTlBJUU0JUJEJThEJTJDJUU4JTg0JTkxJUU1JUJEJUIxJUU1JTgzJThGJUUzJTgwJTgxJUU4JUFFJUExJUU3JUFFJTk3JUU0JUI4JThFJUU2JTk2JUI5JUU2JUIzJTk1JTJDJUU1JUI3JUIyJUU3JUJDJTk2JUU3JTlCJUFF" data-listing-date-sort="1672531200000" data-listing-file-modified-sort="1796908359181" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="47" data-listing-title-sort="A Model Combining Multi Branch Spectral-Temporal CNN, Efficient Channel Attention, and LightGBM for MI-BCI Classification" data-listing-filename-sort="jia-2023-mi-bci.qmd">
 <td>
 <a href="../library/papers/jia-2023-mi-bci.html" class="title listing-title">A Model Combining Multi Branch Spectral-Temporal CNN, Efficient Channel Attention, and LightGBM for MI-BCI Classification</a>
 </td>
@@ -363,7 +513,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="4" data-categories="JUU4JTg0JTkxJUU3JTk0JUI1JUUzJTgwJTgxJUU4JTg0JTkxJUU2JThDJUFGJUU4JThEJUExJUU0JUI4JThFJUU2JUJBJTkwJUU1JUFFJTlBJUU0JUJEJThEJTJDJUU4JUFFJUE0JUU3JTlGJUE1JUUzJTgwJTgxJUU4JUFFJUIwJUU1JUJGJTg2JUU0JUI4JThFJUU2JTg5JUE3JUU4JUExJThDJUU1JThBJTlGJUU4JTgzJUJEJTJDJUU1JUI3JUIyJUU3JUJDJTk2JUU3JTlCJUFF" data-listing-date-sort="1672531200000" data-listing-file-modified-sort="1796886910144" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40" data-listing-title-sort="Suppression of distracting inputs by visual-spatial cues is driven by anticipatory alpha activity" data-listing-filename-sort="zhao-2023-alpha-attention.qmd">
+<tr data-index="4" data-categories="JUU4JTg0JTkxJUU3JTk0JUI1JUUzJTgwJTgxJUU4JTg0JTkxJUU2JThDJUFGJUU4JThEJUExJUU0JUI4JThFJUU2JUJBJTkwJUU1JUFFJTlBJUU0JUJEJThEJTJDJUU4JUFFJUE0JUU3JTlGJUE1JUUzJTgwJTgxJUU4JUFFJUIwJUU1JUJGJTg2JUU0JUI4JThFJUU2JTg5JUE3JUU4JUExJThDJUU1JThBJTlGJUU4JTgzJUJEJTJDJUU1JUI3JUIyJUU3JUJDJTk2JUU3JTlCJUFF" data-listing-date-sort="1672531200000" data-listing-file-modified-sort="1796908359181" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="37" data-listing-title-sort="Suppression of distracting inputs by visual-spatial cues is driven by anticipatory alpha activity" data-listing-filename-sort="zhao-2023-alpha-attention.qmd">
 <td>
 <a href="../library/papers/zhao-2023-alpha-attention.html" class="title listing-title">Suppression of distracting inputs by visual-spatial cues is driven by anticipatory alpha activity</a>
 </td>
@@ -385,15 +535,37 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="阅读进度">阅读进度</h2>
 <p><strong>已编目 → 摘要已读 → 全文已读 → 精读已整理</strong>。精读笔记标出关键结果的原文页码或图表。</p>
 <p>推荐新文献时，可提供 DOI 或原文链接。</p>
-<script src="../assets/catalog.js?v=20261207-conditions"></script>
+<script src="../assets/catalog.js?v=20261210-library"></script>
 
 
 
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> 回到顶部</a></main> <!-- /main -->
+<script>
+{
+  const offset = document.querySelector('meta[name="quarto:offset"]')?.content || './';
+  const script = document.createElement('script');
+  script.src = new URL(offset + 'assets/site-tools.js', document.baseURI);
+  document.head.append(script);
+}
+</script>
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

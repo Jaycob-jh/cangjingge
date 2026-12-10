@@ -2,6 +2,8 @@
 title: "把温热感单独做成对照，连接分析会读出什么？"
 date: 2026-11-15
 categories: [fMRI 脑网络]
+description: "表 2 中，刺激阶段的痛热与温热条件在延髓背侧网状核至 C6 背角的模型连接上有差异（F = 23.68，p = 2.24 × 10⁻⁵），而刺激前未检出条件主效应。文中的方向来自预先指定的模型结构。"
+subtitle: "原文发表于 2023 年"
 ---
 
 Koning 等 · 2023-05-09 在线 · [DOI 10.3390/brainsci13050777](https://doi.org/10.3390/brainsci13050777) · [PMID 37239249](https://pubmed.ncbi.nlm.nih.gov/37239249/)

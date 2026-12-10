@@ -2,6 +2,8 @@
 title: "同样照光，为什么两种小鼠的运动结果不同？"
 date: 2026-11-20
 categories: [经颅光刺激]
+description: "图 2 中，相对 MPTP 组，照光后 BALB/c 的 TH 阳性细胞数约高 30%，C57BL/6 约高 20%，只有前者达到显著。"
+subtitle: "原文发表于 2013 年"
 ---
 
 Moro 等 · 2013-03-27 首发 · [DOI 10.1186/1471-2202-14-40](https://doi.org/10.1186/1471-2202-14-40) · [PMID 23531041](https://pubmed.ncbi.nlm.nih.gov/23531041/)

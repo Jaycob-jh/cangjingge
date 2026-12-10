@@ -107,7 +107,7 @@ def compile_links(catalog, studies, questions, topics, notes, publications=None,
     for study in studies:
         doi = normalize_doi(study['doi'])
         record = bydoi.get(doi)
-        links = ([{'kind': 'catalog', 'title': '书目信息', 'href': f'library/record.html#{record["id"]}'}] if record else [])
+        links = ([{'kind': 'catalog', 'title': '书目信息', 'href': f'library/record.html?id={record["id"]}'}] if record else [])
         links.extend(link for link in related(doi) if link['kind'] not in {'study', 'compare'})
         study_links[study['id']] = links
     pages = {}
@@ -117,7 +117,7 @@ def compile_links(catalog, studies, questions, topics, notes, publications=None,
             continue
         publication = publication_bydoi.get(doi)
         record = bydoi.get(doi) or (bydoi.get(normalize_doi(publication['doi'])) if publication else None)
-        links = ([{'kind': 'catalog', 'title': '文献与版本', 'href': 'library/record.html#' + record['id']}] if record else [])
+        links = ([{'kind': 'catalog', 'title': '文献与版本', 'href': 'library/record.html?id=' + record['id']}] if record else [])
         links.extend(link for link in related(doi) if link['href'] != 'notes/posts/' + name + '.html')
         if links:
             pages['notes/posts/' + name + '.html'] = list({link['href']: link for link in links}.values())
@@ -159,6 +159,15 @@ def main():
     for doi, source in uncatalogued_public_dois(catalog, studies, notes):
         print(f'公开目录待补：{doi}（{source}）')
     index = compile_links(catalog, studies, questions, topics, notes, publications, members, identities)
+    index['cardCategories'] = {}
+    for record in catalog:
+        path = record.get('curated_path', '')
+        if not path.startswith('papers/'):
+            continue
+        card = (ROOT/'library'/path).with_suffix('.qmd').read_text('utf-8')
+        categories = re.search(r'^categories: (\[.*\])$', card, re.M)
+        if categories:
+            index['cardCategories'][record['id']] = json.loads(categories[1])
     index['armCounts'] = dict(Counter(arm['paper_id'] for arm in arms))
     index['parameterFields'] = parameters['fields']
     for links in [*index['records'].values(), *index['studies'].values(), *index['pages'].values()]:

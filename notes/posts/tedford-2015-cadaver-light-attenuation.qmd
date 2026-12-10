@@ -2,6 +2,8 @@
 title: "光穿过头皮和颅骨后，还会衰减多少？"
 date: 2026-11-17
 categories: [经颅光刺激]
+description: "图 5A 汇总 20 处测量，按每处头皮入射 1 W 归一后，有效衰减系数为 2.22 cm⁻¹。换用颅骨内侧读数归一后，图 5B 的拟合系数为 2.43 cm⁻¹，作者观察到归一后曲线更集中。"
+subtitle: "原文发表于 2015 年"
 ---
 
 Tedford 等 · 2015-03-13 上线 · [DOI 10.1002/lsm.22343](https://doi.org/10.1002/lsm.22343) · [PMID 25772014](https://pubmed.ncbi.nlm.nih.gov/25772014/)

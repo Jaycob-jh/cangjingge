@@ -1,0 +1,57 @@
+/* Color roles for public research tools in Quarto's dark theme. */
+body.quarto-dark {
+  color-scheme: dark;
+  --night-bg:#111a26;
+  --night-panel:#1c2939;
+  --night-raised:#293b50;
+  --night-line:#4b6077;
+  --night-ink:#edf2f7;
+  --night-muted:#c1cdda;
+  --night-link:#a8d4ff;
+  --figure-ink:var(--night-ink);
+  --figure-navy:var(--night-link);
+  --figure-teal-text:#83deca;
+  --zk-ink:var(--night-ink);
+  --zk-canvas:var(--night-bg);
+  --zk-tint:var(--night-raised);
+  --zk-border:var(--night-line);
+  --zk-muted:var(--night-muted);
+  --zk-line:var(--night-line);
+  --zk-paper:var(--night-panel);
+  color:var(--night-ink);
+  background:var(--night-bg) !important;
+}
+.quarto-dark .research-tools {
+  --tool-ink:var(--night-ink); --tool-muted:var(--night-muted);
+  --tool-line:var(--night-line); --tool-tint:var(--night-panel);
+}
+.quarto-dark :is(.navbar,.page-footer,.nav-footer,.hero-section,.zk-home-reading,.zk-catalog-controls,
+.zk-card,.zk-feature-topic,.card,.zk-pi-feature,.zk-member-card,.zk-profile-hero,.zk-profile-section,
+.zk-steps,.zk-related-reading,.catalog-external,.catalog-help,.catalog-evidence,.catalog-evidence article,
+.tool-tabs,.tool-query-panel,.tool-filter-panel,.tool-search-row,.parameter-condition,.parameter-view-toggle,
+.protocol-check,.selection-tray,.parameter-results-grid article,.tool-help,.record-highlights,
+.record-fields,.record-details,.record-highlights>div,.tp-filters,.tp-card,.tp-tray,.tp-panel,.tp-comparison,
+.tp-table-wrap,.parameter-compact-table-wrap,.parameter-add-tools,.parameter-empty-conditions,
+.evidence-pending,#evidence-results article,#evidence-results>details,#parameter-scope-hints article,
+.quarto-listing .card,.zk-shortcuts,.topic-paper,.topic-search,.intake-panel,.aa-DetachedContainer,.aa-Panel) {
+  background:var(--night-panel) !important; border-color:var(--night-line) !important;
+}
+.quarto-dark :is(main,header,footer,.research-tools,.zk-team-page) :is(h1,h2,h3,h4,h5,strong,b,dt,dd,label,summary,li,td,th) {color:var(--night-ink) !important}
+.quarto-dark :is(main,header,footer,.research-tools,.zk-team-page) :is(p,small,span,legend,.listing-description,.listing-category) {color:var(--night-muted) !important}
+.quarto-dark :is(main,header,footer,.research-tools,.zk-team-page) a,.quarto-dark #quarto-search {color:var(--night-link) !important}
+.quarto-dark :is(th,td,input,textarea,select,.btn,main button,.tool-tabs a[aria-current],.record-evidence-type,
+.zk-catalog-tags a,.zk-reading-links a,.catalog-search-jump,.input-group-text,.record-badges span,.tp-tag,.parameter-active-filters button) {
+  background-color:var(--night-raised) !important;color:var(--night-ink) !important;border-color:var(--night-line) !important;
+}
+.quarto-dark :is(.btn-primary,.tool-primary,button[aria-pressed=true],.tp-primary) {background:#34537b !important;color:white !important}
+.quarto-dark :is(input,textarea)::placeholder{color:var(--night-muted) !important}
+.quarto-dark .navbar-toggler-icon,.quarto-dark #quarto-search svg{color:var(--night-ink)}
+.quarto-dark a:hover {text-decoration:underline}
+
+.quarto-dark :is(.navbar .nav-link.active,.catalog-external a,.page-link,.tool-model summary span,.record-badge,.tool-pending,.tool-context-note,.tp-spec,.tp-mobile-cell,.tp-chip,.record-field,.protocol-check-card,.tp-mobile-compare details) {
+  background:var(--night-raised) !important; color:var(--night-ink) !important; border-color:var(--night-line) !important;
+}
+.quarto-dark .listing-date {color:var(--night-muted)}
+.quarto-dark :is(.tp-mobile-compare summary,.parameter-compact-status,.parameter-compact-status.pending,.parameter-compact-status.partial,.catalog-evidence button,.record-source-note,.tool-context-note>span) {
+  background:var(--night-raised) !important; color:var(--night-ink) !important;
+}

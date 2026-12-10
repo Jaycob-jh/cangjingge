@@ -3,6 +3,7 @@ title: "连续四天照 SMA，非优势手会更快也更准吗？"
 date: 2026-11-08
 description: "Iravani 等的设计、主要比较与实验启发。"
 categories: [经颅光刺激]
+subtitle: "原文发表于 2026 年"
 ---
 
 Iravani 等 · *Clinical EEG and Neuroscience* · 2026-10-12 · 期刊 OnlineFirst 摘要，全文待补

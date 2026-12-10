@@ -2,6 +2,8 @@
 title: "睡眠时照光，学习和脑排液的反应更强吗？"
 date: 2026-11-26
 categories: [经颅光刺激]
+description: "图2：荧光示踪终点不同于实时排液速度。 正文报告睡眠加光与清醒加光的深颈淋巴结荧光分别为2.11±0.05和1.66±0.09 a.u.，两条件比较 p=0.00105。"
+subtitle: "原文发表于 2024 年"
 ---
 
 Semyachkina-Glushkovskaya 等 · 代表性原始研究 · 2023-12-05 首发，2024-01 卷期 · [DOI 10.1364/BOE.505618](https://doi.org/10.1364/BOE.505618) · [PMID 38223185](https://pubmed.ncbi.nlm.nih.gov/38223185/)

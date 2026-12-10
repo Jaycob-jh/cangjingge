@@ -44,7 +44,6 @@ def main():
                 f"- **发表信息：** *{p['journal']}*, {p['citation']} ({p['year']})",
                 f'- **DOI：** [{doi}](https://doi.org/{doi})',
                 f"- **阅读进度：** {p['reading_status']}\n",
-                '## 研究内容\n', p['summary'] + '\n',
                 '## 整理依据\n', p['basis'] + '\n',
                 '## 关联阅读\n']
         body.extend(f"- [{link['title']}]({link['path']})" for link in p['related'])

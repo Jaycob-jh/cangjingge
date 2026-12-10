@@ -3,6 +3,8 @@ title: "脑电功率升高，网络效率就会一起升高吗？"
 doi: "10.1088/1741-2552/ac9ede"
 date: 2026-12-06
 categories: [经颅光刺激]
+description: "图 4显示相对基线、再扣除假刺激后的功率变化，色标范围为 −20% 至 +20%。后四分钟，额区及左顶枕区 alpha、中央顶区 beta 出现显著增加。"
+subtitle: "原文发表于 2022 年"
 ---
 
 Shahdadian 等，2022-11-17 首发于《Journal of Neural Engineering》。阅读期刊全文及图 4、5，图在期刊页码 7（所读 PDF 第 8 页）；未重新核查补充材料。

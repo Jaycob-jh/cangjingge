@@ -3,6 +3,7 @@ title: "波长换了，血流和 BOLD 同向变吗？"
 date: 2026-11-07
 description: "Van Lankveld 等的研究设计、图表和实验启发。"
 categories: [经颅光刺激]
+subtitle: "原文发表于 2026 年"
 ---
 
 Van Lankveld 等 · *Journal of Cerebral Blood Flow & Metabolism* · 2026-08-12 · 期刊在线全文

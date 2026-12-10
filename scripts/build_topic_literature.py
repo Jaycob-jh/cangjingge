@@ -54,7 +54,7 @@ def main():
             lines += [f'<article id="{anchor}" class="topic-paper">',f'<h3><a href="{escape(source,quote=True)}">{escape(title)}</a></h3>',f'<p>{escape(meta)}'+(' · 预印本' if preprint else '')+'</p>',f'<p class="topic-doi">{escape(doi)}</p>','<p class="topic-paper-links">']
             links=[]
             book=catalog_bydoi.get(doi)
-            if book:links.append(f'<a href="../library/record.html#{book["id"]}">查看书目</a>')
+            if book:links.append(f'<a href="../library/record.html?id={book["id"]}">查看书目</a>')
             for p,text in notes.get(doi,[]):links.append(f'<a href="../notes/posts/{p.stem}.html">论文笔记</a>')
             if s:
                 links += [f'<a href="../library/tpbm/{s["id"]}.html">参数与图表</a>',f'<a href="tpbm-compare.html?selected={s["id"]}">加入对比</a>']

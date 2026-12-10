@@ -8,4 +8,4 @@ css: ../assets/catalog-evidence.css
 
 [返回完整文献目录](index.qmd)
 
-<script src="../assets/catalog.js?v=20261203-arm-preview"></script>
+<script src="../assets/catalog.js?v=20261210-library"></script>

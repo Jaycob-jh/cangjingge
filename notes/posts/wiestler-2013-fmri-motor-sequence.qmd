@@ -3,6 +3,7 @@ title: "练过的序列，在脑里能分得更清吗？"
 date: 2026-11-08
 description: "Wiestler 与 Diedrichsen的设计、主要比较与实验启发。"
 categories: [fMRI 脑网络]
+subtitle: "原文发表于 2013 年"
 ---
 
 Wiestler 与 Diedrichsen · *eLife* · 2013-07-09 · 期刊正式版全文

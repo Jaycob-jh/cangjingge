@@ -3,6 +3,8 @@ title: "照光后少犯错，是规则切换变好了吗？"
 doi: "10.1111/jnp.12074"
 date: 2026-12-06
 categories: [经颅光刺激]
+description: "图 3A：真刺激组正确率 85.5%，对照组 79.7%，相差 5.8 个百分点；p = 0.048，d = 0.755。柱子的误差线是标准误。"
+subtitle: "原文发表于 2017 年"
 ---
 
 Blanco、Maddox 和 Gonzalez-Lima，2015-05-28 首发，收入《Journal of Neuropsychology》2017 年卷期。阅读公开作者稿全文，核对方法、图 1–3；图 3 在作者稿 PDF 第 15 页。

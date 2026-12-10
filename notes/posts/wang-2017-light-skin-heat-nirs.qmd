@@ -2,6 +2,8 @@
 title: "匹配额头温度后，血氧和代谢曲线会重合吗？"
 date: 2026-11-15
 categories: [经颅光刺激]
+description: "图 6A、6E 比较激光与单独加热。加热时邻近测点的氧合血红蛋白（HbO）下降，照光时上升。"
+subtitle: "原文发表于 2018 年"
 ---
 
 Wang 等 · 2017-09-19 在线，2018 年刊期 · [DOI 10.1117/1.nph.5.1.011004](https://doi.org/10.1117/1.nph.5.1.011004) · [PMID 28948191](https://pubmed.ncbi.nlm.nih.gov/28948191/)

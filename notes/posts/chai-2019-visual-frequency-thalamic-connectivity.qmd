@@ -2,6 +2,8 @@
 title: "局部反应最大的频率，也是脑区之间最同步的频率吗？"
 date: 2026-11-16
 categories: [fMRI 脑网络]
+description: "图 11B 和 12B 显示，V1 的局部 BOLD 拟合峰值对应约 7.7 Hz 的刺激，而丘脑—V1 的功能连接峰值对应约 19.7 Hz。两个峰值分别来自不同扫描和不同指标。"
+subtitle: "原文发表于 2019 年"
 ---
 
 Chai 等 · 2019-04-20 上线 · [DOI 10.1016/j.neuroimage.2019.04.048](https://doi.org/10.1016/j.neuroimage.2019.04.048) · [PMID 31015027](https://pubmed.ncbi.nlm.nih.gov/31015027/)

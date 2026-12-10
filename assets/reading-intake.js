@@ -92,7 +92,7 @@ function renderMentions(){
 function render(){
  $('intake-editor').hidden=false;const box=$('intake-duplicates');box.replaceChildren();
  const ids=draft.duplicates.catalog_ids||[];box.append(n('p',ids.length?'已在文献库中找到，沿用原有分类和内容入口。':'尚未匹配正式书目；此稿不会自动加入网站。'));
- for(const id of ids){const r=catalog.records.find(r=>r.id===id);if(r)box.append(safeLink(r.title,'library/record.html#'+id),n('br'));for(const l of links.records[id]||[])box.append(safeLink(l.title,l.href),document.createTextNode(' · '));}
+ for(const id of ids){const r=catalog.records.find(r=>r.id===id);if(r)box.append(safeLink(r.title,'library/record.html?id='+id),n('br'));for(const l of links.records[id]||[])box.append(safeLink(l.title,l.href),document.createTextNode(' · '));}
  const metadata=$('intake-metadata');metadata.replaceChildren();for(const[k,title]of [['title','题名'],['authors','作者（分号分隔）'],['journal','期刊'],['year','年份'],['volume','卷'],['issue','期'],['pages','页码 / 文章号']])control(metadata,title,k==='authors'?(Array.isArray(draft.bibliography[k])?draft.bibliography[k].join('; '):draft.bibliography[k]):draft.bibliography[k],v=>draft.bibliography[k]=k==='authors'?v.split(/[;；]/).map(a=>a.trim()).filter(Boolean):v);
  metadata.append(n('p','DOI：'+(draft.identity.doi||'待补')+'；方向：'+$('intake-domain').selectedOptions[0].textContent));
  const topicName=id=>catalog.topics.find(t=>t.id===id)?.name||id;
@@ -149,4 +149,9 @@ $('intake-read').onclick=async()=>{
 function download(format){if(!draft)return;const json=format==='json',blob=new Blob([json?JSON.stringify(draft,null,2):draftQMD(draft)],{type:json?'application/json':'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=n('a');a.href=url;a.download=draft.draft_id.replace(/[^A-Za-z0-9_-]/g,'_')+'.'+(json?'json':'qmd');a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);if(json)dirty=false;status('已生成下载文件；请确认浏览器保存成功。');}
 $('intake-json').onclick=()=>download('json');$('intake-qmd').onclick=()=>download('qmd');
 window.addEventListener('beforeunload',e=>{flushSave();if(draft&&dirty){e.preventDefault();e.returnValue='';}});
-try{[catalog,studies,links]=await Promise.all(['catalog.json','tpbm-studies.json','reading-links.json'].map(async file=>{const r=await fetch(new URL(file,import.meta.url));if(!r.ok)throw Error('书目加载失败，请刷新重试。');return r.json();}));$('intake-create').disabled=false;try{store=createDraftStore(window.localStorage,importDraft);showCopy(store.load());}catch(e){savingFailed(e);if(store){try{localToken=store.token();$('intake-forget').disabled=localToken===null;}catch{}}}status('输入 DOI 或题名，开始整理；也可以继续编辑已有 JSON 草稿。');}catch(e){error(e);}
+try{[catalog,studies,links]=await Promise.all(['catalog.json','tpbm-studies.json','reading-links.json'].map(async file=>{const r=await fetch(new URL(file,import.meta.url));if(!r.ok)throw Error('书目加载失败，请刷新重试。');return r.json();}));const params=new URLSearchParams(location.search);
+ const record=catalog.records.find(r=>r.id===params.get('id')||r.aliases?.includes(params.get('id')));
+ $('intake-doi').value=record?.doi||params.get('doi')||'';
+ $('intake-title').value=record?.title||'';
+ if(record&&!record.topics.includes('02.04')) $('intake-domain').value='other';
+ $('intake-create').disabled=false;try{store=createDraftStore(window.localStorage,importDraft);showCopy(store.load());}catch(e){savingFailed(e);if(store){try{localToken=store.token();$('intake-forget').disabled=localToken===null;}catch{}}}status('输入 DOI 或题名，开始整理；也可以继续编辑已有 JSON 草稿。');}catch(e){error(e);}

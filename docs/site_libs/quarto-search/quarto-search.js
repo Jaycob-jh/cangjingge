@@ -306,8 +306,10 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
                 limit: limit,
               };
 
-              return readSearchData().then(function (fuse) {
-                return fuseSearch(query, fuse, fuseSearchOptions);
+              const request = ++catalogSearchRequest;
+              return new Promise(resolve => setTimeout(resolve, 100)).then(() => {
+                if (request !== catalogSearchRequest) return [];
+                return readSearchData().then(fuse => fuseSearch(query, fuse, fuseSearchOptions));
               });
             }
           },
@@ -365,7 +367,7 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
             },
 
             item({ item, createElement }) {
-              if (item.text && item.href && !item.href.includes('?q=')) {
+              if (item.text && item.href && !/[?&]q=/.test(item.href)) {
                 const [main, hash] = item.href.split('#')
                 const hashAppend = hash ? '#' + hash : ''
                 item.href = main + '?q=' + encodeURIComponent(state.query) + hashAppend
@@ -711,7 +713,17 @@ const kFuseIndexOptions = {
   threshold: 0.1,
 };
 
-async function readSearchData() {
+let pendingCatalogSearch;
+function readSearchData() {
+  if (!pendingCatalogSearch) {
+    pendingCatalogSearch = loadQuartoSearchData().catch(error => {
+      pendingCatalogSearch = undefined;
+      throw error;
+    });
+  }
+  return pendingCatalogSearch;
+}
+async function loadQuartoSearchData() {
   // Initialize the search index on demand
   if (fuseIndex === undefined) {
     if (window.location.protocol === "file:" && !shownWarning) {
@@ -724,7 +736,7 @@ async function readSearchData() {
     const fuse = new window.Fuse([], kFuseIndexOptions);
 
     // fetch the main search.json
-    const response = await fetch(offsetURL("search.json"));
+    const response = await fetchCatalogIndex(offsetURL("search.json"));
     if (response.status == 200) {
       return response.json().then(function (searchDocs) {
         searchDocs.forEach(function (searchDoc) {
@@ -1434,7 +1446,7 @@ async function fuseSearch(query, fuse, fuseOptions) {
     return {
       title: result.item.title,
       section: result.item.section,
-      href: addParam(result.item.href, kQueryArg, query),
+      href: addParam(result.item.href, kQueryArg, encodeURIComponent(query)),
       text: highlightMatch(query, result.item.text),
       crumbs: result.item.crumbs,
     };
@@ -1454,4 +1466,24 @@ async function fuseSearch(query, fuse, fuseOptions) {
     });
   }
   return results;
+}
+
+let catalogSearchRequest = 0;
+const catalogRevision = "cdbe9d0bdd85b4d2";
+async function fetchCatalogIndex(path) {
+  const url = new URL(path, location.href);
+  let cache;
+  try {
+    cache = await caches.open('cangjingge-public-search');
+    const cached = await cache.match(url);
+    if (cached?.headers.get('X-Catalog-Revision') === catalogRevision) return cached;
+  } catch { /* Storage may be disabled. The regular search still works. */ }
+  const response = await fetch(url, {cache:'no-cache'});
+  if (cache && response.ok) {
+    try {
+      const data = await response.clone().text();
+      await cache.put(url, new Response(data, {headers:{'Content-Type':'application/json','X-Catalog-Revision':catalogRevision}}));
+    } catch { /* Quota errors leave the in-memory search available. */ }
+  }
+  return response;
 }

@@ -2,6 +2,8 @@
 title: "记住和遗忘时，缺觉者的默认网络有什么不同？"
 date: 2026-11-26
 categories: [fMRI 脑网络]
+description: "图2：缺觉后的变化有方向差别。 缺觉组背侧前扣带区域去激活较少，楔前叶去激活较多。"
+subtitle: "原文发表于 2010 年"
 ---
 
 Gujar 等 · 2010年卷期 · [DOI 10.1162/jocn.2009.21331](https://doi.org/10.1162/jocn.2009.21331) · [PMID 19702469](https://pubmed.ncbi.nlm.nih.gov/19702469/)

@@ -4,6 +4,7 @@ title: "额部光刺激后，第一次和第六次的脑血流一样吗？"
 date: 2026-11-06
 description: "用 ASL MRI 对照基线、首次和第六次刺激后的脑灌注。"
 categories: [经颅光刺激]
+subtitle: "原文发表于 2026 年"
 ---
 
 Nawrocik-Madrid 等 · *Psychiatry Research* · 2026 年 10 月 23 日在线 · 摘要阅读

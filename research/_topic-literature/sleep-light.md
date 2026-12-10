@@ -15,7 +15,7 @@
 <p>2026 · Yiwen Li; Yiyang Wang; Xuye Yuan · Neuroscience Bulletin</p>
 <p class="topic-doi">10.1007/s12264-026-01754-8</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-4e950972d9d83304">查看书目</a> · <a href="../notes/posts/li-2026-resting-dose-drift.html">论文笔记</a> · <a href="../library/tpbm/li-2026-resting-dose-drift.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2026-resting-dose-drift">加入对比</a>
+<a href="../library/record.html?id=paper-4e950972d9d83304">查看书目</a> · <a href="../notes/posts/li-2026-resting-dose-drift.html">论文笔记</a> · <a href="../library/tpbm/li-2026-resting-dose-drift.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2026-resting-dose-drift">加入对比</a>
 </p>
 <p>睁眼静息的困倦相关脑电漂移；没有夜间睡眠分期或睡眠疗效结果。</p>
 </article>
@@ -24,7 +24,7 @@
 <p>2026 · Reis DJ · Sleep medicine</p>
 <p class="topic-doi">10.1016/j.sleep.2026.109217</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-082e3498f83c1e9a">查看书目</a>
+<a href="../library/record.html?id=paper-082e3498f83c1e9a">查看书目</a>
 </p>
 <p>记录自然环境中晨间光照的强弱与睡眠效率。这是观察研究。</p>
 </article>
@@ -33,7 +33,7 @@
 <p>2026 · Hamilton C; Nicklason F · International review of neurobiology</p>
 <p class="topic-doi">10.1016/bs.irn.2026.01.017</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-628516b7152b9f63">查看书目</a>
+<a href="../library/record.html?id=paper-628516b7152b9f63">查看书目</a>
 </p>
 <p>睡眠是帕金森病病例记录中的一项，设备和照射部位因人而异。</p>
 </article>
@@ -42,7 +42,7 @@
 <p>2026 · Liu S; Semyachkina-Glushkovskaya O; Yu T · Theranostics</p>
 <p class="topic-doi">10.7150/thno.120374</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-f02f7e510804c8e0">查看书目</a>
+<a href="../library/record.html?id=paper-f02f7e510804c8e0">查看书目</a>
 </p>
 <p>综述讨论睡眠状态可能怎样影响脑膜淋巴管对照光的反应。</p>
 </article>
@@ -51,7 +51,7 @@
 <p>2026 · Wellington Marcos Vital de Azevedo; Kevlin de Souza; Maria Luiza Defante · Lasers in Medical Science</p>
 <p class="topic-doi">10.1007/s10103-026-04913-5</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-f305c570ac6e11df">查看书目</a>
+<a href="../library/record.html?id=paper-f305c570ac6e11df">查看书目</a>
 </p>
 </article>
 <article id="paper-43581943a69ffbc9e420" class="topic-paper">
@@ -59,7 +59,7 @@
 <p>2026 · Xia Y; Wang S; Luo Y · Geriatric nursing (New York, N.Y.)</p>
 <p class="topic-doi">10.1016/j.gerinurse.2026.104055</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-dafac56b308c5105">查看书目</a>
+<a href="../library/record.html?id=paper-dafac56b308c5105">查看书目</a>
 </p>
 <p>系统综述覆盖多种睡眠干预，其中一项为脑部光生物调节研究。</p>
 </article>
@@ -68,7 +68,7 @@
 <p>2026 · Jieun Jung; Chanyoung Cheong; Yoonho Oh · Molecular Psychiatry</p>
 <p class="topic-doi">10.1038/s41380-026-03875-y</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-e1045d0d8bb91a62">查看书目</a> · <a href="../notes/posts/jung-2026-light-adenosine-sleep.html">论文笔记</a> · <a href="../library/tpbm/jung-2026.html">参数与图表</a> · <a href="tpbm-compare.html?selected=jung-2026">加入对比</a>
+<a href="../library/record.html?id=paper-e1045d0d8bb91a62">查看书目</a> · <a href="../notes/posts/jung-2026-light-adenosine-sleep.html">论文笔记</a> · <a href="../library/tpbm/jung-2026.html">参数与图表</a> · <a href="tpbm-compare.html?selected=jung-2026">加入对比</a>
 </p>
 </article>
 <article id="paper-174c4310ec4d52d8bd96" class="topic-paper">
@@ -76,7 +76,7 @@
 <p>2026 · Thompson S; Moors B; Hayduk-Costa G · The Journal of head trauma rehabilitation</p>
 <p class="topic-doi">10.1097/htr.0000000000001203</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-09ce92fd93b9f4c9">查看书目</a>
+<a href="../library/record.html?id=paper-09ce92fd93b9f4c9">查看书目</a>
 </p>
 </article>
 <article id="paper-7909680894a4feb54f24" class="topic-paper">
@@ -84,7 +84,7 @@
 <p>2025 · Naomi L. Gaggi; Zamfira Parincu; Anna Peterson · Frontiers in Behavioral Neuroscience</p>
 <p class="topic-doi">10.3389/fnbeh.2025.1542462</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-7eec1d9e53ff2b4d">查看书目</a>
+<a href="../library/record.html?id=paper-7eec1d9e53ff2b4d">查看书目</a>
 </p>
 </article>
 <article id="paper-374f6068b6e97c517340" class="topic-paper">
@@ -92,7 +92,7 @@
 <p>2025 · Andrey T; Viktoria A; Alexander S · Frontiers of optoelectronics</p>
 <p class="topic-doi">10.1007/s12200-025-00168-0</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-12df8da7f25bd3a0">查看书目</a> · <a href="../library/tpbm/sleep-aging-2025.html">参数与图表</a> · <a href="tpbm-compare.html?selected=sleep-aging-2025">加入对比</a>
+<a href="../library/record.html?id=paper-12df8da7f25bd3a0">查看书目</a> · <a href="../library/tpbm/sleep-aging-2025.html">参数与图表</a> · <a href="tpbm-compare.html?selected=sleep-aging-2025">加入对比</a>
 </p>
 <p>在 24 月龄小鼠中比较 NREM 触发照光与清醒照光。图 3 给出脑内 Aβ 荧光，图 4 给出学习表现。</p>
 </article>
@@ -101,7 +101,7 @@
 <p>2025 · Lee TL; Chan DY; Chan DT · Journal of neurotrauma</p>
 <p class="topic-doi">10.1089/neu.2025.0048</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-86318a16cb665410">查看书目</a> · <a href="../notes/posts/lee-2025-tbi-crossover.html">论文笔记</a> · <a href="../library/tpbm/lee-2025-tbi-crossover.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lee-2025-tbi-crossover">加入对比</a>
+<a href="../library/record.html?id=paper-86318a16cb665410">查看书目</a> · <a href="../notes/posts/lee-2025-tbi-crossover.html">论文笔记</a> · <a href="../library/tpbm/lee-2025-tbi-crossover.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lee-2025-tbi-crossover">加入对比</a>
 </p>
 <p>交叉试验中，主观睡眠质量分项与 PSQI 总分给出了不同结果。</p>
 </article>
@@ -110,7 +110,7 @@
 <p>2025 · Masoud Mehdizadeh; Alireza Farnam; Behzad Nikzad · Lasers in Medical Science</p>
 <p class="topic-doi">10.1007/s10103-025-04699-y</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-0bc54ad47e0694a2">查看书目</a> · <a href="../notes/posts/mehdizadeh-2025-insomnia-wake-eeg.html">论文笔记</a> · <a href="../library/tpbm/mehdizadeh-2025.html">参数与图表</a> · <a href="tpbm-compare.html?selected=mehdizadeh-2025">加入对比</a>
+<a href="../library/record.html?id=paper-0bc54ad47e0694a2">查看书目</a> · <a href="../notes/posts/mehdizadeh-2025-insomnia-wake-eeg.html">论文笔记</a> · <a href="../library/tpbm/mehdizadeh-2025.html">参数与图表</a> · <a href="tpbm-compare.html?selected=mehdizadeh-2025">加入对比</a>
 </p>
 </article>
 <article id="paper-510793bb5c7da57ce9fd" class="topic-paper">
@@ -118,7 +118,7 @@
 <p>2025 · Ta-Wei Guu; Paolo Cassano; Wan-Jing Li · Journal of Affective Disorders</p>
 <p class="topic-doi">10.1016/j.jad.2024.12.065</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-577cf7c3da355a65">查看书目</a> · <a href="../notes/posts/guu-2025-home-mdd-sleep.html">论文笔记</a>
+<a href="../library/record.html?id=paper-577cf7c3da355a65">查看书目</a> · <a href="../notes/posts/guu-2025-home-mdd-sleep.html">论文笔记</a>
 </p>
 </article>
 <article id="paper-f1e5897162cd354407ed" class="topic-paper">
@@ -126,7 +126,7 @@
 <p>2024 · O. Semyachkina-Glushkovskaya; I. Fedosov; A. Zaikin · Biomed Opt Express</p>
 <p class="topic-doi">10.1364/boe.505618</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-67fd4f6e1e9530c2">查看书目</a> · <a href="../notes/posts/semyachkina-2023-sleep-drainage-memory.html">论文笔记</a> · <a href="../library/tpbm/semyachkina-2023-sleep-drainage.html">参数与图表</a> · <a href="tpbm-compare.html?selected=semyachkina-2023-sleep-drainage">加入对比</a>
+<a href="../library/record.html?id=paper-67fd4f6e1e9530c2">查看书目</a> · <a href="../notes/posts/semyachkina-2023-sleep-drainage-memory.html">论文笔记</a> · <a href="../library/tpbm/semyachkina-2023-sleep-drainage.html">参数与图表</a> · <a href="tpbm-compare.html?selected=semyachkina-2023-sleep-drainage">加入对比</a>
 </p>
 <p>睡眠/清醒状态比较；图 4d 与正文分组不一致，物体位置记忆结论待澄清。</p>
 </article>
@@ -135,7 +135,7 @@
 <p>2023 · Kennedy KER; Wills CCA; Holt C · Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine</p>
 <p class="topic-doi">10.5664/jcsm.10648</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-aa941d2289dcd3a5">查看书目</a>
+<a href="../library/record.html?id=paper-aa941d2289dcd3a5">查看书目</a>
 </p>
 <p>相关对照研究使用颈圈照射。可比较主观睡眠与体动记录，两者的结果并不相同。</p>
 </article>
@@ -144,7 +144,7 @@
 <p>2023 · Oxana Semyachkina-Glushkovskaya; Ivan Fedosov; Thomas Penzel · International Journal of Molecular Sciences</p>
 <p class="topic-doi">10.3390/ijms24043221</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-8817d13613db48de">查看书目</a>
+<a href="../library/record.html?id=paper-8817d13613db48de">查看书目</a>
 </p>
 </article>
 <article id="paper-9bba39f6f62adb8ae1d5" class="topic-paper">
@@ -152,7 +152,7 @@
 <p>2023 · Valverde A; Hamilton C; Moro C · Neural regeneration research</p>
 <p class="topic-doi">10.4103/1673-5374.350191</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-809f5780c7d052cf">查看书目</a>
+<a href="../library/record.html?id=paper-809f5780c7d052cf">查看书目</a>
 </p>
 <p>夜间照光与脑内液体清除的动物研究综述。</p>
 </article>
@@ -161,7 +161,7 @@
 <p>2022 · X. Zhao; W. Du; J. Jiang · J Alzheimers Dis</p>
 <p class="topic-doi">10.3233/jad-215715</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-bc5dc2bfc1faa338">查看书目</a>
+<a href="../library/record.html?id=paper-bc5dc2bfc1faa338">查看书目</a>
 </p>
 </article>
 <article id="paper-9dbffa0774e70368fd8b" class="topic-paper">
@@ -169,7 +169,7 @@
 <p>2022 · C. Moro; A. Valverde; M. Dole · Front Neurosci</p>
 <p class="topic-doi">10.3389/fnins.2022.942536</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-af9961320d928983">查看书目</a>
+<a href="../library/record.html?id=paper-af9961320d928983">查看书目</a>
 </p>
 </article>
 <article id="paper-f2ccfda948983f047cf1" class="topic-paper">
@@ -177,7 +177,7 @@
 <p>2020 · Killgore WDS; Vanuk JR; Shane BR · Neurobiology of disease</p>
 <p class="topic-doi">10.1016/j.nbd.2019.104679</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-cc2219bca9ae021e">查看书目</a>
+<a href="../library/record.html?id=paper-cc2219bca9ae021e">查看书目</a>
 </p>
 <p>另一种光照途径：晨间视觉蓝光与琥珀光对照，观察睡眠时相和脑功能连接。</p>
 </article>
@@ -186,7 +186,7 @@
 <p>2020 · Quera Salva MA; Azabou E; Hartley S · The Journal of head trauma rehabilitation</p>
 <p class="topic-doi">10.1097/htr.0000000000000500</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-11cf3871b9671f0b">查看书目</a>
+<a href="../library/record.html?id=paper-11cf3871b9671f0b">查看书目</a>
 </p>
 <p>晨间富蓝白光经眼暴露，主要终点是疲劳；可与经颅研究按入光途径区分。</p>
 </article>
@@ -195,7 +195,7 @@
 <p>2018 · F. Salehpour; F. Farajdokht; M. Erfani · Brain Res</p>
 <p class="topic-doi">10.1016/j.brainres.2017.12.040</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-4bb6d6b17fc2259f">查看书目</a> · <a href="../notes/posts/salehpour-2018-sleep-deprivation-memory.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2018-sleep-deprivation.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2018-sleep-deprivation">加入对比</a>
+<a href="../library/record.html?id=paper-4bb6d6b17fc2259f">查看书目</a> · <a href="../notes/posts/salehpour-2018-sleep-deprivation-memory.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2018-sleep-deprivation.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2018-sleep-deprivation">加入对比</a>
 </p>
 </article>
 <article id="paper-2adf09205e439e9adc2a" class="topic-paper">
@@ -203,7 +203,7 @@
 <p>2017 · Saltmarche AE; Naeser MA; Ho KF · Photomedicine and laser surgery</p>
 <p class="topic-doi">10.1089/pho.2016.4227</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-18378978daa159ef">查看书目</a> · <a href="../notes/posts/saltmarche-2017-sleep-reports.html">论文笔记</a> · <a href="../library/tpbm/saltmarche-2017.html">参数与图表</a> · <a href="tpbm-compare.html?selected=saltmarche-2017">加入对比</a>
+<a href="../library/record.html?id=paper-18378978daa159ef">查看书目</a> · <a href="../notes/posts/saltmarche-2017-sleep-reports.html">论文笔记</a> · <a href="../library/tpbm/saltmarche-2017.html">参数与图表</a> · <a href="tpbm-compare.html?selected=saltmarche-2017">加入对比</a>
 </p>
 </article>
 <article id="paper-9d93877b801725ab0949" class="topic-paper">
@@ -211,7 +211,7 @@
 <p>2015 · Flyktman A; Mänttäri S; Nissilä J · J Exp Biol</p>
 <p class="topic-doi">10.1242/jeb.111864</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-f936581dabc1a4a5">查看书目</a>
+<a href="../library/record.html?id=paper-f936581dabc1a4a5">查看书目</a>
 </p>
 <p>照射时相的动物研究。小鼠分为晨间照光、晚间照光和对照组；终点为脑内 OPN3 和不同组织的单胺浓度，未测睡眠分期。</p>
 </article>

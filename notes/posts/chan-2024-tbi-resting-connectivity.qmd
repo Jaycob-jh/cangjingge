@@ -2,6 +2,8 @@
 title: "功能连接更强，能直接理解为恢复更好吗？"
 date: 2026-11-19
 categories: [fMRI 脑网络]
+description: "图 3A 与表 2：急性至亚急性阶段，7 对连接的变化在光照组更大，组间变化差的 Fisher z 为 0.37–0.45，FDR 校正 P=.010–.047。"
+subtitle: "原文发表于 2024 年"
 ---
 
 Chan 等 · 2024-05-28 上线 · [DOI 10.1148/radiol.230999](https://doi.org/10.1148/radiol.230999) · [PMID 38805733](https://pubmed.ncbi.nlm.nih.gov/38805733/)

@@ -2,6 +2,8 @@
 title: "同样的平均剂量，连续光和脉冲光的恢复曲线一样吗？"
 date: 2026-11-16
 categories: [经颅光刺激]
+description: "图 2B 中，10 Hz 组 28 天神经损伤评分曲线下面积低于连续光和 100 Hz（分别 p = 0.004、0.0018）。"
+subtitle: "原文发表于 2011 年"
 ---
 
 Ando 等 · 2011-10-18 上线 · [DOI 10.1371/journal.pone.0026212](https://doi.org/10.1371/journal.pone.0026212) · [PMID 22028832](https://pubmed.ncbi.nlm.nih.gov/22028832/)

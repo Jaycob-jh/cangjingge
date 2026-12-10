@@ -3,6 +3,7 @@ title: "模拟透过率和头盔实测为什么会反过来？"
 date: 2026-11-07
 description: "Enam 等的研究设计、图表和实验启发。"
 categories: [经颅光刺激]
+subtitle: "原文发表于 2026 年"
 ---
 
 Enam 等 · *Scientific Reports* · 2026-10-25 · 原刊已接收稿全文

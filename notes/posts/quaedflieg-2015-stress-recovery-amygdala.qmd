@@ -2,6 +2,8 @@
 title: "同一场应激，立即扫描和半小时后扫描会看到什么？"
 date: 2026-11-18
 categories: [fMRI 脑网络]
+description: "图 4A 中，皮质醇反应者在急性阶段的杏仁核—内侧前额叶连接上升，非反应者下降。到恢复期，反应者的杏仁核—左背外侧前额叶连接下降，非反应者上升（图 4B）。"
+subtitle: "原文发表于 2015 年"
 ---
 
 Quaedflieg 等 · 2015-05-06 上线 · [DOI 10.1371/journal.pone.0124141](https://doi.org/10.1371/journal.pone.0124141) · [PMID 25946334](https://pubmed.ncbi.nlm.nih.gov/25946334/)

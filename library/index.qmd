@@ -15,7 +15,7 @@ listing:
     reading-status: 阅读进度
   date-format: "YYYY"
   sort: "date desc"
-  sort-ui: [date, title, author]
+  sort-ui: false
   filter-ui: false
   categories: false
   page-size: 20
@@ -30,8 +30,8 @@ listing:
 <label>检索文献<input id="catalog-query" class="form-control" type="search" placeholder="题名、作者、期刊、年份、DOI、PMID 或文献 ID"></label>
 <label>研究方向<select id="catalog-topic" class="form-select"><option value="">全部方向</option></select></label>
 <label>细分主题<select id="catalog-subtopic" class="form-select"><option value="">全部细分主题</option></select></label>
-<label>阅读进度<select id="catalog-stage" class="form-select"><option value="">全部进度</option><option>已编目</option><option>摘要已读</option><option>全文已读</option><option>精读已整理</option><option>方法参考</option></select></label>
-<label>排序方式<select id="catalog-sort" class="form-select"><option value="year">年份降序</option><option value="title">题名字母顺序</option></select></label>
+<label>阅读进度<select id="catalog-stage" class="form-select"><option value="">全部进度</option><option>已编目</option><option>摘要已读</option><option>全文已读</option><option>精读已整理</option><option>方法参考</option><option value="has-note">有论文笔记</option></select></label>
+<label>排序方式<select id="catalog-sort" class="form-select"><option value="year">年份从新到旧</option><option value="title">题名字母顺序</option></select></label>
 </div>
 <details class="catalog-external"><summary>在公开数据库继续查</summary><p>沿用上方关键词，打开数据库检索结果。</p><nav aria-label="公开数据库检索"><a data-public-search="pubmed" href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed</a><a data-public-search="scholar" href="https://scholar.google.com/" target="_blank" rel="noopener">Google 学术</a><a data-public-search="europepmc" href="https://europepmc.org/" target="_blank" rel="noopener">Europe PMC</a></nav></details>
 <div class="zk-shortcuts" id="经颅光刺激"><a href="../research/tpbm-parameters.html">按实验参数查</a><a href="index.html?topic=02&amp;subtopic=02.04">经颅光刺激文献</a><a href="index.html?topic=02&amp;subtopic=02.09">热安全文献</a><a href="../research/tpbm-questions.html">按问题读光刺激研究</a></div>
@@ -65,4 +65,4 @@ listing:
 
 推荐新文献时，可提供 DOI 或原文链接。
 
-<script src="../assets/catalog.js?v=20261207-conditions"></script>
+<script src="../assets/catalog.js?v=20261210-library"></script>

@@ -148,8 +148,22 @@ async function withTimeout(work, milliseconds) {
   }
 }
 const selected = new Map();
-let offset = 20, pendingOffset = 15, filterRevision = 0;
+let offset = 20, pendingOffset = 15, filterRevision = 0, resultSort = 'relevance', resultView = 'cards';
 const status = $('parameter-model-status');
+const resultSortSelect = $('parameter-sort');
+const viewButtons = [...document.querySelectorAll('[data-parameter-view]')];
+function saveResultView() {
+ const url=new URL(location.href);
+ url.searchParams.set('sort',resultSort);
+ url.searchParams.set('view',resultView);
+ history.replaceState(null,'',url);
+}
+resultSortSelect.addEventListener('change',()=>{resultSort=resultSortSelect.value;offset=20;saveResultView();render();});
+for(const button of viewButtons)button.addEventListener('click',()=>{
+ resultView=button.dataset.parameterView;
+ for(const option of viewButtons)option.setAttribute('aria-pressed',String(option===button));
+ saveResultView();render();
+});
 function apply(filters, question) {
   const valid = normalize(filters);
   if (!Object.keys(valid).length) return false;
@@ -356,24 +370,72 @@ protocolForm.addEventListener('submit', event => {
 protocolForm.querySelector('[type="submit"]').disabled = false;
 function renderList(target, rows, limit, more, allowCompare) {
   target.replaceChildren();
+  if(resultView==='table'){
+    const region=node('div');region.className='parameter-compact-table-wrap';region.tabIndex=0;region.setAttribute('role','region');region.setAttribute('aria-label','参数结果表，可横向滚动');
+    const table=node('table');table.className='parameter-compact-table';
+    const columns=[
+      ['Target','靶点',''],['Wavelength_nm','波长',' nm'],['Light_Mode','出光方式',''],['Power_mW','功率',' mW'],
+      ['Irradiance_mW_cm2','辐照度',' mW/cm²'],['Fluence_J_cm2','能量密度',' J/cm²'],['Duration_min','照射时长',''],
+      ['_course','疗程与次数',''],['Behavioral_Outcome','结果',''],
+    ];
+    const head=node('thead'),header=node('tr');
+    for(const label of ['研究 · 实验组',...columns.map(column=>column[1]),...(allowCompare?['操作']:[])]){const th=node('th',label);th.scope='col';header.append(th);}
+    head.append(header);table.append(head);
+    const body=node('tbody');
+    const displayValue=(row,field,suffix='')=>{
+      const entries=field==='_course'
+        ? row.entries.filter(item=>['Sessions_Per_Week','Sessions_Per_Day','Course_Weeks','Total_Sessions','Session_Count_Basis','Completed_Sessions_Mean','Completed_Sessions_SD','Protocol_Note','Completion_Summary','Treatment_Interval'].includes(item.field))
+        : row.entries.filter(item=>item.field===field);
+      const cell=node('td');
+      if(!entries.length){cell.textContent='未记录';return cell;}
+      for(const item of entries){
+        const block=node('div');block.className='parameter-compact-value';
+        const value=courseValue(item)+(field==='Duration_min'?'':suffix);
+        const anchor=link(value,sourceURL(item,row.paper));anchor.className='record-source';anchor.target='_blank';anchor.rel='noopener';anchor.title=item.where||'原文定位';block.append(anchor);
+        if(field==='_course'){
+          const label={Sessions_Per_Week:'每周次数',Sessions_Per_Day:'每日次数',Course_Weeks:'持续周期',Total_Sessions:'总次数',Session_Count_Basis:'次数口径',Completed_Sessions_Mean:'实际完成均值',Completed_Sessions_SD:'实际完成标准差',Protocol_Note:'方案 / 阶段说明',Completion_Summary:'实际完成情况',Treatment_Interval:'照射间隔'}[item.field];
+          if(label)block.prepend(node('small',label+' · '));
+        }
+        if(item.kind!=='Direct'||item.pending||item.source_review_required)block.append(node('small',item.pending||item.source_review_required?'待核':({Converted:'换算值',Calculated:'计算值'}[item.kind]||'')));
+        cell.append(block);
+      }
+      return cell;
+    };
+    for(const row of rows.slice(0,limit)){
+      const tr=node('tr'),first=node('th');first.scope='row';
+      const title=link(row.paper.title,origin(row.paper));title.className='parameter-compact-title';title.target='_blank';title.rel='noopener';
+      first.append(title,node('span',[row.paper.author,row.paper.year].filter(Boolean).join(' · '),'parameter-compact-meta'),node('span',rowTitle(row),'parameter-compact-group'));
+      const evidenceStatus=row.pending?'待核':row.hasPending?'含待核证据':'已核参数';
+      first.append(node('span',evidenceStatus,'parameter-compact-status '+(row.pending?'pending':row.hasPending?'partial':'verified')));
+      const allFields=node('details');allFields.className='parameter-compact-evidence';
+      allFields.append(node('summary','查看本组全部参数和原文出处'),evidence(row));first.append(allFields);
+      tr.append(first);
+      for(const[field,,suffix]of columns)tr.append(displayValue(row,field,suffix));
+      if(allowCompare){const actions=node('td');if(row.pending)actions.textContent='先核对来源';else{actions.append(comparisonActions(row));}tr.append(actions);}
+      body.append(tr);
+    }
+    table.append(body);region.append(table);target.append(region);
+  } else {
   const grid = node('div');
   grid.className = 'parameter-results-grid';
   for (const row of rows.slice(0,limit)) {
     const article = node('article');
-    article.append(recordBadges(row),node('h3',rowTitle(row)));
+    article.append(recordBadges(row));if(row.hasPending)article.append(node('span','同组另有待核字段','record-badge pending'));article.append(node('h3',rowTitle(row)));
     const title=link(row.paper.title,origin(row.paper));title.className='record-paper-title';title.title=row.paper.title;
     const meta=node('p',[row.paper.author,'PMID '+row.paper.id].filter(Boolean).join(' · '));meta.className='record-meta';article.append(title,meta,recordHighlights(row));
     const details=node('details');details.className='record-details';details.append(node('summary','全部参数与原文定位（'+row.entries.length+'）'),evidence(row));article.append(details);
     if(allowCompare){
-      article.append(comparisonActions(row));
+      if(row.pending)article.append(node('p','待核记录先查看原文核对，暂不加入参数对比。'));
+      else article.append(comparisonActions(row));
     }
     grid.append(article);
   }
+  target.append(grid);
+  }
   if (rows.length > limit) {
-    const button = node('button','再显示 ' + Math.min(20,rows.length-limit) + ' 条');
-    button.onclick = more;
-    target.append(grid,button);
-  } else target.append(grid);
+    const button=node('button','再显示 '+Math.min(20,rows.length-limit)+' 条');
+    button.type='button';button.onclick=more;target.append(button);
+  }
 }
 function render() {
   syncConditionEditor();
@@ -405,10 +467,36 @@ function render() {
     if (unverified.length && match(entriesFor(paper,group,entries,true),filters)) pending.push(entriesFor(paper,group,unverified,true));
   }
   const completeness=row=>new Set(row.entries.filter(e=>['Subject_Type','Target','Wavelength_nm','Duration_min','Fluence_J_cm2','Irradiance_mW_cm2'].includes(e.field)).map(e=>e.field)).size;
-  rows.sort((a,b)=>completeness(b)-completeness(a)||Number(Boolean(b.paper.card))-Number(Boolean(a.paper.card))||Number(Boolean(b.group))-Number(Boolean(a.group)));
+  const relevance=(a,b)=>completeness(b)-completeness(a)||Number(Boolean(b.paper.card))-Number(Boolean(a.paper.card))||Number(Boolean(b.group))-Number(Boolean(a.group));
+  const sortFields={'wave-asc':['Wavelength_nm',1],'wave-desc':['Wavelength_nm',-1],'irradiance-asc':['Irradiance_mW_cm2',1],'dose-asc':['Fluence_J_cm2',1],'duration-asc':['Duration_min',1]};
+  const numericState=(row,field)=>{
+    const items=row.entries.filter(entry=>entry.field===field);
+    if(!items.length)return {state:'missing'};
+    const verified=items.filter(entry=>!entry.pending&&!entry.source_review_required);
+    const pending=items.some(entry=>entry.pending||entry.source_review_required);
+    const values=verified.map(entry=>String(entry.value).trim());
+    const scalarValues=values.map(value=>/^\d+(?:\.\d+)?$/.test(value)?Number(value):null);
+    const distinct=new Set(scalarValues.filter(Number.isFinite));
+    if(verified.length&&scalarValues.every(Number.isFinite)&&distinct.size===1)return {state:pending?'partial':'single',value:[...distinct][0]};
+    if(verified.length)return {state:'multi'};
+    return pending?{state:'pending'}:{state:'missing'};
+  };
+  const uncertaintyRank={single:0,partial:1,multi:2,pending:3,missing:4};
+  const waitingKeys = new Set(pending.map(row => row.key));
+  if(resultSort==='year-desc')rows.sort((a,b)=>Number(b.paper.year||0)-Number(a.paper.year||0)||relevance(a,b));
+  else if(resultSort==='year-asc')rows.sort((a,b)=>Number(a.paper.year||9999)-Number(b.paper.year||9999)||relevance(a,b));
+  else if(sortFields[resultSort]){
+    const[field,direction]=sortFields[resultSort];
+    rows.sort((a,b)=>{const av=numericState(a,field),bv=numericState(b,field);const stateDifference=uncertaintyRank[av.state]-uncertaintyRank[bv.state];if(stateDifference)return stateDifference;if(av.state==='single'||av.state==='partial')return(av.value-bv.value)*direction||relevance(a,b);return relevance(a,b);});
+  } else if (resultSort === 'verification') {
+    rows.sort((a,b) => Number(waitingKeys.has(a.key)) - Number(waitingKeys.has(b.key)) || relevance(a,b));
+    for (const row of rows) row.hasPending = waitingKeys.has(row.key);
+  } else rows.sort(relevance);
   $('parameter-status').textContent = invalid.length
     ? '请修正数值范围：' + invalid.map(key=>numeric[key][0]).join('、')
-    : rows.length+' 条参数记录 · '+new Set(rows.map(r=>r.paper.id)).size+' 篇研究';
+    : resultSort==='verification'
+      ? rows.length+' 条已核参数记录 · '+pending.length+' 条待核记录'
+      : rows.length+' 条参数记录 · '+new Set(rows.map(r=>r.paper.id)).size+' 篇研究';
   renderPicked();
   const allHints=!invalid.length?scopedCardHints(studyData.studies,filters,numericMatches):[],hints=allHints.filter(h=>!h.pending),pendingHints=allHints.filter(h=>h.pending);
   const hintBox=$('parameter-scope-hints');hintBox.replaceChildren();
@@ -446,6 +534,7 @@ function render() {
     }
   }
   const section = $('parameter-pending');
+  section.hidden = false;
   section.querySelector('summary').textContent = '待核证据 · ' + pending.length + ' 条';
   renderList(section.querySelector('div'),pending,pendingOffset,()=>{pendingOffset+=20;render();},false);
   if(pendingHints.length){section.querySelector('summary').textContent+=' · '+pendingHints.length+' 条文献口径线索待核';const box=section.querySelector('div');for(const h of pendingHints){const card=node('article');card.append(node('h3',h.study.short+' · 口径待核'),node('p',h.text));if(h.source)card.append(link(h.source.label,h.source.url));box.append(card);}}
@@ -462,6 +551,11 @@ function restoreSelection(url) {
 }
 function restorePage(url, restorePrompt=true) {
   filterRevision++;offset=20;pendingOffset=15;
+  resultSort=url.searchParams.get('sort')||'relevance';
+  if(!['relevance','year-desc','year-asc','wave-asc','wave-desc','irradiance-asc','dose-asc','duration-asc','verification'].includes(resultSort))resultSort='relevance';
+  resultSortSelect.value=resultSort;
+  resultView=url.searchParams.get('view')==='table'?'table':'cards';
+  for(const button of viewButtons)button.setAttribute('aria-pressed',String(button.dataset.parameterView===resultView));
   visibleConditions.clear();
   for(const input of Object.values(inputs))input.value='';
   const incoming=url.searchParams.get('query');

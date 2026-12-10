@@ -2,6 +2,8 @@
 title: "5 Hz 和 40 Hz 会在同一脑区留下相同的细胞反应吗？"
 date: 2026-11-16
 categories: [经颅光刺激]
+description: "图 2A 中，成年组在空间反转任务后的前边缘皮层细胞色素 c 氧化酶（CCO）活性，40 Hz 低于 5 Hz（p = 0.0111）。"
+subtitle: "原文发表于 2026 年"
 ---
 
 Arias 等 · 2026-05-04 上线 · [DOI 10.1007/s11357-026-02278-9](https://doi.org/10.1007/s11357-026-02278-9) · [PMID 42082819](https://pubmed.ncbi.nlm.nih.gov/42082819/)

@@ -56,6 +56,9 @@ page-layout: full
 
 ## 其他专题
 
+- [经颅磁刺激](history-tms.qmd) · 单脉冲、重复刺激与脑网络靶点。[查论文](../library/index.html?topic=02&subtopic=02.02)
+- [经颅电刺激](history-tes.qmd) · 从皮层兴奋性到电场靶向。[查论文](../library/index.html?topic=02&subtopic=02.03)
+
 - [个体化脑网络与神经调控](personalized-networks.qmd) · 怎么为不同的人选刺激靶点和频率？
 - [脑电与认知](eeg-cognition.qmd) · 怎样用脑电研究注意和运动想象？
 

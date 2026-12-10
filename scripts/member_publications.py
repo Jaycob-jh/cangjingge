@@ -34,7 +34,7 @@ def profile_publications(member, records, catalog, reading):
             citation=' · '.join(str(v) for v in [row['year'],row['journal'],row.get('citation')] if v)
             authors='; '.join(row['authors'][:3])+(' et al.' if len(row['authors'])>3 else '')
             parts.append(f'<article class="zk-member-publication" data-doi="{esc(doi)}" data-status="{status}"><h4><a href="{esc(url)}">{esc(row["title"])}</a></h4><p class="zk-member-publication-citation">{esc(citation)}</p><p class="zk-member-publication-authors" title="{esc("; ".join(row["authors"]))}">{esc(authors)}</p>')
-            href='../library/'+record['curated_path'] if record.get('curated_path') else '../library/record.html#'+record['id']
+            href='../library/'+record['curated_path'] if record.get('curated_path') else '../library/record.html?id='+record['id']
             links=[f'<a href="{esc(url)}">原文</a>',f'<a class="no-external" href="{esc(href)}">文献</a>']
             notes=[link for link in reading.get(record['id'],[]) if link['kind']=='note']
             links.extend(f'<a class="no-external" href="../{esc(note["href"])}" aria-label="论文笔记：{esc(note["title"])}">'+('论文笔记' if len(notes)==1 else f'笔记 {i+1}')+'</a>' for i,note in enumerate(notes))

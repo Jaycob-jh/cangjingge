@@ -2,6 +2,8 @@
 title: "居家照光 12 周，认知评分和脑网络怎么变？"
 date: 2026-11-14
 categories: [经颅光刺激]
+description: "表 3 和图 3A 中，主动组的 ADAS-Cog 均分由 37.5 降至 32.3，常规照护组由 32.1 升至 39.2（分数越低越好，组别与时间交互 p = 0.007）。"
+subtitle: "原文发表于 2019 年"
 ---
 
 Chao · 2019-02-13 期刊上线 · [DOI 10.1089/photob.2018.4555](https://doi.org/10.1089/photob.2018.4555) · [PMID 31050950](https://pubmed.ncbi.nlm.nih.gov/31050950/)

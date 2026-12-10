@@ -9,7 +9,7 @@ Hai Jia; Siqi Liu; Zhilin Li; Hanxing Li; Zhibing Gao; Yun Shen; Chenguang Zhao
 
 [原文 · DOI: 10.2139/ssrn.7560350](https://doi.org/10.2139/ssrn.7560350)
 
-[文献与相关笔记](../library/record.html#paper-434e1dd5ae569e64) · [贾海](../people/jia-hai.qmd) · [李智林](../people/li-zhilin.qmd) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-434e1dd5ae569e64) · [贾海](../people/jia-hai.qmd) · [李智林](../people/li-zhilin.qmd) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -24,7 +24,7 @@ Jiaru Tang; Zihan Yang; Junzhe Wang; Yaowen Liang; Chenguang Zhao; Jiushu Xie; G
 
 [原文 · DOI: 10.1111/desc.70162](https://doi.org/10.1111/desc.70162)
 
-[文献与相关笔记](../library/record.html#paper-648ffdfff9889220) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-648ffdfff9889220) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -39,7 +39,7 @@ Yang Li; Lirou Tan; Yinan Duan; Xiaoyu Xu; Haoshu Xu; Mei Yu; Luxia Jia; Zhilin 
 
 [原文 · DOI: 10.1038/s44220-026-00711-8](https://doi.org/10.1038/s44220-026-00711-8)
 
-[文献与相关笔记](../library/record.html#paper-086a85b9ab1e2187) · [李智林](../people/li-zhilin.qmd) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-086a85b9ab1e2187) · [李智林](../people/li-zhilin.qmd) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -54,7 +54,7 @@ Shen Zhang; Peng-Hu Wei; Longzhou Xu; Chao Zhang; Na Ao; Haoshu Xu; Yanfeng Yang
 
 [原文 · DOI: 10.1016/j.scib.2026.07.051](https://doi.org/10.1016/j.scib.2026.07.051)
 
-[文献与相关笔记](../library/record.html#paper-4ce39c295e24c5da) · [李智林](../people/li-zhilin.qmd)
+[文献与相关笔记](../library/record.html?id=paper-4ce39c295e24c5da) · [李智林](../people/li-zhilin.qmd)
 
 :::
 
@@ -69,7 +69,7 @@ Shaodi Wang; Zhilin Li; Hai Jia; Keyao Zhang; Heng Gu; Qunli Yao; Xingke Wang; T
 
 [原文 · DOI: 10.2139/ssrn.7162930](https://doi.org/10.2139/ssrn.7162930)
 
-[文献与相关笔记](../library/record.html#paper-997c5be5305c0d08) · [李智林](../people/li-zhilin.qmd) · [贾海](../people/jia-hai.qmd) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-997c5be5305c0d08) · [李智林](../people/li-zhilin.qmd) · [贾海](../people/jia-hai.qmd) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -84,7 +84,7 @@ Chenguang Zhao; Zhilin Li; Zhaohuan Ding; Keyao Zhang; Yang Li; Long Zhang; Qiho
 
 [原文 · DOI: 10.1101/2025.04.23.649937](https://doi.org/10.1101/2025.04.23.649937)
 
-[文献与相关笔记](../library/record.html#paper-105695964af8579a) · [赵晨光](../people/zhao-chenguang.qmd) · [李智林](../people/li-zhilin.qmd)
+[文献与相关笔记](../library/record.html?id=paper-105695964af8579a) · [赵晨光](../people/zhao-chenguang.qmd) · [李智林](../people/li-zhilin.qmd)
 
 :::
 
@@ -99,7 +99,7 @@ Yongheng Zhao; Yang Li; Keyao Zhang; Zhilin Li; Yiqing Hu; Lirou Tan; Hai Jia; S
 
 [原文 · DOI: 10.1101/2025.09.18.25335086](https://doi.org/10.1101/2025.09.18.25335086)
 
-[文献与相关笔记](../library/record.html#paper-97cc24d77ee0d919) · [李智林](../people/li-zhilin.qmd) · [贾海](../people/jia-hai.qmd) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-97cc24d77ee0d919) · [李智林](../people/li-zhilin.qmd) · [贾海](../people/jia-hai.qmd) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -114,7 +114,7 @@ Yuanjun Kong; Chenguang Zhao; Dongwei Li; Bingkun Li; Yiqing Hu; Hongyu Liu; Ale
 
 [原文 · DOI: 10.1093/cercor/bhae175](https://doi.org/10.1093/cercor/bhae175)
 
-[文献与相关笔记](../library/record.html#paper-f468198cc549cda5) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-f468198cc549cda5) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -129,7 +129,7 @@ Hao Zhang; Yiqing Hu; Yang Li; Dongwei Li; Hanli Liu; Xiaoli Li; Yan Song; Cheng
 
 [原文 · DOI: 10.1016/j.isci.2024.109368](https://doi.org/10.1016/j.isci.2024.109368)
 
-[文献与相关笔记](../library/record.html#paper-edddc7ef12432156) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-edddc7ef12432156) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -176,7 +176,7 @@ Jing Cong; Wenwen Zhuang; Yunhong Liu; Shunjie Yin; Hai Jia; Chanlin Yi; Kai Che
 
 [原文 · DOI: 10.1002/hbm.26209](https://doi.org/10.1002/hbm.26209)
 
-[文献与相关笔记](../library/record.html#paper-a6eb6fd5ba58d38a) · [贾海](../people/jia-hai.qmd)
+[文献与相关笔记](../library/record.html?id=paper-a6eb6fd5ba58d38a) · [贾海](../people/jia-hai.qmd)
 
 :::
 
@@ -191,7 +191,7 @@ Wenwen Zhuang; Hai Jia; Yunhong Liu; Jing Cong; Kai Chen; Dezhong Yao; Xiaodong 
 
 [原文 · DOI: 10.1002/aur.2974](https://doi.org/10.1002/aur.2974)
 
-[文献与相关笔记](../library/record.html#paper-d27f78ca6c0c78be) · [贾海](../people/jia-hai.qmd)
+[文献与相关笔记](../library/record.html?id=paper-d27f78ca6c0c78be) · [贾海](../people/jia-hai.qmd)
 
 :::
 
@@ -206,7 +206,7 @@ Xuye Yuan; Dongwei Li; Yiqing Hu; Mengdi Qi; Yuanjun Kong; Chenguang Zhao; Jing 
 
 [原文 · DOI: 10.3389/fnins.2023.1146465](https://doi.org/10.3389/fnins.2023.1146465)
 
-[文献与相关笔记](../library/record.html#paper-a3e9ede4abda3289) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-a3e9ede4abda3289) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -221,7 +221,7 @@ Dongwei Li; Yiqing Hu; Mengdi Qi; Chenguang Zhao; Ole Jensen; Jing Huang; Yan So
 
 [原文 · DOI: 10.1016/j.neuroimage.2023.119902](https://doi.org/10.1016/j.neuroimage.2023.119902)
 
-[文献与相关笔记](../library/record.html#paper-41ec4c879c11787b) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-41ec4c879c11787b) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -251,7 +251,7 @@ Bingkun Li; Jialiang Guo; Chenguang Zhao; Xiangsheng Luo; Yuanjun Kong; Yanbo Ch
 
 [原文 · DOI: 10.1016/j.clinph.2022.02.026](https://doi.org/10.1016/j.clinph.2022.02.026)
 
-[文献与相关笔记](../library/record.html#paper-b3227f6ec62178eb) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-b3227f6ec62178eb) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -266,7 +266,7 @@ Chenguang Zhao; Dongwei Li; Jialiang Guo; Bingkun Li; Yuanjun Kong; Yiqing Hu; B
 
 [原文 · DOI: 10.1093/cercor/bhab525](https://doi.org/10.1093/cercor/bhab525)
 
-[文献与相关笔记](../library/record.html#paper-9df6bcedf8ad0e87) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-9df6bcedf8ad0e87) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -281,7 +281,7 @@ Chenguang Zhao; Dongwei Li; Yuanjun Kong; Hongyu Liu; Yiqing Hu; Haijing Niu; Ol
 
 [原文 · DOI: 10.1126/sciadv.abq3211](https://doi.org/10.1126/sciadv.abq3211)
 
-[文献与相关笔记](../library/record.html#paper-030aa7ae81fcbb2b) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-030aa7ae81fcbb2b) · [赵晨光](../people/zhao-chenguang.qmd)
 
 其他版本：[bioRxiv 预印本（2022）](https://doi.org/10.1101/2022.02.24.481703)
 
@@ -298,7 +298,7 @@ Dongwei Li; Chenguang Zhao; Jialiang Guo; Yuanjun Kong; Hao Li; Boqi Du; Yulong 
 
 [原文 · DOI: 10.1016/j.neuropsychologia.2020.107719](https://doi.org/10.1016/j.neuropsychologia.2020.107719)
 
-[文献与相关笔记](../library/record.html#paper-64de17009343a8f4) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-64de17009343a8f4) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -313,7 +313,7 @@ Chenguang Zhao; Jialiang Guo; Dongwei Li; Ye Tao; Yulong Ding; Hanli Liu; Yan So
 
 [原文 · DOI: 10.1002/hbm.24619](https://doi.org/10.1002/hbm.24619)
 
-[文献与相关笔记](../library/record.html#paper-cab696404c93078c) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-cab696404c93078c) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -328,7 +328,7 @@ Meirong Sun; Encong Wang; Jing Huang; Chenguang Zhao; Jialiang Guo; Dongwei Li; 
 
 [原文 · DOI: 10.1111/desc.12684](https://doi.org/10.1111/desc.12684)
 
-[文献与相关笔记](../library/record.html#paper-e12ebdbd01d3dc86) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-e12ebdbd01d3dc86) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 
@@ -343,7 +343,7 @@ Encong Wang; Meirong Sun; Ye Tao; Xiaoyi Gao; Jialiang Guo; Chenguang Zhao; Hui 
 
 [原文 · DOI: 10.1038/s41598-017-01075-x](https://doi.org/10.1038/s41598-017-01075-x)
 
-[文献与相关笔记](../library/record.html#paper-7d2f585cc0310438) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-7d2f585cc0310438) · [赵晨光](../people/zhao-chenguang.qmd)
 
 :::
 

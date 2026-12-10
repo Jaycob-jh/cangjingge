@@ -3,6 +3,7 @@ title: "运动区连得更强，能说明动作变快吗？"
 date: 2026-11-08
 description: "Bibb 等的设计、主要比较与实验启发。"
 categories: [经颅光刺激]
+subtitle: "原文发表于 2025 年"
 ---
 
 Bibb 等 · *Frontiers in Human Neuroscience* · 2025-03-13 · 期刊正式版全文

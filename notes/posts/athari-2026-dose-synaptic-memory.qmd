@@ -2,6 +2,8 @@
 title: "8、16、32 J/cm²：记忆和海马突触的反应一样吗？"
 date: 2026-11-26
 categories: [经颅光刺激]
+description: "图2：改善集中在低剂量条件。 8 J/cm²组对模型组的T-maze交替率 p=0.0029、Barnes第五天潜伏期 p=0.0376、目标象限停留 p=0.0432。"
+subtitle: "原文发表于 2026 年"
 ---
 
 Athari、Farazi 等 · 本期新上线原始研究 · **2026-11-24 首发** · [DOI 10.1007/s10103-026-05108-8](https://doi.org/10.1007/s10103-026-05108-8) · [PMID 43077111](https://pubmed.ncbi.nlm.nih.gov/43077111/)

@@ -2,6 +2,8 @@
 title: "屏气测得的血管反应，能解释多少任务 BOLD 差异？"
 date: 2026-11-13
 categories: [fMRI 脑网络]
+description: "图 5 中，四个脑区的眼跳和屏气 BOLD 幅度回归在年轻与年长两组均显著。逐人分析中，50 人里有 48 人检出两项任务幅度的线性关系。"
+subtitle: "原文发表于 2007 年"
 ---
 
 Handwerker 等 · 2006-11-08 在线，2007 刊期 · [DOI 10.1002/hbm.20307](https://doi.org/10.1002/hbm.20307) · [PMID 17094119](https://pubmed.ncbi.nlm.nih.gov/17094119/)

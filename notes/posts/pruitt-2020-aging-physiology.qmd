@@ -2,6 +2,8 @@
 title: "测到血氧和氧化代谢上升，就能预测认知改善吗？"
 date: 2026-11-21
 categories: [经颅光刺激]
+description: "图 3b 中，老年组的 oxi-CCO 变化在真实和假照射下都较低。图 4 逐人扣除假照射后，年轻与老年组的 HbO、oxi-CCO 净变化未检出组间差异；图上可见反应延续到恢复阶段。"
+subtitle: "原文发表于 2020 年"
 ---
 
 Pruitt 等 · 2020 年；PMC 所载 3 月在线、11 月卷期 · [DOI 10.1002/lsm.23232](https://doi.org/10.1002/lsm.23232) · [PMID 32173886](https://pubmed.ncbi.nlm.nih.gov/32173886/)

@@ -3,6 +3,8 @@ title: "同一个人今天和明天的脑网络，怎样才算真的不同？"
 doi: "10.1016/j.neuron.2018.03.035"
 date: 2026-11-29
 categories: [fMRI 脑网络]
+description: "图3A的相似度矩阵先按人、再按任务及半组排列；同一个人的块内相似度更高。"
+subtitle: "原文发表于 2018 年"
 ---
 
 Gratton 等 · Neuron，2018年4月18日 · 研究对象：Midnight Scan Club十名健康成人中纳入九名，一名因头动排除。

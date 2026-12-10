@@ -2,6 +2,8 @@
 title: "轻度认知障碍中，哪条记忆相关连接偏弱？"
 date: 2026-11-14
 categories: [fMRI 脑网络]
+description: "图 2 中，8 个可重复识别的静息网络里，DMN 和执行注意网络各有部分区域在患者中的网络相关信号较弱（FDR 校正 p < 0.05）。"
+subtitle: "原文发表于 2007 年"
 ---
 
 Sorg 等 · 2007-11-14 期刊上线 · [DOI 10.1073/pnas.0708803104](https://doi.org/10.1073/pnas.0708803104) · [PMID 18003904](https://pubmed.ncbi.nlm.nih.gov/18003904/)

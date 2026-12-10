@@ -3,6 +3,7 @@ title: "换一个回波时间，连接图为什么会变？"
 date: 2026-11-07
 description: "Kundu 等的研究设计、图表和实验启发。"
 categories: [fMRI 脑网络]
+subtitle: "原文发表于 2012 年"
 ---
 
 Kundu 等 · *NeuroImage* · 2011-12-23 首发，2012 年刊期 · 公开作者稿全文

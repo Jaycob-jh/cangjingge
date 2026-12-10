@@ -2,6 +2,8 @@
 title: "有了假照射组，症状和影像还会给出同一个答案吗？"
 date: 2026-11-19
 categories: [经颅光刺激]
+description: "图 2A 的头痛、眩晕等 RPQ-3 分数随时间下降，但治疗×时间交互 P=.97；总分交互 P=.91。图 3 中，部分扩散指标的变化轨迹有组间差异。"
+subtitle: "原文发表于 2020 年"
 ---
 
 Figueiro Longo 等 · 2020-09-14 上线 · [DOI 10.1001/jamanetworkopen.2020.17337](https://doi.org/10.1001/jamanetworkopen.2020.17337) · [PMID 32926117](https://pubmed.ncbi.nlm.nih.gov/32926117/)

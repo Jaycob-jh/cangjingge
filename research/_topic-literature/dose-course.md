@@ -15,7 +15,7 @@
 <p>2026 · Kim SM; Lee SW; Kim SC · Brain research</p>
 <p class="topic-doi">10.1016/j.brainres.2026.150670</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-246cf59ae8a7abfb">查看书目</a> · <a href="../notes/posts/kim-2026-arrest-light-hydrogen.html">论文笔记</a>
+<a href="../library/record.html?id=paper-246cf59ae8a7abfb">查看书目</a> · <a href="../notes/posts/kim-2026-arrest-light-hydrogen.html">论文笔记</a>
 </p>
 <p>摘要报告复苏后1小时内、24小时、约41小时三次处理；全文组级参数待核。</p>
 </article>
@@ -24,7 +24,7 @@
 <p>2026 · Yiwen Li; Yiyang Wang; Xuye Yuan · Neuroscience Bulletin</p>
 <p class="topic-doi">10.1007/s12264-026-01754-8</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-4e950972d9d83304">查看书目</a> · <a href="../notes/posts/li-2026-resting-dose-drift.html">论文笔记</a> · <a href="../library/tpbm/li-2026-resting-dose-drift.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2026-resting-dose-drift">加入对比</a>
+<a href="../library/record.html?id=paper-4e950972d9d83304">查看书目</a> · <a href="../notes/posts/li-2026-resting-dose-drift.html">论文笔记</a> · <a href="../library/tpbm/li-2026-resting-dose-drift.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2026-resting-dose-drift">加入对比</a>
 </p>
 </article>
 <article id="paper-45c9e0d43b5f8cc0458b" class="topic-paper">
@@ -32,7 +32,7 @@
 <p>2026 · Jiangshan He; Hui Xie; Yuqiang Yang · Advanced Photonics Nexus</p>
 <p class="topic-doi">10.1117/1.apn.5.2.026010</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-78ac822c5d8ba23b">查看书目</a> · <a href="../notes/posts/he-2026-pulse-eeg-microstates.html">论文笔记</a> · <a href="../library/tpbm/he-2026-pulse-eeg-microstates.html">参数与图表</a> · <a href="tpbm-compare.html?selected=he-2026-pulse-eeg-microstates">加入对比</a>
+<a href="../library/record.html?id=paper-78ac822c5d8ba23b">查看书目</a> · <a href="../notes/posts/he-2026-pulse-eeg-microstates.html">论文笔记</a> · <a href="../library/tpbm/he-2026-pulse-eeg-microstates.html">参数与图表</a> · <a href="tpbm-compare.html?selected=he-2026-pulse-eeg-microstates">加入对比</a>
 </p>
 </article>
 <article id="paper-83143582a1ec88802a69" class="topic-paper">
@@ -40,7 +40,7 @@
 <p>2026 · Bowen Zhang; Songqi Yang; Meihua Piao · Academic Radiology</p>
 <p class="topic-doi">10.1016/j.acra.2025.04.076</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-1b50fe080b9be52a">查看书目</a> · <a href="../notes/posts/zhang-2025-incidence-site-fluence.html">论文笔记</a> · <a href="../library/tpbm/zhang-2025-incidence-sites.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhang-2025-incidence-sites">加入对比</a>
+<a href="../library/record.html?id=paper-1b50fe080b9be52a">查看书目</a> · <a href="../notes/posts/zhang-2025-incidence-site-fluence.html">论文笔记</a> · <a href="../library/tpbm/zhang-2025-incidence-sites.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhang-2025-incidence-sites">加入对比</a>
 </p>
 </article>
 <article id="paper-4e7e1991c91790c3144d" class="topic-paper">
@@ -48,7 +48,7 @@
 <p>2026 · Chun H; Lee HW; Hong SB · Journal of Alzheimer&#x27;s disease : JAD</p>
 <p class="topic-doi">10.1177/13872877261443973</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-5b585897e27d19e1">查看书目</a> · <a href="../notes/posts/chun-2026-mci-confirmatory.html">论文笔记</a>
+<a href="../library/record.html?id=paper-5b585897e27d19e1">查看书目</a> · <a href="../notes/posts/chun-2026-mci-confirmatory.html">论文笔记</a>
 </p>
 <p>按预设认知终点检验差异，已读摘要。</p>
 </article>
@@ -57,7 +57,7 @@
 <p>2026 · Hamilton C; Nicklason F · International review of neurobiology</p>
 <p class="topic-doi">10.1016/bs.irn.2026.01.017</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-628516b7152b9f63">查看书目</a>
+<a href="../library/record.html?id=paper-628516b7152b9f63">查看书目</a>
 </p>
 <p>病例随访跨度为 6 至 34 个月，设备、照射位置和方式有个体差异。</p>
 </article>
@@ -66,7 +66,7 @@
 <p>2026 · Ratai EM; Wenke MR; Mercaldo N · AJNR Am J Neuroradiol</p>
 <p class="topic-doi">10.3174/ajnr.a8996</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-75d8c1d7d38c6f68">查看书目</a>
+<a href="../library/record.html?id=paper-75d8c1d7d38c6f68">查看书目</a>
 </p>
 <p>中度脑外伤试验的二次分析，用磁共振波谱比较恢复期代谢物。分析样本来自原试验。</p>
 </article>
@@ -75,7 +75,7 @@
 <p>2026 · Liu P; Zhang S; Wang H · Behavioral and brain functions : BBF</p>
 <p class="topic-doi">10.1186/s12993-026-00334-0</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-f56657c04080982c">查看书目</a> · <a href="../notes/posts/liu-2026-neonatal-hypoxia.html">论文笔记</a> · <a href="../library/tpbm/liu-2026-neonatal-hypoxia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2026-neonatal-hypoxia">加入对比</a>
+<a href="../library/record.html?id=paper-f56657c04080982c">查看书目</a> · <a href="../notes/posts/liu-2026-neonatal-hypoxia.html">论文笔记</a> · <a href="../library/tpbm/liu-2026-neonatal-hypoxia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2026-neonatal-hypoxia">加入对比</a>
 </p>
 <p>每天两次，连续三天。论文分别报告照射日程和远期行为测验。</p>
 </article>
@@ -84,7 +84,7 @@
 <p>2026 · Seyed Zanyar Athari; Narmin Farazi; Freshteh Farajdokht · Lasers in Medical Science</p>
 <p class="topic-doi">10.1007/s10103-026-05108-8</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-8965439d0ad1d212">查看书目</a> · <a href="../notes/posts/athari-2026-dose-synaptic-memory.html">论文笔记</a> · <a href="../library/tpbm/athari-2026-dose-synaptic-memory.html">参数与图表</a> · <a href="tpbm-compare.html?selected=athari-2026-dose-synaptic-memory">加入对比</a>
+<a href="../library/record.html?id=paper-8965439d0ad1d212">查看书目</a> · <a href="../notes/posts/athari-2026-dose-synaptic-memory.html">论文笔记</a> · <a href="../library/tpbm/athari-2026-dose-synaptic-memory.html">参数与图表</a> · <a href="tpbm-compare.html?selected=athari-2026-dose-synaptic-memory">加入对比</a>
 </p>
 <p>大鼠剂量比较：8/16/32 J/cm² 指估算皮层剂量；没有睡眠终点。</p>
 </article>
@@ -93,7 +93,7 @@
 <p>2026 · Santos L; Burtscher J; de Taboada L · Journal of neural transmission (Vienna, Austria : 1996)</p>
 <p class="topic-doi">10.1007/s00702-025-03050-7</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-438bd23f11366b77">查看书目</a> · <a href="../notes/posts/santos-2025-parkinson-exercise.html">论文笔记</a>
+<a href="../library/record.html?id=paper-438bd23f11366b77">查看书目</a> · <a href="../notes/posts/santos-2025-parkinson-exercise.html">论文笔记</a>
 </p>
 <p>摘要报告运动、光照及联合组；分组疗程待全文。</p>
 </article>
@@ -102,7 +102,7 @@
 <p>2026 · Guimarães Elaine Cristina; Alves Leandro Procópio; Neto Osmar Pinto · Journal of Biophotonics</p>
 <p class="topic-doi">10.1002/jbio.70408</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-66f1daf11364734f">查看书目</a> · <a href="../notes/posts/guimaraes-2026-supraorbital-fixed-order.html">论文笔记</a> · <a href="../library/tpbm/guimaraes-2026-supraorbital-fixed-order.html">参数与图表</a> · <a href="tpbm-compare.html?selected=guimaraes-2026-supraorbital-fixed-order">加入对比</a>
+<a href="../library/record.html?id=paper-66f1daf11364734f">查看书目</a> · <a href="../notes/posts/guimaraes-2026-supraorbital-fixed-order.html">论文笔记</a> · <a href="../library/tpbm/guimaraes-2026-supraorbital-fixed-order.html">参数与图表</a> · <a href="tpbm-compare.html?selected=guimaraes-2026-supraorbital-fixed-order">加入对比</a>
 </p>
 </article>
 <article id="paper-33d472ebaf87667eb049" class="topic-paper">
@@ -110,7 +110,7 @@
 <p>2026 · Wheeler A; Baldwin TW; Young E · Psychophysiology</p>
 <p class="topic-doi">10.1111/psyp.70473</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-7a3d0ba81ab585d0">查看书目</a> · <a href="../notes/posts/wheeler-2026-error-conflict.html">论文笔记</a>
+<a href="../library/record.html?id=paper-7a3d0ba81ab585d0">查看书目</a> · <a href="../notes/posts/wheeler-2026-error-conflict.html">论文笔记</a>
 </p>
 <p>健康成人接受一次 10 分钟照光或假刺激并完成 go/no-go 任务。行为和脑电均未显示执行功能获益。</p>
 </article>
@@ -119,7 +119,7 @@
 <p>2026 · Hassan M; Al Balah O; Hegazy A · Journal of the Saudi Heart Association</p>
 <p class="topic-doi">10.37616/2212-5043.1481</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-75047c70dc581deb">查看书目</a> · <a href="../notes/posts/hassan-2026-chronic-stroke.html">论文笔记</a> · <a href="../library/tpbm/hassan-2026-chronic-stroke.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hassan-2026-chronic-stroke">加入对比</a>
+<a href="../library/record.html?id=paper-75047c70dc581deb">查看书目</a> · <a href="../notes/posts/hassan-2026-chronic-stroke.html">论文笔记</a> · <a href="../library/tpbm/hassan-2026-chronic-stroke.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hassan-2026-chronic-stroke">加入对比</a>
 </p>
 <p>慢性卒中的八周方案，含第九周主要终点。</p>
 </article>
@@ -128,7 +128,7 @@
 <p>2026 · Kwon M; Park M; Kim M · Neurotherapeutics</p>
 <p class="topic-doi">10.1016/j.neurot.2026.e00937</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-03deeb3c27650267">查看书目</a> · <a href="../library/tpbm/kwon-2026-craving.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kwon-2026-craving">加入对比</a>
+<a href="../library/record.html?id=paper-03deeb3c27650267">查看书目</a> · <a href="../library/tpbm/kwon-2026-craving.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kwon-2026-craving">加入对比</a>
 </p>
 <p>三组居家干预比较单独照光、单独耳迷走神经刺激和两者联合。光频率随同一次治疗的三个阶段改变。</p>
 </article>
@@ -137,7 +137,7 @@
 <p>2026 · Kazmi S; Vatandoust SM; Athari SZ · Pain Res Manag</p>
 <p class="topic-doi">10.1155/prm/1530362</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-977ee45b56c2be34">查看书目</a> · <a href="../library/tpbm/kazmi-2026-migraine.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kazmi-2026-migraine">加入对比</a>
+<a href="../library/record.html?id=paper-977ee45b56c2be34">查看书目</a> · <a href="../library/tpbm/kazmi-2026-migraine.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kazmi-2026-migraine">加入对比</a>
 </p>
 <p>偏头痛小鼠分别接受单独照光、用药或两者联合。原文区分头皮剂量与估算皮层剂量。</p>
 </article>
@@ -146,7 +146,7 @@
 <p>2026 · Farzad Salehpour; Douglas W. Barrett; Anagh Mirji · BMC Psychiatry</p>
 <p class="topic-doi">10.1186/s12888-026-08391-5</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-a2fa0e220ea98fdb">查看书目</a> · <a href="../notes/posts/salehpour-2026-adhd-nback.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2026-adhd.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2026-adhd">加入对比</a>
+<a href="../library/record.html?id=paper-a2fa0e220ea98fdb">查看书目</a> · <a href="../notes/posts/salehpour-2026-adhd-nback.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2026-adhd.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2026-adhd">加入对比</a>
 </p>
 </article>
 <article id="paper-bc71984120e6239da1d0" class="topic-paper">
@@ -154,7 +154,7 @@
 <p>2026 · Macacare OT; de Oliveira Tunis G; Hernandes PM · Photochem Photobiol</p>
 <p class="topic-doi">10.1111/php.70164</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-2f41a7c52913653f">查看书目</a>
+<a href="../library/record.html?id=paper-2f41a7c52913653f">查看书目</a>
 </p>
 <p>雄性大鼠在五个部位接受单次光照，研究比较面对捕食者或其气味时的风险评估行为。</p>
 </article>
@@ -163,7 +163,7 @@
 <p>2025 · Barrett DW; Beevers CG; Gonzalez-Lima F · Biological psychiatry global open science</p>
 <p class="topic-doi">10.1016/j.bpsgos.2025.100449</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-10ec67e3e5634294">查看书目</a> · <a href="../notes/posts/barrett-2025-icbt-add-on.html">论文笔记</a> · <a href="../library/tpbm/barrett-2025-icbt-add-on.html">参数与图表</a> · <a href="tpbm-compare.html?selected=barrett-2025-icbt-add-on">加入对比</a>
+<a href="../library/record.html?id=paper-10ec67e3e5634294">查看书目</a> · <a href="../notes/posts/barrett-2025-icbt-add-on.html">论文笔记</a> · <a href="../library/tpbm/barrett-2025-icbt-add-on.html">参数与图表</a> · <a href="tpbm-compare.html?selected=barrett-2025-icbt-add-on">加入对比</a>
 </p>
 <p>第 3–6 周每周一次，停照后继续 iCBT；出勤和量表回复分开。</p>
 </article>
@@ -172,7 +172,7 @@
 <p>2025 · D. Han; Z. Li; J. Zhang · J Biophotonics</p>
 <p class="topic-doi">10.1002/jbio.70019</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-e5c1091a01acb290">查看书目</a>
+<a href="../library/record.html?id=paper-e5c1091a01acb290">查看书目</a>
 </p>
 <p>联合干预：磁刺激与光生物调节。</p>
 </article>
@@ -181,7 +181,7 @@
 <p>2025 · Cao S; Shi X; Chen Y · Microorganisms</p>
 <p class="topic-doi">10.3390/microorganisms13122659</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-9e7275b92eb220ad">查看书目</a> · <a href="../notes/posts/cao-2025-head-abdomen.html">论文笔记</a> · <a href="../library/tpbm/cao-2025-head-abdomen.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cao-2025-head-abdomen">加入对比</a>
+<a href="../library/record.html?id=paper-9e7275b92eb220ad">查看书目</a> · <a href="../notes/posts/cao-2025-head-abdomen.html">论文笔记</a> · <a href="../library/tpbm/cao-2025-head-abdomen.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cao-2025-head-abdomen">加入对比</a>
 </p>
 <p>小鼠实验把经颅照射和针对肠道的照射分组比较，同时测量认知、菌群和病理变化。</p>
 </article>
@@ -190,7 +190,7 @@
 <p>2025 · Stevens AR; Hadis M; Thareja A · Bioeng Transl Med</p>
 <p class="topic-doi">10.1002/btm2.10727</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-fcee789cba9c3145">查看书目</a> · <a href="../library/tpbm/stevens-2024-transmitted-dose.html">参数与图表</a> · <a href="tpbm-compare.html?selected=stevens-2024-transmitted-dose">加入对比</a>
+<a href="../library/record.html?id=paper-fcee789cba9c3145">查看书目</a> · <a href="../library/tpbm/stevens-2024-transmitted-dose.html">参数与图表</a> · <a href="tpbm-compare.html?selected=stevens-2024-transmitted-dose">加入对比</a>
 </p>
 </article>
 <article id="paper-7d35f41d2eb39bf864dd" class="topic-paper">
@@ -198,7 +198,7 @@
 <p>2025 · Battesha HHM; Mohamed HS; Shafeek MM · Lasers in medical science</p>
 <p class="topic-doi">10.1007/s10103-025-04628-z</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-7a04da908cc453fc">查看书目</a> · <a href="../notes/posts/battesha-2025-parkinson-balance.html">论文笔记</a>
+<a href="../library/record.html?id=paper-7a04da908cc453fc">查看书目</a> · <a href="../notes/posts/battesha-2025-parkinson-balance.html">论文笔记</a>
 </p>
 <p>评估窗口 12 周，实际阶段和剂量待全文。</p>
 </article>
@@ -207,7 +207,7 @@
 <p>2025 · Gutiérrez-Menéndez A; Rodríguez-Fernández L; Zorzo C · Lasers Med Sci</p>
 <p class="topic-doi">10.1007/s10103-025-04684-5</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-002538e95a8d7099">查看书目</a>
+<a href="../library/record.html?id=paper-002538e95a8d7099">查看书目</a>
 </p>
 <p>发育期动物接受 810 nm 照射后，研究者检查前额叶与海马的胶质反应和炎症指标。</p>
 </article>
@@ -216,7 +216,7 @@
 <p>2025 · Lee TL; Chan DY; Chan DT · Journal of neurotrauma</p>
 <p class="topic-doi">10.1089/neu.2025.0048</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-86318a16cb665410">查看书目</a> · <a href="../notes/posts/lee-2025-tbi-crossover.html">论文笔记</a> · <a href="../library/tpbm/lee-2025-tbi-crossover.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lee-2025-tbi-crossover">加入对比</a>
+<a href="../library/record.html?id=paper-86318a16cb665410">查看书目</a> · <a href="../notes/posts/lee-2025-tbi-crossover.html">论文笔记</a> · <a href="../library/tpbm/lee-2025-tbi-crossover.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lee-2025-tbi-crossover">加入对比</a>
 </p>
 <p>两种条件各计划六周、18 次，中间洗脱一周。</p>
 </article>
@@ -225,7 +225,7 @@
 <p>2025 · Masoud Mehdizadeh; Alireza Farnam; Behzad Nikzad · Lasers in Medical Science</p>
 <p class="topic-doi">10.1007/s10103-025-04699-y</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-0bc54ad47e0694a2">查看书目</a> · <a href="../notes/posts/mehdizadeh-2025-insomnia-wake-eeg.html">论文笔记</a> · <a href="../library/tpbm/mehdizadeh-2025.html">参数与图表</a> · <a href="tpbm-compare.html?selected=mehdizadeh-2025">加入对比</a>
+<a href="../library/record.html?id=paper-0bc54ad47e0694a2">查看书目</a> · <a href="../notes/posts/mehdizadeh-2025-insomnia-wake-eeg.html">论文笔记</a> · <a href="../library/tpbm/mehdizadeh-2025.html">参数与图表</a> · <a href="tpbm-compare.html?selected=mehdizadeh-2025">加入对比</a>
 </p>
 </article>
 <article id="paper-0a7ddf6790e3dcb06aa0" class="topic-paper">
@@ -233,7 +233,7 @@
 <p>2025 · Chen G; Xu Z; Ma H · Journal of translational medicine</p>
 <p class="topic-doi">10.1186/s12967-025-07170-2</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-85ac2fd1813940b6">查看书目</a> · <a href="../library/tpbm/chen-2025-tbi-led.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chen-2025-tbi-led">加入对比</a>
+<a href="../library/record.html?id=paper-85ac2fd1813940b6">查看书目</a> · <a href="../library/tpbm/chen-2025-tbi-led.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chen-2025-tbi-led">加入对比</a>
 </p>
 </article>
 <article id="paper-510793bb5c7da57ce9fd" class="topic-paper">
@@ -241,7 +241,7 @@
 <p>2025 · Ta-Wei Guu; Paolo Cassano; Wan-Jing Li · Journal of Affective Disorders</p>
 <p class="topic-doi">10.1016/j.jad.2024.12.065</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-577cf7c3da355a65">查看书目</a> · <a href="../notes/posts/guu-2025-home-mdd-sleep.html">论文笔记</a>
+<a href="../library/record.html?id=paper-577cf7c3da355a65">查看书目</a> · <a href="../notes/posts/guu-2025-home-mdd-sleep.html">论文笔记</a>
 </p>
 </article>
 <article id="paper-7c8b079f1fbee80ba5cb" class="topic-paper">
@@ -249,7 +249,7 @@
 <p>2024 · Akila Weerasekera; David Richer Araujo Coelho; Eva-Maria Ratai · Lasers in Medical Science</p>
 <p class="topic-doi">10.1007/s10103-024-04198-6</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-70af8a046600fb26">查看书目</a>
+<a href="../library/record.html?id=paper-70af8a046600fb26">查看书目</a>
 </p>
 </article>
 <article id="paper-f1e5897162cd354407ed" class="topic-paper">
@@ -257,7 +257,7 @@
 <p>2024 · O. Semyachkina-Glushkovskaya; I. Fedosov; A. Zaikin · Biomed Opt Express</p>
 <p class="topic-doi">10.1364/boe.505618</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-67fd4f6e1e9530c2">查看书目</a> · <a href="../notes/posts/semyachkina-2023-sleep-drainage-memory.html">论文笔记</a> · <a href="../library/tpbm/semyachkina-2023-sleep-drainage.html">参数与图表</a> · <a href="tpbm-compare.html?selected=semyachkina-2023-sleep-drainage">加入对比</a>
+<a href="../library/record.html?id=paper-67fd4f6e1e9530c2">查看书目</a> · <a href="../notes/posts/semyachkina-2023-sleep-drainage-memory.html">论文笔记</a> · <a href="../library/tpbm/semyachkina-2023-sleep-drainage.html">参数与图表</a> · <a href="tpbm-compare.html?selected=semyachkina-2023-sleep-drainage">加入对比</a>
 </p>
 <p>睡眠/清醒状态比较；图 4d 与正文分组不一致，物体位置记忆结论待澄清。</p>
 </article>
@@ -266,7 +266,7 @@
 <p>2024 · Johnson PK; Fino PC; Wilde EA · Photobiomodulation, photomedicine, and laser surgery</p>
 <p class="topic-doi">10.1089/pho.2023.0178</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-5f037dc858180369">查看书目</a> · <a href="../library/tpbm/johnson-2024-rhae-neuromuscular.html">参数与图表</a> · <a href="tpbm-compare.html?selected=johnson-2024-rhae-neuromuscular">加入对比</a>
+<a href="../library/record.html?id=paper-5f037dc858180369">查看书目</a> · <a href="../library/tpbm/johnson-2024-rhae-neuromuscular.html">参数与图表</a> · <a href="tpbm-compare.html?selected=johnson-2024-rhae-neuromuscular">加入对比</a>
 </p>
 </article>
 <article id="paper-791b8fbbda0d32ccd39c" class="topic-paper">
@@ -274,7 +274,7 @@
 <p>2024 · Y. Fradkin; L. De Taboada; M. Naeser · Front Neurol</p>
 <p class="topic-doi">10.3389/fneur.2024.1221193</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-401cf986d5fb97e1">查看书目</a>
+<a href="../library/record.html?id=paper-401cf986d5fb97e1">查看书目</a>
 </p>
 </article>
 <article id="paper-4b90b62c2eef22a1c578" class="topic-paper">
@@ -282,7 +282,7 @@
 <p>2024 · Karr JE; Iverson GL; Boudreau N · Brain Inj</p>
 <p class="topic-doi">10.1080/02699052.2024.2309258</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-5658e08d3840bf9d">查看书目</a>
+<a href="../library/record.html?id=paper-5658e08d3840bf9d">查看书目</a>
 </p>
 <p>9 名轻度脑外伤后持续症状患者先经历假刺激期。6 周干预后，2 人在神经心理测验中改善，主观问卷与客观测验结果并不一致。</p>
 </article>
@@ -291,7 +291,7 @@
 <p>2023 · Herkes G; McGee C; Liebert A · EClinicalMedicine</p>
 <p class="topic-doi">10.1016/j.eclinm.2023.102338</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-bbe63d616472eff5">查看书目</a> · <a href="../notes/posts/herkes-2023-parkinson-helmet-sham.html">论文笔记</a> · <a href="../library/tpbm/herkes-2023-parkinson-helmet.html">参数与图表</a> · <a href="tpbm-compare.html?selected=herkes-2023-parkinson-helmet">加入对比</a>
+<a href="../library/record.html?id=paper-bbe63d616472eff5">查看书目</a> · <a href="../notes/posts/herkes-2023-parkinson-helmet-sham.html">论文笔记</a> · <a href="../library/tpbm/herkes-2023-parkinson-helmet.html">参数与图表</a> · <a href="tpbm-compare.html?selected=herkes-2023-parkinson-helmet">加入对比</a>
 </p>
 </article>
 <article id="paper-91e821e4affeb31120cc" class="topic-paper">
@@ -299,7 +299,7 @@
 <p>2023 · Joseph M. Wider; Erin Gruley; Paul T. Morse · Critical Care</p>
 <p class="topic-doi">10.1186/s13054-023-04745-7</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-0b5b3738dc8bc757">查看书目</a> · <a href="../notes/posts/wider-2023-cardiac-arrest.html">论文笔记</a> · <a href="../library/tpbm/wider-2023-cardiac-arrest.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wider-2023-cardiac-arrest">加入对比</a>
+<a href="../library/record.html?id=paper-0b5b3738dc8bc757">查看书目</a> · <a href="../notes/posts/wider-2023-cardiac-arrest.html">论文笔记</a> · <a href="../library/tpbm/wider-2023-cardiac-arrest.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wider-2023-cardiac-arrest">加入对比</a>
 </p>
 <p>复苏后一次两小时联合照射；细胞、酶与猪实验分开。</p>
 </article>
@@ -308,7 +308,7 @@
 <p>2023 · Feng Y; Yang L; Ma X · Neurochemistry international</p>
 <p class="topic-doi">10.1016/j.neuint.2022.105464</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-20395c610b9c6aaf">查看书目</a> · <a href="../notes/posts/feng-2023-stroke-astrocyte.html">论文笔记</a> · <a href="../library/tpbm/feng-2023-stroke-astrocyte.html">参数与图表</a> · <a href="tpbm-compare.html?selected=feng-2023-stroke-astrocyte">加入对比</a>
+<a href="../library/record.html?id=paper-20395c610b9c6aaf">查看书目</a> · <a href="../notes/posts/feng-2023-stroke-astrocyte.html">论文笔记</a> · <a href="../library/tpbm/feng-2023-stroke-astrocyte.html">参数与图表</a> · <a href="tpbm-compare.html?selected=feng-2023-stroke-astrocyte">加入对比</a>
 </p>
 </article>
 <article id="paper-f4d367ea40c42b717d4f" class="topic-paper">
@@ -316,7 +316,7 @@
 <p>2023 · Z. Hu; X. Qu; L. Li · IEEE J Biomed Health Inform</p>
 <p class="topic-doi">10.1109/jbhi.2023.3259069</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-3afec9e91f521b8d">查看书目</a>
+<a href="../library/record.html?id=paper-3afec9e91f521b8d">查看书目</a>
 </p>
 </article>
 <article id="paper-c836a3d3828c206b33c4" class="topic-paper">
@@ -324,7 +324,7 @@
 <p>2023 · A. Chaudhari; X. Wang; A. Wu · Bioengineering (Basel)</p>
 <p class="topic-doi">10.3390/bioengineering10091043</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-8b73c7e32c910982">查看书目</a> · <a href="../notes/posts/chaudhari-2023-pvt-repeated.html">论文笔记</a> · <a href="../library/tpbm/chaudhari-2023-pvt-repeated.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chaudhari-2023-pvt-repeated">加入对比</a>
+<a href="../library/record.html?id=paper-8b73c7e32c910982">查看书目</a> · <a href="../notes/posts/chaudhari-2023-pvt-repeated.html">论文笔记</a> · <a href="../library/tpbm/chaudhari-2023-pvt-repeated.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chaudhari-2023-pvt-repeated">加入对比</a>
 </p>
 </article>
 <article id="paper-464ac35e66443ec57765" class="topic-paper">
@@ -332,7 +332,7 @@
 <p>2022 · Blivet G; Relano-Gines A; Wachtel M · Journal of Alzheimer&#x27;s disease : JAD</p>
 <p class="topic-doi">10.3233/jad-220467</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-1050208c5d7fe57a">查看书目</a> · <a href="../notes/posts/blivet-2022-head-abdomen.html">论文笔记</a> · <a href="../library/tpbm/blivet-2022-head-abdomen.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blivet-2022-head-abdomen">加入对比</a>
+<a href="../library/record.html?id=paper-1050208c5d7fe57a">查看书目</a> · <a href="../notes/posts/blivet-2022-head-abdomen.html">论文笔记</a> · <a href="../library/tpbm/blivet-2022-head-abdomen.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blivet-2022-head-abdomen">加入对比</a>
 </p>
 </article>
 <article id="paper-e7919caff901d3c8b3ec" class="topic-paper">
@@ -340,7 +340,7 @@
 <p>2022 · X. Zhao; W. Du; J. Jiang · J Alzheimers Dis</p>
 <p class="topic-doi">10.3233/jad-215715</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-bc5dc2bfc1faa338">查看书目</a>
+<a href="../library/record.html?id=paper-bc5dc2bfc1faa338">查看书目</a>
 </p>
 </article>
 <article id="paper-d095573405d2cd0a51e3" class="topic-paper">
@@ -348,7 +348,7 @@
 <p>2022 · Cardoso FDS; de Souza Oliveira Tavares C; Araujo BHS · Cellular and molecular neurobiology</p>
 <p class="topic-doi">10.1007/s10571-021-01069-4</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-dec95f850b31dbf8">查看书目</a> · <a href="../notes/posts/cardoso-2021-aging-learning-course.html">论文笔记</a> · <a href="../library/tpbm/cardoso-2021-aging-learning-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cardoso-2021-aging-learning-course">加入对比</a>
+<a href="../library/record.html?id=paper-dec95f850b31dbf8">查看书目</a> · <a href="../notes/posts/cardoso-2021-aging-learning-course.html">论文笔记</a> · <a href="../library/tpbm/cardoso-2021-aging-learning-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cardoso-2021-aging-learning-course">加入对比</a>
 </p>
 </article>
 <article id="paper-5943180d4325d0e8e5df" class="topic-paper">
@@ -356,7 +356,7 @@
 <p>2022 · S. Shahdadian; X. Wang; H. Wanniarachchi · J Neural Eng</p>
 <p class="topic-doi">10.1088/1741-2552/ac9ede</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-5fe1f47305e3fcb1">查看书目</a> · <a href="../notes/posts/shahdadian-2022-eeg-power-network.html">论文笔记</a> · <a href="../library/tpbm/shahdadian-2022.html">参数与图表</a> · <a href="tpbm-compare.html?selected=shahdadian-2022">加入对比</a>
+<a href="../library/record.html?id=paper-5fe1f47305e3fcb1">查看书目</a> · <a href="../notes/posts/shahdadian-2022-eeg-power-network.html">论文笔记</a> · <a href="../library/tpbm/shahdadian-2022.html">参数与图表</a> · <a href="tpbm-compare.html?selected=shahdadian-2022">加入对比</a>
 </p>
 <p>45 人闭眼静息交叉实验；功率和网络指标变化分开读，未做认知任务。</p>
 </article>
@@ -365,7 +365,7 @@
 <p>2022 · X. Qu; L. Li; X. Zhou · Neurophotonics</p>
 <p class="topic-doi">10.1117/1.nph.9.3.035005</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-bb2f16946908e838">查看书目</a> · <a href="../notes/posts/qu-2022-seven-day-memory.html">论文笔记</a> · <a href="../library/tpbm/qu-2022.html">参数与图表</a> · <a href="tpbm-compare.html?selected=qu-2022">加入对比</a>
+<a href="../library/record.html?id=paper-bb2f16946908e838">查看书目</a> · <a href="../notes/posts/qu-2022-seven-day-memory.html">论文笔记</a> · <a href="../library/tpbm/qu-2022.html">参数与图表</a> · <a href="tpbm-compare.html?selected=qu-2022">加入对比</a>
 </p>
 </article>
 <article id="paper-9589c0ae4bb004fa29c1" class="topic-paper">
@@ -373,7 +373,7 @@
 <p>2022 · Iosifescu DV; Norton RJ; Tural U · The Journal of clinical psychiatry</p>
 <p class="topic-doi">10.4088/jcp.21m14226</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-2eec82d85052dbc2">查看书目</a> · <a href="../notes/posts/iosifescu-2022-elated3.html">论文笔记</a>
+<a href="../library/record.html?id=paper-2eec82d85052dbc2">查看书目</a> · <a href="../notes/posts/iosifescu-2022-elated3.html">论文笔记</a>
 </p>
 <p>序贯随机设计；具体阶段的组级参数待全文。</p>
 </article>
@@ -382,7 +382,7 @@
 <p>2021 · Vincenza Spera; Tatiana Sitnikova; Meredith J. Ward · Journal of Alzheimer&#x27;s Disease</p>
 <p class="topic-doi">10.3233/jad-210058</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-fb40717ff7062f34">查看书目</a>
+<a href="../library/record.html?id=paper-fb40717ff7062f34">查看书目</a>
 </p>
 </article>
 <article id="paper-c39d381f4c277db53f5d" class="topic-paper">
@@ -390,7 +390,7 @@
 <p>2021 · Perez Garcia G; Perez GM; Otero-Pagan A · Neurotrauma Rep</p>
 <p class="topic-doi">10.1089/neur.2021.0005</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-8d67878b780c7428">查看书目</a>
+<a href="../library/record.html?id=paper-8d67878b780c7428">查看书目</a>
 </p>
 <p>大鼠反复受到爆震暴露后第 34 周开始照射，每周 5 次、持续 6 周。所测认知和创伤应激相关行为未见改善。</p>
 </article>
@@ -399,7 +399,7 @@
 <p>2021 · D. Nizamutdinov; X. Qi; M. H. Berman · Aging Dis</p>
 <p class="topic-doi">10.14336/ad.2021.0229</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-3dc8c41bc9fbe3b5">查看书目</a> · <a href="../notes/posts/nizamutdinov-2021-dementia-helmet.html">论文笔记</a> · <a href="../library/tpbm/nizamutdinov-2021.html">参数与图表</a> · <a href="tpbm-compare.html?selected=nizamutdinov-2021">加入对比</a>
+<a href="../library/record.html?id=paper-3dc8c41bc9fbe3b5">查看书目</a> · <a href="../notes/posts/nizamutdinov-2021-dementia-helmet.html">论文笔记</a> · <a href="../library/tpbm/nizamutdinov-2021.html">参数与图表</a> · <a href="tpbm-compare.html?selected=nizamutdinov-2021">加入对比</a>
 </p>
 </article>
 <article id="paper-008aa900dfa94a280c4d" class="topic-paper">
@@ -407,7 +407,7 @@
 <p>2020 · M. G. Figueiro Longo; C. O. Tan; S. T. Chan · JAMA Netw Open</p>
 <p class="topic-doi">10.1001/jamanetworkopen.2020.17337</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-722c21133592b456">查看书目</a> · <a href="../notes/posts/longo-2020-tbi-sham-recovery.html">论文笔记</a> · <a href="../library/tpbm/longo-2020.html">参数与图表</a> · <a href="tpbm-compare.html?selected=longo-2020">加入对比</a>
+<a href="../library/record.html?id=paper-722c21133592b456">查看书目</a> · <a href="../notes/posts/longo-2020-tbi-sham-recovery.html">论文笔记</a> · <a href="../library/tpbm/longo-2020.html">参数与图表</a> · <a href="tpbm-compare.html?selected=longo-2020">加入对比</a>
 </p>
 </article>
 <article id="paper-120626f72cffd0c72b7e" class="topic-paper">
@@ -415,7 +415,7 @@
 <p>2019 · Santos L; Olmo-Aguado SD; Valenzuela PL · Brain stimulation</p>
 <p class="topic-doi">10.1016/j.brs.2019.02.009</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-a8f200bf2b429934">查看书目</a> · <a href="../notes/posts/santos-2019-parkinson-walking.html">论文笔记</a> · <a href="../library/tpbm/santos-2019-parkinson-walking.html">参数与图表</a> · <a href="tpbm-compare.html?selected=santos-2019-parkinson-walking">加入对比</a>
+<a href="../library/record.html?id=paper-a8f200bf2b429934">查看书目</a> · <a href="../notes/posts/santos-2019-parkinson-walking.html">论文笔记</a> · <a href="../library/tpbm/santos-2019-parkinson-walking.html">参数与图表</a> · <a href="tpbm-compare.html?selected=santos-2019-parkinson-walking">加入对比</a>
 </p>
 <p>每周两次，9 周计划 18 次；表 1 区分最快步速和自选步速。</p>
 </article>
@@ -424,7 +424,7 @@
 <p>2019 · Atefeh Fekri; Ali Jahan; Maryam Moghadam Salimi · Journal of lasers in medical sciences</p>
 <p class="topic-doi">10.15171/jlms.2019.51</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-312438aaa07c936d">查看书目</a> · <a href="../notes/posts/fekri-2019-light-finger-tapping.html">论文笔记</a> · <a href="../library/tpbm/fekri-2019.html">参数与图表</a> · <a href="tpbm-compare.html?selected=fekri-2019">加入对比</a>
+<a href="../library/record.html?id=paper-312438aaa07c936d">查看书目</a> · <a href="../notes/posts/fekri-2019-light-finger-tapping.html">论文笔记</a> · <a href="../library/tpbm/fekri-2019.html">参数与图表</a> · <a href="tpbm-compare.html?selected=fekri-2019">加入对比</a>
 </p>
 </article>
 <article id="paper-0351d38a6a56987ad837" class="topic-paper">
@@ -432,7 +432,7 @@
 <p>2019 · E. Eshaghi; S. Sadigh-Eteghad; G. Mohaddes · Lasers Surg Med</p>
 <p class="topic-doi">10.1002/lsm.23082</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-2dd803bc9df93c4a">查看书目</a>
+<a href="../library/record.html?id=paper-2dd803bc9df93c4a">查看书目</a>
 </p>
 </article>
 <article id="paper-523322e6d586debb4b93" class="topic-paper">
@@ -440,7 +440,7 @@
 <p>2019 · X. Wang; J. P. Dmochowski; L. Zeng · Neurophotonics</p>
 <p class="topic-doi">10.1117/1.nph.6.2.025013</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-d74c2b4ad688fbe7">查看书目</a> · <a href="../notes/posts/wang-2019-eeg-rhythms.html">论文笔记</a> · <a href="../library/tpbm/wang-2019-eeg-rhythms.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2019-eeg-rhythms">加入对比</a>
+<a href="../library/record.html?id=paper-d74c2b4ad688fbe7">查看书目</a> · <a href="../notes/posts/wang-2019-eeg-rhythms.html">论文笔记</a> · <a href="../library/tpbm/wang-2019-eeg-rhythms.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2019-eeg-rhythms">加入对比</a>
 </p>
 </article>
 <article id="paper-351a408b059531ee4ceb" class="topic-paper">
@@ -448,7 +448,7 @@
 <p>2018 · R. Zein; W. Selting; M. R. Hamblin · J Biomed Opt</p>
 <p class="topic-doi">10.1117/1.jbo.23.12.120901</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-19f38f0691c73b4b">查看书目</a>
+<a href="../library/record.html?id=paper-19f38f0691c73b4b">查看书目</a>
 </p>
 <p>参数综述：区分表面剂量和靶组织剂量，汇总有效与无效条件。</p>
 </article>
@@ -457,7 +457,7 @@
 <p>2018 · Cassano P; Petrie SR; Mischoulon D · Photomedicine and laser surgery</p>
 <p class="topic-doi">10.1089/pho.2018.4490</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-f91c03c6f65c0cca">查看书目</a> · <a href="../notes/posts/cassano-2018-elated2-analysis-sets.html">论文笔记</a> · <a href="../library/tpbm/cassano-2018-elated2.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cassano-2018-elated2">加入对比</a>
+<a href="../library/record.html?id=paper-f91c03c6f65c0cca">查看书目</a> · <a href="../notes/posts/cassano-2018-elated2-analysis-sets.html">论文笔记</a> · <a href="../library/tpbm/cassano-2018-elated2.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cassano-2018-elated2">加入对比</a>
 </p>
 </article>
 <article id="paper-7622eab39a89577a4a3a" class="topic-paper">
@@ -465,7 +465,7 @@
 <p>2018 · F. Salehpour; F. Farajdokht; M. Erfani · Brain Res</p>
 <p class="topic-doi">10.1016/j.brainres.2017.12.040</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-4bb6d6b17fc2259f">查看书目</a> · <a href="../notes/posts/salehpour-2018-sleep-deprivation-memory.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2018-sleep-deprivation.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2018-sleep-deprivation">加入对比</a>
+<a href="../library/record.html?id=paper-4bb6d6b17fc2259f">查看书目</a> · <a href="../notes/posts/salehpour-2018-sleep-deprivation-memory.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2018-sleep-deprivation.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2018-sleep-deprivation">加入对比</a>
 </p>
 <p>睡眠剥夺动物研究：测记忆和海马组织，没有测恢复睡眠；原文剂量口径待核。</p>
 </article>
@@ -474,7 +474,7 @@
 <p>2017 · N. J. Blanco; W. T. Maddox; F. Gonzalez-Lima · J Neuropsychol</p>
 <p class="topic-doi">10.1111/jnp.12074</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-2553e3630e08f1b3">查看书目</a> · <a href="../notes/posts/blanco-2017-executive-wcst.html">论文笔记</a> · <a href="../library/tpbm/blanco-2017-executive-wcst.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blanco-2017-executive-wcst">加入对比</a>
+<a href="../library/record.html?id=paper-2553e3630e08f1b3">查看书目</a> · <a href="../notes/posts/blanco-2017-executive-wcst.html">论文笔记</a> · <a href="../library/tpbm/blanco-2017-executive-wcst.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blanco-2017-executive-wcst">加入对比</a>
 </p>
 <p>经典卡片分类实验：每处照四分钟，八个区块是一访视，低剂量对照仍照光。</p>
 </article>
@@ -483,7 +483,7 @@
 <p>2017 · M. H. Berman; J. P. Halper; T. W. Nichols · J Neurol Neurosci</p>
 <p class="topic-doi">10.21767/2171-6625.1000176</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-da1787330e75729d">查看书目</a> · <a href="../notes/posts/berman-2017-dementia-helmet.html">论文笔记</a> · <a href="../library/tpbm/berman-2017-dementia-helmet.html">参数与图表</a> · <a href="tpbm-compare.html?selected=berman-2017-dementia-helmet">加入对比</a>
+<a href="../library/record.html?id=paper-da1787330e75729d">查看书目</a> · <a href="../notes/posts/berman-2017-dementia-helmet.html">论文笔记</a> · <a href="../library/tpbm/berman-2017-dementia-helmet.html">参数与图表</a> · <a href="tpbm-compare.html?selected=berman-2017-dementia-helmet">加入对比</a>
 </p>
 </article>
 <article id="paper-46cdf95310efaa6c3df0" class="topic-paper">
@@ -491,7 +491,7 @@
 <p>2016 · Meyer DM; Chen Y; Zivin JA · Neuroscience letters</p>
 <p class="topic-doi">10.1016/j.neulet.2016.06.038</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-355e6ef40d88cf52">查看书目</a>
+<a href="../library/record.html?id=paper-355e6ef40d88cf52">查看书目</a>
 </p>
 <p>在兔栓塞性卒中模型中比较不同照射方案。栓塞后的给光时点、每次照射时长和行为评估时点分别记录。</p>
 </article>
@@ -500,7 +500,7 @@
 <p>2016 · Lee HI; Park JH; Park MY · Restor Neurol Neurosci</p>
 <p class="topic-doi">10.3233/rnn-150559</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-4469b37519669682">查看书目</a>
+<a href="../library/record.html?id=paper-4469b37519669682">查看书目</a>
 </p>
 <p>小鼠在诱发局灶性脑缺血前两天接受预照射，研究的是损伤前处理。</p>
 </article>
@@ -509,7 +509,7 @@
 <p>2016 · W. Xuan; L. Huang; M. R. Hamblin · J Biophotonics</p>
 <p class="topic-doi">10.1002/jbio.201500336</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-c675854c12e76963">查看书目</a> · <a href="../notes/posts/xuan-2016-three-fourteen-sessions.html">论文笔记</a> · <a href="../library/tpbm/xuan-2016-repeated-tbi.html">参数与图表</a> · <a href="tpbm-compare.html?selected=xuan-2016-repeated-tbi">加入对比</a>
+<a href="../library/record.html?id=paper-c675854c12e76963">查看书目</a> · <a href="../notes/posts/xuan-2016-three-fourteen-sessions.html">论文笔记</a> · <a href="../library/tpbm/xuan-2016-repeated-tbi.html">参数与图表</a> · <a href="tpbm-compare.html?selected=xuan-2016-repeated-tbi">加入对比</a>
 </p>
 </article>
 <article id="paper-db6cfa1bb849534fbd00" class="topic-paper">
@@ -517,7 +517,7 @@
 <p>2016 · S. G. Disner; C. G. Beevers; F. Gonzalez-Lima · Brain Stimul</p>
 <p class="topic-doi">10.1016/j.brs.2016.05.009</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-d91593e46ae4015d">查看书目</a> · <a href="../notes/posts/disner-2016-attention-training.html">论文笔记</a> · <a href="../library/tpbm/disner-2016-attention-training.html">参数与图表</a> · <a href="tpbm-compare.html?selected=disner-2016-attention-training">加入对比</a>
+<a href="../library/record.html?id=paper-d91593e46ae4015d">查看书目</a> · <a href="../notes/posts/disner-2016-attention-training.html">论文笔记</a> · <a href="../library/tpbm/disner-2016-attention-training.html">参数与图表</a> · <a href="tpbm-compare.html?selected=disner-2016-attention-training">加入对比</a>
 </p>
 <p>计划两次，间隔 48 小时，随访不计入疗程。</p>
 </article>
@@ -526,7 +526,7 @@
 <p>2016 · Mohammed HS · Lasers Med Sci</p>
 <p class="topic-doi">10.1007/s10103-016-2033-5</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-6036cfec5a908fbc">查看书目</a>
+<a href="../library/record.html?id=paper-6036cfec5a908fbc">查看书目</a>
 </p>
 <p>利血平大鼠实验比较红外激光功率，再用选定条件观察抑郁样行为。</p>
 </article>
@@ -535,7 +535,7 @@
 <p>2015 · Cassano P; Cusin C; Mischoulon D · Psychiatry journal</p>
 <p class="topic-doi">10.1155/2015/352979</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-8cf907a048b3a7f0">查看书目</a> · <a href="../notes/posts/cassano-2015-depression-crossover.html">论文笔记</a> · <a href="../library/tpbm/cassano-2015.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cassano-2015">加入对比</a>
+<a href="../library/record.html?id=paper-8cf907a048b3a7f0">查看书目</a> · <a href="../notes/posts/cassano-2015-depression-crossover.html">论文笔记</a> · <a href="../library/tpbm/cassano-2015.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cassano-2015">加入对比</a>
 </p>
 </article>
 <article id="paper-3c2fc096538c7e319329" class="topic-paper">
@@ -543,7 +543,7 @@
 <p>2014 · Johnstone DM; el Massri N; Moro C · Neuroscience</p>
 <p class="topic-doi">10.1016/j.neuroscience.2014.05.023</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-cf76d9f5ed5a17cd">查看书目</a> · <a href="../notes/posts/johnstone-2014-head-body.html">论文笔记</a> · <a href="../library/tpbm/johnstone-2014-head-body.html">参数与图表</a> · <a href="tpbm-compare.html?selected=johnstone-2014-head-body">加入对比</a>
+<a href="../library/record.html?id=paper-cf76d9f5ed5a17cd">查看书目</a> · <a href="../notes/posts/johnstone-2014-head-body.html">论文笔记</a> · <a href="../library/tpbm/johnstone-2014-head-body.html">参数与图表</a> · <a href="tpbm-compare.html?selected=johnstone-2014-head-body">加入对比</a>
 </p>
 </article>
 <article id="paper-829c37e3b4765eed6636" class="topic-paper">
@@ -551,7 +551,7 @@
 <p>2014 · Naeser MA; Zafonte R; Krengel MH · Journal of neurotrauma</p>
 <p class="topic-doi">10.1089/neu.2013.3244</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-4c0523938305ee1d">查看书目</a> · <a href="../notes/posts/naeser-2014-chronic-tbi-course.html">论文笔记</a> · <a href="../library/tpbm/naeser-2014-chronic-tbi-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=naeser-2014-chronic-tbi-course">加入对比</a>
+<a href="../library/record.html?id=paper-4c0523938305ee1d">查看书目</a> · <a href="../notes/posts/naeser-2014-chronic-tbi-course.html">论文笔记</a> · <a href="../library/tpbm/naeser-2014-chronic-tbi-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=naeser-2014-chronic-tbi-course">加入对比</a>
 </p>
 </article>
 <article id="paper-370704a5091c9eef2376" class="topic-paper">
@@ -559,7 +559,7 @@
 <p>2014 · Hacke W; Schellinger PD; Albers GW · Stroke</p>
 <p class="topic-doi">10.1161/strokeaha.114.005795</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-f8e6581f6bdf9387">查看书目</a> · <a href="../notes/posts/hacke-2014-nest3.html">论文笔记</a> · <a href="../library/tpbm/hacke-2014-nest3.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hacke-2014-nest3">加入对比</a>
+<a href="../library/record.html?id=paper-f8e6581f6bdf9387">查看书目</a> · <a href="../notes/posts/hacke-2014-nest3.html">论文笔记</a> · <a href="../library/tpbm/hacke-2014-nest3.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hacke-2014-nest3">加入对比</a>
 </p>
 <p>急性卒中单次处理，20 个头皮位点属于同一访视。</p>
 </article>
@@ -568,7 +568,7 @@
 <p>2012 · Rojas JC; Bruchey AK; Gonzalez-Lima F · J Alzheimers Dis</p>
 <p class="topic-doi">10.3233/jad-2012-120817</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-94f520a3fb4b1300">查看书目</a>
+<a href="../library/record.html?id=paper-94f520a3fb4b1300">查看书目</a>
 </p>
 <p>大鼠恐惧消退实验检查低强度光照后的前额叶代谢及记忆保持。</p>
 </article>
@@ -577,7 +577,7 @@
 <p>2011 · Y. Y. Huang; S. K. Sharma; J. Carroll · Dose Response</p>
 <p class="topic-doi">10.2203/dose-response.11-009.hamblin</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-de7d17c7ba1e9aff">查看书目</a>
+<a href="../library/record.html?id=paper-de7d17c7ba1e9aff">查看书目</a>
 </p>
 </article>
 <article id="paper-a57fbb06a4eaca9b8343" class="topic-paper">
@@ -585,7 +585,7 @@
 <p>2011 · S. K. Sharma; G. B. Kharkwal; M. Sajo · Lasers Surg Med</p>
 <p class="topic-doi">10.1002/lsm.21100</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-1449d05b371abae1">查看书目</a>
+<a href="../library/record.html?id=paper-1449d05b371abae1">查看书目</a>
 </p>
 <p>细胞实验：培养的小鼠皮层神经元。</p>
 </article>
@@ -594,7 +594,7 @@
 <p>2011 · De Taboada L; Yu J; El-Amouri S · J Alzheimers Dis</p>
 <p class="topic-doi">10.3233/jad-2010-100894</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-3dc6ce0842c6c0a8">查看书目</a>
+<a href="../library/record.html?id=paper-3dc6ce0842c6c0a8">查看书目</a>
 </p>
 <p>转基因小鼠从 3 月龄起每周照射三次，比较不同剂量与淀粉样蛋白病理。</p>
 </article>
@@ -603,7 +603,7 @@
 <p>2010 · McCarthy TJ; De Taboada L; Hildebrandt PK · Photomed Laser Surg</p>
 <p class="topic-doi">10.1089/pho.2009.2581</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-19cdf341e59296b7">查看书目</a>
+<a href="../library/record.html?id=paper-19cdf341e59296b7">查看书目</a>
 </p>
 <p>大鼠比较单日与隔日多次照射，观察一年后的血液及脑组织指标。</p>
 </article>
@@ -612,7 +612,7 @@
 <p>2009 · Y. Y. Huang; A. C. Chen; J. D. Carroll · Dose Response</p>
 <p class="topic-doi">10.2203/dose-response.09-027.hamblin</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-a2c9a4afc4271a1f">查看书目</a>
+<a href="../library/record.html?id=paper-a2c9a4afc4271a1f">查看书目</a>
 </p>
 </article>
 <article id="paper-71440f505a39fafe9ba1" class="topic-paper">
@@ -620,7 +620,7 @@
 <p>2006 · A. Oron; U. Oron; J. Chen · Stroke</p>
 <p class="topic-doi">10.1161/01.str.0000242775.14642.b8</p>
 <p class="topic-paper-links">
-<a href="../library/record.html#paper-6873432ae5479f4e">查看书目</a> · <a href="../notes/posts/oron-2006-stroke-function.html">论文笔记</a> · <a href="../library/tpbm/oron-2006-stroke-function.html">参数与图表</a> · <a href="tpbm-compare.html?selected=oron-2006-stroke-function">加入对比</a>
+<a href="../library/record.html?id=paper-6873432ae5479f4e">查看书目</a> · <a href="../notes/posts/oron-2006-stroke-function.html">论文笔记</a> · <a href="../library/tpbm/oron-2006-stroke-function.html">参数与图表</a> · <a href="tpbm-compare.html?selected=oron-2006-stroke-function">加入对比</a>
 </p>
 <p>每点2分钟、卒中后24小时开始；28天是随访。</p>
 </article>

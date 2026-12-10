@@ -2,6 +2,8 @@
 title: "人体 fMRI 中，40 Hz 会带来更大的脑脊液信号吗？"
 date: 2026-11-16
 categories: [经颅光刺激]
+description: "图 7 中，经颅照射期间第四脑室的 fMRI 信号平均变化约 +0.3%，照射结束后很快回落。图中频率曲线合并了其他参数。"
+subtitle: "原文发表于 2026 年"
 ---
 
 Motsenyat 等 · 2025-11-26 上线，2026 年刊期 · [DOI 10.1016/j.brs.2025.102988](https://doi.org/10.1016/j.brs.2025.102988) · [PMID 41314512](https://pubmed.ncbi.nlm.nih.gov/41314512/)

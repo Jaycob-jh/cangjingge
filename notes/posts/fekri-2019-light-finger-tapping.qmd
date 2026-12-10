@@ -3,6 +3,7 @@ title: "一次 M1 照射，单指能多敲几下？"
 date: 2026-11-08
 description: "Fekri 等的设计、主要比较与实验启发。"
 categories: [经颅光刺激]
+subtitle: "原文发表于 2019 年"
 ---
 
 Fekri 等 · *Journal of Lasers in Medical Sciences* · 2019-10-01 · 期刊正式版全文

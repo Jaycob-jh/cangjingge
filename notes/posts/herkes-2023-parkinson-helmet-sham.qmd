@@ -2,6 +2,8 @@
 title: "戴头盔照十二周，运动改善有没有超过假刺激？"
 date: 2026-11-20
 categories: [经颅光刺激]
+description: "表 3 中，第一阶段后，假刺激组的改良 MDS-UPDRS-III 均值为 20.4，主动组为 16.5；两组均值差 3.9 分，95% CI −3.5 至 11.3，跨过零。"
+subtitle: "原文发表于 2023 年"
 ---
 
 Herkes 等 · 2023-12-01 首发 · [DOI 10.1016/j.eclinm.2023.102338](https://doi.org/10.1016/j.eclinm.2023.102338) · [PMID 38094162](https://pubmed.ncbi.nlm.nih.gov/38094162/)

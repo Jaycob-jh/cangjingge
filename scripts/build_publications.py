@@ -34,7 +34,7 @@ def main():
    parts.append('### '+esc(row['title'])+'\n\n'+esc('; '.join(row['authors']))+'  \n*'+esc(row['journal'])+'*'+(', '+esc(row['citation']) if row['citation'] else '')+' ('+str(row['year'])+').\n\n')
    parts.append('[原文 · DOI: '+doi+'](https://doi.org/'+doi+')\n\n')
   record=catalog[doi]
-  href='../library/'+record['curated_path'] if record.get('curated_path') else '../library/record.html#'+record['id']
+  href='../library/'+record['curated_path'] if record.get('curated_path') else '../library/record.html?id='+record['id']
   links=['[文献与相关笔记]('+href+')']+['['+people[m]['name']+'](../people/'+m+'.qmd)' for m in row['members']]
   parts.append(' · '.join(links)+'\n\n')
   if versions:parts.append('其他版本：'+' · '.join('['+v['label']+']('+v['url']+')' for v in versions)+'\n\n')

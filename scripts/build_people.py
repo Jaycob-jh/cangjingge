@@ -119,7 +119,7 @@ def person_card(member: dict) -> str:
     pos = esc(member['position'])
     return f'''<a href="{slug}.html" class="zk-member-card" aria-label="查看{name}的个人主页">
   {portrait(member)}
-  <div class="zk-member-meta"><h3>{name}</h3><p>{pos}</p></div>
+  <div class="zk-member-meta"><h3>{name}</h3><p>{pos}</p><span class="zk-pi-link">查看个人主页</span></div>
 </a>'''
 
 def main() -> None:
@@ -138,7 +138,7 @@ def main() -> None:
     if not pi:
         raise ValueError('至少需要一名 PI')
     html_parts = [
-        '<div class="zk-team-page zk-wide" role="main">',
+        '<main class="zk-team-page zk-wide">',
         '<header class="zk-team-heading">',
         '  <span class="zk-eyebrow">OUR PEOPLE / 团队成员</span>',
         '  <h1>研究人员与知识共建者</h1>',
@@ -180,7 +180,7 @@ def main() -> None:
         '  <div><span class="zk-eyebrow">CONTRIBUTE TO THE ARCHIVE</span><h2>收录文献、研读证据、共建专题</h2><p>通过 GitHub 提交文献、笔记和专题，参与内容维护与修订。</p></div>',
         '  <a class="zk-outline-link" href="../join/">共建指南</a>',
         '</div>',
-        '</div>',
+        '</main>',
     ])
     OUT.mkdir(exist_ok=True)
     (OUT / 'index.qmd').write_text(frontmatter('阁中学人', 'People · 知识共建者')+'```{=html}\n'+'\n'.join(html_parts)+'\n```\n',encoding='utf-8')

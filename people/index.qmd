@@ -8,7 +8,7 @@ anchor-sections: false
 ---
 
 ```{=html}
-<div class="zk-team-page zk-wide" role="main">
+<main class="zk-team-page zk-wide">
 <header class="zk-team-heading">
   <span class="zk-eyebrow">OUR PEOPLE / 团队成员</span>
   <h1>研究人员与知识共建者</h1>
@@ -31,7 +31,7 @@ anchor-sections: false
 <div class="zk-team-portrait-grid">
 <a href="li-zhilin.html" class="zk-member-card" aria-label="查看李智林的个人主页">
   <div class="zk-portrait has-photo"><img src="../assets/people/li-zhilin.jpg" alt="李智林" loading="lazy"></div>
-  <div class="zk-member-meta"><h3>李智林</h3><p>博士后</p></div>
+  <div class="zk-member-meta"><h3>李智林</h3><p>博士后</p><span class="zk-pi-link">查看个人主页</span></div>
 </a>
 </div></section>
 <section class="zk-team-group" aria-label="研究生">
@@ -39,7 +39,7 @@ anchor-sections: false
 <div class="zk-team-portrait-grid">
 <a href="jia-hai.html" class="zk-member-card" aria-label="查看贾海的个人主页">
   <div class="zk-portrait has-photo"><img src="../assets/people/jia-hai.jpg" alt="贾海" loading="lazy"></div>
-  <div class="zk-member-meta"><h3>贾海</h3><p>博士研究生</p></div>
+  <div class="zk-member-meta"><h3>贾海</h3><p>博士研究生</p><span class="zk-pi-link">查看个人主页</span></div>
 </a>
 </div></section>
 <section class="zk-team-group" aria-label="团队成员">
@@ -47,16 +47,16 @@ anchor-sections: false
 <div class="zk-team-portrait-grid">
 <a href="zhang-long.html" class="zk-member-card" aria-label="查看张龙的个人主页">
   <div class="zk-portrait is-placeholder" aria-label="张龙姓名标识"><span class="zk-portrait-monogram" aria-hidden="true">张</span></div>
-  <div class="zk-member-meta"><h3>张龙</h3><p>团队成员</p></div>
+  <div class="zk-member-meta"><h3>张龙</h3><p>团队成员</p><span class="zk-pi-link">查看个人主页</span></div>
 </a>
 <a href="li-minghao.html" class="zk-member-card" aria-label="查看李铭浩的个人主页">
   <div class="zk-portrait is-placeholder" aria-label="李铭浩姓名标识"><span class="zk-portrait-monogram" aria-hidden="true">李</span></div>
-  <div class="zk-member-meta"><h3>李铭浩</h3><p>团队成员</p></div>
+  <div class="zk-member-meta"><h3>李铭浩</h3><p>团队成员</p><span class="zk-pi-link">查看个人主页</span></div>
 </a>
 </div></section>
 <div class="zk-team-bottom">
   <div><span class="zk-eyebrow">CONTRIBUTE TO THE ARCHIVE</span><h2>收录文献、研读证据、共建专题</h2><p>通过 GitHub 提交文献、笔记和专题，参与内容维护与修订。</p></div>
   <a class="zk-outline-link" href="../join/">共建指南</a>
 </div>
-</div>
+</main>
 ```

@@ -13,12 +13,11 @@
   try {
     const {readingIndex, renderReadingLinks} = await import(new URL('reading-links.js', scriptURL));
     const {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery} = await import(new URL('catalog-search.mjs', scriptURL));
-    const catalogURL = new URL("catalog.json", scriptURL);
-    catalogURL.search = new URL(scriptURL).search;
-    const response = await fetch(catalogURL);
-    if (!response.ok) throw new Error("目录文件暂时不可用，请刷新重试。");
-    const catalog = await response.json();
-    const reading = await readingIndex;
+    const {loadCatalog, citationTools, recordStage} = await import(new URL('citations.mjs', scriptURL));
+    const [catalog, reading] = await Promise.all([loadCatalog(), readingIndex]);
+    const hasNote = r => reading.records[r.id]?.some(item => item.kind === 'note');
+    const stage = r => recordStage(r, reading.records[r.id]);
+    const progress = r => [...new Set([stage(r), hasNote(r) && '有论文笔记'].filter(Boolean))].join(' · ');
     const topics = new Map(catalog.topics.map(t => [t.id, t]));
     const topicName = id => topics.get(id)?.name || id;
     const typeName = type => ({
@@ -34,12 +33,18 @@
       a.href = href;
       return a;
     };
-    const topicLinks = r => {
+    const topicLinks = (r, compact = false) => {
       const wrap = node("div", undefined, "zk-catalog-tags");
       for (const code of r.topics.filter(t => t.includes(".") || !r.topics.some(s => s.startsWith(t + ".")))) {
         const params = new URLSearchParams({topic: topics.get(code)?.parent || code});
         if (topics.get(code)?.parent) params.set("subtopic", code);
         wrap.append(link(topicName(code), "index.html?" + params));
+      }
+      if (compact && wrap.childElementCount > 4) {
+        const extras = [...wrap.children].slice(4);
+        const details = node('details', undefined, 'extra-topics');
+        details.append(node('summary', '+' + extras.length + ' 个主题'), ...extras);
+        wrap.append(details);
       }
       return wrap;
     };
@@ -79,6 +84,7 @@
       document.querySelector("h1").textContent = record.title;
       document.title = record.title + " – 藏经阁 Cangjingge";
       detail.append(node("p", record.authors.join("; ") || "作者信息整理中"), node("p", citation(record)));
+      detail.append(citationTools(record));
       if (record.doi) detail.append(link("DOI: " + record.doi, doiUrl(record.doi)));
       const pmid = record.pmid || extractPubmedIds(record.url)[0];
       if (pmid) {
@@ -87,8 +93,12 @@
         detail.append(pubmed);
       }
       if (!record.doi && !pmid && record.url) detail.append(link("查看原始资料", record.url));
-      detail.append(node("p", [typeName(record.type), "阅读进度：" + record.reading_status].filter(Boolean).join(" · ")), topicLinks(record));
+      detail.append(node("p", [typeName(record.type), "阅读进度：" + progress(record)].filter(Boolean).join(" · ")), topicLinks(record));
       appendEvidence(detail, record);
+      const intake = new URLSearchParams({id:record.id});
+      if (record.doi) intake.set('doi',record.doi);
+      detail.append(link('整理这篇论文 · 补充实验参数', '../research/reading-intake.html?' + intake));
+      if (record.abstract) detail.append(node('h2','原文摘要'),node('p',record.abstract));
       if (record.summary) detail.append(node("h2", "阅读摘要"), node("p", record.summary));
       if (record.curated_path) detail.append(link("阅读已整理卡片", record.curated_path));
       if (reading.records[record.id]?.length) {
@@ -111,7 +121,7 @@
       query: value => "检索：" + value.trim(),
       topic: value => "方向：" + topicName(value),
       subtopic: value => "主题：" + topicName(value),
-      stage: value => "进度：" + value,
+      stage: value => "进度：" + (value === "has-note" ? "有论文笔记" : value),
       sort: value => value === "title" ? "排序：题名" : ""
     };
     const hasTopic = (r, id) => !id || r.topics.some(t => t === id || t.startsWith(id + "."));
@@ -144,6 +154,11 @@
     const topPagination = document.querySelector('[data-catalog-pagination="top"]');
     const viewTitle = document.querySelector("#catalog-view-title > h2");
     const searchable = buildSearchIndex(catalog.records);
+    for (const r of catalog.records) {
+      const entry = searchable.get(r.id);
+      const labels = [...r.topics.map(topicName), ...(reading.cardCategories?.[r.id] || [])];
+      entry.text += ' ' + labels.join(' ').normalize('NFKC').toLowerCase();
+    }
     const render = ({focusResult = false, focusFilter = false, focusQuery = false} = {}) => {
       updatePublicSearch(get('query').value);
       const selectedTopic = get("subtopic").value || get("topic").value;
@@ -152,7 +167,7 @@
       let rows = catalog.records.filter(r =>
         matchesQuery(searchable.get(r.id), parsedQuery) &&
         hasTopic(r, get("topic").value) && hasTopic(r, get("subtopic").value) &&
-        (!get("stage").value || r.reading_status === get("stage").value));
+        (!get("stage").value || (get("stage").value === "has-note" ? hasNote(r) : stage(r) === get("stage").value)));
       if (get("sort").value === "title") {
         rows.sort((a, b) => a.title.localeCompare(b.title));
       } else {
@@ -186,11 +201,17 @@
         heading.append(link(r.title, r.curated_path || "record.html?id=" + encodeURIComponent(r.id)));
         card.append(heading, node("p", r.authors.slice(0, 4).join("; ") + (r.authors.length > 4 ? " et al." : ""), "zk-catalog-authors"), node("p", citation(r), "zk-catalog-meta"));
         const footer = node("div", undefined, "zk-catalog-meta");
-        footer.append(node("span", [typeName(r.type), r.reading_status].filter(Boolean).join(' · ')));
+        footer.append(node("span", [typeName(r.type), progress(r)].filter(Boolean).join(' · ')));
         if (r.doi) footer.append(link(r.doi, doiUrl(r.doi)));
+        const tools = node('details', undefined, 'list-citation-tools');
+        tools.append(node('summary','引用这篇文献'));
+        tools.addEventListener('toggle', () => {
+          if (tools.open && !tools.querySelector('.record-citations')) tools.append(citationTools(r));
+        });
+        footer.append(tools);
         card.append(footer);
         appendEvidence(card, r);
-        card.append(topicLinks(r));
+        card.append(topicLinks(r, true));
         renderReadingLinks(card, reading.records[r.id], true);
         return card;
       });

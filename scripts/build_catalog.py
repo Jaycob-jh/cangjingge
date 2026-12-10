@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Publish only the curated catalog schema; source provenance and merge statistics stay outside Git."""
 from pathlib import Path
-import argparse, json, re
+import argparse, hashlib, json, re
 from literature_common import normalize_doi
 
 ROOT=Path(__file__).resolve().parents[1]
 FIELDS={'id','title','authors','year','doi','journal','volume','issue','pages','type',
-        'topics','reading_status','summary','curated_path','url','aliases','pmid'}
+        'topics','reading_status','summary','abstract','curated_path','url','aliases','pmid'}
 
 def catalog_pmid(record):
     value = record.get('pmid')
@@ -71,6 +71,64 @@ def main():
     (ROOT/'assets/catalog.json').write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
     print(f'完整目录验证通过：{records} 条，{topics} 类；公开字段及 DOI 唯一性通过。')
 
+def prepare_quarto_search(index_path):
+    """Share pending index loads. Preserve document IDs when Quarto highlights results."""
+    path = ROOT / 'docs/site_libs/quarto-search/quarto-search.js'
+    digest = hashlib.sha256(index_path.read_bytes()).hexdigest()[:16]
+    # Start from the rendered bundle each build. The token update also supports an index-only rebuild.
+    script = path.read_text('utf-8')
+    original = 'async function readSearchData() {'
+    if original not in script:
+        if 'let pendingCatalogSearch;' in script:
+            script = re.sub(r'const catalogRevision = "[0-9a-f]+";', f'const catalogRevision = "{digest}";', script)
+            path.write_text(script, encoding='utf-8')
+            return
+        raise ValueError('Quarto search loader changed. Check index caching before publishing.')
+    script = script.replace(original, """let pendingCatalogSearch;
+function readSearchData() {
+  if (!pendingCatalogSearch) {
+    pendingCatalogSearch = loadQuartoSearchData().catch(error => {
+      pendingCatalogSearch = undefined;
+      throw error;
+    });
+  }
+  return pendingCatalogSearch;
+}
+async function loadQuartoSearchData() {""")
+    script = script.replace("!item.href.includes('?q=')", "!/[?&]q=/.test(item.href)")
+    script = script.replace('addParam(result.item.href, kQueryArg, query)', 'addParam(result.item.href, kQueryArg, encodeURIComponent(query))')
+    script = script.replace('await fetch(offsetURL("search.json"))', 'await fetchCatalogIndex(offsetURL("search.json"))')
+    script = script.replace("""return readSearchData().then(function (fuse) {
+                return fuseSearch(query, fuse, fuseSearchOptions);
+              });""", """const request = ++catalogSearchRequest;
+              return new Promise(resolve => setTimeout(resolve, 100)).then(() => {
+                if (request !== catalogSearchRequest) return [];
+                return readSearchData().then(fuse => fuseSearch(query, fuse, fuseSearchOptions));
+              });""")
+    script += """
+let catalogSearchRequest = 0;
+const catalogRevision = "REVISION";
+async function fetchCatalogIndex(path) {
+  const url = new URL(path, location.href);
+  let cache;
+  try {
+    cache = await caches.open('cangjingge-public-search');
+    const cached = await cache.match(url);
+    if (cached?.headers.get('X-Catalog-Revision') === catalogRevision) return cached;
+  } catch { /* Storage may be disabled. The regular search still works. */ }
+  const response = await fetch(url, {cache:'no-cache'});
+  if (cache && response.ok) {
+    try {
+      const data = await response.clone().text();
+      await cache.put(url, new Response(data, {headers:{'Content-Type':'application/json','X-Catalog-Revision':catalogRevision}}));
+    } catch { /* Quota errors leave the in-memory search available. */ }
+  }
+  return response;
+}
+""".replace('REVISION', digest)
+    path.write_text(script, encoding='utf-8')
+
+
 def extend_search():
     catalog=json.loads((ROOT/'assets/catalog.json').read_text(encoding='utf-8'))
     path=ROOT/'docs/search.json'
@@ -88,12 +146,12 @@ def extend_search():
             if row and label and label not in row['text']:
                 row['text'] += ' · ' + label
             continue
-        # Quarto appends ?q= to its results; keep our identifier in the fragment.
-        index.append({'objectID':'catalog:'+r['id'],'href':'library/record.html#'+r['id'],
+        index.append({'objectID':'catalog:'+r['id'],'href':'library/record.html?id='+r['id'],
           'title':r['title'],'section':'','text':' · '.join(str(x) for x in
           [*r['authors'],r['journal'],r['year'],r.get('doi'),label,*[topics[t] for t in r['topics']]] if x)})
         count+=1
     path.write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    prepare_quarto_search(path)
     print(f'全站搜索已加入 {count} 条目录文献；保留原有卡片、札记与专题索引。')
 
 if __name__=='__main__':

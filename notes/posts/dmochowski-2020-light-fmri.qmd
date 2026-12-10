@@ -3,6 +3,7 @@ title: "照射中看到连接变化，能说明什么？"
 date: 2026-11-07
 description: "Dmochowski 等的研究设计、图表和实验启发。"
 categories: [经颅光刺激]
+subtitle: "原文发表于 2020 年"
 ---
 
 Dmochowski 等 · *Cerebral Cortex Communications* · 2020-03-19 · 正式版全文
