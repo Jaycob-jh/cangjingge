@@ -1,10 +1,10 @@
 import {recordBadges,recordHighlights,recordFields,recordComparison,sourceURL} from './research-ui.mjs?v=20261202-field-links';
 import {parameterExclusion,courseNumeric,courseSelectors,composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261202-field-links';
 import {scopeOptions,scopedCardHints} from './parameter-scope.mjs?v=20261202-wavelength';
-import {parseEvidenceQuestion,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261202-wavelength';
+import {parseEvidenceQuestion,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261210-pairs';
 import {loadLocalQwen} from './local-qwen.mjs';
-import {common, range, targetMatches, categoryMatches, numericMatches, queryWarnings} from './tpbm-query.mjs?v=20261202-wavelength';
-import {collectProtocolReport,protocolLabels,protocolValue,protocolReportMarkdown as protocolReportToMarkdown} from './tpbm-protocol.mjs?v=20261202-wavelength';
+import {common, range, targetMatches, categoryMatches, numericMatches, queryWarnings} from './tpbm-query.mjs?v=20261210-pairs';
+import {collectProtocolReport,protocolLabels,protocolValue,protocolReportMarkdown as protocolReportToMarkdown} from './tpbm-protocol.mjs?v=20261210-pairs';
 const $ = id => document.getElementById(id);
 const node = (tag, text) => {
   const element = document.createElement(tag);

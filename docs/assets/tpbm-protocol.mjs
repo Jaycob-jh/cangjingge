@@ -1,5 +1,5 @@
 import {scopeOptions} from './parameter-scope.mjs';
-import {parseEvidenceQuestion,rowMatches} from './tpbm-evidence.mjs?v=20261202-wavelength';
+import {parseEvidenceQuestion,rowMatches} from './tpbm-evidence.mjs?v=20261210-pairs';
 import {parameterExclusion,courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-wavelength';
 
 export const protocolLabels={subject:'研究对象',health:'健康状态',target:'靶点',wave:'波长',power:'功率',irradiance:'辐照度',dose:'能量密度',duration:'照射时间',frequency:'脉冲频率',duty:'占空比',spot:'光斑',sessions:'总次数',perWeek:'每周次数',perDay:'每日次数',courseWeeks:'持续周数',countBasis:'次数口径',armType:'照射组别',mode:'光模式',control:'对照',temperature:'测温',paper:'文献',...Object.fromEntries(Object.entries(scopeOptions).map(([key,spec])=>[key,spec.label]))};

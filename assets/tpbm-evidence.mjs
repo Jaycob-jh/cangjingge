@@ -1,13 +1,17 @@
 import {scopeOptions,entryScopeMatches,parseScopeQuery,maskScopeLanguage,scopedCardHints} from './parameter-scope.mjs?v=20261202-wavelength';
-import {common,range,splitTimingConditions,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings} from './tpbm-query.mjs?v=20261202-wavelength';
+import {common,range,splitTimingConditions,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings,excludesThermometry} from './tpbm-query.mjs?v=20261210-pairs';
 import {parameterExclusion,parseCourseQuery,sourceURL,courseNumeric,courseSelectors,courseKeys} from './tpbm-course.mjs?v=20261202-wavelength';
 const fields={subject:'Subject_Type',health:'Health_Status',mode:'Light_Mode',control:'Control_Type',temperature:'Temperature_Measured',target:'Target',wave:'Wavelength_nm',power:'Power_mW',irradiance:'Irradiance_mW_cm2',dose:'Fluence_J_cm2',duration:'Duration_min',frequency:'Pulse_Frequency_Hz',duty:'Duty_Cycle_pct',spot:'Spot_Area_cm2',sessions:'Total_Sessions'};
 Object.assign(fields,Object.fromEntries([...Object.entries(courseNumeric),...Object.entries(courseSelectors)].map(([k,v])=>[k,v[1]])));
 const numeric=new Set(['wave','power','irradiance','dose','duration','frequency','duty','spot','sessions',...Object.keys(courseNumeric)]);
 const concepts=[
+ [/步态|步速|步行|gait|walking/i,/步态|步速|步行|gait|walking/i],
+ [/站立平衡|平衡|姿势稳定|postur|balance/i,/平衡|稳定极限|姿势稳定|postur|balance/i],
  [/运动|动作|敲击|motor|tapping/i,/运动|动作|敲击|motor|tapping/i],
  [/功能连接|脑网络|连接|网络/i,/连接|网络|相干|同步|connectiv|coherence|synchron|graph|wPLI|PLV/i,'measure'],
- [/睡眠|失眠|sleep|insomnia/i,/睡眠|失眠|sleep|insomnia/i], [/记忆|memory/i,/记忆|memory/i],
+ [/睡眠|失眠|sleep|insomnia/i,/睡眠|失眠|sleep|insomnia/i],
+ [/工作记忆|working\s+memory/i,/工作记忆|working\s+memory|n[- ]back/i],
+ [/记忆|memory/i,/记忆|memory|n[- ]back/i],
  [/热效应|温升|加热|热对照/,/热|温升|heat|thermal|temperature/i],
  [/光穿透|光传输|穿透深度|穿过|衰减/,/穿透|传输|穿过|衰减|(?:optical|light)\s+attenuation|attenuation\s+(?:of\s+)?(?:optical|light)|penetrat|transmission/i],
  [/脑电|EEG/i,/脑电|EEG|electroencephalo/i,'measure'], [/微状态|microstate/i,/微状态|microstate/i],
@@ -26,7 +30,7 @@ function remainder(question,filters){
  if(filters.target)rest=rest.replace(filters.target,'');
  for(const[q]of concepts)rest=rest.replace(new RegExp(q.source,'gi'),'');
  rest=rest.replace(/(?:至少|不低于|大于等于|不小于|超过|大于|不超过|至多|最多|不高于|小于等于|低于|小于|>=|<=|≥|≤|>|<)?\s*\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?\s*(?:mW|毫瓦|W|纳米|nm|cm[²2]|平方厘米|J|焦耳|分钟|min|秒|s|Hz|赫兹|%|次)(?:\s*\/\s*(?:cm[²2]|平方厘米))?/gi,'');
- rest=rest.replace(/健康人|被试|受试者|志愿者|照射|经颅光生物调节|经颅光刺激|光生物调节|光刺激|tPBM|PBM|人体|人脑|人类|健康|成人|患者|疾病|动物|小鼠|大鼠|离体|细胞|仿真|模拟|human|animal|mouse|rat|healthy|脉冲频率|占空比|辐照度|能量密度|照射时间|光斑|波长|剂量|功率|时间|累计|点亮|运行|表面|头皮|脑内|估算|估计|实测|到脑|每次|疗程|连续光|连续波|脉冲光|脉冲|假刺激|热对照|无处理|无对照|测温|温升|CW|PW|sham|必须记录|必须|不要求有|不要求|为什么|怎么样|能不能|有没有|能否|有哪些|哪一种|哪种|哪个|多长时间|是否|可以|怎样|怎么|多少|什么|查找|看看|帮我|研究|文献|论文|参数|证据|结果|方面|比较|对比|差别|区别|相比|改善|影响|作用|改变|变化|有效|更好|请|的吗|吗|能|会|有|没有|查|看|做|照|的|与|和|或|后|在|对|中|了/gi,' ');
+ rest=rest.replace(/健康人|被试|受试者|志愿者|照射|经颅光生物调节|经颅光刺激|光生物调节|光刺激|tPBM|PBM|人体|人脑|人类|健康|成人|患者|疾病|动物|小鼠|大鼠|离体|细胞|仿真|模拟|human|animal|mouse|rat|healthy|脉冲频率|占空比|辐照度|能量密度|照射时间|光斑|波长|剂量|功率|时间|累计|点亮|运行|表面|头皮|脑内|估算|估计|实测|到脑|每次|疗程|连续光|连续波|脉冲光|脉冲|假刺激|热对照|无处理|无对照|实测温度|测温|温升|CW|PW|sham|分别|各自|都要|都需|有没有做过|做过|做了|是否有|有无|客观|必须记录|必须|不要求有|不要求|为什么|怎么样|能不能|有没有|能否|有哪些|哪一种|哪种|哪个|多长时间|是否|可以|怎样|怎么|多少|什么|查找|看看|帮我|研究|文献|论文|参数|证据|结果|方面|比较|对比|差别|区别|相比|改善|影响|作用|改变|变化|有效|更好|请|的吗|吗|能|会|有|没有|查|看|做|照|的|与|和|或|后|在|对|中|了/gi,' ');
  return rest.replace(/[\p{P}\p{S}]+/gu,' ').trim();
 }
 function scientificText(study){return [study.title,study.title_zh,study.kind,study.reading,...Object.values(study.fields).map(f=>f.value),...study.results.map(r=>r.text),study.interpretation].join(' ');}
@@ -34,27 +38,73 @@ function words(text){
  if(globalThis.Intl?.Segmenter)return [...new Intl.Segmenter('zh-CN',{granularity:'word'}).segment(text)].filter(s=>s.isWordLike).map(s=>s.segment);
  return text.split(/\s+/).filter(Boolean);
 }
+// Only combine quantities where their grouping is explicit in the sentence.
+// Example: "1064 nm 8分钟 和 810 nm 20分钟".
+const opticalUnits='mW\\s*/\\s*cm2|J\\s*/\\s*cm2|nm|纳米|分钟|min|Hz|赫兹|mW|%|cm2';
+const opticalQuantity='\\d+(?:\\.\\d+)?(?:\\s*[-–—~～至到]\\s*\\d+(?:\\.\\d+)?)?\\s*(?:'+opticalUnits+')(?![A-Za-z./])';
+const compactConditions=opticalQuantity+'(?:[\\s,，、+]*'+opticalQuantity+')+';
+const pairedParameters=new RegExp('(?<![\\d.])('+compactConditions+')\\s*(?:和|与|或|对比|比较|versus\\b|vs\\b|；|;)\\s*('+compactConditions+')','i');
+const opticalKeys=['wave','duration','frequency','duty','power','irradiance','dose','spot'];
+
+function explicitParameterPair(question){
+ const match=question.match(pairedParameters);
+ if(!match)return null;
+ const readings=match.slice(1).map(clause=>common(clause));
+ const keys=Object.keys(readings[0]);
+ const repeated=match.slice(1).some((clause,i)=>[...clause.matchAll(new RegExp(opticalQuantity,'gi'))].length!==Object.keys(readings[i]).length);
+ const prefix=question.slice(0,match.index);
+ const suffix=question.slice(match.index+match[0].length);
+ const shared=prefix+' '+suffix;
+ const qualified=/(?:至少|不低于|大于等于|不小于|超过|大于|不超过|至多|最多|不高于|小于等于|低于|小于|>=|<=|≥|≤|>|<|[-–—~～至到])\s*$/.test(prefix);
+ if(repeated||qualified||keys.length<2||keys.some(k=>!opticalKeys.includes(k)||!readings[1][k])||keys.length!==Object.keys(readings[1]).length)return null;
+ return {readings,shared,keys};
+}
+
 export function parseEvidenceQuestion(question,corpus=''){
  const {searchable,conditions} = splitTimingConditions(question);
  question=normalizeQueryText(searchable);
- const unsupportedExclusion=/不要(?!求)|排除|不含|除了|非连续|非脉冲/.test(question);
+ const unsupportedExclusion=/不要(?!求)|排除|不含|除了|非连续|非脉冲/.test(question)||excludesThermometry(question);
  const course=parseCourseQuery(question),unsupportedSchedule=course.errors.length>0;
+ const explicitPair=explicitParameterPair(course.masked);
  const filters=common(question.replace(/细胞机制/g,'机制')),warnings=queryWarnings(question),required=concepts.filter(([q])=>q.test(question));
- const scoped=parseScopeQuery(question);let variants=[{...filters}],ambiguous=scoped.errors.length>0,masked=course.masked;if(scoped.errors.length)warnings.push(...scoped.errors);warnings.push(...course.errors);
+ const scoped=parseScopeQuery(question);
+ let variants=[{...filters}], ambiguous=scoped.errors.length>0, masked=course.masked;
+ if(scoped.errors.length)warnings.push(...scoped.errors);
+ warnings.push(...course.errors);
+ let alternativeFields=0;
+ if(explicitPair){
+  const shared=common(explicitPair.shared.replace(/细胞机制/g,'机制'));
+  // Preserve other constraints, including the schedule masked for detection.
+  for(const key of explicitPair.keys)delete filters[key];
+  if(opticalKeys.some(key=>shared[key])||Object.keys(scoped.filters).length)ambiguous=true;
+  variants=explicitPair.readings.map(reading=>({...filters,...reading}));
+  masked=explicitPair.shared;
+ }
  for(const[key,unit]of [['frequency','Hz|赫兹'],['wave','nm|纳米'],['duration','分钟|min'],['duty','%'],['power','mW(?!\\s*/)'],['irradiance','mW\\s*/\\s*cm[²2]'],['dose','J\\s*/\\s*cm[²2]'],['sessions','次']]){
   const pair=new RegExp('(\\d+(?:\\.\\d+)?)\\s*(?:'+unit+')?\\s*(?:和|与|或|对比|比较|vs|versus|、|，|,)\\s*(\\d+(?:\\.\\d+)?)\\s*(?:'+unit+')','i');
-  const matched=course.masked.match(pair);
-  const mentions=[...course.masked.matchAll(new RegExp('(\\d+(?:\\.\\d+)?)\\s*(?:'+unit+')','gi'))].map(m=>m[1]);
+  const matched=(explicitPair?.shared||course.masked).match(pair);
+  const mentions=[...(explicitPair?.shared||course.masked).matchAll(new RegExp('(\\d+(?:\\.\\d+)?)\\s*(?:'+unit+')','gi'))].map(m=>m[1]);
   if(matched){
    if(/(?:至少|不低于|不超过|至多|最多|大于|小于|>=|<=|>|<|≥|≤)\s*$/.test(question.slice(0,matched.index)))ambiguous=true;
-   const values=[...new Set([matched[1],matched[2]])];variants=variants.flatMap(v=>values.map(value=>({...v,[key]:value})));
+   const values=[...new Set([matched[1],matched[2]])];
+   if(values.length>1&&++alternativeFields>1)ambiguous=true;
+   else variants=variants.flatMap(v=>values.map(value=>({...v,[key]:value})));
    // Strip both quantities, including the shared-unit first value, from the language remainder.
    masked=masked.replace(matched[0],' ');
    if(mentions.some(v=>!values.includes(v)))ambiguous=true;
   }else if(new Set(mentions).size>1)ambiguous=true;
  }
  const modeCompare=/(?:脉冲(?:光)?|PW).{0,10}(?:与|和|或|对比|比较|vs).{0,10}(?:连续(?:光)?|CW)|(?:连续(?:光)?|CW).{0,10}(?:与|和|或|对比|比较|vs).{0,10}(?:脉冲(?:光)?|PW)/i.test(question);
- if(modeCompare){variants=variants.flatMap(v=>{const cw={...v,mode:'CW'};delete cw.frequency;return[{...v,mode:'PW'},cw];});warnings.push('连续光与脉冲光分别检索；频率条件只用于脉冲光。不同研究的结果需结合对象、剂量和对照阅读。');}
+ if(modeCompare){
+  if(explicitPair||alternativeFields)ambiguous=true;
+  else variants=variants.flatMap(v=>{
+   const cw={...v,mode:'CW'};
+   delete cw.frequency;
+   delete cw.duty;
+   return [{...v,mode:'PW'},cw];
+  });
+  warnings.push('连续光与脉冲光分别检索，脉冲频率和占空比只用于脉冲光。');
+ }
  variants=[...new Map(variants.map(v=>[JSON.stringify(v),v])).values()];
  if(variants.length>9)ambiguous=true;
  const tokens=words(remainder(masked,filters));const literals=[],unknown=[...conditions];
@@ -62,7 +112,7 @@ export function parseEvidenceQuestion(question,corpus=''){
  for(const token of tokens){if(!/^\d+$/.test(token)&&token!=='年'&&normalized.includes(normalizeText(token)))literals.push(token);else unknown.push(token);}
  if(unsupportedExclusion)unknown.push('排除条件请改为需要的正向条件，或手动筛选');
  if(unsupportedSchedule)unknown.push(...course.errors);
- if(ambiguous)unknown.push('多个数值的关系尚未明确');
+ if(ambiguous)unknown.push('请逐套写清参数组合，如「1064 nm 8 分钟和 810 nm 20 分钟」');
  if(/哪个更有效|哪种更有效/.test(question))warnings.push('列出研究证据，不根据不同实验直接评选最优方案。');
  if(unknown.length)warnings.push('尚未识别这些限定：'+unknown.join('、')+'。请改写或使用参数筛选；本次不返回可能忽略限定的答案。');
  return {filters,variants,warnings,required,timingConditions:conditions,ambiguous,unsupportedExclusion,unsupportedSchedule,literals:[...new Set(literals)],unknown};
@@ -120,7 +170,11 @@ export function rowMatches(paper,entries,filters){
  for(const[key,spec]of Object.entries(scopeOptions))if(filters[key])requested.add(spec.quantity);
  return [...requested].every(key=>{
   const filter=filters[key];
-  if(key==='paper')return [paper.title,paper.id,paper.doi,paper.author].join(' ').toLowerCase().includes(filter.toLowerCase());
+  if(key==='paper'){
+   if(/^\d{7,9}$/.test(filter))return String(paper.id)===filter;
+   if(/^10\.\d{4,9}\//.test(filter))return doi(paper.doi)===doi(filter);
+   return [paper.title,paper.id,paper.doi,paper.author].join(' ').toLowerCase().includes(filter.toLowerCase());
+  }
   return entries.some(item=>{
    if(item.field!==fields[key] || !entryScopeMatches(item,key,filters))return false;
    if(item.summary_only){

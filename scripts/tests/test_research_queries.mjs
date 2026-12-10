@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {common,targetMatches} from '../../assets/tpbm-query.mjs';
 import {parseEvidenceQuestion,retrieveEvidence,restoreParameterRows} from '../../assets/tpbm-evidence.mjs';
+import {composeCourseIndex} from '../../assets/tpbm-course.mjs';
 import {makeEvidencePacket} from '../../assets/evidence-grounding.mjs';
 const read=f=>JSON.parse(readFileSync(new URL('../../'+f,import.meta.url),'utf8'));
 const index=read('assets/tpbm-parameters.json'),studies=read('data/tpbm-studies.json'),before=JSON.stringify(index);
@@ -53,6 +54,39 @@ for(const c of researchCases){
 for(const q of ['只看人体，不要动物','平均300和峰值900mW/cm²','1mW/mm²脑内光刺激','每周2次和每周3次','随访3周']){
  const r=retrieveEvidence(index,studies,q);assert(!r.recognized,q);assert.equal(r.groups.length+r.cards.length,0,q);
 }
+const byGroup=composeCourseIndex(index,read('data/tpbm-course-arms.json'));
+const query=q=>retrieveEvidence(byGroup,studies,q);
+const pairsResult=query('1064nm8分钟和810nm20分钟分别有哪些研究');
+assert.equal(pairsResult.recognized,true);
+assert.deepEqual(pairsResult.variants,[{wave:'1064',duration:'8'},{wave:'810',duration:'20'}]);
+for(const choice of pairsResult.variants)assert(pairsResult.groups.some(row=>row.variants.includes(choice)));
+for(const row of pairsResult.groups)assert(row.variants.every(choice=>pairsResult.variants.includes(choice)));
+assert.deepEqual(query('10赫兹50%和40赫兹25%的脉冲光').variants,[
+ {mode:'PW',frequency:'10',duty:'50'},{mode:'PW',frequency:'40',duty:'25'}
+]);
+assert.deepEqual(query('连续光和10Hz脉冲光，占空比50%').variants,[
+ {frequency:'10',duty:'50',mode:'PW'},{mode:'CW'}
+]);
+for(const q of ['1064 nm和810 nm，8分钟和20分钟','1064nm 8分钟和810nm 20分钟和850nm 10分钟']){
+ const result=query(q);
+ assert.equal(result.recognized,false,q);
+ assert.equal(result.groups.length,0,q);
+}
+const thermal=query('808 nm 有没有测温');
+assert.equal(thermal.recognized,true);
+assert.equal(thermal.filters.temperature,'Yes');
+assert.equal(query('808 nm 实测温度').filters.temperature,'Yes');
+assert.equal(query('808 nm 没有测温的研究').recognized,false);
+assert(thermal.groups.length>0);
+assert(thermal.groups.every(row=>row.entries.some(e=>e.field==='Temperature_Measured'&&/^(yes|measured)$/i.test(e.value))));
+const pendingTemperature=query('810 nm和1064 nm有没有测温');
+assert(pendingTemperature.pending.length>0);
+assert.equal(pendingTemperature.groups.length,0,'pending source data cannot supply a verified value');
+const byURL=query('https://pubmed.ncbi.nlm.nih.gov/30824206/?from=search 670nm');
+assert.equal(byURL.recognized,true);
+assert.deepEqual(byURL.groups.map(row=>[row.paper.id,row.group]),[['30824206','course:santos2019-active']]);
+assert(query('帕金森 670 nm 的步态结果').cards.some(s=>s.id==='santos-2019-parkinson-walking'));
+assert(query('工作记忆有没有改善').cards.some(s=>s.id==='zhao-2022'));
 const rows=restoreParameterRows(index,['31875125:C3','31875125:C4','31875125:C3','unknown:x']);
 assert.deepEqual(rows.map(r=>r.key),['31875125:C3','31875125:C4']);
 assert(rows.every(r=>r.entries.every(e=>!e.pending&&!e.source_review_required)));

@@ -82,6 +82,8 @@ export function normalizeQueryText(text) {
     const [a,b]=value.split('点');return String(integer(a||'零'))+(b?'.'+[...b].map(c=>digits[c]).join(''):'');
   };
   text=String(text).normalize('NFKC').replace(/连续激光/g,'连续光').replace(/脉冲激光/g,'脉冲光');
+  text=text.replace(/https?:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d{7,9})\/?(?:[?#][^\s，。；;、]*)?(?=$|[\s，。；;、,)）])/gi,'PMID $1');
+  if (/^\s*\d{7,9}\s*$/.test(text)) text='PMID '+text.trim();
   text=text.replace(/(?:大于等于|大于或等于|不少于)/g,'≥')
     .replace(/(?:小于等于|小于或等于|不大于|不多于)/g,'≤')
     .replace(/少于|不到/g,'<').replace(/多于/g,'>');
@@ -99,6 +101,9 @@ export function normalizeQueryText(text) {
   // Once both endpoints use minutes, keep the complete interval as one filter.
   text=text.replace(/(\d+(?:\.\d+)?)\s*(?:分钟|minutes?\b|min\b)\s*[-–—~～至到]\s*(\d+(?:\.\d+)?)\s*(?:分钟|minutes?\b|min\b)/gi,'$1–$2分钟');
   return text;
+}
+export function excludesThermometry(text) {
+  return /(?<!有)没有\s*(?:做过|做)?\s*测温|未(?:做|进行)?测温|无测温/.test(text);
 }
 function common(text) {
   text = normalizeQueryText(splitTimingConditions(text).searchable);
@@ -147,7 +152,7 @@ function common(text) {
   if (/热对照|温热对照|heat.control/i.test(text)) out.control = 'Heat_Control';
   if (/无处理|不处理|no.treatment/i.test(text)) out.control = 'No_Treatment';
   if (/无对照|没有对照/.test(text)) out.control = 'None';
-  if (!/不要求.*(?:测温|温升)/.test(text) && /必须.*测温|只看.*测温|必须.*温升|只看.*实测温升/.test(text)) out.temperature = 'Yes';
+  if (!excludesThermometry(text) && !/不要求.*(?:测温|温升)/.test(text) && /必须.*测温|只看.*测温|必须.*温升|只看.*实测温升|(?:有没有|有无|是否有?|哪些.{0,6}(?:有|做了)|做过|做了|有)\s*(?:客观)?测温|实测(?:温升|温度)/.test(text)) out.temperature = 'Yes';
   for (const term of Object.keys(targetAliases).sort((a,b) => b.length-a.length)) {
     const side='(?:右侧?|左侧?|双侧|两侧|right\\b|left\\b|bilateral\\b)\\s*';
     const latin=/^[A-Za-z]/.test(term);
