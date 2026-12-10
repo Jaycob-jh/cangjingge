@@ -1,8 +1,8 @@
 (() => {
   const root = new URL('../', document.currentScript.src);
-  function showLibraryLink(event) {
-    if (!event.target.matches('.aa-Input')) return;
-    const panel = event.target.closest('.aa-DetachedFormContainer') || event.target.closest('form');
+  function showLibraryLink(input) {
+    if (!input?.matches('.aa-Input')) return;
+    const panel = input.closest('.aa-DetachedFormContainer') || input.closest('form');
     if (!panel) return;
     let link = panel.parentElement.querySelector('.catalog-search-jump');
     if (!link) {
@@ -10,15 +10,18 @@
       link.className = 'catalog-search-jump';
       panel.after(link);
     }
-    const query = event.target.value.trim();
+    const query = input.value.trim();
     link.hidden = !query;
     const url = new URL('library/', root);
     url.searchParams.set('query', query);
     link.href = url.href;
     link.textContent = '在完整文献库中查「' + query + '」';
   }
-  document.addEventListener('input', showLibraryLink);
-  document.addEventListener('focusin', showLibraryLink);
+  for (const event of ['input','focusin']) {
+    document.addEventListener(event, e => showLibraryLink(e.target));
+  }
+  // A reader can type before this deferred enhancement finishes downloading.
+  showLibraryLink(document.querySelector('.aa-DetachedContainer .aa-Input') || document.activeElement);
   for (const option of document.querySelectorAll('.quarto-listing-sort option[data-direction]')) {
     if (option.value === 'listing-date-sort') option.textContent = option.dataset.direction === 'asc' ? '日期从早到晚' : '日期从晚到早';
   }

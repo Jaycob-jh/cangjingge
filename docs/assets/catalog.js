@@ -11,10 +11,14 @@
   };
   const scriptURL = document.currentScript.src;
   try {
-    const {readingIndex, renderReadingLinks} = await import(new URL('reading-links.js', scriptURL));
-    const {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery} = await import(new URL('catalog-search.mjs', scriptURL));
-    const {loadCatalog, citationTools, recordStage} = await import(new URL('citations.mjs', scriptURL));
-    const [catalog, reading] = await Promise.all([loadCatalog(), readingIndex]);
+    const catalogModule = import(new URL('citations.mjs', scriptURL));
+    const readingModule = import(new URL('reading-links.js', scriptURL));
+    const searchModule = import(new URL('catalog-search.mjs', scriptURL));
+    const [catalog, reading, {citationTools, recordStage}, {renderReadingLinks},
+      {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery}] = await Promise.all([
+      catalogModule.then(module => module.loadCatalog()), readingModule.then(module => module.readingIndex),
+      catalogModule, readingModule, searchModule
+    ]);
     const hasNote = r => reading.records[r.id]?.some(item => item.kind === 'note');
     const stage = r => recordStage(r, reading.records[r.id]);
     const progress = r => [...new Set([stage(r), hasNote(r) && '有论文笔记'].filter(Boolean))].join(' · ');
