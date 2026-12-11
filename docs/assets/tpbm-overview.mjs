@@ -2,7 +2,7 @@ const axes = {
   irradiance: ['Irradiance_mW_cm2', '辐照度', 'mW/cm²', 'irradiancePlane'],
   dose: ['Fluence_J_cm2', '能量密度', 'J/cm²', 'dosePlane'],
 };
-const subjects = {Human:'人体', Animal:'动物', Cell:'细胞', Mixed:'混合对象'};
+const subjects = {Human:'人体', Animal:'动物', Cell:'细胞', Ex_Vivo:'离体组织', Mixed:'混合对象'};
 const planes = {surface:'表面',brain:'脑内',brain_measured:'脑内实测',brain_estimated:'脑内估算',ex_vivo_skull:'离体颅骨内侧'};
 const temperatures = {Measured:'有实测',Simulated:'有模拟',pending:'测温待核',unknown:'未记录测温'};
 const checked = entry => !entry.pending && !entry.source_review_required;

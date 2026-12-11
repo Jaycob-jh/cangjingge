@@ -81,7 +81,14 @@ assert(thermal.groups.length>0);
 assert(thermal.groups.every(row=>row.entries.some(e=>e.field==='Temperature_Measured'&&/^(yes|measured)$/i.test(e.value))));
 const pendingTemperature=query('810 nm和1064 nm有没有测温');
 assert(pendingTemperature.pending.length>0);
-assert.equal(pendingTemperature.groups.length,0,'pending source data cannot supply a verified value');
+const verifiedTemperatureGroups = pendingTemperature.groups.map(row => [row.paper.id, row.group]);
+assert.deepEqual(verifiedTemperatureGroups, [
+ ['40060762','skull-thermal-810'],
+ ['28948191','skin-thermal-laser'],
+], 'only the source-checked thermal groups supply verified values');
+assert(!pendingTemperature.pending.some(row =>
+ verifiedTemperatureGroups.some(([id,group]) => id===row.paper.id && group===row.group)
+), 'pending thermal rows remain separate from verified groups');
 const byURL=query('https://pubmed.ncbi.nlm.nih.gov/30824206/?from=search 670nm');
 assert.equal(byURL.recognized,true);
 assert.deepEqual(byURL.groups.map(row=>[row.paper.id,row.group]),[['30824206','course:santos2019-active']]);

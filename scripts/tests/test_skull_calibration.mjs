@@ -22,6 +22,12 @@ test('离体标定可用于活体动物组，另行指定的照射靶点仍要�
   assert.equal(common('离体组织').subject, 'Ex_Vivo');
 });
 
+test('离体测温条件在离体组织查询中分开呈现', () => {
+  const result = collectProtocolReport(index, 'PMID 40060762 离体组织 810 nm 离体颅骨内侧平均辐照度 20 mW/cm²');
+  assert.equal(result.filters.subject, 'Ex_Vivo');
+  assert.deepEqual(result.exact.map(row=>row.group), ['skull-thermal-810']);
+});
+
 test('同篇大鼠实验的离体读数不能用作脑内实测或头皮入射值', () => {
   for (const plane of ['实测脑内', '头皮表面']) {
     const report = collectProtocolReport(index, 'PMID 40060762 ' + plane + '平均辐照度 20 mW/cm²');
