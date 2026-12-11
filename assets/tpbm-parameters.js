@@ -7,8 +7,9 @@ import {loadLocalQwen} from './local-qwen.mjs';
 import {common, range, targetMatches, categoryMatches, numericMatches, queryWarnings} from './tpbm-query.mjs?v=20261210-pairs';
 import {collectProtocolReport,protocolLabels,protocolValue,protocolReportMarkdown as protocolReportToMarkdown} from './tpbm-protocol.mjs?v=20261210-pairs';
 const $ = id => document.getElementById(id);
-const node = (tag, text) => {
+const node = (tag, text, className) => {
   const element = document.createElement(tag);
+  if (className) element.className = className;
   if (text) element.textContent = text;
   return element;
 };
@@ -331,7 +332,7 @@ function comparisonActions(row){
       const actions=node('div');actions.className='record-actions';
       const button=node('button',selected.has(row.key)?'已加入对比':'加入对比 ＋');button.type='button';button.dataset.parameterPick=row.key;button.disabled=selected.has(row.key)||selected.size>=5;
       button.onclick=()=>{selected.set(row.key,row);saveSelection();syncPicked();};actions.append(button);
-      if(row.paper.card)actions.append(link('研究详情','../library/tpbm/'+row.paper.card+'.html'));return actions;
+      if(row.paper.card)actions.append(link('参数卡','../library/tpbm/'+row.paper.card+'.html'));return actions;
 }
 function protocolCheck(query){
  const result=$('protocol-check-results'),status=$('protocol-check-status');result.replaceChildren();lastProtocolReport=null;if(protocolExportButton)protocolExportButton.disabled=true;if(protocolExportStatus)protocolExportStatus.textContent='';
@@ -405,9 +406,10 @@ function renderList(target, rows, limit, more, allowCompare) {
     for(const row of rows.slice(0,limit)){
       const tr=node('tr'),first=node('th');first.scope='row';
       const title=link(row.paper.title,origin(row.paper));title.className='parameter-compact-title';title.target='_blank';title.rel='noopener';
-      first.append(title,node('span',[row.paper.author,row.paper.year].filter(Boolean).join(' · '),'parameter-compact-meta'),node('span',rowTitle(row),'parameter-compact-group'));
+      const meta=node('div',[row.paper.author,row.paper.year,rowTitle(row)].filter(Boolean).join(' · '),'parameter-compact-meta');
+      first.append(title,meta);
       const evidenceStatus=row.pending?'待核':row.hasPending?'含待核证据':'已核参数';
-      first.append(node('span',evidenceStatus,'parameter-compact-status '+(row.pending?'pending':row.hasPending?'partial':'verified')));
+      first.append(document.createTextNode(' '),node('span',evidenceStatus,'parameter-compact-status '+(row.pending?'pending':row.hasPending?'partial':'verified')));
       const allFields=node('details');allFields.className='parameter-compact-evidence';
       allFields.append(node('summary','组别详情、疗程与出处'),evidence(row));first.append(allFields);
       tr.append(first);
@@ -503,7 +505,7 @@ function render() {
   renderPicked();
   const allHints=!invalid.length?scopedCardHints(studyData.studies,filters,numericMatches):[],hints=allHints.filter(h=>!h.pending),pendingHints=allHints.filter(h=>h.pending);
   const hintBox=$('parameter-scope-hints');hintBox.replaceChildren();
-  if(hints.length){hintBox.append(node('h2','文献中的参数说明 · '+hints.length+' 条'),node('p','以下按文献列出，尚未拆成独立实验组。请按出处核对具体条件。'));for(const hint of hints.slice(0,12)){const card=node('article');card.append(node('h3',hint.study.title_zh||hint.study.title),node('p',hint.text));if(hint.source)card.append(link(hint.source.label,hint.source.url),' · ');card.append(link('研究详情','../library/tpbm/'+hint.study.id+'.html'),' · ',link('加入研究对比','tpbm-compare.html?selected='+encodeURIComponent(hint.study.id)));hintBox.append(card);}}
+  if(hints.length){hintBox.append(node('h2','文献中的参数说明 · '+hints.length+' 条'),node('p','以下按文献列出，尚未拆成独立实验组。请按出处核对具体条件。'));for(const hint of hints.slice(0,12)){const card=node('article');card.append(node('h3',hint.study.title_zh||hint.study.title),node('p',hint.text));if(hint.source)card.append(link(hint.source.label,hint.source.url),' · ');card.append(link('参数卡','../library/tpbm/'+hint.study.id+'.html'),' · ',link('加入研究对比','tpbm-compare.html?selected='+encodeURIComponent(hint.study.id)));hintBox.append(card);}}
   const results = $('parameter-results');
   renderList(results, displayed, offset, () => {offset+=20;render();},true);
   if (rows.length && !displayed.length) results.append(node('p','图中所选范围没有匹配的实验组。'));

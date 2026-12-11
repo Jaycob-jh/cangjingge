@@ -15,7 +15,9 @@ assert.equal(textCitation(record).endsWith('https://doi.org/10.1234/test'),true)
 assert.ok(!textCitation({title:'Only title'}).includes('undefined'));
 
 assert.equal(recordStage({reading_status:'已编目'}, [{kind:'study'}]), '全文已读');
-assert.equal(recordStage({reading_status:'已编目'}, [{kind:'note'}]), '有论文笔记');
+assert.equal(recordStage({reading_status:'已编目'}, [{kind:'note'}]), '已编目');
+assert.equal(recordStage({reading_status:'方法参考'}), '已编目');
+assert.equal(recordStage({reading_status:'方法参考'},[{kind:'study'}]), '全文已读');
 assert.equal(recordStage({reading_status:'精读已整理'}, [{kind:'study'}]), '精读已整理');
 assert.equal(recordStage({reading_status:'已编目'}, [{kind:'parameters'}]), '已编目');
 

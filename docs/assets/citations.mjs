@@ -10,10 +10,10 @@ export function loadCatalog() {
 }
 
 export function recordStage(record, links = []) {
-  const stored = record.reading_status;
+  const stored = record.reading_status === '方法参考' ? '已编目' : record.reading_status;
   if (!['已编目', '摘要已读'].includes(stored)) return stored;
   if (links.some(link => link.kind === 'study')) return '全文已读';
-  return stored === '已编目' && links.some(link => link.kind === 'note') ? '有论文笔记' : stored;
+  return stored;
 }
 
 const types = {book:'book', 'edited-book':'book', bookSection:'incollection','book-chapter':'incollection',thesis:'phdthesis',dissertation:'phdthesis',report:'techreport',manual:'manual',preprint:'misc','posted-content':'misc'};

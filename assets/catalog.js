@@ -21,7 +21,9 @@
     ]);
     const hasNote = r => reading.records[r.id]?.some(item => item.kind === 'note');
     const stage = r => recordStage(r, reading.records[r.id]);
-    const progress = r => [...new Set([stage(r), hasNote(r) && '有论文笔记'].filter(Boolean))].join(' · ');
+    const methodReference = r => r.reading_status === '方法参考';
+    const matchUsage = (r, usage) => !usage || (usage === 'method' ? methodReference(r) : hasNote(r));
+    const progress = r => [stage(r), methodReference(r) && '方法参考', hasNote(r) && '有论文笔记'].filter(Boolean).join(' · ');
     const topics = new Map(catalog.topics.map(t => [t.id, t]));
     const topicName = id => topics.get(id)?.name || id;
     const typeName = type => ({
@@ -151,12 +153,13 @@
     };
     const get = id => document.getElementById("catalog-" + id);
     const params = new URLSearchParams(location.search);
-    const controls = ["query", "topic", "subtopic", "stage", "sort"];
+    const controls = ["query", "topic", "subtopic", "stage", "usage", "sort"];
     const filterLabels = {
       query: value => "检索：" + value.trim(),
       topic: value => "方向：" + topicName(value),
       subtopic: value => "主题：" + topicName(value),
-      stage: value => "进度：" + (value === "has-note" ? "有论文笔记" : value),
+      stage: value => "进度：" + value,
+      usage: value => value === "method" ? "方法参考" : "有论文笔记",
       sort: value => value === "title" ? "排序：题名" : ""
     };
     const hasTopic = (r, id) => !id || r.topics.some(t => t === id || t.startsWith(id + "."));
@@ -174,9 +177,13 @@
     // Quarto consumes ?q= in the document head. Keep old shared URLs readable.
     const arrival = new URL(performance.getEntriesByType('navigation')[0]?.name || location.href);
     get("query").value = get("query").value || params.get("query") || params.get("q") || arrival.searchParams.get("q") || "";
-    for (const id of ["topic", "stage", "sort"]) {
+    for (const id of ["topic", "stage", "usage", "sort"]) {
       const value = params.get(id);
       if (value && [...get(id).options].some(o => o.value === value)) get(id).value = value;
+    }
+    if (!get("usage").value) {
+      if (params.get("stage") === "方法参考") get("usage").value = "method";
+      if (params.get("stage") === "has-note") get("usage").value = "has-note";
     }
     subtopics();
     if (params.get("subtopic")) get("subtopic").value = params.get("subtopic");
@@ -202,7 +209,7 @@
       let rows = catalog.records.filter(r =>
         matchesQuery(searchable.get(r.id), parsedQuery) &&
         hasTopic(r, get("topic").value) && hasTopic(r, get("subtopic").value) &&
-        (!get("stage").value || (get("stage").value === "has-note" ? hasNote(r) : stage(r) === get("stage").value)));
+        (!get("stage").value || stage(r) === get("stage").value) && matchUsage(r, get("usage").value));
       if (get("sort").value === "title") {
         rows.sort((a, b) => a.title.localeCompare(b.title));
       } else {

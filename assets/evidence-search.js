@@ -185,7 +185,7 @@ function run(){
    for(const[key,c]of fields)sourceParagraph(article,(labels[key]||key)+'：'+c.text,c.source);
    article.append(node('h4','原文报告的结果'));
    for(const item of study.results)sourceParagraph(article,item.text,study.sources[item.source]);
-   article.append(link('研究详情与全部图表位置','../library/tpbm/'+study.id+'.html'),' · ',link('加入文献对比','tpbm-compare.html?selected='+encodeURIComponent(study.id)));section.append(article);
+   article.append(link('参数卡与图表出处','../library/tpbm/'+study.id+'.html'),' · ',link('加入文献对比','tpbm-compare.html?selected='+encodeURIComponent(study.id)));section.append(article);
   }
   if(result.documentCandidates.length>6)section.append(node('p','先显示6篇文献。可补充条件缩小范围。'));results.append(section);
  }

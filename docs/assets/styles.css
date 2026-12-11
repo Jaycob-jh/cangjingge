@@ -570,7 +570,8 @@ main.content .btn-outline-primary {
 .extra-topics[open] {flex-basis:100%}
 .extra-topics[open] a {display:inline-block;margin:.25rem}
 main.content select, #intake-app select {
-  appearance:none;
+  -webkit-appearance:none;
+  appearance:none !important;
   background-image:var(--site-select-arrow) !important;
   background-repeat:no-repeat !important;
   background-position:right .65rem center !important;
@@ -583,6 +584,7 @@ body {
 body.quarto-dark {
   --site-select-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='m2 5 5 5 5-5' fill='none' stroke='%23edf2f7' stroke-width='1.7'/%3E%3C/svg%3E");
 }
+#quarto-back-to-top{left:auto;right:1rem;bottom:1rem;transform:none;background:var(--bs-body-bg);color:var(--bs-body-color)}
 .quarto-listing .listing-category,.quarto-title .quarto-category {text-transform:none}
 .quarto-listing-container-grid .listing-item-img-placeholder {display:none}
 

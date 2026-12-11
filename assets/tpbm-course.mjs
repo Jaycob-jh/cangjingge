@@ -1,6 +1,6 @@
 // Course facts are explicit, source-linked arm/phase records, never inherited from another group.
 export const courseNumeric={perWeek:['每周次数','Sessions_Per_Week'],perDay:['每日次数','Sessions_Per_Day'],courseWeeks:['持续 · 周（本方案或阶段）','Course_Weeks']};
-export const courseSelectors={countBasis:['总次数口径','Session_Count_Basis',{Planned:'方案规定',Completed:'实际完成'}],armType:['照射组别','Intervention_Arm',{Active:'主动光',Sham:'假刺激',Comparator:'其他对照'}]};
+export const courseSelectors={countBasis:['总次数口径','Session_Count_Basis',{Planned:'方案规定',Completed:'实际完成'}],armType:['照射组别','Intervention_Arm',{Active:'真刺激',Sham:'假刺激',Comparator:'其他对照'}]};
 export const courseKeys=new Set([...Object.keys(courseNumeric),...Object.keys(courseSelectors)]);
 const origin=p=>p.doi?'https://doi.org/'+encodeURI(p.doi):'https://pubmed.ncbi.nlm.nih.gov/'+p.id+'/';
 export function sourceURL(item,paper){return /^https:\/\//i.test(item.source_url||'')?item.source_url:/^PMC\d+$/.test(item.source_pmc||'')?'https://pmc.ncbi.nlm.nih.gov/articles/'+item.source_pmc+'/':/^\d+$/.test(item.source_pmid||'')?'https://pubmed.ncbi.nlm.nih.gov/'+item.source_pmid+'/':origin(paper);}
@@ -20,7 +20,7 @@ export function courseValue(item){
   const plane={surface:'表面',brain:'脑内',brain_estimated:'估算脑内',brain_measured:'实测脑内',ex_vivo_skull:'离体颅骨内侧'}[item.dosePlane];
   if(plane)return plane+' '+item.value;
  }
- const labels={Session_Count_Basis:{Planned:'方案规定',Completed:'实际完成'},Intervention_Arm:{Active:'主动光',Sham:'假刺激',Comparator:'其他对照'},Subject_Type:{Human:'人体',Animal:'动物',Cell:'细胞'},Health_Status:{Healthy:'健康',Disease:'疾病',Mixed:'混合人群'},Light_Mode:{CW:'连续光',PW:'脉冲光'}};
+ const labels={Session_Count_Basis:{Planned:'方案规定',Completed:'实际完成'},Intervention_Arm:{Active:'真刺激',Sham:'假刺激',Comparator:'其他对照'},Subject_Type:{Human:'人体',Animal:'动物',Cell:'细胞'},Health_Status:{Healthy:'健康',Disease:'疾病',Mixed:'混合人群'},Light_Mode:{CW:'连续光',PW:'脉冲光'}};
  return labels[item.field]?.[item.value]||item.value;
 }
 
@@ -67,7 +67,7 @@ export function parseCourseQuery(text){
  const comparatorText=designText.replace(shamRole,' ');
  const hasShamArm=comparatorText!==designText;
  const hasActiveArm=designText.replace(activeRole,' ')!==designText;
- if(hasShamArm&&hasActiveArm)errors.push('请分别查询主动组和假刺激组，再加入对比');
+ if(hasShamArm&&hasActiveArm)errors.push('请分别查询真刺激组和假刺激组，再加入对比');
  else if(hasShamArm)filters.armType='Sham';
  else if(hasActiveArm)filters.armType='Active';
  for(const[a,b]of spans.slice().sort((a,b)=>b[0]-a[0]))masked=masked.slice(0,a)+' '.repeat(b-a)+masked.slice(b);

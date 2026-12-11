@@ -3,7 +3,7 @@ title: "经颅光刺激史：从组织光反应到脑内剂量"
 description: "从低强度激光、卒中试验到人体脑影像与剂量学。"
 ---
 
-[研究发展史](history.qmd) · [经颅光刺激专题](tpbm.qmd) · [研究对比台](tpbm-compare.qmd)
+[研究发展史](history.qmd) · [经颅光刺激专题](tpbm.qmd) · [研究对比](tpbm-compare.qmd)
 
 **核心问题**　头皮照光能改变哪些脑功能？怎样把设备输出、进入组织的光和人体反应连起来？
 

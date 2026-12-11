@@ -160,9 +160,27 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
     const compact = value=>Number(value.toPrecision(3)).toString();
     for (const fraction of [.1,.3,.5,.7,.9]) {
       const xTick=element('span',compact(x.at(fraction)),'overview-x-tick');
-      const yTick=element('span',compact(y.at(fraction)),'overview-y-tick');
-      xTick.style.left=fraction*100+'%';yTick.style.bottom=fraction*100+'%';
-      plot.append(xTick,yTick);
+      xTick.style.left=fraction*100+'%';
+      plot.append(xTick);
+    }
+    const low=Math.log10(y.at(0)), high=Math.log10(y.at(1));
+    const step=Math.max(1,Math.ceil((high-low)/6));
+    let tickCount=0;
+    for(let power=Math.floor(low);power<=Math.ceil(high);power+=step){
+      for(const multiple of high-low<1?[1,2,5]:[1]){
+        const value=multiple*10**power, position=y.position(value);
+        if(position<0||position>1)continue;
+        const tick=element('span',compact(value),'overview-y-tick');
+        tick.style.bottom=position*100+'%';
+        plot.append(tick);
+        tickCount++;
+      }
+    }
+    if(!tickCount){
+      const value=points[0].amount.value;
+      const tick=element('span',compact(value),'overview-y-tick');
+      tick.style.bottom=y.position(value)*100+'%';
+      plot.append(tick);
     }
     for (const point of points) {
       const key=point.wave.value+':'+point.amount.value;
@@ -226,7 +244,8 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
       const eligible=overviewPoints(rows,axis.value,sourceURL);
       const points=eligible.filter(p=>(!temperature.value||temperature.value===p.temperature)&&(!plane.value||plane.value===p.plane));
       const selected=bounds ? points.filter(p=>selectedByBounds(p,bounds)) : points;
-      description.textContent='图中 '+points.length+' 个实验组 · '+new Set(points.map(p=>p.row.paper.id)).size+' 篇文献 · '+(rows.length-eligible.length)+' 条结果因无法配对未画入。';
+      const omitted=rows.length-eligible.length;
+      description.textContent='图中 '+points.length+' 个实验组 · '+new Set(points.map(p=>p.row.paper.id)).size+' 篇文献。'+(omitted ? '另有 '+omitted.toLocaleString('zh-CN')+' 条记录缺少同组、可核对的参数组合。' : '');
       pointsByKey=new Map(points.map(p=>[p.row.key,p]));
       const previous=choices.value;
       choices.replaceChildren(new Option('选择一个实验组',''));

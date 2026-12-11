@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>整理一篇论文 – 藏经阁 Cangjingge</title>
+<title>论文录入助手 – 藏经阁 Cangjingge</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -82,7 +82,7 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="../assets/styles.css">
 <link rel="stylesheet" href="../assets/reading-intake.css">
-<meta property="og:title" content="整理一篇论文 – 藏经阁 Cangjingge">
+<meta property="og:title" content="论文录入助手 – 藏经阁 Cangjingge">
 <meta property="og:description" content="神经调控与脑连接组学文献、论文笔记与研究专题。">
 <meta property="og:site_name" content="藏经阁 Cangjingge">
 </head>
@@ -272,11 +272,11 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../library/index.html"> 
-<span class="menu-text">查文献</span></a>
+<span class="menu-text">文献库</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../research/ask.html"> 
-<span class="menu-text">查光刺激证据</span></a>
+<span class="menu-text">光刺激证据</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../notes/index.html"> 
@@ -288,7 +288,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">团队与贡献</span>
+ <span class="menu-text">团队与共建</span>
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-">    
         <li>
@@ -331,7 +331,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">整理一篇论文</h1>
+<h1 class="title">论文录入助手</h1>
 </div>
 
 
@@ -359,16 +359,16 @@ ul.task-list li input[type="checkbox"] {
 下载草稿，稍后继续编辑。
 </li>
 </ol>
-<p><a href="../research/ask.html">查证据</a> · <a href="../research/tpbm-parameters.html">查参数</a> · <a href="../research/tpbm-compare.html">研究对比</a></p>
+<p><a href="../research/ask.html">证据检索</a> · <a href="../research/tpbm-parameters.html">实验参数</a> · <a href="../research/tpbm-compare.html">研究对比</a></p>
 <div id="intake-app">
 <section class="intake-panel">
 <h2 class="anchored">1. 找到论文</h2>
 <div class="intake-grid">
 <label>DOI<input id="intake-doi" placeholder="10.1002/lsm.22471" maxlength="250"></label>
 <label>题名<input id="intake-title" placeholder="没有 DOI 时填题名" maxlength="1000"></label>
-<label>研究方向<select id="intake-domain"><option value="tpbm">经颅光刺激</option><option value="fmri">fMRI</option><option value="sleep-eeg">睡眠 EEG</option><option value="other">其他研究</option></select></label>
+<label>研究方向<select id="intake-domain"><option value="tpbm">经颅光刺激</option><option value="fmri">fMRI 与脑网络</option><option value="sleep-eeg">睡眠 EEG</option><option value="other">其他研究</option></select></label>
 </div>
-<div class="intake-actions"><button id="intake-create" disabled="">查重并建立草稿</button><label class="intake-file">继续编辑 JSON 草稿<input id="intake-import" type="file" accept=".json,application/json"></label></div>
+<div class="intake-actions"><button id="intake-create" disabled="">查重并建立草稿</button><label class="intake-file">打开草稿（.json）<input id="intake-import" type="file" accept=".json,application/json"></label></div>
 <details><summary>从本机 PDF 提取文字</summary>
 <p>PDF 留在浏览器，不上传。提取的文字和数值只是待核线索；扫描件需先做文字识别。</p>
 <label>选择 PDF<input id="intake-pdf" type="file" accept=".pdf,application/pdf"></label>
@@ -396,8 +396,8 @@ ul.task-list li input[type="checkbox"] {
 <details id="intake-mentions"><summary>PDF 待核线索</summary><p id="intake-scope"></p><div id="intake-mention-list"></div><button id="intake-more" hidden="">再显示 30 条</button></details>
 <label>自己的整理备注（只保存在 JSON 草稿）<textarea id="intake-notes" rows="4"></textarea></label>
 <h2 class="anchored">4. 保存，稍后继续</h2>
-<p>JSON 保留全部编辑和待核线索，可重新导入。论文笔记为 QMD 草稿；核对后由维护者加入正式库。此页不自动发布；本机保存由上方选项控制。</p>
-<div class="intake-actions"><button id="intake-json">下载可编辑 JSON</button><button id="intake-qmd">下载论文笔记 QMD</button></div>
+<p>导出草稿，稍后可以重新打开继续编辑。也可导出笔记模板，交给维护者核对后入库。</p>
+<div class="intake-actions"><button id="intake-json">导出草稿（.json）</button><button id="intake-qmd">导出笔记模板（.qmd）</button></div>
 <p>含 PDF 摘录的 JSON 请保存在自己的文件夹。公开笔记中不自动写入 PDF 文字、文件路径或私人备注。</p>
 </section>
 </div>

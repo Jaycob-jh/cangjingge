@@ -67,3 +67,5 @@ body.quarto-dark {
 .quarto-dark .tp-table tbody th:first-child {background:var(--night-panel) !important}
 .quarto-dark .tp-table thead th:first-child {background:#30465d !important}
 .quarto-dark .parameter-compact-evidence>summary {color:var(--night-link) !important}
+
+body.quarto-dark .navbar .quarto-color-scheme-toggle,body.quarto-dark .navbar .quarto-color-scheme-toggle .bi{color:#f1f6ff;opacity:1}

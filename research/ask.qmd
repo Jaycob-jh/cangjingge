@@ -1,5 +1,5 @@
 ---
-title: "找研究结论 · 经颅光刺激"
+title: "证据检索 · 经颅光刺激"
 page-layout: full
 toc: false
 css: [../assets/research-workspace.css, ../assets/evidence-search.css]
@@ -8,7 +8,7 @@ css: [../assets/research-workspace.css, ../assets/evidence-search.css]
 ```{=html}
 <div class="research-tools">
 <nav class="tool-breadcrumb" aria-label="当前位置"><a href="index.html">研究专题</a><span>/</span><a href="tpbm.html">经颅光刺激</a></nav>
-<header class="tool-header"><div><p class="tool-eyebrow">经颅光刺激 · 研究工具</p><h1>查经颅光刺激证据</h1><ol class="tool-steps" aria-label="使用步骤"><li>输入研究问题；</li><li>查看结果与原文出处；</li><li>调整条件，或加入对比。</li></ol></div><nav class="tool-tabs" aria-label="研究工具"><a href="tpbm-parameters.html">找实验参数</a><a href="ask.html" aria-current="page">找研究结论</a><a href="tpbm-compare.html">对比论文</a></nav></header>
+<header class="tool-header"><div><p class="tool-eyebrow">经颅光刺激 · 研究工具</p><h1>证据检索</h1><ol class="tool-steps" aria-label="使用步骤"><li>输入研究问题；</li><li>查看结果与原文出处；</li><li>调整条件，或加入对比。</li></ol></div><nav class="tool-tabs" aria-label="研究工具"><a href="tpbm-parameters.html">实验参数</a><a href="ask.html" aria-current="page">证据检索</a><a href="tpbm-compare.html">研究对比</a></nav></header>
 
 <section class="tool-query-panel">
 <form id="evidence-form"><label for="evidence-question">你想弄清什么？</label><div class="tool-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="evidence-question" maxlength="400" placeholder="例如：健康人右额照 1064 nm、8 分钟，哪些研究有假刺激？"><button type="submit" class="tool-primary">查找证据</button></div></form>

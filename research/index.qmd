@@ -66,7 +66,7 @@ page-layout: full
 
 ## 比较经颅光刺激研究
 
-[按靶点、波长或剂量查证据](tpbm-parameters.qmd) · [对比研究](tpbm-compare.qmd) · [按问题读论文](tpbm-questions.qmd)
+[按靶点、波长或剂量查证据](tpbm-parameters.qmd) · [研究对比](tpbm-compare.qmd) · [按问题读论文](tpbm-questions.qmd)
 
 ## 研究发展史
 

@@ -11,7 +11,7 @@ title-block-banner: false
 
 查神经调控论文和经颅光刺激实验参数，也能按研究问题找相关的公开论文。
 
-[查文献](library/index.qmd){.btn .btn-primary}
+[文献库](library/index.qmd){.btn .btn-primary}
 [查实验参数](research/tpbm-parameters.qmd){.btn .btn-outline-secondary}
 :::
 
@@ -32,7 +32,7 @@ Li 等 · *Brain Stimulation* · 2024
 
 :::: {.zk-grid .zk-home-links}
 ::: {.zk-card}
-### [查光刺激证据](research/ask.qmd)
+### [光刺激证据](research/ask.qmd)
 输入经颅光刺激问题，查实验组、研究结果和原文出处。
 :::
 

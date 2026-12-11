@@ -1,5 +1,5 @@
 ---
-title: "找实验参数 · 经颅光刺激"
+title: "实验参数 · 经颅光刺激"
 page-layout: full
 toc: false
 css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
@@ -8,7 +8,7 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
 ```{=html}
 <div class="research-tools">
 <nav class="tool-breadcrumb" aria-label="当前位置"><a href="index.html">研究专题</a><span>/</span><a href="tpbm.html">经颅光刺激</a></nav>
-<header class="tool-header"><div><p class="tool-eyebrow">经颅光刺激 · 研究工具</p><h1>找实验参数</h1><ol class="tool-steps" aria-label="使用步骤"><li>输入研究条件，或按需添加筛选项；</li><li>查看匹配实验组，核对参数与原文图表；</li><li>将实验组加入对比，逐项比较参数与出处。</li></ol></div><nav class="tool-tabs" aria-label="研究工具"><a href="tpbm-parameters.html" aria-current="page">找实验参数</a><a href="ask.html">找研究结论</a><a href="tpbm-compare.html">对比论文</a></nav></header>
+<header class="tool-header"><div><p class="tool-eyebrow">经颅光刺激 · 研究工具</p><h1>实验参数</h1><ol class="tool-steps" aria-label="使用步骤"><li>输入研究条件，或按需添加筛选项；</li><li>查看匹配实验组，核对参数与原文图表；</li><li>将实验组加入对比，逐项比较参数与出处。</li></ol></div><nav class="tool-tabs" aria-label="研究工具"><a href="tpbm-parameters.html" aria-current="page">实验参数</a><a href="ask.html">证据检索</a><a href="tpbm-compare.html">研究对比</a></nav></header>
 
 <section id="parameter-search" aria-label="参数查证">
   <section class="tool-query-panel" aria-label="查找研究">
@@ -43,7 +43,7 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
       <header class="tool-results-header"><div><p class="tool-eyebrow">按实验组浏览</p><h2>匹配的研究</h2></div><div class="parameter-results-tools"><label for="parameter-sort">排序</label><select id="parameter-sort"><option value="relevance">相关度</option><option value="year-desc">年份：新到旧</option><option value="year-asc">年份：旧到新</option><option value="wave-asc">波长：低到高</option><option value="wave-desc">波长：高到低</option><option value="irradiance-asc">辐照度：低到高</option><option value="dose-asc">能量密度：低到高</option><option value="duration-asc">照射时长：短到长</option><option value="verification">核验状态：已核在前</option></select><div id="parameter-view-toggle" class="parameter-view-toggle" role="group" aria-label="结果显示方式"><button type="button" data-parameter-view="table" aria-pressed="false">紧凑表格</button><button type="button" data-parameter-view="cards" aria-pressed="true">研究卡片</button></div><a href="#parameter-help" class="tool-help-link">参数怎么看？</a></div></header>
       <div id="parameter-filter-chips"></div><p id="parameter-status" role="status">正在载入研究……</p>
       <section id="parameter-overview" class="parameter-overview" aria-labelledby="parameter-overview-title">
-        <h2 id="parameter-overview-title">光刺激参数分布</h2>
+        <h2 id="parameter-overview-title">参数分布图</h2>
         <div class="overview-controls"></div>
         <p class="overview-count" aria-live="polite">正在载入参数分布……</p>
         <p class="overview-legend">蓝色＝人体，棕色＝动物，紫色＝细胞，灰色＝其他或重叠。绿环标记有实测温度。桌面可拖框筛选。</p>

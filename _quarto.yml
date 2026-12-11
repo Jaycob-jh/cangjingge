@@ -63,15 +63,15 @@ website:
     left:
       - text: "首页"
         href: index.qmd
-      - text: "查文献"
+      - text: "文献库"
         href: library/index.qmd
-      - text: "查光刺激证据"
+      - text: "光刺激证据"
         href: research/ask.qmd
       - text: "论文笔记"
         href: notes/index.qmd
       - text: "研究专题"
         href: research/index.qmd
-      - text: "团队与贡献"
+      - text: "团队与共建"
         menu:
           - text: "成员"
             href: people/index.qmd
