@@ -163,7 +163,7 @@ function download(format){if(!draft)return;const json=format==='json',blob=new B
 $('intake-json').onclick=()=>download('json');$('intake-qmd').onclick=()=>download('qmd');
 try{[catalog,studies,links]=await Promise.all(['catalog.json','tpbm-studies.json','reading-links.json'].map(async file=>{const r=await fetch(new URL(file,import.meta.url));if(!r.ok)throw Error('书目加载失败，请刷新重试。');return r.json();}));const params=new URLSearchParams(location.search);
  const record=catalog.records.find(r=>r.id===params.get('id')||r.aliases?.includes(params.get('id')));
- $('intake-doi').value=record?.doi||params.get('doi')||'';
- $('intake-title').value=record?.title||'';
+ $('intake-doi').value ||= record?.doi||params.get('doi')||'';
+ $('intake-title').value ||= record?.title||'';
  if(record&&!record.topics.includes('02.04')) $('intake-domain').value='other';
  $('intake-create').disabled=false;try{store=createDraftStore(window.localStorage,importDraft);showCopy(store.load());}catch(e){savingFailed(e);if(store){try{localToken=store.token();$('intake-forget').disabled=localToken===null;}catch{}}}status('输入 DOI 或题名，开始整理；也可以继续编辑已有 JSON 草稿。');}catch(e){error(e);}
