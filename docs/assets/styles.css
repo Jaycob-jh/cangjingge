@@ -569,10 +569,25 @@ main.content .btn-outline-primary {
 .record-citations button,.extra-topics summary {background:var(--zk-tint);color:var(--zk-ink);border:1px solid var(--zk-border);border-radius:.4rem;padding:.25rem .6rem;cursor:pointer}
 .extra-topics[open] {flex-basis:100%}
 .extra-topics[open] a {display:inline-block;margin:.25rem}
-.form-select {appearance:none}
+main.content select, #intake-app select {
+  appearance:none;
+  background-image:var(--site-select-arrow) !important;
+  background-repeat:no-repeat !important;
+  background-position:right .65rem center !important;
+  background-size:14px 14px !important;
+  padding-inline-end:2rem !important;
+}
+body {
+  --site-select-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='m2 5 5 5 5-5' fill='none' stroke='%23344e70' stroke-width='1.7'/%3E%3C/svg%3E");
+}
+body.quarto-dark {
+  --site-select-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='m2 5 5 5 5-5' fill='none' stroke='%23edf2f7' stroke-width='1.7'/%3E%3C/svg%3E");
+}
 .quarto-listing .listing-category,.quarto-title .quarto-category {text-transform:none}
 .quarto-listing-container-grid .listing-item-img-placeholder {display:none}
 
 .library-category {display:inline-block;padding:.16rem .5rem;border:1px solid var(--zk-border);border-radius:.4rem;font-size:.8rem}
 .list-citation-tools {display:inline-block;vertical-align:top}
 .list-citation-tools summary {cursor:pointer}
+
+.catalog-search-status {padding:.2rem 1rem .45rem;color:var(--zk-muted);font-size:.84rem}

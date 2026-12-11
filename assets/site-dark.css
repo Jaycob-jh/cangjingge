@@ -27,7 +27,7 @@ body.quarto-dark {
 }
 .quarto-dark :is(.navbar,.page-footer,.nav-footer,.hero-section,.zk-home-reading,.zk-catalog-controls,
 .zk-card,.zk-feature-topic,.card,.zk-pi-feature,.zk-member-card,.zk-profile-hero,.zk-profile-section,
-.zk-steps,.zk-related-reading,.catalog-external,.catalog-help,.catalog-evidence,.catalog-evidence article,
+.zk-related-reading,.catalog-external,.catalog-help,.catalog-evidence,.catalog-evidence article,
 .tool-tabs,.tool-query-panel,.tool-filter-panel,.tool-search-row,.parameter-condition,.parameter-view-toggle,
 .protocol-check,.selection-tray,.parameter-results-grid article,.tool-help,.record-highlights,
 .record-fields,.record-details,.record-highlights>div,.tp-filters,.tp-card,.tp-tray,.tp-panel,.tp-comparison,
@@ -55,3 +55,15 @@ body.quarto-dark {
 .quarto-dark :is(.tp-mobile-compare summary,.parameter-compact-status,.parameter-compact-status.pending,.parameter-compact-status.partial,.catalog-evidence button,.record-source-note,.tool-context-note>span) {
   background:var(--night-raised) !important; color:var(--night-ink) !important;
 }
+
+.quarto-dark :is(#quarto-header .quarto-navigation-tool,#quarto-search svg,.navbar .nav-link,.navbar .navbar-brand) {
+  color:var(--night-ink) !important;
+}
+.quarto-dark .evidence-refinements a {
+  background:var(--night-raised);border-color:var(--night-line);
+}
+.quarto-dark .zk-steps li::marker {color:var(--night-link)}
+.quarto-dark .tp-table thead th {background:var(--night-raised) !important}
+.quarto-dark .tp-table tbody th:first-child {background:var(--night-panel) !important}
+.quarto-dark .tp-table thead th:first-child {background:#30465d !important}
+.quarto-dark .parameter-compact-evidence>summary {color:var(--night-link) !important}

@@ -32,7 +32,7 @@ Li 等 · *Brain Stimulation* · 2024
 
 :::: {.zk-grid .zk-home-links}
 ::: {.zk-card}
-### [查研究证据](research/ask.qmd)
+### [查光刺激证据](research/ask.qmd)
 输入经颅光刺激问题，查实验组、研究结果和原文出处。
 :::
 

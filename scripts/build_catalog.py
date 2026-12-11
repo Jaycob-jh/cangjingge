@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Publish only the curated catalog schema; source provenance and merge statistics stay outside Git."""
 from pathlib import Path
-import argparse, hashlib, json, re
+import argparse, hashlib, html, json, re
 from literature_common import normalize_doi
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -105,8 +105,71 @@ async function loadQuartoSearchData() {""")
                 if (request !== catalogSearchRequest) return [];
                 return readSearchData().then(fuse => fuseSearch(query, fuse, fuseSearchOptions));
               });""")
+    script = script.replace(
+        'getSources({ state, setContext, setActiveItemId, refresh }) {\n      return [',
+        'getSources({ state, setContext, setActiveItemId, refresh }) {\n      const sources = [', 1)
+    script = script.replace('      ];\n    },\n  });', """      ];
+      if (quartoSearchOptions.algolia) return sources;
+      const [pages] = sources;
+      const header = label => ({items, createElement}) => items.length
+        ? createElement("div", {class: "search-result-header"}, label)
+        : null;
+      const noResults = () => null;
+      const papers = {
+        ...pages,
+        sourceId: "catalog",
+        async getItems({query}) {
+          if (!query?.trim()) return [];
+          await readSearchData();
+          return matchCatalogPapers(query);
+        },
+        templates: {...pages.templates, header: header("文献库匹配"), noResults}
+      };
+      pages.templates = {...pages.templates, header: header("专题与笔记"), noResults};
+      return [papers, pages];
+    },
+  });""", 1)
+    script = script.replace('      lastState = state;', """      lastState = state;
+      const form = document.querySelector(".aa-DetachedContainer .aa-Form, #quarto-search .aa-Form");
+      if (form) {
+        let status = form.parentElement.querySelector(".catalog-search-status");
+        if (!status) {
+          status = document.createElement("div");
+          status.className = "catalog-search-status";
+          status.setAttribute("role", "status");
+          form.after(status);
+        }
+        const waiting = state.status === "loading" || state.status === "stalled";
+        const found = state.collections?.some(group => group.items.length);
+        status.textContent = state.query?.trim() && (waiting || !found)
+          ? (waiting ? "正在查找论文、专题与笔记…" : "暂无直接匹配，可到完整目录继续查找。")
+          : "";
+        status.hidden = !status.textContent;
+      }""", 1)
+    script = script.replace('          fuse.add(searchDoc);', """          if (searchDoc.objectID?.startsWith("catalog:")) catalogRows.push(searchDoc);
+          else fuse.add(searchDoc);""", 1)
+    if 'async getItems({query})' not in script or 'catalogRows.push(searchDoc)' not in script:
+        raise ValueError('Quarto search bundle changed. Check the catalog results integration.')
     script += """
 let catalogSearchRequest = 0;
+const catalogRows = [];
+function matchCatalogPapers(query) {
+  const terms = query.normalize("NFKC").toLowerCase().trim().split(/\\s+/);
+  const matches = [];
+  for (const paper of catalogRows) {
+    const title = paper.title.normalize("NFKC").toLowerCase();
+    const text = paper.text.normalize("NFKC").toLowerCase();
+    if (terms.every(term => title.includes(term) || text.includes(term))) {
+      matches.push({paper, score: terms.filter(term => title.includes(term)).length});
+    }
+  }
+  matches.sort((a, b) => b.score - a.score);
+  return matches.slice(0, 6).map(({paper}) => ({
+    ...paper,
+    href: paper.href + "&q=" + encodeURIComponent(query),
+    text: highlightMatch(query, paper.text)
+  }));
+}
 const catalogRevision = "REVISION";
 async function fetchCatalogIndex(path) {
   const url = new URL(path, location.href);
@@ -134,7 +197,7 @@ def extend_search():
     path=ROOT/'docs/search.json'
     index=json.loads(path.read_text(encoding='utf-8'))
     index=[r for r in index if not str(r.get('objectID','')).startswith('catalog:')
-           and str(r.get('href','')).split('#')[0]!='library/record.html']
+           and not str(r.get('href','')).startswith('library/record.html')]
     topics={t['id']:t['name'] for t in catalog['topics']}
     pages = {row['href']: row for row in index}
     count=0
@@ -150,6 +213,12 @@ def extend_search():
           'title':r['title'],'section':'','text':' · '.join(str(x) for x in
           [*r['authors'],r['journal'],r['year'],r.get('doi'),label,*[topics[t] for t in r['topics']]] if x)})
         count+=1
+    for row in index:
+        for field in ('title', 'section', 'text'):
+            if isinstance(row.get(field), str):
+                plain = re.sub(r'</?(?:sup|sub|em|i|strong|b|span)(?:\s[^>]*)?>',
+                               '', html.unescape(row[field]), flags=re.I)
+                row[field] = html.escape(plain, quote=False) if field == 'text' else plain
     path.write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     prepare_quarto_search(path)
     print(f'全站搜索已加入 {count} 条目录文献；保留原有卡片、札记与专题索引。')

@@ -374,9 +374,9 @@ function renderList(target, rows, limit, more, allowCompare) {
     const region=node('div');region.className='parameter-compact-table-wrap';region.tabIndex=0;region.setAttribute('role','region');region.setAttribute('aria-label','参数结果表，可横向滚动');
     const table=node('table');table.className='parameter-compact-table';
     const columns=[
-      ['Target','靶点',''],['Wavelength_nm','波长',' nm'],['Light_Mode','出光方式',''],['Power_mW','功率',' mW'],
+      ['Target','靶点',''],['Wavelength_nm','波长',' nm'],
       ['Irradiance_mW_cm2','辐照度',' mW/cm²'],['Fluence_J_cm2','能量密度',' J/cm²'],['Duration_min','照射时长',''],
-      ['_course','疗程与次数',''],['Behavioral_Outcome','结果',''],
+      ['_course','疗程与次数',''],
     ];
     const head=node('thead'),header=node('tr');
     for(const label of ['研究 · 实验组',...columns.map(column=>column[1]),...(allowCompare?['操作']:[])]){const th=node('th',label);th.scope='col';header.append(th);}
@@ -384,17 +384,17 @@ function renderList(target, rows, limit, more, allowCompare) {
     const body=node('tbody');
     const displayValue=(row,field,suffix='')=>{
       const entries=field==='_course'
-        ? row.entries.filter(item=>['Sessions_Per_Week','Sessions_Per_Day','Course_Weeks','Total_Sessions','Session_Count_Basis','Completed_Sessions_Mean','Completed_Sessions_SD','Protocol_Note','Completion_Summary','Treatment_Interval'].includes(item.field))
+        ? row.entries.filter(item=>['Sessions_Per_Week','Sessions_Per_Day','Course_Weeks','Total_Sessions','Completed_Sessions_Mean'].includes(item.field))
         : row.entries.filter(item=>item.field===field);
       const cell=node('td');
-      if(!entries.length){cell.textContent='未记录';return cell;}
+      if(!entries.length){cell.textContent=field==='_course'?'见本组详情':'未记录';return cell;}
       for(const item of entries){
         const block=node('div');block.className='parameter-compact-value';
         const value=courseValue(item)+(field==='Duration_min'?'':suffix);
         const anchor=link(value,sourceURL(item,row.paper));anchor.className='record-source';anchor.target='_blank';anchor.rel='noopener';anchor.title=item.where||'原文定位';block.append(anchor);
         if(field==='_course'){
-          const label={Sessions_Per_Week:'每周次数',Sessions_Per_Day:'每日次数',Course_Weeks:'持续周期',Total_Sessions:'总次数',Session_Count_Basis:'次数口径',Completed_Sessions_Mean:'实际完成均值',Completed_Sessions_SD:'实际完成标准差',Protocol_Note:'方案 / 阶段说明',Completion_Summary:'实际完成情况',Treatment_Interval:'照射间隔'}[item.field];
-          if(label)block.prepend(node('small',label+' · '));
+          const label={Sessions_Per_Week:'每周次数',Sessions_Per_Day:'每日次数',Course_Weeks:'持续周期',Total_Sessions:'总次数',Completed_Sessions_Mean:'实际完成均值'}[item.field];
+          if(label)block.prepend(node('small',label));
         }
         if(item.kind!=='Direct'||item.pending||item.source_review_required)block.append(node('small',item.pending||item.source_review_required?'待核':({Converted:'换算值',Calculated:'计算值'}[item.kind]||'')));
         cell.append(block);
@@ -408,7 +408,7 @@ function renderList(target, rows, limit, more, allowCompare) {
       const evidenceStatus=row.pending?'待核':row.hasPending?'含待核证据':'已核参数';
       first.append(node('span',evidenceStatus,'parameter-compact-status '+(row.pending?'pending':row.hasPending?'partial':'verified')));
       const allFields=node('details');allFields.className='parameter-compact-evidence';
-      allFields.append(node('summary','查看本组全部参数和原文出处'),evidence(row));first.append(allFields);
+      allFields.append(node('summary','组别详情、疗程与出处'),evidence(row));first.append(allFields);
       tr.append(first);
       for(const[field,,suffix]of columns)tr.append(displayValue(row,field,suffix));
       if(allowCompare){const actions=node('td');if(row.pending)actions.textContent='先核对来源';else{actions.append(comparisonActions(row));}tr.append(actions);}

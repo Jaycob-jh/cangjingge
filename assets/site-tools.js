@@ -25,6 +25,12 @@
   for (const option of document.querySelectorAll('.quarto-listing-sort option[data-direction]')) {
     if (option.value === 'listing-date-sort') option.textContent = option.dataset.direction === 'asc' ? '日期从早到晚' : '日期从晚到早';
   }
+  if (document.querySelector('main.zk-team-page h1')) {
+    document.querySelector('#title-block-header')?.remove();
+  }
+  for (const date of document.querySelectorAll('#listing-notes .listing-date')) {
+    date.prepend('笔记于 ');
+  }
   if (location.pathname.includes('/library/papers/')) {
     import(new URL('assets/citations.mjs', root)).then(async ({loadCatalog, citationTools, recordStage}) => {
       const record = (await loadCatalog()).records.find(r => r.curated_path && location.pathname.endsWith('/library/' + r.curated_path));

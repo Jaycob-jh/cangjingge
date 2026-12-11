@@ -139,6 +139,22 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
       showCopyLink(state.query, quartoSearchOptions);
 
       lastState = state;
+      const form = document.querySelector(".aa-DetachedContainer .aa-Form, #quarto-search .aa-Form");
+      if (form) {
+        let status = form.parentElement.querySelector(".catalog-search-status");
+        if (!status) {
+          status = document.createElement("div");
+          status.className = "catalog-search-status";
+          status.setAttribute("role", "status");
+          form.after(status);
+        }
+        const waiting = state.status === "loading" || state.status === "stalled";
+        const found = state.collections?.some(group => group.items.length);
+        status.textContent = state.query?.trim() && (waiting || !found)
+          ? (waiting ? "正在查找论文、专题与笔记…" : "暂无直接匹配，可到完整目录继续查找。")
+          : "";
+        status.hidden = !status.textContent;
+      }
     },
     reshape({ sources, state }) {
       return sources.map((source) => {
@@ -264,7 +280,7 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
       },
     },
     getSources({ state, setContext, setActiveItemId, refresh }) {
-      return [
+      const sources = [
         {
           sourceId: "documents",
           getItemUrl({ item }) {
@@ -386,6 +402,24 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
           },
         },
       ];
+      if (quartoSearchOptions.algolia) return sources;
+      const [pages] = sources;
+      const header = label => ({items, createElement}) => items.length
+        ? createElement("div", {class: "search-result-header"}, label)
+        : null;
+      const noResults = () => null;
+      const papers = {
+        ...pages,
+        sourceId: "catalog",
+        async getItems({query}) {
+          if (!query?.trim()) return [];
+          await readSearchData();
+          return matchCatalogPapers(query);
+        },
+        templates: {...pages.templates, header: header("文献库匹配"), noResults}
+      };
+      pages.templates = {...pages.templates, header: header("专题与笔记"), noResults};
+      return [papers, pages];
     },
   });
 
@@ -740,7 +774,8 @@ async function loadQuartoSearchData() {
     if (response.status == 200) {
       return response.json().then(function (searchDocs) {
         searchDocs.forEach(function (searchDoc) {
-          fuse.add(searchDoc);
+          if (searchDoc.objectID?.startsWith("catalog:")) catalogRows.push(searchDoc);
+          else fuse.add(searchDoc);
         });
         fuseIndex = fuse;
         return fuseIndex;
@@ -1469,7 +1504,25 @@ async function fuseSearch(query, fuse, fuseOptions) {
 }
 
 let catalogSearchRequest = 0;
-const catalogRevision = "cdbe9d0bdd85b4d2";
+const catalogRows = [];
+function matchCatalogPapers(query) {
+  const terms = query.normalize("NFKC").toLowerCase().trim().split(/\s+/);
+  const matches = [];
+  for (const paper of catalogRows) {
+    const title = paper.title.normalize("NFKC").toLowerCase();
+    const text = paper.text.normalize("NFKC").toLowerCase();
+    if (terms.every(term => title.includes(term) || text.includes(term))) {
+      matches.push({paper, score: terms.filter(term => title.includes(term)).length});
+    }
+  }
+  matches.sort((a, b) => b.score - a.score);
+  return matches.slice(0, 6).map(({paper}) => ({
+    ...paper,
+    href: paper.href + "&q=" + encodeURIComponent(query),
+    text: highlightMatch(query, paper.text)
+  }));
+}
+const catalogRevision = "471a331b28acc372";
 async function fetchCatalogIndex(path) {
   const url = new URL(path, location.href);
   let cache;
