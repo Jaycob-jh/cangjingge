@@ -42,6 +42,17 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
     <section class="parameter-main" aria-label="检索结果">
       <header class="tool-results-header"><div><p class="tool-eyebrow">按实验组浏览</p><h2>匹配的研究</h2></div><div class="parameter-results-tools"><label for="parameter-sort">排序</label><select id="parameter-sort"><option value="relevance">相关度</option><option value="year-desc">年份：新到旧</option><option value="year-asc">年份：旧到新</option><option value="wave-asc">波长：低到高</option><option value="wave-desc">波长：高到低</option><option value="irradiance-asc">辐照度：低到高</option><option value="dose-asc">能量密度：低到高</option><option value="duration-asc">照射时长：短到长</option><option value="verification">核验状态：已核在前</option></select><div id="parameter-view-toggle" class="parameter-view-toggle" role="group" aria-label="结果显示方式"><button type="button" data-parameter-view="table" aria-pressed="false">紧凑表格</button><button type="button" data-parameter-view="cards" aria-pressed="true">研究卡片</button></div><a href="#parameter-help" class="tool-help-link">参数怎么看？</a></div></header>
       <div id="parameter-filter-chips"></div><p id="parameter-status" role="status">正在载入研究……</p>
+      <section id="parameter-overview" class="parameter-overview" aria-labelledby="parameter-overview-title">
+        <h2 id="parameter-overview-title">光刺激参数分布</h2>
+        <div class="overview-controls"></div>
+        <p class="overview-count" aria-live="polite">正在载入参数分布……</p>
+        <p class="overview-legend">蓝色＝人体，棕色＝动物，紫色＝细胞，灰色＝其他或重叠。绿环标记有实测温度。桌面可拖框筛选。</p>
+        <div class="overview-chart" aria-hidden="true"></div>
+        <form class="overview-range" aria-label="用数值范围筛选下方结果"><button type="submit">应用范围</button><button class="overview-clear" type="button">恢复结果</button></form>
+        <p class="overview-feedback" role="status"></p>
+        <label class="overview-choice-label">查看点位与原文<select class="overview-choice" disabled></select></label>
+        <div class="overview-evidence" aria-live="polite"></div>
+      </section>
       <div id="parameter-results"></div>
       <section id="parameter-scope-hints" aria-label="文献中的参数线索"></section>
       <details id="parameter-pending" class="tool-pending"><summary>待核证据</summary><div></div></details>
@@ -49,5 +60,5 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
   </div>
   <details id="parameter-help" class="tool-help"><summary>参数、疗程与原文定位怎么看？</summary><ol class="zk-steps" aria-label="使用步骤"><li>展开实验组，查看参数、治疗阶段和出处；</li><li>按每周次数、周数或总次数筛选，区分方案与实际完成；</li><li>在“参数口径”中选择峰值或平均值、头皮或脑内剂量、点亮或运行时间。</li></ol></details>
 </section></div>
-<script type="module" src="../assets/tpbm-parameters.js?v=20261211-polish"></script>
+<script type="module" src="../assets/tpbm-parameters.js?v=20261211-overview"></script>
 ```

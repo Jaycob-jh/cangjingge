@@ -1,3 +1,4 @@
+import {mountParameterOverview} from "./tpbm-overview.mjs?v=20261211-overview";
 import {recordBadges,recordHighlights,recordFields,recordComparison,sourceURL} from './research-ui.mjs?v=20261202-field-links';
 import {parameterExclusion,courseNumeric,courseSelectors,composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261202-field-links';
 import {scopeOptions,scopedCardHints} from './parameter-scope.mjs?v=20261202-wavelength';
@@ -437,6 +438,7 @@ function renderList(target, rows, limit, more, allowCompare) {
     button.type='button';button.onclick=more;target.append(button);
   }
 }
+const overview = mountParameterOverview($("parameter-overview"), {refresh, sourceURL, rowTitle, comparisonActions});
 function render() {
   syncConditionEditor();
   if (!data) return;
@@ -492,6 +494,7 @@ function render() {
     rows.sort((a,b) => Number(waitingKeys.has(a.key)) - Number(waitingKeys.has(b.key)) || relevance(a,b));
     for (const row of rows) row.hasPending = waitingKeys.has(row.key);
   } else rows.sort(relevance);
+  const displayed = overview.render(rows);
   $('parameter-status').textContent = invalid.length
     ? '请修正数值范围：' + invalid.map(key=>numeric[key][0]).join('、')
     : resultSort==='verification'
@@ -502,7 +505,8 @@ function render() {
   const hintBox=$('parameter-scope-hints');hintBox.replaceChildren();
   if(hints.length){hintBox.append(node('h2','文献中的参数说明 · '+hints.length+' 条'),node('p','以下按文献列出，尚未拆成独立实验组。请按出处核对具体条件。'));for(const hint of hints.slice(0,12)){const card=node('article');card.append(node('h3',hint.study.title_zh||hint.study.title),node('p',hint.text));if(hint.source)card.append(link(hint.source.label,hint.source.url),' · ');card.append(link('研究详情','../library/tpbm/'+hint.study.id+'.html'),' · ',link('加入研究对比','tpbm-compare.html?selected='+encodeURIComponent(hint.study.id)));hintBox.append(card);}}
   const results = $('parameter-results');
-  renderList(results, rows, offset, () => {offset+=20;render();},true);
+  renderList(results, displayed, offset, () => {offset+=20;render();},true);
+  if (rows.length && !displayed.length) results.append(node('p','图中所选范围没有匹配的实验组。'));
   const excluded = parameterExclusion(data, filters.paper);
   if (excluded) {
     results.replaceChildren(node('p','这篇论文不纳入经颅光刺激参数比较。'+excluded.reason),
@@ -580,7 +584,7 @@ function refresh(submittedQuery) {
 }
 form.addEventListener('input', refresh);
 form.addEventListener('reset', () => setTimeout(() => {
-  visibleConditions.clear();$('parameter-prompt').value='';status.textContent='';refresh('');
+  visibleConditions.clear();overview.reset();$('parameter-prompt').value='';status.textContent='';refresh('');
 },0));
 form.addEventListener('submit', event => event.preventDefault());
 $('parameter-prompt').value ||= new URL(location.href).searchParams.get('query')?.slice(0,400)||'';

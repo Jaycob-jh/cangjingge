@@ -134,3 +134,39 @@
 .parameter-compact-table th:last-child {width:116px}
 .parameter-compact-table .record-actions button {max-width:100%;white-space:normal}
 .parameter-compact-table th:first-child .record-fields {margin-bottom:0}
+
+.parameter-overview{margin:1rem 0;padding:clamp(.8rem,2vw,1.3rem);border:1px solid var(--tool-line);border-radius:12px;background:var(--tool-tint)}
+.parameter-overview h2{margin:0 0 .6rem;font-size:1.2rem}
+.overview-controls,.overview-range{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.65rem;margin:.55rem 0}
+.overview-controls label,.overview-range label{display:grid;gap:.18rem;flex:1 1 8rem;min-width:0;font-size:.85rem}
+.overview-range input{width:100%}
+.overview-range button{flex:0 1 auto}
+.overview-count,.overview-feedback,.overview-legend{font-size:.84rem;color:var(--tool-muted);margin:.45rem 0}
+.overview-feedback:empty,.overview-evidence:empty{display:none}
+.overview-chart{padding-left:3.4rem}
+.overview-plot{position:relative;height:clamp(11rem,24vw,18rem);margin:8px 12px 0 0;border:1px solid var(--tool-line);border-radius:8px;background:repeating-linear-gradient(to right,transparent 0 calc(20% - 1px),var(--tool-line) calc(20% - 1px) 20%),repeating-linear-gradient(to top,transparent 0 calc(20% - 1px),var(--tool-line) calc(20% - 1px) 20%);cursor:crosshair;user-select:none}
+.overview-x-title,.overview-y-title{font-size:.8rem;color:var(--tool-muted)}
+.overview-x-title{text-align:center;margin:1.25rem 0 .4rem}
+.overview-y-title{margin-left:-3.4rem}
+.overview-x-tick,.overview-y-tick{position:absolute;font-size:11px;white-space:nowrap;color:var(--tool-muted);pointer-events:none}
+.overview-x-tick{top:100%;transform:translateX(-50%);margin-top:3px}
+.overview-y-tick{right:100%;transform:translateY(50%);margin-right:6px}
+.research-tools .overview-dot{--point:#5c6571;position:absolute;z-index:1;transform:translate(-50%,50%);min-width:0;min-height:0;width:14px;height:14px;padding:0;border:1px solid white;border-radius:50%;color:white;background:var(--point);line-height:1;font-size:9px;font-weight:700}
+.research-tools .overview-dot[data-subject="人体"]{--point:#2563a4}
+.research-tools .overview-dot[data-subject="动物"]{--point:#996022}
+.research-tools .overview-dot[data-subject="细胞"]{--point:#7270a2}
+.research-tools .overview-dot[data-thermal="Measured"]{box-shadow:0 0 0 2px #008d77}
+.research-tools .overview-dot[data-thermal="pending"]{outline:1px dashed #b16b16;outline-offset:1px}
+.research-tools .overview-dot[data-multiple="true"]{width:20px;height:20px;--point:#41506b}
+.research-tools .overview-dot:hover{z-index:3;scale:1.2}
+.overview-dot.is-outside{opacity:.25}
+.overview-brush{position:absolute;z-index:2;pointer-events:none;border:1px solid #2983bc;background:#2983bc32}
+.overview-choice-label{display:grid;gap:.25rem;font-size:.85rem;font-weight:650;min-width:0}
+.overview-choice{width:100%;min-width:0;text-overflow:ellipsis}
+.overview-evidence{margin-top:.65rem;padding:.75rem;border:1px solid var(--tool-line);border-radius:8px;overflow-wrap:anywhere}
+.overview-evidence h3{font-size:1rem;margin:.1rem 0 .35rem}
+.overview-evidence p{margin:0 0 .35rem;font-size:.85rem}
+.overview-sources{display:flex;gap:.4rem .8rem;flex-wrap:wrap;font-size:.85rem}
+.overview-evidence .record-actions{margin-top:.5rem}
+body.quarto-dark #parameter-overview .overview-dot{background-color:var(--point)!important;color:white!important;border-color:#e8eef4!important}
+@media(max-width:600px){.overview-chart{padding-left:2.9rem}.overview-y-title{margin-left:-2.9rem}.overview-controls label,.overview-range label{flex-basis:calc(50% - .65rem)}.overview-controls select,.overview-range input,.overview-choice{font-size:16px}}
