@@ -92,7 +92,7 @@
       if (record.doi) detail.append(link("DOI: " + record.doi, doiUrl(record.doi)));
       const pmid = record.pmid || extractPubmedIds(record.url)[0];
       if (pmid) {
-        const pubmed = link('PubMed ' + pmid, 'https://pubmed.ncbi.nlm.nih.gov/' + pmid + '/');
+        const pubmed = link('PubMed 题录与摘要 · ' + pmid, 'https://pubmed.ncbi.nlm.nih.gov/' + pmid + '/');
         if (record.doi) detail.append(' · ');
         detail.append(pubmed);
       }
@@ -103,6 +103,37 @@
       if (record.doi) intake.set('doi',record.doi);
       detail.append(link('整理这篇论文 · 补充实验参数', '../research/reading-intake.html?' + intake));
       if (record.abstract) detail.append(node('h2','原文摘要'),node('p',record.abstract));
+      else {
+        const directory=async path=>{
+          const response=await fetch(new URL('catalog-abstracts/'+path,scriptURL));
+          if(!response.ok)throw Error('摘要暂未载入');
+          return response.json();
+        };
+        directory('index.json').then(index=>{
+          const shard=index[record.id];
+          if(!/^[0-9a-f]$/.test(shard||''))return;
+          const panel=node('details'),toggle=node('summary','查看原文摘要'),body=node('div');
+          panel.append(toggle,body);detail.append(panel);
+          let loading=false;
+          panel.addEventListener('toggle',async ()=>{
+            if(!panel.open||loading)return;
+            loading=true;
+            body.textContent='正在载入摘要……';
+            try {
+              const item=(await directory(shard+'.json'))[record.id];
+              if(item?.doi!==record.doi.toLowerCase())throw Error('摘要身份不符');
+              const paragraphs=item.text.split('\n\n').map(text=>node('p',text));
+              const attribution=node('p','作者：'+item.authors.join('、')+' · ');
+              attribution.append(link('开放全文','https://pmc.ncbi.nlm.nih.gov/articles/'+item.pmcid+'/'),
+                ' · ',link('转载许可',item.license));
+              body.replaceChildren(...paragraphs,attribution);
+            } catch {
+              body.textContent='摘要暂未载入，可稍后重试或打开 PubMed。';
+              loading=false;
+            }
+          });
+        }).catch(()=>{});
+      }
       if (record.summary) detail.append(node("h2", "阅读摘要"), node("p", record.summary));
       if (record.curated_path) detail.append(link("阅读已整理卡片", record.curated_path));
       if (reading.records[record.id]?.length) {

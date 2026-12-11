@@ -14,6 +14,7 @@ project:
     - "assets/topic-updates.js"
     - "assets/topic-updates.json"
     - "assets/catalog.json"
+    - "assets/catalog-abstracts/*.json"
     - "assets/reading-links.js"
     - "assets/reading-links.json"
     - "assets/tpbm-compare.js"
