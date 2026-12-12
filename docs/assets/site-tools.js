@@ -1,5 +1,6 @@
 (() => {
   const root = new URL('../', document.currentScript.src);
+  import(new URL('assets/language.mjs',root)).catch(()=>console.warn('Language switch unavailable'));
   import(new URL('assets/reading-basket.mjs',root)).then(({mountBasket,basketButton})=>{
     mountBasket();
     function addButton(target, scope) {

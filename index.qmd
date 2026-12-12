@@ -2,68 +2,66 @@
 title: "藏经阁 Cangjingge"
 page-layout: full
 toc: false
-title-block-banner: false
+title-block-style: none
+css: assets/home.css
 ---
 
-::::: {.hero-section .zk-home-lead}
-::: {.zk-home-intro}
-# 神经调控文献库
-
-输入题名、DOI 或实验条件，查论文和原文图表。
-
 ```{=html}
-<form id="home-search" class="home-search" action="library/index.html" role="search">
+<div class="atlas-home">
+<div class="zk-home-lead">
+  <div class="atlas-shell atlas-hero">
+    <section class="atlas-copy">
+      <div class="atlas-kicker" lang="en"><span></span>NEUROMODULATION</div>
+      <h1>神经调控文献库</h1>
+      <p class="atlas-deck">查论文、比较实验参数，追溯到原文图表。</p>
+      <form id="home-search" class="home-search" action="library/index.html" role="search">
   <div class="home-modes" role="group" aria-label="检索范围">
     <button type="button" data-route="auto" aria-pressed="true">自动识别</button>
     <button type="button" data-route="library" aria-pressed="false">文献库</button>
     <button type="button" data-route="params" aria-pressed="false">实验参数</button>
     <button type="button" data-route="ask" aria-pressed="false">光刺激证据</button>
   </div>
-  <div class="home-entry"><input type="search" aria-label="搜索文献与实验条件" name="query" required maxlength="400" placeholder="试试「健康成人右额 1064 nm」"><button type="submit" class="btn btn-primary">检索</button></div>
+  <div class="home-entry"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5 5"/></svg><input type="search" aria-label="搜索文献与实验条件" name="query" required maxlength="400" placeholder="输入题名、DOI 或实验条件"><button type="submit" class="btn btn-primary">检索</button></div>
   <div class="home-samples"><a href="library/index.html?query=tPBM">经颅光刺激</a><a href="research/tpbm-parameters.html?query=1064nm">1064 nm</a><a href="research/ask.html?query=808nm有没有测温">808 nm 测温</a><a href="research/ask.html?query=40Hz和连续光相比哪种更能改善睡眠">睡眠与脉冲光</a></div>
 </form>
-<div id="home-counts" class="home-counts"></div>
+      <div id="home-counts" class="home-counts"></div>
+    </section>
+    <div class="atlas-scene">
+      <div class="brain-stage">
+        <img src="assets/cortex.webp" width="1080" height="900" alt="大脑皮层三维示意，光点与连线为装饰" fetchpriority="high">
+        <canvas id="atlas-cortex" aria-hidden="true"></canvas>
+        <canvas id="atlas-signal" aria-hidden="true"></canvas>
+      </div>
+      <div class="scene-meta"><a href="assets/cortex-source.txt" title="查看模型来源">皮层示意 · fsaverage</a><button type="button" id="atlas-motion" aria-label="暂停动画" hidden><svg width="12" height="12" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M3 2h3v10H3zM8 2h3v10H8z"/></svg></button></div>
+    </div>
+  </div>
+</div>
+<div class="atlas-shell atlas-body">
+<nav class="atlas-tools" aria-label="常用研究工具">
+<a href="research/tpbm-parameters.html"><span class="atlas-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M4 3v17h17"/><circle cx="9" cy="13" r="1.4"/><circle cx="12" cy="7" r="1.4"/><circle cx="17" cy="11" r="1.4"/><circle cx="20" cy="4" r="1.4"/></svg></span><span><strong>实验参数</strong><small>查照射方案与剂量分布</small></span></a>
+<a href="research/tpbm-compare.html"><span class="atlas-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16M3 9h18M6 13h3m6 0h3m-12 3h3m6 0h3"/></svg></span><span><strong>研究对比</strong><small>并排看方法、对照与结果</small></span></a>
+<a href="notes/questions.html"><span class="atlas-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5Q16 3 12 6v14M5 9l4 .5M5 13l4 .5M15 9.5l4-.5m-4 4.5 4-.5"/></svg></span><span><strong>按问题读</strong><small>围绕一个问题，串读四篇论文</small></span></a>
+<a href="research/index.html"><span class="atlas-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><circle cx="5" cy="7" r="2.6"/><circle cx="18" cy="5" r="2.6"/><circle cx="13" cy="18" r="3.3"/><path d="m7.6 6.6 7.8-1.2M6.5 9l4.5 6m3.2 0 3-7.6"/></svg></span><span><strong>研究专题</strong><small>从机制、剂量到临床研究</small></span></a>
+
+</nav>
+<div class="atlas-columns">
+<section class="atlas-feed">
+  <header><h2>最近导读</h2><a href="notes/index.html">全部论文笔记</a></header>
+  <div id="home-recent"></div>
+  <a href="notes/questions.html" class="atlas-more">查看历期导读</a>
+</section>
+<section class="atlas-subjects">
+  <header><h2>研究方向</h2><a href="research/history.html">研究发展史</a></header>
+  <div><a href="research/tpbm.html"><span>经颅光刺激</span><i>tPBM</i></a><a href="research/tpbm-parameters.html#target-panel">头皮点位图</a></div>
+  <div><a href="library/index.html?topic=02&amp;subtopic=02.02"><span>经颅磁刺激</span><i>TMS</i></a><a href="research/history-tms.html">发展史</a></div>
+  <div><a href="library/index.html?topic=02&amp;subtopic=02.03"><span>经颅电刺激</span><i>tES</i></a><a href="research/history-tes.html">发展史</a></div>
+  <div><a href="research/history-brain-networks.html"><span>fMRI 与脑网络</span></a><a href="notes/index.html#category=fMRI%20脑网络">论文笔记</a></div>
+  <div><a href="research/eeg-cognition.html"><span>脑电与认知</span><i>EEG</i></a></div>
+</section>
+</div>
+<p class="atlas-join">有新论文或发现错误？<a href="join/index.html">补充文献与纠错</a></p>
+</div>
+</div>
 <script type="module" src="assets/home-search.mjs"></script>
+<script type="module" src="assets/cortex.mjs"></script>
 ```
-
-:::
-
-::: {.zk-home-reading}
-## 最近导读
-
-```{=html}
-<div id="home-recent"></div>
-```
-
-[按问题读](notes/questions.qmd) · [研究对比](research/tpbm-compare.qmd)
-:::
-:::::
-
-## 快速开始
-
-:::: {.zk-grid .zk-home-links}
-::: {.zk-card}
-### [实验参数与分布图](research/tpbm-parameters.qmd)
-按波长、剂量和疗程找实验组，核对原文出处。
-:::
-
-::: {.zk-card}
-### [读论文笔记](notes/index.qmd)
-看论文怎么做、发现了什么，以及结果对应的图表。
-:::
-
-::: {.zk-card}
-### [研究专题](research/index.qmd)
-按问题读论文，例如光如何进入脑组织、怎样评估升温。
-:::
-::::
-
-## 按方向浏览
-
-- [经颅光刺激](research/tpbm.qmd) · 查实验组参数、原文图表，比较照射方案。
-- [经颅磁刺激](research/history-tms.qmd) · 从运动诱发电位、TBS 读到临床靶点。[浏览磁刺激文献](library/index.html?topic=02&subtopic=02.02)
-- [经颅电刺激](research/history-tes.qmd) · 读直流、交流刺激和电场研究。[浏览电刺激文献](library/index.html?topic=02&subtopic=02.03)
-- [fMRI 与脑网络](research/history-brain-networks.qmd) · 读网络发现史和[单篇笔记](notes/index.html#category=fMRI%20脑网络)。
-- [脑电与认知](research/eeg-cognition.qmd) · 读注意、运动想象与脑电解码研究。
-
-有论文、笔记或勘误想分享？[查看提交方式](join/index.qmd)。

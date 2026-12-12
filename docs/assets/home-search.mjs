@@ -18,7 +18,7 @@ export function destination(raw) {
 if(typeof document!=='undefined'){
   const form=document.getElementById('home-search');
   const input=form.elements.query;
-  if(matchMedia('(max-width:540px)').matches)input.placeholder='右额 1064 nm';
+  if(matchMedia('(max-width:540px)').matches)input.placeholder='题名、DOI 或实验条件';
   const tabs=form.querySelectorAll('[data-route]');
   const bySite=document.createElement('a');
   bySite.href=routes.params+'#target-panel';
@@ -38,11 +38,13 @@ if(typeof document!=='undefined'){
   };
   // Only an explicit save writes a query. Store no destination URL, HTML or account data.
   const saved=document.createElement('details');
-  const heading=document.createElement('summary');heading.textContent='保存或重用检索';
+  const heading=document.createElement('summary');heading.textContent='保存检索';
   const save=document.createElement('button');save.type='button';save.textContent='保存当前检索';
   const hint=document.createElement('small');hint.textContent='仅保存在此浏览器，共用电脑请勿保存私人内容。';
   const list=document.createElement('div');
-  saved.className='home-saved';saved.append(heading,save,hint,list);form.after(saved);
+  const popover=document.createElement('div');popover.className='saved-popover';
+  popover.append(save,hint,list);
+  saved.className='home-saved';saved.append(heading,popover);form.querySelector('.home-modes').after(saved);
   const key='cangjingge-searches-v1';
   function update(change){
     try{
@@ -61,15 +63,27 @@ if(typeof document!=='undefined'){
       }
     }catch{hint.textContent='此浏览器暂时无法保存检索。';}
   }
+  document.addEventListener('pointerdown',event=>{
+    if(saved.open&&!saved.contains(event.target))saved.open=false;
+  });
+  saved.onkeydown=event=>{
+    if(event.key==='Escape'){saved.open=false;heading.focus();}
+  };
   saved.ontoggle=()=>{if(saved.open)update();};
   save.onclick=()=>{
     const q=input.value.trim();
-    if(!q){input.focus();return;}
+    if(!q){saved.open=false;input.focus();return;}
     update(items=>[{q,scope},...items.filter(v=>v.q!==q||v.scope!==scope)]);
   };
   function add(id,href,label){
     const link=document.createElement('a');
-    link.href=href;link.textContent=label;document.getElementById(id).append(link);
+    link.href=href;link.textContent=label;
+    if(id==='home-counts'){
+      const digits=label.split(' ')[0];
+      const count=document.createElement('b');count.textContent=digits;
+      link.replaceChildren(count,label.slice(digits.length));
+    }
+    document.getElementById(id).append(link);
     return link;
   }
   try{

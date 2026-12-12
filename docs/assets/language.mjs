@@ -1,0 +1,712 @@
+// Chinese UI text | English UI text
+const labels=new Map(`首页|Home
+文献库|Library
+光刺激证据|tPBM evidence
+论文笔记|Paper notes
+研究专题|Topics
+团队与贡献|Community
+团队成员|Team
+学术成果|Publications
+补充文献与纠错|Contribute or report an error
+搜索|Search
+取消|Cancel
+清除|Clear
+关闭|Close
+搜索题名、作者或 DOI|Search by title, author or DOI
+展开或折叠导航栏|Toggle navigation
+切换深色模式|Toggle dark mode
+GitHub 仓库|GitHub repository
+回到顶部|Back to top
+目录|Contents
+神经调控文献库|Neuromodulation Library
+查论文、比较实验参数，追溯到原文图表。|Find papers, compare protocols and check the original figures.
+检索范围|Search scope
+自动识别|Auto
+实验参数|Parameters
+保存检索|Saved searches
+保存当前检索|Save this search
+仅保存在此浏览器，共用电脑请勿保存私人内容。|Saved in this browser only. Avoid saving private searches on shared devices.
+此浏览器暂时无法保存检索。|This browser could not save your search.
+搜索文献与实验条件|Search papers and experiment settings
+输入题名、DOI 或实验条件|Enter a title, DOI or protocol
+题名、DOI 或实验条件|Title, DOI or protocol
+试试「健康成人右额 1064 nm」|Try “1064 nm”
+题名、作者、DOI 或 PMID|Title, author, DOI or PMID
+波长、剂量、实验对象或疗程|Wavelength, dose or schedule
+例如，808 nm 有没有测温？|Try “808 nm”
+检索|Search
+经颅光刺激|Transcranial photobiomodulation
+808 nm 测温|808 nm & heat
+睡眠与脉冲光|Pulsed light & sleep
+按头皮点位查|Scalp map
+篇文献|papers
+篇有参数|with parameters
+篇可对比|to compare
+皮层示意 · fsaverage|Cortical model · fsaverage
+查看模型来源|Model credits
+暂停动画|Pause animation
+播放动画|Play animation
+大脑皮层三维示意，光点与连线为装饰|3D model of the cortex with illustrative lights and connections
+查照射方案与剂量分布|Explore dose distributions
+研究对比|Compare studies
+并排看方法、对照与结果|See methods and outcomes
+按问题读|Reading guides
+围绕一个问题，串读四篇论文|One question, four papers
+从机制、剂量到临床研究|From mechanisms to trials
+最近导读|Latest guides
+全部论文笔记|All notes
+查看历期导读|All reading guides
+研究方向|Research areas
+研究发展史|Research timelines
+头皮点位图|Scalp map
+经颅磁刺激|Transcranial magnetic stimulation
+经颅电刺激|Transcranial electrical stimulation
+发展史|Timeline
+fMRI 与脑网络|fMRI and brain networks
+脑电与认知|EEG and cognition
+有新论文或发现错误？|Found a paper or spotted an error?
+帕金森病光刺激试验里，走得更快和站得更稳是同一件事吗？|In Parkinson’s light therapy trials, do faster walking and better balance go together?
+已有抑郁干预时，怎么测出加做光刺激的额外收益？|How can we measure what light stimulation adds to depression treatment?
+从一个研究问题出发，对照四篇论文。|Explore one research question through four papers.
+暂存|Save
+已暂存|Saved
+暂存篮|Saved
+移除|Remove
+文献暂存篮|Saved papers
+分享的文献|Shared papers
+暂存篮里还没有可显示的文献。|No papers saved yet.
+勾选最多 5 篇已有参数卡的论文，带入研究对比。|Select up to five papers with parameter cards to compare.
+已从暂存篮移除。|Removed from saved papers.
+已加入暂存篮。|Paper saved.
+文献分享链接|Share link
+复制分享链接|Copy share link
+将分享文献存入本机|Save these papers on this device
+按主题查找论文、书籍和报告|Browse papers, books and reports by topic
+完整文献目录|All references
+按实验条件查光刺激参数|Search by stimulation parameters
+检索文献|Search the library
+题名、作者、期刊、年份、DOI、PMID 或文献 ID|Title, author, DOI or PMID
+全部方向|All areas
+细分主题|Subtopic
+全部细分主题|All subtopics
+阅读进度|Reading progress
+全部进度|Any stage
+用途与笔记|Use and notes
+全部|All
+文献合集|Collection
+全部合集|All sets
+排序方式|Sort by
+年份从新到旧|Newest first
+年份从旧到新|Oldest first
+日期从早到晚|Oldest first
+日期从晚到早|Newest first
+在公开数据库继续查|Search public databases
+按实验参数查|Search by parameters
+经颅光刺激文献|tPBM papers
+热安全文献|Thermal safety papers
+按问题读光刺激研究|tPBM reading guides
+目录怎么用|Library guide
+清空筛选|Reset filters
+清除筛选|Reset filters
+上一页|Previous
+下一页|Next
+引用这篇文献|Cite
+参数与图表|Parameters and figures
+加入对比|Compare
+论文解读|Paper notes
+阅读笔记|Notes
+已编目|Catalogued
+摘要已读|Abstract read
+全文已读|Full text read
+精读完成|Reviewed in depth
+方法参考|Methods reference
+有论文笔记|Has notes
+读论文时记下的问题、方法和结果|Research questions, methods and findings
+最近更新|Recent updates
+下方按日期列出单篇笔记。想把几篇论文放在一起读，可按研究问题浏览。|Browse individual notes by date or read several papers on one question.
+按研究问题浏览|Browse by question
+筛选|Filter
+笔记于|Notes from
+围绕实验问题并读经颅光刺激论文和 fMRI 与脑网络研究。|Read tPBM and fMRI studies together, one experimental question at a time.
+返回论文笔记|Back to notes
+刺激参数与剂量|Stimulation and dose
+脑活动与脑网络|Brain activity and networks
+认知与睡眠|Cognition and sleep
+安全与临床转化|Safety and clinical translation
+光怎样进入脑组织？波长和脉冲怎么选？怎样测量脑活动、升温和睡眠？|How does light reach the brain? Explore wavelength, pulsing, brain activity, heating and sleep.
+查看光刺激总览|tPBM overview
+浏览光刺激文献|Browse tPBM papers
+经颅光刺激专题|tPBM topics
+热效应与假刺激|Heating and sham controls
+查看温升、温热感觉和匹配对照，比较照光与加热的结果。|Compare light and heat using temperature readings, perceived warmth and matched controls.
+波长与光穿透|Wavelength and penetration
+按波长、组织和个体头部结构，查进入脑内的光。|Explore how wavelength, tissue and anatomy affect light penetration.
+脉冲频率与占空比|Pulse frequency and duty cycle
+并排查看频率、占空比、连续光与脉冲光的实验。|Compare continuous and pulsed light across frequencies and duty cycles.
+剂量与疗程|Dose and schedule
+从单次照射到重复疗程，核对功率、时长、次数和随访。|Check power, duration, session count and follow-up.
+睡眠与经颅光刺激|Sleep and tPBM
+按刺激时相查睡眠量表、体动和夜间脑电研究。|Explore sleep scales, actigraphy and overnight EEG by stimulation timing.
+其他专题|More topics
+查论文|Find papers
+个体化脑网络与神经调控|Personalized networks and neuromodulation
+成员的期刊论文与预印本|Journal articles and preprints by the team
+检索成果|Find publications
+题名、作者、期刊或 DOI|Title, author, journal or DOI
+成员|Member
+全部成员|All members
+发表状态|Publication status
+全部状态|All statuses
+预印本|Preprint
+已发表|Published
+文献与相关笔记|Paper and notes
+推荐一篇论文|Suggest a paper
+自己整理 DOI 或 PDF，下载可编辑草稿|Start from a DOI or PDF and download an editable draft
+分享笔记或指出错误|Share notes or report an error
+在 GitHub 提交建议|Suggest a change on GitHub
+查看仓库和贡献模板|Repository and templates
+分享笔记时，写明论文题名，并标出讨论的页码、图号或表号。纠错请附页面链接和建议改法。|Include the paper title and relevant pages, figures or tables. For corrections, share the page link and suggested wording.
+证据检索 · 经颅光刺激|tPBM evidence search
+经颅光刺激 · 研究工具|tPBM research tools
+证据检索|Evidence search
+你想弄清什么？|What are you looking for?
+例如：健康人右额照 1064 nm、8 分钟，哪些研究有假刺激？|Try 808 nm or a sample
+查找证据|Find evidence
+每周两次照射|Twice a week
+50% 占空比|50% duty cycle
+比较照射次数|Compare session counts
+比较两套参数|Compare protocols
+本机模型辅助|On-device model
+可选|Optional
+原文支持的内容|Source evidence
+研究与证据|Studies and evidence
+改用参数筛选|Filter by parameters
+输入研究问题，或选一个例子。|Enter a research question in Chinese or choose an example.
+这些结果怎样用？|How to read these results
+实验参数 · 经颅光刺激|tPBM parameters
+按实验条件、PMID 或 DOI 查找|Search by protocol, PMID or DOI
+例如：健康成人，右额，1064 nm，8分钟，有假刺激|Try 1064 nm or a DOI
+查找研究|Find studies
+右额 · 1064 nm|Right forehead · 1064 nm
+810 nm · 头部与腹部照射|810 nm · head and abdomen
+每周2次 · 8周|Twice weekly · 8 weeks
+动物 · 七天疗程|Animals · 7 days
+按头皮点位和实验方法筛选|Filter by scalp location and method
+逐项核对实验方案|Review protocol details
+组合检索条件|Combine filters
+添加条件|Add filter
+选择需要的条件…|Choose a filter…
+＋ 波长|+ Wavelength
+＋ 剂量|+ Dose
+＋ 每周次数|+ Sessions per week
+＋ 测温|+ Temperature
+可添加波长、剂量、疗程等条件，也可直接在上方输入一句话。|Add filters for wavelength, dose or schedule, or use the search box above.
+对象|Population
+不限|Any
+人体|Human
+动物|Animal
+细胞|Cell
+尸体组织|Cadaver
+离体|Ex vivo
+仿真|Simulation
+健康状态|Health status
+健康|Healthy
+疾病|Clinical
+混合|Mixed
+光模式|Light mode
+连续光|Continuous
+脉冲光|Pulsed
+对照|Control
+假刺激|Sham
+真刺激|Active
+主动对照|Active control
+热对照|Heat control
+无处理|Untreated
+无对照|No control
+其他对照|Other control
+靶点|Target
+题名 / DOI / PMID|Title / DOI / PMID
+波长 · nm|Wavelength · nm
+如 8–10、>=10、<=20|e.g. 8–10, >=10, <=20
+能量密度 · J/cm²|Fluence · J/cm²
+时间 · 分钟|Time · min
+疗程与治疗阶段|Schedule and phases
+总次数口径|Session counts
+方案规定|Planned
+实际完成|Completed
+照射组别|Study arm
+总次数|Total sessions
+每周次数|Sessions per week
+每日次数|Sessions per day
+持续 · 周（本方案或阶段）|Duration · weeks
+频率、占空比与功率|Frequency, duty cycle and power
+功率 · mW|Power · mW
+辐照度 · mW/cm²|Irradiance · mW/cm²
+脉冲频率 · Hz|Frequency · Hz
+占空比 · %|Duty cycle · %
+光斑 · cm²|Spot area · cm²
+测温与数值口径|Temperature and measurement types
+点位或部位|Site or region
+实验方法|Method
+测温记录|Temperature
+记录测温|Temperature recorded
+测量位置|Measurement site
+查看结果|Show results
+清空条件|Reset filters
+按实验组浏览|Browse by study arm
+匹配的研究|Matching studies
+排序|Sort
+相关度|Relevance
+紧凑表格|Table
+研究卡片|Cards
+参数怎么看？|Reading the parameters
+参数分布图与实验计算器|Parameter map and calculator
+参数分布图|Parameter map
+标出我的实验参数|Plot my protocol
+纵轴|Y-axis
+辐照度（mW/cm²）|Irradiance (mW/cm²)
+全部测温状态|All temperature records
+全部测量位置|All sites
+研究对比 · 经颅光刺激|Compare tPBM studies
+按整篇研究比较设计与结论。需要对到某个实验组或治疗阶段？|Compare designs and findings across papers. For individual arms or phases,
+查看实验参数|see parameters
+搜索研究|Search studies
+作者、题名、DOI、参数或结果|Author, title or DOI
+研究问题|Research question
+研究类型|Study type
+波长（nm）|Wavelength (nm)
+观察指标|Outcomes
+出光方式|Light mode
+方法记录|Methods
+研究分布 · 按波长和研究对象选论文|Browse by wavelength and population
+查看对比|View comparison
+已选研究|Selected studies
+在下方选择研究，选中后即可比较参数、对照和结果。|Choose studies below to compare parameters, controls and outcomes.
+参数卡|Parameter card
+光在脑组织里怎么传播，照射条件怎样影响研究结果|How light travels through tissue and how exposure affects results
+查看热效应与热安全文献|Thermal effects and safety
+按问题读论文|Reading guides
+光能到达哪里？|Where does the light reach?
+波长和脉冲怎么选？|Which wavelength and pulse pattern?
+期刊原文|Original article
+下载 BibTeX|Download BibTeX
+下载 RIS|Download RIS
+按主题查找更多文献|Browse the library by topic
+比较经颅光刺激研究|Compare tPBM studies
+按靶点、波长或剂量查证据|Search by target, wavelength or dose
+读研究发展史|Explore research timelines
+· 经颅光刺激、电刺激、磁刺激、睡眠脑电与脑功能网络|· tPBM, tES, TMS, sleep EEG and brain networks
+· 单脉冲、重复刺激与脑网络靶点。|· Single pulses, repetitive stimulation and network targets.
+· 从皮层兴奋性到电场靶向。|· From cortical excitability to electric field targeting.
+· 怎么为不同的人选刺激靶点和频率？|· How can targets and frequencies be personalized?
+· 怎样用脑电研究注意和运动想象？|· How can EEG measure attention and motor imagery?
+没有结果|No results
+没有找到结果|No results
+阅读导引|Reading guide
+文献记录|Paper record
+相关论文|Related papers
+相关笔记|Related notes
+返回文献库|Back to library
+论文录入助手|Paper intake
+引用|Cite
+复制链接|Copy link
+复制引用|Copy citation
+返回|Back
+研究兴趣|Research interests
+研究方向与经历|Research and experience
+个人简介|Profile
+论文与预印本|Papers and preprints
+返回团队成员|Back to team
+课题组负责人|Principal investigator
+神经调控与脑刺激|Neuromodulation and brain stimulation
+脑影像、计算与方法|Neuroimaging and methods
+睡眠与昼夜节律|Sleep and circadian rhythms
+动物模型与跨物种转化|Animal models and translation
+调控靶点、闭环与个体化|Targets and personalized stimulation
+经颅光生物调节（tPBM）|Transcranial photobiomodulation (tPBM)
+经颅磁刺激（TMS/TBS）|Magnetic stimulation (TMS/TBS)
+经颅电刺激（tDCS/tACS）|Electrical stimulation (tDCS/tACS)
+临床疗效与康复|Clinical outcomes and rehabilitation
+脑网络分析方法|Network analysis
+脑网络与连接组学专题|Brain networks and connectomics
+默认模式网络（DMN）|Default mode network (DMN)
+参数、剂量、安全与机制|Parameters, dose, safety and mechanisms
+已复制|Copied
+摘要|Abstract
+方法|Methods
+结果|Results
+原文|Source
+研究对象|Population
+波长|Wavelength
+剂量|Dose
+记录|Record
+临床|Clinical
+健康人|Healthy participants
+温度|Temperature
+对比|Compare
+全选|Select all
+清空|Clear
+下一步|Next
+查看原文|Original paper
+图表|Figures
+原文图表|Source figures
+展开|Expand
+收起|Collapse
+题名|Title
+作者|Authors
+年份|Year
+期刊|Journal
+摘要笔记|Abstract notes
+主题|Topics
+透射|Transmission
+关闭搜索|Close search
+· 藏经阁|· Cangjingge
+脑网络与连接组学|Brain networks and connectomics
+脑电、脑振荡与源定位|EEG, oscillations and source imaging
+认知、记忆与执行功能|Cognition, memory and executive function
+临床神经精神疾病与康复|Clinical neuroscience and rehabilitation
+生命历程、脑状态与转化研究|Lifespan, brain states and translation
+个体化脑网络与脑图谱|Individual networks and atlases
+功能梯度|Functional gradients
+结构-功能耦合|Structure–function coupling
+脑网络基础|Network fundamentals
+网络控制与认知控制机制|Network control and cognition
+有效连接与因果分析|Effective connectivity and causality
+白质连接与个体化网络（Cui Lab）|White matter and individual networks (Cui Lab)
+超声、DBS与其他调控|Ultrasound, DBS and other techniques
+神经调控与脑网络/成像|Neuromodulation and imaging
+光刺激热效应与热安全|Thermal effects and safety
+EEG/MEG 数据与预处理|EEG/MEG preprocessing
+源定位与电生理连接|Source imaging and connectivity
+神经振荡与频谱|Neural oscillations and spectra
+非周期活动与兴奋/抑制平衡|Aperiodic activity and excitation–inhibition balance
+微状态、ERP与神经标志物|Microstates, ERPs and biomarkers
+记忆、学习与海马|Memory, learning and hippocampus
+执行功能、注意与认知控制|Attention and cognitive control
+情绪、奖赏与社会认知|Emotion, reward and social cognition
+语言、语义与阅读|Language, semantics and reading
+认知的网络与脑刺激机制|Networks, stimulation and cognition
+抑郁、焦虑与双相障碍|Depression, anxiety and bipolar disorder
+精神分裂症、孤独症与 ADHD|Schizophrenia, autism and ADHD
+阿尔茨海默病、帕金森病与认知障碍|Alzheimer’s, Parkinson’s and cognitive impairment
+卒中、脑损伤与神经康复|Stroke, brain injury and rehabilitation
+癫痫、疼痛与其他神经疾病|Epilepsy, pain and other disorders
+MRI采集、预处理与质量控制|MRI acquisition and preprocessing
+静息态指标（ALFF/ReHo等）|Resting-state measures
+机器学习、深度学习与神经解码|Machine learning and neural decoding
+预测、规范模型与个体差异|Prediction, normative models and individual variation
+统计、复现性与开放方法|Statistics and reproducibility
+儿童、青少年与脑发育|Brain development
+衰老与全生命周期|Aging and lifespan
+意识、麻醉与静息脑状态|Consciousness, anesthesia and resting states
+脑淋巴、CSF与代谢清除|Glymphatics, CSF and clearance
+精读已整理|Reviewed in depth
+崔再续实验室论文（Cui Lab）|Cui Lab papers
+题名字母顺序|Title A–Z
+沿用上方关键词，打开数据库检索结果。|Use the current query to search these databases.
+Google 学术|Google Scholar
+输入题名、作者、期刊、年份、DOI、PMID 或文献 ID；|Enter a title, author, journal, year, DOI, PMID or record ID.
+按研究方向、主题或阅读进度筛选；|Filter by topic or reading progress.
+打开文献，查看文献信息、原文和相关笔记。|Open a record for the source and related notes.
+期刊论文 · 已编目|Journal article · Catalogued
+下方按日期列出单篇笔记。想把几篇论文放在一起读，可|Notes are listed by date.
+选主题，或搜索题名与关键词；|Choose a topic or search for a title or keyword.
+打开笔记，读方法和结果；|Open a note for methods and results.
+沿出处查看原文图表。|Check figures and tables at the source.
+默认|Default
+标题|Title
+无匹配项|No matches
+想分享阅读笔记？写清论文问了什么、怎么做、得到了什么结果。关键结果可标注原文页码或图表。|Share the question, methods and results with page or figure numbers.
+查看提交方式|How to contribute
+选择感兴趣的研究问题；|Choose a research question.
+读相关文献和论文笔记；|Read the papers and notes.
+查实验参数，或把研究加入对比。|Check parameters or compare studies.
+输入研究问题；|Enter a research question.
+查看结果与原文出处；|Review the results and sources.
+调整条件，或加入对比。|Refine the filters or compare studies.
+从一个问题开始|Examples
+直接检索无需模型。Qwen只从本次找到的研究中挑选证据，首次约下载 869 MB，耗时取决于网速。刷新后可复用浏览器缓存。|Search works without a model. Optional Qwen runs locally and uses a cached download of about 869 MB.
+用 Qwen 挑选相关证据|Select evidence with Qwen
+展开证据，查看结果和实验组；|Expand a result to see the study arm.
+点出处，核对原文方法或图表；|Follow the source to check methods and figures.
+比较对象、对照、剂量与测量时间。|Compare participants, controls, dose and timing.
+输入研究条件，或按需添加筛选项；|Describe a protocol or add filters.
+查看匹配实验组，核对参数与原文图表；|Check matched arms against the original figures.
+将实验组加入对比，逐项比较参数与出处。|Compare study arms and their sources.
+试一试|Examples
+普通搜索直接可用。Qwen 在浏览器本机解析语句；首次需下载约869 MB，之后复用缓存。需要支持WebGPU的浏览器。|Search works without a model. Qwen requires WebGPU and a cached download of about 869 MB.
+用 Qwen 解析这句话|Parse with Qwen
+左|Left
+右|Right
+照射部位|Site
+额部|Frontal
+背外侧前额叶|Dorsolateral prefrontal cortex
+运动皮层|Motor cortex
+枕部|Occipital
+头盔|Helmet
+鼻内|Intranasal
+实测温度|Temperature measured
+含假刺激对照|Sham control
+波长、辐照度与时长齐全|Wavelength, irradiance and duration reported
+10–20 系统俯视图，鼻尖朝上。数字为去重篇数，含附近、多点和模拟研究。方法可多选，只匹配同组有出处的记录。|10–20 view from above, nose up. Counts include nearby sites, multisite studies and models. Each filter must match the same sourced arm.
+清除图中条件|Clear plot selection
+方案条件|Protocol
+开始核对|Check protocol
+导出核对报告|Export report
+功率位置|Power location
+剂量：平均 / 峰值|Dose type
+功率口径|Power type
+辐照度口径|Irradiance type
+辐照度位置|Irradiance site
+剂量位置|Dose location
+时间口径|Duration type
+测温和假刺激|Temperature and sham
+测温和三项光参数|Temperature and all three parameters
+假刺激和三项光参数|Sham and all three parameters
+测温、假刺激和三项光参数|Temperature, sham and all three parameters
+表面 / 入射处|Surface / incident
+脑内（不限估算/实测）|Intracranial
+估算脑内|Estimated intracranial
+实测脑内|Measured intracranial
+离体颅骨内侧|Inner skull, ex vivo
+平均|Average
+峰值|Peak
+累计点亮|Total light-on time
+设备运行 / 总历时|Total elapsed time
+每个照射点|Per site
+年份：新到旧|Newest first
+年份：旧到新|Oldest first
+波长：低到高|Wavelength ↑
+波长：高到低|Wavelength ↓
+辐照度：低到高|Irradiance ↑
+能量密度：低到高|Fluence ↑
+照射时长：短到长|Duration ↑
+核验状态：已核在前|Verified first
+输入光斑处的入射功率和单次总时长。按均匀光斑计算，峰值模式按矩形脉冲计算。|Enter incident power and session length. Calculations assume a uniform spot and rectangular pulses for peak power.
+功率（mW）|Power (mW)
+功率类型|Power type
+平均功率 / 连续光|Average power / continuous
+矩形脉冲峰值|Rectangular pulse peak
+占空比（%）|Duty cycle (%)
+光斑尺寸|Spot size
+面积（cm²）|Area (cm²)
+圆形直径（cm）|Diameter (cm)
+总时长（分钟）|Total duration (min)
+清空方案|Clear protocol
+能量密度（J/cm²）|Fluence (J/cm²)
+有实测|Measured
+有模拟|Simulated
+测温待核|Pending review
+未记录测温|No temperature record
+表面|Surface
+脑内|Intracranial
+脑内实测|Measured intracranial
+脑内估算|Estimated intracranial
+位置未标|Unspecified
+蓝色＝人体，棕色＝动物，紫色＝细胞，灰色＝其他或重叠。绿环标记有实测温度。桌面可拖框筛选。|Blue: humans. Brown: animals. Purple: cells. Gray: other or overlap. Green rings indicate temperature measurements. Drag to select on desktop.
+辐照度（mW/cm²，对数轴）|Irradiance (mW/cm², log)
+波长下限|Min wavelength
+波长上限|Max wavelength
+纵轴下限|Min Y
+纵轴上限|Max Y
+应用范围|Apply range
+恢复结果|Restore results
+查看点位与原文|Site and source
+选择一个实验组|Select a study arm
+按对象、波长或测量指标筛选研究；|Filter by population, wavelength or outcome.
+选择需要比较的论文，最多5篇；|Select up to five papers.
+并排查看参数、研究设计与结果。|Compare parameters, designs and findings.
+论文对比|Compare papers
+波长与脉冲|Wavelength and pulses
+热效应与对照|Heating and controls
+脑活动与连接|Brain activity and connectivity
+注意与记忆|Attention and memory
+疗程与临床|Treatment and outcomes
+光怎样进入脑内|Light transport
+睡眠与腺苷|Sleep and adenosine
+选择研究问题，打开导读；|Choose a research question.
+按问题比较几篇论文；|Compare papers in a reading guide.
+查原文，或进入对应研究对比。|Read the originals or compare studies.
+按成员、发表状态或关键词筛选；|Filter by member, status or keyword.
+打开原文，或查看文献卡片与笔记；|Open the paper, record or notes.
+在同一条记录中切换预印本和正式版。|Switch between the preprint and published version.
+提供论文题名、DOI 或公开链接；|Include the title, DOI or a public link.
+写一句推荐理由；|Explain why you recommend the paper.
+通过下方 GitHub 入口提交。|Submit via GitHub below.
+选一个专题或实验问题；|Choose a topic or experimental question.
+查相关文献、笔记与参数；|Find papers, notes and parameters.
+加入对比，核对原文方法和图表。|Compare studies and check the original methods and figures.
+© 2026 藏经阁 Cangjingge|© 2026 Cangjingge
+查看藏经阁成员的个人简介、研究兴趣与公开论文。|Explore profiles, research interests and publications.
+查看个人主页|View profile
+博士后|Postdoctoral researcher
+研究生|Graduate students
+博士研究生|PhD student
+参与贡献|Contribute
+通过 GitHub 提交文献、笔记和专题，参与内容维护与修订。|Submit papers, notes or topic updates via GitHub.
+文献卡片|Paper record
+发表版本：|Versions
+输入方案条件，逐组核对参数和出处。标为「本组尚无记录」的条件，可打开原文查看。|Check each study arm against your protocol. Consult the paper for missing values.
+动物研究|Animal studies
+患者|Patients
+计算模型|Computational models
+离体组织|Ex vivo tissue
+人体研究|Human studies
+实测温度（含另组与离体）|Temperature measured, including separate arms or tissue
+温升模拟|Simulated heating
+设备发热或另剂量标定|Device heating or separate calibration
+数字表示论文篇数。一篇论文可以包含多种波长，点击数字筛选。具体实验组请查实验参数。|Select a count to filter papers. A study can use multiple wavelengths. See Parameters for individual arms.
+查看已选对比|View comparison
+未报告|Not reported
+未明确|Unspecified
+其他已标对照|Other controls
+模型|Model
+间歇照射|Intermittent
+连续+脉冲|Continuous and pulsed
+连续光 / 脉冲光|Continuous / pulsed
+全部研究 · 文字目录|All studies
+照光后认知分数升高，怎样判断它比假刺激有效？|Does cognitive improvement exceed the effect of sham stimulation?
+使用步骤|Instructions
+当前位置|Breadcrumbs
+研究工具|Research tools
+参数查证|Parameter search
+试试这些条件|Sample filters
+常用研究工具|Research tools
+论文与笔记|Papers and notes
+参数、疗程与原文定位怎么看？|Reading parameters, schedules and sources
+展开实验组，查看参数、治疗阶段和出处；|Expand an arm to see parameters, phases and sources.
+按每周次数、周数或总次数筛选，区分方案与实际完成；|Filter by frequency, duration or total sessions. Distinguish planned and completed sessions.
+在“参数口径”中选择峰值或平均值、头皮或脑内剂量、点亮或运行时间。|Choose peak or average, scalp or brain dose, and light-on or elapsed time.`.split("\n").map(line=>line.split("|")));
+
+// The source language stays in the document and data files. Localize only public UI.
+const key='cangjingge-ui-language';
+const home=document.querySelector('.atlas-home');
+const toolbar=document.querySelector('#quarto-header .quarto-navbar-tools');
+const root=new URL('../',import.meta.url);
+const page=location.pathname.slice(root.pathname.length).replace(/index\.html$/,'');
+const landing=['','library/','library/record.html','notes/','notes/questions.html','research/','research/tpbm.html','research/ask.html','research/tpbm-parameters.html','research/tpbm-compare.html','research/reading-intake.html','people/','publications/','join/'].includes(page);
+const sourceLang=document.documentElement.lang||'zh';
+const originalTitle=document.title;
+const originals=new WeakMap();
+const fields=['aria-label','placeholder','title','alt'];
+const excluded='.lang-switch,script,style,code,pre,kbd,textarea,[contenteditable],.saved-popover a,.aa-Item,.aa-InputWrapper,.listing-description,.listing-title,.topic-doi,.basket-list a,[translate=no]';
+const chrome='#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools';
+let lang='zh';
+try{if(localStorage.getItem(key)==='en')lang='en';}catch{}
+function english(text,el){
+  if(text==='经颅光刺激'&&el.closest('.home-samples'))return 'tPBM';
+  if(text==='光刺激证据'&&el.closest('.home-modes'))return 'Evidence';
+  if(text==='保存检索'&&el.closest('.home-saved'))return 'Saved';
+  if(text==='文献库'&&el.closest('.home-modes'))return 'Papers';
+  if(text==='研究专题'&&el.closest('.atlas-tools'))return 'Research topics';
+  if(el.closest('.tool-tabs')){
+    if(text==='证据检索')return 'Evidence';
+    if(text==='研究对比')return 'Compare';
+  }
+  if(text==='NEUROMODULATION')return 'RESEARCH COLLECTION';
+  if(text==='题名、DOI 或实验条件')return 'Title or DOI';
+  if(text==='题名、作者、期刊、年份、DOI、PMID 或文献 ID')return 'Title, author or DOI';
+  if(text==='输入题名、DOI 或实验条件')return 'Title, DOI or protocol';
+  if(text==='按研究问题浏览'&&page==='notes/')return ' Browse by question';
+  if(text==='。'&&page==='notes/'&&el.querySelector('a[href*="questions"]'))return '.';
+  if(text==='经颅光刺激'&&el.closest('.tool-breadcrumb'))return 'tPBM';
+  if(text==='经颅光刺激'&&el.closest('.quarto-category,.category'))return 'tPBM';
+  if(el.tagName==='OPTION'){
+    const match=text.match(/^(\d+\.\d+ )?(.+?) ([(][\d,]+[)])$/);
+    if(match&&labels.has(match[2]))return (match[1]||'')+labels.get(match[2])+' '+match[3];
+  }
+  if(labels.has(text))return labels.get(text);
+  if(!/[\u3400-\u9fff]/.test(text))return text;
+  return text
+    .replace(/^已选 (\d+) \/ 5 篇$/,'Selected $1 / 5')
+    .replace(/^([\d,]+) 条记录 · 已标波长 (.+)$/,'$1 records · $2')
+    .replace(/^查看 ([\d,]+) 篇研究$/,'View $1 studies')
+    .replace(/^图中 ([\d,]+) 个实验组 · ([\d,]+) 篇文献。另有 ([\d,]+) 条记录缺少同组、可核对的参数组合。$/,'$1 study arms from $2 papers. Another $3 records lack verified parameter pairs for the same arm.')
+    .replace(/^成员关联：/,'Team member: ')
+    .replace(/^暂存篮（(\d+)）$/,'Saved ($1)')
+    .replace(/^移除检索 (.*)$/,'Remove search $1')
+    .replace(/^在完整文献库中查「(.*)」$/,'Search the library for “$1”')
+    .replace(/^共 ([\d,]+) 条文献$/,'$1 references')
+    .replace(/^(\d+) \/ (\d+) 篇研究 · 全文整理 · 可选 1–5 篇对比$/,'$1 of $2 full-text studies · Compare up to 5')
+    .replace(/^(\d+) 条参数记录 · (\d+) 篇研究$/,'$1 parameter records · $2 studies')
+    .replace(/^研究对比（(\d+ \/ 5)）$/,'Compare ($1)')
+    .replace(/^\+(\d+) 个主题$/,'+$1 topics')
+    .replace(/^暂存：/,'Save: ').replace(/^移除暂存：/,'Unsave: ')
+    .replace(/^(\d+) 项成果 · 已发表 (\d+) · 预印本 (\d+)$/,'$1 works · $2 published · $3 preprints')
+    .replace(/^已发表 (\d{4})$/,'Published $1').replace(/^预印本 (\d{4})$/,'Preprint $1')
+    .replace(/^原文 · DOI:/,'Source · DOI:')
+    .replace(/^(\d+)年(\d+)月(\d+)日$/,(_,y,m,d)=>[y,m.padStart(2,'0'),d.padStart(2,'0')].join('-'));
+}
+// Record the text we wrote. If a component re-renders, its new value takes precedence.
+function localize(node,field=''){
+  const el=field?node:node.parentElement;
+  if(!el||el.closest(excluded))return;
+  const value=field?el.getAttribute(field):node.data;
+  if(!value?.trim())return;
+  const record=originals.get(node);
+  const prev=record?.[field];
+  const source=prev?.written===value?prev.source:value;
+  const trimmed=source.trim();
+  const translated=lang==='en'?english(trimmed,el):trimmed;
+  const next=source.replace(trimmed,()=>translated);
+  if(next===value)return;
+  const memory=record||{};
+  memory[field]={source,written:next};originals.set(node,memory);
+  if(field)el.setAttribute(field,next);
+  else{
+    if(el.tagName==='OPTION'&&!el.hasAttribute('value'))el.value=el.value;
+    node.data=next;
+  }
+}
+function apply(node){
+  if(node.nodeType===3){localize(node);return;}
+  if(node.nodeType!==1||node.matches(excluded))return;
+  for(const attr of fields)if(node.hasAttribute(attr))localize(node,attr);
+  for(const child of node.childNodes)apply(child);
+}
+function eligible(node){
+  const el=node.nodeType===3?node.parentElement:node;
+  return el?.closest?.(chrome)||(landing&&el?.closest?.('main,.zk-team-page'));
+}
+const observer=new MutationObserver(records=>{
+  for(const record of records){
+    if(record.type==='childList'){
+      for(const node of record.addedNodes)if(node.isConnected&&eligible(node))apply(node);
+    }else if(eligible(record.target))localize(record.target,record.attributeName||'');
+  }
+});
+function change(next){
+  observer.disconnect();
+  lang=next;
+  const en=lang==='en';
+  document.documentElement.lang=en?'en':sourceLang;
+  document.documentElement.setAttribute('xml:lang',document.documentElement.lang);
+  document.documentElement.dataset.ui=lang;
+  const title=originalTitle.split(' – ')[0];
+  document.title=en?(home?'Neuromodulation Library · Cangjingge':(labels.get(title)||title)+' · Cangjingge'):originalTitle;
+  for(const button of switcher.children)button.setAttribute('aria-pressed',String(button.lang===lang));
+  document.querySelectorAll(chrome+(landing?',main,.zk-team-page':'')).forEach(apply);
+  if(!landing){
+    document.querySelector('main')?.setAttribute('lang',sourceLang);
+  }
+  if(en)observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:fields,characterData:true});
+}
+const switcher=document.createElement('div');
+switcher.className='lang-switch';switcher.setAttribute('role','group');switcher.setAttribute('aria-label','语言 / Language');
+for(const [code,name,label] of [['zh','中','中文'],['en','EN','English']]){
+  const btn=document.createElement('button');
+  btn.type='button';btn.lang=code;btn.textContent=name;btn.title=label;btn.setAttribute('aria-label',label);
+  btn.onclick=()=>{
+    if(lang===code)return;
+    try{localStorage.setItem(key,code);}catch{}
+    change(code);
+  };
+  switcher.append(btn);
+}
+if(toolbar){
+  toolbar.insertBefore(switcher,toolbar.querySelector('.quarto-color-scheme-toggle'));
+  change(lang);
+  window.addEventListener('pageshow',e=>{
+    if(e.persisted)try{change(localStorage.getItem(key)==='en'?'en':'zh');}catch{}
+  });
+}

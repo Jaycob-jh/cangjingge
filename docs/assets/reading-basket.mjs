@@ -205,7 +205,7 @@ export function mountBasket() {
   if(!navbar)return;
   const brand=document.querySelector('#quarto-header .navbar-title');
   if(brand?.textContent.trim()==='藏经阁 Cangjingge'){
-    brand.replaceChildren('藏经阁',node('span',' Cangjingge','brand-english'));
+    brand.replaceChildren(node('span','藏经阁','brand-zh'),node('span',' Cangjingge','brand-english'));
   }
   const trayButton=control('暂存篮',()=>openBasket(),'basket-toggle');
   dialog=node('dialog',undefined,'basket-dialog');
@@ -217,7 +217,7 @@ export function mountBasket() {
   dialog.append(header,content,message);
   document.body.append(dialog);navbar.prepend(trayButton);
   dialog.addEventListener('close',()=>document.body.append(message));
-  const toggleCount=ids=>{trayButton.textContent='暂存篮（'+ids.length+'）';};
+  const toggleCount=ids=>{trayButton.dataset.count=ids.length;trayButton.textContent='暂存篮（'+ids.length+'）';};
   listeners.add(toggleCount);listeners.add(syncButtons);refresh();
   document.body.append(message);
   const incoming=new URLSearchParams(location.search).get('saved');

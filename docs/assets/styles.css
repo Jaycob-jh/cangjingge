@@ -660,3 +660,93 @@ body.quarto-dark {
   #quarto-header .navbar-toggler{padding-left:.25rem;padding-right:.25rem}
   .home-entry input{font-size:16px}
 }
+
+/* Public language preference. Keep both choices visible at narrow widths. */
+#quarto-header .lang-switch {
+  display:inline-flex; align-items:center; border:1px solid var(--zk-border); border-radius:9px;
+  padding:3px; margin:0 .38rem; gap:2px; flex-shrink:0;
+}
+#quarto-header .lang-switch button {
+  background:none; color:var(--figure-navy); border:0; border-radius:6px; padding:0;
+  font:600 13px/30px "Segoe UI","Microsoft YaHei",sans-serif; min-width:32px;
+}
+#quarto-header .lang-switch button[aria-pressed=true] {background:#174e89;color:#fff}
+#quarto-header .lang-switch button:focus-visible {outline:2px solid currentColor;outline-offset:1px}
+#quarto-header .lang-switch button:hover {text-decoration:underline;text-underline-offset:3px}
+:is(.quarto-dark,body:has(.atlas-home)) #quarto-header .lang-switch {background:#102848;border-color:#89bbda6b}
+:is(.quarto-dark,body:has(.atlas-home)) #quarto-header .lang-switch button {color:#d9e6fa!important;background:transparent!important}
+:is(.quarto-dark,body:has(.atlas-home)) #quarto-header .lang-switch button[aria-pressed=true] {color:#052a3a!important;background:#78ede3!important}
+html[data-ui=en] #quarto-header .nav-link {letter-spacing:0;white-space:nowrap}
+html[data-ui=en] #quarto-header .navbar-title {font-family:Georgia,serif;letter-spacing:.02em;font-size:1.1em}
+html[data-ui=en] #quarto-header .navbar-title .brand-english {font-size:inherit;color:inherit;letter-spacing:inherit}
+html[data-ui=en] main:not(:has(.atlas-home)) :is(button,summary,label,legend) {overflow-wrap:anywhere;line-height:1.4}
+html[data-ui=en] main :is(.form-select,select) {text-overflow:ellipsis}
+@media(max-width:1250px) {
+  #quarto-header .brand-english {display:none}
+  html[data-ui=en] #quarto-header .nav-link {padding-inline:.42rem;font-size:.85rem}
+  #quarto-header .navbar-brand {margin-right:.3rem}
+}
+@media(max-width:1120px) and (min-width:992px) {
+  #quarto-header .nav-link {padding-inline:.38rem}
+  html[data-ui=en] #quarto-header .navbar-brand {font-size:1.03rem}
+  html[data-ui=en] #quarto-header .nav-link {padding-inline:.35rem;font-size:.78rem}
+  #quarto-header .lang-switch {margin-inline:.15rem}
+}
+@media(max-width:760px) {
+  #quarto-header .navbar {padding-inline:0}
+  #quarto-header .navbar-container.container-fluid {padding-inline:12px}
+  #quarto-header .quarto-navbar-tools {gap:4px;margin-inline:0}
+  #quarto-header .lang-switch {margin:0 2px;padding:2px}
+  #quarto-header .lang-switch button {min-width:29px;line-height:30px;font-size:12px}
+  #quarto-header .navbar-brand {margin:0}
+  #quarto-header .basket-toggle {margin:0;padding:.4rem;font-size:.76rem}
+  #quarto-header .navbar-toggler {margin:0;padding:4px;border:none}
+  html[data-ui=en] #quarto-header .navbar-title {font-size:.94em}
+}
+@media(max-width:540px){
+  #quarto-header .basket-toggle {display:inline-flex;align-items:center;justify-content:center;gap:3px;min-height:36px;border:none;padding:0 3px}
+  #quarto-header .basket-toggle::before {content:"";width:18px;height:21px;background:currentColor;clip-path:polygon(8% 4%,92% 4%,92% 96%,50% 72%,8% 96%,8% 4%,17% 12%,17% 81%,50% 62%,83% 81%,83% 12%,17% 12%)}
+  #quarto-header .navbar-brand-container {min-width:0;flex-shrink:0}
+  #quarto-header #quarto-search {width:28px}
+  #quarto-header .quarto-color-scheme-toggle {margin:0!important;padding-inline:1px!important}
+}
+@media(max-width:365px){
+  #quarto-header .lang-switch button {min-width:26px}
+  #quarto-header .quarto-navbar-tools {gap:1px}
+  html[data-ui=en] #quarto-header .navbar-title {font-size:.86em}
+}
+
+html[data-ui=en] #quarto-header .brand-zh {display:none}
+html[data-ui=en] #quarto-header .navbar-title .brand-english {display:inline}
+@media(max-width:540px) {
+  #quarto-header .navbar-container .basket-toggle {font-size:0;gap:0;min-width:30px}
+  #quarto-header .basket-toggle::after {content:attr(data-count);font:600 12px/1 "Segoe UI",sans-serif;margin-left:2px}
+}
+@media(max-width:991px) {
+  #quarto-header .navbar-brand-container {margin-left:6px!important;margin-right:auto!important}
+  #quarto-header #quarto-search {margin-left:6px!important}
+}
+@media(max-width:540px){
+  html[data-ui=en] #quarto-header .navbar-title {font-size:.82em}
+  #quarto-header .navbar-container .navbar-toggler {padding-inline:0}
+  #quarto-header .navbar-container .navbar-brand {margin-right:0}
+}
+html[data-ui=en] .atlas-home #home-recent time {letter-spacing:.03em}
+
+html[data-ui=en] :is(.tool-steps,.zk-steps) li::marker {content:counter(list-item) ". "}
+html[data-ui=en] .research-tools .tool-eyebrow {text-transform:none;letter-spacing:.05em}
+html[data-ui=en] .research-tools .tool-tabs {min-width:0;max-width:100%}
+html[data-ui=en] :is(.tool-header,.zk-catalog-controls)>* {min-width:0}
+html[data-ui=en] main:not(:has(.atlas-home)) :is(.title,h2,h3) {letter-spacing:-.015em;font-family:"Segoe UI",Arial,sans-serif}
+@media(max-width:600px) {
+  html[data-ui=en] .research-tools .tool-tabs {width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+  html[data-ui=en] .research-tools .tool-tabs a {padding:6px 2px;font-size:13px;white-space:normal;text-align:center;line-height:1.2}
+  html[data-ui=en] .research-tools .tool-examples {flex-wrap:wrap;gap:5px;overflow:visible}
+  html[data-ui=en] .research-tools .tool-examples button {padding:6px 9px;white-space:normal;flex-shrink:1;min-width:0}
+  html[data-ui=en] .zk-catalog-controls select {padding-inline:8px 22px;background-position:right 6px center;font-size:14px}
+}
+@media(max-width:365px) {
+  #quarto-header .navbar-container.container-fluid {padding-inline:6px}
+  #quarto-header .navbar-container .navbar-brand {font-size:1.08rem}
+  html[data-ui=en] .zk-catalog-controls {grid-template-columns:1fr}
+}
