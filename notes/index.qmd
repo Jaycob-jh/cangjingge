@@ -25,7 +25,7 @@ listing:
 <div id="notes-topics" class="d-flex flex-wrap gap-2 mb-3" role="group" aria-label="按主题筛选笔记">
   <button type="button" class="btn btn-outline-primary" data-topic="" aria-pressed="true">全部</button>
   <button type="button" class="btn btn-outline-primary" data-topic="经颅光刺激" aria-pressed="false">经颅光刺激</button>
-  <button type="button" class="btn btn-outline-primary" data-topic="fMRI 脑网络" aria-pressed="false">fMRI 脑网络</button>
+  <button type="button" class="btn btn-outline-primary" data-topic="fMRI 脑网络" aria-pressed="false">fMRI 与脑网络</button>
 </div>
 <script>
   const noteTopics = document.querySelectorAll("#notes-topics button");

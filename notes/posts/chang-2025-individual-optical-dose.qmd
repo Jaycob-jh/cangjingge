@@ -12,7 +12,7 @@ Chang 等 · 2025-11-03 上线 · [DOI 10.1364/BOE.570066](https://doi.org/10.13
 
 阅读范围 · Optica 正式版全文，方法 §2.1–2.5、图 1、4、7–8，未取得补充 PDF
 
-[回到本期](../issues/2026-11-17-individual-optical-dose.qmd)
+[所属导读](../issues/2026-11-17-individual-optical-dose.qmd)
 
 ## 怎么做
 

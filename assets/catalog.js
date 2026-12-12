@@ -13,11 +13,12 @@
   try {
     const catalogModule = import(new URL('citations.mjs', scriptURL));
     const readingModule = import(new URL('reading-links.js', scriptURL));
+    const basketModule = import(new URL('reading-basket.mjs', scriptURL));
     const searchModule = import(new URL('catalog-search.mjs', scriptURL));
     const [catalog, reading, {citationTools, recordStage}, {renderReadingLinks},
-      {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery}] = await Promise.all([
+      {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery}, {basketButton}] = await Promise.all([
       catalogModule.then(module => module.loadCatalog()), readingModule.then(module => module.readingIndex),
-      catalogModule, readingModule, searchModule
+      catalogModule, readingModule, searchModule, basketModule
     ]);
     const hasNote = r => reading.records[r.id]?.some(item => item.kind === 'note');
     const stage = r => recordStage(r, reading.records[r.id]);
@@ -90,11 +91,21 @@
       document.querySelector("h1").textContent = record.title;
       document.title = record.title + " – 藏经阁 Cangjingge";
       detail.append(node("p", record.authors.join("; ") || "作者信息整理中"), node("p", citation(record)));
-      detail.append(citationTools(record));
+      const entries=reading.records[record.id]||[];
+      const paths=node('nav',undefined,'record-paths');
+      paths.setAttribute('aria-label','这篇论文的研究资料');
+      for(const [kind,label] of [['parameters','实验组与参数'],['study','参数卡与图表'],['compare','研究对比'],['note','论文笔记']]){
+        const item=entries.find(x=>x.kind===kind);
+        if(item)paths.append(link(label,new URL('../'+item.href,scriptURL).href));
+      }
+      if(paths.childElementCount)detail.append(paths);
+      const citations=citationTools(record);
+      citations.append(basketButton(record));
+      detail.append(citations);
       if (record.doi) detail.append(link("DOI: " + record.doi, doiUrl(record.doi)));
       const pmid = record.pmid || extractPubmedIds(record.url)[0];
       if (pmid) {
-        const pubmed = link('PubMed 题录与摘要 · ' + pmid, 'https://pubmed.ncbi.nlm.nih.gov/' + pmid + '/');
+        const pubmed = link('PubMed 页面 · ' + pmid, 'https://pubmed.ncbi.nlm.nih.gov/' + pmid + '/');
         if (record.doi) detail.append(' · ');
         detail.append(pubmed);
       }
@@ -111,6 +122,25 @@
           if(!response.ok)throw Error('摘要暂未载入');
           return response.json();
         };
+        const digit=record.id.match(/^paper-([0-9a-f])/i)?.[1];
+        const sources=node('div',undefined,'record-public-index');
+        detail.append(sources);
+        if(digit && pmid)directory('info-'+digit+'.json').then(shard=>{
+          const item=shard[record.id];
+          if(!item || String(pmid)!==item.pmid || (record.doi||'').trim().toLowerCase()!==item.doi)return;
+          const labels={'Book Chapter':'书籍章节','Randomized Controlled Trial':'随机对照试验','Clinical Trial':'临床试验',
+            'Meta-Analysis':'荟萃分析','Review':'综述','Systematic Review':'系统综述',
+            'Comparative Study':'比较研究','Case Reports':'病例报告','Multicenter Study':'多中心研究',
+            'Controlled Clinical Trial':'对照临床试验','Clinical Trial, Phase II':'Ⅱ 期临床试验',
+            'Clinical Trial, Phase III':'Ⅲ 期临床试验','Preprint':'预印本','Retracted Publication':'已撤稿',
+            'Published Erratum':'勘误','Editorial':'社论','Comment':'评论','Letter':'来信'};
+          if(item.types?.length)sources.append(node('p','PubMed 类型 · '+item.types.map(k=>Object.hasOwn(labels,k)?labels[k]:k).join(' / ')));
+          if(/^PMC[0-9]+$/.test(item.pmcid||''))sources.append(link('PMC 原文 · '+item.pmcid,'https://pmc.ncbi.nlm.nih.gov/articles/'+item.pmcid+'/'));
+          if(item.hasAbstract){
+            if(sources.querySelector('a'))sources.append(' · ');
+            sources.append(link('在 PubMed 读摘要','https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/#abstract'));
+          }
+        }).catch(()=>{ /* The original DOI and PubMed links remain available. */ });
         directory('index.json').then(index=>{
           const shard=index[record.id];
           if(!/^[0-9a-f]$/.test(shard||''))return;
@@ -123,7 +153,7 @@
             body.textContent='正在载入摘要……';
             try {
               const item=(await directory(shard+'.json'))[record.id];
-              if(item?.doi!==record.doi.toLowerCase())throw Error('摘要身份不符');
+              if(item?.doi!==(record.doi||'').trim().toLowerCase())throw Error('摘要身份不符');
               const paragraphs=item.text.split('\n\n').map(text=>node('p',text));
               const attribution=node('p','作者：'+item.authors.join('、')+' · ');
               attribution.append(link('开放全文','https://pmc.ncbi.nlm.nih.gov/articles/'+item.pmcid+'/'),
@@ -138,9 +168,10 @@
       }
       if (record.summary) detail.append(node("h2", "阅读摘要"), node("p", record.summary));
       if (record.curated_path) detail.append(link("阅读已整理卡片", record.curated_path));
-      if (reading.records[record.id]?.length) {
-        detail.append(node('h2', '笔记、参数、专题与成员'));
-        renderReadingLinks(detail, reading.records[record.id]);
+      const related=entries.filter(item=>!Array.from(paths.children).some(a=>a.href===new URL('../'+item.href,scriptURL).href));
+      if (related.length) {
+        detail.append(node('h2', '相关问题与延伸阅读'));
+        renderReadingLinks(detail, related);
       }
       return;
     }
@@ -153,18 +184,23 @@
     };
     const get = id => document.getElementById("catalog-" + id);
     const params = new URLSearchParams(location.search);
-    const controls = ["query", "topic", "subtopic", "stage", "usage", "sort"];
+    const controls = ["query", "topic", "subtopic", "stage", "usage", "collection", "sort"];
     const filterLabels = {
       query: value => "检索：" + value.trim(),
       topic: value => "方向：" + topicName(value),
       subtopic: value => "主题：" + topicName(value),
       stage: value => "进度：" + value,
       usage: value => value === "method" ? "方法参考" : "有论文笔记",
+      collection: value => "合集：" + topicName(value),
       sort: value => value === "title" ? "排序：题名" : ""
     };
     const hasTopic = (r, id) => !id || r.topics.some(t => t === id || t.startsWith(id + "."));
     const topicCount = id => catalog.records.filter(r => hasTopic(r, id)).length;
-    for (const t of catalog.topics.filter(t => !t.parent)) get("topic").add(new Option(t.name + " (" + topicCount(t.id) + ")", t.id));
+    const collectionTopics = new Set(["cuilab"]);
+    for (const t of catalog.topics.filter(t => !t.parent)) {
+      const target = collectionTopics.has(t.id) ? "collection" : "topic";
+      get(target).add(new Option(t.name + " (" + topicCount(t.id) + ")", t.id));
+    }
     const subtopics = () => {
       const old = get("subtopic").value;
       get("subtopic").replaceChildren(new Option("全部细分主题", ""));
@@ -177,9 +213,12 @@
     // Quarto consumes ?q= in the document head. Keep old shared URLs readable.
     const arrival = new URL(performance.getEntriesByType('navigation')[0]?.name || location.href);
     get("query").value = get("query").value || params.get("query") || params.get("q") || arrival.searchParams.get("q") || "";
-    for (const id of ["topic", "stage", "usage", "sort"]) {
+    for (const id of ["topic", "stage", "usage", "collection", "sort"]) {
       const value = params.get(id);
       if (value && [...get(id).options].some(o => o.value === value)) get(id).value = value;
+    }
+    if (!get("collection").value && collectionTopics.has(params.get("topic"))) {
+      get("collection").value = params.get("topic");
     }
     if (!get("usage").value) {
       if (params.get("stage") === "方法参考") get("usage").value = "method";
@@ -204,11 +243,21 @@
     const render = ({focusResult = false, focusFilter = false, focusQuery = false} = {}) => {
       updatePublicSearch(get('query').value);
       const selectedTopic = get("subtopic").value || get("topic").value;
-      if (viewTitle) viewTitle.textContent = selectedTopic ? topicName(selectedTopic) + "文献" : "完整文献目录";
+      if (viewTitle) {
+        const collection = get("collection").value;
+        viewTitle.textContent = selectedTopic ? topicName(selectedTopic) + "文献"
+          : collection ? topicName(collection) : "完整文献目录";
+      }
       const parsedQuery = parseQuery(get("query").value);
+      const bridge=document.getElementById('catalog-parameter-search');
+      if(bridge){
+        const query=get('query').value.trim();
+        bridge.hidden=!/前额|背外侧|运动皮层|枕叶|波长|纳米|\d\s*nm|照射|占空比|测温/i.test(query);
+        bridge.href='../research/tpbm-parameters.html?'+new URLSearchParams({query});
+      }
       let rows = catalog.records.filter(r =>
         matchesQuery(searchable.get(r.id), parsedQuery) &&
-        hasTopic(r, get("topic").value) && hasTopic(r, get("subtopic").value) &&
+        hasTopic(r, get("topic").value) && hasTopic(r, get("subtopic").value) && hasTopic(r, get("collection").value) &&
         (!get("stage").value || stage(r) === get("stage").value) && matchUsage(r, get("usage").value));
       if (get("sort").value === "title") {
         rows.sort((a, b) => a.title.localeCompare(b.title));
@@ -250,7 +299,7 @@
         tools.addEventListener('toggle', () => {
           if (tools.open && !tools.querySelector('.record-citations')) tools.append(citationTools(r));
         });
-        footer.append(tools);
+        footer.append(tools, basketButton(r));
         card.append(footer);
         appendEvidence(card, r);
         card.append(topicLinks(r, true));

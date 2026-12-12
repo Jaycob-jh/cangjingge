@@ -12,7 +12,7 @@ Near-Infrared Light Increases Functional Connectivity with a Non-thermal Mechani
 
 [DOI 10.1093/texcom/tgaa004](https://doi.org/10.1093/texcom/tgaa004) · [PMID 34296085](https://pubmed.ncbi.nlm.nih.gov/34296085/)
 
-[回到本期 · 光照进去多少，能从 fMRI 信号倒推吗？](../issues/2026-11-07-dose-and-fmri.qmd)
+[所属导读 · 光照进去多少，能从 fMRI 信号倒推吗？](../issues/2026-11-07-dose-and-fmri.qmd)
 
 ## 怎么做
 

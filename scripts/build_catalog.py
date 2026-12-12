@@ -121,7 +121,8 @@ async function loadQuartoSearchData() {""")
         async getItems({query}) {
           if (!query?.trim()) return [];
           await readSearchData();
-          return matchCatalogPapers(query);
+          const {catalogTerms} = await import(new URL(offsetURL("assets/catalog-search.mjs"), document.baseURI).href);
+          return matchCatalogPapers(query, catalogTerms);
         },
         templates: {...pages.templates, header: header("文献库匹配"), noResults}
       };
@@ -153,8 +154,9 @@ async function loadQuartoSearchData() {""")
     script += """
 let catalogSearchRequest = 0;
 const catalogRows = [];
-function matchCatalogPapers(query) {
-  const terms = query.normalize("NFKC").toLowerCase().trim().split(/\\s+/);
+function matchCatalogPapers(query, catalogTerms) {
+  const terms = /10\\.\\d{4,9}\\//.test(query) ? query.normalize("NFKC").toLowerCase().trim().split(/\\s+/) : catalogTerms(query);
+  if (!terms.length) return [];
   const matches = [];
   for (const paper of catalogRows) {
     const title = paper.title.normalize("NFKC").toLowerCase();

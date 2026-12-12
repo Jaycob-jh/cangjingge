@@ -1,6 +1,7 @@
 import {createDraftStore,draftStorageKey} from './reading-draft-store.mjs';
 import {templates,normalizeDOI,validDOI,findDOIs,createDraft,importDraft,pdfMentions,applyCrossref,draftQMD} from './reading-intake.mjs';
 const $=id=>document.getElementById(id);const n=(tag,text)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;return el;};
+let directionChanged=false;
 let catalog,studies,links,draft=null,pdfPending=null,shown=30,revision=0,busy=false,dirty=false;
 const status=text=>{$('intake-status').textContent=text;};
 const error=e=>status(e.message||String(e));
@@ -11,9 +12,9 @@ function setDirty(value){
  else window.removeEventListener('beforeunload',warnUnsaved);
 }
 function mark(){setDirty(true);revision++;scheduleSave();}
-const units={nm:'nm',mW:'mW',mW_cm2:'mW/cm²',cm2:'cm²',J_cm2:'J/cm²',s:'s',min:'min',Hz:'Hz',pct:'%',T:'T',ms:'ms',mm:'mm'};
+const units={nm:'nm',mA:'mA',mW:'mW',mW_cm2:'mW/cm²',cm2:'cm²',J_cm2:'J/cm²',s:'s',min:'min',Hz:'Hz',pct:'%',T:'T',ms:'ms',mm:'mm'};
 function fieldLabel(key){
- return (key||'').replace(/_(mW_cm2|J_cm2|cm2|nm|mW|s|min|Hz|pct|T|ms|mm)$/,(_,unit)=>'（'+units[unit]+'）');
+ return (key||'').replace(/_(mW_cm2|J_cm2|cm2|nm|mW|mA|s|min|Hz|pct|T|ms|mm)$/,(_,unit)=>'（'+units[unit]+'）');
 }
 let localCopy=null,localToken=null,saveTimer=null,store=null;
 const saveStatus=text=>{$('intake-save-status').textContent=text;};
@@ -79,7 +80,7 @@ function control(parent,label,value,oninput,tag='input'){
 function safeLink(text,href){
  const a=n('a',text);if(/^https:\/\//i.test(href))a.href=href;else if(/^(?:library|notes|research)\/[A-Za-z0-9_./?=#%&-]+$/.test(href)&&!href.includes('..'))a.href='../'+href;else return n('span',text);return a;
 }
-function renderConflicts(){const box=$('intake-conflicts');box.replaceChildren();if(!draft.conflicts.length)box.append(n('p','没有题录差异。'));for(const c of draft.conflicts)box.append(n('p',`${c.field||'身份'}：保留 ${JSON.stringify(c.existing??c.pdf_candidates??'当前记录')}；候选 ${JSON.stringify(c.candidate??c.doi??'见草稿')}`));}
+function renderConflicts(){const box=$('intake-conflicts');box.replaceChildren();if(!draft.conflicts.length)box.append(n('p','没有文献信息差异。'));for(const c of draft.conflicts)box.append(n('p',`${c.field||'身份'}：保留 ${JSON.stringify(c.existing??c.pdf_candidates??'当前记录')}；候选 ${JSON.stringify(c.candidate??c.doi??'见草稿')}`));}
 function renderEvidence(){
  const box=$('intake-evidence');box.replaceChildren();
  const templateKeys=templates[draft.domain];
@@ -124,17 +125,17 @@ function attachPDF(info){
  source.extracted_pages=[...new Set([...source.extracted_pages,...fresh.map(p=>p.pdf_page)])].sort((a,b)=>a-b);
  draft.unassigned_pdf_mentions.push(...mentions.values.map(m=>({...m,source_sha256:info.sha256})));draft.figure_table_mentions.push(...mentions.figures.map(m=>({...m,source_sha256:info.sha256})));
  if(!draft.pdf||draft.pdf.sha256===info.sha256){draft.pdf=structuredClone(source);draft.reading_scope.pdf_text_extracted_pages=source.extracted_pages.slice();}
- mark();render();status(`已加入 PDF 文字线索；本次 ${fresh.length} 页。题名、实验组和图表需按原文核对。`);
+ mark();render();status(`已加入 PDF 摘录；本次 ${fresh.length} 页。题名、实验组和图表需按原文核对。`);
 }
-$('intake-create').onclick=()=>{try{if(draft&&dirty&&!confirm('当前草稿有编辑。请确认已下载保存；继续会打开另一篇草稿。'))return;draft=createDraft({doi:$('intake-doi').value,title:$('intake-title').value,domain:$('intake-domain').value},catalog,studies,links);revision++;setDirty(false);shown=30;draftOpened();if(pdfPending)attachPDF(pdfPending);else{render();status('草稿已建立。请核对题录，再按实验组整理。');}}catch(e){error(e);}};
-$('intake-domain').onchange=()=>{if(!draft)return;draft.domain=$('intake-domain').value;for(const key of templates[draft.domain])if(!Object.hasOwn(draft.field_template,key))draft.field_template[key]=null;mark();render();};
+$('intake-create').onclick=()=>{try{if(draft&&dirty&&!confirm('当前草稿有编辑。请确认已下载保存；继续会打开另一篇草稿。'))return;draft=createDraft({doi:$('intake-doi').value,title:$('intake-title').value,domain:$('intake-domain').value},catalog,studies,links);revision++;setDirty(false);shown=30;draftOpened();if(pdfPending)attachPDF(pdfPending);else{render();status('草稿已建立。请核对文献信息，再按实验组整理。');}}catch(e){error(e);}};
+$('intake-domain').onchange=()=>{directionChanged=true;if(!draft)return;draft.domain=$('intake-domain').value;for(const key of templates[draft.domain])if(!Object.hasOwn(draft.field_template,key))draft.field_template[key]=null;mark();render();};
 $('intake-extra-topics').oninput=()=>{draft.topics=[...new Set([...draft.original_topics,...$('intake-extra-topics').value.split(/[,，\n]/).map(t=>t.trim()).filter(Boolean)])];mark();};
 $('intake-notes').oninput=()=>{draft.notes=$('intake-notes').value;mark();};
 $('intake-add').onclick=()=>{draft.evidence.push({group:'',field:'',value:'',unit:'',basis:'',locator:'',public_url:'',pending:true,source_review_required:true});mark();renderEvidence();};
 $('intake-more').onclick=()=>{shown+=30;renderMentions();};
 $('intake-crossref').onclick=async()=>{
  const d=draft,rev=revision,doi=normalizeDOI(d.identity.doi);if(!validDOI(doi)){status('此稿尚未确定 DOI，请先核对论文身份。');return;}
- $('intake-crossref').disabled=true;status('正在查询公开题录……');try{const r=await fetch('https://api.crossref.org/works/'+encodeURIComponent(doi),{signal:AbortSignal.timeout(20000),credentials:'omit'});if(!r.ok)throw Error('Crossref 暂未返回题录（'+r.status+'）。');const result=await r.json();if(draft!==d||revision!==rev){status('草稿已修改，未套用迟到的题录。请重新查询。');return;}applyCrossref(draft,result.message);mark();render();status('已补缺少的题录；原有值保留，差异列在下面。');}catch(e){error(e);}finally{$('intake-crossref').disabled=false;}
+ $('intake-crossref').disabled=true;status('正在查询公开文献信息……');try{const r=await fetch('https://api.crossref.org/works/'+encodeURIComponent(doi),{signal:AbortSignal.timeout(20000),credentials:'omit'});if(!r.ok)throw Error('Crossref 暂未返回文献信息（'+r.status+'）。');const result=await r.json();if(draft!==d||revision!==rev){status('草稿已修改，未套用迟到的文献信息。请重新查询。');return;}applyCrossref(draft,result.message);mark();render();status('已补缺少的文献信息；原有值保留，差异列在下面。');}catch(e){error(e);}finally{$('intake-crossref').disabled=false;}
 };
 $('intake-import').onchange=async()=>{const file=$('intake-import').files[0];if(!file)return;try{if(draft&&dirty&&!confirm('确认当前草稿已保存，再打开另一份草稿？'))return;const rev=revision;const result=importDraft(JSON.parse(await file.text()));if(revision!==rev){status('读取期间草稿已修改，未替换当前编辑。');return;}draft=result;pdfPending=null;revision++;setDirty(false);shown=30;draftOpened();$('intake-domain').value=draft.domain;$('intake-doi').value=draft.identity.doi||'';$('intake-title').value=draft.bibliography.title||'';render();status('已打开草稿，原有字段、分类和编辑均保留。');}catch(e){error(e);}finally{$('intake-import').value='';}};
 $('intake-read').onclick=async()=>{
@@ -165,5 +166,12 @@ try{[catalog,studies,links]=await Promise.all(['catalog.json','tpbm-studies.json
  const record=catalog.records.find(r=>r.id===params.get('id')||r.aliases?.includes(params.get('id')));
  $('intake-doi').value ||= record?.doi||params.get('doi')||'';
  $('intake-title').value ||= record?.title||'';
- if(record&&!record.topics.includes('02.04')) $('intake-domain').value='other';
+ if(record&&!directionChanged){
+  const stimulation={'02.02':'tms','02.03':'tes','02.04':'tpbm'};
+  const indicated=record.topics.filter(topic=>Object.hasOwn(stimulation,topic));
+  const isFmri=/\bfmri\b|functional magnetic resonance/i.test(record.title);
+  const isEeg=/\beeg\b|electroencephalogr/i.test(record.title);
+  $('intake-domain').value=indicated.length===1?stimulation[indicated[0]]
+    :indicated.length>1?'other':isFmri?'fmri':isEeg?'sleep-eeg':'other';
+ }
  $('intake-create').disabled=false;try{store=createDraftStore(window.localStorage,importDraft);showCopy(store.load());}catch(e){savingFailed(e);if(store){try{localToken=store.token();$('intake-forget').disabled=localToken===null;}catch{}}}status('输入 DOI 或题名，开始整理；也可以继续编辑已有 JSON 草稿。');}catch(e){error(e);}

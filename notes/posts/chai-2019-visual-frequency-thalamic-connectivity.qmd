@@ -12,7 +12,7 @@ Chai 等 · 2019-04-20 上线 · [DOI 10.1016/j.neuroimage.2019.04.048](https://
 
 阅读范围 · PMC 作者稿全文，图 2、7、11–12
 
-[回到本期](../issues/2026-11-16-compare-pulse-frequency.qmd)
+[所属导读](../issues/2026-11-16-compare-pulse-frequency.qmd)
 
 ## 怎么做
 

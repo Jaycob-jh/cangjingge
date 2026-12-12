@@ -12,7 +12,7 @@ Skill learning strengthens cortical representations of motor sequences
 
 [DOI 10.7554/eLife.00801](https://doi.org/10.7554/eLife.00801) · [PMID 23853714](https://pubmed.ncbi.nlm.nih.gov/23853714/)
 
-[回到本期 · 光刺激后手指敲得更快，说明学会了动作序列吗？](../issues/2026-11-08-motor-performance-learning.qmd)
+[所属导读 · 光刺激后手指敲得更快，说明学会了动作序列吗？](../issues/2026-11-08-motor-performance-learning.qmd)
 
 ## 怎么做
 

@@ -5,7 +5,12 @@ project:
     - "my-research/**"
     - "assets/site-dark.css"
     - "assets/site-tools.js"
+    - "assets/home-search.mjs"
+    - "assets/home-feed.json"
+    - "assets/experiment-plan.mjs"
     - "assets/citations.mjs"
+    - "assets/reading-basket.mjs"
+    - "assets/research-exports.mjs"
     - "assets/catalog.js"
     - "assets/catalog-search.mjs"
     - "assets/catalog-evidence.mjs"
@@ -30,6 +35,7 @@ project:
     - "assets/evidence-grounding.mjs"
     - "assets/evidence-search.js"
     - "assets/research-ui.mjs"
+    - "assets/research-map.mjs"
     - "assets/tpbm-overview.mjs"
     - "assets/reading-intake.js"
     - "assets/reading-intake.mjs"
@@ -71,13 +77,13 @@ website:
         href: notes/index.qmd
       - text: "研究专题"
         href: research/index.qmd
-      - text: "团队与共建"
+      - text: "团队与贡献"
         menu:
-          - text: "成员"
+          - text: "团队成员"
             href: people/index.qmd
           - text: "学术成果"
             href: publications/index.qmd
-          - text: "投稿与勘误"
+          - text: "补充文献与纠错"
             href: join/index.qmd
     right:
       - icon: github
@@ -89,7 +95,7 @@ website:
     limit: 20
   page-footer:
     left: "© 2026 藏经阁 Cangjingge"
-    right: "[投稿与勘误](https://jaycob-jh.github.io/cangjingge/join/)"
+    right: "[补充文献与纠错](https://jaycob-jh.github.io/cangjingge/join/)"
   back-to-top-navigation: true
 
 format:

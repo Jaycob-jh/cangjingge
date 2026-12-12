@@ -9,7 +9,7 @@ subtitle: "原文发表于 2026 年"
 
 Li 等 · *Brain Topography* · 2026 年在线发表 · 摘要与公开图表
 
-[回到本期：刺激后，变的是行为、脑血流，还是脑网络？](../issues/2026-11-06-stimulation-measures.qmd)
+[所属导读：刺激后，变的是行为、脑血流，还是脑网络？](../issues/2026-11-06-stimulation-measures.qmd)
 
 ## 怎么做
 

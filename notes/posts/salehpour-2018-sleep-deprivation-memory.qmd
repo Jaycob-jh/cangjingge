@@ -32,4 +32,4 @@ Salehpour 等 · 早期原始研究 · 2018-01-04 首发，2018-03 卷期 · [DO
 
 [睡眠专题](../../research/topic-sleep-light.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [参数与原文](../../library/tpbm/salehpour-2018-sleep-deprivation.qmd) · [睡眠问题页](../../research/questions/sleep-homeostasis.qmd)
 
-[回到本期](../issues/2026-11-26-sleep-memory-pathways.qmd) · [修改这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/salehpour-2018-sleep-deprivation-memory.qmd)
+[所属导读](../issues/2026-11-26-sleep-memory-pathways.qmd) · [修改这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/salehpour-2018-sleep-deprivation-memory.qmd)

@@ -1,10 +1,12 @@
-import {mountParameterOverview} from "./tpbm-overview.mjs?v=20261211-overview";
-import {recordBadges,recordHighlights,recordFields,recordComparison,sourceURL} from './research-ui.mjs?v=20261202-field-links';
+import {siteLabels,methodLabels,hasMethod,targetSites,mountMap,methodLinks} from './research-map.mjs';
+import {basketButton} from './reading-basket.mjs';
+import {mountParameterOverview} from "./tpbm-overview.mjs?v=20261212";
+import {recordBadges,recordHighlights,recordFields,recordComparison,sourceURL} from './research-ui.mjs?v=20261212';
 import {parameterExclusion,courseNumeric,courseSelectors,composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261202-field-links';
 import {scopeOptions,scopedCardHints} from './parameter-scope.mjs?v=20261202-wavelength';
-import {parseEvidenceQuestion,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261210-pairs';
+import {parseEvidenceQuestion,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261212';
 import {loadLocalQwen} from './local-qwen.mjs';
-import {common, range, targetMatches, categoryMatches, numericMatches, queryWarnings} from './tpbm-query.mjs?v=20261210-pairs';
+import {common, range, targetMatches, categoryMatches, numericMatches, queryWarnings} from './tpbm-query.mjs?v=20261212';
 import {collectProtocolReport,protocolLabels,protocolValue,protocolReportMarkdown as protocolReportToMarkdown} from './tpbm-protocol.mjs?v=20261210-pairs';
 const $ = id => document.getElementById(id);
 const node = (tag, text, className) => {
@@ -19,12 +21,14 @@ const link = (text, href) => {
   return element;
 };
 const selectors = {
+  site:['点位或部位','__site',siteLabels],
+  method:['实验方法','__method',methodLabels],
   ...courseSelectors,
   subject: ['对象', 'Subject_Type', {'Human':'人体','Animal':'动物','Cell':'细胞','Cadaver':'尸体组织','Ex_Vivo':'离体','Simulation':'仿真'}],
   health: ['健康状态', 'Health_Status', {'Healthy':'健康','Disease':'疾病','Mixed':'混合'}],
   mode: ['光模式', 'Light_Mode', {'CW':'连续光','PW':'脉冲光'}],
   control: ['对照', 'Control_Type', {'Sham':'假刺激','Active_Control':'主动对照','Heat_Control':'热对照','No_Treatment':'无处理','None':'无对照','Other':'其他对照'}],
-  temperature: ['测温', 'Temperature_Measured', {'Yes':'记录测温'}],
+  temperature: ['测温记录', 'Temperature_Measured', {'Yes':'记录测温'}],
 };
 for(const[key,spec]of Object.entries(scopeOptions))selectors[key]=[spec.label,'__scope',spec.choices];
 const numeric = {
@@ -104,7 +108,15 @@ for(const[key,label]of [['wave','波长'],['dose','剂量'],['perWeek','每周�
 const reset=node('button','清空条件');reset.type='reset';
 const filterActions=node('div');filterActions.className='parameter-actions';
 const showResults=node('button','查看结果');showResults.type='button';
-showResults.onclick=()=>{$('parameter-status').tabIndex=-1;$('parameter-status').focus({preventScroll:true});$('parameter-status').scrollIntoView({block:'start'});};
+function jumpToResults(){
+  const dest=$('parameter-results');
+  dest.focus({preventScroll:true});
+  dest.scrollIntoView({block:'start'});
+}
+showResults.onclick=jumpToResults;
+const mobile=matchMedia('(max-width: 899px)');
+$('plot-panel').open=!mobile.matches;
+if(mobile.matches)$('parameter-filter-panel').open=false;
 filterActions.append(showResults,reset);form.append(filterActions);syncConditionEditor();
 function normalize(filters) {
   const clean = {};
@@ -170,7 +182,13 @@ function apply(filters, question) {
   const valid = normalize(filters);
   if (!Object.keys(valid).length) return false;
   for (const [key,input] of Object.entries(inputs)) input.value = valid[key] || '';
-  revealActivePanels();refresh(question);
+  overview.reset(true);
+  revealActivePanels();
+  if(mobile.matches){
+    $('parameter-filter-panel').open=false;
+    $('plot-panel').open=false;
+  }
+  refresh(question);
   return true;
 }
 function searchConditions(question) {
@@ -179,20 +197,33 @@ function searchConditions(question) {
   if (pmid) return {paper: pmid[1]};
   return common(text);
 }
-function needsSeparateFilters(question) {
+function needsSeparateFilters(question, restoring=false) {
   const parsed=parseEvidenceQuestion(question);
+  if(parsed.variants.length>1 && !parsed.ambiguous && !parsed.unsupportedExclusion && !parsed.unsupportedSchedule){
+    const url=new URL('ask.html',location.href);
+    url.searchParams.set('query',question);
+    if(restoring)location.replace(url.href);else location.assign(url.href);
+    return true;
+  }
   if(parsed.variants.length<2&&!parsed.ambiguous&&!parsed.unsupportedExclusion&&!parsed.unsupportedSchedule)return false;
   const target=new URL('ask.html',location.href);target.searchParams.set('query',question);
-  status.replaceChildren(node('span','问题包含多组条件或尚未支持的限定，当前筛选已保留。 '),link('按组查证据',target.href));
+  status.replaceChildren(node('span',(parsed.warnings.join(' ')||'请分开填写多组条件。')+' 当前筛选已保留。 '),link('按组查证据',target.href));
   return true;
 }
 $('parameter-query').addEventListener('submit', event => {
   event.preventDefault();
   const question = $('parameter-prompt').value.trim();
   if(needsSeparateFilters(question))return;
+  const parsed=parseEvidenceQuestion(question);
+  if (parsed.required.length && !parsed.filters.paper) {
+    location.assign('ask.html?'+new URLSearchParams({query:question}));
+    return;
+  }
   status.textContent = apply(searchConditions(question), question)
     ? '已填入可识别条件，请核对或补充。' : '没有可填入的参数，已保留屏幕上的筛选。';
   status.textContent += ' ' + queryWarnings(question).join(' ');
+  if(parsed.unknown.length && !parsed.filters.paper)status.textContent+=' 未筛选：'+parsed.unknown.join('、');
+  if(!data)status.textContent='正在读取参数，载入后将显示结果。';
 });
 $('parameter-ai').onclick = async event => {
   const question = $('parameter-prompt').value.trim();
@@ -239,7 +270,8 @@ function entriesFor(paper, group, entries, pending) {
   return {paper,group,entries,pending,key:paper.id + ':' + group};
 }
 function match(row, filters) {
-  return rowMatches(row.paper,row.entries,filters);
+  const {site,method,...other}=filters;
+  return (!site||targetSites(row).has(site)) && hasMethod(row,method) && rowMatches(row.paper,row.entries,other);
 }
 const origin = paper => paper.doi ? 'https://doi.org/' + encodeURI(paper.doi) : 'https://pubmed.ncbi.nlm.nih.gov/' + paper.id + '/';
 function rowTitle(row) { return row.paper.group_labels?.[row.group] || row.group || '文献层记录 · 组别未拆分'; }
@@ -331,7 +363,7 @@ $('protocol-check-input').addEventListener('input', () => {
 function comparisonActions(row){
       const actions=node('div');actions.className='record-actions';
       const button=node('button',selected.has(row.key)?'已加入对比':'加入对比 ＋');button.type='button';button.dataset.parameterPick=row.key;button.disabled=selected.has(row.key)||selected.size>=5;
-      button.onclick=()=>{selected.set(row.key,row);saveSelection();syncPicked();};actions.append(button);
+      button.onclick=()=>{selected.set(row.key,row);saveSelection();syncPicked();};actions.append(button,basketButton({doi:row.paper.doi,pmid:row.paper.id,title:row.paper.title}));
       if(row.paper.card)actions.append(link('参数卡','../library/tpbm/'+row.paper.card+'.html'));return actions;
 }
 function protocolCheck(query){
@@ -408,7 +440,8 @@ function renderList(target, rows, limit, more, allowCompare) {
       const title=link(row.paper.title,origin(row.paper));title.className='parameter-compact-title';title.target='_blank';title.rel='noopener';
       const meta=node('div',[row.paper.author,row.paper.year,rowTitle(row)].filter(Boolean).join(' · '),'parameter-compact-meta');
       first.append(title,meta);
-      const evidenceStatus=row.pending?'待核':row.hasPending?'含待核证据':'已核参数';
+      if(inputs.method.value)first.append(methodLinks(row));
+      const evidenceStatus=row.pending?'待核':row.hasPending?'含待复核字段':'已核参数';
       first.append(document.createTextNode(' '),node('span',evidenceStatus,'parameter-compact-status '+(row.pending?'pending':row.hasPending?'partial':'verified')));
       const allFields=node('details');allFields.className='parameter-compact-evidence';
       allFields.append(node('summary','组别详情、疗程与出处'),evidence(row));first.append(allFields);
@@ -423,9 +456,19 @@ function renderList(target, rows, limit, more, allowCompare) {
   grid.className = 'parameter-results-grid';
   for (const row of rows.slice(0,limit)) {
     const article = node('article');
-    article.append(recordBadges(row));if(row.hasPending)article.append(node('span','同组另有待核字段','record-badge pending'));article.append(node('h3',rowTitle(row)));
+    article.append(recordBadges(row),methodLinks(row));if(row.hasPending)article.append(node('span','同组另有待核字段','record-badge pending'));article.append(node('h3',rowTitle(row)));
     const title=link(row.paper.title,origin(row.paper));title.className='record-paper-title';title.title=row.paper.title;
     const meta=node('p',[row.paper.author,'PMID '+row.paper.id].filter(Boolean).join(' · '));meta.className='record-meta';article.append(title,meta,recordHighlights(row));
+    if(!row.pending&&inputs.site.value){
+      const study=studyData.studies.find(s=>s.id===row.paper.card&&s.doi?.toLowerCase()===row.paper.doi?.toLowerCase());
+      const result=study?.results[0];
+      const ref=study?.sources[result?.source];
+      if(result&&ref?.url){
+        const findings=node('details',undefined,'record-details');
+        findings.append(node('summary','论文主要结果（整篇）'),node('p',result.text),link(ref.label,ref.url));
+        article.append(findings);
+      }
+    }
     const details=node('details');details.className='record-details';details.append(node('summary','全部参数与原文定位（'+row.entries.length+'）'),evidence(row));article.append(details);
     if(allowCompare){
       if(row.pending)article.append(node('p','待核记录先查看原文核对，暂不加入参数对比。'));
@@ -441,6 +484,13 @@ function renderList(target, rows, limit, more, allowCompare) {
   }
 }
 const overview = mountParameterOverview($("parameter-overview"), {refresh, sourceURL, rowTitle, comparisonActions});
+const mapPanel=$('target-panel');
+const updateMap=mountMap(mapPanel,inputs,(key,value)=>{
+  if(key==='reset')inputs.site.value=inputs.method.value='';
+  else inputs[key].value=value;
+  overview.reset();
+  refresh();
+},jumpToResults);
 function render() {
   syncConditionEditor();
   if (!data) return;
@@ -496,14 +546,31 @@ function render() {
     rows.sort((a,b) => Number(waitingKeys.has(a.key)) - Number(waitingKeys.has(b.key)) || relevance(a,b));
     for (const row of rows) row.hasPending = waitingKeys.has(row.key);
   } else rows.sort(relevance);
+  const {site,method,...rest}=filters;
+  const eligibleRows=invalid.length?[]:(site||method)
+    ?candidates.filter(row=>!row.pending&&match(row,rest)):rows;
   const displayed = overview.render(rows);
+  updateMap(eligibleRows,rows);
+  const quick=$('quick-results');
+  quick.replaceChildren();
+  if(Object.keys(filters).length || invalid.length){
+    const jump=node('button',invalid.length?'检查筛选条件':displayed.length
+      ? '查看 '+new Set(displayed.map(r=>r.paper.id)).size+' 篇研究 · '+displayed.length+' 条记录'
+      : '查看匹配情况和建议');
+    jump.type='button';jump.onclick=invalid.length?()=>{$('parameter-filter-panel').open=true;inputs[invalid[0]].focus();}:jumpToResults;
+    const edit=node('button','改条件');edit.type='button';
+    edit.onclick=()=>{$('parameter-filter-panel').open=true;$('parameter-filter-panel').scrollIntoView({block:'start'});};
+    quick.append(jump,edit);
+  }
+  if(!overview.hasPoints && !overview.hasPlan)$('plot-panel').open=false;
+  $('plot-panel').querySelector('summary').textContent=overview.hasPoints?'参数分布图与实验计算器':'实验计算器 · 当前条件无可绘制点';
   $('parameter-status').textContent = invalid.length
     ? '请修正数值范围：' + invalid.map(key=>numeric[key][0]).join('、')
     : resultSort==='verification'
       ? rows.length+' 条已核参数记录 · '+pending.length+' 条待核记录'
       : rows.length+' 条参数记录 · '+new Set(rows.map(r=>r.paper.id)).size+' 篇研究';
   renderPicked();
-  const allHints=!invalid.length?scopedCardHints(studyData.studies,filters,numericMatches):[],hints=allHints.filter(h=>!h.pending),pendingHints=allHints.filter(h=>h.pending);
+  const allHints=!invalid.length&&!site&&!method?scopedCardHints(studyData.studies,filters,numericMatches):[],hints=allHints.filter(h=>!h.pending),pendingHints=allHints.filter(h=>h.pending);
   const hintBox=$('parameter-scope-hints');hintBox.replaceChildren();
   if(hints.length){hintBox.append(node('h2','文献中的参数说明 · '+hints.length+' 条'),node('p','以下按文献列出，尚未拆成独立实验组。请按出处核对具体条件。'));for(const hint of hints.slice(0,12)){const card=node('article');card.append(node('h3',hint.study.title_zh||hint.study.title),node('p',hint.text));if(hint.source)card.append(link(hint.source.label,hint.source.url),' · ');card.append(link('参数卡','../library/tpbm/'+hint.study.id+'.html'),' · ',link('加入研究对比','tpbm-compare.html?selected='+encodeURIComponent(hint.study.id)));hintBox.append(card);}}
   const results = $('parameter-results');
@@ -515,7 +582,7 @@ function render() {
       link('查看 PubMed 记录','https://pubmed.ncbi.nlm.nih.gov/'+excluded.pmid+'/'));
   } else if (!invalid.length && !rows.length) {
     results.prepend(node('p', hints.length?'未找到同口径的独立实验组；下方有原文线索。':pending.length
-      ? '当前条件只找到含待核证据的记录，见下方。'
+      ? '当前条件只找到待复核记录，见下方。'
       : '当前条件没有匹配。可减少条件，或试用更宽的靶点词。'));
     if (pending.length) $('parameter-pending').open = true;
     if (!pending.length && !hints.length && Object.keys(filters).length) {
@@ -541,7 +608,7 @@ function render() {
   }
   const section = $('parameter-pending');
   section.hidden = false;
-  section.querySelector('summary').textContent = '待核证据 · ' + pending.length + ' 条';
+  section.querySelector('summary').textContent = '待复核记录 · ' + pending.length + ' 条';
   renderList(section.querySelector('div'),pending,pendingOffset,()=>{pendingOffset+=20;render();},false);
   if(pendingHints.length){section.querySelector('summary').textContent+=' · '+pendingHints.length+' 条文献口径线索待核';const box=section.querySelector('div');for(const h of pendingHints){const card=node('article');card.append(node('h3',h.study.short+' · 口径待核'),node('p',h.text));if(h.source)card.append(link(h.source.label,h.source.url));box.append(card);}}
 }
@@ -570,8 +637,9 @@ function restorePage(url, restorePrompt=true) {
   if(url.searchParams.get('filters')==='1') {
     const saved=normalize(Object.fromEntries(Object.keys(inputs).map(key=>[key,url.searchParams.get('f_'+key)||''])));
     for(const[key,value]of Object.entries(saved))inputs[key].value=value;
-  } else if(incoming&&!needsSeparateFilters(incoming))apply(searchConditions(incoming), incoming);
-  revealActivePanels();restoreSelection(url);render();
+  } else if(incoming&&!needsSeparateFilters(incoming,true))apply(searchConditions(incoming), incoming);
+  if(inputs.site.value||inputs.method.value||url.hash==='#target-panel')mapPanel.open=true;
+  revealActivePanels();if(mobile.matches)$('parameter-filter-panel').open=false;restoreSelection(url);render();
 }
 window.addEventListener('popstate',()=>{if(data)restorePage(new URL(location.href));});
 function refresh(submittedQuery) {
@@ -586,7 +654,7 @@ function refresh(submittedQuery) {
 }
 form.addEventListener('input', refresh);
 form.addEventListener('reset', () => setTimeout(() => {
-  visibleConditions.clear();overview.reset();$('parameter-prompt').value='';status.textContent='';refresh('');
+  visibleConditions.clear();overview.reset(true);$('parameter-prompt').value='';status.textContent='';refresh('');
 },0));
 form.addEventListener('submit', event => event.preventDefault());
 $('parameter-prompt').value ||= new URL(location.href).searchParams.get('query')?.slice(0,400)||'';

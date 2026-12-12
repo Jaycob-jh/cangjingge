@@ -1,7 +1,7 @@
 ---
 doi: "10.1002/advs.202523009"
 title: "从靶点个体化到频率个体化"
-subtitle: "Khan et al., 2026 · 摘要阅读札记"
+subtitle: "Khan et al., 2026 · 摘要笔记"
 author: "藏经阁"
 date: 2026-11-04
 categories: ["脑网络与连接组学", "神经调控与脑刺激", "摘要阅读"]

@@ -12,7 +12,7 @@ subtitle: "原文发表于 2026 年"
 
 阅读范围 · 期刊正式版全文，方法 §1.1–1.4、图 4–5、表 3
 
-[回到本期](../issues/2026-11-15-light-vs-skin-warming.qmd)
+[所属导读](../issues/2026-11-15-light-vs-skin-warming.qmd)
 
 ## 怎么做
 

@@ -24,7 +24,7 @@ NEST-1 将经颅激光用于急性缺血性卒中，比较主动治疗和对照�
 
 ## 2013–2022｜从行为表现转向可检验的脑指标
 
-Barrett 与 Gonzalez-Lima 用额部 1064 nm 光刺激和对照比较注意与记忆任务表现。Dmochowski 等把照光放进 fMRI 扫描，在另一组人做主动与假刺激的磁共振测温。Zhao 等进一步把视觉工作记忆容量与脑电延迟活动放在同一设计中，并比较波长和照射位置。三项研究分别推进了行为、血流动力学和电生理证据，所用对照与结论需要分别读。 [Barrett 札记](../notes/posts/barrett-2013-light-attention-memory.qmd) · [Dmochowski 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8152883/) · [Zhao 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936045/)
+Barrett 与 Gonzalez-Lima 用额部 1064 nm 光刺激和对照比较注意与记忆任务表现。Dmochowski 等把照光放进 fMRI 扫描，在另一组人做主动与假刺激的磁共振测温。Zhao 等进一步把视觉工作记忆容量与脑电延迟活动放在同一设计中，并比较波长和照射位置。三项研究分别推进了行为、血流动力学和电生理证据，所用对照与结论需要分别读。 [Barrett 笔记](../notes/posts/barrett-2013-light-attention-memory.qmd) · [Dmochowski 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8152883/) · [Zhao 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936045/)
 
 ## 2026｜把光剂量和影像反应分开校准
 

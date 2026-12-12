@@ -34,4 +34,4 @@ Semyachkina-Glushkovskaya 等 · 代表性原始研究 · 2023-12-05 首发，20
 
 [睡眠专题](../../research/topic-sleep-light.qmd) · [脉冲与占空比](../../research/topic-pulse-duty.qmd) · [研究参数与结果](../../library/tpbm/semyachkina-2023-sleep-drainage.qmd) · [睡眠问题页](../../research/questions/sleep-homeostasis.qmd)
 
-[回到本期](../issues/2026-11-26-sleep-memory-pathways.qmd) · [修改这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/semyachkina-2023-sleep-drainage-memory.qmd)
+[所属导读](../issues/2026-11-26-sleep-memory-pathways.qmd) · [修改这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/semyachkina-2023-sleep-drainage-memory.qmd)

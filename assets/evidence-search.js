@@ -1,9 +1,9 @@
-import {recordBadges,recordHighlights,recordFields} from './research-ui.mjs?v=20261202-field-links';
+import {recordBadges,recordHighlights,recordFields} from './research-ui.mjs?v=20261212';
 import {composeCourseIndex,courseValue,courseSelectors} from './tpbm-course.mjs?v=20261202-field-links';
 import {scopeOptions} from './parameter-scope.mjs?v=20261202-wavelength';
 import {loadLocalQwen} from './local-qwen.mjs';
 import {makeEvidencePacket,validateEvidenceSelection} from './evidence-grounding.mjs';
-import {retrieveEvidence,restoreParameterRows} from './tpbm-evidence.mjs?v=20261210-pairs';
+import {retrieveEvidence,restoreParameterRows,asksSleepOutcome} from './tpbm-evidence.mjs?v=20261212';
 const $=id=>document.getElementById(id), node=(tag,text)=>{const e=document.createElement(tag);if(text)e.textContent=text;return e;};
 const link=(text,url)=>{const e=node('a',text);e.href=url;return e;};
 const labels={population:'研究对象',design:'研究设计',wavelength:'波长',mode:'照射模式',target:'靶点',irradiance:'辐照度',spot:'光斑',duration:'时间',dose:'剂量',control:'对照',readout:'测量',timing:'测量时间',perWeek:'每周次数',perDay:'每日次数',courseWeeks:'持续周数',countBasis:'次数口径',armType:'照射组别',sessions:'总次数',power:'功率',wave:'波长',frequency:'脉冲频率',duty:'占空比',subject:'对象',health:'健康状态',temperature:'测温'};
@@ -75,6 +75,12 @@ function parameterResults(result,question){
  const summary=node('div');summary.className='evidence-branch-picker';
  const list=node('div');list.className='evidence-group-list';
  const pending=node('details');pending.className='evidence-pending';
+ if(variants.length>1){
+   const count=result.comparisonPapers?.size||0;
+   section.append(node('p',count
+     ? '有 '+count+' 篇在同一论文中分别记录了各组条件，已排在前面。请核对是否直接比较了相同结局。'
+     : '暂未找到同一论文中各组条件都明确的记录。可以分组查看，不能据此判定哪种更好。'));
+ }
  section.append(summary,list,pending);
  let active=-1;
  function show(){
@@ -146,8 +152,14 @@ function run(){
  if(result.warnings.length){const warnings=node('details');warnings.className='evidence-search-notes';warnings.open=!result.recognized;warnings.append(node('summary','检索说明'),node('p',[...new Set(result.warnings)].join(' ')));results.append(warnings);}
  const url=new URL(location.href);url.searchParams.set('query',question);history.replaceState(null,'',url);
  const variants=result.variants||[result.filters];
+ if(result.recognized && asksSleepOutcome(question))results.append(node('p','只列参数卡中有睡眠量表或睡眠结局记录的研究。分组数量按参数记录统计，不表示疗效。'));
+ if(result.recognized && variants.length>1) {
+   results.append(node('p','分开检索 '+variants.map(v=>conditionText(Object.entries(v))).join('  /  ')));
+   if(/睡眠|失眠|sleep/i.test(question))results.append(link('继续看睡眠与经颅光刺激专题','topic-sleep-light.html'));
+ }
  const refinements=node('div');refinements.className='evidence-refinements';results.append(refinements);
  if(result.recognized||result.canCarryFilters){
+  if(variants.length>1 && /睡眠|失眠|sleep/i.test(question))refinements.append(node('span','转到参数页只带入光照条件，不限睡眠结局。'));
   for(const filters of variants){
    const label=result.canCarryFilters?'只按已识别的实验参数查找':variants.length===1?'打开参数筛选，继续调整条件':'筛选 '+conditionText(variantEntries(filters,variants));
    refinements.append(parameterLink(label,question,filters));
@@ -156,7 +168,7 @@ function run(){
  const groupsAnchor=node('div');results.append(groupsAnchor);
  const ids=result.cards.slice(0,5).map(s=>s.id);
  if(ids.length>1)refinements.append(link('对比这 '+ids.length+' 篇论文','tpbm-compare.html?selected='+encodeURIComponent(ids.join(','))));
- if(result.recognized&&!result.cards.length&&!result.groups.length&&!result.documentCandidates?.length)results.append(node('p','没有找到已整理的匹配证据。可修改问题，或查看下方待核记录。'));
+ if(result.recognized&&variants.length===1&&!result.cards.length&&!result.groups.length&&!result.documentCandidates?.length)results.append(node('p','没有找到已整理的匹配证据。可修改问题，或查看下方待核记录。'));
  const studiesSection=node('section');studiesSection.id='evidence-studies';
  for(const study of result.cards.slice(0,12)){
   const card=node('article');card.className='evidence-study-card';card.append(node('p',study.short+' · '+study.journal),node('h2',study.title_zh||study.title));

@@ -8,7 +8,7 @@ subtitle: "原文发表于 2016 年"
 
 Xuan 等 · 2016-03-15 首发 · 2016 年 11–12 月卷期 · [DOI 10.1002/jbio.201500336](https://doi.org/10.1002/jbio.201500336)
 
-[回到本期](../issues/2026-11-24-repeat-dose-followup.qmd)
+[所属导读](../issues/2026-11-24-repeat-dose-followup.qmd)
 
 研究对象 · 6–8 周雄性 BALB/c 脑外伤小鼠，行为队列每组 6 只。
 

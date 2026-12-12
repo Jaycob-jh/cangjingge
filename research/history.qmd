@@ -10,7 +10,7 @@ description: "沿时间线看各方向的关键实验，以及后续研究如何
 - [经颅光刺激](history-tpbm.qmd) · 从组织光反应，到人体脑反应和目标剂量。
 - [经颅电刺激](history-tes.qmd) · 从直流兴奋性，到节律和深部电场靶向。
 - [经颅磁刺激](history-tms.qmd) · 从运动诱发电位，到重复刺激和网络靶点。
-- [睡眠脑电](history-sleep-eeg.qmd) · 从识别 REM 和慢振荡，到按相位干预。
-- [脑功能网络](history-brain-networks.qmd) · 从局部定位、分布式环路，到全脑与个体功能分区。
+- [睡眠脑电（EEG）](history-sleep-eeg.qmd) · 从识别 REM 和慢振荡，到按相位干预。
+- [fMRI 与脑网络](history-brain-networks.qmd) · 从局部定位、分布式环路，到全脑与个体功能分区。
 
 每篇总览都可以继续阅读各分支的时间线。

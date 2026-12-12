@@ -8,7 +8,7 @@ subtitle: "原文发表于 2020 年"
 
 Yuan 等 · 2020-02-24 首发 · [DOI 10.1117/1.NPh.7.1.015009](https://doi.org/10.1117/1.NPh.7.1.015009)
 
-[回到本期](../issues/2026-11-23-light-delivery-targets.qmd)
+[所属导读](../issues/2026-11-23-light-delivery-targets.qmd)
 
 研究对象 · 18 个年龄平均 MRI 模板，覆盖 5–89 岁；计算模型，没有给受试者照光。
 

@@ -12,7 +12,7 @@ Micro-CT-informed Monte Carlo and experimental dosimetry of transcranial photobi
 
 [DOI 10.1038/s41598-026-75995-y](https://doi.org/10.1038/s41598-026-75995-y)
 
-[回到本期 · 光照进去多少，能从 fMRI 信号倒推吗？](../issues/2026-11-07-dose-and-fmri.qmd)
+[所属导读 · 光照进去多少，能从 fMRI 信号倒推吗？](../issues/2026-11-07-dose-and-fmri.qmd)
 
 ## 怎么做
 

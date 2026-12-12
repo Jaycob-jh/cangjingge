@@ -13,11 +13,13 @@ files = [ROOT / 'index.qmd']
 for folder in ('people', 'research', 'library', 'notes', 'publications', 'join', 'templates'):
     files.extend((ROOT / folder).rglob('*.qmd'))
 errors = []
-expected = {"赵晨光", "李智林", "贾海", "张龙", "李铭浩"}
 people_data = json.loads((ROOT / 'data' / 'people.json').read_text(encoding='utf-8'))
 people = (ROOT / 'people' / 'index.qmd').read_text(encoding='utf-8')
-if not set(expected).issubset({member['name'] for member in people_data['members']}):
-    errors.append('data/people.json 缺少最初五位成员')
+expected = {member['name'] for member in people_data['members']}
+member_paths = {member['id'] for member in people_data['members']}
+profile_paths = {path.stem for path in (ROOT / 'people').glob('*.qmd')} - {'index'}
+if stale := profile_paths - member_paths:
+    errors.append(f"发现未列入成员名单的资料页：{', '.join(sorted(stale))}")
 for member in people_data['members']:
     member_file = ROOT / 'people' / (member['id'] + '.qmd')
     if not member_file.is_file():
@@ -41,7 +43,7 @@ for member in people_data['members']:
     if f'<p class="zk-profile-summary">{html.escape(bio, quote=True)}</p>' not in generated:
         errors.append(f"成员简介未同步生成：{member['id']}")
 
-missing = expected - {name for name in expected if name in people}
+missing = {name for name in expected if name not in people}
 if missing:
     errors.append(f"成员索引缺少：{', '.join(missing)}")
 for file in files:

@@ -5,7 +5,7 @@ toc: false
 css: ../assets/reading-intake.css
 ---
 
-<ol class="zk-steps" aria-label="使用步骤"><li>输入 DOI 或读取本机 PDF；</li><li>核对书目，按实验组整理参数和结果；</li><li>下载草稿，稍后继续编辑。</li></ol>
+<ol class="zk-steps" aria-label="使用步骤"><li>输入 DOI 或读取本机 PDF；</li><li>核对文献信息，按实验组整理参数和结果；</li><li>下载草稿，稍后继续编辑。</li></ol>
 
 [证据检索](ask.qmd) · [实验参数](tpbm-parameters.qmd) · [研究对比](tpbm-compare.qmd)
 
@@ -16,34 +16,34 @@ css: ../assets/reading-intake.css
 <div class="intake-grid">
 <label>DOI<input id="intake-doi" placeholder="10.1002/lsm.22471" maxlength="250"></label>
 <label>题名<input id="intake-title" placeholder="没有 DOI 时填题名" maxlength="1000"></label>
-<label>研究方向<select id="intake-domain"><option value="tpbm">经颅光刺激</option><option value="fmri">fMRI 与脑网络</option><option value="sleep-eeg">睡眠 EEG</option><option value="other">其他研究</option></select></label>
+<label>研究方向<select id="intake-domain"><option value="tpbm">经颅光刺激</option><option value="tms">经颅磁刺激（TMS）</option><option value="tes">经颅电刺激（tES）</option><option value="fmri">fMRI 与脑网络</option><option value="sleep-eeg">脑电（EEG，含睡眠）</option><option value="other">其他研究</option></select></label>
 </div>
 <div class="intake-actions"><button id="intake-create" disabled>查重并建立草稿</button><label class="intake-file">打开草稿（.json）<input id="intake-import" type="file" accept=".json,application/json"></label></div>
 <details><summary>从本机 PDF 提取文字</summary>
-<p>PDF 留在浏览器，不上传。提取的文字和数值只是待核线索；扫描件需先做文字识别。</p>
+<p>PDF 留在浏览器，不上传。提取的文字和数值需查原文；扫描件需先做文字识别。</p>
 <label>选择 PDF<input id="intake-pdf" type="file" accept=".pdf,application/pdf"></label>
 <div class="intake-grid"><label>起始页<input id="intake-start" type="number" min="1" value="1"></label><label>结束页<input id="intake-end" type="number" min="1" value="3"></label></div>
 <button id="intake-read">读取这些页</button>
 <p id="intake-pdf-status" role="status"></p><div id="intake-doi-candidates"></div>
 </details>
-<p id="intake-status" role="status">正在加载书目……</p>
+<p id="intake-status" role="status">正在加载文献库……</p>
 </section>
 <section class="intake-panel" aria-label="本机草稿">
 <h2>本机草稿</h2>
-<p>可保存一篇草稿到此浏览器，包括编辑、来源页码和 PDF 文字线索；不保存 PDF 文件，不上传。共用电脑请下载 JSON 后删除本机副本。</p>
+<p>可保存一篇草稿到此浏览器，包括编辑、来源页码和 PDF 摘录；不保存 PDF 文件，不上传。共用电脑请下载 JSON 后删除本机副本。</p>
 <label><input id="intake-autosave" type="checkbox" disabled> 在此浏览器自动保存此草稿</label>
 <div class="intake-actions"><button id="intake-save" disabled>保存到本机</button><button id="intake-restore" disabled>恢复本机副本</button><button id="intake-forget" disabled>删除本机副本</button></div>
 <p id="intake-save-status" role="status">正在检查本机副本……</p>
 </section>
 <section id="intake-editor" class="intake-panel" hidden>
-<h2>2. 核对题录与分类</h2>
+<h2>2. 核对文献信息与分类</h2>
 <div id="intake-duplicates"></div><div id="intake-metadata" class="intake-grid"></div>
 <p id="intake-topics"></p><label>补充分类（逗号分隔）<input id="intake-extra-topics" maxlength="1000" placeholder="可填已有分类 ID 或新主题名称"></label>
-<details><summary>外部题录与差异</summary><p>只向公开 Crossref 查询 DOI。已有值保留，差异列在下面。</p><button id="intake-crossref">查询 Crossref 题录</button><div id="intake-conflicts"></div></details>
+<details><summary>与 Crossref 的文献信息对照</summary><p>只向公开 Crossref 查询 DOI。已有值保留，差异列在下面。</p><button id="intake-crossref">查询 Crossref</button><div id="intake-conflicts"></div></details>
 <h2>3. 按实验组整理</h2>
 <p>每条填写实际组别、数值和原文位置；峰值与平均值、表面与脑内剂量分开记录。</p>
 <div id="intake-evidence"></div><button id="intake-add">添加一条参数或结果</button>
-<details id="intake-mentions"><summary>PDF 待核线索</summary><p id="intake-scope"></p><div id="intake-mention-list"></div><button id="intake-more" hidden>再显示 30 条</button></details>
+<details id="intake-mentions"><summary>PDF 待核片段</summary><p id="intake-scope"></p><div id="intake-mention-list"></div><button id="intake-more" hidden>再显示 30 条</button></details>
 <label>自己的整理备注（只保存在 JSON 草稿）<textarea id="intake-notes" rows="4"></textarea></label>
 <h2>4. 保存，稍后继续</h2>
 <p>导出草稿，稍后可以重新打开继续编辑。也可导出笔记模板，交给维护者核对后入库。</p>

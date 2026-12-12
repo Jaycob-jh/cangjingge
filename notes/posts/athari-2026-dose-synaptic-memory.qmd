@@ -38,4 +38,4 @@ Athari、Farazi 等 · 本期新上线原始研究 · **2026-11-24 首发** · [
 
 [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲与占空比](../../research/topic-pulse-duty.qmd) · [研究参数与结果](../../library/tpbm/athari-2026-dose-synaptic-memory.qmd) · [注意与记忆问题页](../../research/questions/cognition.qmd)
 
-[回到本期](../issues/2026-11-26-sleep-memory-pathways.qmd) · [修改这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/athari-2026-dose-synaptic-memory.qmd)
+[所属导读](../issues/2026-11-26-sleep-memory-pathways.qmd) · [修改这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/athari-2026-dose-synaptic-memory.qmd)

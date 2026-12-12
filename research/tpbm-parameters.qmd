@@ -17,9 +17,13 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
       <div class="tool-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="parameter-prompt" maxlength="400" placeholder="例如：健康成人，右额，1064 nm，8分钟，有假刺激"><button type="submit" class="tool-primary">查找研究</button></div>
       <p id="parameter-model-status" class="tool-feedback" role="status"></p>
     </form>
+    <div id="quick-results" aria-live="polite"></div>
     <div class="tool-examples" aria-label="试试这些条件"><span>试一试</span><button type="button" data-parameter-example="健康成人右额1064纳米，照八分钟，有假刺激">右额 · 1064 nm</button><button type="button" data-parameter-example="41471864">810 nm · 头部与腹部照射</button><button type="button" data-parameter-example="人体823纳米每周2次持续8周共16次">每周2次 · 8周</button><button type="button" data-parameter-example="动物808纳米每天1次持续7天">动物 · 七天疗程</button></div>
     <details class="tool-model"><summary>本机模型辅助 <span>可选</span></summary><p>普通搜索直接可用。Qwen 在浏览器本机解析语句；首次需下载约869 MB，之后复用缓存。需要支持WebGPU的浏览器。</p><button id="parameter-ai" type="button">用 Qwen 解析这句话</button></details>
   </section>
+  <details id="target-panel" class="protocol-check">
+    <summary>按头皮点位和实验方法筛选</summary>
+  </details>
   <details id="protocol-check" class="protocol-check">
     <summary>逐项核对实验方案</summary>
     <div class="protocol-check-heading">
@@ -42,23 +46,41 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
     <section class="parameter-main" aria-label="检索结果">
       <header class="tool-results-header"><div><p class="tool-eyebrow">按实验组浏览</p><h2>匹配的研究</h2></div><div class="parameter-results-tools"><label for="parameter-sort">排序</label><select id="parameter-sort"><option value="relevance">相关度</option><option value="year-desc">年份：新到旧</option><option value="year-asc">年份：旧到新</option><option value="wave-asc">波长：低到高</option><option value="wave-desc">波长：高到低</option><option value="irradiance-asc">辐照度：低到高</option><option value="dose-asc">能量密度：低到高</option><option value="duration-asc">照射时长：短到长</option><option value="verification">核验状态：已核在前</option></select><div id="parameter-view-toggle" class="parameter-view-toggle" role="group" aria-label="结果显示方式"><button type="button" data-parameter-view="table" aria-pressed="false">紧凑表格</button><button type="button" data-parameter-view="cards" aria-pressed="true">研究卡片</button></div><a href="#parameter-help" class="tool-help-link">参数怎么看？</a></div></header>
       <div id="parameter-filter-chips"></div><p id="parameter-status" role="status">正在载入研究……</p>
+      <details id="plot-panel" open><summary>参数分布图与实验计算器</summary>
       <section id="parameter-overview" class="parameter-overview" aria-labelledby="parameter-overview-title">
-        <h2 id="parameter-overview-title">参数分布图</h2>
+        <h2 id="parameter-overview-title" class="visually-hidden">参数分布图</h2>
+        <details class="plan-box">
+          <summary>标出我的实验参数</summary>
+          <p>输入光斑处的入射功率和单次总时长。按均匀光斑计算，峰值模式按矩形脉冲计算。</p>
+          <form class="plan-form">
+            <label>波长（nm）<input required min="0" type="number" step="any" name="wave" placeholder="1064"></label>
+            <label>功率（mW）<input required min="0" type="number" step="any" name="power" placeholder="250"></label>
+            <label>功率类型<select name="basis"><option value="average">平均功率 / 连续光</option><option value="peak">矩形脉冲峰值</option></select></label>
+            <label hidden>占空比（%）<input type="number" step="any" name="duty" min="0" max="100" disabled placeholder="50"></label>
+            <label>光斑尺寸<select name="geometry"><option value="area">面积（cm²）</option><option value="diameter">圆形直径（cm）</option></select></label>
+            <label><span>面积（cm²）</span><input required min="0" type="number" step="any" name="size" placeholder="1"></label>
+            <label>总时长（分钟）<input required min="0" type="number" step="any" name="minutes" placeholder="8"></label>
+            <button type="reset">清空方案</button>
+          </form>
+          <output class="plan-output" aria-live="polite"></output>
+        </details>
         <div class="overview-controls"></div>
         <p class="overview-count" aria-live="polite">正在载入参数分布……</p>
         <p class="overview-legend">蓝色＝人体，棕色＝动物，紫色＝细胞，灰色＝其他或重叠。绿环标记有实测温度。桌面可拖框筛选。</p>
         <div class="overview-chart" aria-hidden="true"></div>
+        <div class="plan-near"></div>
         <form class="overview-range" aria-label="用数值范围筛选下方结果"><button type="submit">应用范围</button><button class="overview-clear" type="button">恢复结果</button></form>
         <p class="overview-feedback" role="status"></p>
         <label class="overview-choice-label">查看点位与原文<select class="overview-choice" disabled></select></label>
         <div class="overview-evidence" aria-live="polite"></div>
       </section>
-      <div id="parameter-results"></div>
+      </details>
+      <div id="parameter-results" tabindex="-1"></div>
       <section id="parameter-scope-hints" aria-label="文献中的参数线索"></section>
-      <details id="parameter-pending" class="tool-pending"><summary>待核证据</summary><div></div></details>
+      <details id="parameter-pending" class="tool-pending"><summary>待复核记录</summary><div></div></details>
     </section>
   </div>
   <details id="parameter-help" class="tool-help"><summary>参数、疗程与原文定位怎么看？</summary><ol class="zk-steps" aria-label="使用步骤"><li>展开实验组，查看参数、治疗阶段和出处；</li><li>按每周次数、周数或总次数筛选，区分方案与实际完成；</li><li>在“参数口径”中选择峰值或平均值、头皮或脑内剂量、点亮或运行时间。</li></ol></details>
 </section></div>
-<script type="module" src="../assets/tpbm-parameters.js?v=20261211-overview"></script>
+<script type="module" src="../assets/tpbm-parameters.js?v=20261212"></script>
 ```

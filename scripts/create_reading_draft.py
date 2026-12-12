@@ -7,7 +7,7 @@ from literature_common import normalize_doi
 from build_reading_links import primary_doi
 ROOT=Path(__file__).resolve().parents[1]
 DEFAULT=Path('I:/Agents-workspace/Outputs/cangjingge/intake-drafts')
-DOMAINS={'tpbm':['研究对象','组别与对照','波长_nm','功率_mW','峰值功率_mW','平均功率_mW','辐照度_mW_cm2','光斑_cm2','表面能量密度_J_cm2','估算脑内能量密度_J_cm2','点亮时间_s','设备运行时间_min','照射位置','连续或脉冲','频率_Hz','占空比_pct','每次照射时间','次数与疗程','测温位置与温升','测量方法与时点'], 'fmri':['研究对象','静息或任务范式','磁场强度_T','TR_ms','TE_ms','体素_mm','扫描时长','预处理','头动控制','分区模板','网络或连接指标','统计对照'], 'sleep-eeg':['研究对象','记录设备与导联','采样率_Hz','参考方式','睡眠分期规则','记录时长','睡眠阶段','频谱或事件指标','伪迹排除','刺激与睡眠的时间关系','统计对照'], 'other':['研究对象','组别与对照','研究方法','测量指标','统计方法']}
+DOMAINS={'tpbm':['研究对象','组别与对照','波长_nm','功率_mW','峰值功率_mW','平均功率_mW','辐照度_mW_cm2','光斑_cm2','表面能量密度_J_cm2','估算脑内能量密度_J_cm2','点亮时间_s','设备运行时间_min','照射位置','连续或脉冲','频率_Hz','占空比_pct','每次照射时间','次数与疗程','测温位置与温升','测量方法与时点'], 'tms':['研究对象','组别与假刺激','线圈型号与方向','靶点与导航方法','强度与运动阈值','频率_Hz','脉冲数与串间隔','次数与疗程','观察指标','结果'], 'tes':['研究对象','组别与假刺激','刺激方式与波形','电极位置与面积','电流_mA','频率_Hz','刺激时长','渐入与渐出','次数与疗程','观察指标','结果'], 'fmri':['研究对象','静息或任务范式','磁场强度_T','TR_ms','TE_ms','体素_mm','扫描时长','预处理','头动控制','分区模板','网络或连接指标','统计对照'], 'sleep-eeg':['研究对象','记录设备与导联','采样率_Hz','参考方式','睡眠分期规则','记录时长','睡眠阶段','频谱或事件指标','伪迹排除','刺激与睡眠的时间关系','统计对照'], 'other':['研究对象','组别与对照','研究方法','测量指标','统计方法']}
 
 def normalized_title(value):return re.sub(r'[^\w]','',unicodedata.normalize('NFKC',str(value)).casefold())
 def json_read(path):return json.loads(path.read_bytes())
@@ -117,7 +117,7 @@ def qmd_for(draft):
     meta=draft['bibliography'];title=meta.get('title')or'待核题名'
     front='---\ntitle: '+json.dumps(title,ensure_ascii=False)+'\ndraft: true\n'
     # Candidate identity stays out of the canonical doi frontmatter until reviewed.
-    front+='categories: '+json.dumps([{'tpbm':'经颅光刺激','fmri':'fMRI 脑网络','sleep-eeg':'睡眠 EEG','other':'论文整理'}[draft['domain']]],ensure_ascii=False)+'\n---\n'
+    front+='categories: '+json.dumps([{'tpbm':'经颅光刺激','tms':'经颅磁刺激','tes':'经颅电刺激','fmri':'fMRI 脑网络','sleep-eeg':'睡眠 EEG','other':'论文整理'}[draft['domain']]],ensure_ascii=False)+'\n---\n'
     lines=[front,'这是一份可编辑的整理草稿，核对后再发布。\n','## 书目信息\n']
     if meta.get('doi'):lines.append('DOI 候选：['+meta['doi']+'](https://doi.org/'+quote(meta['doi'],safe='/')+')\n')
     if draft['duplicates']['catalog_ids']:lines.append('已有书目：'+', '.join(draft['duplicates']['catalog_ids'])+'。原分类保留在 draft.json。\n')

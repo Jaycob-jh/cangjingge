@@ -1,0 +1,228 @@
+import {bibtex,loadCatalog} from './citations.mjs';
+import {extractPubmedIds} from './catalog-search.mjs';
+import {downloadFile,normalizeDoi,ris} from './research-exports.mjs';
+
+const root=new URL('../',import.meta.url);
+const storageKey='cangjingge-reading-basket-v1';
+const limit=60;
+const validId=value=>typeof value==='string'&&/^paper-[a-f0-9]{16}$/.test(value);
+const stableIds=values=>[...new Set(values.filter(validId))].slice(0,limit);
+let temporary=[];
+let storageIssue=false;
+let context;
+const listeners=new Set();
+
+function saved() {
+  if(storageIssue)return temporary;
+  try {
+    const parsed=JSON.parse(localStorage.getItem(storageKey)||'[]');
+    return Array.isArray(parsed) ? stableIds(parsed) : [];
+  } catch {
+    storageIssue=true;
+    return temporary;
+  }
+}
+function save(ids) {
+  temporary=stableIds(ids);
+  try {
+    localStorage.setItem(storageKey,JSON.stringify(temporary));
+    storageIssue=false;
+  } catch { storageIssue=true; }
+  for (const listener of listeners) listener(temporary);
+}
+function refresh() {
+  const ids=saved();
+  for (const listener of listeners) listener(ids);
+}
+window.addEventListener('storage',event=>{
+  if(event.key===storageKey || event.key===null)refresh();
+});
+
+async function getContext() {
+  if (!context) context=Promise.all([
+    loadCatalog(),
+    fetch(new URL('assets/tpbm-studies.json',root)).then(response=>{
+      if(!response.ok)throw Error('研究对比目录暂未载入。');
+      return response.json();
+    }).catch(()=>null),
+  ]).then(([catalog,studyIndex])=>{
+    const records=new Map(catalog.records.map(record=>[record.id,record]));
+    const dois=new Map(), pmids=new Map(), studies=new Map();
+    for(const record of records.values()){
+      const doi=normalizeDoi(record.doi);
+      if(doi&&!dois.has(doi))dois.set(doi,record.id);
+      for(const pmid of [...extractPubmedIds(record.pmid),...extractPubmedIds(record.url)]) if(!pmids.has(pmid))pmids.set(pmid,record.id);
+    }
+    for(const study of studyIndex?.studies||[]){
+      const id=dois.get(normalizeDoi(study.doi));
+      if(id)studies.set(id,study.id);
+    }
+    return {records,dois,pmids,studies,studyIndex};
+  }).catch(error=>{context=undefined;throw error;});
+  return context;
+}
+
+const node=(tag,text,cls)=>{
+  const element=document.createElement(tag);
+  if(text!==undefined)element.textContent=text;
+  if(cls)element.className=cls;
+  return element;
+};
+function control(text,action,cls) {
+  const button=node('button',text,cls);
+  button.type='button';
+  button.onclick=action;
+  return button;
+}
+const message=node('p',undefined,'basket-message');
+message.setAttribute('aria-live','polite');
+message.setAttribute('role','status');
+let messageTimer;
+function notify(text) {
+  clearTimeout(messageTimer);
+  messageTimer=setTimeout(()=>{message.textContent='';},6000);
+  message.textContent=text+(storageIssue?' 浏览器当前无法保存，记录仅保存在此页。':'');
+}
+
+export function basketButton(reference) {
+  let id=validId(reference.id)?reference.id:'';
+  const button=control('暂存',async()=>{
+    button.disabled=true;
+    try{
+      if(!id){
+        const data=await getContext();
+        id=data.dois.get(normalizeDoi(reference.doi)) || data.pmids.get(String(reference.pmid||'')) || '';
+      }
+      if(!id)throw Error('这篇论文暂未匹配到文献库记录。');
+      const current=saved(), had=current.includes(id);
+      if(!had&&current.length>=limit)throw Error('暂存篮已满，请先移除一条。');
+      save(had?current.filter(item=>item!==id):[...current,id]);
+      notify(had?'已从暂存篮移除。':'已加入暂存篮。');
+      update(saved());
+    }catch(error){notify(error.message);}
+    finally{button.disabled=false;}
+  },'basket-add');
+  const update=ids=>{
+    const active=Boolean(id&&ids.includes(id));
+    button.textContent=active?'已暂存':'暂存';
+    button.setAttribute('aria-pressed',String(active));
+    button.setAttribute('aria-label',(active?'移除暂存':'暂存')+(reference.title?'：'+reference.title:'这篇文献'));
+  };
+  update(saved());
+  return Object.assign(button,{updateBasketState:update});
+}
+
+function syncButtons(ids) {
+  document.querySelectorAll('.basket-add').forEach(button=>button.updateBasketState?.(ids));
+}
+
+let dialog, content;
+let sharedIds=null;
+const comparePicks=new Set();
+
+function showList(data, ids) {
+  content.replaceChildren();
+  const records=ids.map(id=>data.records.get(id)).filter(Boolean);
+  if (!records.length) {
+    content.append(node('p','暂存篮里还没有可显示的文献。'));
+    return;
+  }
+  const toolbar=node('div',undefined,'basket-actions');
+  toolbar.append(control('下载 BibTeX',()=>downloadFile('藏经阁暂存文献.bib',records.map(bibtex).join('\n\n'))));
+  toolbar.append(control('下载 RIS',()=>downloadFile('藏经阁暂存文献.ris',ris(records))));
+  toolbar.append(control('复制分享链接',async()=>{
+    const url=new URL('library/',root);
+    url.searchParams.set('saved',records.map(record=>record.id).join(','));
+    try{await navigator.clipboard.writeText(url.href);notify('已复制所列文献的链接。');}
+    catch{
+      const input=node('input');input.readOnly=true;input.value=url.href;input.setAttribute('aria-label','文献分享链接');
+      toolbar.querySelector('input')?.remove();toolbar.append(input);input.select();
+    }
+  }));
+  if(sharedIds)toolbar.append(control('将分享文献存入本机',()=>{
+    const existing=saved(),incoming=records.map(record=>record.id);
+    const merged=stableIds([...existing,...incoming]);
+    const missed=incoming.filter(id=>!merged.includes(id)).length;
+    save(merged);
+    notify(missed?'已存入可用条目，暂存篮已满，另有 '+missed+' 篇仍在分享列表。':'已将分享文献存入本机。');
+  }));
+  const compare=control('研究对比（0 / 5）',()=>{
+    const url=new URL('research/tpbm-compare.html',root);
+    url.searchParams.set('selected',[...comparePicks].map(id=>data.studies.get(id)).join(','));
+    location.href=url.href+'#comparison';
+  });
+  const list=node('ol',undefined,'basket-list');
+  const validChoices=new Set(records.filter(record=>data.studies.has(record.id)).map(record=>record.id));
+  for(const id of comparePicks)if(!validChoices.has(id))comparePicks.delete(id);
+  const updateCompare=()=>{
+    compare.disabled=!comparePicks.size;
+    compare.textContent='研究对比（'+comparePicks.size+' / 5）';
+  };
+  if(validChoices.size){
+    toolbar.append(compare);
+    content.append(node('p','勾选最多 5 篇已有参数卡的论文，带入研究对比。'));
+  }else if(!data.studyIndex)content.append(node('p','研究对比目录暂时无法加载。'));
+  for(const record of records){
+    const li=node('li');
+    const link=node('a',record.title);
+    link.href=new URL('library/record.html?id='+record.id,root);
+    li.append(link);
+    if(record.year)li.append(node('small',' · '+record.year));
+    const actions=node('div',undefined,'basket-actions');
+    if(validChoices.has(record.id)){
+      const label=node('label');
+      const check=node('input');check.type='checkbox';check.checked=comparePicks.has(record.id);
+      check.onchange=()=>{
+        if(check.checked&&comparePicks.size>=5){check.checked=false;notify('一次可对比 5 篇。');return;}
+        if(check.checked)comparePicks.add(record.id);else comparePicks.delete(record.id);
+        updateCompare();
+      };
+      label.append(check,' 加入对比');actions.append(label);
+    }
+    if(!sharedIds)actions.append(control('移除',()=>{
+      const next=saved().filter(id=>id!==record.id);
+      save(next);showList(data,next);notify('已移除这篇文献。');
+    }));
+    li.append(actions);list.append(li);
+  }
+  updateCompare();content.append(toolbar,list);
+}
+
+async function openBasket(ids=null) {
+  sharedIds=ids;
+  comparePicks.clear();
+  dialog.querySelector('h2').textContent=ids?'分享的文献':'文献暂存篮';
+  content.replaceChildren(node('p','正在载入文献……'));
+  dialog.append(message);
+  message.textContent='';
+  if(!dialog.open)dialog.showModal();
+  try{showList(await getContext(),ids||saved());}
+  catch(error){content.replaceChildren(node('p',error.message));}
+}
+
+export function mountBasket() {
+  const navbar=document.querySelector('#quarto-header .navbar-tools, #quarto-header .quarto-navbar-tools') || document.querySelector('#quarto-header .navbar-container');
+  if(!navbar)return;
+  const brand=document.querySelector('#quarto-header .navbar-title');
+  if(brand?.textContent.trim()==='藏经阁 Cangjingge'){
+    brand.replaceChildren('藏经阁',node('span',' Cangjingge','brand-english'));
+  }
+  const trayButton=control('暂存篮',()=>openBasket(),'basket-toggle');
+  dialog=node('dialog',undefined,'basket-dialog');
+  dialog.setAttribute('aria-labelledby','basket-title');
+  const header=node('header');
+  const title=node('h2','文献暂存篮');title.id='basket-title';
+  header.append(title,control('关闭',()=>dialog.close()));
+  content=node('div');
+  dialog.append(header,content,message);
+  document.body.append(dialog);navbar.prepend(trayButton);
+  dialog.addEventListener('close',()=>document.body.append(message));
+  const toggleCount=ids=>{trayButton.textContent='暂存篮（'+ids.length+'）';};
+  listeners.add(toggleCount);listeners.add(syncButtons);refresh();
+  document.body.append(message);
+  const incoming=new URLSearchParams(location.search).get('saved');
+  if(incoming&&incoming.length<=1400){
+    const ids=stableIds(incoming.split(','));
+    if(ids.length)void openBasket(ids);
+  }
+}

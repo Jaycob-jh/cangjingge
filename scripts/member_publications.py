@@ -40,7 +40,7 @@ def profile_publications(member, records, catalog, reading):
             links.extend(f'<a class="no-external" href="../{esc(note["href"])}" aria-label="论文笔记：{esc(note["title"])}">'+('论文笔记' if len(notes)==1 else f'笔记 {i+1}')+'</a>' for i,note in enumerate(notes))
             parts.append('<nav class="zk-member-publication-links" aria-label="原文与阅读入口">'+''.join(links)+'</nav>')
             if row.get('versions'):
-                parts.append('<details class="zk-publication-versions"><summary>其他版本</summary><ul>'+''.join(f'<li><a href="{esc(v["url"])}">{esc(v["label"])}</a></li>' for v in row['versions'])+'</ul></details>')
+                parts.append('<details class="zk-publication-versions"><summary>发表版本</summary><ul>'+''.join(f'<li><a href="{esc(v["url"])}">{esc(v["label"])}</a></li>' for v in row['versions'])+'</ul></details>')
             parts.append('</article>')
         parts.append('</div></section>')
     if member.get('publications'):

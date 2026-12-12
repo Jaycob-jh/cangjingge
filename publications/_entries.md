@@ -146,7 +146,7 @@ Zhilin Li; Yongheng Zhao; Yiqing Hu; Yang Li; Keyao Zhang; Zhibing Gao; Lirou Ta
 
 [文献与相关笔记](../library/papers/li-2024-tpbm-safety.html) · [李智林](../people/li-zhilin.qmd) · [贾海](../people/jia-hai.qmd) · [赵晨光](../people/zhao-chenguang.qmd)
 
-其他版本：[arXiv 预印本（2024）](https://arxiv.org/abs/2407.09922)
+发表版本：[arXiv 预印本（2024）](https://arxiv.org/abs/2407.09922)
 
 :::
 
@@ -283,7 +283,7 @@ Chenguang Zhao; Dongwei Li; Yuanjun Kong; Hongyu Liu; Yiqing Hu; Haijing Niu; Ol
 
 [文献与相关笔记](../library/record.html?id=paper-030aa7ae81fcbb2b) · [赵晨光](../people/zhao-chenguang.qmd)
 
-其他版本：[bioRxiv 预印本（2022）](https://doi.org/10.1101/2022.02.24.481703)
+发表版本：[bioRxiv 预印本（2022）](https://doi.org/10.1101/2022.02.24.481703)
 
 :::
 

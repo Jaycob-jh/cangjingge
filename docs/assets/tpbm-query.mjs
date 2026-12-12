@@ -81,7 +81,7 @@ export function normalizeQueryText(text) {
     const integer=v=>{let total=0,current=0;if(!/[十百千]/.test(v))return Number([...v].map(c=>digits[c]).join(''));for(const c of v){if(c in digits)current=digits[c];else {total+=(current||1)*({'十':10,'百':100,'千':1000}[c]);current=0;}}return total+current;};
     const [a,b]=value.split('点');return String(integer(a||'零'))+(b?'.'+[...b].map(c=>digits[c]).join(''):'');
   };
-  text=String(text).normalize('NFKC').replace(/连续激光/g,'连续光').replace(/脉冲激光/g,'脉冲光');
+  text=String(text).normalize('NFKC').replace(/\bt[- ]pbm\b|\btranscranial photo[- ]?biomodulation\b/gi,'tPBM').replace(/连续激光/g,'连续光').replace(/脉冲激光/g,'脉冲光');
   text=text.replace(/https?:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d{7,9})\/?(?:[?#][^\s，。；;、]*)?(?=$|[\s，。；;、,)）])/gi,'PMID $1');
   if (/^\s*\d{7,9}\s*$/.test(text)) text='PMID '+text.trim();
   text=text.replace(/(?:大于等于|大于或等于|不少于)/g,'≥')

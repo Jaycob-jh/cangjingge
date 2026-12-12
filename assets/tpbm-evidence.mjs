@@ -1,5 +1,5 @@
 import {scopeOptions,entryScopeMatches,parseScopeQuery,maskScopeLanguage,scopedCardHints} from './parameter-scope.mjs?v=20261202-wavelength';
-import {common,range,splitTimingConditions,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings,excludesThermometry} from './tpbm-query.mjs?v=20261210-pairs';
+import {common,range,splitTimingConditions,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings,excludesThermometry} from './tpbm-query.mjs?v=20261212';
 import {parameterExclusion,parseCourseQuery,sourceURL,courseNumeric,courseSelectors,courseKeys} from './tpbm-course.mjs?v=20261202-wavelength';
 const fields={subject:'Subject_Type',health:'Health_Status',mode:'Light_Mode',control:'Control_Type',temperature:'Temperature_Measured',target:'Target',wave:'Wavelength_nm',power:'Power_mW',irradiance:'Irradiance_mW_cm2',dose:'Fluence_J_cm2',duration:'Duration_min',frequency:'Pulse_Frequency_Hz',duty:'Duty_Cycle_pct',spot:'Spot_Area_cm2',sessions:'Total_Sessions'};
 Object.assign(fields,Object.fromEntries([...Object.entries(courseNumeric),...Object.entries(courseSelectors)].map(([k,v])=>[k,v[1]])));
@@ -27,6 +27,8 @@ function remainder(question,filters){
  question=parseCourseQuery(question).masked.replace(/(?:总|共)(?=\s*(?:\d|次数|疗程))/g,' ').replace(/假刺激对照|设置了|设有|总次数|总计|共计|一共|总共|方案规定|方案|计划|实际完成|已经完成|已完成|主动组|主动光组|真光组|假刺激组|假光组|持续|为期/g,' ');
  question=maskScopeLanguage(question);
  let rest=question.normalize('NFKC').replace(/(?:https?:\/\/(?:dx\.)?doi.org\/|doi\s*:\s*)?10\.\d{4,9}\/[^\s，。；;]+/gi,'').replace(/PMID\s*:?\s*\d+/gi,'').replace(/\bdoi\s*:?/gi,'');
+ // Remove conversational scaffolding before segmentation. Keep unknown constraints visible.
+ rest=rest.replace(/睡眠质量|失眠严重度|入睡潜伏期|sleep quality/gi,' ').replace(/哪些|请问|想知道|帮忙|检索|调控|更(?=能|好|有效)|更(?=\s*改善)|\b(?:versus|vs)\b/gi,' ');
  if(filters.target)rest=rest.replace(filters.target,'');
  for(const[q]of concepts)rest=rest.replace(new RegExp(q.source,'gi'),'');
  rest=rest.replace(/(?:至少|不低于|大于等于|不小于|超过|大于|不超过|至多|最多|不高于|小于等于|低于|小于|>=|<=|≥|≤|>|<)?\s*\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?\s*(?:mW|毫瓦|W|纳米|nm|cm[²2]|平方厘米|J|焦耳|分钟|min|秒|s|Hz|赫兹|%|次)(?:\s*\/\s*(?:cm[²2]|平方厘米))?/gi,'');
@@ -94,7 +96,12 @@ export function parseEvidenceQuestion(question,corpus=''){
    if(mentions.some(v=>!values.includes(v)))ambiguous=true;
   }else if(new Set(mentions).size>1)ambiguous=true;
  }
- const modeCompare=/(?:脉冲(?:光)?|PW).{0,10}(?:与|和|或|对比|比较|vs).{0,10}(?:连续(?:光)?|CW)|(?:连续(?:光)?|CW).{0,10}(?:与|和|或|对比|比较|vs).{0,10}(?:脉冲(?:光)?|PW)/i.test(question);
+ const impliedPulse=filters.frequency && /(?:Hz|赫兹)\s*(?:与|和|或|对比|比较|versus|vs)\s*(?:连续(?:光|波)?|CW)|(?:连续(?:光|波)?|CW)\s*(?:与|和|或|对比|比较|versus|vs)\s*\d+(?:\.\d+)?\s*(?:Hz|赫兹)/i.test(question);
+ const modeCompare=impliedPulse||/(?:脉冲(?:光)?|PW).{0,10}(?:与|和|或|对比|比较|vs).{0,10}(?:连续(?:光)?|CW)|(?:连续(?:光)?|CW).{0,10}(?:与|和|或|对比|比较|vs).{0,10}(?:脉冲(?:光)?|PW)/i.test(question);
+ if(filters.frequency && filters.mode==='CW' && !modeCompare) {
+  ambiguous=true;
+  warnings.push('连续光没有脉冲频率。若要比较，请写成“40 Hz 脉冲光和连续光”。');
+ }
  if(modeCompare){
   if(explicitPair||alternativeFields)ambiguous=true;
   else variants=variants.flatMap(v=>{
@@ -198,6 +205,19 @@ function cardContainsSimpleParameter(study,variant){
  if(key==='mode')return query==='CW'?/连续(?:激)?光|连续波|\bCW\b/i.test(study.fields.mode?.value||''):/脉冲光|脉冲|\bPW\b/i.test(study.fields.mode?.value||'');
  return false;
 }
+// Keep broad sleep searches broad. For an outcome question a mention in
+// limitations, an adverse event or a sleep-deprivation model is insufficient.
+export function asksSleepOutcome(q){
+ return /(?:改善|提高|延长|缩短|缓解|影响|改变|促进|有助于).{0,6}(?:睡眠|失眠|入睡)(?!剥夺)|睡眠质量|失眠严重度|入睡潜伏期|sleep quality/i.test(q);
+}
+function reportsSleepOutcome(study){
+ if(!study)return false;
+ const measures=[...study.measures,study.fields.readout?.value||''].join(' ');
+ const result=study.results.map(r=>r.text).join(' ');
+ const endpoint=/\b(?:PSQI|ISI|SOL|TST|WASO)\b|匹兹堡睡眠质量|失眠严重[度程]|入睡(?:潜伏|时长|时间)|总睡眠时间|睡眠效率|睡眠质量|睡眠量表|睡眠日记|sleep quality|sleep latency|sleep efficiency/i;
+ const reported=text=>text.split(/[。；;\n]/).some(s=>endpoint.test(s)&&!/(?:未记录|未测量|没有测|未报告|未评估|没有记录|不涉及)/.test(s));
+ return reported(measures)||reported(result);
+}
 export function retrieveEvidence(index,studyIndex,question){
  const studies=studyIndex.studies||[];const texts=new Map(studies.map(s=>[s.id,scientificText(s)]));
  const parsed=parseEvidenceQuestion(question,[...texts.values(),...index.papers.map(p=>p.title)].join(' '));const{filters,variants,warnings,required,literals,unknown}=parsed;
@@ -209,7 +229,8 @@ export function retrieveEvidence(index,studyIndex,question){
      && unknown.every(term=>parsed.timingConditions.includes(term));
    return {filters,variants,warnings,groups:[],cards:[],pending:[],recognized:false,canCarryFilters};
  }
- const matchesConcept=(text,study)=>required.every(([,re,scope])=>re.test(scope==='measure'&&study?[...study.measures,study.fields.readout?.value||''].join(' '):text)) && literals.every(term=>normalizeText(text).includes(normalizeText(term)));
+ const needsSleepOutcome=asksSleepOutcome(question);
+ const matchesConcept=(text,study)=>(!needsSleepOutcome||reportsSleepOutcome(study))&&required.every(([,re,scope])=>re.test(scope==='measure'&&study?[...study.measures,study.fields.readout?.value||''].join(' '):text)) && literals.every(term=>normalizeText(text).includes(normalizeText(term)));
  const byDOI=new Map(studies.map(s=>[doi(s.doi),s]));const groups=[],pending=[];
  for(const paper of index.papers){
   const study=byDOI.get(doi(paper.doi));const text=paper.title+' '+(study?texts.get(study.id):'');
@@ -222,13 +243,25 @@ export function retrieveEvidence(index,studyIndex,question){
    if(hasConditions&&entries.some(e=>e.pending||e.source_review_required)&&pendingMatches.length)pending.push({paper,group,entries:entries.filter(e=>e.pending||e.source_review_required),variants:pendingMatches});
   }
  }
+ // Same paper + separately identified arms only. No inference about a treatment effect.
+ const comparisonPapers=new Set();
+ if(variants.length>1){
+   const covered=new Map();
+   for(const row of groups){
+     if(!row.group || row.variants.length!==1)continue;
+     if(!covered.has(row.paper))covered.set(row.paper,new Set());
+     covered.get(row.paper).add(row.variants[0]);
+   }
+   for(const [paper,set] of covered)if(set.size===variants.length)comparisonPapers.add(paper);
+   groups.sort((a,b)=>Number(comparisonPapers.has(b.paper))-Number(comparisonPapers.has(a.paper)));
+ }
  const matchedDOIs=new Set(groups.map(g=>doi(g.paper.doi)));
  groups.sort((a,b)=>Number(Boolean(b.group))-Number(Boolean(a.group)));
  const allScopeHints=variants.flatMap(v=>scopedCardHints(studies,v,numericMatches)),scopeHints=allScopeHints.filter(h=>!h.pending),pendingScopeHints=allScopeHints.filter(h=>h.pending);const scopeIDs=new Set(scopeHints.map(h=>h.study.id));
  const conditionalCards=[];
  const cards=studies.filter(s=>{
   if(!matchesConcept(texts.get(s.id),s))return false;
-  if(!hasConditions)return required.length>0||literals.length>0;
+  if(!hasConditions)return needsSleepOutcome||required.length>0||literals.length>0;
   if(matchedDOIs.has(doi(s.doi))||(Object.keys(filters).length===1&&filters.paper&&doi(s.doi)===doi(filters.paper)))return true;
   if(scopeIDs.has(s.id)||variants.some(v=>cardContainsSimpleParameter(s,v))){conditionalCards.push(s.id);return true;}
   return false;
@@ -243,5 +276,5 @@ export function retrieveEvidence(index,studyIndex,question){
   const matches=variants.map(v=>({filters:v,clues:documentParameterClues(study,paper,v)})).filter(v=>v.clues);
   if(matches.length)documentCandidates.push({study,matches});
  }
- return{filters,variants,warnings,groups,cards,pending,documentCandidates,conditionalCards,scopeHints,pendingScopeHints,recognized:hasConditions||required.length>0||literals.length>0};
+ return{filters,variants,warnings,groups,cards,pending,comparisonPapers,documentCandidates,conditionalCards,scopeHints,pendingScopeHints,recognized:needsSleepOutcome||hasConditions||required.length>0||literals.length>0};
 }

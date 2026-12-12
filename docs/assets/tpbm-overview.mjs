@@ -1,3 +1,4 @@
+import {bindPlan,closestPapers} from './experiment-plan.mjs';
 const axes = {
   irradiance: ['Irradiance_mW_cm2', '辐照度', 'mW/cm²', 'irradiancePlane'],
   dose: ['Fluence_J_cm2', '能量密度', 'J/cm²', 'dosePlane'],
@@ -92,7 +93,7 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
   option(temperature,'全部测温状态','');
   for (const [value,label] of Object.entries(temperatures)) option(temperature,label,value);
   for (const value of ['',...Object.values(planes),'位置未标']) option(plane,value||'全部测量位置',value);
-  labelled(controls,'纵轴',axis);labelled(controls,'测温',temperature);labelled(controls,'测量位置',plane);
+  labelled(controls,'纵轴',axis);labelled(controls,'测温记录',temperature);labelled(controls,'测量位置',plane);
   const limits=['波长下限','波长上限','纵轴下限','纵轴上限'].map(text => {
     const input=element('input');
     input.type='number';input.min='0';input.step='any';input.placeholder='不限';
@@ -102,7 +103,33 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
   const status=root.querySelector('.overview-feedback');
   const choices=root.querySelector('.overview-choice');
   let bounds=null, activeKey='', onlyKey='', focusedPoint=null, overlap=[];
-  function reset() {
+  const near=root.querySelector('.plan-near');
+  let plan=null, strict=false;
+  function recommendations(points){
+    near.replaceChildren();
+    if(!plan)return;
+    const [,label,unit]=axes[axis.value];
+    const toggle=element('input');toggle.type='checkbox';toggle.checked=strict;
+    toggle.onchange=()=>{strict=toggle.checked;recommendations(points);near.querySelector('input').focus();};
+    const filter=element('label');filter.append(toggle,' 仅看明确为表面平均值或表面连续光的记录');
+    near.append(element('h3','与方案数值相近的研究'),element('p','按图中波长和'+label+'的相对差距等权排序，每篇取最近的一组。排除已标明的峰值、脑内值和离体颅骨内侧值。距离不代表效果或安全性。'),filter);
+    const matches=closestPapers(points,plan,axis.value,strict);
+    if(!matches.length)near.append(element('p','当前范围内没有可比较的实验组。'));
+    for(const {point:p,clear} of matches){
+      const line=element('article');
+      const title=button([p.row.paper.author,p.row.paper.year,rowTitle(p.row)].filter(Boolean).join(' · '),()=>{
+        activeKey=p.row.key;overlap=[];choices.value=activeKey;showPoint(p);detail.scrollIntoView({block:'center'});
+      });
+      const facts=[p.subject,p.wave.value+' nm',p.amount.value+' '+unit,temperatures[p.temperature],clear?'表面 · 平均或连续光':p.plane+' · 需核对口径'];
+      line.append(title,element('p',facts.join(' · ')),anchor(p.amount.item,p,sourceURL,label));
+      const result=p.row.entries.find(e=>e.field==='Behavioral_Outcome'&&checked(e)&&e.where&&!e.summary_only);
+      if(result)line.append(element('p',String(result.value)),anchor(result,p,sourceURL,'结果'));
+      near.append(line);
+    }
+  }
+  bindPlan(root,value=>{plan=value;refresh();});
+  function reset(all=false) {
+    if(all){temperature.value='';plane.value='';}
     bounds=null;onlyKey='';activeKey='';overlap=[];status.textContent='';
     for (const input of limits) input.value='';
   }
@@ -152,9 +179,10 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
   let pointsByKey=new Map();
   function draw(points) {
     chart.replaceChildren();
-    if (!points.length) return;
-    const x=scale(points.map(p=>p.wave.value),false);
-    const y=scale(points.map(p=>p.amount.value),true);
+    if (!points.length&&!plan) return;
+    const xs=points.map(p=>p.wave.value),ys=points.map(p=>p.amount.value);
+    if(plan){xs.push(plan.wave);ys.push(plan[axis.value]);}
+    const x=scale(xs,false),y=scale(ys,true);
     const plot=element('div',null,'overview-plot');
     const positions=new Map();
     const compact = value=>Number(value.toPrecision(3)).toString();
@@ -177,7 +205,7 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
       }
     }
     if(!tickCount){
-      const value=points[0].amount.value;
+      const value=ys[0];
       const tick=element('span',compact(value),'overview-y-tick');
       tick.style.bottom=y.position(value)*100+'%';
       plot.append(tick);
@@ -205,6 +233,12 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
       marker.title=first.wave.value+' nm · '+first.amount.value+' '+axes[axis.value][2]+' · '+bucket.length+' 组';
       marker.setAttribute('aria-label',marker.title);
       plot.append(marker);
+    }
+    if(plan){
+      const star=element('span','★','plan-star');
+      star.style.left=x.position(plan.wave)*100+'%';
+      star.style.bottom=y.position(plan[axis.value])*100+'%';
+      plot.append(star);
     }
     const selection=element('span',null,'overview-brush');selection.hidden=true;plot.append(selection);
     let start=null;
@@ -240,6 +274,8 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
 
   return {
     reset,
+    get hasPoints(){return pointsByKey.size>0;},
+    get hasPlan(){return Boolean(plan);},
     render(rows) {
       const eligible=overviewPoints(rows,axis.value,sourceURL);
       const points=eligible.filter(p=>(!temperature.value||temperature.value===p.temperature)&&(!plane.value||plane.value===p.plane));
@@ -257,6 +293,8 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
       choices.value=pointsByKey.has(activeKey)?activeKey:'';
       if(previous!==choices.value || (focusedPoint && !choices.value)) showPoint(pointsByKey.get(choices.value));
       draw(points);
+      recommendations(onlyKey?selected.filter(p=>p.row.key===onlyKey):selected);
+      for(const el of root.querySelectorAll('.overview-range,.overview-choice-label,.overview-legend'))el.hidden=!points.length&&!bounds&&!onlyKey;
       if (bounds || onlyKey) status.textContent='已联动下方结果 · '+(onlyKey ? Number(pointsByKey.has(onlyKey)) : selected.length)+' 组';
       if (onlyKey) return rows.filter(row=>row.key===onlyKey && pointsByKey.has(row.key));
       if (!bounds) return rows;

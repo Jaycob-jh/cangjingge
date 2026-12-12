@@ -63,6 +63,18 @@ export const identityText = record => fold([
   ...extractPubmedIds(record.pmid)
 ].join(" "));
 
+// Match the vocabulary used by the public topic labels. Keep identifiers literal.
+export function catalogTerms(text) {
+  return fold(text)
+    .replace(/经颅光(?:生物调节|生物调控|刺激)|\bt[- ]?pbm\b|\btranscranial photo[- ]?biomodulation\b/g,' tpbm ')
+    .replace(/经颅磁刺激|\btms\b|\btranscranial magnetic stimulation\b/g,' 经颅磁刺激 ')
+    .replace(/经颅电刺激|\btranscranial electrical stimulation\b|\btes\b/g,' 经颅电刺激 ')
+    .replace(/经颅直流电刺激/g,' tdcs ').replace(/经颅交流电刺激/g,' tacs ')
+    .replace(/右侧?前额叶/g,' right prefrontal ').replace(/左侧?前额叶/g,' left prefrontal ')
+    .replace(/前额叶/g,' prefrontal ').replace(/脑电图/g,' eeg ')
+    .replace(/[，、,；;]+/g,' ').trim().split(/\s+/).filter(Boolean);
+}
+
 export const parseQuery = value => {
   const raw = fold(value).trim();
   const dois = [...raw.matchAll(DOI_TOKEN_RE)]
@@ -77,7 +89,7 @@ export const parseQuery = value => {
     .replace(PUBMED_URL_RE, " ")
     .replace(PMID_LABEL_RE, " ");
   const textTerms = [];
-  for (const term of withoutIdentifiers.split(/\s+/).filter(Boolean)) {
+  for (const term of catalogTerms(withoutIdentifiers)) {
     if (/^\d{6,9}$/.test(term)) pmids.push(term);
     else textTerms.push(term);
   }
@@ -91,7 +103,7 @@ export const parseQuery = value => {
 export const buildSearchIndex = records => new Map(records.map(record => [
   record.id,
   {
-    text: identityText(record),
+    text: identityText(record) + ' ' + (record.topics||[]).map(t=>({'02.04':'tpbm','02.02':'经颅磁刺激','02.03':'经颅电刺激'})[t]||'').join(' '),
     dois: new Set(record.doi ? [normalizeDoi(record.doi)] : []),
     pmids: new Set([
       ...extractPubmedIds(record.url),

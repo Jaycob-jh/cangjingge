@@ -87,7 +87,7 @@ def compile_links(catalog, studies, questions, topics, notes, publications=None,
             links.append(parameter_link(parameter_ids[doi]))
         publication = publication_bydoi.get(doi)
         if publication:
-            links.append({'kind': 'publication', 'title': '成果与版本', 'href': 'publications/index.html#' + publication['id']})
+            links.append({'kind': 'publication', 'title': '论文发表信息', 'href': 'publications/index.html#' + publication['id']})
             for member_id in publication['members']:
                 if member_id not in members:
                     raise ValueError('Unknown publication member: ' + member_id)
@@ -107,7 +107,7 @@ def compile_links(catalog, studies, questions, topics, notes, publications=None,
     for study in studies:
         doi = normalize_doi(study['doi'])
         record = bydoi.get(doi)
-        links = ([{'kind': 'catalog', 'title': '书目信息', 'href': f'library/record.html?id={record["id"]}'}] if record else [])
+        links = ([{'kind': 'catalog', 'title': '文献信息', 'href': f'library/record.html?id={record["id"]}'}] if record else [])
         links.extend(link for link in related(doi) if link['kind'] not in {'study', 'compare'})
         study_links[study['id']] = links
     pages = {}
@@ -117,7 +117,7 @@ def compile_links(catalog, studies, questions, topics, notes, publications=None,
             continue
         publication = publication_bydoi.get(doi)
         record = bydoi.get(doi) or (bydoi.get(normalize_doi(publication['doi'])) if publication else None)
-        links = ([{'kind': 'catalog', 'title': '文献与版本', 'href': 'library/record.html?id=' + record['id']}] if record else [])
+        links = ([{'kind': 'catalog', 'title': '查看文献记录', 'href': 'library/record.html?id=' + record['id']}] if record else [])
         links.extend(link for link in related(doi) if link['href'] != 'notes/posts/' + name + '.html')
         if links:
             pages['notes/posts/' + name + '.html'] = list({link['href']: link for link in links}.values())
@@ -159,6 +159,23 @@ def main():
     for doi, source in uncatalogued_public_dois(catalog, studies, notes):
         print(f'公开目录待补：{doi}（{source}）')
     index = compile_links(catalog, studies, questions, topics, notes, publications, members, identities)
+    # Only public, rendered issues. Do not read external drafts or private notes.
+    issues = []
+    for page in sorted((ROOT / 'notes/issues').glob('*.qmd'), reverse=True):
+        raw = page.read_text('utf-8-sig')
+        front = raw.split('---', 2)[1] if raw.startswith('---') else ''
+        if not re.match(r'^\d{4}-\d{2}-\d{2}-', page.stem) or re.search(r'(?mi)^draft:\s*true', front):
+            continue
+        issues.append(dict(title=note_title(raw, page.stem), date=page.stem[:10], slug=page.stem))
+        if len(issues) == 2:
+            break
+    def checked(entries):
+        return any(not e.get('pending') and not e.get('source_review_required') for e in entries)
+    param_ids = {p['id'] for p in parameters['papers'] if p['id'] not in excluded
+                 and any(checked(g) for g in p['groups'].values())}
+    param_ids.update(a['paper_id'] for a in arms if checked(a['entries']))
+    feed = dict(issues=issues, papers=len(catalog), studies=len(studies), parameters=len(param_ids))
+    (ROOT/'assets/home-feed.json').write_text(json.dumps(feed,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     index['cardCategories'] = {}
     for record in catalog:
         path = record.get('curated_path', '')
@@ -204,6 +221,12 @@ def render_page_links():
             raise ValueError('Missing main content: ' + name)
         path.write_text(text.replace('</main>', block + '</main>', 1), encoding='utf-8')
         count += 1
+    # Quarto title-cases this metadata heading in its default HTML template.
+    for path in (ROOT / 'docs').rglob('*.html'):
+        text = path.read_text('utf8')
+        corrected = text.replace('class="quarto-title-meta-heading">Doi</div>', 'class="quarto-title-meta-heading">DOI</div>')
+        if corrected != text:
+            path.write_text(corrected, encoding='utf8')
     print(f'Static related-reading navigation: {count} pages')
 
 

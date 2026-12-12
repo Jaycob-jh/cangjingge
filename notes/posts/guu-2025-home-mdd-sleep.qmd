@@ -8,7 +8,7 @@ subtitle: "原文发表于 2025 年"
 
 Guu 等 · 2024-12-18 首发 / 2025 年卷期 · 近年补位 · [DOI 10.1016/j.jad.2024.12.065](https://doi.org/10.1016/j.jad.2024.12.065)
 
-[回到本期](../issues/2026-11-24-repeat-dose-followup.qmd)
+[所属导读](../issues/2026-11-24-repeat-dose-followup.qmd)
 
 研究对象 · 48 名重性抑郁障碍门诊患者，1∶1 随机分配主动或假刺激。
 

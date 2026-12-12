@@ -1,5 +1,42 @@
 (() => {
   const root = new URL('../', document.currentScript.src);
+  import(new URL('assets/reading-basket.mjs',root)).then(({mountBasket,basketButton})=>{
+    mountBasket();
+    function addButton(target, scope) {
+      const href = [...scope.querySelectorAll('a[href]')].map(a=>new URL(a.href))
+        .find(url=>url.origin===root.origin && url.pathname===new URL('library/record.html',root).pathname && url.searchParams.has('id'));
+      const doi=scope.querySelector('.topic-doi')?.textContent.trim();
+      if(href||doi)target.append(basketButton({id:href?.searchParams.get('id'),doi}));
+    }
+    for(const article of document.querySelectorAll('.topic-paper')){
+      const target=article.querySelector('.topic-paper-links');
+      if(target)addButton(target,article);
+    }
+    const noteListing=document.querySelector('#listing-notes');
+    if(noteListing){
+      import(new URL('assets/reading-links.js',root)).then(async ({readingIndex})=>{
+        const index=await readingIndex;
+        for(const anchor of noteListing.querySelectorAll('a[href*="/posts/"],a[href^="posts/"]')){
+          const url=new URL(anchor.href);
+          if(!url.pathname.endsWith('.html')||!url.pathname.startsWith(root.pathname))continue;
+          const path=url.pathname.slice(root.pathname.length);
+          const match=index.pages[path]?.find(link=>link.kind==='catalog');
+          const card=anchor.closest('[data-index]');
+          if(!match||!card||card.querySelector('.basket-add'))continue;
+          const id=new URL(match.href,root).searchParams.get('id');
+          if(id){
+            const title=anchor.querySelector('.listing-title')?.textContent.trim();
+            anchor.after(basketButton({id,title}));
+            card.classList.add('basket-note-card');
+          }
+        }
+      }).catch(error=>console.warn('笔记暂存入口暂未载入',error));
+    }
+    if(/\/(?:notes\/posts|library\/tpbm)\//.test(location.pathname)){
+      const related=document.querySelector('.zk-related-reading');
+      if(related)addButton(related.querySelector('nav')||related,related);
+    }
+  }).catch(error=>console.warn('文献暂存暂不可用',error));
   function showLibraryLink(input) {
     if (!input?.matches('.aa-Input')) return;
     const panel = input.closest('.aa-DetachedFormContainer') || input.closest('form');
@@ -25,7 +62,7 @@
   for (const option of document.querySelectorAll('.quarto-listing-sort option[data-direction]')) {
     if (option.value === 'listing-date-sort') option.textContent = option.dataset.direction === 'asc' ? '日期从早到晚' : '日期从晚到早';
   }
-  if (document.querySelector('main.zk-team-page h1')) {
+  if (document.querySelector('.zk-team-page h1')) {
     document.querySelector('#title-block-header')?.remove();
   }
   for (const date of document.querySelectorAll('#listing-notes .listing-date')) {
@@ -36,14 +73,16 @@
       const record = (await loadCatalog()).records.find(r => r.curated_path && location.pathname.endsWith('/library/' + r.curated_path));
       if (!record) return;
       const actions = citationTools(record);
+      const {basketButton}=await import(new URL('assets/reading-basket.mjs',root));
+      actions.append(basketButton(record));
       document.querySelector('#title-block-header')?.after(actions);
       const {readingIndex} = await import(new URL('assets/reading-links.js', root));
       const links = (await readingIndex).records[record.id] || [];
       const state = document.createElement('small');
-      state.textContent = '全库阅读进度 · ' + recordStage(record, links);
+      state.textContent = '文献库阅读进度 · ' + recordStage(record, links);
       actions.append(state);
       for (const label of document.querySelectorAll('main li strong')) {
-        if (label.textContent.trim() === '阅读进度：') label.textContent = '本卡整理范围：';
+        if (label.textContent.trim() === '阅读进度：') label.textContent = '这篇论文的整理范围：';
       }
       for (const chip of document.querySelectorAll('#title-block-header .quarto-category')) {
         const label = chip.textContent.trim();

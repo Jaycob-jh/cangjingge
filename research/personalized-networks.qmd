@@ -12,7 +12,7 @@ toc: true
 
 [Khan et al., 2026：个体网络引导的工作记忆神经调控](../library/papers/khan-2026-personalized-neuromodulation.qmd)将个体靶点定位、同步 TMS–fMRI 和实时解码结合，比较个体在不同频率下的网络响应。
 
-[摘要阅读札记](../notes/posts/personalized-neuromodulation.qmd)记录其方法思路与全文研读问题。
+[摘要笔记](../notes/posts/personalized-neuromodulation.qmd)记录其方法思路与全文研读问题。
 
 ## 比较维度
 

@@ -12,7 +12,7 @@ Dose dependence and neurovascular mechanisms of the fMRI response to pulsed phot
 
 [DOI 10.1177/0271678X261479524](https://doi.org/10.1177/0271678X261479524) · [PMID 42590890](https://pubmed.ncbi.nlm.nih.gov/42590890/)
 
-[回到本期 · 光照进去多少，能从 fMRI 信号倒推吗？](../issues/2026-11-07-dose-and-fmri.qmd)
+[所属导读 · 光照进去多少，能从 fMRI 信号倒推吗？](../issues/2026-11-07-dose-and-fmri.qmd)
 
 ## 怎么做
 

@@ -10,7 +10,7 @@ reading-status: "方法参考"
 
 
 
-## 书目信息
+## 文献信息
 
 - **题目：** Synthesizing scientific literature with retrieval-augmented language models
 - **作者：** Akari Asai et al.

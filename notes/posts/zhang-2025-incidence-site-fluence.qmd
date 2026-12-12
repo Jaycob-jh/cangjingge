@@ -8,7 +8,7 @@ subtitle: "原文发表于 2026 年"
 
 Zhang 等 · 2025-05-26 首发 / 2026-05 卷期 · [DOI 10.1016/j.acra.2025.04.076](https://doi.org/10.1016/j.acra.2025.04.076)
 
-[回到本期](../issues/2026-11-23-light-delivery-targets.qmd)
+[所属导读](../issues/2026-11-23-light-delivery-targets.qmd)
 
 研究对象 · 一个中国男性 VCH 头模，九类组织；MCVM 光传播模拟，不是人体干预。
 

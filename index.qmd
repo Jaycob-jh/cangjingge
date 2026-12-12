@@ -9,31 +9,42 @@ title-block-banner: false
 ::: {.zk-home-intro}
 # 神经调控文献库
 
-查神经调控论文和经颅光刺激实验参数，也能按研究问题找相关的公开论文。
+输入题名、DOI 或实验条件，查论文和原文图表。
 
-[文献库](library/index.qmd){.btn .btn-primary}
-[查实验参数](research/tpbm-parameters.qmd){.btn .btn-outline-secondary}
+```{=html}
+<form id="home-search" class="home-search" action="library/index.html" role="search">
+  <div class="home-modes" role="group" aria-label="检索范围">
+    <button type="button" data-route="auto" aria-pressed="true">自动识别</button>
+    <button type="button" data-route="library" aria-pressed="false">文献库</button>
+    <button type="button" data-route="params" aria-pressed="false">实验参数</button>
+    <button type="button" data-route="ask" aria-pressed="false">光刺激证据</button>
+  </div>
+  <div class="home-entry"><input type="search" aria-label="搜索文献与实验条件" name="query" required maxlength="400" placeholder="试试「健康成人右额 1064 nm」"><button type="submit" class="btn btn-primary">检索</button></div>
+  <div class="home-samples"><a href="library/index.html?query=tPBM">经颅光刺激</a><a href="research/tpbm-parameters.html?query=1064nm">1064 nm</a><a href="research/ask.html?query=808nm有没有测温">808 nm 测温</a><a href="research/ask.html?query=40Hz和连续光相比哪种更能改善睡眠">睡眠与脉冲光</a></div>
+</form>
+<div id="home-counts" class="home-counts"></div>
+<script type="module" src="assets/home-search.mjs"></script>
+```
+
 :::
 
 ::: {.zk-home-reading}
-## 经颅光刺激
+## 最近导读
 
-[1064 nm 经颅光刺激的健康人安全性研究](library/papers/li-2024-tpbm-safety.qmd)
+```{=html}
+<div id="home-recent"></div>
+```
 
-Li 等 · *Brain Stimulation* · 2024
-
-研究者用 MRI、脑电、血液指标和认知测验，评估健康人接受照射后的变化。
-
-[阅读专题](research/tpbm.qmd) · [比较研究](research/tpbm-compare.qmd)
+[按问题读](notes/questions.qmd) · [研究对比](research/tpbm-compare.qmd)
 :::
 :::::
 
-## 浏览藏经阁
+## 快速开始
 
 :::: {.zk-grid .zk-home-links}
 ::: {.zk-card}
-### [光刺激证据](research/ask.qmd)
-输入经颅光刺激问题，查实验组、研究结果和原文出处。
+### [实验参数与分布图](research/tpbm-parameters.qmd)
+按波长、剂量和疗程找实验组，核对原文出处。
 :::
 
 ::: {.zk-card}

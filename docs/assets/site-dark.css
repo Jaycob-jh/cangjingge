@@ -69,3 +69,18 @@ body.quarto-dark {
 .quarto-dark .parameter-compact-evidence>summary {color:var(--night-link) !important}
 
 body.quarto-dark .navbar .quarto-color-scheme-toggle,body.quarto-dark .navbar .quarto-color-scheme-toggle .bi{color:#f1f6ff;opacity:1}
+
+/* The built-in icon uses a dark background image, independent of text color. */
+body.quarto-dark #quarto-header .quarto-color-scheme-toggle .bi {
+  display:inline-block;vertical-align:middle;width:23px;height:14px;margin:auto;box-sizing:border-box;
+  background:#b9dcff !important;border:1px solid #dfedff;border-radius:10px;
+  position:relative;filter:none !important;opacity:1 !important;
+}
+body.quarto-dark #quarto-header .quarto-color-scheme-toggle .bi::before {
+  content:"" !important;position:absolute;top:1px;right:1px;display:block;
+  width:10px;height:10px;border-radius:50%;background:#17478a !important;
+  margin:0;transform:none;
+}
+
+#quarto-header .quarto-navbar-tools{display:flex;align-items:center;flex-wrap:nowrap}
+#quarto-header .quarto-color-scheme-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:36px}

@@ -414,7 +414,8 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
         async getItems({query}) {
           if (!query?.trim()) return [];
           await readSearchData();
-          return matchCatalogPapers(query);
+          const {catalogTerms} = await import(new URL(offsetURL("assets/catalog-search.mjs"), document.baseURI).href);
+          return matchCatalogPapers(query, catalogTerms);
         },
         templates: {...pages.templates, header: header("文献库匹配"), noResults}
       };
@@ -1505,8 +1506,9 @@ async function fuseSearch(query, fuse, fuseOptions) {
 
 let catalogSearchRequest = 0;
 const catalogRows = [];
-function matchCatalogPapers(query) {
-  const terms = query.normalize("NFKC").toLowerCase().trim().split(/\s+/);
+function matchCatalogPapers(query, catalogTerms) {
+  const terms = /10\.\d{4,9}\//.test(query) ? query.normalize("NFKC").toLowerCase().trim().split(/\s+/) : catalogTerms(query);
+  if (!terms.length) return [];
   const matches = [];
   for (const paper of catalogRows) {
     const title = paper.title.normalize("NFKC").toLowerCase();
@@ -1522,7 +1524,7 @@ function matchCatalogPapers(query) {
     text: highlightMatch(query, paper.text)
   }));
 }
-const catalogRevision = "9b3f27c626e877ce";
+const catalogRevision = "21682a2778cebcc8";
 async function fetchCatalogIndex(path) {
   const url = new URL(path, location.href);
   let cache;

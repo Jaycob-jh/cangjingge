@@ -8,7 +8,7 @@ subtitle: "原文发表于 2012 年"
 
 Jagdeo 等 · 2012-10-15 首发 · [DOI 10.1371/journal.pone.0047460](https://doi.org/10.1371/journal.pone.0047460)
 
-[回到本期](../issues/2026-11-23-light-delivery-targets.qmd)
+[所属导读](../issues/2026-11-23-light-delivery-targets.qmd)
 
 研究对象 · 两个冠状切开的颅骨样本，另一个保留软组织的矢状切开头部。
 

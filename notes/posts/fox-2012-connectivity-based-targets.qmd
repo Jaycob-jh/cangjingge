@@ -8,7 +8,7 @@ subtitle: "原文发表于 2012 年"
 
 Fox 等 · 2012-06 已在线 / 2012-10 卷期 · [DOI 10.1016/j.biopsych.2012.04.028](https://doi.org/10.1016/j.biopsych.2012.04.028)
 
-[回到本期](../issues/2026-11-23-light-delivery-targets.qmd)
+[所属导读](../issues/2026-11-23-light-delivery-targets.qmd)
 
 研究对象 · 98 名健康人的静息态 fMRI，另在 13 名抑郁患者中核查连接图；另分析既有 27 名患者的 TMS 靶点和结局。
 

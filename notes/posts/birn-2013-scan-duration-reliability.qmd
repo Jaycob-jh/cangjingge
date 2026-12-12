@@ -8,7 +8,7 @@ subtitle: "原文发表于 2013 年"
 
 Birn 等 · 2013-06-06 首发 · [DOI 10.1016/j.neuroimage.2013.05.099](https://doi.org/10.1016/j.neuroimage.2013.05.099)
 
-[回到本期](../issues/2026-11-24-repeat-dose-followup.qmd)
+[所属导读](../issues/2026-11-24-repeat-dose-followup.qmd)
 
 研究对象 · 25 名健康参与者；同次会话重复扫描，另在两三个月后重测。
 

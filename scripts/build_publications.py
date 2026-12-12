@@ -37,7 +37,7 @@ def main():
   href='../library/'+record['curated_path'] if record.get('curated_path') else '../library/record.html?id='+record['id']
   links=['[文献与相关笔记]('+href+')']+['['+people[m]['name']+'](../people/'+m+'.qmd)' for m in row['members']]
   parts.append(' · '.join(links)+'\n\n')
-  if versions:parts.append('其他版本：'+' · '.join('['+v['label']+']('+v['url']+')' for v in versions)+'\n\n')
+  if versions:parts.append('发表版本：'+' · '.join('['+v['label']+']('+v['url']+')' for v in versions)+'\n\n')
   parts.append(':::\n\n')
  if set(manual)!={r['id'] for r in rows if r.get('manual')}:raise ValueError('Orphan manual entry')
  (ROOT/'publications/_entries.md').write_text(''.join(parts),encoding='utf-8')

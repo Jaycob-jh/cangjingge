@@ -43,9 +43,9 @@
       "name": "赵晨光",
       "name_en": "Chenguang Zhao",
       "group": "pi",
-      "position": "PI / 团队负责人",
+      "position": "课题组负责人",
       "photo": "assets/people/zhao-chenguang.jpg",
-      "bio": "赵晨光，北京脑科学与类脑研究所副研究员、藏经阁团队负责人。主要研究视觉注意、神经血氧耦合与经颅光生物调节，结合 EEG–fNIRS 等多模态记录方法探索非侵入性神经调控的作用机制。",
+      "bio": "赵晨光，北京脑科学与类脑研究所副研究员。主要研究视觉注意、神经血氧耦合与经颅光生物调节，结合 EEG–fNIRS 等多模态记录方法探索非侵入性神经调控的作用机制。",
       "research": [
         "视觉注意及其电生理与血氧响应机制。",
         "经颅光生物调节（tPBM）与认知功能调控。",
@@ -187,36 +187,6 @@
         "accessed": "2026-11-02"
       },
       "institution": "cibr"
-    },
-    {
-      "id": "zhang-long",
-      "name": "张龙",
-      "name_en": "",
-      "group": "members",
-      "position": "团队成员",
-      "photo": "",
-      "bio": "",
-      "research": [],
-      "experience": [],
-      "publications": [],
-      "links": [],
-      "topics": [],
-      "contributions": []
-    },
-    {
-      "id": "li-minghao",
-      "name": "李铭浩",
-      "name_en": "",
-      "group": "members",
-      "position": "团队成员",
-      "photo": "",
-      "bio": "",
-      "research": [],
-      "experience": [],
-      "publications": [],
-      "links": [],
-      "topics": [],
-      "contributions": []
     }
   ]
 }

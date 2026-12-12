@@ -57,7 +57,7 @@ Fz 校正后 δ 功率，主动组 46.44、假刺激组 80.33 μV²（p < 0.001�
 - [家属说睡得更好，测到了什么？](../notes/posts/saltmarche-2017-sleep-reports.qmd)
 - [波长或频率不同，夜里少醒了吗？](../notes/posts/jia-2026-home-sleep-eeg.qmd)
 
-## 扩展书目
+## 延伸阅读
 
 - [Guu 等，居家光刺激、抑郁与睡眠](../library/record.html?id=paper-577cf7c3da355a65)
 - [Gaggi 等，睡眠、清醒与认知综述](../library/record.html?id=paper-7eec1d9e53ff2b4d)

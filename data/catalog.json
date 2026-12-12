@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "topics": [
     {
       "id": "01",
@@ -263,7 +263,7 @@
     },
     {
       "id": "cuilab",
-      "name": "CuiLab 实验室文章",
+      "name": "崔再续实验室论文（Cui Lab）",
       "parent": null
     }
   ],
@@ -1201,7 +1201,8 @@
         "07.03"
       ],
       "reading_status": "已编目",
-      "id": "paper-2b36a63dec589112"
+      "id": "paper-2b36a63dec589112",
+      "pmid": "43167338"
     },
     {
       "title": "High-Resolution Computational Modeling of Transcranial Photobiomodulation: Light Propagation and Thermal Effects",
@@ -29595,7 +29596,8 @@
         "05.04"
       ],
       "reading_status": "已编目",
-      "id": "paper-afe06449f4f4ae1c"
+      "id": "paper-afe06449f4f4ae1c",
+      "pmid": "3629651"
     },
     {
       "title": "Selective impairment of attentional set shifting in adults with ADHD",
@@ -37691,7 +37693,8 @@
         "Thomas Roth"
       ],
       "year": 2012,
-      "doi": null,
+      "doi": "10.1007/s13311-012-0148-3",
+      "pmid": "22976558",
       "journal": "Neurotherapeutics",
       "volume": "9",
       "issue": "4",
@@ -44480,6 +44483,7 @@
     },
     {
       "id": "paper-0ddcc7f67977f03c",
+      "pmid": "43167673",
       "title": "Efficacy of repetitive transcranial magnetic stimulation for improving motor and cognitive function in elderly patients after stroke",
       "authors": [
         "Li-Hong Zhao",

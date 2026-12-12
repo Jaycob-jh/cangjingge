@@ -30,4 +30,4 @@ Gujar 等 · 2010年卷期 · [DOI 10.1162/jocn.2009.21331](https://doi.org/10.1
 
 这篇没有光刺激。可借鉴的是测量顺序和分析单位：固定前夜睡眠、扫描时刻与测试间隔，同时保留后来记住和遗忘的试次。若要回答“光刺激是否通过改善睡眠促进记忆”，需要干预前后睡眠记录、行为结果和预先确定的网络指标共同检验；网络变化本身不能替代睡眠改善。
 
-[回到本期](../issues/2026-11-26-sleep-memory-pathways.qmd) · [修改这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/gujar-2010-sleep-default-deactivation.qmd)
+[所属导读](../issues/2026-11-26-sleep-memory-pathways.qmd) · [修改这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/gujar-2010-sleep-default-deactivation.qmd)

@@ -1,5 +1,5 @@
 // Editable browser drafts. Published records are read-only inputs.
-export const templates={tpbm:['研究对象','组别与对照','波长_nm','峰值功率_mW','平均功率_mW','峰值辐照度_mW_cm2','平均辐照度_mW_cm2','光斑_cm2','表面能量密度_J_cm2','估算脑内能量密度_J_cm2','点亮时间_s','设备运行时间_min','照射位置','连续或脉冲','频率_Hz','占空比_pct','次数与疗程','测温位置与温升','测量方法与时点','结果'],fmri:['研究对象','静息或任务范式','磁场强度_T','TR_ms','TE_ms','体素_mm','扫描时长','预处理','头动控制','分区模板','网络或连接指标','统计对照','结果'],'sleep-eeg':['研究对象','记录设备与导联','采样率_Hz','参考方式','睡眠分期规则','记录时长','睡眠阶段','频谱或事件指标','伪迹排除','刺激与睡眠的时间关系','统计对照','结果'],other:['研究对象','组别与对照','研究方法','测量指标','统计方法','结果']};
+export const templates={tpbm:['研究对象','组别与对照','波长_nm','峰值功率_mW','平均功率_mW','峰值辐照度_mW_cm2','平均辐照度_mW_cm2','光斑_cm2','表面能量密度_J_cm2','估算脑内能量密度_J_cm2','点亮时间_s','设备运行时间_min','照射位置','连续或脉冲','频率_Hz','占空比_pct','次数与疗程','测温位置与温升','测量方法与时点','结果'],tms:['研究对象','组别与假刺激','线圈型号与方向','靶点与导航方法','强度与运动阈值','频率_Hz','脉冲数与串间隔','次数与疗程','观察指标','结果'],tes:['研究对象','组别与假刺激','刺激方式与波形','电极位置与面积','电流_mA','频率_Hz','刺激时长','渐入与渐出','次数与疗程','观察指标','结果'],fmri:['研究对象','静息或任务范式','磁场强度_T','TR_ms','TE_ms','体素_mm','扫描时长','预处理','头动控制','分区模板','网络或连接指标','统计对照','结果'],'sleep-eeg':['研究对象','记录设备与导联','采样率_Hz','参考方式','睡眠分期规则','记录时长','睡眠阶段','频谱或事件指标','伪迹排除','刺激与睡眠的时间关系','统计对照','结果'],other:['研究对象','组别与对照','研究方法','测量指标','统计方法','结果']};
 export function normalizeDOI(value){return String(value||'').normalize('NFKC').trim().replace(/^(?:doi\s*:\s*|https?:\/\/(?:dx\.)?doi\.org\/)/i,'').replace(/[.,;，。；]+$/,'').toLowerCase();}
 export function validDOI(value){return /^10\.\d{4,9}\/[^\s<>"\u201d]+$/i.test(value);}
 export function titleKey(value){return String(value||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}_]/gu,'');}
@@ -49,7 +49,7 @@ const quote=v=>JSON.stringify(String(v??''));
 export function draftQMD(d){
  const b=d.bibliography;const line=v=>String(v??'').replace(/\r?\n/g,' ').replace(/\|/g,'\\|');
  // Raw PDF contexts, local paths, metadata and private review notes stay in the JSON draft.
- let text='---\ntitle: '+quote(b.title||'论文阅读草稿')+'\ndraft: true\ncategories: ['+quote({'tpbm':'经颅光刺激','fmri':'fMRI 脑网络','sleep-eeg':'睡眠 EEG','other':'其他研究'}[d.domain])+']\n---\n\n';
+ let text='---\ntitle: '+quote(b.title||'论文阅读草稿')+'\ndraft: true\ncategories: ['+quote({'tpbm':'经颅光刺激','tms':'经颅磁刺激','tes':'经颅电刺激','fmri':'fMRI 脑网络','sleep-eeg':'睡眠 EEG','other':'其他研究'}[d.domain])+']\n---\n\n';
  text+='候选 DOI：'+line(d.identity.doi||'待补')+'\n\n阅读范围：'+(d.reading_scope.pdf_text_extracted_pages.length?'PDF 文字提取，第 '+d.reading_scope.pdf_text_extracted_pages.join('、')+' 页':'尚未读取 PDF')+'；不代表已核对全文或图表。\n\n## 研究怎么做\n\n## 结果怎么读\n\n## 对实验设计有什么用\n\n## 实验组与原文位置（整理草稿）\n\n| 组别 | 字段 | 值 | 单位 | 口径 | 原文位置 | 公开出处 | 核对状态 |\n|---|---|---|---|---|---|---|---|\n';
  for(const e of d.evidence)text+='| '+[e.group,e.field,e.value,e.unit,e.basis,e.locator,e.public_url,e.pending===false?'已人工核对，待正式入库':'待核'].map(line).join(' | ')+' |\n';
  return text;

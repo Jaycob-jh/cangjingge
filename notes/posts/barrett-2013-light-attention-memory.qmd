@@ -9,7 +9,7 @@ subtitle: "原文发表于 2013 年"
 
 Barrett 与 Gonzalez-Lima · *Neuroscience* · 2013 · 经典研究 · 全文阅读
 
-[回到本期：刺激后，变的是行为、脑血流，还是脑网络？](../issues/2026-11-06-stimulation-measures.qmd)
+[所属导读：刺激后，变的是行为、脑血流，还是脑网络？](../issues/2026-11-06-stimulation-measures.qmd)
 
 ## 怎么做
 
@@ -23,4 +23,4 @@ Barrett 与 Gonzalez-Lima · *Neuroscience* · 2013 · 经典研究 · 全文阅
 
 这是较早把经颅近红外刺激和人体认知任务放在同一对照设计中的研究。做类似实验时，可以预先选定主要指标，再同时看速度和正确率，以便识别被试是否用更快的反应换取了更多错误。
 
-[公开全文与图表](https://gwern.net/doc/nootropic/2013-barrett.pdf) · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/23200785/) · [DOI](https://doi.org/10.1016/j.neuroscience.2012.11.016) · [藏经阁书目](../../library/record.html?id=paper-b0415ef3bb9a3fca) · [编辑这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/barrett-2013-light-attention-memory.qmd)
+[公开全文与图表](https://gwern.net/doc/nootropic/2013-barrett.pdf) · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/23200785/) · [DOI](https://doi.org/10.1016/j.neuroscience.2012.11.016) · [文献记录](../../library/record.html?id=paper-b0415ef3bb9a3fca) · [编辑这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/barrett-2013-light-attention-memory.qmd)

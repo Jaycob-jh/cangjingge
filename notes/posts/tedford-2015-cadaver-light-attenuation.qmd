@@ -12,7 +12,7 @@ Tedford 等 · 2015-03-13 上线 · [DOI 10.1002/lsm.22343](https://doi.org/10.1
 
 阅读范围 · 论文 PDF 全文及原刊勘误，图 4–7、表 1–2
 
-[回到本期](../issues/2026-11-17-individual-optical-dose.qmd)
+[所属导读](../issues/2026-11-17-individual-optical-dose.qmd)
 
 ## 怎么做
 
