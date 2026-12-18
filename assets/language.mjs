@@ -3,6 +3,23 @@ const labels=new Map(`首页|Home
 文献库|Library
 光刺激证据|tPBM evidence
 论文笔记|Paper notes
+每日推荐|Daily recommendations
+按推送日期读论文|Browse by send date
+筛选每日推荐|Filter daily recommendations
+题名、作者、DOI 或研究问题|Title, author, DOI or research question
+推荐日期|Recommendation date
+本次解读链接|Link to this recommendation
+按实际推送日期浏览（北京时间）。|Browse by the original recommendation date (Beijing time).
+返回问题导读|Browse reading guides
+经颅超声|Transcranial ultrasound
+神经调控方法|Neuromodulation methods
+论文链接|Paper links
+关键词|Keywords
+全部主题|All topics
+加载更多|Show more
+没有匹配的荐读，请调整筛选条件。|No recommendations match these filters.
+浏览全部论文笔记|Browse all paper notes
+按问题查光刺激证据|Browse light stimulation evidence by question
 研究专题|Topics
 团队与贡献|Community
 团队成员|Team
@@ -584,7 +601,7 @@ const home=document.querySelector('.atlas-home');
 const toolbar=document.querySelector('#quarto-header .quarto-navbar-tools');
 const root=new URL('../',import.meta.url);
 const page=location.pathname.slice(root.pathname.length).replace(/index\.html$/,'');
-const landing=['','library/','library/record.html','notes/','notes/questions.html','research/','research/tpbm.html','research/ask.html','research/tpbm-parameters.html','research/tpbm-compare.html','research/reading-intake.html','people/','publications/','join/'].includes(page);
+const landing=['','library/','library/record.html','notes/','notes/questions.html','notes/daily.html','research/','research/tpbm.html','research/ask.html','research/tpbm-parameters.html','research/tpbm-compare.html','research/reading-intake.html','people/','publications/','join/'].includes(page);
 const sourceLang=document.documentElement.lang||'zh';
 const originalTitle=document.title;
 const originals=new WeakMap();
@@ -626,6 +643,7 @@ function english(text,el){
     .replace(/^暂存篮（(\d+)）$/,'Saved ($1)')
     .replace(/^移除检索 (.*)$/,'Remove search $1')
     .replace(/^在完整文献库中查「(.*)」$/,'Search the library for “$1”')
+    .replace(/^([\d,]+) 天 · ([\d,]+) 条推荐$/,'$1 days · $2 recommendations')
     .replace(/^共 ([\d,]+) 条文献$/,'$1 references')
     .replace(/^(\d+) \/ (\d+) 篇研究 · 全文整理 · 可选 1–5 篇对比$/,'$1 of $2 full-text studies · Compare up to 5')
     .replace(/^(\d+) 条参数记录 · (\d+) 篇研究$/,'$1 parameter records · $2 studies')

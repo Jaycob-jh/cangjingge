@@ -1,0 +1,28 @@
+---
+title: "每日推荐"
+subtitle: "按实际推送日期浏览（北京时间）。"
+toc: false
+page-layout: full
+---
+
+```{=html}
+<section class="recommendation-controls" aria-label="筛选每日推荐" hidden>
+  <div class="recommendation-fields">
+    <label><span>关键词</span><input type="search" id="recommendation-query" placeholder="题名、作者、DOI 或研究问题"></label>
+    <label><span>主题</span><select id="recommendation-topic"><option value="">全部主题</option></select></label>
+    <label><span>推荐日期</span><input type="date" id="recommendation-date"></label>
+    <button type="button" class="btn btn-outline-primary" id="recommendation-reset">清空筛选</button>
+  </div>
+</section>
+<p id="recommendation-count" role="status" hidden></p>
+<p id="recommendation-empty" hidden>没有匹配的荐读，请调整筛选条件。</p>
+```
+
+{{< include _daily-recommendations.md >}}
+
+```{=html}
+<button class="btn btn-outline-primary" type="button" id="recommendation-more" aria-controls="recommendation-results" hidden>加载更多</button>
+<script type="module" src="../assets/recommendations.mjs?v=2"></script>
+```
+
+[返回问题导读](questions.qmd) · [浏览全部论文笔记](index.qmd) · [按问题查光刺激证据](../research/tpbm-questions.qmd)

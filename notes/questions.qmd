@@ -13,7 +13,7 @@ listing:
   page-size: 12
 ---
 
-[返回论文笔记](index.qmd)
+[每日推荐](daily.qmd) · [返回论文笔记](index.qmd)
 
 <ol class="zk-steps" aria-label="使用步骤"><li>选择研究问题，打开导读；</li><li>按问题比较几篇论文；</li><li>查原文，或进入对应研究对比。</li></ol>
 

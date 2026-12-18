@@ -6,6 +6,7 @@ project:
     - "assets/site-dark.css"
     - "assets/site-tools.js"
     - "assets/language.mjs"
+    - "assets/recommendations.mjs"
     - "assets/home-search.mjs"
     - "assets/cortex.bin"
     - "assets/cortex-source.txt"
@@ -79,6 +80,8 @@ website:
         href: library/index.qmd
       - text: "光刺激证据"
         href: research/ask.qmd
+      - text: "每日推荐"
+        href: notes/daily.qmd
       - text: "论文笔记"
         href: notes/index.qmd
       - text: "研究专题"

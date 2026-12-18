@@ -24,3 +24,5 @@ output/
 /.quarto/
 **/*.quarto_ipynb
 .playwright-cli/
+
+/notes/_daily-recommendations.md
