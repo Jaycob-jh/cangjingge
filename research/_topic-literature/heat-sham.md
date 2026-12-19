@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">47 篇论文</p>
+<p data-topic-count aria-live="polite">51 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -160,6 +160,15 @@
 <a href="../library/record.html?id=paper-70af8a046600fb26">查看书目</a>
 </p>
 </article>
+<article id="paper-562bbc6efad5218da3dc" class="topic-paper">
+<h3><a href="https://doi.org/10.1088/1361-6633/ad4729">Infrared neuromodulation-a review</a></h3>
+<p>2024 · M. Y. Sander; X. Zhu · Rep Prog Phys</p>
+<p class="topic-doi">10.1088/1361-6633/ad4729</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-3244c82147140627">查看书目</a>
+</p>
+<p>红外神经调控（INM）物理与热/光热机制综述。</p>
+</article>
 <article id="paper-791b8fbbda0d32ccd39c" class="topic-paper">
 <h3><a href="https://doi.org/10.3389/fneur.2024.1221193">Transcranial photobiomodulation in children aged 2-6 years: a randomized sham-controlled clinical trial assessing safety, efficacy, and impact on autism spectrum disorder symptoms and brain electrophysiology</a></h3>
 <p>2024 · Y. Fradkin; L. De Taboada; M. Naeser · Front Neurol</p>
@@ -227,6 +236,15 @@
 <a href="../library/record.html?id=paper-5fe1f47305e3fcb1">查看书目</a> · <a href="../notes/posts/shahdadian-2022-eeg-power-network.html">论文笔记</a> · <a href="../library/tpbm/shahdadian-2022.html">参数与图表</a> · <a href="tpbm-compare.html?selected=shahdadian-2022">加入对比</a>
 </p>
 <p>45 人闭眼静息交叉实验；功率和网络指标变化分开读，未做认知任务。</p>
+</article>
+<article id="paper-24ed9376cda238cee424" class="topic-paper">
+<h3><a href="https://doi.org/10.1038/s41551-022-00862-w">Tether-free photothermal deep-brain stimulation in freely behaving mice via wide-field illumination in the near-infrared-II window</a></h3>
+<p>2022 · X. Wu; Y. Jiang; N. J. Rommelfanger · Nat Biomed Eng</p>
+<p class="topic-doi">10.1038/s41551-022-00862-w</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-d859570af21b772b">查看书目</a>
+</p>
+<p>NIR-II 宽场照射结合光热纳米换能器实现自由活动小鼠深脑光热调控。</p>
 </article>
 <article id="paper-6e7317321341ebdbe0c6" class="topic-paper">
 <h3><a href="https://doi.org/10.1038/s41380-021-01088-z">Photobiomodulation prevents PTSD-like memory impairments in rats</a></h3>
@@ -301,6 +319,15 @@
 <a href="../library/record.html?id=paper-285cd0fa08c6dde9">查看书目</a> · <a href="../notes/posts/wang-2017-light-skin-heat-nirs.html">论文笔记</a> · <a href="../library/tpbm/wang-2017-heat.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2017-heat">加入对比</a>
 </p>
 </article>
+<article id="paper-47aeacb97b3f31d2f8c5" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.jphotobiol.2017.04.014">Biological effects and medical applications of infrared radiation</a></h3>
+<p>2017 · S. R. Tsai; M. R. Hamblin · J Photochem Photobiol B</p>
+<p class="topic-doi">10.1016/j.jphotobiol.2017.04.014</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-29b599a868830160">查看书目</a>
+</p>
+<p>红外辐射的生物学效应、热效应与医学应用综述。</p>
+</article>
 <article id="paper-3147cfabfa24f79d26c9" class="topic-paper">
 <h3><a href="https://doi.org/10.1111/jnp.12074">Improving executive function using transcranial infrared laser stimulation</a></h3>
 <p>2017 · N. J. Blanco; W. T. Maddox; F. Gonzalez-Lima · J Neuropsychol</p>
@@ -361,6 +388,15 @@
 <a href="../library/record.html?id=paper-f8e6581f6bdf9387">查看书目</a> · <a href="../notes/posts/hacke-2014-nest3.html">论文笔记</a> · <a href="../library/tpbm/hacke-2014-nest3.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hacke-2014-nest3">加入对比</a>
 </p>
 <p>定位和操作一致，假组不出光。</p>
+</article>
+<article id="paper-af87d25cd4777ac87c4b" class="topic-paper">
+<h3><a href="https://doi.org/10.1097/hp.0b013e3182983fd4">ICNIRP Guidelines on Limits of Exposure to Laser Radiation of Wavelengths between 180 nm and 1,000 μm</a></h3>
+<p>2013 · International Commission on Non-Ionizing Radiation Protection (ICNIRP) · Health Phys</p>
+<p class="topic-doi">10.1097/hp.0b013e3182983fd4</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-1519c5ca53bf7c91">查看书目</a>
+</p>
+<p>ICNIRP 180 nm–1,000 μm 激光辐射暴露限值指南，常用于热安全与暴露上限参考。</p>
 </article>
 <article id="paper-b669f1db36492f1d112a" class="topic-paper">
 <h3><a href="https://doi.org/10.1089/pho.2010.2793">The Thermal Effects of Therapeutic Lasers with 810 and 904 nm Wavelengths on Human Skin</a></h3>

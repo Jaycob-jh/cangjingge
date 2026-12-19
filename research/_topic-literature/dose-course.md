@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">90 篇论文</p>
+<p data-topic-count aria-live="polite">93 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -374,6 +374,15 @@
 <a href="../library/record.html?id=paper-bbe63d616472eff5">查看书目</a> · <a href="../notes/posts/herkes-2023-parkinson-helmet-sham.html">论文笔记</a> · <a href="../library/tpbm/herkes-2023-parkinson-helmet.html">参数与图表</a> · <a href="tpbm-compare.html?selected=herkes-2023-parkinson-helmet">加入对比</a>
 </p>
 </article>
+<article id="paper-58dfe09ec8f9604d442d" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.ebiom.2023.104889">ENLIGHT: A consensus checklist for reporting laboratory-based studies on the non-visual effects of light in humans</a></h3>
+<p>2023 · M. Spitschan; L. Kervezee; R. Lok · EBioMedicine</p>
+<p class="topic-doi">10.1016/j.ebiom.2023.104889</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-35d05dbb01c07411">查看书目</a>
+</p>
+<p>ENLIGHT 人类非视觉光效应实验室研究报告规范清单。</p>
+</article>
 <article id="paper-91e821e4affeb31120cc" class="topic-paper">
 <h3><a href="https://doi.org/10.1186/s13054-023-04745-7">Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest</a></h3>
 <p>2023 · Joseph M. Wider; Erin Gruley; Paul T. Morse · Critical Care</p>
@@ -555,6 +564,15 @@
 <a href="../library/record.html?id=paper-5155623fae7ec122">查看书目</a> · <a href="../notes/posts/leisman-2018-autism.html">论文笔记</a> · <a href="../library/tpbm/leisman-2018-autism.html">参数与图表</a> · <a href="tpbm-compare.html?selected=leisman-2018-autism">加入对比</a>
 </p>
 </article>
+<article id="paper-940eacbe7caa68a659b0" class="topic-paper">
+<h3><a href="https://doi.org/10.1039/c8pp00176f">Photobiomodulation: lasers vs. light emitting diodes?</a></h3>
+<p>2018 · V. Heiskanen; M. R. Hamblin · Photochem Photobiol Sci</p>
+<p class="topic-doi">10.1039/c8pp00176f</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-499c6d780d71c021">查看书目</a>
+</p>
+<p>比较激光与 LED 在光生物调节中的光学特性、剂量学与临床应用差异。</p>
+</article>
 <article id="paper-351a408b059531ee4ceb" class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.jbo.23.12.120901">Review of light parameters and photobiomodulation efficacy: dive into complexity</a></h3>
 <p>2018 · R. Zein; W. Selting; M. R. Hamblin · J Biomed Opt</p>
@@ -648,6 +666,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-c675854c12e76963">查看书目</a> · <a href="../notes/posts/xuan-2016-three-fourteen-sessions.html">论文笔记</a> · <a href="../library/tpbm/xuan-2016-repeated-tbi.html">参数与图表</a> · <a href="tpbm-compare.html?selected=xuan-2016-repeated-tbi">加入对比</a>
 </p>
+</article>
+<article id="paper-d9a4fce2ff5a3a7aef0f" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10103-016-1914-y">The dark art of light measurement: accurate radiometry for low-level light therapy</a></h3>
+<p>2016 · M. A. Hadis; S. A. Zainal; M. J. Holder · Lasers Med Sci</p>
+<p class="topic-doi">10.1007/s10103-016-1914-y</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-e6efd6ece60650c4">查看书目</a>
+</p>
+<p>低强度光疗精准辐射度量学与功率/剂量测量方法参考。</p>
 </article>
 <article id="paper-db6cfa1bb849534fbd00" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2016.05.009">Transcranial Laser Stimulation as Neuroenhancement for Attention Bias Modification in Adults with Elevated Depression Symptoms</a></h3>

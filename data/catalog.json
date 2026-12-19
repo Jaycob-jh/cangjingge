@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-19",
   "topics": [
     {
       "id": "01",
@@ -80660,6 +80660,1535 @@
       ],
       "reading_status": "全文已读",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33452376/"
+    },
+    {
+      "id": "paper-2c30471b0ba68a44",
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "authors": [
+        "M. J. Page",
+        "J. E. McKenzie",
+        "P. M. Bossuyt",
+        "I. Boutron",
+        "T. C. Hoffmann",
+        "C. D. Mulrow",
+        "L. Shamseer",
+        "J. M. Tetzlaff",
+        "E. A. Akl",
+        "S. E. Brennan",
+        "R. Chou",
+        "J. Glanville",
+        "J. M. Grimshaw",
+        "A. Hróbjartsson",
+        "M. M. Lalu",
+        "T. Li",
+        "E. W. Loder",
+        "E. Mayo-Wilson",
+        "S. McDonald",
+        "L. A. McGuinness",
+        "L. A. Stewart",
+        "J. Thomas",
+        "A. C. Tricco",
+        "V. A. Welch",
+        "P. Whiting",
+        "D. Moher"
+      ],
+      "year": 2021,
+      "doi": "10.1136/bmj.n71",
+      "journal": "BMJ",
+      "volume": "372",
+      "issue": "",
+      "pages": "n71",
+      "type": "journalArticle",
+      "topics": [
+        "06",
+        "06.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33782057/",
+      "pmid": "33782057"
+    },
+    {
+      "id": "paper-078bab3052a1fcea",
+      "title": "RoB 2: a revised tool for assessing risk of bias in randomised trials",
+      "authors": [
+        "J. A. C. Sterne",
+        "J. Savović",
+        "M. J. Page",
+        "R. G. Elbers",
+        "N. S. Blencowe",
+        "I. Boutron",
+        "C. J. Cates",
+        "H. Y. Cheng",
+        "M. S. Corbett",
+        "S. M. Eldridge",
+        "J. R. Emberson",
+        "M. A. Hernán",
+        "S. Hopewell",
+        "A. Hróbjartsson",
+        "D. R. Junqueira",
+        "P. Jüni",
+        "J. J. Kirkham",
+        "T. Lasserson",
+        "T. Li",
+        "A. McAleenan",
+        "B. C. Reeves",
+        "S. Shepperd",
+        "I. Shrier",
+        "L. A. Stewart",
+        "K. Tilling",
+        "I. R. White",
+        "P. F. Whiting",
+        "J. P. T. Higgins"
+      ],
+      "year": 2019,
+      "doi": "10.1136/bmj.l4898",
+      "journal": "BMJ",
+      "volume": "366",
+      "issue": "",
+      "pages": "l4898",
+      "type": "journalArticle",
+      "topics": [
+        "06",
+        "06.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31462531/",
+      "pmid": "31462531"
+    },
+    {
+      "id": "paper-9b36e35dd1bba754",
+      "title": "SYRCLE's risk of bias tool for animal studies",
+      "authors": [
+        "C. R. Hooijmans",
+        "M. M. Rovers",
+        "R. B. de Vries",
+        "M. Leenaars",
+        "M. Ritskes-Hoitinga",
+        "M. W. Langendam"
+      ],
+      "year": 2014,
+      "doi": "10.1186/1471-2288-14-43",
+      "journal": "BMC Med Res Methodol",
+      "volume": "14",
+      "issue": "",
+      "pages": "43",
+      "type": "journalArticle",
+      "topics": [
+        "06",
+        "06.05",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24667063/",
+      "pmid": "24667063"
+    },
+    {
+      "id": "paper-79f82ac7de7a80bd",
+      "title": "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations",
+      "authors": [
+        "G. H. Guyatt",
+        "A. D. Oxman",
+        "G. E. Vist",
+        "R. Kunz",
+        "Y. Falck-Ytter",
+        "P. Alonso-Coello",
+        "H. J. Schünemann",
+        "GRADE Working Group"
+      ],
+      "year": 2008,
+      "doi": "10.1136/bmj.39489.470347.ad",
+      "journal": "BMJ",
+      "volume": "336",
+      "issue": "7650",
+      "pages": "924-6",
+      "type": "journalArticle",
+      "topics": [
+        "06",
+        "06.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18436948/",
+      "pmid": "18436948"
+    },
+    {
+      "id": "paper-192bd8dfb36f2fe6",
+      "title": "The evolution of transcranial laser therapy for acute ischemic stroke, including a pooled analysis of NEST-1 and NEST-2",
+      "authors": [
+        "A. B. Stemer",
+        "B. N. Huisa",
+        "J. A. Zivin"
+      ],
+      "year": 2010,
+      "doi": "10.1007/s11886-009-0071-3",
+      "journal": "Curr Cardiol Rep",
+      "volume": "12",
+      "issue": "1",
+      "pages": "29-33",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20425181/",
+      "pmid": "20425181"
+    },
+    {
+      "id": "paper-ef80e5675ac348aa",
+      "title": "Deep optical imaging of tissue using the second and third near-infrared spectral windows",
+      "authors": [
+        "L. A. Sordillo",
+        "Y. Pu",
+        "S. Pratavieira",
+        "Y. Budansky",
+        "R. R. Alfano"
+      ],
+      "year": 2014,
+      "doi": "10.1117/1.jbo.19.5.056004",
+      "journal": "J Biomed Opt",
+      "volume": "19",
+      "issue": "5",
+      "pages": "056004",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24805808/",
+      "pmid": "24805808"
+    },
+    {
+      "id": "paper-bf9a6509127a64ae",
+      "title": "Optical Constants of Water in the 200-nm to 200-microm Wavelength Region",
+      "authors": [
+        "G. M. Hale",
+        "M. R. Querry"
+      ],
+      "year": 1973,
+      "doi": "10.1364/ao.12.000555",
+      "journal": "Appl Opt",
+      "volume": "12",
+      "issue": "3",
+      "pages": "555-63",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20125343/",
+      "pmid": "20125343"
+    },
+    {
+      "id": "paper-425361daf6aac6c1",
+      "title": "Second Near-Infrared (NIR-II) Window for Imaging-Navigated Modulation of Brain Structure and Function",
+      "authors": [
+        "K. Zhang",
+        "F. R. Chen",
+        "L. Wang",
+        "J. Hu"
+      ],
+      "year": 2023,
+      "doi": "10.1002/smll.202206044",
+      "journal": "Small",
+      "volume": "19",
+      "issue": "14",
+      "pages": "e2206044",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "02.07"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36670072/",
+      "pmid": "36670072"
+    },
+    {
+      "id": "paper-d859570af21b772b",
+      "title": "Tether-free photothermal deep-brain stimulation in freely behaving mice via wide-field illumination in the near-infrared-II window",
+      "authors": [
+        "X. Wu",
+        "Y. Jiang",
+        "N. J. Rommelfanger",
+        "F. Yang",
+        "Q. Zhou",
+        "R. Yin",
+        "J. Liu",
+        "S. Cai",
+        "W. Ren",
+        "A. Shin",
+        "K. S. Ong",
+        "K. Pu",
+        "G. Hong"
+      ],
+      "year": 2022,
+      "doi": "10.1038/s41551-022-00862-w",
+      "journal": "Nat Biomed Eng",
+      "volume": "6",
+      "issue": "6",
+      "pages": "754-770",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "02.09",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35314800/",
+      "pmid": "35314800"
+    },
+    {
+      "id": "paper-26257f0f986f9a72",
+      "title": "Photon penetration depth in human brain for light stimulation and treatment: A realistic Monte Carlo simulation study",
+      "authors": [
+        "T. Li",
+        "C. Xue",
+        "P. Wang",
+        "Y. Li",
+        "L. Wu"
+      ],
+      "year": 2017,
+      "doi": "10.1142/s1793545817430027",
+      "journal": "Journal of Innovative Optical Health Sciences",
+      "volume": "10",
+      "issue": "05",
+      "pages": "1743002-1743002",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1142/s1793545817430027"
+    },
+    {
+      "id": "paper-0690db640068a880",
+      "title": "Ga-As (808 nm) laser irradiation enhances ATP production in human neuronal cells in culture",
+      "authors": [
+        "U. Oron",
+        "S. Ilic",
+        "L. De Taboada",
+        "J. Streeter"
+      ],
+      "year": 2007,
+      "doi": "10.1089/pho.2007.2064",
+      "journal": "Photomed Laser Surg",
+      "volume": "25",
+      "issue": "3",
+      "pages": "180-2",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17603858/",
+      "pmid": "17603858"
+    },
+    {
+      "id": "paper-4b3989a434af05ac",
+      "title": "Near-infrared light via light-emitting diode treatment is therapeutic against rotenone- and 1-methyl-4-phenylpyridinium ion-induced neurotoxicity",
+      "authors": [
+        "H. L. Liang",
+        "H. T. Whelan",
+        "J. T. Eells",
+        "M. T. Wong-Riley"
+      ],
+      "year": 2008,
+      "doi": "10.1016/j.neuroscience.2008.03.042",
+      "journal": "Neuroscience",
+      "volume": "153",
+      "issue": "4",
+      "pages": "963-74",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18440709/",
+      "pmid": "18440709"
+    },
+    {
+      "id": "paper-767407f5f93c44ed",
+      "title": "Pretreatment with near-infrared light via light-emitting diode provides added benefit against rotenone- and MPP+-induced neurotoxicity",
+      "authors": [
+        "R. Ying",
+        "H. L. Liang",
+        "H. T. Whelan",
+        "J. T. Eells",
+        "M. T. Wong-Riley"
+      ],
+      "year": 2008,
+      "doi": "10.1016/j.brainres.2008.09.057",
+      "journal": "Brain Res",
+      "volume": "1243",
+      "issue": "",
+      "pages": "167-73",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18848925/",
+      "pmid": "18848925"
+    },
+    {
+      "id": "paper-d8bfa9dd894b9815",
+      "title": "Excitation of primary afferent neurons by near-infrared light in vitro",
+      "authors": [
+        "E. J. Katz",
+        "I. K. Ilev",
+        "V. Krauthamer",
+        "D. H. Kim",
+        "D. Weinreich"
+      ],
+      "year": 2010,
+      "doi": "10.1097/wnr.0b013e32833add3a",
+      "journal": "Neuroreport",
+      "volume": "21",
+      "issue": "9",
+      "pages": "662-6",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20495496/",
+      "pmid": "20495496"
+    },
+    {
+      "id": "paper-226aafd6eb048513",
+      "title": "Antibody-conjugated gold nanoparticles as nanotransducers for second near-infrared photo-stimulation of neurons in rats",
+      "authors": [
+        "J. Liu",
+        "J. Li",
+        "S. Zhang",
+        "M. Ding",
+        "N. Yu",
+        "J. Li",
+        "X. Wang",
+        "Z. Li"
+      ],
+      "year": 2022,
+      "doi": "10.1186/s40580-022-00304-y",
+      "journal": "Nano Converg",
+      "volume": "9",
+      "issue": "1",
+      "pages": "13",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35312875/",
+      "pmid": "35312875"
+    },
+    {
+      "id": "paper-e8bd1887f1763e08",
+      "title": "Wireless deep-brain neuromodulation using photovoltaics in the second near-infrared spectrum",
+      "authors": [
+        "H. Cui",
+        "S. Zhao",
+        "G. Hong"
+      ],
+      "year": 2023,
+      "doi": "10.1016/j.device.2023.100113",
+      "journal": "Device",
+      "volume": "1",
+      "issue": "4",
+      "pages": "",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.05",
+        "02.06",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37990694/",
+      "pmid": "37990694"
+    },
+    {
+      "id": "paper-8c5e4497199f6ec1",
+      "title": "Protocol for wireless deep brain stimulation in freely behaving mice with infrared light",
+      "authors": [
+        "X. Wu",
+        "G. Hong"
+      ],
+      "year": 2023,
+      "doi": "10.1016/j.xpro.2022.101757",
+      "journal": "STAR Protoc",
+      "volume": "4",
+      "issue": "1",
+      "pages": "101757",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "02.09",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36538396/",
+      "pmid": "36538396"
+    },
+    {
+      "id": "paper-499c6d780d71c021",
+      "title": "Photobiomodulation: lasers vs. light emitting diodes?",
+      "authors": [
+        "V. Heiskanen",
+        "M. R. Hamblin"
+      ],
+      "year": 2018,
+      "doi": "10.1039/c8pp00176f",
+      "journal": "Photochem Photobiol Sci",
+      "volume": "17",
+      "issue": "8",
+      "pages": "1003-1017",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30044464/",
+      "pmid": "30044464"
+    },
+    {
+      "id": "paper-c94dc7d82703c70a",
+      "title": "Photobiomodulation enhancement of cell proliferation at 660 nm does not require cytochrome c oxidase",
+      "authors": [
+        "P. L. V. Lima",
+        "C. V. Pereira",
+        "N. Nissanka",
+        "T. Arguello",
+        "G. Gavini",
+        "C. M. D. C. Maranduba",
+        "F. Diaz",
+        "C. T. Moraes"
+      ],
+      "year": 2019,
+      "doi": "10.1016/j.jphotobiol.2019.03.015",
+      "journal": "J Photochem Photobiol B",
+      "volume": "194",
+      "issue": "",
+      "pages": "71-75",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30927704/",
+      "pmid": "30927704"
+    },
+    {
+      "id": "paper-e6efd6ece60650c4",
+      "title": "The dark art of light measurement: accurate radiometry for low-level light therapy",
+      "authors": [
+        "M. A. Hadis",
+        "S. A. Zainal",
+        "M. J. Holder",
+        "J. D. Carroll",
+        "P. R. Cooper",
+        "M. R. Milward",
+        "W. M. Palin"
+      ],
+      "year": 2016,
+      "doi": "10.1007/s10103-016-1914-y",
+      "journal": "Lasers Med Sci",
+      "volume": "31",
+      "issue": "4",
+      "pages": "789-809",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26964800/",
+      "pmid": "26964800"
+    },
+    {
+      "id": "paper-3244c82147140627",
+      "title": "Infrared neuromodulation-a review",
+      "authors": [
+        "M. Y. Sander",
+        "X. Zhu"
+      ],
+      "year": 2024,
+      "doi": "10.1088/1361-6633/ad4729",
+      "journal": "Rep Prog Phys",
+      "volume": "87",
+      "issue": "6",
+      "pages": "",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "02.09"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38701769/",
+      "pmid": "38701769"
+    },
+    {
+      "id": "paper-35d05dbb01c07411",
+      "title": "ENLIGHT: A consensus checklist for reporting laboratory-based studies on the non-visual effects of light in humans",
+      "authors": [
+        "M. Spitschan",
+        "L. Kervezee",
+        "R. Lok",
+        "E. McGlashan",
+        "R. P. Najjar",
+        "ENLIGHT Consortium"
+      ],
+      "year": 2023,
+      "doi": "10.1016/j.ebiom.2023.104889",
+      "journal": "EBioMedicine",
+      "volume": "98",
+      "issue": "",
+      "pages": "104889",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "06",
+        "06.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38043137/",
+      "pmid": "38043137"
+    },
+    {
+      "id": "paper-1519c5ca53bf7c91",
+      "title": "ICNIRP Guidelines on Limits of Exposure to Laser Radiation of Wavelengths between 180 nm and 1,000 μm",
+      "authors": [
+        "International Commission on Non-Ionizing Radiation Protection (ICNIRP)"
+      ],
+      "year": 2013,
+      "doi": "10.1097/hp.0b013e3182983fd4",
+      "journal": "Health Phys",
+      "volume": "105",
+      "issue": "3",
+      "pages": "271-295",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "02.09"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30522251/",
+      "pmid": "30522251"
+    },
+    {
+      "id": "paper-3c64f74b804ce5e2",
+      "title": "Re-evaluation of the near infrared spectra of mitochondrial cytochrome c oxidase: Implications for non invasive in vivo monitoring of tissues",
+      "authors": [
+        "M. G. Mason",
+        "P. Nicholls",
+        "C. E. Cooper"
+      ],
+      "year": 2014,
+      "doi": "10.1016/j.bbabio.2014.08.005",
+      "journal": "Biochim Biophys Acta",
+      "volume": "1837",
+      "issue": "11",
+      "pages": "1882-1891",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25175349/",
+      "pmid": "25175349"
+    },
+    {
+      "id": "paper-431e05d863450a62",
+      "title": "Transcranial and systemic photobiomodulation for major depressive disorder: A systematic review of efficacy, tolerability and biological mechanisms",
+      "authors": [
+        "M. A. Caldieraro",
+        "P. Cassano"
+      ],
+      "year": 2019,
+      "doi": "10.1016/j.jad.2018.09.048",
+      "pmid": "30248638",
+      "journal": "J Affect Disord",
+      "volume": "243",
+      "issue": "",
+      "pages": "262-273",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.01"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30248638/"
+    },
+    {
+      "id": "paper-13b9cf5f553ed2b3",
+      "title": "Potential Application of Upconverting Nanoparticles for Brain Photobiomodulation",
+      "authors": [
+        "R. Meynaghizadeh-Zargar",
+        "F. Salehpour",
+        "M. R. Hamblin",
+        "J. Mahmoudi",
+        "S. Sadigh-Eteghad"
+      ],
+      "year": 2019,
+      "doi": "10.1089/photob.2019.4659",
+      "pmid": "31335302",
+      "journal": "Photobiomodul Photomed Laser Surg",
+      "volume": "37",
+      "issue": "10",
+      "pages": "596-605",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31335302/"
+    },
+    {
+      "id": "paper-181fdb507916bc34",
+      "title": "Photobiomodulation Promotes Neuronal Axon Regeneration After Oxidative Stress and Induces a Change in Polarization from M1 to M2 in Macrophages via Stimulation of CCL2 in Neurons: Relevance to Spinal Cord Injury",
+      "authors": [
+        "Q. Zheng",
+        "J. Zhang",
+        "X. Zuo",
+        "J. Sun",
+        "Z. Liang",
+        "X. Hu",
+        "Z. Wang",
+        "K. Li",
+        "J. Song",
+        "T. Ding",
+        "X. Shen",
+        "Y. Ma",
+        "P. Li"
+      ],
+      "year": 2021,
+      "doi": "10.1007/s12031-020-01756-9",
+      "pmid": "33417168",
+      "journal": "J Mol Neurosci",
+      "volume": "71",
+      "issue": "6",
+      "pages": "1290-1300",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33417168/"
+    },
+    {
+      "id": "paper-8e021bfc0c851651",
+      "title": "Brighten the Future: Photobiomodulation and Optogenetics",
+      "authors": [
+        "L. D. Huang"
+      ],
+      "year": 2022,
+      "doi": "10.1176/appi.focus.20210025",
+      "pmid": "35746943",
+      "journal": "Focus (Am Psychiatr Publ)",
+      "volume": "20",
+      "issue": "1",
+      "pages": "36-44",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35746943/"
+    },
+    {
+      "id": "paper-ceef6d4f13eb08a7",
+      "title": "Photobiomodulation promotes repair following spinal cord injury by restoring neuronal mitochondrial bioenergetics via AMPK/PGC-1α/TFAM pathway",
+      "authors": [
+        "Z. Zhu",
+        "X. Wang",
+        "Z. Song",
+        "X. Zuo",
+        "Y. Ma",
+        "Z. Zhang",
+        "C. Ju",
+        "Z. Liang",
+        "K. Li",
+        "X. Hu",
+        "Z. Wang"
+      ],
+      "year": 2022,
+      "doi": "10.3389/fphar.2022.991421",
+      "pmid": "36172183",
+      "journal": "Front Pharmacol",
+      "volume": "13",
+      "issue": "",
+      "pages": "991421",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "05",
+        "05.04",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36172183/"
+    },
+    {
+      "id": "paper-e2ef2983eb331526",
+      "title": "Photobiomodulation provides neuroprotection through regulating mitochondrial fission imbalance in the subacute phase of spinal cord injury",
+      "authors": [
+        "X. Li",
+        "X. K. Wang",
+        "Z. J. Zhu",
+        "Z. W. Liang",
+        "P. H. Li",
+        "Y. G. Ma",
+        "T. Ding",
+        "K. Li",
+        "X. S. Zuo",
+        "C. Ju",
+        "Z. H. Zhang",
+        "Z. W. Song",
+        "H. L. Quan",
+        "J. W. Zhang",
+        "L. Luo",
+        "Z. Wang",
+        "X. Y. Hu"
+      ],
+      "year": 2023,
+      "doi": "10.4103/1673-5374.366491",
+      "pmid": "36926726",
+      "journal": "Neural Regen Res",
+      "volume": "18",
+      "issue": "9",
+      "pages": "2005-2010",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36926726/"
+    },
+    {
+      "id": "paper-40182454392e22ac",
+      "title": "Photobiomodulation in Alzheimer's Disease-A Complementary Method to State-of-the-Art Pharmaceutical Formulations and Nanomedicine?",
+      "authors": [
+        "L. M. Ailioaie",
+        "C. Ailioaie",
+        "G. Litscher"
+      ],
+      "year": 2023,
+      "doi": "10.3390/pharmaceutics15030916",
+      "pmid": "36986776",
+      "journal": "Pharmaceutics",
+      "volume": "15",
+      "issue": "3",
+      "pages": "",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36986776/"
+    },
+    {
+      "id": "paper-21997e2078340cdf",
+      "title": "Photobiomodulation augments the effects of mitochondrial transplantation in the treatment of spinal cord injury in rats by facilitating mitochondrial transfer to neurons via Connexin 36",
+      "authors": [
+        "Z. Zhu",
+        "X. Li",
+        "X. Wang",
+        "X. Zuo",
+        "Y. Ma",
+        "X. Gao",
+        "Z. Liang",
+        "Z. Zhang",
+        "Z. Song",
+        "T. Ding",
+        "C. Ju",
+        "P. Li",
+        "K. Li",
+        "J. Zhang",
+        "H. Quan",
+        "Z. Wang",
+        "X. Hu"
+      ],
+      "year": 2023,
+      "doi": "10.1002/btm2.10473",
+      "pmid": "37206245",
+      "journal": "Bioeng Transl Med",
+      "volume": "8",
+      "issue": "3",
+      "pages": "e10473",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "05",
+        "05.04",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37206245/"
+    },
+    {
+      "id": "paper-4747895c77134d94",
+      "title": "Evaluation of transcriptomic changes after photobiomodulation in spinal cord injury",
+      "authors": [
+        "A. R. Stevens",
+        "M. Hadis",
+        "H. Alldrit",
+        "M. R. Milward",
+        "V. Di Pietro",
+        "D. M. A. Gendoo",
+        "A. Belli",
+        "W. Palin",
+        "D. J. Davies",
+        "Z. Ahmed"
+      ],
+      "year": 2025,
+      "doi": "10.1038/s41598-025-87300-4",
+      "pmid": "39863663",
+      "journal": "Sci Rep",
+      "volume": "15",
+      "issue": "1",
+      "pages": "3193",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "05",
+        "05.04",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39863663/"
+    },
+    {
+      "id": "paper-ef86e2a8d2d7978e",
+      "title": "Photobiomodulation in stroke prevention and treatment: neuroprotective mechanisms and therapeutic challenges",
+      "authors": [
+        "Y. Li",
+        "L. Zhang",
+        "J. Lin",
+        "L. Yang",
+        "R. Duan"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.brainres.2025.149981",
+      "pmid": "41067675",
+      "journal": "Brain Res",
+      "volume": "1868",
+      "issue": "",
+      "pages": "149981",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41067675/"
+    },
+    {
+      "id": "paper-05a17d501ce02ce0",
+      "title": "Abdominal Photobiomodulation and the Gut-Brain Axis: A Systematic Review of Mechanistic and Translational Evidence",
+      "authors": [
+        "G. N F Guimarães",
+        "F. Dos Santos Cardoso",
+        "L. Gamboa",
+        "D. W Barrett",
+        "F. Gonzalez-Lima"
+      ],
+      "year": 2025,
+      "doi": "10.3390/biomedicines13123042",
+      "pmid": "41463053",
+      "journal": "Biomedicines",
+      "volume": "13",
+      "issue": "12",
+      "pages": "",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "02.08"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41463053/"
+    },
+    {
+      "id": "paper-89442fd22ca5b325",
+      "title": "Synergistic Neuroprotection in Parkinson's Disease via Photobiomodulation and Liposomal Rosmarinic Acid Delivery",
+      "authors": [
+        "T. Y. Su",
+        "C. Y. Wang",
+        "W. T. Huang",
+        "M. Y. Chang",
+        "M. H. Chan",
+        "R. S. Liu"
+      ],
+      "year": 2026,
+      "doi": "10.1021/acsbiomaterials.5c01969",
+      "pmid": "41587416",
+      "journal": "ACS Biomater Sci Eng",
+      "volume": "12",
+      "issue": "2",
+      "pages": "906-921",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.03",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41587416/"
+    },
+    {
+      "id": "paper-909ebf168495767c",
+      "title": "Photobiomodulation repairs the blood-spinal cord barrier in a mouse model of spinal cord injury",
+      "authors": [
+        "Y. Ma",
+        "Y. Liu",
+        "D. Pan",
+        "J. Zhang",
+        "Z. Liang",
+        "Y. Wang",
+        "X. Hu",
+        "Z. Wang",
+        "T. Ding"
+      ],
+      "year": 2026,
+      "doi": "10.4103/nrr.nrr-d-24-01098",
+      "pmid": "41673789",
+      "journal": "Neural Regen Res",
+      "volume": "21",
+      "issue": "6",
+      "pages": "2475-2484",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "05",
+        "05.04",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41673789/"
+    },
+    {
+      "id": "paper-8386677a425f02f8",
+      "title": "Photobiomodulation: multifaceted therapeutic effects on disorders in the central nervous system",
+      "authors": [
+        "W. Xiong",
+        "Y. Su",
+        "H. Chen",
+        "A. Verkhratsky",
+        "C. Yi"
+      ],
+      "year": 2026,
+      "doi": "10.1042/cs20261472",
+      "pmid": "42813226",
+      "journal": "Clin Sci (Lond)",
+      "volume": "140",
+      "issue": "10",
+      "pages": "2199-2228",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.03",
+        "05.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42813226/"
+    },
+    {
+      "id": "paper-3e52168acff8ea0f",
+      "title": "Photobiomodulation in Parkinson's disease: From pathogenesis to intervention",
+      "authors": [
+        "J. Shao",
+        "Q. Deng",
+        "L. Yang"
+      ],
+      "year": 2027,
+      "doi": "10.1016/j.expneurol.2026.116088",
+      "pmid": "42926088",
+      "journal": "Exp Neurol",
+      "volume": "408",
+      "issue": "",
+      "pages": "116088",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42926088/"
+    },
+    {
+      "id": "paper-e8f7b1f99f4a00c1",
+      "title": "Laser treatment for stroke",
+      "authors": [
+        "Y. Lampl"
+      ],
+      "year": 2007,
+      "doi": "10.1586/14737175.7.8.961",
+      "pmid": "17678491",
+      "journal": "Expert Rev Neurother",
+      "volume": "7",
+      "issue": "8",
+      "pages": "961-5",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17678491/"
+    },
+    {
+      "id": "paper-e72ea3901a09032a",
+      "title": "Protein conformational modulation by photons: a mechanism for laser treatment effects",
+      "authors": [
+        "A. D. Liebert",
+        "B. T. Bicknell",
+        "R. D. Adams"
+      ],
+      "year": 2014,
+      "doi": "10.1016/j.mehy.2013.12.009",
+      "pmid": "24424395",
+      "journal": "Med Hypotheses",
+      "volume": "82",
+      "issue": "3",
+      "pages": "275-81",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24424395/"
+    },
+    {
+      "id": "paper-29b599a868830160",
+      "title": "Biological effects and medical applications of infrared radiation",
+      "authors": [
+        "S. R. Tsai",
+        "M. R. Hamblin"
+      ],
+      "year": 2017,
+      "doi": "10.1016/j.jphotobiol.2017.04.014",
+      "pmid": "28441605",
+      "journal": "J Photochem Photobiol B",
+      "volume": "170",
+      "issue": "",
+      "pages": "197-207",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "02.09"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28441605/"
+    },
+    {
+      "id": "paper-71be1475378d4cb1",
+      "title": "Light Modulation of Brain and Development of Relevant Equipment",
+      "authors": [
+        "X. Li",
+        "C. Liu",
+        "R. Wang"
+      ],
+      "year": 2020,
+      "doi": "10.3233/jad-191240",
+      "pmid": "32039856",
+      "journal": "J Alzheimers Dis",
+      "volume": "74",
+      "issue": "1",
+      "pages": "29-41",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32039856/"
+    },
+    {
+      "id": "paper-8efe6531801b9dc2",
+      "title": "Near-infrared Deep Brain Stimulation in Living Mice",
+      "authors": [
+        "S. Chen"
+      ],
+      "year": 2020,
+      "doi": "10.1007/978-1-0716-0755-8_4",
+      "pmid": "32651910",
+      "journal": "Methods Mol Biol",
+      "volume": "2173",
+      "issue": "",
+      "pages": "71-82",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32651910/"
+    },
+    {
+      "id": "paper-65bf225034a6d8c1",
+      "title": "Optical Properties and Fluence Distribution in Rabbit Head Tissues at Selected Laser Wavelengths",
+      "authors": [
+        "A. S. Shanshool",
+        "E. N. Lazareva",
+        "O. Hamdy",
+        "V. V. Tuchin"
+      ],
+      "year": 2022,
+      "doi": "10.3390/ma15165696",
+      "pmid": "36013828",
+      "journal": "Materials (Basel)",
+      "volume": "15",
+      "issue": "16",
+      "pages": "",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36013828/"
+    },
+    {
+      "id": "paper-e46d6b91f38c593a",
+      "title": "Transcranial Nongenetic Neuromodulation via Bioinspired Vesicle-Enabled Precise NIR-II Optical Stimulation",
+      "authors": [
+        "Y. Zhang",
+        "D. Yang",
+        "J. Nie",
+        "J. Dai",
+        "H. Wu",
+        "J. C. Zheng",
+        "F. Zhang",
+        "Y. Fang"
+      ],
+      "year": 2023,
+      "doi": "10.1002/adma.202208601",
+      "pmid": "36305036",
+      "journal": "Adv Mater",
+      "volume": "35",
+      "issue": "3",
+      "pages": "e2208601",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36305036/"
+    },
+    {
+      "id": "paper-f7314255077f0b8e",
+      "title": "Nanotransducer-Enabled Deep-Brain Neuromodulation with NIR-II Light",
+      "authors": [
+        "X. Wu",
+        "F. Yang",
+        "S. Cai",
+        "K. Pu",
+        "G. Hong"
+      ],
+      "year": 2023,
+      "doi": "10.1021/acsnano.2c12068",
+      "pmid": "37079455",
+      "journal": "ACS Nano",
+      "volume": "17",
+      "issue": "9",
+      "pages": "7941-7952",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37079455/"
+    },
+    {
+      "id": "paper-c708136f6697946f",
+      "title": "scatterBrains: an open database of human head models and companion optode locations for realistic Monte Carlo photon simulations",
+      "authors": [
+        "M. M. Wu",
+        "R. Horstmeyer",
+        "S. A. Carp"
+      ],
+      "year": 2023,
+      "doi": "10.1117/1.jbo.28.10.100501",
+      "pmid": "37811478",
+      "journal": "J Biomed Opt",
+      "volume": "28",
+      "issue": "10",
+      "pages": "100501",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "06",
+        "06.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37811478/"
+    },
+    {
+      "id": "paper-b5e918742226f8f6",
+      "title": "Harnessing Dye-Induced Local Heating in Lipid Membranes: A Path to Near-Infrared Light-Modulated Artificial Synaptic Vesicles",
+      "authors": [
+        "S. R. Sarker",
+        "T. Yamazaki",
+        "K. Sou",
+        "I. Takemura",
+        "Y. Kurita",
+        "K. Nomura",
+        "M. Ichimura",
+        "T. Suzuki",
+        "A. Kai",
+        "T. Araki",
+        "S. Hattori",
+        "T. Furuyama",
+        "Y. T. Chang",
+        "T. Kiya",
+        "S. Arai"
+      ],
+      "year": 2025,
+      "doi": "10.1021/acsnano.5c08482",
+      "pmid": "40717382",
+      "journal": "ACS Nano",
+      "volume": "19",
+      "issue": "31",
+      "pages": "28768-28783",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "02.09"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40717382/"
+    },
+    {
+      "id": "paper-f167f8ff8471228b",
+      "title": "Polydopamine Nanoparticle-Mediated Precise Near-Infrared Optical Stimulation for Cognitive Enhancement",
+      "authors": [
+        "Y. B. Zhou",
+        "Q. Xue",
+        "S. X. Hou",
+        "K. Y. Zhang",
+        "W. T. Pan",
+        "T. T. Zeng",
+        "Y. G. Wang",
+        "D. Ma",
+        "C. Zhao",
+        "P. M. Liu",
+        "J. J. Yang"
+      ],
+      "year": 2026,
+      "doi": "10.1002/advs.76611",
+      "pmid": "42517551",
+      "journal": "Adv Sci (Weinh)",
+      "volume": "13",
+      "issue": "56",
+      "pages": "e76611",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "04",
+        "04.01",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42517551/"
+    },
+    {
+      "id": "paper-805069f8d6c9a5fc",
+      "title": "Feasibility of Multi-Wavelength LED Irradiation on the Skull and Preliminary Glycemic Outcomes in Individuals with Type 2 Diabetes: A Prospective Pilot Study",
+      "authors": [
+        "C. C. Wu",
+        "J. S. Chiang",
+        "C. Y. Lee",
+        "C. Y. Wang"
+      ],
+      "year": 2026,
+      "doi": "10.3390/life16091411",
+      "pmid": "42795278",
+      "journal": "Life (Basel)",
+      "volume": "16",
+      "issue": "9",
+      "pages": "",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "02.08"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42795278/"
+    },
+    {
+      "id": "paper-8d053d82412b8ddb",
+      "title": "Advanced non-invasive brain neuromodulation: a comprehensive review of electric, magnetic, ultrasonic, and optical modalities",
+      "authors": [
+        "K. Eom",
+        "K. M. Byun"
+      ],
+      "year": 2026,
+      "doi": "10.1007/s13534-026-00600-0",
+      "pmid": "42800998",
+      "journal": "Biomed Eng Lett",
+      "volume": "16",
+      "issue": "5",
+      "pages": "1095-1116",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.01",
+        "02.02",
+        "02.03",
+        "02.04",
+        "02.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42800998/"
+    },
+    {
+      "id": "paper-b661c7ab0a48f31c",
+      "title": "Neuromodulatory interventions for Alzheimer's disease",
+      "authors": [
+        "R. Wang",
+        "B. Zhu",
+        "Q. Guo",
+        "J. S. Huang",
+        "W. Zhang"
+      ],
+      "year": 2026,
+      "doi": "10.3389/fnagi.2026.1925914",
+      "pmid": "42923644",
+      "journal": "Front Aging Neurosci",
+      "volume": "18",
+      "issue": "",
+      "pages": "1925914",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.08",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42923644/"
     }
   ]
 }

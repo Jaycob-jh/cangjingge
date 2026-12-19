@@ -163,6 +163,22 @@
         },
         {
           "catalog_id": "paper-0ecf066803bf908e"
+        },
+        {
+          "catalog_id": "paper-d859570af21b772b",
+          "context": "NIR-II 宽场照射结合光热纳米换能器实现自由活动小鼠深脑光热调控。"
+        },
+        {
+          "catalog_id": "paper-3244c82147140627",
+          "context": "红外神经调控（INM）物理与热/光热机制综述。"
+        },
+        {
+          "catalog_id": "paper-1519c5ca53bf7c91",
+          "context": "ICNIRP 180 nm–1,000 μm 激光辐射暴露限值指南，常用于热安全与暴露上限参考。"
+        },
+        {
+          "catalog_id": "paper-29b599a868830160",
+          "context": "红外辐射的生物学效应、热效应与医学应用综述。"
         }
       ]
     },
@@ -302,6 +318,42 @@
         },
         {
           "catalog_id": "paper-8965439d0ad1d212"
+        },
+        {
+          "catalog_id": "paper-ef80e5675ac348aa",
+          "context": "NIR-II 与 NIR-III 光学窗口用于深部组织成像的经典光学参考。"
+        },
+        {
+          "catalog_id": "paper-bf9a6509127a64ae",
+          "context": "水在 200 nm–200 μm 波段光学常数的经典参考，用于评估 NIR-I/NIR-II 组织吸收。"
+        },
+        {
+          "catalog_id": "paper-425361daf6aac6c1",
+          "context": "NIR-II 窗口影像导航脑结构与功能调控综述。"
+        },
+        {
+          "catalog_id": "paper-26257f0f986f9a72",
+          "context": "基于真实人头模型的光刺激光子穿透深度蒙特卡洛模拟研究。"
+        },
+        {
+          "catalog_id": "paper-3c64f74b804ce5e2",
+          "context": "线粒体细胞色素 c 氧化酶（CCO）近红外光谱重评估，常用于讨论光吸收机制与波段解释。"
+        },
+        {
+          "catalog_id": "paper-65bf225034a6d8c1",
+          "context": "兔头组织在不同激光波长下的光学特性与通量分布测量。"
+        },
+        {
+          "catalog_id": "paper-e46d6b91f38c593a",
+          "context": "经颅非遗传 NIR-II 精准光学神经调控研究。"
+        },
+        {
+          "catalog_id": "paper-f7314255077f0b8e",
+          "context": "纳米换能器介导的 NIR-II 深脑神经调控。"
+        },
+        {
+          "catalog_id": "paper-c708136f6697946f",
+          "context": "scatterBrains：用于真实人头光传输建模的开源人头模型与探头位置数据库。"
         }
       ]
     },
@@ -732,6 +784,18 @@
         },
         {
           "catalog_id": "paper-0ecf066803bf908e"
+        },
+        {
+          "catalog_id": "paper-499c6d780d71c021",
+          "context": "比较激光与 LED 在光生物调节中的光学特性、剂量学与临床应用差异。"
+        },
+        {
+          "catalog_id": "paper-e6efd6ece60650c4",
+          "context": "低强度光疗精准辐射度量学与功率/剂量测量方法参考。"
+        },
+        {
+          "catalog_id": "paper-35d05dbb01c07411",
+          "context": "ENLIGHT 人类非视觉光效应实验室研究报告规范清单。"
         }
       ]
     },
