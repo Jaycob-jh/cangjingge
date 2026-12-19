@@ -1,0 +1,26 @@
+---
+title: "Grandjean 2014｜斑块负荷能解释双侧脑网络连接变弱吗？"
+date: 2026-12-19
+doi: "10.1523/jneurosci.4762-13.2014"
+categories: [fMRI 脑网络]
+description: "图 5 中，野生型小鼠 S1 与对侧顶叶连接从约 z = 0.25（1 月龄）升至约 0.60（5 月龄）；ArcAβ 小鼠在 5、8 和 21 月龄低于图中 0.1 的连接阈值。图 7C 中，斑块面积与双侧连接相关系数 r = 0.08。"
+subtitle: "原文发表于 2014 年"
+---
+
+**阅读范围**　脑网络原始研究。2014-10-08 发表，核读正式期刊 PDF 的方法、图 5 与图 7。 PMID 25297104。
+
+## 怎么做
+
+在不同月龄的 ArcAβ 转基因小鼠与野生型对照中，用异氟烷条件下的静息态 fMRI 比较双侧皮层连接；另对部分数据核验重复扫描的稳定性。这项研究未施加光刺激。
+
+## 结果怎么读
+
+图 5 中，野生型小鼠 S1 与对侧顶叶连接从约 z = 0.25（1 月龄）升至约 0.60（5 月龄）；ArcAβ 小鼠在 5、8 和 21 月龄低于图中 0.1 的连接阈值。图 7C 中，斑块面积与双侧连接相关系数 r = 0.08。
+
+## 对实验设计有什么用
+
+光刺激实验可预先指定一条双侧感觉皮层连接，统一麻醉和扫描时点，并在同一只动物上配对追踪。需要同时看动物年龄、行为、连接和组织学，才能判断它们是否一起变化。
+
+[原刊](https://doi.org/10.1523/jneurosci.4762-13.2014) · [图 5（PDF 第 6 页）](https://www.jneurosci.org/content/jneuro/34/41/13780.full.pdf#page=6) · [图 7（PDF 第 7 页）](https://www.jneurosci.org/content/jneuro/34/41/13780.full.pdf#page=7)
+
+[阅读这组导读](../issues/2026-12-19-amyloid-memory-connectivity.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/grandjean-2014-amyloid-resting-connectivity.qmd)

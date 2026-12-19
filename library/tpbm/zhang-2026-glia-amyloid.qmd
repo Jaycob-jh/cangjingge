@@ -1,0 +1,56 @@
+---
+title: "40 Hz 和连续光改变的是同一个细胞反应吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Bowen Zhang 2026 · 动物研究**
+
+Frequency-Specific Transcranial Photobiomodulation Elicits Complementary Glial Mechanisms for Neurovascular Protection and Amyloid Clearance in Alzheimer Disease
+
+*Cyborg and Bionic Systems* · [DOI: 10.34133/cbsystems.0551](https://doi.org/10.34133/cbsystems.0551) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/)
+
+阅读范围：近年代表性原始研究。正式全文，核对方法与图 4。2026-06-23 在线。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=zhang-2026-glia-amyloid){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>5 月龄，野生型和 5xFAD 小鼠，4 组各 5 只。<br><a href="https://spj.science.org/doi/10.34133/cbsystems.0551" target="_blank" rel="noopener">原文方法，tPBM treatment；图 1</a></dd></div>
+<div><dt>研究设计</dt><dd>野生型假刺激与 5xFAD 的假刺激、CW、40 Hz。<br><a href="https://spj.science.org/doi/10.34133/cbsystems.0551" target="_blank" rel="noopener">原文方法，tPBM treatment；图 1</a></dd></div>
+<div><dt>波长</dt><dd>810 ± 50 nm LED。<br><a href="https://spj.science.org/doi/10.34133/cbsystems.0551" target="_blank" rel="noopener">原文方法，tPBM treatment；图 1</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光或 40 Hz 脉冲，脉冲组占空比 50%。<br><a href="https://spj.science.org/doi/10.34133/cbsystems.0551" target="_blank" rel="noopener">原文方法，tPBM treatment；图 1</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛后接触头皮。<br><a href="https://spj.science.org/doi/10.34133/cbsystems.0551" target="_blank" rel="noopener">原文方法，tPBM treatment；图 1</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>方法报告头皮 25 mW/cm²；估算皮层 CW 6.25、40 Hz 3.125 mW/cm²。<br><a href="https://spj.science.org/doi/10.34133/cbsystems.0551" target="_blank" rel="noopener">原文方法，tPBM treatment；图 1</a></dd></div>
+<div><dt>光斑</dt><dd>光斑半径 0.47 cm。<br><a href="https://spj.science.org/doi/10.34133/cbsystems.0551" target="_blank" rel="noopener">原文方法，tPBM treatment；图 1</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每次 10 分钟，每天一次，连续 37 天。<br><a href="https://spj.science.org/doi/10.34133/cbsystems.0551" target="_blank" rel="noopener">原文方法，tPBM treatment；图 1</a></dd></div>
+<div><dt>剂量</dt><dd>连续光和 40 Hz 的脑内剂量为估算，分别报告，不当作等平均剂量比较。<br><a href="https://spj.science.org/doi/10.34133/cbsystems.0551" target="_blank" rel="noopener">原文方法，tPBM treatment；图 1</a></dd></div>
+<div><dt>对照怎么做</dt><dd>按相同方式处理的无输出假刺激。<br><a href="https://spj.science.org/doi/10.34133/cbsystems.0551" target="_blank" rel="noopener">原文方法，tPBM treatment；图 1</a></dd></div>
+<div><dt>观察指标</dt><dd>CA1 和 CA2/3 斑块周围小胶质细胞反应。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/" target="_blank" rel="noopener">正式期刊全文，图 4G</a></dd></div>
+<div><dt>测量时间</dt><dd>疗程结束后取材，观察组织学和胶质细胞指标。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/" target="_blank" rel="noopener">正式期刊全文，图 4G</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 4G 的 CA1 中，40 Hz 组斑块周围小胶质细胞信号约为 5xFAD 对照的两倍（p = 0.03）。CA2/3 更明显的变化见于连续组，约为对照的 2.5 倍（p = 0.003）。图量化的是斑块附近的细胞反应，并未直接追踪清除速率。（[正式期刊全文，图 4G](https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/)）
+
+## 对实验设计有什么用
+
+频率对照应独立记录平均辐照度和占空比。在不同脑区重复定量，并预先指定一个主脑区，才便于判断观察值能否复现。
+
+## 接着读
+
+- [小鼠照光后，淀粉样斑块变少就意味着记忆或脑网络恢复吗？](../../research/questions/amyloid-memory.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="zhang-2026-glia-amyloid"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

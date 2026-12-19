@@ -127,6 +127,9 @@
         {
           "catalog_id": "paper-a8f200bf2b429934",
           "context": "对照各区块短时出光，未将其归入主动照射组。"
+        },
+        {
+          "catalog_id": "paper-3dc6ce0842c6c0a8"
         }
       ]
     },
@@ -239,6 +242,9 @@
         {
           "catalog_id": "paper-0b5b3738dc8bc757",
           "context": "750/950nm联合器件与4cm海马光传输；输出值不是脑内实收值。"
+        },
+        {
+          "catalog_id": "paper-3f94c35071a2bc84"
         }
       ]
     },
@@ -315,6 +321,15 @@
         {
           "catalog_id": "paper-da1787330e75729d",
           "context": "头盔 LED 原文列 10 Hz、50% 占空比，阵列与总数描述有出入。"
+        },
+        {
+          "catalog_id": "paper-3dc6ce0842c6c0a8"
+        },
+        {
+          "catalog_id": "paper-3f94c35071a2bc84"
+        },
+        {
+          "catalog_id": "paper-f36e48d7daf7351f"
         }
       ]
     },
@@ -575,6 +590,19 @@
         {
           "catalog_id": "paper-438bd23f11366b77",
           "context": "摘要报告运动、光照及联合组；分组疗程待全文。"
+        },
+        {
+          "catalog_id": "paper-3f94c35071a2bc84"
+        },
+        {
+          "catalog_id": "paper-f36e48d7daf7351f"
+        },
+        {
+          "catalog_id": "paper-947238c1e6bc4286"
+        },
+        {
+          "catalog_id": "paper-b91c3323f06a025c",
+          "context": "7、14 和 21 天对应三组独立取材的大鼠，逐只出勤未报告。"
         }
       ]
     },

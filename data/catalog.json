@@ -80326,6 +80326,65 @@
       "volume": "36",
       "issue": "12",
       "pages": "5064-5078"
+    },
+    {
+      "id": "paper-f36e48d7daf7351f",
+      "title": "Transcranial 810 nm Pulsed Photobiomodulation Improves Learning and Reduces Aβ42 Burden in APP/PS1 Mouse Model of Alzheimer's Disease",
+      "authors": [
+        "Zhang Y",
+        "Qiao H",
+        "Lv Z",
+        "Guo R",
+        "Li D",
+        "Song W",
+        "Wang D"
+      ],
+      "year": 2026,
+      "doi": "10.1177/25785478261465371",
+      "pmid": "42380069",
+      "journal": "Photobiomodulation, Photomedicine, and Laser Surgery",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "04",
+        "04.01"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42380069/",
+      "volume": "44",
+      "issue": "8",
+      "pages": "494–504"
+    },
+    {
+      "id": "paper-edacdaa8c2d8bc0b",
+      "title": "Early alterations in functional connectivity and white matter structure in a transgenic mouse model of cerebral amyloidosis",
+      "authors": [
+        "Grandjean J",
+        "Schroeter A",
+        "He P",
+        "Tanadini M",
+        "Keist R",
+        "Krstic D",
+        "Konietzko U",
+        "Klohs J",
+        "Nitsch RM",
+        "Rudin M"
+      ],
+      "year": 2014,
+      "doi": "10.1523/jneurosci.4762-13.2014",
+      "pmid": "25297104",
+      "journal": "Journal of Neuroscience",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.04"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25297104/",
+      "volume": "34",
+      "issue": "41",
+      "pages": "13780–13789"
     }
   ]
 }

@@ -59993,6 +59993,2310 @@
           "course_plan_id": "santos2019-brief-sham"
         }
       ]
+    },
+    {
+      "id": "detaboada2011-cw",
+      "paper_id": "21116053",
+      "doi": "10.3233/jad-2010-100894",
+      "title": "Transcranial laser therapy attenuates amyloid-β peptide neuropathology in amyloid-β protein precursor transgenic mice.",
+      "author": "De Taboada",
+      "year": 2011,
+      "label": "连续光",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-cw"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-cw"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-cw"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-cw"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-cw"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-cw"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-cw",
+          "durationBasis": "on_and_elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每次 2 分钟；方案为期六个月。 表 1 的头皮峰值辐照度为 566 mW/cm²。",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-cw"
+        }
+      ],
+      "study_id": "de-taboada-2011-amyloid-808"
+    },
+    {
+      "id": "detaboada2011-p1",
+      "paper_id": "21116053",
+      "doi": "10.3233/jad-2010-100894",
+      "title": "Transcranial laser therapy attenuates amyloid-β peptide neuropathology in amyloid-β protein precursor transgenic mice.",
+      "author": "De Taboada",
+      "year": 2011,
+      "label": "P1 低峰值",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p1"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p1"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p1"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p1"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p1"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p1"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p1",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "100",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p1"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "方案为期六个月。2 分钟是该脉冲程序时长。 表 1 的头皮峰值辐照度为 566 mW/cm²。",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p1"
+        }
+      ],
+      "study_id": "de-taboada-2011-amyloid-808"
+    },
+    {
+      "id": "detaboada2011-p2",
+      "paper_id": "21116053",
+      "doi": "10.3233/jad-2010-100894",
+      "title": "Transcranial laser therapy attenuates amyloid-β peptide neuropathology in amyloid-β protein precursor transgenic mice.",
+      "author": "De Taboada",
+      "year": 2011,
+      "label": "P2 中峰值",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p2"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p2"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p2"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p2"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p2"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p2"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p2",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "100",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p2"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "方案为期六个月。2 分钟是该脉冲程序时长。 表 1 的头皮峰值辐照度为 2830 mW/cm²。",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p2"
+        }
+      ],
+      "study_id": "de-taboada-2011-amyloid-808"
+    },
+    {
+      "id": "detaboada2011-p3-w1",
+      "paper_id": "21116053",
+      "doi": "10.3233/jad-2010-100894",
+      "title": "Transcranial laser therapy attenuates amyloid-β peptide neuropathology in amyloid-β protein precursor transgenic mice.",
+      "author": "De Taboada",
+      "year": 2011,
+      "label": "P3 · 第 1 周",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w1"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w1"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w1"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w1"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w1"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w1"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w1",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "100",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w1"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "1",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w1"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "第 1 周原流程，无组内个体出勤记录。 表 1 的头皮峰值辐照度为 5660 mW/cm²。",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w1"
+        }
+      ],
+      "study_id": "de-taboada-2011-amyloid-808"
+    },
+    {
+      "id": "detaboada2011-p3-w2-onward",
+      "paper_id": "21116053",
+      "doi": "10.3233/jad-2010-100894",
+      "title": "Transcranial laser therapy attenuates amyloid-β peptide neuropathology in amyloid-β protein precursor transgenic mice.",
+      "author": "De Taboada",
+      "year": 2011,
+      "label": "P3 · 第 2 周起",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w2-onward"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w2-onward"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w2-onward"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w2-onward"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w2-onward"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w2-onward"
+        },
+        {
+          "field": "Duration_min",
+          "value": "3",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w2-onward",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "100",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w2-onward"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "因为皮肤干燥和脱屑，流程调整为照 1 分钟、冰冷却 1 分钟、再照 1 分钟。 表 1 的头皮峰值辐照度为 5660 mW/cm²。",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法第 522–524 页，表 1 与 P3 降温安排",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-p3-w2-onward"
+        }
+      ],
+      "study_id": "de-taboada-2011-amyloid-808"
+    },
+    {
+      "id": "detaboada2011-no-light",
+      "paper_id": "21116053",
+      "doi": "10.3233/jad-2010-100894",
+      "title": "Transcranial laser therapy attenuates amyloid-β peptide neuropathology in amyloid-β protein precursor transgenic mice.",
+      "author": "De Taboada",
+      "year": 2011,
+      "label": "假刺激",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法，第 523 页，TLT application 与表 1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-no-light"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法，第 523 页，TLT application 与表 1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-no-light"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法，第 523 页，TLT application 与表 1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-no-light"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法，第 523 页，TLT application 与表 1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-no-light"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法，第 523 页，TLT application 与表 1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-no-light"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法，第 523 页，TLT application 与表 1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-no-light",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "方法报告同样麻醉与模拟照射，激光关闭。方案为期六个月。",
+          "source_url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+          "where": "原文方法，第 523 页，TLT application 与表 1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "detaboada2011-no-light"
+        }
+      ],
+      "study_id": "de-taboada-2011-amyloid-808"
+    },
+    {
+      "id": "bowenzhang2026-cw",
+      "paper_id": "42344710",
+      "doi": "10.34133/cbsystems.0551",
+      "title": "Frequency-Specific Transcranial Photobiomodulation Elicits Complementary Glial Mechanisms for Neurovascular Protection and Amyloid Clearance in Alzheimer Disease",
+      "author": "Zhang",
+      "year": 2026,
+      "label": "5xFAD · 连续光",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-cw"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-cw"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-cw"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-cw"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-cw"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-cw",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "810",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-cw"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "连续 37 天，每日一次。正文未逐只报告实际完成次数。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-cw"
+        }
+      ],
+      "study_id": "zhang-2026-glia-amyloid"
+    },
+    {
+      "id": "bowenzhang2026-pulse40",
+      "paper_id": "42344710",
+      "doi": "10.34133/cbsystems.0551",
+      "title": "Frequency-Specific Transcranial Photobiomodulation Elicits Complementary Glial Mechanisms for Neurovascular Protection and Amyloid Clearance in Alzheimer Disease",
+      "author": "Zhang",
+      "year": 2026,
+      "label": "5xFAD · 40 Hz",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-pulse40"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-pulse40"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-pulse40"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-pulse40"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-pulse40"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-pulse40",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "810",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-pulse40"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "40",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-pulse40"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "50",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-pulse40"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "连续 37 天，每日一次。正文未逐只报告实际完成次数。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-pulse40"
+        }
+      ],
+      "study_id": "zhang-2026-glia-amyloid"
+    },
+    {
+      "id": "bowenzhang2026-fad-sham",
+      "paper_id": "42344710",
+      "doi": "10.34133/cbsystems.0551",
+      "title": "Frequency-Specific Transcranial Photobiomodulation Elicits Complementary Glial Mechanisms for Neurovascular Protection and Amyloid Clearance in Alzheimer Disease",
+      "author": "Zhang",
+      "year": 2026,
+      "label": "5xFAD · 假刺激",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-fad-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-fad-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-fad-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-fad-sham"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-fad-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-fad-sham",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "连续 37 天，每日一次。正文未逐只报告实际完成次数。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-fad-sham"
+        }
+      ],
+      "study_id": "zhang-2026-glia-amyloid"
+    },
+    {
+      "id": "bowenzhang2026-wt-sham",
+      "paper_id": "42344710",
+      "doi": "10.34133/cbsystems.0551",
+      "title": "Frequency-Specific Transcranial Photobiomodulation Elicits Complementary Glial Mechanisms for Neurovascular Protection and Amyloid Clearance in Alzheimer Disease",
+      "author": "Zhang",
+      "year": 2026,
+      "label": "野生型 · 假刺激",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-wt-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-wt-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-wt-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-wt-sham"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-wt-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-wt-sham",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "连续 37 天，每日一次。正文未逐只报告实际完成次数。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+          "where": "正式全文方法，tPBM treatment",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "bowenzhang2026-wt-sham"
+        }
+      ],
+      "study_id": "zhang-2026-glia-amyloid"
+    },
+    {
+      "id": "lau2024-s1-mps-led",
+      "paper_id": "38849324",
+      "doi": "10.1111/jnc.16145",
+      "title": "Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.",
+      "author": "Lau",
+      "year": 2024,
+      "label": "研究 1 · MPS IIIA · 670 nm",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-led"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-led"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-led"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-led"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-led"
+        },
+        {
+          "field": "Duration_min",
+          "value": "3",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-led",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-led"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-led"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "20",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-led"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每周 5 天，共两周。 方法每次约 3 分钟，表 2 列光照时长 176 秒。 未报告逐只实际出勤。",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-led"
+        }
+      ]
+    },
+    {
+      "id": "lau2024-s1-unaffected-led",
+      "paper_id": "38849324",
+      "doi": "10.1111/jnc.16145",
+      "title": "Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.",
+      "author": "Lau",
+      "year": 2024,
+      "label": "研究 1 · 未患病 · 670 nm",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-led"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-led"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-led"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-led"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-led"
+        },
+        {
+          "field": "Duration_min",
+          "value": "3",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-led",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-led"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "2",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-led"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "20",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-led"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每周 5 天，共两周。 方法每次约 3 分钟，表 2 列光照时长 176 秒。 未报告逐只实际出勤。",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-led"
+        }
+      ]
+    },
+    {
+      "id": "lau2024-s1-mps-sham",
+      "paper_id": "38849324",
+      "doi": "10.1111/jnc.16145",
+      "title": "Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.",
+      "author": "Lau",
+      "year": 2024,
+      "label": "研究 1 · MPS IIIA 假刺激",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-sham"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "3",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-sham",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "按同样的约束与放置方式处理，每次设备关闭，表 2 的计划总次数只列用于照射方案。 未报告逐只实际出勤。",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-mps-sham"
+        }
+      ]
+    },
+    {
+      "id": "lau2024-s1-unaffected-sham",
+      "paper_id": "38849324",
+      "doi": "10.1111/jnc.16145",
+      "title": "Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.",
+      "author": "Lau",
+      "year": 2024,
+      "label": "研究 1 · 未患病假刺激",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-sham"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "3",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-sham",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "按同样的约束与放置方式处理，每次设备关闭，表 2 的计划总次数只列用于照射方案。 未报告逐只实际出勤。",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s1-unaffected-sham"
+        }
+      ]
+    },
+    {
+      "id": "lau2024-s2-young-led",
+      "paper_id": "38849324",
+      "doi": "10.1111/jnc.16145",
+      "title": "Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.",
+      "author": "Lau",
+      "year": 2024,
+      "label": "研究 2 · 3 周龄 · 670 nm",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-led"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-led"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-led"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-led"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-led"
+        },
+        {
+          "field": "Duration_min",
+          "value": "3",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-led",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-led"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "4",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-led"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "56",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-led"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "连续 14 天，每日 4 次。研究 2 对照未进行等时约束假刺激。 方法每次约 3 分钟，表 2 列光照时长 176 秒。 未报告逐只实际出勤。",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-led"
+        }
+      ]
+    },
+    {
+      "id": "lau2024-s2-older-led",
+      "paper_id": "38849324",
+      "doi": "10.1111/jnc.16145",
+      "title": "Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.",
+      "author": "Lau",
+      "year": 2024,
+      "label": "研究 2 · 15 周龄 · 670 nm",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-led"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-led"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-led"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-led"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-led"
+        },
+        {
+          "field": "Duration_min",
+          "value": "3",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-led",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-led"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "4",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-led"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "56",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-led"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "连续 14 天，每日 4 次。研究 2 对照未进行等时约束假刺激。 方法每次约 3 分钟，表 2 列光照时长 176 秒。 未报告逐只实际出勤。",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-led"
+        }
+      ]
+    },
+    {
+      "id": "lau2024-s2-young-laser",
+      "paper_id": "38849324",
+      "doi": "10.1111/jnc.16145",
+      "title": "Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.",
+      "author": "Lau",
+      "year": 2024,
+      "label": "研究 2 · 3 周龄 · 904 nm",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-laser"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-laser"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-laser"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-laser"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-laser"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-laser",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "904",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-laser"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "4",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-laser"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "56",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-laser"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "700",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-laser"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "连续 14 天，每日 4 次。研究 2 对照未进行等时约束假刺激。 未报告逐只实际出勤。",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-young-laser"
+        }
+      ]
+    },
+    {
+      "id": "lau2024-s2-older-laser",
+      "paper_id": "38849324",
+      "doi": "10.1111/jnc.16145",
+      "title": "Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.",
+      "author": "Lau",
+      "year": 2024,
+      "label": "研究 2 · 15 周龄 · 904 nm",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-laser"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-laser"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-laser"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-laser"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-laser"
+        },
+        {
+          "field": "Duration_min",
+          "value": "25",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-laser",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "904",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-laser"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "4",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-laser"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "56",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-laser"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "700",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-laser"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "连续 14 天，每日 4 次。研究 2 对照未进行等时约束假刺激。 未报告逐只实际出勤。",
+          "source_url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf#page=4",
+          "where": "原刊 PDF 第 3–5 页，§2.3.2、§2.3.3 及表 2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lau2024-s2-older-laser"
+        }
+      ]
+    },
+    {
+      "id": "eltchechem2017-627nm-w1",
+      "paper_id": "28255783",
+      "doi": "10.1007/s10103-017-2156-3",
+      "title": "Transcranial LED therapy on amyloid-β toxin 25-35 in the hippocampal region of rats.",
+      "author": "Eltchechem",
+      "year": 2017,
+      "label": "627 nm · 7 天独立终点组",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w1"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w1"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w1"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w1"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "627",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w1"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w1"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "1",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w1"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "分组段明确该组干预 7 天，为独立终末取材组。方法列每天 1 次、每次 100 秒。未报告逐只实际完成次数。",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w1"
+        }
+      ]
+    },
+    {
+      "id": "eltchechem2017-627nm-w2",
+      "paper_id": "28255783",
+      "doi": "10.1007/s10103-017-2156-3",
+      "title": "Transcranial LED therapy on amyloid-β toxin 25-35 in the hippocampal region of rats.",
+      "author": "Eltchechem",
+      "year": 2017,
+      "label": "627 nm · 14 天独立终点组",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w2"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w2"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w2"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w2"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "627",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w2"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w2"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w2"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "分组段明确该组干预 14 天，为独立终末取材组。方法列每天 1 次、每次 100 秒。未报告逐只实际完成次数。",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w2"
+        }
+      ]
+    },
+    {
+      "id": "eltchechem2017-627nm-w3",
+      "paper_id": "28255783",
+      "doi": "10.1007/s10103-017-2156-3",
+      "title": "Transcranial LED therapy on amyloid-β toxin 25-35 in the hippocampal region of rats.",
+      "author": "Eltchechem",
+      "year": 2017,
+      "label": "627 nm · 21 天独立终点组",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w3"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w3"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w3"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w3"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "627",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w3"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w3"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "3",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w3"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "分组段明确该组干预 21 天，为独立终末取材组。方法列每天 1 次、每次 100 秒。未报告逐只实际完成次数。",
+          "source_url": "https://doi.org/10.1007/s10103-017-2156-3",
+          "where": "原刊第 750–751 页，Methods 的分组及 Protocol for irradiation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "eltchechem2017-627nm-w3"
+        }
+      ]
     }
   ],
   "documents": {
@@ -60537,6 +62841,9 @@
     ],
     "10.1016/j.jphotobiol.2024.113041": [
       "https://www.sciencedirect.com/science/article/pii/S101113442400201X"
+    ],
+    "10.1111/jnc.16145": [
+      "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/140292960/Lau_Photobiomodulation_P2024.pdf"
     ]
   }
 }

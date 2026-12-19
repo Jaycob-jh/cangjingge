@@ -1,0 +1,26 @@
+---
+title: "De Taboada 2011｜斑块体积与总 Aβ42 会一起下降吗？"
+date: 2026-12-19
+doi: "10.3233/jad-2010-100894"
+categories: [经颅光刺激]
+description: "图 2A 中，无照射组斑块体积分数为 1.741%，P1、P2、P3 分别为 0.8015%、0.574%、1.091%，三个脉冲组与对照比较均 p < 0.0001。连续组为 1.535%，p = 0.095。图 4B 测的是组织匀浆 Aβ42，P2 为 308.2 pg/mg，对照为 1,306 pg/mg；连续组在这项指标上也与对照有差异。"
+subtitle: "原文发表于 2011 年"
+---
+
+**阅读范围**　经典原始研究。期刊页标为 2011-02-14，未核实更早的在线发布日期。作者公开全文副本，核对第 522–524 页方法、表 1、图 2A 和图 4B。 PMID 21116053。
+
+## 怎么做
+
+100 只 3 月龄雄性 AβPP 转基因小鼠，每组 20 只，分为无照射、连续光和三种脉冲方案。用 808 ± 10 nm 激光，每周三次，持续六个月。表 1 给出由 3 mm 光斑算出的头皮峰值辐照度，连续光和 P1 为 566、P2 为 2,830、P3 为 5,660 mW/cm²。脉冲为 100 Hz、单脉宽 2 ms。P3 从第 2 周起因皮肤干燥和脱屑加入冰冷却，照 1 分钟、冷却 1 分钟、再照 1 分钟。
+
+## 结果怎么读
+
+图 2A 中，无照射组斑块体积分数为 1.741%，P1、P2、P3 分别为 0.8015%、0.574%、1.091%，三个脉冲组与对照比较均 p < 0.0001。连续组为 1.535%，p = 0.095。图 4B 测的是组织匀浆 Aβ42，P2 为 308.2 pg/mg，对照为 1,306 pg/mg；连续组在这项指标上也与对照有差异。
+
+## 对实验设计有什么用
+
+把组织学斑块体积和生化 Aβ42 分开报告。P3 同时改变了峰值剂量与冷却流程，组间差异不能单独归到剂量。
+
+[原刊](https://doi.org/10.3233/jad-2010-100894) · [表 1](https://www.researchgate.net/figure/Laser-parameters-for-the-study_tbl1_49643755) · [公开全文副本（图 2 与图 4）](https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice)
+
+[阅读这组导读](../issues/2026-12-19-amyloid-memory-connectivity.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/de-taboada-2011-amyloid-808.qmd)

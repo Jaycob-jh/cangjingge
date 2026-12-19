@@ -9530,6 +9530,186 @@
         }
       ],
       "interpretation": "预先分层主要终点和多个次要终点。计划 18 次与每位患者实际出勤保持分开。"
+    },
+    {
+      "id": "de-taboada-2011-amyloid-808",
+      "short": "De Taboada 2011",
+      "year": 2011,
+      "title": "Transcranial laser therapy attenuates amyloid-β peptide neuropathology in amyloid-β protein precursor transgenic mice.",
+      "title_zh": "斑块体积与总 Aβ42 会一起下降吗？",
+      "doi": "10.3233/jad-2010-100894",
+      "fulltext": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice",
+      "journal": "J Alzheimers Dis",
+      "kind": "动物研究",
+      "questions": [
+        "amyloid-memory"
+      ],
+      "measures": [
+        "组织学",
+        "淀粉样蛋白"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "连续光 / 脉冲光",
+      "reading": "经典原始研究。作者公开全文副本，核对第 522–524 页方法、表 1、图 2A 和图 4B。",
+      "sources": {
+        "m": {
+          "label": "原文方法，第 522–524 页，表 1",
+          "url": "https://www.researchgate.net/figure/Laser-parameters-for-the-study_tbl1_49643755"
+        },
+        "r": {
+          "label": "图 2A（第 528 页）及图 4B（第 529 页）",
+          "url": "https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice"
+        }
+      },
+      "fields": {
+        "population": {
+          "source": "m",
+          "value": "100 只雄性 AβPP 转基因小鼠，5 组各 20 只。"
+        },
+        "design": {
+          "source": "m",
+          "value": "无照射、连续光（CW）和三种脉冲方案（P1/P2/P3）。"
+        },
+        "wavelength": {
+          "source": "m",
+          "value": "808 ± 10 nm GaAlAs 激光。"
+        },
+        "mode": {
+          "source": "m",
+          "value": "CW 及 100 Hz 脉冲，脉宽 2 ms。"
+        },
+        "target": {
+          "source": "m",
+          "value": "经头皮照射。"
+        },
+        "spot": {
+          "source": "m",
+          "value": "圆形光斑直径 3 mm。"
+        },
+        "irradiance": {
+          "source": "m",
+          "value": "头皮峰值 CW/P1 566、P2 2830、P3 5660 mW/cm²。皮层估算与头皮计算峰值分开。"
+        },
+        "duration": {
+          "source": "m",
+          "value": "每周三次，六个月。P3 从第 2 周起加 1 分钟冰冷却。"
+        },
+        "control": {
+          "source": "m",
+          "value": "转基因假刺激组同样麻醉，激光关闭。"
+        },
+        "readout": {
+          "source": "r",
+          "value": "斑块体积分数（图 2A）与组织 Aβ42（图 4B）。"
+        },
+        "timing": {
+          "source": "r",
+          "value": "26 周组织学取材。"
+        },
+        "dose": {
+          "value": "表 1 的脉冲时间平均辐照度为各组峰值的五分之一。P3 从第 2 周拆成两个照光区间，单列冷却间隔。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "source": "r",
+          "text": "图 2A 中，无照射组斑块体积分数为 1.741%，P1、P2、P3 分别为 0.8015%、0.574%、1.091%，三个脉冲组与对照比较均 p < 0.0001。连续组为 1.535%，p = 0.095。图 4B 测的是组织匀浆 Aβ42，P2 为 308.2 pg/mg，对照为 1,306 pg/mg；连续组在这项指标上也与对照有差异。"
+        }
+      ],
+      "interpretation": "把组织学斑块体积和生化 Aβ42 分开报告。P3 同时改变了峰值剂量与冷却流程，组间差异不能单独归到剂量。"
+    },
+    {
+      "id": "zhang-2026-glia-amyloid",
+      "short": "Bowen Zhang 2026",
+      "year": 2026,
+      "title": "Frequency-Specific Transcranial Photobiomodulation Elicits Complementary Glial Mechanisms for Neurovascular Protection and Amyloid Clearance in Alzheimer Disease",
+      "title_zh": "40 Hz 和连续光改变的是同一个细胞反应吗？",
+      "doi": "10.34133/cbsystems.0551",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/",
+      "journal": "Cyborg and Bionic Systems",
+      "kind": "动物研究",
+      "questions": [
+        "amyloid-memory"
+      ],
+      "measures": [
+        "组织学",
+        "淀粉样蛋白"
+      ],
+      "wavelengths": [
+        "810"
+      ],
+      "mode_filter": "连续光 / 脉冲光",
+      "reading": "近年代表性原始研究。正式全文，核对方法与图 4。2026-06-23 在线。",
+      "sources": {
+        "m": {
+          "label": "原文方法，tPBM treatment；图 1",
+          "url": "https://spj.science.org/doi/10.34133/cbsystems.0551"
+        },
+        "r": {
+          "label": "正式期刊全文，图 4G",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/"
+        }
+      },
+      "fields": {
+        "population": {
+          "source": "m",
+          "value": "5 月龄，野生型和 5xFAD 小鼠，4 组各 5 只。"
+        },
+        "design": {
+          "source": "m",
+          "value": "野生型假刺激与 5xFAD 的假刺激、CW、40 Hz。"
+        },
+        "wavelength": {
+          "source": "m",
+          "value": "810 ± 50 nm LED。"
+        },
+        "mode": {
+          "source": "m",
+          "value": "连续光或 40 Hz 脉冲，脉冲组占空比 50%。"
+        },
+        "target": {
+          "source": "m",
+          "value": "剃毛后接触头皮。"
+        },
+        "spot": {
+          "source": "m",
+          "value": "光斑半径 0.47 cm。"
+        },
+        "irradiance": {
+          "source": "m",
+          "value": "方法报告头皮 25 mW/cm²；估算皮层 CW 6.25、40 Hz 3.125 mW/cm²。"
+        },
+        "duration": {
+          "source": "m",
+          "value": "每次 10 分钟，每天一次，连续 37 天。"
+        },
+        "control": {
+          "source": "m",
+          "value": "按相同方式处理的无输出假刺激。"
+        },
+        "readout": {
+          "source": "r",
+          "value": "CA1 和 CA2/3 斑块周围小胶质细胞反应。"
+        },
+        "dose": {
+          "value": "连续光和 40 Hz 的脑内剂量为估算，分别报告，不当作等平均剂量比较。",
+          "source": "m"
+        },
+        "timing": {
+          "value": "疗程结束后取材，观察组织学和胶质细胞指标。",
+          "source": "r"
+        }
+      },
+      "results": [
+        {
+          "source": "r",
+          "text": "图 4G 的 CA1 中，40 Hz 组斑块周围小胶质细胞信号约为 5xFAD 对照的两倍（p = 0.03）。CA2/3 更明显的变化见于连续组，约为对照的 2.5 倍（p = 0.003）。图量化的是斑块附近的细胞反应，并未直接追踪清除速率。"
+        }
+      ],
+      "interpretation": "频率对照应独立记录平均辐照度和占空比。在不同脑区重复定量，并预先指定一个主脑区，才便于判断观察值能否复现。"
     }
   ]
 }

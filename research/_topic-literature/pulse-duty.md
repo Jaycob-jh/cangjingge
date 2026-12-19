@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="pulse-duty"></div>
 <section class="topic-bibliography" aria-label="脉冲频率与占空比相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">20 篇论文</p>
+<p data-topic-count aria-live="polite">23 篇论文</p>
 <div class="topic-papers">
 <article id="paper-26e511b03ee613f10154" class="topic-paper">
 <h3><a href="https://doi.org/10.1186/s12984-026-02122-3">A specific transcranial near-infrared stimulation parameter combination targeting the motor cortex improves cortical excitability and hemodynamics</a></h3>
@@ -24,6 +24,14 @@
 <p class="topic-doi">10.1117/1.apn.5.2.026010</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-78ac822c5d8ba23b">查看书目</a> · <a href="../notes/posts/he-2026-pulse-eeg-microstates.html">论文笔记</a> · <a href="../library/tpbm/he-2026-pulse-eeg-microstates.html">参数与图表</a> · <a href="tpbm-compare.html?selected=he-2026-pulse-eeg-microstates">加入对比</a>
+</p>
+</article>
+<article id="paper-ae3ee6d884f69b31a9e9" class="topic-paper">
+<h3><a href="https://doi.org/10.34133/cbsystems.0551">Frequency-Specific Transcranial Photobiomodulation Elicits Complementary Glial Mechanisms for Neurovascular Protection and Amyloid Clearance in Alzheimer Disease</a></h3>
+<p>2026 · Bowen Zhang; Zemeng Chen; Weiguang Li · Cyborg and Bionic Systems</p>
+<p class="topic-doi">10.34133/cbsystems.0551</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-3f94c35071a2bc84">查看书目</a> · <a href="../notes/posts/zhang-2026-glia-amyloid.html">论文笔记</a> · <a href="../library/tpbm/zhang-2026-glia-amyloid.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhang-2026-glia-amyloid">加入对比</a>
 </p>
 </article>
 <article id="paper-804ace61e60273a7dd37" class="topic-paper">
@@ -67,6 +75,14 @@
 <a href="../library/record.html?id=paper-03deeb3c27650267">查看书目</a> · <a href="../library/tpbm/kwon-2026-craving.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kwon-2026-craving">加入对比</a>
 </p>
 <p>三组居家干预比较单独照光、单独耳迷走神经刺激和两者联合。光频率随同一次治疗的三个阶段改变。</p>
+</article>
+<article id="paper-ae42570df85c1ddcf005" class="topic-paper">
+<h3><a href="https://doi.org/10.1177/25785478261465371">Transcranial 810 nm Pulsed Photobiomodulation Improves Learning and Reduces Aβ42 Burden in APP/PS1 Mouse Model of Alzheimer&#x27;s Disease</a></h3>
+<p>2026 · Zhang Y; Qiao H; Lv Z · Photobiomodulation, Photomedicine, and Laser Surgery</p>
+<p class="topic-doi">10.1177/25785478261465371</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-f36e48d7daf7351f">查看书目</a> · <a href="../notes/posts/zhang-2026-810-reversal-learning.html">论文笔记</a>
+</p>
 </article>
 <article id="paper-f1e5897162cd354407ed" class="topic-paper">
 <h3><a href="https://doi.org/10.1364/boe.505618">Technology of the photobiostimulation of the brain&#x27;s drainage system during sleep for improvement of learning and memory in male mice</a></h3>
@@ -160,6 +176,14 @@
 <p class="topic-doi">10.1371/journal.pone.0026212</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-4218223e7e6baeba">查看书目</a> · <a href="../notes/posts/ando-2011-pulse-mouse-trauma.html">论文笔记</a> · <a href="../library/tpbm/ando-2011-pulse-tbi.html">参数与图表</a> · <a href="tpbm-compare.html?selected=ando-2011-pulse-tbi">加入对比</a>
+</p>
+</article>
+<article id="paper-a071f48c5fd53108f16d" class="topic-paper">
+<h3><a href="https://doi.org/10.3233/jad-2010-100894">Transcranial laser therapy attenuates amyloid-β peptide neuropathology in amyloid-β protein precursor transgenic mice.</a></h3>
+<p>2011 · De Taboada L; Yu J; El-Amouri S · J Alzheimers Dis</p>
+<p class="topic-doi">10.3233/jad-2010-100894</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-3dc6ce0842c6c0a8">查看书目</a> · <a href="../notes/posts/de-taboada-2011-amyloid-808.html">论文笔记</a> · <a href="../library/tpbm/de-taboada-2011-amyloid-808.html">参数与图表</a> · <a href="tpbm-compare.html?selected=de-taboada-2011-amyloid-808">加入对比</a>
 </p>
 </article>
 <article id="paper-223583d16c9c868f7e92" class="topic-paper">

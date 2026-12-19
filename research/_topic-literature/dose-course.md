@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">72 篇论文</p>
+<p data-topic-count aria-live="polite">76 篇论文</p>
 <div class="topic-papers">
 <article id="paper-33aa8bf929e80485368e" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brainres.2026.150670">Combined photobiomodulation and hydrogen inhalation are associated with improved short-term outcomes after cardiac arrest in mice.</a></h3>
@@ -41,6 +41,14 @@
 <p class="topic-doi">10.1016/j.acra.2025.04.076</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-1b50fe080b9be52a">查看书目</a> · <a href="../notes/posts/zhang-2025-incidence-site-fluence.html">论文笔记</a> · <a href="../library/tpbm/zhang-2025-incidence-sites.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhang-2025-incidence-sites">加入对比</a>
+</p>
+</article>
+<article id="paper-ae3ee6d884f69b31a9e9" class="topic-paper">
+<h3><a href="https://doi.org/10.34133/cbsystems.0551">Frequency-Specific Transcranial Photobiomodulation Elicits Complementary Glial Mechanisms for Neurovascular Protection and Amyloid Clearance in Alzheimer Disease</a></h3>
+<p>2026 · Bowen Zhang; Zemeng Chen; Weiguang Li · Cyborg and Bionic Systems</p>
+<p class="topic-doi">10.34133/cbsystems.0551</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-3f94c35071a2bc84">查看书目</a> · <a href="../notes/posts/zhang-2026-glia-amyloid.html">论文笔记</a> · <a href="../library/tpbm/zhang-2026-glia-amyloid.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhang-2026-glia-amyloid">加入对比</a>
 </p>
 </article>
 <article id="paper-4e7e1991c91790c3144d" class="topic-paper">
@@ -131,6 +139,14 @@
 <a href="../library/record.html?id=paper-03deeb3c27650267">查看书目</a> · <a href="../library/tpbm/kwon-2026-craving.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kwon-2026-craving">加入对比</a>
 </p>
 <p>三组居家干预比较单独照光、单独耳迷走神经刺激和两者联合。光频率随同一次治疗的三个阶段改变。</p>
+</article>
+<article id="paper-ae42570df85c1ddcf005" class="topic-paper">
+<h3><a href="https://doi.org/10.1177/25785478261465371">Transcranial 810 nm Pulsed Photobiomodulation Improves Learning and Reduces Aβ42 Burden in APP/PS1 Mouse Model of Alzheimer&#x27;s Disease</a></h3>
+<p>2026 · Zhang Y; Qiao H; Lv Z · Photobiomodulation, Photomedicine, and Laser Surgery</p>
+<p class="topic-doi">10.1177/25785478261465371</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-f36e48d7daf7351f">查看书目</a> · <a href="../notes/posts/zhang-2026-810-reversal-learning.html">论文笔记</a>
+</p>
 </article>
 <article id="paper-9216dd5dd66078f60e6f" class="topic-paper">
 <h3><a href="https://doi.org/10.1155/prm/1530362">Transcranial Photobiomodulation Attenuates Neurogenic Inflammation and Sensory Hypersensitivity in a Nitroglycerin-Induced Migraine Model: Toward a Nonpharmacological Therapy.</a></h3>
@@ -250,6 +266,14 @@
 <p class="topic-doi">10.1007/s10103-024-04198-6</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-70af8a046600fb26">查看书目</a>
+</p>
+</article>
+<article id="paper-cf5aaf6e069d3ce02235" class="topic-paper">
+<h3><a href="https://doi.org/10.1111/jnc.16145">Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.</a></h3>
+<p>2024 · Lau AA; Jin K; Beard H · Journal of neurochemistry</p>
+<p class="topic-doi">10.1111/jnc.16145</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-947238c1e6bc4286">查看书目</a>
 </p>
 </article>
 <article id="paper-f1e5897162cd354407ed" class="topic-paper">
@@ -486,6 +510,15 @@
 <a href="../library/record.html?id=paper-da1787330e75729d">查看书目</a> · <a href="../notes/posts/berman-2017-dementia-helmet.html">论文笔记</a> · <a href="../library/tpbm/berman-2017-dementia-helmet.html">参数与图表</a> · <a href="tpbm-compare.html?selected=berman-2017-dementia-helmet">加入对比</a>
 </p>
 </article>
+<article id="paper-0631373b8821b87d307c" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10103-017-2156-3">Transcranial LED therapy on amyloid-β toxin 25-35 in the hippocampal region of rats.</a></h3>
+<p>2017 · da Luz Eltchechem C; Salgado ASI; Zângaro RA · Lasers in medical science</p>
+<p class="topic-doi">10.1007/s10103-017-2156-3</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-b91c3323f06a025c">查看书目</a>
+</p>
+<p>7、14 和 21 天对应三组独立取材的大鼠，逐只出勤未报告。</p>
+</article>
 <article id="paper-46cdf95310efaa6c3df0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neulet.2016.06.038">Dose-finding study of phototherapy on stroke outcome in a rabbit model of ischemic stroke.</a></h3>
 <p>2016 · Meyer DM; Chen Y; Zivin JA · Neuroscience letters</p>
@@ -594,7 +627,7 @@
 <p>2011 · De Taboada L; Yu J; El-Amouri S · J Alzheimers Dis</p>
 <p class="topic-doi">10.3233/jad-2010-100894</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-3dc6ce0842c6c0a8">查看书目</a>
+<a href="../library/record.html?id=paper-3dc6ce0842c6c0a8">查看书目</a> · <a href="../notes/posts/de-taboada-2011-amyloid-808.html">论文笔记</a> · <a href="../library/tpbm/de-taboada-2011-amyloid-808.html">参数与图表</a> · <a href="tpbm-compare.html?selected=de-taboada-2011-amyloid-808">加入对比</a>
 </p>
 <p>转基因小鼠从 3 月龄起每周照射三次，比较不同剂量与淀粉样蛋白病理。</p>
 </article>
