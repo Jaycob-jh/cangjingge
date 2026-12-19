@@ -1,0 +1,56 @@
+---
+title: "海马 Akt 活化后，论文有没有测记忆？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Cardoso · 2021 · 动物研究**
+
+Transcranial Laser Photobiomodulation Improves Intracellular Signaling Linked to Cell Survival, Memory and Glucose Metabolism in the Aged Brain: A Preliminary Study
+
+*Frontiers in cellular neuroscience* · [DOI: 10.3389/fncel.2021.683127](https://doi.org/10.3389/fncel.2021.683127) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed)
+
+阅读范围：期刊全文，方法与图 1–2。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=cardoso-2021-aged-signaling){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>20 月龄雄性 Wistar 大鼠，照光 6 只，关灯对照 5 只。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed" target="_blank" rel="noopener">方法 Laser and Control Protocol</a></dd></div>
+<div><dt>研究设计</dt><dd>随机分组，先适应手持固定一周。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed" target="_blank" rel="noopener">方法 Laser and Control Protocol</a></dd></div>
+<div><dt>波长</dt><dd>810 nm 二极管激光。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed" target="_blank" rel="noopener">方法 Laser and Control Protocol</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>未核到脉冲频率和占空比。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed" target="_blank" rel="noopener">方法 Laser and Control Protocol</a></dd></div>
+<div><dt>照射位置</dt><dd>头部五个点，以 bregma 为参照。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed" target="_blank" rel="noopener">方法 Laser and Control Protocol</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>输出功率 100 mW。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed" target="_blank" rel="noopener">方法 Laser and Control Protocol</a></dd></div>
+<div><dt>光斑</dt><dd>未用剂量反推光斑。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed" target="_blank" rel="noopener">方法 Laser and Control Protocol</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每点 30 秒，共 150 秒，每天一次，连续 58 天。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed" target="_blank" rel="noopener">方法 Laser and Control Protocol</a></dd></div>
+<div><dt>剂量</dt><dd>每点 3 J，五点共 15 J。原文另列 535.7 J/cm²，未将该值当作实测脑内剂量。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed" target="_blank" rel="noopener">方法 Laser and Control Protocol</a></dd></div>
+<div><dt>对照怎么做</dt><dd>同样操作，激光关闭；用非接触温度计监测头皮，未报告数值。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed" target="_blank" rel="noopener">方法 Laser and Control Protocol</a></dd></div>
+<div><dt>观察指标</dt><dd>海马和皮层蛋白表达及磷酸化。未做行为评估。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#F2" target="_blank" rel="noopener">图 2，海马蛋白表达和活化</a></dd></div>
+<div><dt>测量时间</dt><dd>末次照射或假照射后 24 小时取脑。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed" target="_blank" rel="noopener">方法 Laser and Control Protocol</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 2 海马 Akt 的活化比值在照光组较高（U = 2，p = 0.028）。p70S6K 和 STAT3 的表达也较高。（[图 2，海马蛋白表达和活化](https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#F2)）
+
+## 对实验设计有什么用
+
+小样本中检测到海马蛋白信号变化。文中没有年轻对照和记忆行为测量，不能据此估计记忆改变。
+
+## 接着读
+
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="cardoso-2021-aged-signaling"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

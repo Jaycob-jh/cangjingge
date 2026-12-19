@@ -80385,6 +80385,281 @@
       "volume": "34",
       "issue": "41",
       "pages": "13780–13789"
+    },
+    {
+      "id": "paper-3b952e79286d84c4",
+      "title": "Relationship between respiration, end-tidal CO2, and BOLD signals in resting-state fMRI",
+      "authors": [
+        "Catie Chang",
+        "Gary H Glover"
+      ],
+      "year": 2009,
+      "doi": "10.1016/j.neuroimage.2009.04.048",
+      "journal": "NeuroImage",
+      "volume": "47",
+      "issue": "4",
+      "pages": "1381–1393",
+      "pmid": "19393322",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05",
+        "06",
+        "06.01"
+      ],
+      "reading_status": "全文已读"
+    },
+    {
+      "id": "paper-620a904dde41f88a",
+      "title": "Plasticity of cortical activation related to working memory during training.",
+      "authors": [
+        "Hempel A",
+        "Giesel FL",
+        "Garcia Caraballo NM",
+        "Amann M",
+        "Meyer H",
+        "Wüstenberg T",
+        "Essig M",
+        "Schröder J"
+      ],
+      "year": 2004,
+      "doi": "10.1176/appi.ajp.161.4.745",
+      "pmid": "15056524",
+      "journal": "The American journal of psychiatry",
+      "volume": "161",
+      "issue": "4",
+      "pages": "745-747",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.07",
+        "04",
+        "04.01",
+        "04.02"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15056524/"
+    },
+    {
+      "id": "paper-d9398fcda39103e6",
+      "title": "Recall of fear extinction in humans activates the ventromedial prefrontal cortex and hippocampus in concert.",
+      "authors": [
+        "Milad MR",
+        "Wright CI",
+        "Orr SP",
+        "Pitman RK",
+        "Quirk GJ",
+        "Rauch SL"
+      ],
+      "year": 2007,
+      "doi": "10.1016/j.biopsych.2006.10.011",
+      "pmid": "17217927",
+      "journal": "Biological Psychiatry",
+      "volume": "62",
+      "issue": "5",
+      "pages": "446-454",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.04",
+        "04",
+        "04.01"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17217927/"
+    },
+    {
+      "id": "paper-4648c5dd6adab836",
+      "title": "Brain responses to biological motion predict treatment outcome in young children with autism.",
+      "authors": [
+        "Yang D",
+        "Pelphrey KA",
+        "Sukhodolsky DG",
+        "Crowley MJ",
+        "Dayan E",
+        "Dvornek NC",
+        "Venkataraman A",
+        "Duncan J",
+        "Staib L",
+        "Ventola P"
+      ],
+      "year": 2016,
+      "doi": "10.1038/tp.2016.213",
+      "pmid": "27845779",
+      "journal": "Translational Psychiatry",
+      "volume": "6",
+      "issue": "11",
+      "pages": "e948",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.04",
+        "04",
+        "04.03",
+        "07",
+        "07.01"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27845779/"
+    },
+    {
+      "id": "paper-82fc946d74b70763",
+      "title": "Early pathologic amyloid induces hypersynchrony of BOLD resting-state networks in transgenic mice and provides an early therapeutic window before amyloid plaque deposition.",
+      "authors": [
+        "Shah D",
+        "Praet J",
+        "Latif Hernandez A",
+        "Höfling C",
+        "Anckaerts C",
+        "Bard F",
+        "Morawski M",
+        "Detrez JR",
+        "Prinsen E",
+        "Villa A",
+        "De Vos WH",
+        "Maggi A",
+        "D'Hooge R",
+        "Balschun D",
+        "Rossner S",
+        "Verhoye M",
+        "Van der Linden A"
+      ],
+      "year": 2016,
+      "doi": "10.1016/j.jalz.2016.03.010",
+      "pmid": "27107518",
+      "journal": "Alzheimer's & Dementia",
+      "volume": "12",
+      "issue": "9",
+      "pages": "964-976",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.04",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27107518/"
+    },
+    {
+      "id": "paper-88519a6bb3f0c11d",
+      "title": "Transcranial near-infrared irradiation rescues hippocampal synaptic plasticity and restores prefrontal PRPF31/ACTL6B expression in age-related cognitive decline",
+      "authors": [
+        "Jiao Y",
+        "Qiao C",
+        "Su Y",
+        "Yang Y",
+        "Gao Z",
+        "Wang Y",
+        "Yang H",
+        "Song H",
+        "Qie S",
+        "Fu Z",
+        "Weng X"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.expneurol.2026.116165",
+      "pmid": "43166789",
+      "journal": "Experimental Neurology",
+      "volume": "",
+      "issue": "",
+      "pages": "116165",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "04",
+        "04.01"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166789"
+    },
+    {
+      "id": "paper-d8cde33580f75fcc",
+      "title": "Functional Imbalance of Anterolateral Entorhinal Cortex and Hippocampal Dentate/CA3 Underlies Age-Related Object Pattern Separation Deficits",
+      "authors": [
+        "Reagh ZM",
+        "Noche JA",
+        "Tustison NJ",
+        "Delisle D",
+        "Murray EA",
+        "Yassa MA"
+      ],
+      "year": 2018,
+      "doi": "10.1016/j.neuron.2018.01.039",
+      "pmid": "29518359",
+      "journal": "Neuron",
+      "volume": "97",
+      "issue": "5",
+      "pages": "1187-1198.e4",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.04",
+        "04",
+        "04.01"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29518359"
+    },
+    {
+      "id": "paper-0ecf066803bf908e",
+      "title": "A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.",
+      "authors": [
+        "Jia H",
+        "Liu S",
+        "Li Z",
+        "Li H",
+        "Gao Z",
+        "Shen Y",
+        "Zhao C"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.brs.2026.103282",
+      "pmid": "43192705",
+      "journal": "Brain Stimulation",
+      "volume": "",
+      "issue": "",
+      "pages": "103282",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "03",
+        "04",
+        "04.01"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192705/"
+    },
+    {
+      "id": "paper-a944f5c8d88fd54f",
+      "title": "Brain reactivity using fMRI to insomnia stimuli in insomnia patients with discrepancy between subjective and objective sleep.",
+      "authors": [
+        "Kim YB",
+        "Kim N",
+        "Lee JJ",
+        "Cho SE",
+        "Na KS",
+        "Kang SG"
+      ],
+      "year": 2021,
+      "doi": "10.1038/s41598-021-81219-2",
+      "pmid": "33452376",
+      "journal": "Scientific Reports",
+      "volume": "11",
+      "issue": "1",
+      "pages": "1592",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.04",
+        "04",
+        "04.03"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33452376/"
     }
   ]
 }

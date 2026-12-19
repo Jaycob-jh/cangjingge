@@ -89,7 +89,7 @@ def message_markup(text):
     return ''.join(paragraph(block) for block in re.split(r'\n[ \t]*\n', text) if block.strip())
 
 
-def render_archive(records, notes, studies, primary_doi, catalog_pmid):
+def render_archive(records, notes, studies, primary_doi, catalog_pmid, *, publications=()):
     rows = merge(load_rows(DATA), [])
     by_id = {'doi:' + normalize_doi(r['doi']): r for r in records if r.get('doi')}
     by_id.update({'pmid:' + catalog_pmid(r): r for r in records if catalog_pmid(r)})
@@ -98,6 +98,11 @@ def render_archive(records, notes, studies, primary_doi, catalog_pmid):
         if doi := primary_doi(raw):
             by_note.setdefault('doi:' + doi, slug)
     by_study = {'doi:' + normalize_doi(r['doi']): r['id'] for r in studies if r.get('doi')}
+    version_to_article = {
+        'doi:' + normalize_doi(version['doi']): 'doi:' + normalize_doi(article['doi'])
+        for article in publications if article.get('doi')
+        for version in article.get('versions', []) if version.get('doi')
+    }
     days = {}
     for row in rows:
         days.setdefault(row['date'], []).append(row)
@@ -107,8 +112,12 @@ def render_archive(records, notes, studies, primary_doi, catalog_pmid):
         output.append(f'<h2 class="no-anchor"><a class="no-external" href="?date={day}"><time datetime="{day}">{day}</time></a></h2>')
         for row in items:
             identity = row['identity']
-            record = by_id.get(identity, {})
-            canonical = 'doi:' + normalize_doi(record['doi']) if record.get('doi') else identity
+            # Retain delivered DOI and permalink when a PLOS table or figure was the original link.
+            parent = re.sub(r'^((?:doi:)10\.1371/journal\.[a-z]+\.\d+)\.[tg]\d+$', r'\1', identity)
+            record = by_id.get(identity) or by_id.get(parent, {})
+            canonical = 'doi:' + normalize_doi(record['doi']) if record.get('doi') else parent
+            article = version_to_article.get(canonical, canonical)
+            record = record or by_id.get(article, {})
             hash_id = sha256(identity.encode()).hexdigest()[:16]
             title = html.escape(row['title'])
             topic = html.escape(row['topic'])
@@ -120,9 +129,9 @@ def render_archive(records, notes, studies, primary_doi, catalog_pmid):
             links = [f'<a href="{href}" target="_blank" rel="noopener noreferrer">原文</a>']
             if record:
                 links.append(f'<a class="no-external" href="../library/record.html?id={html.escape(record["id"])}">文献记录</a>')
-            if note := by_note.get(canonical):
+            if note := by_note.get(canonical) or by_note.get(article):
                 links.append(f'<a class="no-external" href="posts/{html.escape(note)}.html">论文笔记</a>')
-            if study := by_study.get(canonical):
+            if study := by_study.get(canonical) or by_study.get(article):
                 links.append(f'<a class="no-external" href="../library/tpbm/{html.escape(study)}.html">参数卡</a>')
             target = f'{day}-{hash_id}'
             body = ''.join(f'<div translate="no">{message_markup(text)}</div>' for text in row['texts'])

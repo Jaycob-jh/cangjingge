@@ -50,6 +50,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/barrett-2025-icbt-add-on.qmd) · [图 2–3 · 照射期与停照期](https://pmc.ncbi.nlm.nih.gov/articles/PMC11847300/#:~:text=Average%20QIDS-SR%20scores%20for%20the%202%20groups)
 
+### Zaizar · 2023：暴露训练后加光有没有额外优势？
+
+比较同样接受暴露训练的两组。两个测后时点均未检出真刺激优于假刺激（均 p > 0.36）。
+
+[研究参数与结果](../../library/tpbm/zaizar-2023-fear.qmd) · [图 1 与 Randomization](https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#fig01) · [图 2 与 Results 的时间及情境对比](https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#fig02)
+
 ## 做实验时看什么
 
 - 预先指定联合组与各单独干预组的直接比较。
@@ -63,5 +69,6 @@ toc: true
 - [Cao · 2025：同样的光照在头部或腹部，小鼠的水迷宫表现一样吗？](../../library/tpbm/cao-2025-head-abdomen.qmd)
 - [Disner · 2016：Disner 2016｜注意训练先有反应，照光的收益会更大吗？](../../library/tpbm/disner-2016-attention-training.qmd)
 - [Barrett · 2025：Barrett 2025｜加光照的差异能维持到停照之后吗？](../../library/tpbm/barrett-2025-icbt-add-on.qmd)
+- [Zaizar · 2023：暴露训练后加照光，换个环境还会少害怕吗？](../../library/tpbm/zaizar-2023-fear.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

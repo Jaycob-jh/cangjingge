@@ -1,0 +1,26 @@
+---
+title: "光箱照射后，怎样看小鼠血脑屏障有没有变？"
+date: 2026-12-16
+categories: [经颅光刺激]
+doi: "10.1186/s13195-025-01787-7"
+description: "808 nm 光箱照射六周后，伊文思蓝渗出低于模型组。"
+subtitle: "原文发表于 2025 年"
+---
+
+Ma 等 · 2025-06-23 首发 · 正式全文、主要图表及 2026 勘误
+
+[Photobiomodulation mitigates blood-brain barrier disruption in APP/PS1 mouse model of Alzheimer's disease by activating the AMPK pathway](https://doi.org/10.1186/s13195-025-01787-7) · [PMID 40551167](https://pubmed.ncbi.nlm.nih.gov/40551167/)
+
+## 同样的光箱，不同的组织读数
+
+6 月龄雌性 APP/PS1 小鼠随机分为模型和照光组，另有野生型参照，三组各 6 只。808 nm 连续光来自 LED 阵列。头顶剃毛后，小鼠可在光箱内自由移动。动物组每次照射 10 分钟，每天两次，连续 42 天。文中的 20 mW/cm² 对应光箱照射条件。细胞实验用了 808 nm 激光和 150 秒，剂量记录单列。[方法第 4 页](https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4)
+
+图 2D 的伊文思蓝柱图，模型组约 2.4 μg/mL，照光组约 1.8 μg/mL（图注每组 n = 3）。样本中染料较少，与屏障渗漏减轻相符。图 2B 的量来自结构 MRI，测的是海马体积。行为测试另显示水迷宫到平台时间缩短，其他指标未一致显著。[图 2，第 10 页](https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=10) · [图 1，第 5 页](https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=5)
+
+## 怎样验证这一条机制
+
+把光照位置、渗漏、血管结构与行为分别记录，再检验它们是否按预期顺序变化。想验证 AMPK 是否介导小鼠的行为变化，需要在同一动物设计中操纵该通路。论文的阻断证据来自细胞实验。图 9E 重新定量、9F 和 9G 更换，复核以勘误为准。[图 9 勘误](https://doi.org/10.1186/s13195-025-01906-4)
+
+[按问题读](../issues/2026-12-16-model-target-dose.qmd) · [文献记录](../../library/record.html?id=paper-221427e38e82fdae) · [参数卡](../../library/tpbm/ma-2025-bbb.qmd) · [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/ma-2025-bbb.qmd)

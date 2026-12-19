@@ -1,0 +1,28 @@
+---
+title: "同一张量表，人际关系这一项有多少孩子没变？"
+date: 2026-12-15
+categories: [经颅光刺激]
+doi: "10.3389/frcha.2025.1477839"
+description: "开放研究中，22 名完成者的平均总分下降 6.77 分，其中 6 人的人际关系分项未变。"
+subtitle: "原文发表于 2025 年"
+---
+
+Fradkin 等 · 2025-01-29 首发 · 正式版全文阅读
+
+[Transcranial photobiomodulation for reducing symptoms of autism spectrum disorder and modulating brain electrophysiology in children aged 2-7: an open label study](https://doi.org/10.3389/frcha.2025.1477839) · [PMID 39944746](https://pubmed.ncbi.nlm.nih.gov/39944746/)
+
+## 从表 3 翻到表 4
+
+[表 3](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=4) 中，22 名完成者的 CARS-2 总分均值从 36.45 降至 29.68，平均下降 6.77 分。再看[表 4 第一行](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=5)，每一列是一名儿童。按原表逐列计数，人际关系这一项 **16 人下降，6 人未变**。这是对原表的描述性计数，没有套用临床改善阈值。
+
+研究只有一个组。同期训练、自然发育和评分者预期都可能影响前后差，不能把 16 人算成照光有效人数。
+
+## 为什么不填总次数
+
+[第 3 页方法](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=3) 说明 850 nm、40 Hz，从 2 分钟开始，耐受后逐步加到最多 12 分钟。作者描述两周递增，随后每周 2 次、持续 8 周。摘要写 10 周，设计段又称 8 周。摘要列 23 人，结果段列 25 人入组、3 人退出、22 人完成。本页采用表 3、4 的分析人数，保留递增和后续阶段，未推算每人完成次数。
+
+这篇和 [2024 年的随机试验](fradkin-2024-asd.qmd) 都引用了 [NCT04660552](https://clinicaltrials.gov/study/NCT04660552)。两篇的样本关系尚未核清，不能直接把参与人数加在一起。下一次可在入组时就选定一个社交行为指标，按相同时间窗重复测量。
+
+[按问题读](../issues/2026-12-15-autism-social-outcomes.qmd) · [文献记录](../../library/record.html?id=paper-e490295d40417b27) · [参数卡](../../library/tpbm/fradkin-2025-asd.qmd) · [三项研究对比](../../research/questions/autism-social-outcomes.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/fradkin-2025-asd.qmd)

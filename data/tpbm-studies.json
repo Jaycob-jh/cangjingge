@@ -6458,7 +6458,8 @@
       "questions": [
         "cognition",
         "repeated-clinical",
-        "wavelength-pulse"
+        "wavelength-pulse",
+        "penetration"
       ],
       "measures": [
         "行为",
@@ -9710,6 +9711,1862 @@
         }
       ],
       "interpretation": "频率对照应独立记录平均辐照度和占空比。在不同脑区重复定量，并预先指定一个主脑区，才便于判断观察值能否复现。"
+    },
+    {
+      "id": "shahdadian-2024-physiology-direction",
+      "short": "Shahdadian · 2024",
+      "year": 2024,
+      "title": "Directed physiological networks in the human prefrontal cortex at rest and post transcranial photobiomodulation",
+      "title_zh": "照光后，额区血氧、代谢光谱与脑电的联系会重排吗？",
+      "doi": "10.1038/s41598-024-59879-7",
+      "fulltext": "https://www.nature.com/articles/s41598-024-59879-7",
+      "journal": "Scientific Reports",
+      "kind": "健康人",
+      "questions": [
+        "brain-signals",
+        "heat-control"
+      ],
+      "measures": [
+        "EEG",
+        "bbNIRS"
+      ],
+      "wavelengths": [
+        "800"
+      ],
+      "mode_filter": "未报告",
+      "reading": "正式全文方法、结果与图表",
+      "sources": {
+        "p": {
+          "label": "方法、图 1、表 1｜前后测和照射参数",
+          "url": "https://www.nature.com/articles/s41598-024-59879-7.pdf#page=3"
+        },
+        "d": {
+          "label": "研究对象与实验访视",
+          "url": "https://www.nature.com/articles/s41598-024-59879-7.pdf#page=2"
+        },
+        "r": {
+          "label": "图 6｜左额照射的有向耦合指标",
+          "url": "https://www.nature.com/articles/s41598-024-59879-7#Fig6"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "22 名健康成人",
+          "source": "d"
+        },
+        "design": {
+          "value": "同一批受试者分访视接受左、右额主动与各侧假刺激；另有静息访视",
+          "source": "p"
+        },
+        "wavelength": {
+          "value": "800 nm（主动）",
+          "source": "p"
+        },
+        "mode": {
+          "value": "原文参数表未明确标注出光模式",
+          "source": "p"
+        },
+        "target": {
+          "value": "左或右额外侧，分别靠近 Fp1 和 Fp2",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "主动 250 mW/cm²，3.46 W；假刺激设备设定 0.1 mW/cm² 并加黑盖，表 1 送达值 0",
+          "source": "p"
+        },
+        "spot": {
+          "value": "光束直径 42 mm",
+          "source": "p"
+        },
+        "duration": {
+          "value": "主动和假刺激各 8 分钟；交叉访视，不是多次治疗疗程",
+          "source": "p"
+        },
+        "dose": {
+          "value": "主动总能量 1662 J；假刺激送达能量 0 J，见表 1",
+          "source": "p"
+        },
+        "control": {
+          "value": "同侧假刺激，激光口以黑盖遮挡",
+          "source": "p"
+        },
+        "readout": {
+          "value": "局部 HbO、氧化还原 CCO 与 EEG 功率的有向耦合指标",
+          "source": "r"
+        },
+        "timing": {
+          "value": "照射前后各采 7 分钟；照射期未同步采集这组信号",
+          "source": "p"
+        }
+      },
+      "results": [
+        {
+          "text": "图 6A：左额主动相对于同侧假刺激，同侧 0.005–0.02 Hz 中 HbO → EEG β 与 CCO → EEG β 有向耦合增大，HbO 与 CCO 双向耦合减弱（配对检验，FDR 校正 p < 0.05）。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "统计方向性可用于比较预先定义的跨模态连线。原文测的是时间序列关系。"
+    },
+    {
+      "id": "trofimov-2025-eye-tracking",
+      "short": "Trofimov · 2025",
+      "year": 2025,
+      "title": "Near-infrared light-induced transcranial photobiomodulation enhances the visual pathway's function in healthy volunteers",
+      "title_zh": "一次额颞光刺激能改变双眼运动协调吗？",
+      "doi": "10.1117/1.jbo.30.s2.s23908",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/",
+      "journal": "Journal of Biomedical Optics",
+      "kind": "健康人",
+      "questions": [
+        "brain-signals",
+        "heat-control"
+      ],
+      "measures": [
+        "眼动"
+      ],
+      "wavelengths": [
+        "810"
+      ],
+      "mode_filter": "未报告",
+      "reading": "正式全文方法、结果与图表",
+      "sources": {
+        "p": {
+          "label": "PDF 第 3 页｜方法 §2.3 与图 3",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3"
+        },
+        "d": {
+          "label": "PDF 第 1 页｜样本与两组人数",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=1"
+        },
+        "r": {
+          "label": "PDF 第 4 页｜表 1 及组间前后差比较",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=4"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "98 名健康年轻人；主动 48 人，假刺激 50 人",
+          "source": "d"
+        },
+        "design": {
+          "value": "单中心随机平行对照；干预前后眼动任务",
+          "source": "p"
+        },
+        "wavelength": {
+          "value": "810 nm（主动）",
+          "source": "p"
+        },
+        "mode": {
+          "value": "原文未明确报告",
+          "source": "p"
+        },
+        "target": {
+          "value": "双侧额颞",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "主动组原报 300 mW/cm²；10 光头总功率 6 W",
+          "source": "p"
+        },
+        "spot": {
+          "value": "每光头 2 cm²，合计 20 cm²",
+          "source": "p"
+        },
+        "duration": {
+          "value": "主动与假刺激均为一次 10 分钟",
+          "source": "p"
+        },
+        "dose": {
+          "value": "原列 103.2 J/cm²；辐照度和时长口径未能对齐，待核",
+          "source": "p"
+        },
+        "control": {
+          "value": "同款头盔，假刺激组关闭光刺激模式",
+          "source": "p"
+        },
+        "readout": {
+          "value": "垂直和水平方向的双眼速度相关指标 VRx",
+          "source": "r"
+        },
+        "timing": {
+          "value": "照射前及当次操作后",
+          "source": "p"
+        }
+      },
+      "results": [
+        {
+          "text": "表 1：水平 VRx 中位数主动组 0.772 → 0.943，假刺激组 0.759 → 0.748；个体水平 VRx 前后差的组间比较 p < 0.05。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "以预先规定的眼动终点对照假刺激，并用独立灌注或电活动测量检验所设机制。"
+    },
+    {
+      "id": "uozumi-2010-local-perfusion",
+      "short": "Uozumi · 2010",
+      "year": 2010,
+      "title": "Targeted increase in cerebral blood flow by transcranial near-infrared laser irradiation",
+      "title_zh": "808 nm 照射后，小鼠靶区血流怎样变？",
+      "doi": "10.1002/lsm.20938",
+      "fulltext": "https://onlinelibrary.wiley.com/doi/10.1002/lsm.20938",
+      "journal": "Lasers in Surgery and Medicine",
+      "kind": "动物",
+      "questions": [
+        "brain-signals",
+        "heat-control"
+      ],
+      "measures": [
+        "激光多普勒",
+        "温度"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "连续光",
+      "reading": "馆藏正式全文，核对方法与关键图；公开引用为原刊位置",
+      "sources": {
+        "d": {
+          "label": "原刊方法｜印刷页 567；图 1",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/lsm.20938"
+        },
+        "p": {
+          "label": "公开方法页面｜PDF 第 2 页，印刷页 567",
+          "url": "https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2"
+        },
+        "r": {
+          "label": "原刊图 2｜印刷页 569",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/lsm.20938"
+        },
+        "t": {
+          "label": "原刊图 3｜印刷页 570",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/lsm.20938"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "麻醉小鼠；三个主动档位分别 n=6、9、6，无照射对照 n=9",
+          "source": "d"
+        },
+        "design": {
+          "value": "照射左半球；测照射侧、对侧，并与无照射组比较",
+          "source": "p"
+        },
+        "wavelength": {
+          "value": "808 nm",
+          "source": "p"
+        },
+        "mode": {
+          "value": "连续激光",
+          "source": "p"
+        },
+        "target": {
+          "value": "左侧，前囟后 2 mm、前囟左侧 3 mm",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "分别为 0.8、1.6、3.2 W/cm²；三档为不同动物组",
+          "source": "p"
+        },
+        "spot": {
+          "value": "照射直径 3 mm",
+          "source": "p"
+        },
+        "duration": {
+          "value": "灌注实验照射 45 分钟；照射前与开始后 15、30、45 分钟测量",
+          "source": "p"
+        },
+        "dose": {
+          "value": "灌注组原文报告辐照度及持续时间；此处不换算能量密度",
+          "source": "p"
+        },
+        "control": {
+          "value": "无照射，按同样程序测血流和生理状态",
+          "source": "p"
+        },
+        "readout": {
+          "value": "激光多普勒局部皮层灌注；独立温度实验使用热电偶",
+          "source": "p"
+        },
+        "timing": {
+          "value": "照射前及从开始算 15、30、45 分钟；见图 2",
+          "source": "r"
+        }
+      },
+      "results": [
+        {
+          "text": "图 2：0.8、1.6、3.2 W/cm² 对应照射侧灌注变化 9.1 ± 5.7%、30.4 ± 3.1%、30.5 ± 5.6%（均值 ± SD）。图中同时给出对侧和无照射对照。",
+          "source": "r"
+        },
+        {
+          "text": "图 3 的 1.1 W/cm² 示例在近照射区域升温约 0.8°C。摘要与温度图给的档位不同。图 3 的数值不合并到 1.6 W/cm² 灌注组。",
+          "source": "t"
+        }
+      ],
+      "interpretation": "灌注与测温为不同参数组。图 2 只能解释麻醉小鼠局部灌注，图 3 的热电偶读数按其独立档位记录。"
+    },
+    {
+      "id": "lapchak-2015-cross-species-skull",
+      "short": "Lapchak · 2015",
+      "year": 2015,
+      "title": "Transcranial Near-Infrared Laser Transmission (NILT) Profiles (800 nm): Systematic Comparison in Four Common Research Species",
+      "title_zh": "Lapchak 2015｜颅骨透过率能从小鼠搬到人吗？",
+      "doi": "10.1371/journal.pone.0127580",
+      "fulltext": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127580",
+      "journal": "PLOS ONE",
+      "kind": "离体组织",
+      "questions": [
+        "penetration"
+      ],
+      "measures": [
+        "光传输"
+      ],
+      "wavelengths": [
+        "800"
+      ],
+      "mode_filter": "未单列",
+      "reading": "原刊全文、表 1、表 3–4 与图 7。",
+      "sources": {
+        "m": {
+          "label": "原文方法与实验设置",
+          "url": "https://doi.org/10.1371/journal.pone.0127580.t001"
+        },
+        "r": {
+          "label": "原文结果与图表",
+          "url": "https://doi.org/10.1371/journal.pone.0127580.t003"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "小鼠、大鼠、兔离体颅骨和 18 具人离体颅盖骨。",
+          "source": "m"
+        },
+        "design": {
+          "value": "同一套透射装置用 800 nm 近红外激光比较四种物种的裸颅骨，在干燥和水合脱气条件下重复测量。人颅骨测前囟及顶骨位置，实验不含头皮和脑组织。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "800 nm（所列为重点核对值）",
+          "source": "m"
+        },
+        "mode": {
+          "value": "近红外激光",
+          "source": "m"
+        },
+        "target": {
+          "value": "人颅骨前囟与顶骨；动物以 bregma 为比较点",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "孤立颅骨入射三档 200、500、700 mW/cm²；表 1、3 比较使用 700 mW/cm²",
+          "source": "m"
+        },
+        "spot": {
+          "value": "未提取为独立可比项",
+          "source": "m"
+        },
+        "duration": {
+          "value": "单次测量；未当作治疗疗程",
+          "source": "m"
+        },
+        "dose": {
+          "value": "此卡比较光传输；未登记治疗剂量",
+          "source": "m"
+        },
+        "control": {
+          "value": "镊取裸颅骨；干燥和水合脱气；不同物种之间比较",
+          "source": "m"
+        },
+        "readout": {
+          "value": "穿透相关光信号",
+          "source": "m"
+        },
+        "timing": {
+          "value": "即时测量，无临床随访",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "表 1 在颅骨入射 700 mW/cm² 时给出干燥小鼠、大鼠和兔的平均透射率 40.10%、21.24%、11.36%。人干骨两个位置约 4.18% 与 4.24%（表 3）。图 7A、C 的相关方向为负，摘要对方向的表述与图 7 数字不一致，所以以图 7 的系数为准。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "模型转换前先明确标本组织、含水状态及测量平面。同一个表面输出只便于比较本实验的标本条件。"
+    },
+    {
+      "id": "castano-2024-cranial-dosimetry",
+      "short": "Castaño-Castaño · 2024",
+      "year": 2024,
+      "title": "Dosimetry in cranial photobiomodulation therapy: effect of cranial thickness and bone density",
+      "title_zh": "Castaño-Castaño 2024｜额骨厚度能预测有多少光穿过去吗？",
+      "doi": "10.1007/s10103-024-04024-z",
+      "fulltext": "https://d-nb.info/1362978051/34",
+      "journal": "Lasers in Medical Science",
+      "kind": "离体组织",
+      "questions": [
+        "penetration"
+      ],
+      "measures": [
+        "光传输"
+      ],
+      "wavelengths": [
+        "810",
+        "830",
+        "1064"
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式版公开存档 PDF 全文、图 3–4 与结果正文。",
+      "sources": {
+        "m": {
+          "label": "原文方法与实验设置",
+          "url": "https://d-nb.info/1362978051/34#page=3"
+        },
+        "r": {
+          "label": "原文结果与图表",
+          "url": "https://d-nb.info/1362978051/34#page=5"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "25 具成人离体颅盖骨，Fp1/Fp2 各取一块，共 50 块。",
+          "source": "m"
+        },
+        "design": {
+          "value": "把同一人左右额眶上方标本放在支架上，用不同连续激光二极管照射，再用光功率计测穿过骨片的功率。分别考察骨厚和骨密度与透射功率的关联。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "810 / 830 / 1064 nm（所列为重点核对值）",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续激光",
+          "source": "m"
+        },
+        "target": {
+          "value": "Fp1/Fp2 颅骨标本",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "光功率计直接读取穿骨功率；各激光器输出不同",
+          "source": "m"
+        },
+        "spot": {
+          "value": "未提取为独立可比项",
+          "source": "m"
+        },
+        "duration": {
+          "value": "单次测量；未当作治疗疗程",
+          "source": "m"
+        },
+        "dose": {
+          "value": "此卡比较光传输；未登记治疗剂量",
+          "source": "m"
+        },
+        "control": {
+          "value": "各波长分别拟合厚度与密度；双侧来源",
+          "source": "m"
+        },
+        "readout": {
+          "value": "穿透相关光信号",
+          "source": "m"
+        },
+        "timing": {
+          "value": "即时测量，无临床随访",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 3–4 及结果正文中，810 nm 骨厚的对数模型 R²=0.144，p=0.007，骨密度模型 R²=0.008，p=0.522。1064 nm 骨厚模型 R²=0.349。局部骨厚与读数有关系，个体预测仍有相当大的误差。原文不同段落对个别二极管标称波长写法不一致，本条只使用能对应到方法与图的波段。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "一个部位、一个参数的组平均趋势不足以验证个体模型。样本来自两侧、同一捐献者的配对关系，在重新分析时应保留。"
+    },
+    {
+      "id": "wang-2026-optical-detector-calibration",
+      "short": "Wang · 2026",
+      "year": 2026,
+      "title": "Quantifying 808 nm Laser Penetration in Live Mouse Brain: A Comparison of Photodiode and Fiber Probe Methods for Transcranial Photobiomodulation Dosimetry",
+      "title_zh": "Wang 2026｜同一束光，光电二极管和光纤探头为何差这么多？",
+      "doi": "10.1002/lsm.70140",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/",
+      "journal": "Lasers in Surgery and Medicine",
+      "kind": "动物研究",
+      "questions": [
+        "penetration"
+      ],
+      "measures": [
+        "光传输"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "原刊公开全文，方法、图 2–4、表 1–3。",
+      "sources": {
+        "m": {
+          "label": "原文方法与实验设置",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2"
+        },
+        "r": {
+          "label": "原文结果与图表",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec3"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "3 只小鼠新鲜离体头部用于探头比较，另 6 只麻醉活鼠用于深度测量。",
+          "source": "m"
+        },
+        "design": {
+          "value": "离体部分在同一套光路下更换接收器。活体部分用光纤在多个深度采样，使用 808 nm、100 Hz、5% 占空比、0.5 ms 脉宽及 6 mm 光斑。章节 3.2 分列 Sample 3 与其余样本的表面平均辐照度 265 和 892 mW/cm²，峰值分别为 5.3 和 17.8 W/cm²。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "808 nm（所列为重点核对值）",
+          "source": "m"
+        },
+        "mode": {
+          "value": "100 Hz 脉冲；5% 占空比；0.5 ms 脉宽",
+          "source": "m"
+        },
+        "target": {
+          "value": "小鼠头部；按距头皮深度取样",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "原文 3.2：Sample 3 平均 265 mW/cm²，峰值 5.3 W/cm²；其余样本平均 892 mW/cm²，峰值 17.8 W/cm²",
+          "source": "m"
+        },
+        "spot": {
+          "value": "直径 6 mm",
+          "source": "m"
+        },
+        "duration": {
+          "value": "单次测量；未当作治疗疗程",
+          "source": "m"
+        },
+        "dose": {
+          "value": "此卡比较光传输；未登记治疗剂量",
+          "source": "m"
+        },
+        "control": {
+          "value": "离体接收器对照与独立活体深度测量",
+          "source": "m"
+        },
+        "readout": {
+          "value": "穿透相关光信号",
+          "source": "m"
+        },
+        "timing": {
+          "value": "即时测量，无临床随访",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 2 和表 1 对应接收几何。作者校正后估算直接探测信号约是光纤的 8.6 倍。表 2 的 1 mm 和 8 mm 平均透射率分别为 15.7% 和 0.6%，已纳入该装置相关修正。表 3 将 265 和 892 mW/cm² 标为峰值，与正文 3.2 的平均值标法冲突，所以没有把表 3 的深部绝对值录成已核峰值。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "深度曲线应随探头型号、接收角、参考平面和校正公式一起保存。8.6 倍属于这套装置，换探头需重新标定。"
+    },
+    {
+      "id": "hu-2023-nback",
+      "short": "Hu · 2023",
+      "year": 2023,
+      "title": "Repeated Photobiomodulation Induced Reduction of Bilateral Cortical Hemodynamic Activation During a Working Memory Task in Healthy Older Adults",
+      "title_zh": "连续照光后，3-back 表现提高，任务血氧为何下降？",
+      "doi": "10.1109/jbhi.2023.3259069",
+      "fulltext": "https://doi.org/10.1109/jbhi.2023.3259069",
+      "journal": "IEEE Journal of Biomedical and Health Informatics",
+      "kind": "健康人",
+      "questions": [
+        "cognition",
+        "brain-signals",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "行为",
+        "fNIRS"
+      ],
+      "wavelengths": [
+        "1064"
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式全文文字、方法与图注。未独立核读补充材料。",
+      "sources": {
+        "d": {
+          "label": "图 1d、方法 II.A–B 与信号质量控制",
+          "url": "https://doi.org/10.1109/jbhi.2023.3259069"
+        },
+        "p": {
+          "label": "方法 II.B.1、图 1a、1c · 设备与位置",
+          "url": "https://doi.org/10.1109/jbhi.2023.3259069"
+        },
+        "m": {
+          "label": "方法中行为分析与图 6 · d′",
+          "url": "https://doi.org/10.1109/jbhi.2023.3259069"
+        },
+        "r": {
+          "label": "图 4a–d、结果 III.C · 3-back 血氧",
+          "url": "https://doi.org/10.1109/jbhi.2023.3259069"
+        },
+        "r2": {
+          "label": "图 6a、结果 III.E · 3-back 行为",
+          "url": "https://doi.org/10.1109/jbhi.2023.3259069"
+        },
+        "l": {
+          "label": "讨论 · 局限性第一段",
+          "url": "https://doi.org/10.1109/jbhi.2023.3259069"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "61 名健康老年人，平均 64.74 岁。4 人因 fNIRS 信号质量排除，行为样本随访视和负荷变化。",
+          "source": "d"
+        },
+        "design": {
+          "value": "同一队列先做假刺激基线，再连续 7 天真刺激。无同步重复假刺激影像组。",
+          "source": "d"
+        },
+        "wavelength": {
+          "value": "1064 nm",
+          "source": "p"
+        },
+        "mode": {
+          "value": "恒定输出，未另列脉冲频率或占空比",
+          "source": "p"
+        },
+        "target": {
+          "value": "左侧背外侧前额叶，光斑中心 F3",
+          "source": "p"
+        },
+        "irradiance": {
+          "value": "250 mW/cm²，输出功率 3.4 W",
+          "source": "p"
+        },
+        "spot": {
+          "value": "直径 4.16 cm，面积 13.6 cm²",
+          "source": "p"
+        },
+        "duration": {
+          "value": "每次 12 分钟，第 1 至 7 天每天一次。未列逐人出勤次数。",
+          "source": "p"
+        },
+        "dose": {
+          "value": "方法未单列能量密度，未报告本批次实测温升。",
+          "source": "p"
+        },
+        "control": {
+          "value": "基线仅前 5 秒出光，随后关光。第 14、21、28 天仅随访。",
+          "source": "d"
+        },
+        "readout": {
+          "value": "任务态 fNIRS 氧合血红蛋白（HbO）和行为辨别力 d′。",
+          "source": "m"
+        },
+        "timing": {
+          "value": "基线、第 1 和第 7 天刺激后，以及第 14、21、28 天。",
+          "source": "d"
+        }
+      },
+      "results": [
+        {
+          "text": "第 7 天相对假刺激基线，3-back 的 HbO 响应下降，左、右侧簇 p 分别为 0.044、0.014。1、2-back 未发现显著簇。",
+          "source": "r"
+        },
+        {
+          "text": "第 1 天、第 7 天的 3-back 辨别力均高于基线，均 p < 0.001。两次比较共用基线。",
+          "source": "r2"
+        }
+      ],
+      "interpretation": "没有同样反复测试的假刺激影像组，练习对血氧的影响仍待分离。"
+    },
+    {
+      "id": "li-2021-underwater",
+      "short": "Li · 2021（水下创伤）",
+      "year": 2021,
+      "title": "Transcranial photobiomodulation prevents PTSD-like comorbidities in rats experiencing underwater trauma",
+      "title_zh": "创伤后照光，大鼠当场就会多探索吗？",
+      "doi": "10.1038/s41398-021-01389-5",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/",
+      "journal": "Translational psychiatry",
+      "kind": "动物研究",
+      "questions": [
+        "stress-recovery"
+      ],
+      "measures": [
+        "行为"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊全文、方法、图 1、2、5 图注与结果。未独立核读补充材料。",
+      "sources": {
+        "m": {
+          "label": "方法 · PBM treatment",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#:~:text=Under%20restraint%20in%20a%20plastic%20cone"
+        },
+        "d": {
+          "label": "图 1A、B 与方法 Animals",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig1"
+        },
+        "r": {
+          "label": "图 2F、H、K、L 与结果",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig2"
+        },
+        "a": {
+          "label": "图 5A–C 与结果",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig5"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "成年雄性 SD 大鼠。长期行为组按游泳、创伤、创伤加光照顺序为 10、9、9 只，短期组各 8 只（图 2 图注）。",
+          "source": "r"
+        },
+        "design": {
+          "value": "独立队列。长期组在创伤及第 2–7 天游泳提醒后照光，短期组只在创伤后照光一次。",
+          "source": "d"
+        },
+        "wavelength": {
+          "value": "808 nm 二极管激光",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续光",
+          "source": "m"
+        },
+        "target": {
+          "value": "剃毛后的头皮",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "25 mW/cm²，按方法原值保留",
+          "source": "m"
+        },
+        "spot": {
+          "value": "圆形 1.5 cm²",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每次 2 分钟，长期组每天 1 次，连续 7 天。图 1A 明说每只接受 7 次。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "原文列 3 J/day，和面积、辐照度及时间相乘的结果不一致。未换写为 J/cm²。",
+          "source": "m"
+        },
+        "control": {
+          "value": "创伤后同样束缚 2 分钟但不照光，另有自由游泳组。",
+          "source": "d"
+        },
+        "readout": {
+          "value": "开放臂停留时间、总入臂次数和强迫游泳不动时间。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "短期组 3 小时后开始测试，长期组第 21 天开始测试。",
+          "source": "d"
+        }
+      },
+      "results": [
+        {
+          "text": "图 2F、H 中，长期照光组开放臂停留 19.14 秒，创伤对照组 7.02 秒（p = 0.006），三组总入臂次数相近。图 2K、L 短期未见光照优势。",
+          "source": "r"
+        },
+        {
+          "text": "图 5B、C 中，3 小时海马 ATP 高于创伤对照（p = 0.040），杏仁核未见对应差异。",
+          "source": "a"
+        }
+      ],
+      "interpretation": "时点和照射次数同时改变。探索行为不能直接当作安全记忆。"
+    },
+    {
+      "id": "zaizar-2023-fear",
+      "short": "Zaizar · 2023",
+      "year": 2023,
+      "title": "Singular and combined effects of transcranial infrared laser stimulation and exposure therapy on pathological fear: a randomized clinical trial",
+      "title_zh": "暴露训练后加照光，换个环境还会少害怕吗？",
+      "doi": "10.1017/s0033291721002270",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/",
+      "journal": "Psychological medicine",
+      "kind": "临床",
+      "questions": [
+        "combined-treatment",
+        "heat-control"
+      ],
+      "measures": [
+        "行为"
+      ],
+      "wavelengths": [
+        "1064"
+      ],
+      "mode_filter": "未明确",
+      "reading": "PMC 作者稿全文、方法、图 1–2 图注及结果。未独立核读在线补充统计。",
+      "sources": {
+        "d": {
+          "label": "图 1 与 Randomization",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#fig01"
+        },
+        "m": {
+          "label": "方法 · Laser stimulation，单独刺激与暴露后刺激",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#:~:text=In%20the%20two%20monotherapy%20conditions"
+        },
+        "r": {
+          "label": "图 2 与 Results 的时间及情境对比",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#fig02"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "112 名有明显恐惧的志愿者，18–63 岁。暴露后真、假各 29 人，单独真、假各 26、28 人。",
+          "source": "d"
+        },
+        "design": {
+          "value": "单盲四组随机试验。同一暴露条件内比较真与假。",
+          "source": "d"
+        },
+        "wavelength": {
+          "value": "单独刺激方案列 1064 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "左右交替是换位节奏，未据此填光脉冲频率。",
+          "source": "m"
+        },
+        "target": {
+          "value": "单独刺激 F3/F4，暴露训练后 Fp1/Fp2。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "单独刺激段列出 3.4 W 和 0.25 W/cm²。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "圆形 13.6 cm²",
+          "source": "m"
+        },
+        "duration": {
+          "value": "单次访视，左右每 60 秒交替，共 8 分钟。两类假刺激每周期出光 5 秒。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "作者按 480 秒报 120 J/cm²，不能当成每侧剂量。假刺激 1.25 J/cm² 对应 5 秒，整次累计待核。",
+          "source": "m"
+        },
+        "control": {
+          "value": "短暂出光模拟热感，未见直接测温值。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "两种情境的行为接近测试结束时，自评最高恐惧 0–100 分。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "干预前、干预后即刻、两周后。每次均先 A 后 B。",
+          "source": "r"
+        }
+      },
+      "results": [
+        {
+          "text": "图 2 及模型对比。暴露后真与假在两种情境均未见差异（均 p > 0.31）。单独刺激在 A 情境的真减假为 −13.44 分（95% CI −25.73 至 −1.15）。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "A 总在 B 前，环境和测试次序难以分开。两种干预的靶点不同。"
+    },
+    {
+      "id": "leisman-2018-autism",
+      "short": "Leisman · 2018",
+      "year": 2018,
+      "title": "Effects of Low-Level Laser Therapy in Autism Spectrum Disorder.",
+      "title_zh": "嗜睡与社交退缩合计少了多少分？",
+      "doi": "10.1007/5584_2018_234",
+      "fulltext": "https://pbmtherapyclinic.co.uk/wp-content/uploads/2024/03/PBMT-ASD-leisman18.pdf",
+      "journal": "Advances in experimental medicine and biology",
+      "kind": "患者",
+      "questions": [
+        "autism-social-outcomes"
+      ],
+      "measures": [
+        "行为"
+      ],
+      "wavelengths": [
+        "635"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "正式版全文，页码按 PDF 顺序。原文为研究章节。",
+      "sources": {
+        "d": {
+          "label": "PDF 第 3 页，§2.1 与表 1",
+          "url": "https://pbmtherapyclinic.co.uk/wp-content/uploads/2024/03/PBMT-ASD-leisman18.pdf#page=3"
+        },
+        "m": {
+          "label": "PDF 第 4 页，§2.4–2.5",
+          "url": "https://pbmtherapyclinic.co.uk/wp-content/uploads/2024/03/PBMT-ASD-leisman18.pdf#page=4"
+        },
+        "r": {
+          "label": "PDF 第 9 页，表 15、16",
+          "url": "https://pbmtherapyclinic.co.uk/wp-content/uploads/2024/03/PBMT-ASD-leisman18.pdf#page=9"
+        },
+        "t": {
+          "label": "PDF 第 12 页，图 1–3",
+          "url": "https://pbmtherapyclinic.co.uk/wp-content/uploads/2024/03/PBMT-ASD-leisman18.pdf#page=12"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "实际样本 40 人、5–16 岁。纳入标准为 5–17 岁。",
+          "source": "d"
+        },
+        "design": {
+          "value": "随机分组，激光组 21 人，LED 对照组 19 人。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "两组均为 635 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "激光为脉冲，未报告频率或占空比。红色 LED 的出光模式未列。",
+          "source": "m"
+        },
+        "target": {
+          "value": "颅底和颞部",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "激光输出 15 mW，未见辐照度或对照功率。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "未报告光斑面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每次 5 分钟，间隔 3–4 天，每周 2 次，4 周共 8 次。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "未报告单位面积能量。",
+          "source": "m"
+        },
+        "control": {
+          "value": "红色 LED 发光对照，不能当作零光照。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "异常行为量表 ABC 总分、嗜睡与社交退缩等分项。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "图中列基线、第 2、4、8 周，第 4 周为疗程终点。",
+          "source": "t"
+        }
+      },
+      "results": [
+        {
+          "text": "表 15 第 4 周，激光组嗜睡与社交退缩从 23.1 降至 13.8，LED 组显示为 24.7 至 24.7。表 16 未调整变化分别为 −9.29 与 +0.05。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "同一项包含嗜睡和退缩，分数降低不能直接换算成主动互动次数。"
+    },
+    {
+      "id": "fradkin-2024-asd",
+      "short": "Fradkin · 2024",
+      "year": 2024,
+      "title": "Transcranial photobiomodulation in children aged 2-6 years: a randomized sham-controlled clinical trial assessing safety, efficacy, and impact on autism spectrum disorder symptoms and brain electrophysiology",
+      "title_zh": "同样戴着设备，真刺激与假刺激相差多少？",
+      "doi": "10.3389/fneur.2024.1221193",
+      "fulltext": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf",
+      "journal": "Front Neurol",
+      "kind": "患者",
+      "questions": [
+        "autism-social-outcomes"
+      ],
+      "measures": [
+        "行为",
+        "EEG"
+      ],
+      "wavelengths": [
+        "850"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "正式版全文，页码按 PDF 顺序。两项报告共用注册号 NCT04660552，样本关系待核。",
+      "sources": {
+        "m": {
+          "label": "PDF 第 4–5 页，图 1、设备与流程",
+          "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=4"
+        },
+        "p": {
+          "label": "PDF 第 5 页，递增与假刺激",
+          "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=5"
+        },
+        "r": {
+          "label": "PDF 第 7 页，图 2、表 3 与分组说明",
+          "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=7"
+        },
+        "a": {
+          "label": "PDF 第 1 页，EEG 摘要结果",
+          "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=1"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "2–6 岁，30 名完成者，分析时真刺激 16 人、假刺激 14 人。",
+          "source": "r"
+        },
+        "design": {
+          "value": "随机假刺激对照。1 名替补者分到假刺激却接受了真刺激，结果按实际分组列出。",
+          "source": "r"
+        },
+        "wavelength": {
+          "value": "850 nm，6 枚 LED",
+          "source": "m"
+        },
+        "mode": {
+          "value": "40 Hz 脉冲，占空比未见报告。",
+          "source": "m"
+        },
+        "target": {
+          "value": "头皮多点照射，图 1 示设备，未列逐点剂量。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "设备描述为总最大功率低于 300 mW，另段写最大 300 mW。未给实测平均辐照度。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "未报告单点光斑面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每周 2 次，共 8 周。逐渐加至每次 6 分钟。约 30 分钟的访视含前后 EEG。",
+          "source": "p"
+        },
+        "dose": {
+          "value": "未报告各点能量密度。",
+          "source": "m"
+        },
+        "control": {
+          "value": "外观和操作相同，不发近红外光。",
+          "source": "p"
+        },
+        "readout": {
+          "value": "儿童孤独症评定量表 CARS 与分组变化。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "基线与疗程结束时评定，访视中尝试前后测 EEG。",
+          "source": "p"
+        }
+      },
+      "results": [
+        {
+          "text": "表 3 真刺激平均下降 9.875 分，假刺激下降 2.643 分。两组变化差 7.23 分（95% CI 2.357–12.107）。",
+          "source": "r"
+        },
+        {
+          "text": "17 名儿童至少两次记录 EEG。δ、θ 功率的组别与时间交互均为 p = 0.07。",
+          "source": "a"
+        }
+      ],
+      "interpretation": "总分差不能指定是哪项行为改变。脑电分析仅涉及部分儿童。"
+    },
+    {
+      "id": "fradkin-2025-asd",
+      "short": "Fradkin · 2025",
+      "year": 2025,
+      "title": "Transcranial photobiomodulation for reducing symptoms of autism spectrum disorder and modulating brain electrophysiology in children aged 2-7: an open label study",
+      "title_zh": "总分下降的孩子，人际关系分项也都变了吗？",
+      "doi": "10.3389/frcha.2025.1477839",
+      "fulltext": "https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf",
+      "journal": "Frontiers in child and adolescent psychiatry",
+      "kind": "患者",
+      "questions": [
+        "autism-social-outcomes"
+      ],
+      "measures": [
+        "行为",
+        "EEG"
+      ],
+      "wavelengths": [
+        "850"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "正式版全文，页码按 PDF 顺序。两项报告共用注册号 NCT04660552，样本关系待核。",
+      "sources": {
+        "m": {
+          "label": "PDF 第 3 页，图 1 与递增方案",
+          "url": "https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=3"
+        },
+        "r": {
+          "label": "PDF 第 4 页，入组流程及表 3",
+          "url": "https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=4"
+        },
+        "t": {
+          "label": "PDF 第 5 页，表 4",
+          "url": "https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=5"
+        },
+        "a": {
+          "label": "PDF 第 1 页，摘要",
+          "url": "https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=1"
+        },
+        "e": {
+          "label": "PDF 第 7 页，图 3",
+          "url": "https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=7"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "2–7 岁，正文 25 人入组、3 人退出、22 人完成。摘要写 23 人。",
+          "source": "r"
+        },
+        "design": {
+          "value": "单组开放研究，无平行对照。",
+          "source": "r"
+        },
+        "wavelength": {
+          "value": "850 nm，6 枚 LED",
+          "source": "m"
+        },
+        "mode": {
+          "value": "40 Hz 脉冲，占空比未见报告。",
+          "source": "m"
+        },
+        "target": {
+          "value": "覆盖前额、枕部、语言相关区域及默认网络部分节点。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "每枚 LED 最大光功率 150 mW，未列平均辐照度。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "未报告单点面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "方法写两周递增，从 2 分钟开始，耐受后每次增加 2 分钟，最多 12 分钟。之后每周 2 次、8 周。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "未见每次实测能量密度。",
+          "source": "m"
+        },
+        "control": {
+          "value": "无假刺激组。",
+          "source": "r"
+        },
+        "readout": {
+          "value": "CARS-2 分项，按儿童分别列出。",
+          "source": "t"
+        },
+        "timing": {
+          "value": "干预前后评定，照射后尝试记录 EEG。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "表 3 总分均值从 36.45 到 29.68，平均下降 6.77 分（95% CI 5.36–8.19）。",
+          "source": "r"
+        },
+        {
+          "text": "逐列核对表 4，22 人中有 6 人的人际关系分项未变，16 人下降。",
+          "source": "t"
+        },
+        {
+          "text": "图 3 的 δ 功率变化与量表改善相关（r = −0.59），无法从单组相关确定因果。",
+          "source": "e"
+        }
+      ],
+      "interpretation": "摘要写 10 周，正文还出现 8 周。按阶段描述，不推算总次数。"
+    },
+    {
+      "id": "purushothuman-2014-ad",
+      "short": "Purushothuman · 2014",
+      "year": 2014,
+      "title": "Photobiomodulation with near infrared light mitigates Alzheimer's disease-related pathology in cerebral cortex - evidence from two transgenic mouse models",
+      "title_zh": "头皮收到 4 J/cm²，皮层也收到这么多吗？",
+      "doi": "10.1186/alzrt232",
+      "fulltext": "https://link.springer.com/content/pdf/10.1186/alzrt232.pdf",
+      "journal": "Alzheimer's research & therapy",
+      "kind": "动物研究",
+      "questions": [
+        "penetration"
+      ],
+      "measures": [
+        "组织学"
+      ],
+      "wavelengths": [
+        "670"
+      ],
+      "mode_filter": "未明确",
+      "reading": "正式版全文与图 6。",
+      "sources": {
+        "m": {
+          "label": "方法，PDF 第 2 页",
+          "url": "https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2"
+        },
+        "r": {
+          "label": "图 6，PDF 第 10 页；结果见第 8 页",
+          "url": "https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=10"
+        },
+        "tau": {
+          "label": "图 3 与相邻结果，PDF 第 6 页",
+          "url": "https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=6"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "K3 小鼠 5 月龄，APP/PS1 小鼠 7 月龄。APP/PS1 系列各组 6 只。",
+          "source": "m"
+        },
+        "design": {
+          "value": "两套实验独立进行。各含野生型关灯、模型关灯和模型照光。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "670 nm LED",
+          "source": "m"
+        },
+        "mode": {
+          "value": "未列频率与占空比。",
+          "source": "m"
+        },
+        "target": {
+          "value": "LED 在头上方 1–2 cm。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "方法给出能量密度及时间。另用 C57BL/6 毛皮与颅骨测透射，估计约 2.5% 到达皮层。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "未报告光斑面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每次 90 秒，每周 5 天，连续 4 周。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "每次 4 J/cm²，四周报告累计 80 J/cm²。皮层剂量不按这两个数填写。",
+          "source": "m"
+        },
+        "control": {
+          "value": "同样束缚及放置设备但关灯。没有野生型照光组。作者称设备不发热，未给出测温读数。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "APP/PS1 系列用 4G8 染色量化斑块负担。K3 系列另测 tau。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "疗程后组织学取材。",
+          "source": "r"
+        }
+      },
+      "results": [
+        {
+          "text": "图 6A、D，APP/PS1 照光组比模型对照组新皮层 Aβ 斑块负担降低逾 40%，海马降低逾 70%（正文比较 p < 0.001 和 p < 0.01）。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "两种动物模型测的是不同病理，文中没有同批行为测量。毛皮和颅骨的透射估计不能替代靶区实测。"
+    },
+    {
+      "id": "ma-2025-bbb",
+      "short": "Ma · 2025",
+      "year": 2025,
+      "title": "Photobiomodulation mitigates blood-brain barrier disruption in APP/PS1 mouse model of Alzheimer's disease by activating the AMPK pathway",
+      "title_zh": "光箱里的光强，能代表海马收到的光吗？",
+      "doi": "10.1186/s13195-025-01787-7",
+      "fulltext": "https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf",
+      "journal": "Alzheimer's research & therapy",
+      "kind": "动物研究",
+      "questions": [
+        "penetration"
+      ],
+      "measures": [
+        "组织学",
+        "行为"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式版全文、主要图表与 2026 图 9 勘误。",
+      "sources": {
+        "m": {
+          "label": "图 1A、动物和细胞照射方法，PDF 第 4 页",
+          "url": "https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4"
+        },
+        "b": {
+          "label": "图 1（第 5 页）与水迷宫结果（第 8 页）",
+          "url": "https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=5"
+        },
+        "r": {
+          "label": "图 2D，PDF 第 10 页；图注第 9 页",
+          "url": "https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=10"
+        },
+        "err": {
+          "label": "2026 勘误，替换图 9E–G",
+          "url": "https://doi.org/10.1186/s13195-025-01906-4"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "6 月龄雌性 C57BL/6J 和 APP/PS1 小鼠，三组各 6 只。",
+          "source": "m"
+        },
+        "design": {
+          "value": "APP/PS1 小鼠随机分为模型和照光组。野生型作参照。细胞实验单列。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "动物为 808 nm LED 阵列；细胞使用 808 nm 激光。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续出光。",
+          "source": "m"
+        },
+        "target": {
+          "value": "小鼠剃除头顶部毛发，在光箱内自由活动。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "动物研究报告 20 mW/cm²，来自光箱照射条件，未测逐只海马剂量。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "动物为光箱均匀覆盖，未列单一光斑。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "动物每次 10 分钟，每天 08:00 和 20:00 各一次，连续 42 天。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "方法未给出海马内剂量。",
+          "source": "m"
+        },
+        "control": {
+          "value": "模型组没有光疗，未另见对照组同步剃毛及光箱暴露细节。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "伊文思蓝渗出、结构 MRI、神经组织观察，另看迷宫和新物体识别。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "42 天干预后行为测量，再取组织。",
+          "source": "b"
+        }
+      },
+      "results": [
+        {
+          "text": "图 2D 伊文思蓝柱高约为模型组 2.4、照光组 1.8 μg/mL。近似值读自柱图，用于比较组织染料渗出。 图注每组 n = 3。",
+          "source": "r"
+        },
+        {
+          "text": "图 1 水迷宫到平台时间缩短，探测期的平台穿越次数与目标象限时长则主要呈趋势。",
+          "source": "b"
+        }
+      ],
+      "interpretation": "染料渗出测血脑屏障，结构 MRI 测体积。体外 AMPK 的图 9 部分面板已勘误，以新版为准。"
+    },
+    {
+      "id": "cao-2026-target-dose",
+      "short": "Cao · 2026",
+      "year": 2026,
+      "title": "Target-area dosimetry-guided photobiomodulation improves pathology and cognitive function in APPswe/PS1dE9 mice",
+      "title_zh": "同为 20 mW/cm²，前额叶和海马的光一样多吗？",
+      "doi": "10.1186/s12967-026-08734-6",
+      "fulltext": "https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf",
+      "journal": "Journal of translational medicine",
+      "kind": "动物研究",
+      "questions": [
+        "penetration"
+      ],
+      "measures": [
+        "组织学",
+        "行为",
+        "电生理"
+      ],
+      "wavelengths": [
+        "810",
+        "1060"
+      ],
+      "mode_filter": "连续光 / 脉冲光",
+      "reading": "正式版全文、表 1、图 1、3、4。",
+      "sources": {
+        "m": {
+          "label": "表 1 与光照流程，PDF 第 7 页",
+          "url": "https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=7"
+        },
+        "d": {
+          "label": "图 1，PDF 第 9–10 页",
+          "url": "https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=9"
+        },
+        "b": {
+          "label": "图 3，PDF 第 14–15 页",
+          "url": "https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=14"
+        },
+        "r": {
+          "label": "图 4，PDF 第 16–17 页",
+          "url": "https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=16"
+        },
+        "dev": {
+          "label": "光源构型，PDF 第 6 页",
+          "url": "https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=6"
+        },
+        "subjects": {
+          "label": "Animals 段，PDF 第 3 页；组别见表 1",
+          "url": "https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=3"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "80 只 6 月龄雄性 APPswe/PS1dE9 与 10 只 10 月龄雄性 WT。表 1 列各组 10 只，图 3–4 列 n = 6；方法另有分组人数表述差异。",
+          "source": "subjects"
+        },
+        "design": {
+          "value": "设前额叶与海马各三种光照、视觉照射和未照射参照。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "810、1060 nm，分单波长和双波长组。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "810 nm 连续光；1060 nm 为 40 Hz 脉冲，占空比 50%。",
+          "source": "dev"
+        },
+        "target": {
+          "value": "分别瞄准前额叶或海马，视觉组照眼，单列。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "反校准后两个代表条件的表面值为 13 和 27 mW/cm²。靶区剂量来自模型，活体探头只检验部分深度的衰减趋势。",
+          "source": "d"
+        },
+        "spot": {
+          "value": "不同靶点采用不同阵列。无通用单光斑面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每天一次，连续 28 天。每个单波长组 20 分钟，联合组每个波长 10 分钟。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "仅 810 前额叶和 1060 海马正式做反校准；其余组不能标为靶区等剂量。",
+          "source": "d"
+        },
+        "control": {
+          "value": "WT 与模型参照不出光。1060 nm 视觉组为独立照眼组。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "水迷宫与 Aβ 斑块，另记录不同脑区的局部场电位。",
+          "source": "b"
+        },
+        "timing": {
+          "value": "四周照射后休息一周，随后做水迷宫。",
+          "source": "b"
+        }
+      },
+      "results": [
+        {
+          "text": "图 1A–H 从相同表面条件 20 mW/cm²出发，按两个靶区反校准至 13 与 27 mW/cm²。",
+          "source": "d"
+        },
+        {
+          "text": "图 3D 双波长海马组到达原平台位置的潜伏期低于模型组（图示 p = 0.0002）。",
+          "source": "b"
+        },
+        {
+          "text": "图 4D、E 双波长海马组的斑块数和面积低于模型组，p = 0.0070 和 0.0055。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "图 3–4 的多处显著性比较是对模型组。靶区、波长与脉冲设计同时变化，不能据此单独归因。"
+    },
+    {
+      "id": "salehpour-2017-aging-laser",
+      "short": "Salehpour · 2017",
+      "year": 2017,
+      "title": "Transcranial low-level laser therapy improves brain mitochondrial function and cognitive impairment in D-galactose-induced aging mice.",
+      "title_zh": "迷宫成绩和线粒体指标是否同步？",
+      "doi": "10.1016/j.neurobiolaging.2017.06.025",
+      "fulltext": "https://doi.org/10.1016/j.neurobiolaging.2017.06.025",
+      "journal": "Neurobiology of aging",
+      "kind": "动物研究",
+      "questions": [
+        "cognition"
+      ],
+      "measures": [
+        "组织学",
+        "行为"
+      ],
+      "wavelengths": [
+        "660",
+        "810"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "期刊全文，方法及图 3–7。公开索引回到正式版，图号和印刷页供定位。",
+      "sources": {
+        "m": {
+          "label": "方法 §2.2–2.3，第 141 页",
+          "url": "https://doi.org/10.1016/j.neurobiolaging.2017.06.025"
+        },
+        "b": {
+          "label": "图 4–5，第 144–145 页",
+          "url": "https://doi.org/10.1016/j.neurobiolaging.2017.06.025"
+        },
+        "r": {
+          "label": "图 7，第 147 页；结果 §3.4–3.7",
+          "url": "https://doi.org/10.1016/j.neurobiolaging.2017.06.025"
+        }
+      },
+      "fields": {
+        "population": {
+          "source": "m",
+          "value": "D-半乳糖处理的小鼠、同龄盐水对照。"
+        },
+        "design": {
+          "source": "m",
+          "value": "6 组。盐水对照和 D-半乳糖关灯组，另有两种波长各两个剂量。"
+        },
+        "wavelength": {
+          "source": "m",
+          "value": "660 或 810 nm，两波长分组。"
+        },
+        "mode": {
+          "source": "m",
+          "value": "10 Hz 脉冲，占空比 88%。"
+        },
+        "target": {
+          "source": "m",
+          "value": "探头接触头皮。"
+        },
+        "irradiance": {
+          "source": "m",
+          "value": "设备最大输出 200 mW，原文列输出功率密度 4.75 W/cm²，未标为动物脑内实测。"
+        },
+        "spot": {
+          "source": "m",
+          "value": "方法列 7 mm 透射探测器直径，不能用于填写照射光斑。"
+        },
+        "duration": {
+          "source": "m",
+          "value": "每周 3 次，至少间隔 48 小时，持续 6 周。"
+        },
+        "dose": {
+          "source": "m",
+          "value": "4 或 8 J/cm² 是离体毛皮与颅骨测透射后折算的皮层表面剂量。"
+        },
+        "control": {
+          "source": "m",
+          "value": "模型组同步操作，激光关灯。"
+        },
+        "readout": {
+          "source": "r",
+          "value": "Barnes 迷宫、what–where–which 任务、ATP、CCO 活性和 ROS 等。"
+        },
+        "timing": {
+          "source": "b",
+          "value": "六周处理后进行行为与脑组织分析。"
+        }
+      },
+      "results": [
+        {
+          "source": "b",
+          "text": "图 4A 两种波长的 8 J/cm² 组在目标象限停留时间均长于模型关灯组（p < 0.05）。"
+        },
+        {
+          "source": "r",
+          "text": "图 7C 两种波长的 8 J/cm² 组 ATP 高于模型组（p < 0.05）。图 7D 的 ROS 在 4 与 8 J/cm² 都下降（p < 0.01）。"
+        }
+      ],
+      "interpretation": "4 J/cm² 可影响 ROS，ATP 和探测期行为的清楚差异主要见于 8 J/cm²。需要同批动物和剂量间直接比较来验证联系。"
+    },
+    {
+      "id": "cardoso-2021-aged-signaling",
+      "short": "Cardoso · 2021",
+      "year": 2021,
+      "title": "Transcranial Laser Photobiomodulation Improves Intracellular Signaling Linked to Cell Survival, Memory and Glucose Metabolism in the Aged Brain: A Preliminary Study",
+      "title_zh": "海马 Akt 活化后，论文有没有测记忆？",
+      "doi": "10.3389/fncel.2021.683127",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed",
+      "journal": "Frontiers in cellular neuroscience",
+      "kind": "动物研究",
+      "questions": [
+        "cognition"
+      ],
+      "measures": [
+        "组织学"
+      ],
+      "wavelengths": [
+        "810"
+      ],
+      "mode_filter": "未明确",
+      "reading": "期刊全文，方法与图 1–2。",
+      "sources": {
+        "m": {
+          "label": "方法 Laser and Control Protocol",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed"
+        },
+        "r": {
+          "label": "图 2，海马蛋白表达和活化",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#F2"
+        }
+      },
+      "fields": {
+        "population": {
+          "source": "m",
+          "value": "20 月龄雄性 Wistar 大鼠，照光 6 只，关灯对照 5 只。"
+        },
+        "design": {
+          "source": "m",
+          "value": "随机分组，先适应手持固定一周。"
+        },
+        "wavelength": {
+          "source": "m",
+          "value": "810 nm 二极管激光。"
+        },
+        "mode": {
+          "source": "m",
+          "value": "未核到脉冲频率和占空比。"
+        },
+        "target": {
+          "source": "m",
+          "value": "头部五个点，以 bregma 为参照。"
+        },
+        "irradiance": {
+          "source": "m",
+          "value": "输出功率 100 mW。"
+        },
+        "spot": {
+          "source": "m",
+          "value": "未用剂量反推光斑。"
+        },
+        "duration": {
+          "source": "m",
+          "value": "每点 30 秒，共 150 秒，每天一次，连续 58 天。"
+        },
+        "dose": {
+          "source": "m",
+          "value": "每点 3 J，五点共 15 J。原文另列 535.7 J/cm²，未将该值当作实测脑内剂量。"
+        },
+        "control": {
+          "source": "m",
+          "value": "同样操作，激光关闭；用非接触温度计监测头皮，未报告数值。"
+        },
+        "readout": {
+          "source": "r",
+          "value": "海马和皮层蛋白表达及磷酸化。未做行为评估。"
+        },
+        "timing": {
+          "source": "m",
+          "value": "末次照射或假照射后 24 小时取脑。"
+        }
+      },
+      "results": [
+        {
+          "source": "r",
+          "text": "图 2 海马 Akt 的活化比值在照光组较高（U = 2，p = 0.028）。p70S6K 和 STAT3 的表达也较高。"
+        }
+      ],
+      "interpretation": "小样本中检测到海马蛋白信号变化。文中没有年轻对照和记忆行为测量，不能据此估计记忆改变。"
+    },
+    {
+      "id": "zhao-2022-scd-sleep",
+      "short": "Zhao · 2022",
+      "year": 2022,
+      "title": "Brain Photobiomodulation Improves Sleep Quality in Subjective Cognitive Decline: A Randomized, Sham-Controlled Study",
+      "title_zh": "第五晚睡眠效率差异，和多晚总体差异是两回事",
+      "doi": "10.3233/jad-215715",
+      "fulltext": "https://doi.org/10.3233/jad-215715",
+      "journal": "J Alzheimers Dis",
+      "kind": "临床",
+      "questions": [
+        "sleep-homeostasis"
+      ],
+      "measures": [
+        "睡眠",
+        "行为"
+      ],
+      "wavelengths": [
+        "1064"
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊排版版全文，方法、图 1 和表 2。补充文件未单独核读。",
+      "sources": {
+        "m": {
+          "label": "方法，印刷页 1583–1584",
+          "url": "https://doi.org/10.3233/jad-215715"
+        },
+        "r": {
+          "label": "图 1、睡眠结果和表 2，印刷页 1584–1585",
+          "url": "https://doi.org/10.3233/jad-215715"
+        }
+      },
+      "fields": {
+        "population": {
+          "source": "m",
+          "value": "58 名主观认知下降者，照光 32 人、假刺激 26 人。"
+        },
+        "design": {
+          "source": "m",
+          "value": "随机、假刺激对照。"
+        },
+        "wavelength": {
+          "source": "m",
+          "value": "1064 nm 激光。"
+        },
+        "mode": {
+          "source": "m",
+          "value": "连续输出。"
+        },
+        "target": {
+          "source": "m",
+          "value": "前额极。原文将头皮位置写作 PF2。"
+        },
+        "irradiance": {
+          "source": "m",
+          "value": "原刊将功率密度单位印成 MW/cm²，量纲疑点待核，不录为数值。"
+        },
+        "spot": {
+          "source": "m",
+          "value": "未核到照射光斑面积。"
+        },
+        "duration": {
+          "source": "m",
+          "value": "方法列每天 12 分钟，连续 6 天。"
+        },
+        "dose": {
+          "source": "m",
+          "value": "具体单位面积真刺激剂量待核；假组报告为真组的 1/12。"
+        },
+        "control": {
+          "source": "m",
+          "value": "假刺激先短时出光，之后 11 分钟关光。"
+        },
+        "readout": {
+          "source": "r",
+          "value": "Sleepart 居家睡眠监测，另测试 n-back。"
+        },
+        "timing": {
+          "source": "r",
+          "value": "多晚随访结果和第 5 晚单次对比分开。"
+        }
+      },
+      "results": [
+        {
+          "source": "r",
+          "text": "图 1 与相邻正文，重复测量的睡眠效率组间检验 p = 0.279。第 5 晚单晚比较，真组 81.24%、假组 66.54%（p < 0.001）。"
+        }
+      ],
+      "interpretation": "多晚总体检验和某一晚的组间读数检验不同问题。应预先规定主比较，给探索性单晚比较标明范围。"
+    },
+    {
+      "id": "zhang-2025-acute-sleepiness",
+      "short": "Zhang · 2025",
+      "year": 2025,
+      "title": "Advanced Intervention Effects of Pulsed and Steady Transcranial Photobiomodulation on Sleep, Mood, and EEG Signal Regulation",
+      "title_zh": "照光后立即不困，测的是清醒感",
+      "doi": "10.1002/jbio.70004",
+      "fulltext": "https://doi.org/10.1002/jbio.70004",
+      "journal": "Journal of biophotonics",
+      "kind": "健康人",
+      "questions": [
+        "sleep-homeostasis"
+      ],
+      "measures": [
+        "睡眠",
+        "脑电"
+      ],
+      "wavelengths": [
+        "630"
+      ],
+      "mode_filter": "连续光 / 脉冲光",
+      "reading": "期刊排版版全文，方法、表 2 和图 6A。",
+      "sources": {
+        "m": {
+          "label": "方法 §2.2、2.3.5 与表 2，PDF 第 3–5 页",
+          "url": "https://doi.org/10.1002/jbio.70004"
+        },
+        "r": {
+          "label": "图 6A 与 §3.1，PDF 第 6 页附近",
+          "url": "https://doi.org/10.1002/jbio.70004"
+        }
+      },
+      "fields": {
+        "population": {
+          "source": "m",
+          "value": "24 名健康男性，三组各 8 人。"
+        },
+        "design": {
+          "source": "m",
+          "value": "单次、随机平行组，分别接受连续光、脉冲光或假刺激。"
+        },
+        "wavelength": {
+          "source": "m",
+          "value": "630 nm LED。"
+        },
+        "mode": {
+          "source": "m",
+          "value": "脉冲组 500 Hz，占空比 0.5%；另有连续组。"
+        },
+        "target": {
+          "source": "m",
+          "value": "右前额。"
+        },
+        "irradiance": {
+          "source": "m",
+          "value": "方法报告两种出光条件平均值均为 95 mW/cm²；不按此反推脉冲峰值。"
+        },
+        "spot": {
+          "source": "m",
+          "value": "照射区域 4 × 4 cm。"
+        },
+        "duration": {
+          "source": "m",
+          "value": "单次照光 10 分钟，实验另有 5 分钟基线与 15 分钟休息。"
+        },
+        "dose": {
+          "source": "m",
+          "value": "未单列实测能量密度。"
+        },
+        "control": {
+          "source": "m",
+          "value": "假刺激时设备无光。"
+        },
+        "readout": {
+          "source": "r",
+          "value": "Karolinska 困倦量表与清醒期脑电。"
+        },
+        "timing": {
+          "source": "r",
+          "value": "干预前后即时测量。未记录夜间睡眠。"
+        }
+      },
+      "results": [
+        {
+          "source": "r",
+          "text": "图 6A 的正文报告脉冲组 KSS 降幅大于连续光组（p < 0.01）。KSS 降低表示当时更清醒。"
+        }
+      ],
+      "interpretation": "夜间入睡后清醒时间与清醒时自评困倦应分别设指标。一次试验不能提供多晚睡眠结果。"
     }
   ]
 }

@@ -85,16 +85,17 @@ fMRI 与脑网络|fMRI and brain networks
 帕金森病光刺激试验里，走得更快和站得更稳是同一件事吗？|In Parkinson’s light therapy trials, do faster walking and better balance go together?
 已有抑郁干预时，怎么测出加做光刺激的额外收益？|How can we measure what light stimulation adds to depression treatment?
 从一个研究问题出发，对照四篇论文。|Explore one research question through four papers.
-暂存|Save
-已暂存|Saved
-暂存篮|Saved
+收藏|Save
+已收藏|Saved
+收藏文献|Saved papers
 移除|Remove
-文献暂存篮|Saved papers
 分享的文献|Shared papers
-暂存篮里还没有可显示的文献。|No papers saved yet.
+在论文旁点「收藏」，就能在这里找到它。|Select Save on a paper to add it here.
+收藏保存在当前浏览器，可导出引用或选论文做对比。|Papers are saved in this browser. Export citations or select papers to compare.
+收藏已满，请先移除一篇文献。|Your saved list is full. Remove one paper to make room.
 勾选最多 5 篇已有参数卡的论文，带入研究对比。|Select up to five papers with parameter cards to compare.
-已从暂存篮移除。|Removed from saved papers.
-已加入暂存篮。|Paper saved.
+已取消收藏。|Removed from saved papers.
+已收藏。|Paper saved.
 文献分享链接|Share link
 复制分享链接|Copy share link
 将分享文献存入本机|Save these papers on this device
@@ -640,7 +641,7 @@ function english(text,el){
     .replace(/^查看 ([\d,]+) 篇研究$/,'View $1 studies')
     .replace(/^图中 ([\d,]+) 个实验组 · ([\d,]+) 篇文献。另有 ([\d,]+) 条记录缺少同组、可核对的参数组合。$/,'$1 study arms from $2 papers. Another $3 records lack verified parameter pairs for the same arm.')
     .replace(/^成员关联：/,'Team member: ')
-    .replace(/^暂存篮（(\d+)）$/,'Saved ($1)')
+    .replace(/^收藏文献（(\d+)）$/,'Saved ($1)')
     .replace(/^移除检索 (.*)$/,'Remove search $1')
     .replace(/^在完整文献库中查「(.*)」$/,'Search the library for “$1”')
     .replace(/^([\d,]+) 天 · ([\d,]+) 条推荐$/,'$1 days · $2 recommendations')
@@ -649,7 +650,7 @@ function english(text,el){
     .replace(/^(\d+) 条参数记录 · (\d+) 篇研究$/,'$1 parameter records · $2 studies')
     .replace(/^研究对比（(\d+ \/ 5)）$/,'Compare ($1)')
     .replace(/^\+(\d+) 个主题$/,'+$1 topics')
-    .replace(/^暂存：/,'Save: ').replace(/^移除暂存：/,'Unsave: ')
+    .replace(/^收藏：/,'Save: ').replace(/^取消收藏：/,'Unsave: ')
     .replace(/^(\d+) 项成果 · 已发表 (\d+) · 预印本 (\d+)$/,'$1 works · $2 published · $3 preprints')
     .replace(/^已发表 (\d{4})$/,'Published $1').replace(/^预印本 (\d{4})$/,'Preprint $1')
     .replace(/^原文 · DOI:/,'Source · DOI:')

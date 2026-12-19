@@ -1,0 +1,26 @@
+---
+doi: "10.1016/j.neuroimage.2009.04.048"
+title: "做静息态 fMRI 时，呼吸波动会怎样影响 BOLD？"
+date: 2026-12-11
+categories: [fMRI 脑网络]
+description: "表 7 的呼气末 CO₂ 到 BOLD 平均延迟约 10 秒，各区域的延迟存在差异。"
+subtitle: "原文发表于 2009 年"
+---
+
+Chang 与 Glover · *NeuroImage* · 2009 年 4 月 22 日在线 · PMC 作者接受稿全文及图 4、表 7。
+
+## 怎么做
+
+7 名健康成人纳入分析，采约 16 分钟 fMRI。开头一次短屏气用于同步信号，之后闭眼自然呼吸。同步记录呼吸带、呼气末 CO₂ 与 O₂，比较呼吸量随时间的变化和呼气末 CO₂ 对静息 BOLD 波动的解释。无光刺激。
+
+## 结果怎么读
+
+图 4 中，呼气末 CO₂ 与建模后的呼吸带信号解释的 BOLD 波动在空间上多有重叠，但不同受试者和脑区的解释量不同。表 7 中呼气末 CO₂ 相对于 BOLD 变化的平均延迟约 10 ± 1.6 秒。这个数是本样本的平均值，区域时延需要单独估计。
+
+## 对实验设计有什么用
+
+在主动和假刺激两种 fMRI 条件中同步保存呼吸带与呼气末 CO₂，统一建模并做有无生理校正的敏感性比较。若还关心真正的灌注变化，可增加 ASL；若关心神经电活动，可增加 EEG。两类测量分别回答问题。
+
+[作者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC2721281/) · [原刊 DOI](https://doi.org/10.1016/j.neuroimage.2009.04.048) · [PubMed（19393322）](https://pubmed.ncbi.nlm.nih.gov/19393322/)
+
+[回到本期](../issues/2026-12-11-perfusion-neural-behavior.qmd) · [编辑笔记源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/chang-2009-respiration-bold.qmd)

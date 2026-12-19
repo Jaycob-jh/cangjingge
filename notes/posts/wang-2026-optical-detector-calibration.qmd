@@ -1,0 +1,29 @@
+---
+doi: "10.1002/lsm.70140"
+title: "Wang 2026｜同一束光，光电二极管和光纤探头为何差这么多？"
+date: 2026-12-12
+description: "深度曲线应随探头型号、接收角、参考平面和校正公式一起保存。8.6 倍属于这套装置，换探头需重新标定。"
+categories: [经颅光刺激]
+---
+
+2026-04-24 首发，8 月卷期，Lasers in Surgery and Medicine 正式全文 · PMID 42027001
+
+[所属导读](../issues/2026-12-12-optical-measurement-plane.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/wang-2026-optical-detector-calibration.qmd)
+
+**对象** 3 只小鼠新鲜离体头部用于探头比较，另 6 只麻醉活鼠用于深度测量。
+
+**阅读范围** 原刊公开全文，方法、图 2–4、表 1–3。
+
+## 怎么做
+
+离体部分在同一套光路下更换接收器。活体部分用光纤在多个深度采样，使用 808 nm、100 Hz、5% 占空比、0.5 ms 脉宽及 6 mm 光斑。章节 3.2 分列 Sample 3 与其余样本的表面平均辐照度 265 和 892 mW/cm²，峰值分别为 5.3 和 17.8 W/cm²。
+
+## 结果怎么读
+
+图 2 和表 1 对应接收几何。作者校正后估算直接探测信号约是光纤的 8.6 倍。表 2 的 1 mm 和 8 mm 平均透射率分别为 15.7% 和 0.6%，已纳入该装置相关修正。表 3 将 265 和 892 mW/cm² 标为峰值，与正文 3.2 的平均值标法冲突，所以没有把表 3 的深部绝对值录成已核峰值。
+
+## 对实验设计有什么用
+
+深度曲线应随探头型号、接收角、参考平面和校正公式一起保存。8.6 倍属于这套装置，换探头需重新标定。
+
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/) · [方法定位](https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2) · [关键图表定位](https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec3)

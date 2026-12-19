@@ -176,6 +176,12 @@ MMSE 组别与时间交互 F(1,40) = 20，p < 0.001。 把总体量表、反应�
 
 [研究参数与结果](../../library/tpbm/santos-2019-parkinson-walking.qmd) · [原刊 PDF 第 2 页 · 表 1](https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=2)
 
+### Hu · 2023：把刺激日和随访日分开
+
+第 1 至 7 天每天照射，之后三次随访只测任务。比较第 7 天与基线还混有重复测验影响。
+
+[研究参数与结果](../../library/tpbm/hu-2023-nback.qmd) · [图 1d、方法 II.A–B 与信号质量控制](https://doi.org/10.1109/jbhi.2023.3259069) · [图 6a、结果 III.E · 3-back 行为](https://doi.org/10.1109/jbhi.2023.3259069) · [讨论 · 局限性第一段](https://doi.org/10.1109/jbhi.2023.3259069)
+
 ## 做实验时看什么
 
 - 把即时反应、疗程末结果和停用后保持分别设定测量时间。
@@ -213,5 +219,6 @@ MMSE 组别与时间交互 F(1,40) = 20，p < 0.001。 把总体量表、反应�
 - [Blivet · 2022：头盔和腹带一起开，能分清哪处照光有用吗？](../../library/tpbm/blivet-2022-head-abdomen.qmd)
 - [Berman · 2017：Berman 2017｜小样本里，认知分数提高说明什么？](../../library/tpbm/berman-2017-dementia-helmet.qmd)
 - [Santos · 2019：Santos 2019｜最快步速提高，日常步速也会提高吗？](../../library/tpbm/santos-2019-parkinson-walking.qmd)
+- [Hu · 2023：连续照光后，3-back 表现提高，任务血氧为何下降？](../../library/tpbm/hu-2023-nback.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

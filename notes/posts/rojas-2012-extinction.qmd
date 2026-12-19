@@ -1,0 +1,28 @@
+---
+title: "学会不怕之后，原来的恐惧还会回来吗？"
+date: 2026-12-14
+categories: [经颅光刺激]
+doi: "10.3233/jad-2012-120817"
+description: "大鼠学过的危险信号不再伴随威胁。研究者分别测了消退记忆和恐惧重现。"
+subtitle: "原文发表于 2012 年"
+---
+
+Rojas 等 · 正式版摘要阅读。Crossref 记录的印刷日期为 2012-10-29，未核实更早的网络首发日。
+
+[Low-level light therapy improves cortical metabolic capacity and memory retention.](https://doi.org/10.3233/jad-2012-120817) · [PMID 22850314](https://pubmed.ncbi.nlm.nih.gov/22850314/)
+
+## 为什么还要再测一次
+
+一个声音原先预示危险，后来多次响起却没有危险。动物渐渐不再害怕，这叫恐惧消退。训练结束时反应弱，换个环境后却可能重新害怕。
+
+Rojas 等把问题拆成四个大鼠实验。实验 1 测得光照后前额叶耗氧速率上升。实验 2 比较照光与对照，照光组保留的消退记忆更好。实验 3 接着问恐惧是否重现，照光组重现较少。实验 4 测前额叶代谢能力，报告了双相剂量反应。
+
+## 哪个结果最有用
+
+直接回答恐惧会不会回来的，是实验 3。耗氧上升来自另一项实验，单靠这两项结果还不能确定谁的耗氧升得更多，谁就更能记住安全。
+
+做后续研究，可以把训练末尾和延迟测试的第一批反应分别记录。反复测试本身也能教会动物这个声音现在安全。摘要没有给出可核对的分组剂量和图表读数。
+
+[按问题读 · 当场放松，还是记住了安全？](../issues/2026-12-14-fear-recall.qmd) · [文献记录](../../library/record.html?id=paper-94f520a3fb4b1300) · [剂量与疗程](../../research/topic-dose-course.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/rojas-2012-extinction.qmd)

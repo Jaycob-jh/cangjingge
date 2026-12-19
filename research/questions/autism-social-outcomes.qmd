@@ -1,0 +1,47 @@
+---
+title: "孤独症量表总分下降，孩子和别人的互动也变多了吗？"
+toc: true
+---
+
+这三项研究没有直接给出日常主动互动增加了几次。早期试验把嗜睡与社交退缩放在同一个分项。后来的随机试验报告综合评分差，开放研究则列出人际关系分项。要知道孩子是否更常主动交流，还要在同样长的观察时间内直接计数。
+
+[对比本页研究](../tpbm-compare.html?question=autism-social-outcomes) · [全部问题](../tpbm-questions.qmd)
+
+```{=html}
+<div id="topic-updates" data-topic-watch="question-autism-social-outcomes"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
+## 把研究放在一起看
+
+### Leisman · 2018：一项里放了两种表现
+
+这个分项同时测嗜睡和社交退缩。表 16 的 −9.29 分是激光组自身的变化。
+
+[研究参数与结果](../../library/tpbm/leisman-2018-autism.qmd) · [PDF 第 3 页，§2.1 与表 1](https://pbmtherapyclinic.co.uk/wp-content/uploads/2024/03/PBMT-ASD-leisman18.pdf#page=3) · [PDF 第 4 页，§2.4–2.5](https://pbmtherapyclinic.co.uk/wp-content/uploads/2024/03/PBMT-ASD-leisman18.pdf#page=4) · [PDF 第 9 页，表 15、16](https://pbmtherapyclinic.co.uk/wp-content/uploads/2024/03/PBMT-ASD-leisman18.pdf#page=9) · [PDF 第 12 页，图 1–3](https://pbmtherapyclinic.co.uk/wp-content/uploads/2024/03/PBMT-ASD-leisman18.pdf#page=12)
+
+### Fradkin · 2024：先扣掉假刺激组的变化
+
+表 3 的 7.23 分是两组变化之差，不能用它替代社交分项。
+
+[研究参数与结果](../../library/tpbm/fradkin-2024-asd.qmd) · [PDF 第 4–5 页，图 1、设备与流程](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=4) · [PDF 第 5 页，递增与假刺激](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=5) · [PDF 第 7 页，图 2、表 3 与分组说明](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=7) · [PDF 第 1 页，EEG 摘要结果](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=1)
+
+### Fradkin · 2025：逐人看人际关系分项
+
+表 4 把分项按儿童列出，有人这一项没有变。表 3 的 6.77 分是单组前后差。
+
+[研究参数与结果](../../library/tpbm/fradkin-2025-asd.qmd) · [PDF 第 3 页，图 1 与递增方案](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=3) · [PDF 第 4 页，入组流程及表 3](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=4) · [PDF 第 5 页，表 4](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=5) · [PDF 第 1 页，摘要](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=1) · [PDF 第 7 页，图 3](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=7)
+
+## 做实验时看什么
+
+- 先选清楚主要指标。总分会随多种行为一起变，单独报告预先选定的社交指标。
+- 让不知道分组的观察者，在同样时长的录像里分别数主动发起和回应。
+- 比较真、假刺激两组的变化。两篇论文登记号相同，核实样本关系前不合并人数。
+
+## 相关研究
+
+- [Leisman · 2018：嗜睡与社交退缩合计少了多少分？](../../library/tpbm/leisman-2018-autism.qmd)
+- [Fradkin · 2024：同样戴着设备，真刺激与假刺激相差多少？](../../library/tpbm/fradkin-2024-asd.qmd)
+- [Fradkin · 2025：总分下降的孩子，人际关系分项也都变了吗？](../../library/tpbm/fradkin-2025-asd.qmd)
+
+[修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

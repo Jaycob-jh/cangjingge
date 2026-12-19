@@ -1,0 +1,27 @@
+---
+title: "头皮光强一样，脑内靶区收到的光也一样吗？"
+date: 2026-12-16
+categories: [刺激参数与剂量]
+description: "用三个小鼠照光实验和一项静息态 fMRI 研究，把表面读数、靶区剂量与网络变化一层层对齐。"
+---
+
+两台设备都标 20 mW/cm²。照向前额叶和照向海马时，光要穿过的组织和距离不同。怎样确认差异来自波长，还是一组的靶区原本就收到了更多光？
+
+## 四篇论文怎么串起来读
+
+1. [Purushothuman 2014 · 早期组织学实验](../posts/purushothuman-2014-ad.qmd)　670 nm 单次 4 J/cm² 是头部照射条件。另测出的约 2.5% 只提供皮层透射量级。
+2. [Ma 2025 · 光箱下的血脑屏障](../posts/ma-2025-bbb.qmd)　808 nm 照光后，模型小鼠组织里的染料渗出较少。动物可在光箱里活动，光箱读数只是名义条件。
+3. [Cao 2026 · 靶区剂量校准](../posts/cao-2026-target-dose.qmd)　从 20 mW/cm² 的共同条件出发，前额叶和海马的代表方案反校准到 13 和 27。两种表面值各自对应指定靶区。
+4. [Shah 2016 · 静息态 fMRI](../posts/shah-2016-amyloid-connectivity.qmd)　斑块沉积前后，两种小鼠模型的脑网络同步性方向不同。要读干预后的连接变化，先对齐病程和扫描时点。
+
+近 30 天内，[Athari 的经颅照射实验](../posts/athari-2026-dose-synaptic-memory.qmd)已在 11 月 26 日讲过，本期回查三组疗程，补了表面和估算皮层剂量。12 月公开的 660 nm 小鼠研究采用手术放置的光源，本期仍以从头部外侧照射为研究范围，选用 7 月 31 日首发的曹等研究。 [660 nm 研究原文](https://doi.org/10.3390/cimb48121387)
+
+## 怎样让下一个实验回答这个问题
+
+先固定靶区、月龄、光源位置与出光节律，再分别标定头皮读数和靶区光量。能做物理校准时，同时报告模型输出、实际探头测了哪里、两者差多少。
+
+若比较波长，可以设一组表面匹配，再设一组靶区匹配，随机分到不同照射条件。行为和网络一起读时，提前设定同一随访时间，保留同龄假刺激组。这样能看见剂量位置改变后，结论是否也改变。
+
+[看同题研究参数与结果](../../research/questions/penetration.qmd) · [将三项研究并排对比](../../research/tpbm-compare.html?selected=purushothuman-2014-ad,ma-2025-bbb,cao-2026-target-dose) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-16-model-target-dose.qmd)

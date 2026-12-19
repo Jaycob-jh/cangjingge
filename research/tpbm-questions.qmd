@@ -94,4 +94,9 @@ page-layout: full
 把斑块体积、组织 Aβ42、学习表现与静息连接分别比较。
 :::
 
+::: {.zk-card}
+### [孤独症量表总分下降，孩子和别人的互动也变多了吗？](questions/autism-social-outcomes.qmd)
+把综合评分、社交分项和实际互动次数分开看。
+:::
+
 :::

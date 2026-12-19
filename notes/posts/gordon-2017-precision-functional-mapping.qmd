@@ -1,0 +1,29 @@
+---
+doi: "10.1016/j.neuron.2017.07.011"
+title: "Gordon 2017｜目标脑网络在不同人脑里会落到相同位置吗？"
+date: 2026-12-12
+description: "把个体光学覆盖与个人网络标签相交前，先用独立扫描验证网络标签能否复现。fMRI 这里提供靶点标签和可靠性检验。"
+categories: [fMRI 脑网络]
+---
+
+Neuron，2017-08-16 卷期；书目未核得独立首发日 · PMID 28757305
+
+[所属导读](../issues/2026-12-12-optical-measurement-plane.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/gordon-2017-precision-functional-mapping.qmd)
+
+**对象** 10 名成人，每人约 5 小时静息态及约 6 小时任务 fMRI。
+
+**阅读范围** 机构公开接收稿全文、图 1–3，并对照正式版书目。
+
+## 怎么做
+
+用重复静息态采集画出每个人的功能网络，再用同一人的任务和结构影像交叉核对。图 2 将不同长度数据与相互独立的同人 70 分钟数据比较，每档重复抽样 1000 次。
+
+## 结果怎么读
+
+图 2A–E 对比多种连接与网络指标，可靠性所需数据量随指标而变，作者归纳为约 10–80 分钟。图 2C 中节点参与系数即使用较多数据，相似度仍低于 r=0.65。图 2H 的跨次网络连接矩阵在同一人内更相似。
+
+## 对实验设计有什么用
+
+把个体光学覆盖与个人网络标签相交前，先用独立扫描验证网络标签能否复现。fMRI 这里提供靶点标签和可靠性检验。
+
+[原文](https://www.ebrain.pitt.edu/wp-content/uploads/2020/04/2020-01-31-gordon-et-al.pdf) · [方法定位](https://www.ebrain.pitt.edu/wp-content/uploads/2020/04/2020-01-31-gordon-et-al.pdf#page=10) · [关键图表定位](https://www.ebrain.pitt.edu/wp-content/uploads/2020/04/2020-01-31-gordon-et-al.pdf#page=32)

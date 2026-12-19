@@ -1,0 +1,32 @@
+---
+title: "做 3-back 更准了，为什么前额和顶叶血氧反而下降？"
+date: 2026-12-13
+categories: [经颅光刺激]
+doi: "10.1109/jbhi.2023.3259069"
+description: "第 7 天，3-back 辨别力提高，双侧任务血氧响应下降。重复测验对影像的影响还没有排除。"
+subtitle: "原文发表于 2023 年"
+---
+
+Hu 等 · 正式版首发 2023-03-20 · [DOI 10.1109/jbhi.2023.3259069](https://doi.org/10.1109/jbhi.2023.3259069) · [PubMed 37030744](https://pubmed.ncbi.nlm.nih.gov/37030744/)
+
+[所属导读](../issues/2026-12-13-memory-practice.qmd) · [文献记录](../../library/record.html?id=paper-3afec9e91f521b8d) · [剂量与疗程](../../research/topic-dose-course.qmd)
+
+**研究对象与阅读范围**　61 名健康老年人入组，4 人因 fNIRS 信号质量排除。核读期刊全文文字、方法、图 1、4、6 图注和对应结果。以下统计量取自正文，未从曲线估值，未核对补充材料。
+
+## 图 1d 里，哪几天真正在照光？
+
+基线先做一次假刺激，前 5 秒出光。第 1 至 7 天每天一次真刺激，第 1、7 天照后做数字 n-back，同时记录功能近红外光谱（fNIRS）。第 14、21、28 天只随访。方法 II.B.1 报告左侧 F3、1064 nm、3.4 W、光斑 13.6 cm²、250 mW/cm²，每次 12 分钟。原文没有给出每个人实际完成几次。
+
+## 把图 4 和图 6a 放在一起
+
+图 6a 的行为指标是辨别力 d′。它把命中率和虚报率一起考虑，能区分真的辨认得更好，还是更愿意按键。3-back 在第 1、7 天分别与基线比较，均 p < 0.001。这里没有直接比较这两天。
+
+图 4a、c 和结果 III.C 报告，第 7 天相对基线，3-back 出现两个氧合血红蛋白响应降低的区域簇，左侧 p = 0.044，右侧 p = 0.014。1-back、2-back 未检出显著簇。血氧响应变小可能伴随任务熟练，单凭方向还判断不了神经效率。
+
+## 假刺激基线能控制练习吗？
+
+作者在讨论中说明，影像部分缺少同步完成多轮任务的对照组。[Qu 等的行为研究](qu-2022-seven-day-memory.qmd)有另一组重复假刺激，报告的假刺激出光时间也不同。两篇不能互借组别。下一步应让真、假组都在相同日期完成任务和影像采集，直接比较变化差。
+
+[参数与图表](../../library/tpbm/hu-2023-nback.qmd) · [比较记忆指标](../../research/questions/cognition.qmd) · [血氧与连接](../../research/questions/brain-signals.qmd) · [单次与多次](../../research/questions/repeated-clinical.qmd)
+
+[编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/hu-2023-nback-hbo.qmd)

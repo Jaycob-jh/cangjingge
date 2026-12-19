@@ -51,6 +51,7 @@ Near-infrared transcranial photobiomodulation reduces cognitive deficits in rat 
 - [波长和脉冲怎么选？](../../research/questions/wavelength-pulse.qmd)
 - [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
 - [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
 
 ```{=html}
 <div id="study-reading-links" data-study="athari-2026-dose-synaptic-memory"></div>

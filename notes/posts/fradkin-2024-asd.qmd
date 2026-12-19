@@ -1,0 +1,28 @@
+---
+title: "真刺激组多降了 7.23 分，具体改善了什么？"
+date: 2026-12-15
+categories: [经颅光刺激]
+doi: "10.3389/fneur.2024.1221193"
+description: "儿童孤独症评定量表有组间差异，脑电分析只覆盖 17 人。"
+subtitle: "原文发表于 2024 年"
+---
+
+Fradkin 等 · 2024-04-26 首发 · 正式版全文阅读
+
+[Transcranial photobiomodulation in children aged 2-6 years: a randomized sham-controlled clinical trial assessing safety, efficacy, and impact on autism spectrum disorder symptoms and brain electrophysiology](https://doi.org/10.3389/fneur.2024.1221193) · [PMID 38737349](https://pubmed.ncbi.nlm.nih.gov/38737349/)
+
+## 先核对谁接受了照光
+
+[图 2 和表 3](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=7) 涉及 30 名完成试验的 2–6 岁儿童。研究最初按两组各 15 人分配。一名分到假刺激组的替补儿童误收了真刺激，最终按真刺激 16 人、假刺激 14 人分析。解释组间差时要记住这次偏离随机分组的情况。
+
+[图 1 和第 5 页流程](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=4) 列出 850 nm、40 Hz，每周 2 次、持续 8 周，真刺激逐渐加到每次 6 分钟。假刺激设备不发近红外光。约半小时的访视还包含前后脑电记录。
+
+## 看组间差，再看测了谁
+
+表 3 中，儿童孤独症评定量表 CARS 平均下降 9.875 分和 2.643 分。真刺激组比假刺激组多降 **7.23 分**，95% 置信区间为 2.357 至 12.107 分。综合分数包含多种行为，不能从这个数字单独读出社交变化。
+
+[摘要的脑电结果](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=1) 显示，只有 17 人至少测了两次脑电。δ 和 θ 功率的组别与时间交互均为 p = 0.07。若要检验脑电能否解释行为变化，应报告同一批儿童的两项数据，并比较有、无脑电记录者的差别。
+
+[按问题读](../issues/2026-12-15-autism-social-outcomes.qmd) · [文献记录](../../library/record.html?id=paper-401cf986d5fb97e1) · [参数卡](../../library/tpbm/fradkin-2024-asd.qmd) · [三项研究对比](../../research/questions/autism-social-outcomes.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/fradkin-2024-asd.qmd)

@@ -1,0 +1,26 @@
+---
+title: "海马 Akt 活化了，研究测过记忆吗？"
+date: 2026-12-17
+categories: [经颅光刺激]
+doi: "10.3389/fncel.2021.683127"
+description: "58 天激光照射后测了组织蛋白，记忆行为没有进入实验。"
+subtitle: "原文发表于 2021 年"
+---
+
+Cardoso 等 · 2021-09-03 首发 · 正式全文、方法与图 1–2
+
+[Transcranial Laser Photobiomodulation Improves Intracellular Signaling Linked to Cell Survival, Memory and Glucose Metabolism in the Aged Brain: A Preliminary Study](https://doi.org/10.3389/fncel.2021.683127) · [PMID 34539346](https://pubmed.ncbi.nlm.nih.gov/34539346/)
+
+## 同龄对照能回答什么
+
+11 只 20 月龄雄性 Wistar 大鼠随机分组。激光组 6 只，对照组 5 只；两组都手持固定，对照时关闭激光。810 nm 激光照头部五点，每点 30 秒，连续 58 天。末次干预后一天取海马和皮层。
+
+[图 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#F2) 中，照光组海马 Akt 活化比值较高（U = 2，p = 0.028）。同图 p70S6K 和 STAT3 的表达量也较高。组织里的磷酸化比值反映通路的变化，研究未做记忆任务。
+
+## 怎样给“改善记忆”设一个可检验指标
+
+可以在取材前做一次延迟辨认，保留总探索时间和容易、困难条件下的正确率，再和取材结果配对。如果还要检验光照是否使老龄表现接近年轻个体，应另设年轻对照。前期整理核过这篇的疗程，本次补读的是图 2 和它对实验设计的启发。
+
+[按问题读](../issues/2026-12-17-aging-memory-measures.qmd) · [文献记录](../../library/record.html?id=paper-be16faffe6e09a03) · [剂量与疗程](../../research/topic-dose-course.qmd) · [参数卡](../../library/tpbm/cardoso-2021-aged-signaling.qmd) · [注意与记忆](../../research/questions/cognition.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/cardoso-2021-aged-signaling.qmd)

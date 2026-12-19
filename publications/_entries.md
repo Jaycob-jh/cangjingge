@@ -1,15 +1,17 @@
-::: {.publication-entry #paper-434e1dd5ae569e64 data-status="preprint" data-members="jia-hai li-zhilin zhao-chenguang"}
+::: {.publication-entry #paper-434e1dd5ae569e64 data-status="published" data-members="jia-hai li-zhilin zhao-chenguang"}
 
-<p class="publication-meta"><span class="publication-badge">预印本</span> 2026</p>
+<p class="publication-meta"><span class="publication-badge">已发表</span> 2026</p>
 
 ### A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation
 
 Hai Jia; Siqi Liu; Zhilin Li; Hanxing Li; Zhibing Gao; Yun Shen; Chenguang Zhao  
-*SSRN* (2026).
+*Brain Stimulation*, 103282 (2026).
 
-[原文 · DOI: 10.2139/ssrn.7560350](https://doi.org/10.2139/ssrn.7560350)
+[原文 · DOI: 10.1016/j.brs.2026.103282](https://doi.org/10.1016/j.brs.2026.103282)
 
-[文献与相关笔记](../library/record.html?id=paper-434e1dd5ae569e64) · [贾海](../people/jia-hai.qmd) · [李智林](../people/li-zhilin.qmd) · [赵晨光](../people/zhao-chenguang.qmd)
+[文献与相关笔记](../library/record.html?id=paper-0ecf066803bf908e) · [贾海](../people/jia-hai.qmd) · [李智林](../people/li-zhilin.qmd) · [赵晨光](../people/zhao-chenguang.qmd)
+
+发表版本：[SSRN 预印本（2026）](https://doi.org/10.2139/ssrn.7560350)
 
 :::
 

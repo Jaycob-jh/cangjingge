@@ -1,0 +1,28 @@
+---
+title: "觉得睡得少，和量出来睡得少，脑反应相同吗？"
+date: 2026-12-18
+categories: [fMRI 脑网络]
+doi: "10.1038/s41598-021-81219-2"
+description: "任务 fMRI 区分对失眠特异线索和对一般负面线索的反应。"
+subtitle: "原文发表于 2021 年"
+---
+
+Kim 等 · 2021-01-15 首发 · 正式全文，表 1–2 与图 2
+
+[Brain reactivity using fMRI to insomnia stimuli in insomnia patients with discrepancy between subjective and objective sleep.](https://doi.org/10.1038/s41598-021-81219-2) · [PMID 33452376](https://pubmed.ncbi.nlm.nih.gov/33452376/)
+
+## 先把睡眠日记和 PSG 同时收下来
+
+28 名失眠参与者按睡眠日记与多导睡眠监测是否明显不一致，分成 13 人和 15 人。另有 16 名健康对照。入扫描仪后看三类图片：失眠相关、一般负面和中性。每个人都有自己的中性参照，便于判断反应是否与失眠线索有关。
+
+[表 1，第 4 页](https://www.nature.com/articles/s41598-021-81219-2.pdf#page=4)中，对失眠图片相对中性图片的 BOLD 反应，主客观差异较大的组在右楔前叶高于另一失眠组（峰值 Z = 4.16）。一般负面图片的组间对比未检出同样差异。该峰值统计量体现体素组间差异，不是睡眠时长变化。
+
+[表 2 与图 2](https://www.nature.com/articles/s41598-021-81219-2.pdf#page=4)中，失眠组右楔前叶反应与睡前唤醒量表分数呈正相关（r = 0.40）。两类失眠者的年龄与教育构成需要考虑，相关结果也不说明脑区引起了睡眠感受的差异。
+
+## 这项测量设计能补什么
+
+光刺激试验可在同一晚同时收睡眠日记和脑电。即使两个结果改变方向不同，也能追问是自评睡得更好，还是入睡后实际少醒。这项 fMRI 研究未操纵光刺激，也没有检验干预效果。
+
+[按问题读](../issues/2026-12-18-sleepiness-versus-night-sleep.qmd) · [文献记录](../../library/record.html?id=paper-a944f5c8d88fd54f)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/kim-2021-insomnia-fmri.qmd)

@@ -1,0 +1,30 @@
+---
+title: "大鼠更敢探索了，能说明它记住了安全吗？"
+date: 2026-12-14
+categories: [经颅光刺激]
+doi: "10.1038/s41398-021-01389-5"
+description: "单次照光后 3 小时和七次照光后第 21 天，研究者测的是两批大鼠。"
+subtitle: "原文发表于 2021 年"
+---
+
+Li 等 · 2021-05-05 首发 · 期刊全文阅读，核对方法、结果和图注。
+
+[Transcranial photobiomodulation prevents PTSD-like comorbidities in rats experiencing underwater trauma](https://doi.org/10.1038/s41398-021-01389-5) · [PMID 33953158](https://pubmed.ncbi.nlm.nih.gov/33953158/)
+
+## 先看两条时间线
+
+[图 1A、B](https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig1) 分开看。成年雄性大鼠经历水下创伤后，短期组照光一次，3 小时后开始测试。长期组在创伤当天和随后六天的游泳提醒后照光，第 21 天才开始测试。创伤对照组同样接受束缚。图 1A 明确写了长期照光组每只接受 7 次。
+
+## 多走了几步，还是愿意走向开阔处
+
+[图 2B、F、H](https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig2) 给了两种判断。旷场里，长期照光组比创伤对照组走得远，19.82 米对 11.67 米。高架迷宫里，三组进入各臂的总次数相近，但照光组在开放臂停留 19.14 秒，创伤对照组为 7.02 秒（p = 0.006）。这个对照让单纯活动量增加的解释不够充分。
+
+图 2K 的短期测试没看到同样的优势。[图 5B、C](https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig5) 却显示 3 小时海马 ATP 已高于创伤对照，杏仁核没有相同差异。研究没有直接检验对特定安全线索的记忆。若想比较一次与七次，应把两组的测试日也对齐。
+
+## 一个剂量疑点
+
+[方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#:~:text=Under%20restraint) 列出 808 nm 连续光、25 mW/cm²、1.5 cm² 和 120 秒。按均匀照射计算得到 4.5 J，作者另报 3 J/day。两者暂不能对齐，保留原值，不把 3 J 当作每平方厘米剂量。
+
+[按问题读 · 当场放松，还是记住了安全？](../issues/2026-12-14-fear-recall.qmd) · [文献记录](../../library/record.html?id=paper-57c8fa595831c3f2) · [参数卡](../../library/tpbm/li-2021-underwater.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/li-2021-underwater.qmd)

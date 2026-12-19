@@ -1,0 +1,58 @@
+---
+title: "同为 20 mW/cm²，前额叶和海马的光一样多吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Cao · 2026 · 动物研究**
+
+Target-area dosimetry-guided photobiomodulation improves pathology and cognitive function in APPswe/PS1dE9 mice
+
+*Journal of translational medicine* · [DOI: 10.1186/s12967-026-08734-6](https://doi.org/10.1186/s12967-026-08734-6) · [阅读全文](https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf)
+
+阅读范围：正式版全文、表 1、图 1、3、4。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=cao-2026-target-dose){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>80 只 6 月龄雄性 APPswe/PS1dE9 与 10 只 10 月龄雄性 WT。表 1 列各组 10 只，图 3–4 列 n = 6；方法另有分组人数表述差异。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=3" target="_blank" rel="noopener">Animals 段，PDF 第 3 页；组别见表 1</a></dd></div>
+<div><dt>研究设计</dt><dd>设前额叶与海马各三种光照、视觉照射和未照射参照。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=7" target="_blank" rel="noopener">表 1 与光照流程，PDF 第 7 页</a></dd></div>
+<div><dt>波长</dt><dd>810、1060 nm，分单波长和双波长组。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=7" target="_blank" rel="noopener">表 1 与光照流程，PDF 第 7 页</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>810 nm 连续光；1060 nm 为 40 Hz 脉冲，占空比 50%。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=6" target="_blank" rel="noopener">光源构型，PDF 第 6 页</a></dd></div>
+<div><dt>照射位置</dt><dd>分别瞄准前额叶或海马，视觉组照眼，单列。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=7" target="_blank" rel="noopener">表 1 与光照流程，PDF 第 7 页</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>反校准后两个代表条件的表面值为 13 和 27 mW/cm²。靶区剂量来自模型，活体探头只检验部分深度的衰减趋势。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=9" target="_blank" rel="noopener">图 1，PDF 第 9–10 页</a></dd></div>
+<div><dt>光斑</dt><dd>不同靶点采用不同阵列。无通用单光斑面积。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=7" target="_blank" rel="noopener">表 1 与光照流程，PDF 第 7 页</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每天一次，连续 28 天。每个单波长组 20 分钟，联合组每个波长 10 分钟。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=7" target="_blank" rel="noopener">表 1 与光照流程，PDF 第 7 页</a></dd></div>
+<div><dt>剂量</dt><dd>仅 810 前额叶和 1060 海马正式做反校准；其余组不能标为靶区等剂量。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=9" target="_blank" rel="noopener">图 1，PDF 第 9–10 页</a></dd></div>
+<div><dt>对照怎么做</dt><dd>WT 与模型参照不出光。1060 nm 视觉组为独立照眼组。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=7" target="_blank" rel="noopener">表 1 与光照流程，PDF 第 7 页</a></dd></div>
+<div><dt>观察指标</dt><dd>水迷宫与 Aβ 斑块，另记录不同脑区的局部场电位。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=14" target="_blank" rel="noopener">图 3，PDF 第 14–15 页</a></dd></div>
+<div><dt>测量时间</dt><dd>四周照射后休息一周，随后做水迷宫。<br><a href="https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=14" target="_blank" rel="noopener">图 3，PDF 第 14–15 页</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 1A–H 从相同表面条件 20 mW/cm²出发，按两个靶区反校准至 13 与 27 mW/cm²。（[图 1，PDF 第 9–10 页](https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=9)）
+- 图 3D 双波长海马组到达原平台位置的潜伏期低于模型组（图示 p = 0.0002）。（[图 3，PDF 第 14–15 页](https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=14)）
+- 图 4D、E 双波长海马组的斑块数和面积低于模型组，p = 0.0070 和 0.0055。（[图 4，PDF 第 16–17 页](https://link.springer.com/content/pdf/10.1186/s12967-026-08734-6.pdf#page=16)）
+
+## 对实验设计有什么用
+
+图 3–4 的多处显著性比较是对模型组。靶区、波长与脉冲设计同时变化，不能据此单独归因。
+
+## 接着读
+
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="cao-2026-target-dose"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

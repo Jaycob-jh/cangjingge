@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="wavelength-penetration"></div>
 <section class="topic-bibliography" aria-label="波长与光穿透相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">32 篇论文</p>
+<p data-topic-count aria-live="polite">40 篇论文</p>
 <div class="topic-papers">
 <article id="paper-257d9a6e4bd5cecfdcd5" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurom.2026.04.008">Auditory Cortex Photobiomodulation Ameliorates Tinnitus-like Behavior by Reversing Synaptic Excitation/Inhibition Imbalance in Mice.</a></h3>
@@ -51,12 +51,36 @@
 <a href="../library/record.html?id=paper-a0638dd939dd0976">查看书目</a>
 </p>
 </article>
+<article id="paper-3be54110dbee082bb23d" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10103-026-05108-8">Near-infrared transcranial photobiomodulation reduces cognitive deficits in rat model of Alzheimer’s disease: the possible role of synaptic plasticity and neurotrophic factors</a></h3>
+<p>2026 · Seyed Zanyar Athari; Narmin Farazi; Freshteh Farajdokht · Lasers in Medical Science</p>
+<p class="topic-doi">10.1007/s10103-026-05108-8</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-8965439d0ad1d212">查看书目</a> · <a href="../notes/posts/athari-2026-dose-synaptic-memory.html">论文笔记</a> · <a href="../library/tpbm/athari-2026-dose-synaptic-memory.html">参数与图表</a> · <a href="tpbm-compare.html?selected=athari-2026-dose-synaptic-memory">加入对比</a>
+</p>
+</article>
+<article id="paper-faf860eb9aa6f12111ff" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/lsm.70140">Quantifying 808 nm Laser Penetration in Live Mouse Brain: A Comparison of Photodiode and Fiber Probe Methods for Transcranial Photobiomodulation Dosimetry</a></h3>
+<p>2026 · Wang Y; Wang J; Hu R · Lasers in surgery and medicine</p>
+<p class="topic-doi">10.1002/lsm.70140</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-ec4492f3ada221d6">查看书目</a> · <a href="../notes/posts/wang-2026-optical-detector-calibration.html">论文笔记</a> · <a href="../library/tpbm/wang-2026-optical-detector-calibration.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2026-optical-detector-calibration">加入对比</a>
+</p>
+</article>
 <article id="paper-334adcbca444d7518a5c" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/jbio.70408">Supraorbital Near‐Infrared Stimulation and Portable EEG: An Exploratory Fixed‐Order Study of Spectral Markers and Signal Quality</a></h3>
 <p>2026 · Guimarães Elaine Cristina; Alves Leandro Procópio; Neto Osmar Pinto · Journal of Biophotonics</p>
 <p class="topic-doi">10.1002/jbio.70408</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-66f1daf11364734f">查看书目</a> · <a href="../notes/posts/guimaraes-2026-supraorbital-fixed-order.html">论文笔记</a> · <a href="../library/tpbm/guimaraes-2026-supraorbital-fixed-order.html">参数与图表</a> · <a href="tpbm-compare.html?selected=guimaraes-2026-supraorbital-fixed-order">加入对比</a>
+</p>
+</article>
+<article id="paper-7ab1a674811164c03e9e" class="topic-paper">
+<h3><a href="https://doi.org/10.1186/s12967-026-08734-6">Target-area dosimetry-guided photobiomodulation improves pathology and cognitive function in APPswe/PS1dE9 mice</a></h3>
+<p>2026 · Cao S; Chen Y; Li J · Journal of translational medicine</p>
+<p class="topic-doi">10.1186/s12967-026-08734-6</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-f0f099ff3a079db2">查看书目</a> · <a href="../notes/posts/cao-2026-target-dose.html">论文笔记</a> · <a href="../library/tpbm/cao-2026-target-dose.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cao-2026-target-dose">加入对比</a>
 </p>
 </article>
 <article id="paper-e336b6b0140199c18618" class="topic-paper">
@@ -84,6 +108,14 @@
 <a href="../library/record.html?id=paper-fcee789cba9c3145">查看书目</a> · <a href="../library/tpbm/stevens-2024-transmitted-dose.html">参数与图表</a> · <a href="tpbm-compare.html?selected=stevens-2024-transmitted-dose">加入对比</a>
 </p>
 <p>轻度脑外伤动物模型比较照射条件和行为恢复，另检查损伤后的胶质细胞反应。</p>
+</article>
+<article id="paper-7382ff91fbbbe2219be6" class="topic-paper">
+<h3><a href="https://doi.org/10.1186/s13195-025-01787-7">Photobiomodulation mitigates blood-brain barrier disruption in APP/PS1 mouse model of Alzheimer&#x27;s disease by activating the AMPK pathway</a></h3>
+<p>2025 · Ma C; Ye Y; Shi X · Alzheimer&#x27;s research &amp; therapy</p>
+<p class="topic-doi">10.1186/s13195-025-01787-7</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-221427e38e82fdae">查看书目</a> · <a href="../notes/posts/ma-2025-bbb.html">论文笔记</a> · <a href="../library/tpbm/ma-2025-bbb.html">参数与图表</a> · <a href="tpbm-compare.html?selected=ma-2025-bbb">加入对比</a>
+</p>
 </article>
 <article id="paper-cb5100ecea134bbc710d" class="topic-paper">
 <h3><a href="https://doi.org/10.1364/boe.567345">Simulation-based dosimetry of transcranial and intranasal photobiomodulation of the human brain: the roles of wavelength, power density, and skin tone</a></h3>
@@ -124,7 +156,15 @@
 <p>2024 · S. Castano-Castano; C. Zorzo; J. A. Martinez-Esteban · Lasers Med Sci</p>
 <p class="topic-doi">10.1007/s10103-024-04024-z</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-5a3409516e94d617">查看书目</a>
+<a href="../library/record.html?id=paper-5a3409516e94d617">查看书目</a> · <a href="../notes/posts/castano-2024-cranial-dosimetry.html">论文笔记</a> · <a href="../library/tpbm/castano-2024-cranial-dosimetry.html">参数与图表</a> · <a href="tpbm-compare.html?selected=castano-2024-cranial-dosimetry">加入对比</a>
+</p>
+</article>
+<article id="paper-cf5aaf6e069d3ce02235" class="topic-paper">
+<h3><a href="https://doi.org/10.1111/jnc.16145">Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.</a></h3>
+<p>2024 · Lau AA; Jin K; Beard H · Journal of neurochemistry</p>
+<p class="topic-doi">10.1111/jnc.16145</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-947238c1e6bc4286">查看书目</a>
 </p>
 </article>
 <article id="paper-91e821e4affeb31120cc" class="topic-paper">
@@ -151,6 +191,14 @@
 <p class="topic-doi">10.3390/metabo12020103</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-b6a5009e9a08a1c5">查看书目</a>
+</p>
+</article>
+<article id="paper-6e7317321341ebdbe0c6" class="topic-paper">
+<h3><a href="https://doi.org/10.1038/s41380-021-01088-z">Photobiomodulation prevents PTSD-like memory impairments in rats</a></h3>
+<p>2021 · Li Y; Dong Y; Yang L · Molecular psychiatry</p>
+<p class="topic-doi">10.1038/s41380-021-01088-z</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-49de376d3b3dc76e">查看书目</a> · <a href="../notes/posts/li-2021-stress-memory-atp-corticosterone.html">论文笔记</a> · <a href="../library/tpbm/li-2021-stress-memory-atp.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2021-stress-memory-atp">加入对比</a>
 </p>
 </article>
 <article id="paper-2898ec47e2c022768849" class="topic-paper">
@@ -210,12 +258,28 @@
 <a href="../library/record.html?id=paper-5156ab13e0d99ed5">查看书目</a> · <a href="../notes/posts/tedford-2015-cadaver-light-attenuation.html">论文笔记</a> · <a href="../library/tpbm/tedford-2015-cadaver-attenuation.html">参数与图表</a> · <a href="tpbm-compare.html?selected=tedford-2015-cadaver-attenuation">加入对比</a>
 </p>
 </article>
+<article id="paper-df1dd8afb65cdc0716f1" class="topic-paper">
+<h3><a href="https://doi.org/10.1371/journal.pone.0127580">Transcranial Near-Infrared Laser Transmission (NILT) Profiles (800 nm): Systematic Comparison in Four Common Research Species</a></h3>
+<p>2015 · Lapchak PA; Boitano PD; Butte PV · PloS one</p>
+<p class="topic-doi">10.1371/journal.pone.0127580</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-0564179f172cfab8">查看书目</a> · <a href="../notes/posts/lapchak-2015-cross-species-skull.html">论文笔记</a> · <a href="../library/tpbm/lapchak-2015-cross-species-skull.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lapchak-2015-cross-species-skull">加入对比</a>
+</p>
+</article>
 <article id="paper-3c2fc096538c7e319329" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neuroscience.2014.05.023">Indirect application of near infrared light induces neuroprotection in a mouse model of parkinsonism - an abscopal neuroprotective effect.</a></h3>
 <p>2014 · Johnstone DM; el Massri N; Moro C · Neuroscience</p>
 <p class="topic-doi">10.1016/j.neuroscience.2014.05.023</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-cf76d9f5ed5a17cd">查看书目</a> · <a href="../notes/posts/johnstone-2014-head-body.html">论文笔记</a> · <a href="../library/tpbm/johnstone-2014-head-body.html">参数与图表</a> · <a href="tpbm-compare.html?selected=johnstone-2014-head-body">加入对比</a>
+</p>
+</article>
+<article id="paper-cf3db2fcecb1fade6d6f" class="topic-paper">
+<h3><a href="https://doi.org/10.1186/alzrt232">Photobiomodulation with near infrared light mitigates Alzheimer&#x27;s disease-related pathology in cerebral cortex - evidence from two transgenic mouse models</a></h3>
+<p>2014 · Purushothuman S; Johnstone DM; Nandasena C · Alzheimer&#x27;s research &amp; therapy</p>
+<p class="topic-doi">10.1186/alzrt232</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-e7d63f88150ca05f">查看书目</a> · <a href="../notes/posts/purushothuman-2014-ad.html">论文笔记</a> · <a href="../library/tpbm/purushothuman-2014-ad.html">参数与图表</a> · <a href="tpbm-compare.html?selected=purushothuman-2014-ad">加入对比</a>
 </p>
 </article>
 <article id="paper-16394e48109bad1d7116" class="topic-paper">

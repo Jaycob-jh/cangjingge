@@ -1,0 +1,56 @@
+---
+title: "Wang 2026｜同一束光，光电二极管和光纤探头为何差这么多？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Wang · 2026 · 动物研究**
+
+Quantifying 808 nm Laser Penetration in Live Mouse Brain: A Comparison of Photodiode and Fiber Probe Methods for Transcranial Photobiomodulation Dosimetry
+
+*Lasers in Surgery and Medicine* · [DOI: 10.1002/lsm.70140](https://doi.org/10.1002/lsm.70140) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/)
+
+阅读范围：原刊公开全文，方法、图 2–4、表 1–3。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=wang-2026-optical-detector-calibration){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>3 只小鼠新鲜离体头部用于探头比较，另 6 只麻醉活鼠用于深度测量。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>研究设计</dt><dd>离体部分在同一套光路下更换接收器。活体部分用光纤在多个深度采样，使用 808 nm、100 Hz、5% 占空比、0.5 ms 脉宽及 6 mm 光斑。章节 3.2 分列 Sample 3 与其余样本的表面平均辐照度 265 和 892 mW/cm²，峰值分别为 5.3 和 17.8 W/cm²。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>波长</dt><dd>808 nm（所列为重点核对值）<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>100 Hz 脉冲；5% 占空比；0.5 ms 脉宽<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>照射位置</dt><dd>小鼠头部；按距头皮深度取样<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>原文 3.2：Sample 3 平均 265 mW/cm²，峰值 5.3 W/cm²；其余样本平均 892 mW/cm²，峰值 17.8 W/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>光斑</dt><dd>直径 6 mm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>单次测量；未当作治疗疗程<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>剂量</dt><dd>此卡比较光传输；未登记治疗剂量<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>对照怎么做</dt><dd>离体接收器对照与独立活体深度测量<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>观察指标</dt><dd>穿透相关光信号<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>测量时间</dt><dd>即时测量，无临床随访<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec2" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 2 和表 1 对应接收几何。作者校正后估算直接探测信号约是光纤的 8.6 倍。表 2 的 1 mm 和 8 mm 平均透射率分别为 15.7% 和 0.6%，已纳入该装置相关修正。表 3 将 265 和 892 mW/cm² 标为峰值，与正文 3.2 的平均值标法冲突，所以没有把表 3 的深部绝对值录成已核峰值。（[原文结果与图表](https://pmc.ncbi.nlm.nih.gov/articles/PMC13371782/#sec3)）
+
+## 对实验设计有什么用
+
+深度曲线应随探头型号、接收角、参考平面和校正公式一起保存。8.6 倍属于这套装置，换探头需重新标定。
+
+## 接着读
+
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="wang-2026-optical-detector-calibration"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

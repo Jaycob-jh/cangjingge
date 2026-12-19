@@ -1,0 +1,57 @@
+---
+title: "同样戴着设备，真刺激与假刺激相差多少？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Fradkin · 2024 · 患者**
+
+Transcranial photobiomodulation in children aged 2-6 years: a randomized sham-controlled clinical trial assessing safety, efficacy, and impact on autism spectrum disorder symptoms and brain electrophysiology
+
+*Front Neurol* · [DOI: 10.3389/fneur.2024.1221193](https://doi.org/10.3389/fneur.2024.1221193) · [阅读全文](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf)
+
+阅读范围：正式版全文，页码按 PDF 顺序。两项报告共用注册号 NCT04660552，样本关系待核。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=fradkin-2024-asd){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>2–6 岁，30 名完成者，分析时真刺激 16 人、假刺激 14 人。<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=7" target="_blank" rel="noopener">PDF 第 7 页，图 2、表 3 与分组说明</a></dd></div>
+<div><dt>研究设计</dt><dd>随机假刺激对照。1 名替补者分到假刺激却接受了真刺激，结果按实际分组列出。<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=7" target="_blank" rel="noopener">PDF 第 7 页，图 2、表 3 与分组说明</a></dd></div>
+<div><dt>波长</dt><dd>850 nm，6 枚 LED<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=4" target="_blank" rel="noopener">PDF 第 4–5 页，图 1、设备与流程</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>40 Hz 脉冲，占空比未见报告。<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=4" target="_blank" rel="noopener">PDF 第 4–5 页，图 1、设备与流程</a></dd></div>
+<div><dt>照射位置</dt><dd>头皮多点照射，图 1 示设备，未列逐点剂量。<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=4" target="_blank" rel="noopener">PDF 第 4–5 页，图 1、设备与流程</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>设备描述为总最大功率低于 300 mW，另段写最大 300 mW。未给实测平均辐照度。<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=4" target="_blank" rel="noopener">PDF 第 4–5 页，图 1、设备与流程</a></dd></div>
+<div><dt>光斑</dt><dd>未报告单点光斑面积。<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=4" target="_blank" rel="noopener">PDF 第 4–5 页，图 1、设备与流程</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每周 2 次，共 8 周。逐渐加至每次 6 分钟。约 30 分钟的访视含前后 EEG。<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=5" target="_blank" rel="noopener">PDF 第 5 页，递增与假刺激</a></dd></div>
+<div><dt>剂量</dt><dd>未报告各点能量密度。<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=4" target="_blank" rel="noopener">PDF 第 4–5 页，图 1、设备与流程</a></dd></div>
+<div><dt>对照怎么做</dt><dd>外观和操作相同，不发近红外光。<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=5" target="_blank" rel="noopener">PDF 第 5 页，递增与假刺激</a></dd></div>
+<div><dt>观察指标</dt><dd>儿童孤独症评定量表 CARS 与分组变化。<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=7" target="_blank" rel="noopener">PDF 第 7 页，图 2、表 3 与分组说明</a></dd></div>
+<div><dt>测量时间</dt><dd>基线与疗程结束时评定，访视中尝试前后测 EEG。<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=5" target="_blank" rel="noopener">PDF 第 5 页，递增与假刺激</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 表 3 真刺激平均下降 9.875 分，假刺激下降 2.643 分。两组变化差 7.23 分（95% CI 2.357–12.107）。（[PDF 第 7 页，图 2、表 3 与分组说明](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=7)）
+- 17 名儿童至少两次记录 EEG。δ、θ 功率的组别与时间交互均为 p = 0.07。（[PDF 第 1 页，EEG 摘要结果](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=1)）
+
+## 对实验设计有什么用
+
+总分差不能指定是哪项行为改变。脑电分析仅涉及部分儿童。
+
+## 接着读
+
+- [孤独症量表总分下降，孩子和别人的互动也变多了吗？](../../research/questions/autism-social-outcomes.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="fradkin-2024-asd"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

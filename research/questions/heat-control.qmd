@@ -86,6 +86,30 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/wider-2023-cardiac-arrest.qmd) · [图4C、D·独立穿透与20分钟测温](https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig4)
 
+### Shahdadian · 2024：照光后，额区血氧、代谢光谱与脑电的联系会重排吗？
+
+图 6A：左额主动相对于同侧假刺激，同侧 0.005–0.02 Hz 中 HbO → EEG β 与 CCO → EEG β 有向耦合增大，HbO 与 CCO 双向耦合减弱（配对检验，FDR 校正 p < 0.05）。
+
+[研究参数与结果](../../library/tpbm/shahdadian-2024-physiology-direction.qmd) · [方法、图 1、表 1｜前后测和照射参数](https://www.nature.com/articles/s41598-024-59879-7.pdf#page=3) · [图 6｜左额照射的有向耦合指标](https://www.nature.com/articles/s41598-024-59879-7#Fig6)
+
+### Trofimov · 2025：一次额颞光刺激能改变双眼运动协调吗？
+
+表 1：水平 VRx 中位数主动组 0.772 → 0.943，假刺激组 0.759 → 0.748；个体水平 VRx 前后差的组间比较 p < 0.05。
+
+[研究参数与结果](../../library/tpbm/trofimov-2025-eye-tracking.qmd) · [PDF 第 3 页｜方法 §2.3 与图 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3) · [PDF 第 4 页｜表 1 及组间前后差比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=4)
+
+### Uozumi · 2010：灌注档位和测温档位分开读
+
+图 3 的 1.1 W/cm² 示例在近照射区域升温约 0.8°C。摘要与温度图给的档位不同。图 3 的数值不合并到 1.6 W/cm² 灌注组。
+
+[研究参数与结果](../../library/tpbm/uozumi-2010-local-perfusion.qmd) · [公开方法页面｜PDF 第 2 页，印刷页 567](https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2) · [原刊图 2｜印刷页 569](https://onlinelibrary.wiley.com/doi/10.1002/lsm.20938) · [原刊图 3｜印刷页 570](https://onlinelibrary.wiley.com/doi/10.1002/lsm.20938)
+
+### Zaizar · 2023：假刺激也出光吗？
+
+每周期出光 5 秒模拟热感。5 秒的能量密度不能代表整次累计剂量。
+
+[研究参数与结果](../../library/tpbm/zaizar-2023-fear.qmd) · [方法 · Laser stimulation，单独刺激与暴露后刺激](https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#:~:text=In%20the%20two%20monotherapy%20conditions)
+
 ## 做实验时看什么
 
 - 记录温度随时间的变化、测点与测量精度，不只报刺激前后各一个温度。
@@ -108,5 +132,9 @@ toc: true
 - [Blanco · 2015/2017：照光后少犯错，是规则切换变好了吗？](../../library/tpbm/blanco-2017-executive-wcst.qmd)
 - [Oron · 2006：照光后功能改善，梗死体积一定缩小吗？](../../library/tpbm/oron-2006-stroke-function.qmd)
 - [Wider · 2023：心脏复苏后，怎样同时看细胞保护和神经功能？](../../library/tpbm/wider-2023-cardiac-arrest.qmd)
+- [Shahdadian · 2024：照光后，额区血氧、代谢光谱与脑电的联系会重排吗？](../../library/tpbm/shahdadian-2024-physiology-direction.qmd)
+- [Trofimov · 2025：一次额颞光刺激能改变双眼运动协调吗？](../../library/tpbm/trofimov-2025-eye-tracking.qmd)
+- [Uozumi · 2010：808 nm 照射后，小鼠靶区血流怎样变？](../../library/tpbm/uozumi-2010-local-perfusion.qmd)
+- [Zaizar · 2023：暴露训练后加照光，换个环境还会少害怕吗？](../../library/tpbm/zaizar-2023-fear.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

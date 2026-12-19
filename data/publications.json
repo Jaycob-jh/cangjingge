@@ -614,7 +614,7 @@
     },
     {
       "id": "paper-434e1dd5ae569e64",
-      "doi": "10.2139/ssrn.7560350",
+      "doi": "10.1016/j.brs.2026.103282",
       "title": "A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation",
       "authors": [
         "Hai Jia",
@@ -626,9 +626,9 @@
         "Chenguang Zhao"
       ],
       "year": 2026,
-      "journal": "SSRN",
-      "citation": "",
-      "status": "preprint",
+      "journal": "Brain Stimulation",
+      "citation": "103282",
+      "status": "published",
       "members": [
         "jia-hai",
         "li-zhilin",
@@ -636,9 +636,17 @@
       ],
       "sources": [
         "https://api.crossref.org/works/10.2139/ssrn.7560350",
-        "https://orcid.org/0000-0002-0152-5795"
+        "https://orcid.org/0000-0002-0152-5795",
+        "https://doi.org/10.1016/j.brs.2026.103282",
+        "https://pubmed.ncbi.nlm.nih.gov/43192705/"
       ],
-      "versions": [],
+      "versions": [
+        {
+          "label": "SSRN 预印本（2026）",
+          "url": "https://doi.org/10.2139/ssrn.7560350",
+          "doi": "10.2139/ssrn.7560350"
+        }
+      ],
       "manual": false
     },
     {

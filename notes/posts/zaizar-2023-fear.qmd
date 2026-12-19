@@ -1,0 +1,33 @@
+---
+title: "暴露训练后再照光，换个环境还会少害怕吗？"
+date: 2026-12-14
+categories: [经颅光刺激]
+doi: "10.1017/s0033291721002270"
+description: "112 人随机试验中，单独照光在原情境有差异，暴露训练后加光未显示额外优势。"
+subtitle: "原文发表于 2023 年"
+---
+
+Zaizar 等 · 2021-07-21 网络首发，2023 年卷期 · 阅读 PMC 作者稿全文和图注，未独立核读补充统计。
+
+[Singular and combined effects of transcranial infrared laser stimulation and exposure therapy on pathological fear: a randomized clinical trial](https://doi.org/10.1017/s0033291721002270) · [PMID 34284836](https://pubmed.ncbi.nlm.nih.gov/34284836/)
+
+## 四组要配成两对
+
+[图 1 和方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#fig01) 中，112 名有明显恐惧的志愿者随机分组。有人怕密闭空间，有人怕公开演讲。研究在干预前、结束后和两周后，让他们在两种环境中接近所怕的对象，给最强烈的恐惧打 0–100 分。
+
+1. 先接受暴露训练，再在 Fp1/Fp2 真刺激或假刺激，各 29 人。这一对检验照光能否给训练增加收益。
+2. 不做暴露训练，在 F3/F4 真刺激或假刺激，分别 26、28 人。这一对检验单独照光的作用。两对靶点不同，跨对比较无法分清训练和位置的影响。
+
+## 图 2 要看哪个差值
+
+[图 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#fig02) 的箱线图画原始评分。配套模型按情境比较，合并两个测后时点，单独真刺激在情境 A 比假刺激低 13.44 分（95% CI −25.73 至 −1.15，p = 0.03）。暴露训练后加光在两种情境均未见额外优势（均 p > 0.31）。不能把 13.44 分写成两周后仍保留的收益。
+
+每次测试都先 A 后 B。把一半人的顺序倒过来，才更容易区分换环境和第二次测试的影响。
+
+## 假刺激也有光
+
+[方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#:~:text=In%20the%20two%20monotherapy%20conditions) 用每周期 5 秒出光模拟热感。单独刺激在两侧交替，作者按整个 8 分钟计算 120 J/cm²。引用时要注明时间口径，别给左右两侧各记一次整段剂量。
+
+[按问题读 · 当场放松，还是记住了安全？](../issues/2026-12-14-fear-recall.qmd) · [文献记录](../../library/record.html?id=paper-2650825752aeb7cd) · [参数卡](../../library/tpbm/zaizar-2023-fear.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/zaizar-2023-fear.qmd)

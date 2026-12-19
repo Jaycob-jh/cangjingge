@@ -1,0 +1,57 @@
+---
+title: "一次额颞光刺激能改变双眼运动协调吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Trofimov · 2025 · 健康人**
+
+Near-infrared light-induced transcranial photobiomodulation enhances the visual pathway's function in healthy volunteers
+
+*Journal of Biomedical Optics* · [DOI: 10.1117/1.jbo.30.s2.s23908](https://doi.org/10.1117/1.jbo.30.s2.s23908) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/)
+
+阅读范围：正式全文方法、结果与图表。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=trofimov-2025-eye-tracking){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>98 名健康年轻人；主动 48 人，假刺激 50 人<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=1" target="_blank" rel="noopener">PDF 第 1 页｜样本与两组人数</a></dd></div>
+<div><dt>研究设计</dt><dd>单中心随机平行对照；干预前后眼动任务<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜方法 §2.3 与图 3</a></dd></div>
+<div><dt>波长</dt><dd>810 nm（主动）<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜方法 §2.3 与图 3</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>原文未明确报告<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜方法 §2.3 与图 3</a></dd></div>
+<div><dt>照射位置</dt><dd>双侧额颞<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜方法 §2.3 与图 3</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>主动组原报 300 mW/cm²；10 光头总功率 6 W<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜方法 §2.3 与图 3</a></dd></div>
+<div><dt>光斑</dt><dd>每光头 2 cm²，合计 20 cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜方法 §2.3 与图 3</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>主动与假刺激均为一次 10 分钟<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜方法 §2.3 与图 3</a></dd></div>
+<div><dt>剂量</dt><dd>原列 103.2 J/cm²；辐照度和时长口径未能对齐，待核<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜方法 §2.3 与图 3</a></dd></div>
+<div><dt>对照怎么做</dt><dd>同款头盔，假刺激组关闭光刺激模式<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜方法 §2.3 与图 3</a></dd></div>
+<div><dt>观察指标</dt><dd>垂直和水平方向的双眼速度相关指标 VRx<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=4" target="_blank" rel="noopener">PDF 第 4 页｜表 1 及组间前后差比较</a></dd></div>
+<div><dt>测量时间</dt><dd>照射前及当次操作后<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜方法 §2.3 与图 3</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 表 1：水平 VRx 中位数主动组 0.772 → 0.943，假刺激组 0.759 → 0.748；个体水平 VRx 前后差的组间比较 p < 0.05。（[PDF 第 4 页｜表 1 及组间前后差比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC12380425/pdf/#page=4)）
+
+## 对实验设计有什么用
+
+以预先规定的眼动终点对照假刺激，并用独立灌注或电活动测量检验所设机制。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="trofimov-2025-eye-tracking"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

@@ -1,0 +1,59 @@
+---
+title: "连续照光后，3-back 表现提高，任务血氧为何下降？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Hu · 2023 · 健康人**
+
+Repeated Photobiomodulation Induced Reduction of Bilateral Cortical Hemodynamic Activation During a Working Memory Task in Healthy Older Adults
+
+*IEEE Journal of Biomedical and Health Informatics* · [DOI: 10.1109/jbhi.2023.3259069](https://doi.org/10.1109/jbhi.2023.3259069) · [阅读全文](https://doi.org/10.1109/jbhi.2023.3259069)
+
+阅读范围：正式全文文字、方法与图注。未独立核读补充材料。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=hu-2023-nback){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>61 名健康老年人，平均 64.74 岁。4 人因 fNIRS 信号质量排除，行为样本随访视和负荷变化。<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">图 1d、方法 II.A–B 与信号质量控制</a></dd></div>
+<div><dt>研究设计</dt><dd>同一队列先做假刺激基线，再连续 7 天真刺激。无同步重复假刺激影像组。<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">图 1d、方法 II.A–B 与信号质量控制</a></dd></div>
+<div><dt>波长</dt><dd>1064 nm<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">方法 II.B.1、图 1a、1c · 设备与位置</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>恒定输出，未另列脉冲频率或占空比<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">方法 II.B.1、图 1a、1c · 设备与位置</a></dd></div>
+<div><dt>照射位置</dt><dd>左侧背外侧前额叶，光斑中心 F3<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">方法 II.B.1、图 1a、1c · 设备与位置</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>250 mW/cm²，输出功率 3.4 W<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">方法 II.B.1、图 1a、1c · 设备与位置</a></dd></div>
+<div><dt>光斑</dt><dd>直径 4.16 cm，面积 13.6 cm²<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">方法 II.B.1、图 1a、1c · 设备与位置</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每次 12 分钟，第 1 至 7 天每天一次。未列逐人出勤次数。<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">方法 II.B.1、图 1a、1c · 设备与位置</a></dd></div>
+<div><dt>剂量</dt><dd>方法未单列能量密度，未报告本批次实测温升。<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">方法 II.B.1、图 1a、1c · 设备与位置</a></dd></div>
+<div><dt>对照怎么做</dt><dd>基线仅前 5 秒出光，随后关光。第 14、21、28 天仅随访。<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">图 1d、方法 II.A–B 与信号质量控制</a></dd></div>
+<div><dt>观察指标</dt><dd>任务态 fNIRS 氧合血红蛋白（HbO）和行为辨别力 d′。<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">方法中行为分析与图 6 · d′</a></dd></div>
+<div><dt>测量时间</dt><dd>基线、第 1 和第 7 天刺激后，以及第 14、21、28 天。<br><a href="https://doi.org/10.1109/jbhi.2023.3259069" target="_blank" rel="noopener">图 1d、方法 II.A–B 与信号质量控制</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 第 7 天相对假刺激基线，3-back 的 HbO 响应下降，左、右侧簇 p 分别为 0.044、0.014。1、2-back 未发现显著簇。（[图 4a–d、结果 III.C · 3-back 血氧](https://doi.org/10.1109/jbhi.2023.3259069)）
+- 第 1 天、第 7 天的 3-back 辨别力均高于基线，均 p < 0.001。两次比较共用基线。（[图 6a、结果 III.E · 3-back 行为](https://doi.org/10.1109/jbhi.2023.3259069)）
+
+## 对实验设计有什么用
+
+没有同样反复测试的假刺激影像组，练习对血氧的影响仍待分离。
+
+## 接着读
+
+- [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="hu-2023-nback"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

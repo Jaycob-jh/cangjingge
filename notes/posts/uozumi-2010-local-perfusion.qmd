@@ -1,0 +1,28 @@
+---
+doi: "10.1002/lsm.20938"
+title: "808 nm 照射后，小鼠靶区血流怎样变？"
+date: 2026-12-11
+categories: [经颅光刺激]
+description: "图 2 中，0.8、1.6 与 3.2 W/cm² 条件下照射侧血流分别增加 9.1%、30.4% 和 30.5%。"
+subtitle: "原文发表于 2010 年"
+---
+
+Uozumi 等 · *Lasers in Surgery and Medicine* · 馆藏正式全文，核对方法、图 1–4 和结果。PDF 印有 2010 年 7 月 15 日在线，Wiley 现页登记 7 月 20 日。
+
+## 怎么做
+
+在麻醉小鼠中，研究者向左侧半球照射 808 nm 连续激光，用激光多普勒扫描观察双侧皮层灌注。方法列出 0.8、1.6、3.2 W/cm² 三档，照射安排为 45 分钟，记录照射前及开始后 15、30、45 分钟。无照射对照也接受灌注和生理测量。
+
+## 结果怎么读
+
+图 1B–C 是照射前与第 15 分钟的灌注示例。图 2 的三档照射侧灌注增量分别为 9.1 ± 5.7%、30.4 ± 3.1% 和 30.5 ± 5.6%（均值 ± SD）。图中同时画出了对侧和无照射对照。1.6 与 3.2 W/cm² 报告的平均增量很接近，不能据此认定 1.6 W/cm² 是通用最优剂量。见印刷页 569。
+
+图 3 的热电偶示例在 1.1 W/cm²，报告近照射区温升约 0.8°C。摘要把 0.8°C 与 1.6 W/cm² 联系在一起。两处条件不同，保留图 3 所明示的档位，不能用这一点值给 1.6 W/cm² 灌注组做温升注释。见印刷页 569–570。
+
+## 对实验设计有什么用
+
+把照射侧、对侧和无照射对照分开，记录血压、呼吸和温度。这样才能区分靶区灌注、全身循环和照射伴随的变化。麻醉小鼠的局部血流结果只回答该模型中的观察。
+
+[期刊摘要](https://doi.org/10.1002/lsm.20938) · [PubMed（20662034）](https://pubmed.ncbi.nlm.nih.gov/20662034/) · [公开 PDF 第 2 页](https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2)
+
+[回到本期](../issues/2026-12-11-perfusion-neural-behavior.qmd) · [编辑笔记源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/uozumi-2010-local-perfusion.qmd)

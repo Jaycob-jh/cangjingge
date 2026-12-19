@@ -1,0 +1,21 @@
+---
+title: "照光后没那么困，和夜里少醒是一回事吗？"
+date: 2026-12-18
+categories: [认知与睡眠]
+description: "把即时困倦、整晚脑电与和假刺激相比的变化分开看。"
+---
+
+白天做完照光实验，受试者说自己更清醒。夜里用脑电一测，却可能醒得和过去一样多。哪一种结果能用来回答“睡眠有没有改善”？
+
+1. [Zhao 2022 · 多晚对照](../posts/zhao-2022-scd-sleep.qmd)　某一晚睡眠效率差异较大，多晚总体检验未见显著差异。
+2. [Zhang 2025 · 单次困倦](../posts/zhang-2025-acute-sleepiness.qmd)　脉冲组的即时困倦评分比连续光下降更多，实验没有测夜间睡眠。
+3. [Jia 2026 · 12 月 15 日正式发表](../posts/jia-2026-home-sleep-eeg.qmd#published-2026-12-18)　200 人试验的主动组内部有参数差异。校正后，主要的真、假刺激比较均未检出优势。本次核读正式摘要并更新原预印本笔记。
+4. [Kim 2021 · 任务 fMRI](../posts/kim-2021-insomnia-fmri.qmd)　主客观睡眠差异较大的失眠者，对失眠线索的脑反应更强。日记和客观记录应分别保留。
+
+## 下次试验怎么测
+
+先把入睡后清醒时间写成夜间主要指标，另记录同一晚的晨起感受和次日困倦。每个组都测同样的基线夜与干预夜，并保留假刺激组。先估计真、假刺激组相对基线变化的差，再比较不同频率的真刺激组。每晚单独检验时，说明时间点和多重比较规则。
+
+[睡眠问题页](../../research/questions/sleep-homeostasis.qmd) · [并排读两项全文研究](../../research/tpbm-compare.html?selected=zhao-2022-scd-sleep,zhang-2025-acute-sleepiness) · [睡眠专题](../../research/topic-sleep-light.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-18-sleepiness-versus-night-sleep.qmd)

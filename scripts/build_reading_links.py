@@ -160,7 +160,7 @@ def main():
     for doi, source in uncatalogued_public_dois(catalog, studies, notes):
         print(f'公开目录待补：{doi}（{source}）')
     index = compile_links(catalog, studies, questions, topics, notes, publications, members, identities)
-    render_archive(catalog, notes, studies, primary_doi, catalog_pmid)
+    render_archive(catalog, notes, studies, primary_doi, catalog_pmid, publications=publications)
     # Only public, rendered issues. Do not read external drafts or private notes.
     issues = []
     for page in sorted((ROOT / 'notes/issues').glob('*.qmd'), reverse=True):

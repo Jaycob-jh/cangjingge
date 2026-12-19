@@ -1,0 +1,28 @@
+---
+title: "抗氧化指标变了，迷宫成绩也会跟着变吗？"
+date: 2026-12-17
+categories: [经颅光刺激]
+doi: "10.1016/j.neurobiolaging.2017.06.025"
+description: "两档皮层剂量下，活性氧、ATP 和迷宫表现的变化不完全同步。"
+subtitle: "原文发表于 2017 年"
+---
+
+Salehpour 等 · 2017-07-06 在线发表 · 期刊全文，方法与图 3–7
+
+[Transcranial low-level laser therapy improves brain mitochondrial function and cognitive impairment in D-galactose-induced aging mice.](https://doi.org/10.1016/j.neurobiolaging.2017.06.025) · [PMID 28735143](https://pubmed.ncbi.nlm.nih.gov/28735143/)
+
+## 两种波长，各有两档剂量
+
+研究用 D-半乳糖诱导小鼠出现衰老样变化，分为关灯、660 nm 两档和 810 nm 两档，另设盐水对照。激光每周 3 次，持续 6 周。方法 §2.3 的 4 和 8 J/cm² 用离体毛皮和颅骨透射值折算到皮层，不能当作头皮剂量。
+
+## 图 4 和图 7 各回答什么
+
+图 4A 里，两个波长的 8 J/cm² 组比关灯模型组在目标象限待得更久（均 p < 0.05）。图 7C 的 ATP 组间差异也主要见于 8 J/cm²（均 p < 0.05）。图 7D 则在两档剂量都观察到活性氧减少（均 p < 0.01）。
+
+这说明一个组织指标有反应时，别的指标未必同步。若要检验线粒体变化是否解释记忆表现，需在同批动物中保留行为和组织读数，做剂量间直接比较。图 5A、B 给出了总探索时间和活动量，可先排查小鼠是否只是探索得更多。
+
+以上图表见原刊 144–147 页。
+
+[按问题读](../issues/2026-12-17-aging-memory-measures.qmd) · [文献记录](../../library/record.html?id=paper-3e7fd8a1a42870ea) · [剂量与疗程](../../research/topic-dose-course.qmd) · [参数卡](../../library/tpbm/salehpour-2017-aging-laser.qmd) · [注意与记忆](../../research/questions/cognition.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/salehpour-2017-aging-laser.qmd)

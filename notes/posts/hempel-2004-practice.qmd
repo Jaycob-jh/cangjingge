@@ -1,0 +1,30 @@
+---
+title: "只练习、不照光，额顶区的活动也会先升后降吗？"
+date: 2026-12-13
+categories: [fMRI 脑网络]
+doi: "10.1176/appi.ajp.161.4.745"
+description: "9 人每天练习，2-back 错误率从 6.9% 降到 1.3%，四周时为 1.4%。顶叶信号先升后降。"
+subtitle: "原文发表于 2004 年"
+---
+
+Hempel 等 · 正式版首发 2004-04-01 · [DOI 10.1176/appi.ajp.161.4.745](https://doi.org/10.1176/appi.ajp.161.4.745) · [PubMed 15056524](https://pubmed.ncbi.nlm.nih.gov/15056524/)
+
+[所属导读](../issues/2026-12-13-memory-practice.qmd) · [文献记录](../../library/record.html?id=paper-620a904dde41f88a)
+
+**研究对象与阅读范围**　9 名健康受试者。阅读正式版全文第 745–747 页，核对图 1 和结果段。[期刊排版 PDF 第 2 页](https://www.klinikum.uni-heidelberg.de/fileadmin/gerontopsychiatrie/pdf/pdf_054_2004_Hempel_Plasticity_of_Cortical.pdf#page=2)
+
+## 只练习，不给刺激
+
+受试者每天在电脑上两次练习空间 n-back，在开始、两周和四周时接受任务 fMRI。研究者用 2-back 与 0-back 的差异找出额顶区域，再看各次扫描的变化。这里量的是局部任务激活，研究没有估计两个区域之间的连接强度。
+
+## 图 1 要和错误率一起读
+
+结果段报告，2-back 平均错误率依次为 6.9%、1.3%、1.4%。从第二周到第四周，行为基本稳定。
+
+图 1 的右侧顶内沟及顶上小叶区域，2-back 激活先升后降，二次趋势 F(1, 8) = 9.96，p < 0.01。额叶并非所有同类检验都显著。只看后两次扫描，容易将信号回落解读为能力变差。
+
+## 对光刺激实验有什么用？
+
+这项小样本训练研究提示，单靠练习也能改变任务相关信号。光刺激试验可以增加中间测量，保留等量练习的假刺激组。fMRI 的 BOLD 与 fNIRS 的氧合血红蛋白来自不同测量，适合借鉴的是时间点和对照安排。
+
+[编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/hempel-2004-practice.qmd)

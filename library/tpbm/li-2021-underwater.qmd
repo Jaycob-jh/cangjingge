@@ -1,0 +1,57 @@
+---
+title: "创伤后照光，大鼠当场就会多探索吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Li · 2021（水下创伤） · 动物研究**
+
+Transcranial photobiomodulation prevents PTSD-like comorbidities in rats experiencing underwater trauma
+
+*Translational psychiatry* · [DOI: 10.1038/s41398-021-01389-5](https://doi.org/10.1038/s41398-021-01389-5) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/)
+
+阅读范围：期刊全文、方法、图 1、2、5 图注与结果。未独立核读补充材料。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=li-2021-underwater){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>成年雄性 SD 大鼠。长期行为组按游泳、创伤、创伤加光照顺序为 10、9、9 只，短期组各 8 只（图 2 图注）。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig2" target="_blank" rel="noopener">图 2F、H、K、L 与结果</a></dd></div>
+<div><dt>研究设计</dt><dd>独立队列。长期组在创伤及第 2–7 天游泳提醒后照光，短期组只在创伤后照光一次。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig1" target="_blank" rel="noopener">图 1A、B 与方法 Animals</a></dd></div>
+<div><dt>波长</dt><dd>808 nm 二极管激光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#:~:text=Under%20restraint%20in%20a%20plastic%20cone" target="_blank" rel="noopener">方法 · PBM treatment</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#:~:text=Under%20restraint%20in%20a%20plastic%20cone" target="_blank" rel="noopener">方法 · PBM treatment</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛后的头皮<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#:~:text=Under%20restraint%20in%20a%20plastic%20cone" target="_blank" rel="noopener">方法 · PBM treatment</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>25 mW/cm²，按方法原值保留<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#:~:text=Under%20restraint%20in%20a%20plastic%20cone" target="_blank" rel="noopener">方法 · PBM treatment</a></dd></div>
+<div><dt>光斑</dt><dd>圆形 1.5 cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#:~:text=Under%20restraint%20in%20a%20plastic%20cone" target="_blank" rel="noopener">方法 · PBM treatment</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每次 2 分钟，长期组每天 1 次，连续 7 天。图 1A 明说每只接受 7 次。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#:~:text=Under%20restraint%20in%20a%20plastic%20cone" target="_blank" rel="noopener">方法 · PBM treatment</a></dd></div>
+<div><dt>剂量</dt><dd>原文列 3 J/day，和面积、辐照度及时间相乘的结果不一致。未换写为 J/cm²。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#:~:text=Under%20restraint%20in%20a%20plastic%20cone" target="_blank" rel="noopener">方法 · PBM treatment</a></dd></div>
+<div><dt>对照怎么做</dt><dd>创伤后同样束缚 2 分钟但不照光，另有自由游泳组。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig1" target="_blank" rel="noopener">图 1A、B 与方法 Animals</a></dd></div>
+<div><dt>观察指标</dt><dd>开放臂停留时间、总入臂次数和强迫游泳不动时间。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig2" target="_blank" rel="noopener">图 2F、H、K、L 与结果</a></dd></div>
+<div><dt>测量时间</dt><dd>短期组 3 小时后开始测试，长期组第 21 天开始测试。<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig1" target="_blank" rel="noopener">图 1A、B 与方法 Animals</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 2F、H 中，长期照光组开放臂停留 19.14 秒，创伤对照组 7.02 秒（p = 0.006），三组总入臂次数相近。图 2K、L 短期未见光照优势。（[图 2F、H、K、L 与结果](https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig2)）
+- 图 5B、C 中，3 小时海马 ATP 高于创伤对照（p = 0.040），杏仁核未见对应差异。（[图 5A–C 与结果](https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig5)）
+
+## 对实验设计有什么用
+
+时点和照射次数同时改变。探索行为不能直接当作安全记忆。
+
+## 接着读
+
+- [应激后，行为改善一定伴随激素下降吗？](../../research/questions/stress-recovery.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="li-2021-underwater"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

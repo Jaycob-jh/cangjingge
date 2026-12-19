@@ -86,7 +86,7 @@ function notify(text) {
 
 export function basketButton(reference) {
   let id=validId(reference.id)?reference.id:'';
-  const button=control('暂存',async()=>{
+  const button=control('收藏',async()=>{
     button.disabled=true;
     try{
       if(!id){
@@ -95,18 +95,18 @@ export function basketButton(reference) {
       }
       if(!id)throw Error('这篇论文暂未匹配到文献库记录。');
       const current=saved(), had=current.includes(id);
-      if(!had&&current.length>=limit)throw Error('暂存篮已满，请先移除一条。');
+      if(!had&&current.length>=limit)throw Error('收藏已满，请先移除一篇文献。');
       save(had?current.filter(item=>item!==id):[...current,id]);
-      notify(had?'已从暂存篮移除。':'已加入暂存篮。');
+      notify(had?'已取消收藏。':'已收藏。');
       update(saved());
     }catch(error){notify(error.message);}
     finally{button.disabled=false;}
   },'basket-add');
   const update=ids=>{
     const active=Boolean(id&&ids.includes(id));
-    button.textContent=active?'已暂存':'暂存';
+    button.textContent=active?'已收藏':'收藏';
     button.setAttribute('aria-pressed',String(active));
-    button.setAttribute('aria-label',(active?'移除暂存':'暂存')+(reference.title?'：'+reference.title:'这篇文献'));
+    button.setAttribute('aria-label',(active?'取消收藏':'收藏')+(reference.title?'：'+reference.title:'这篇文献'));
   };
   update(saved());
   return Object.assign(button,{updateBasketState:update});
@@ -122,14 +122,15 @@ const comparePicks=new Set();
 
 function showList(data, ids) {
   content.replaceChildren();
+  if (!sharedIds) content.append(node('p','收藏保存在当前浏览器，可导出引用或选论文做对比。'));
   const records=ids.map(id=>data.records.get(id)).filter(Boolean);
   if (!records.length) {
-    content.append(node('p','暂存篮里还没有可显示的文献。'));
+    content.append(node('p','在论文旁点「收藏」，就能在这里找到它。'));
     return;
   }
   const toolbar=node('div',undefined,'basket-actions');
-  toolbar.append(control('下载 BibTeX',()=>downloadFile('藏经阁暂存文献.bib',records.map(bibtex).join('\n\n'))));
-  toolbar.append(control('下载 RIS',()=>downloadFile('藏经阁暂存文献.ris',ris(records))));
+  toolbar.append(control('下载 BibTeX',()=>downloadFile('藏经阁收藏文献.bib',records.map(bibtex).join('\n\n'))));
+  toolbar.append(control('下载 RIS',()=>downloadFile('藏经阁收藏文献.ris',ris(records))));
   toolbar.append(control('复制分享链接',async()=>{
     const url=new URL('library/',root);
     url.searchParams.set('saved',records.map(record=>record.id).join(','));
@@ -144,7 +145,7 @@ function showList(data, ids) {
     const merged=stableIds([...existing,...incoming]);
     const missed=incoming.filter(id=>!merged.includes(id)).length;
     save(merged);
-    notify(missed?'已存入可用条目，暂存篮已满，另有 '+missed+' 篇仍在分享列表。':'已将分享文献存入本机。');
+    notify(missed?'已存入可用条目，收藏文献已满，另有 '+missed+' 篇仍在分享列表。':'已将分享文献存入本机。');
   }));
   const compare=control('研究对比（0 / 5）',()=>{
     const url=new URL('research/tpbm-compare.html',root);
@@ -191,7 +192,7 @@ function showList(data, ids) {
 async function openBasket(ids=null) {
   sharedIds=ids;
   comparePicks.clear();
-  dialog.querySelector('h2').textContent=ids?'分享的文献':'文献暂存篮';
+  dialog.querySelector('h2').textContent=ids?'分享的文献':'收藏文献';
   content.replaceChildren(node('p','正在载入文献……'));
   dialog.append(message);
   message.textContent='';
@@ -207,17 +208,17 @@ export function mountBasket() {
   if(brand?.textContent.trim()==='藏经阁 Cangjingge'){
     brand.replaceChildren(node('span','藏经阁','brand-zh'),node('span',' Cangjingge','brand-english'));
   }
-  const trayButton=control('暂存篮',()=>openBasket(),'basket-toggle');
+  const trayButton=control('收藏文献',()=>openBasket(),'basket-toggle');
   dialog=node('dialog',undefined,'basket-dialog');
   dialog.setAttribute('aria-labelledby','basket-title');
   const header=node('header');
-  const title=node('h2','文献暂存篮');title.id='basket-title';
+  const title=node('h2','收藏文献');title.id='basket-title';
   header.append(title,control('关闭',()=>dialog.close()));
   content=node('div');
   dialog.append(header,content,message);
   document.body.append(dialog);navbar.prepend(trayButton);
   dialog.addEventListener('close',()=>document.body.append(message));
-  const toggleCount=ids=>{trayButton.dataset.count=ids.length;trayButton.textContent='暂存篮（'+ids.length+'）';};
+  const toggleCount=ids=>{trayButton.dataset.count=ids.length;trayButton.textContent='收藏文献（'+ids.length+'）';};
   listeners.add(toggleCount);listeners.add(syncButtons);refresh();
   document.body.append(message);
   const incoming=new URLSearchParams(location.search).get('saved');

@@ -1,0 +1,58 @@
+---
+title: "808 nm 照射后，小鼠靶区血流怎样变？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Uozumi · 2010 · 动物**
+
+Targeted increase in cerebral blood flow by transcranial near-infrared laser irradiation
+
+*Lasers in Surgery and Medicine* · [DOI: 10.1002/lsm.20938](https://doi.org/10.1002/lsm.20938) · [阅读全文](https://onlinelibrary.wiley.com/doi/10.1002/lsm.20938)
+
+阅读范围：馆藏正式全文，核对方法与关键图；公开引用为原刊位置。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=uozumi-2010-local-perfusion){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>麻醉小鼠；三个主动档位分别 n=6、9、6，无照射对照 n=9<br><a href="https://onlinelibrary.wiley.com/doi/10.1002/lsm.20938" target="_blank" rel="noopener">原刊方法｜印刷页 567；图 1</a></dd></div>
+<div><dt>研究设计</dt><dd>照射左半球；测照射侧、对侧，并与无照射组比较<br><a href="https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2" target="_blank" rel="noopener">公开方法页面｜PDF 第 2 页，印刷页 567</a></dd></div>
+<div><dt>波长</dt><dd>808 nm<br><a href="https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2" target="_blank" rel="noopener">公开方法页面｜PDF 第 2 页，印刷页 567</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续激光<br><a href="https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2" target="_blank" rel="noopener">公开方法页面｜PDF 第 2 页，印刷页 567</a></dd></div>
+<div><dt>照射位置</dt><dd>左侧，前囟后 2 mm、前囟左侧 3 mm<br><a href="https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2" target="_blank" rel="noopener">公开方法页面｜PDF 第 2 页，印刷页 567</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>分别为 0.8、1.6、3.2 W/cm²；三档为不同动物组<br><a href="https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2" target="_blank" rel="noopener">公开方法页面｜PDF 第 2 页，印刷页 567</a></dd></div>
+<div><dt>光斑</dt><dd>照射直径 3 mm<br><a href="https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2" target="_blank" rel="noopener">公开方法页面｜PDF 第 2 页，印刷页 567</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>灌注实验照射 45 分钟；照射前与开始后 15、30、45 分钟测量<br><a href="https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2" target="_blank" rel="noopener">公开方法页面｜PDF 第 2 页，印刷页 567</a></dd></div>
+<div><dt>剂量</dt><dd>灌注组原文报告辐照度及持续时间；此处不换算能量密度<br><a href="https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2" target="_blank" rel="noopener">公开方法页面｜PDF 第 2 页，印刷页 567</a></dd></div>
+<div><dt>对照怎么做</dt><dd>无照射，按同样程序测血流和生理状态<br><a href="https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2" target="_blank" rel="noopener">公开方法页面｜PDF 第 2 页，印刷页 567</a></dd></div>
+<div><dt>观察指标</dt><dd>激光多普勒局部皮层灌注；独立温度实验使用热电偶<br><a href="https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2" target="_blank" rel="noopener">公开方法页面｜PDF 第 2 页，印刷页 567</a></dd></div>
+<div><dt>测量时间</dt><dd>照射前及从开始算 15、30、45 分钟；见图 2<br><a href="https://onlinelibrary.wiley.com/doi/10.1002/lsm.20938" target="_blank" rel="noopener">原刊图 2｜印刷页 569</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 2：0.8、1.6、3.2 W/cm² 对应照射侧灌注变化 9.1 ± 5.7%、30.4 ± 3.1%、30.5 ± 5.6%（均值 ± SD）。图中同时给出对侧和无照射对照。（[原刊图 2｜印刷页 569](https://onlinelibrary.wiley.com/doi/10.1002/lsm.20938)）
+- 图 3 的 1.1 W/cm² 示例在近照射区域升温约 0.8°C。摘要与温度图给的档位不同。图 3 的数值不合并到 1.6 W/cm² 灌注组。（[原刊图 3｜印刷页 570](https://onlinelibrary.wiley.com/doi/10.1002/lsm.20938)）
+
+## 对实验设计有什么用
+
+灌注与测温为不同参数组。图 2 只能解释麻醉小鼠局部灌注，图 3 的热电偶读数按其独立档位记录。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="uozumi-2010-local-perfusion"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

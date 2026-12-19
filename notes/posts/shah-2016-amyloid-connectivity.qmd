@@ -1,0 +1,26 @@
+---
+title: "斑块还没形成，脑网络会先变吗？"
+date: 2026-12-16
+categories: [fMRI 脑网络]
+doi: "10.1016/j.jalz.2016.03.010"
+description: "两种转基因小鼠在斑块沉积前出现较高同步性，后期方向反转。"
+subtitle: "原文发表于 2016 年"
+---
+
+Shah 等 · 2016-04-21 首发 · 正式版摘要阅读
+
+[Early pathologic amyloid induces hypersynchrony of BOLD resting-state networks in transgenic mice and provides an early therapeutic window before amyloid plaque deposition.](https://doi.org/10.1016/j.jalz.2016.03.010) · [PMID 27107518](https://pubmed.ncbi.nlm.nih.gov/27107518/)
+
+## 先对齐动物的病程
+
+研究者纵向对 TG2576 和 PDAPP 两种转基因小鼠做静息态 fMRI，从淀粉样斑块沉积之前开始。两种模型早期的 BOLD 功能连接同步性偏高，后期偏低。摘要另报告，TG2576 早期接受 3D6 抗淀粉样蛋白抗体后，没有出现同样的过度同步表现。
+
+这里的 BOLD 同步性是脑区之间信号波动的相关性。方向随病程改变。仅在一个月龄扫描，很难判断信号变化是病程推移、额外干预，还是两者共同作用。摘要未提供图表与逐组效应量。
+
+## 借到光刺激实验中
+
+可以让照光组和对照组在开始干预前、结束后和随访时都做静息态成像。每次同时记录麻醉、呼吸与血管状态，再看网络变化是否与同月龄对照相比也有差异。Shah 操纵的是抗体条件，这套设计主要提供病程和无干预对照。
+
+[按问题读](../issues/2026-12-16-model-target-dose.qmd) · [文献记录](../../library/record.html?id=paper-82fc946d74b70763)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/shah-2016-amyloid-connectivity.qmd)

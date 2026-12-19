@@ -1,0 +1,57 @@
+---
+title: "光箱里的光强，能代表海马收到的光吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Ma · 2025 · 动物研究**
+
+Photobiomodulation mitigates blood-brain barrier disruption in APP/PS1 mouse model of Alzheimer's disease by activating the AMPK pathway
+
+*Alzheimer's research & therapy* · [DOI: 10.1186/s13195-025-01787-7](https://doi.org/10.1186/s13195-025-01787-7) · [阅读全文](https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf)
+
+阅读范围：正式版全文、主要图表与 2026 图 9 勘误。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=ma-2025-bbb){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>6 月龄雌性 C57BL/6J 和 APP/PS1 小鼠，三组各 6 只。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4" target="_blank" rel="noopener">图 1A、动物和细胞照射方法，PDF 第 4 页</a></dd></div>
+<div><dt>研究设计</dt><dd>APP/PS1 小鼠随机分为模型和照光组。野生型作参照。细胞实验单列。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4" target="_blank" rel="noopener">图 1A、动物和细胞照射方法，PDF 第 4 页</a></dd></div>
+<div><dt>波长</dt><dd>动物为 808 nm LED 阵列；细胞使用 808 nm 激光。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4" target="_blank" rel="noopener">图 1A、动物和细胞照射方法，PDF 第 4 页</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续出光。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4" target="_blank" rel="noopener">图 1A、动物和细胞照射方法，PDF 第 4 页</a></dd></div>
+<div><dt>照射位置</dt><dd>小鼠剃除头顶部毛发，在光箱内自由活动。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4" target="_blank" rel="noopener">图 1A、动物和细胞照射方法，PDF 第 4 页</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>动物研究报告 20 mW/cm²，来自光箱照射条件，未测逐只海马剂量。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4" target="_blank" rel="noopener">图 1A、动物和细胞照射方法，PDF 第 4 页</a></dd></div>
+<div><dt>光斑</dt><dd>动物为光箱均匀覆盖，未列单一光斑。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4" target="_blank" rel="noopener">图 1A、动物和细胞照射方法，PDF 第 4 页</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>动物每次 10 分钟，每天 08:00 和 20:00 各一次，连续 42 天。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4" target="_blank" rel="noopener">图 1A、动物和细胞照射方法，PDF 第 4 页</a></dd></div>
+<div><dt>剂量</dt><dd>方法未给出海马内剂量。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4" target="_blank" rel="noopener">图 1A、动物和细胞照射方法，PDF 第 4 页</a></dd></div>
+<div><dt>对照怎么做</dt><dd>模型组没有光疗，未另见对照组同步剃毛及光箱暴露细节。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=4" target="_blank" rel="noopener">图 1A、动物和细胞照射方法，PDF 第 4 页</a></dd></div>
+<div><dt>观察指标</dt><dd>伊文思蓝渗出、结构 MRI、神经组织观察，另看迷宫和新物体识别。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=10" target="_blank" rel="noopener">图 2D，PDF 第 10 页；图注第 9 页</a></dd></div>
+<div><dt>测量时间</dt><dd>42 天干预后行为测量，再取组织。<br><a href="https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=5" target="_blank" rel="noopener">图 1（第 5 页）与水迷宫结果（第 8 页）</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 2D 伊文思蓝柱高约为模型组 2.4、照光组 1.8 μg/mL。近似值读自柱图，用于比较组织染料渗出。 图注每组 n = 3。（[图 2D，PDF 第 10 页；图注第 9 页](https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=10)）
+- 图 1 水迷宫到平台时间缩短，探测期的平台穿越次数与目标象限时长则主要呈趋势。（[图 1（第 5 页）与水迷宫结果（第 8 页）](https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=5)）
+
+## 对实验设计有什么用
+
+染料渗出测血脑屏障，结构 MRI 测体积。体外 AMPK 的图 9 部分面板已勘误，以新版为准。
+
+## 接着读
+
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="ma-2025-bbb"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

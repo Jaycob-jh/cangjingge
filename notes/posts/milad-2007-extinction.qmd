@@ -1,0 +1,28 @@
+---
+title: "隔天还记得安全，前额叶和海马怎样一起活动？"
+date: 2026-12-14
+categories: [fMRI 脑网络]
+doi: "10.1016/j.biopsych.2006.10.011"
+description: "用接受过和没接受过消退训练的两种线索做对照，再看皮肤电反应和功能连接。"
+subtitle: "原文发表于 2007 年"
+---
+
+Milad 等 · 2007-01-09 网络首发 · 正式全文阅读，重点看第 450–452 页。
+
+[Recall of fear extinction in humans activates the ventromedial prefrontal cortex and hippocampus in concert.](https://doi.org/10.1016/j.biopsych.2006.10.011) · [PMID 17217927](https://pubmed.ncbi.nlm.nih.gov/17217927/)
+
+## 给安全记忆找一个对照
+
+17 人入组，3 人因技术问题排除。14 名健康参与者完成两天的恐惧条件化和消退任务。研究用皮肤电反应记录条件性反应，同时用事件相关 fMRI 比较两种信号。一种已经通过消退训练学会了安全，另一种没有经历消退。
+
+[图 4A、B（第 451 页）](https://md.rcm.upr.edu/wp-content/uploads/sites/52/2016/07/Milad-et-al.-2007a.pdf#page=6) 看第二天每种线索最初 4 次。已消退线索引起的皮肤电反应更小，正文报告 t(13) = 3.12，p < 0.01。腹内侧前额叶和海马的信号差主要来自未消退条件下信号下降。只看组图中哪边更亮，容易漏掉这一点。
+
+[图 5（第 452 页）](https://md.rcm.upr.edu/wp-content/uploads/sites/52/2016/07/Milad-et-al.-2007a.pdf#page=7) 比较不同参与者的任务反应。以前额叶为种子，海马一个位置的反应与它相关（r = 0.94）。样本只有 14 人，连接分析采用未校正阈值。这个相关系数不能解释成每个人两个脑区的时间序列同步程度，也不能确定信息流向。
+
+## 用在光刺激研究里
+
+可以在真、假刺激组内分别算出两种信号的皮肤电差，再比较组间差异。若两种信号引起的反应一起下降，就要考虑一般唤醒水平降低。原研究未施加光刺激，能借用的是对照设计。
+
+[按问题读 · 当场放松，还是记住了安全？](../issues/2026-12-14-fear-recall.qmd) · [文献记录](../../library/record.html?id=paper-d9398fcda39103e6)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/milad-2007-extinction.qmd)

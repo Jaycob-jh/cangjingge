@@ -1,0 +1,56 @@
+---
+title: "Castaño-Castaño 2024｜额骨厚度能预测有多少光穿过去吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Castaño-Castaño · 2024 · 离体组织**
+
+Dosimetry in cranial photobiomodulation therapy: effect of cranial thickness and bone density
+
+*Lasers in Medical Science* · [DOI: 10.1007/s10103-024-04024-z](https://doi.org/10.1007/s10103-024-04024-z) · [阅读全文](https://d-nb.info/1362978051/34)
+
+阅读范围：正式版公开存档 PDF 全文、图 3–4 与结果正文。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=castano-2024-cranial-dosimetry){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>25 具成人离体颅盖骨，Fp1/Fp2 各取一块，共 50 块。<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>研究设计</dt><dd>把同一人左右额眶上方标本放在支架上，用不同连续激光二极管照射，再用光功率计测穿过骨片的功率。分别考察骨厚和骨密度与透射功率的关联。<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>波长</dt><dd>810 / 830 / 1064 nm（所列为重点核对值）<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续激光<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>照射位置</dt><dd>Fp1/Fp2 颅骨标本<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>光功率计直接读取穿骨功率；各激光器输出不同<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>光斑</dt><dd>未提取为独立可比项<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>单次测量；未当作治疗疗程<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>剂量</dt><dd>此卡比较光传输；未登记治疗剂量<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>对照怎么做</dt><dd>各波长分别拟合厚度与密度；双侧来源<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>观察指标</dt><dd>穿透相关光信号<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+<div><dt>测量时间</dt><dd>即时测量，无临床随访<br><a href="https://d-nb.info/1362978051/34#page=3" target="_blank" rel="noopener">原文方法与实验设置</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 3–4 及结果正文中，810 nm 骨厚的对数模型 R²=0.144，p=0.007，骨密度模型 R²=0.008，p=0.522。1064 nm 骨厚模型 R²=0.349。局部骨厚与读数有关系，个体预测仍有相当大的误差。原文不同段落对个别二极管标称波长写法不一致，本条只使用能对应到方法与图的波段。（[原文结果与图表](https://d-nb.info/1362978051/34#page=5)）
+
+## 对实验设计有什么用
+
+一个部位、一个参数的组平均趋势不足以验证个体模型。样本来自两侧、同一捐献者的配对关系，在重新分析时应保留。
+
+## 接着读
+
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="castano-2024-cranial-dosimetry"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

@@ -1,0 +1,26 @@
+---
+title: "照光后立即清醒一些，能说明晚上睡得更好吗？"
+date: 2026-12-18
+categories: [经颅光刺激]
+doi: "10.1002/jbio.70004"
+description: "24 名健康男性的单次试验只测了醒着时的困倦评分和脑电。"
+subtitle: "原文发表于 2025 年"
+---
+
+Zhang 等 · 2025-03-18 首发 · 期刊排版版全文，方法、表 2 与图 6A
+
+[Advanced Intervention Effects of Pulsed and Steady Transcranial Photobiomodulation on Sleep, Mood, and EEG Signal Regulation](https://doi.org/10.1002/jbio.70004) · [PMID 40101768](https://pubmed.ncbi.nlm.nih.gov/40101768/)
+
+## 清醒时，脉冲和连续光怎样比
+
+24 名健康男性随机进入连续光、脉冲光、关灯假刺激三组，每组 8 人。右前额照 630 nm，时间 10 分钟。表 2 和方法列脉冲 500 Hz、占空比 0.5%。两种真刺激在方法里都报告为平均 95 mW/cm²，峰值没有单列。
+
+## KSS 下降说明当时更清醒
+
+[图 6A 与 §3.1](https://doi.org/10.1002/jbio.70004)比较照光前后 Karolinska 困倦量表。作者报告脉冲组评分降幅大于连续光组（p < 0.01）。这项量表对的是当时有多困。脑电记录也在清醒实验过程中，没有夜间分期或整晚清醒时间。
+
+如果研究目标同时包括白天清醒和睡眠，分别预先定义指标。在干预后当场问有多困，再用独立的夜间记录看睡了多久、醒了多久，避开两种量纲之间的推断。
+
+[按问题读](../issues/2026-12-18-sleepiness-versus-night-sleep.qmd) · [文献记录](../../library/record.html?id=paper-265ad4497bf3cd21) · [参数卡](../../library/tpbm/zhang-2025-acute-sleepiness.qmd) · [睡眠专题](../../research/topic-sleep-light.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/zhang-2025-acute-sleepiness.qmd)

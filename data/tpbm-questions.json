@@ -199,7 +199,11 @@
       "liu-2026-neonatal-hypoxia",
       "blanco-2017-executive-wcst",
       "oron-2006-stroke-function",
-      "wider-2023-cardiac-arrest"
+      "wider-2023-cardiac-arrest",
+      "shahdadian-2024-physiology-direction",
+      "trofimov-2025-eye-tracking",
+      "uozumi-2010-local-perfusion",
+      "zaizar-2023-fear"
     ],
     "evidence": [
       {
@@ -308,6 +312,42 @@
         "sources": [
           "temp"
         ]
+      },
+      {
+        "study": "shahdadian-2024-physiology-direction",
+        "heading": "照光后，额区血氧、代谢光谱与脑电的联系会重排吗？",
+        "text": "图 6A：左额主动相对于同侧假刺激，同侧 0.005–0.02 Hz 中 HbO → EEG β 与 CCO → EEG β 有向耦合增大，HbO 与 CCO 双向耦合减弱（配对检验，FDR 校正 p < 0.05）。",
+        "sources": [
+          "p",
+          "r"
+        ]
+      },
+      {
+        "study": "trofimov-2025-eye-tracking",
+        "heading": "一次额颞光刺激能改变双眼运动协调吗？",
+        "text": "表 1：水平 VRx 中位数主动组 0.772 → 0.943，假刺激组 0.759 → 0.748；个体水平 VRx 前后差的组间比较 p < 0.05。",
+        "sources": [
+          "p",
+          "r"
+        ]
+      },
+      {
+        "study": "uozumi-2010-local-perfusion",
+        "heading": "灌注档位和测温档位分开读",
+        "text": "图 3 的 1.1 W/cm² 示例在近照射区域升温约 0.8°C。摘要与温度图给的档位不同。图 3 的数值不合并到 1.6 W/cm² 灌注组。",
+        "sources": [
+          "p",
+          "r",
+          "t"
+        ]
+      },
+      {
+        "study": "zaizar-2023-fear",
+        "heading": "假刺激也出光吗？",
+        "text": "每周期出光 5 秒模拟热感。5 秒的能量密度不能代表整次累计剂量。",
+        "sources": [
+          "m"
+        ]
       }
     ],
     "takeaways": [
@@ -349,7 +389,11 @@
       "wang-2019-eeg-rhythms",
       "chaudhari-2023-pvt-repeated",
       "li-2026-resting-dose-drift",
-      "lee-2025-tbi-crossover"
+      "lee-2025-tbi-crossover",
+      "shahdadian-2024-physiology-direction",
+      "trofimov-2025-eye-tracking",
+      "uozumi-2010-local-perfusion",
+      "hu-2023-nback"
     ],
     "evidence": [
       {
@@ -533,6 +577,43 @@
           "r",
           "f"
         ]
+      },
+      {
+        "study": "shahdadian-2024-physiology-direction",
+        "heading": "照光后，额区血氧、代谢光谱与脑电的联系会重排吗？",
+        "text": "图 6A：左额主动相对于同侧假刺激，同侧 0.005–0.02 Hz 中 HbO → EEG β 与 CCO → EEG β 有向耦合增大，HbO 与 CCO 双向耦合减弱（配对检验，FDR 校正 p < 0.05）。",
+        "sources": [
+          "p",
+          "r"
+        ]
+      },
+      {
+        "study": "trofimov-2025-eye-tracking",
+        "heading": "一次额颞光刺激能改变双眼运动协调吗？",
+        "text": "表 1：水平 VRx 中位数主动组 0.772 → 0.943，假刺激组 0.759 → 0.748；个体水平 VRx 前后差的组间比较 p < 0.05。",
+        "sources": [
+          "p",
+          "r"
+        ]
+      },
+      {
+        "study": "uozumi-2010-local-perfusion",
+        "heading": "灌注档位和测温档位分开读",
+        "text": "图 2：0.8、1.6、3.2 W/cm² 对应照射侧灌注变化 9.1 ± 5.7%、30.4 ± 3.1%、30.5 ± 5.6%（均值 ± SD）。图中同时给出对侧和无照射对照。",
+        "sources": [
+          "p",
+          "r",
+          "t"
+        ]
+      },
+      {
+        "study": "hu-2023-nback",
+        "heading": "行为改善，任务血氧却下降",
+        "text": "图 4 显示第 7 天 3-back 的双侧 HbO 下降。没有平行假刺激影像队列，无法分离练习与照光的贡献。",
+        "sources": [
+          "r",
+          "l"
+        ]
       }
     ],
     "takeaways": [
@@ -570,7 +651,10 @@
       "lee-2025-tbi-crossover",
       "cao-2025-head-abdomen",
       "blanco-2017-executive-wcst",
-      "shahdadian-2022"
+      "shahdadian-2022",
+      "hu-2023-nback",
+      "salehpour-2017-aging-laser",
+      "cardoso-2021-aged-signaling"
     ],
     "evidence": [
       {
@@ -778,6 +862,34 @@
           "r",
           "r2"
         ]
+      },
+      {
+        "study": "hu-2023-nback",
+        "heading": "辨别目标时有没有减少误按？",
+        "text": "图 6a 用命中和虚报计算 d′。3-back 第 1 和第 7 天都比基线高，两次显著不代表七天胜过一天。",
+        "sources": [
+          "m",
+          "r2"
+        ]
+      },
+      {
+        "study": "salehpour-2017-aging-laser",
+        "heading": "迷宫成绩和线粒体指标是否同步？",
+        "text": "4 J/cm² 可影响 ROS，ATP 和探测期行为的清楚差异主要见于 8 J/cm²。需要同批动物和剂量间直接比较来验证联系。",
+        "sources": [
+          "m",
+          "b",
+          "r"
+        ]
+      },
+      {
+        "study": "cardoso-2021-aged-signaling",
+        "heading": "海马 Akt 活化后，论文有没有测记忆？",
+        "text": "小样本中检测到海马蛋白信号变化。文中没有年轻对照和记忆行为测量，不能据此估计记忆改变。",
+        "sources": [
+          "m",
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -820,7 +932,8 @@
       "chen-2025-tbi-led",
       "blivet-2022-head-abdomen",
       "berman-2017-dementia-helmet",
-      "santos-2019-parkinson-walking"
+      "santos-2019-parkinson-walking",
+      "hu-2023-nback"
     ],
     "evidence": [
       {
@@ -1074,6 +1187,16 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "hu-2023-nback",
+        "heading": "把刺激日和随访日分开",
+        "text": "第 1 至 7 天每天照射，之后三次随访只测任务。比较第 7 天与基线还混有重复测验影响。",
+        "sources": [
+          "d",
+          "r2",
+          "l"
+        ]
       }
     ],
     "takeaways": [
@@ -1101,7 +1224,14 @@
       "sleep-aging-2025",
       "stevens-2024-transmitted-dose",
       "johnstone-2014-head-body",
-      "wider-2023-cardiac-arrest"
+      "wider-2023-cardiac-arrest",
+      "lapchak-2015-cross-species-skull",
+      "castano-2024-cranial-dosimetry",
+      "wang-2026-optical-detector-calibration",
+      "purushothuman-2014-ad",
+      "ma-2025-bbb",
+      "cao-2026-target-dose",
+      "athari-2026-dose-synaptic-memory"
     ],
     "evidence": [
       {
@@ -1230,6 +1360,67 @@
           "p",
           "temp"
         ]
+      },
+      {
+        "study": "lapchak-2015-cross-species-skull",
+        "heading": "Lapchak 2015｜颅骨透过率能从小鼠搬到人吗？",
+        "text": "表 1 在颅骨入射 700 mW/cm² 时给出干燥小鼠、大鼠和兔的平均透射率 40.10%、21.24%、11.36%。人干骨两个位置约 4.18% 与 4.24%（表 3）。图 7A、C 的相关方向为负，摘要对方向的表述与图 7 数字不一致，所以以图 7 的系数为准。",
+        "sources": [
+          "m",
+          "r"
+        ]
+      },
+      {
+        "study": "castano-2024-cranial-dosimetry",
+        "heading": "Castaño-Castaño 2024｜额骨厚度能预测有多少光穿过去吗？",
+        "text": "图 3–4 及结果正文中，810 nm 骨厚的对数模型 R²=0.144，p=0.007，骨密度模型 R²=0.008，p=0.522。1064 nm 骨厚模型 R²=0.349。局部骨厚与读数有关系，个体预测仍有相当大的误差。原文不同段落对个别二极管标称波长写法不一致，本条只使用能对应到方法与图的波段。",
+        "sources": [
+          "m",
+          "r"
+        ]
+      },
+      {
+        "study": "wang-2026-optical-detector-calibration",
+        "heading": "Wang 2026｜同一束光，光电二极管和光纤探头为何差这么多？",
+        "text": "图 2 和表 1 对应接收几何。作者校正后估算直接探测信号约是光纤的 8.6 倍。表 2 的 1 mm 和 8 mm 平均透射率分别为 15.7% 和 0.6%，已纳入该装置相关修正。表 3 将 265 和 892 mW/cm² 标为峰值，与正文 3.2 的平均值标法冲突，所以没有把表 3 的深部绝对值录成已核峰值。",
+        "sources": [
+          "m",
+          "r"
+        ]
+      },
+      {
+        "study": "purushothuman-2014-ad",
+        "heading": "先分清头皮剂量与透射",
+        "text": "头上每次 4 J/cm²。约 2.5% 是另用 C57BL/6 毛皮和颅骨测出的皮层透射估计。",
+        "sources": [
+          "m"
+        ]
+      },
+      {
+        "study": "ma-2025-bbb",
+        "heading": "光箱读数怎样落到动物？",
+        "text": "动物在光箱内自由移动，20 mW/cm²为设备照射条件。海马暴露不能直接从这个读数推出。",
+        "sources": [
+          "m",
+          "r"
+        ]
+      },
+      {
+        "study": "cao-2026-target-dose",
+        "heading": "从靶区反推表面输出",
+        "text": "只有 810 连续光前额叶和 1060 脉冲海马两个方案正式进行反校准。活体探头支持衰减趋势，不能校准所有组的绝对剂量。",
+        "sources": [
+          "m",
+          "d"
+        ]
+      },
+      {
+        "study": "athari-2026-dose-synaptic-memory",
+        "heading": "表面剂量和估算皮层剂量怎样配对？",
+        "text": "方法列 26.7、53.3、106.7 J/cm² 入射表面剂量，对应估算皮层约 8、16、32 J/cm²。三个时长分别为 5、10、20 秒。31% 透射为估算参数。",
+        "sources": [
+          "p"
+        ]
       }
     ],
     "takeaways": [
@@ -1249,7 +1440,9 @@
       "mehdizadeh-2025",
       "salehpour-2018-sleep-deprivation",
       "semyachkina-2023-sleep-drainage",
-      "li-2026-resting-dose-drift"
+      "li-2026-resting-dose-drift",
+      "zhao-2022-scd-sleep",
+      "zhang-2025-acute-sleepiness"
     ],
     "evidence": [
       {
@@ -1319,6 +1512,24 @@
           "m",
           "p"
         ]
+      },
+      {
+        "study": "zhao-2022-scd-sleep",
+        "heading": "第五晚睡眠效率差异，和多晚总体差异是两回事",
+        "text": "多晚总体检验和某一晚的组间读数检验不同问题。应预先规定主比较，给探索性单晚比较标明范围。",
+        "sources": [
+          "m",
+          "r"
+        ]
+      },
+      {
+        "study": "zhang-2025-acute-sleepiness",
+        "heading": "照光后立即不困，测的是清醒感",
+        "text": "夜间入睡后清醒时间与清醒时自评困倦应分别设指标。一次试验不能提供多晚睡眠结果。",
+        "sources": [
+          "m",
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1335,7 +1546,8 @@
     "studies": [
       "meynaghizadeh-2019-stress-mb",
       "li-2021-stress-memory-atp",
-      "mazaheri-2026-stress-melatonin"
+      "mazaheri-2026-stress-melatonin",
+      "li-2021-underwater"
     ],
     "evidence": [
       {
@@ -1364,6 +1576,16 @@
           "g",
           "r",
           "i"
+        ]
+      },
+      {
+        "study": "li-2021-underwater",
+        "heading": "代谢和行为变化同步吗？",
+        "text": "单次照光后 3 小时，海马 ATP 有组间差异，开放臂行为尚未见优势。研究未用这两个指标测量激素。",
+        "sources": [
+          "d",
+          "a",
+          "r"
         ]
       }
     ],
@@ -1582,7 +1804,8 @@
       "blivet-2022-head-abdomen",
       "cao-2025-head-abdomen",
       "disner-2016-attention-training",
-      "barrett-2025-icbt-add-on"
+      "barrett-2025-icbt-add-on",
+      "zaizar-2023-fear"
     ],
     "evidence": [
       {
@@ -1634,6 +1857,15 @@
         "heading": "加光照的差异能维持到停照之后吗？",
         "text": "图 2：照射期主动组抑郁分更低，d = 0.80，未校正 p = 0.016；停照期 p = 0.079。",
         "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "zaizar-2023-fear",
+        "heading": "暴露训练后加光有没有额外优势？",
+        "text": "比较同样接受暴露训练的两组。两个测后时点均未检出真刺激优于假刺激（均 p > 0.36）。",
+        "sources": [
+          "d",
           "r"
         ]
       }
@@ -1790,6 +2022,58 @@
     "takeaways": [
       "安排年龄匹配的对照，用同一只动物配对行为、连接和组织结果。",
       "预先明确比较的是峰值还是时间平均辐照度，单列冷却方案。"
+    ]
+  },
+  {
+    "id": "autism-social-outcomes",
+    "title": "孤独症量表总分下降，孩子和别人的互动也变多了吗？",
+    "intro": "把综合评分、社交分项和实际互动次数分开看。",
+    "answer": "这三项研究没有直接给出日常主动互动增加了几次。早期试验把嗜睡与社交退缩放在同一个分项。后来的随机试验报告综合评分差，开放研究则列出人际关系分项。要知道孩子是否更常主动交流，还要在同样长的观察时间内直接计数。",
+    "studies": [
+      "leisman-2018-autism",
+      "fradkin-2024-asd",
+      "fradkin-2025-asd"
+    ],
+    "evidence": [
+      {
+        "study": "leisman-2018-autism",
+        "heading": "一项里放了两种表现",
+        "text": "这个分项同时测嗜睡和社交退缩。表 16 的 −9.29 分是激光组自身的变化。",
+        "sources": [
+          "d",
+          "m",
+          "r",
+          "t"
+        ]
+      },
+      {
+        "study": "fradkin-2024-asd",
+        "heading": "先扣掉假刺激组的变化",
+        "text": "表 3 的 7.23 分是两组变化之差，不能用它替代社交分项。",
+        "sources": [
+          "m",
+          "p",
+          "r",
+          "a"
+        ]
+      },
+      {
+        "study": "fradkin-2025-asd",
+        "heading": "逐人看人际关系分项",
+        "text": "表 4 把分项按儿童列出，有人这一项没有变。表 3 的 6.77 分是单组前后差。",
+        "sources": [
+          "m",
+          "r",
+          "t",
+          "a",
+          "e"
+        ]
+      }
+    ],
+    "takeaways": [
+      "先选清楚主要指标。总分会随多种行为一起变，单独报告预先选定的社交指标。",
+      "让不知道分组的观察者，在同样时长的录像里分别数主动发起和回应。",
+      "比较真、假刺激两组的变化。两篇论文登记号相同，核实样本关系前不合并人数。"
     ]
   }
 ]

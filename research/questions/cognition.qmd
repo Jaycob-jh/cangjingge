@@ -146,6 +146,24 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/shahdadian-2022.qmd) · [方法·实验流程](https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edes2-2) · [图 4·EEG功率](https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edef4) · [图 5·全局网络指标](https://pmc.ncbi.nlm.nih.gov/articles/PMC9795815/#jneac9edef5)
 
+### Hu · 2023：辨别目标时有没有减少误按？
+
+图 6a 用命中和虚报计算 d′。3-back 第 1 和第 7 天都比基线高，两次显著不代表七天胜过一天。
+
+[研究参数与结果](../../library/tpbm/hu-2023-nback.qmd) · [方法中行为分析与图 6 · d′](https://doi.org/10.1109/jbhi.2023.3259069) · [图 6a、结果 III.E · 3-back 行为](https://doi.org/10.1109/jbhi.2023.3259069)
+
+### Salehpour · 2017：迷宫成绩和线粒体指标是否同步？
+
+4 J/cm² 可影响 ROS，ATP 和探测期行为的清楚差异主要见于 8 J/cm²。需要同批动物和剂量间直接比较来验证联系。
+
+[研究参数与结果](../../library/tpbm/salehpour-2017-aging-laser.qmd) · [方法 §2.2–2.3，第 141 页](https://doi.org/10.1016/j.neurobiolaging.2017.06.025) · [图 4–5，第 144–145 页](https://doi.org/10.1016/j.neurobiolaging.2017.06.025) · [图 7，第 147 页；结果 §3.4–3.7](https://doi.org/10.1016/j.neurobiolaging.2017.06.025)
+
+### Cardoso · 2021：海马 Akt 活化后，论文有没有测记忆？
+
+小样本中检测到海马蛋白信号变化。文中没有年轻对照和记忆行为测量，不能据此估计记忆改变。
+
+[研究参数与结果](../../library/tpbm/cardoso-2021-aged-signaling.qmd) · [方法 Laser and Control Protocol](https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed) · [图 2，海马蛋白表达和活化](https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#F2)
+
 ## 做实验时看什么
 
 - 预先选定一个主要行为指标，避免看完结果再挑任务。
@@ -178,5 +196,8 @@ toc: true
 - [Cao · 2025：同样的光照在头部或腹部，小鼠的水迷宫表现一样吗？](../../library/tpbm/cao-2025-head-abdomen.qmd)
 - [Blanco · 2015/2017：照光后少犯错，是规则切换变好了吗？](../../library/tpbm/blanco-2017-executive-wcst.qmd)
 - [Shahdadian · 2022：脑电功率增加时，网络效率也一定增加吗？](../../library/tpbm/shahdadian-2022.qmd)
+- [Hu · 2023：连续照光后，3-back 表现提高，任务血氧为何下降？](../../library/tpbm/hu-2023-nback.qmd)
+- [Salehpour · 2017：迷宫成绩和线粒体指标是否同步？](../../library/tpbm/salehpour-2017-aging-laser.qmd)
+- [Cardoso · 2021：海马 Akt 活化后，论文有没有测记忆？](../../library/tpbm/cardoso-2021-aged-signaling.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

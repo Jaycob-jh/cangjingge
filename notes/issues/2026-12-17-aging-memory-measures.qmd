@@ -1,0 +1,23 @@
+---
+title: "老龄脑照光后有反应，怎样知道记忆真的变好了？"
+date: 2026-12-17
+categories: [认知与睡眠]
+description: "三项光刺激研究对照任务 fMRI，拆开线粒体、海马信号和记忆行为。"
+---
+
+如果照光后海马信号增强，但受试者还是容易混淆相似的物体，这算记忆改善吗？要回答这个问题，实验可以在同一批受试者或动物身上，同时测成功辨别了多少次，以及哪些脑指标跟着改变。
+
+1. [Salehpour 2017 · 行为和线粒体一起测](../posts/salehpour-2017-aging-laser.qmd)　两档剂量都降低活性氧，ATP 和探测期行为的差异主要见于较高剂量。
+2. [Cardoso 2021 · 自然老龄大鼠](../posts/cardoso-2021-aged-signaling.qmd)　照光组海马 Akt 活化较高。这个实验给出了一个可复测的组织指标，记忆仍需另加行为测量。
+3. [Jiao 2026 · 12 月 10 日新上线](../posts/jiao-2026-aging-translational.qmd)　成人组两种波长照射后相对基线都有改善，直接比较未检出差异。随后小鼠实验用 808 nm 测了行为和海马突触。当前核到摘要。
+4. [Reagh 2018 · 任务 fMRI](../posts/reagh-2018-discrimination.qmd)　老年组中 DG/CA3 反应越高，相似物体辨别反而越差。正常识别和辨别相似物体要分别看。
+
+## 怎样避免把练习算成光刺激的收益
+
+在同一任务中混排旧目标和相似干扰项，用不同刺激集做前后测。把延迟测试的相似物体正确拒绝率定为主要指标，另记反应时与普通识别率。随机设置匹配的假刺激；若跨两种波长，交叉顺序要平衡，报告波长间的直接差及置信区间。
+
+动物实验可让同一只动物完成行为任务后取材。只看到蛋白或突触变化时，报告到这一层即可。想检验它是否解释行为改善，要用同批动物配对读数，并另加能操纵该通路的条件。
+
+[查看认知问题页](../../research/questions/cognition.qmd) · [并排对比两篇全文研究](../../research/tpbm-compare.html?selected=salehpour-2017-aging-laser,cardoso-2021-aged-signaling) · [剂量与疗程](../../research/topic-dose-course.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-17-aging-memory-measures.qmd)

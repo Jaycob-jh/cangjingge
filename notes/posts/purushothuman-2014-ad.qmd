@@ -1,0 +1,28 @@
+---
+title: "头部表面收到 4 J/cm²，脑内收到多少？"
+date: 2026-12-16
+categories: [经颅光刺激]
+doi: "10.1186/alzrt232"
+description: "670 nm LED 照射四周，研究者另用小鼠毛皮和颅骨估算透射。"
+subtitle: "原文发表于 2014 年"
+---
+
+Purushothuman 等 · 2014-01-03 首发 · 正式全文、方法与图 6
+
+[Photobiomodulation with near infrared light mitigates Alzheimer's disease-related pathology in cerebral cortex - evidence from two transgenic mouse models](https://doi.org/10.1186/alzrt232) · [PMID 24387311](https://pubmed.ncbi.nlm.nih.gov/24387311/)
+
+## 从剂量的量在哪里读起
+
+研究在 K3 和 APP/PS1 两种转基因小鼠上分别做实验。APP/PS1 系列每组 6 只。照光组用 670 nm LED 从头部上方照射，每次 90 秒，每周 5 天，持续 4 周。两类对照都按同样方式束缚并放置设备，设备保持关闭。[方法第 2 页](https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2)
+
+作者报告单次 4 J/cm²、四周累计 80 J/cm²。另一项测量用 C57BL/6 小鼠的毛皮和颅骨估算皮层透射约 2.5%。这项读数有助于判断衰减量级，但不能确定 APP/PS1 小鼠海马每次接收的剂量。
+
+## 斑块减少出现在哪里
+
+图 6A、D 比较 APP/PS1 照光组和模型对照组。以 4G8 抗体染色读数为准，作者报告新皮层斑块负担下降超过 40%，海马下降超过 70%。组织取样时间相同，两个脑区的数值各自和模型组比较。[图 6，第 10 页](https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=10)
+
+如果想把组织变化和认知挂钩，需要同一批动物的行为测试。本文没有报告这项配对。复现实验时，先写清表面剂量、透射估计和组织取样位置，再对齐三个位置；否则 4 J/cm² 很容易出现在不同的物理量口径下。
+
+[按问题读](../issues/2026-12-16-model-target-dose.qmd) · [文献记录](../../library/record.html?id=paper-e7d63f88150ca05f) · [参数卡](../../library/tpbm/purushothuman-2014-ad.qmd) · [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/purushothuman-2014-ad.qmd)

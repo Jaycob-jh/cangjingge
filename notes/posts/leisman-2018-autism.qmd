@@ -1,0 +1,28 @@
+---
+title: "嗜睡和社交退缩合计少了 9 分，哪一项变了？"
+date: 2026-12-15
+categories: [经颅光刺激]
+doi: "10.1007/5584_2018_234"
+description: "早期 40 人试验将嗜睡与社交退缩合在一项，对照组也用了红光。"
+subtitle: "原文发表于 2018 年"
+---
+
+Leisman 等 · 2018-06-29 首发 · 原始研究章节 · 正式版全文阅读
+
+[Effects of Low-Level Laser Therapy in Autism Spectrum Disorder.](https://doi.org/10.1007/5584_2018_234) · [PMID 29956199](https://pubmed.ncbi.nlm.nih.gov/29956199/)
+
+## 先看对照组拿到什么
+
+[方法第 3–4 页](https://pbmtherapyclinic.co.uk/wp-content/uploads/2024/03/PBMT-ASD-leisman18.pdf#page=3) 写明纳入年龄为 5–17 岁，实际参加的 40 人为 5–16 岁。21 人接受 635 nm 脉冲激光，19 人用同波长红色 LED。照射在颅底和颞部，每次 5 分钟，4 周共 8 次。作者称所有人均按方案完成，未逐人列出出勤表。
+
+LED 也出光，功率未列。这个设计比较两种设备条件，不能单凭结果分离脉冲、光源和实际剂量的作用。
+
+## 表 16 的两个变化值
+
+[第 9 页表 15、16](https://pbmtherapyclinic.co.uk/wp-content/uploads/2024/03/PBMT-ASD-leisman18.pdf#page=9) 看异常行为量表 ABC 的嗜睡与社交退缩分项。第 4 周，激光组均分从 23.1 降至 13.8。表 16 给出的未调整变化为 −9.29 分，LED 组为 +0.05 分。两组的变化分别列出，不能把 −9.29 当成组间差。
+
+这个分项把嗜睡和社交退缩合在一起。孩子清醒的时间变长，也可能使分数降低。下一次可以把清醒时间、主动发起互动的次数和对他人邀请的回应分别记录。
+
+[按问题读](../issues/2026-12-15-autism-social-outcomes.qmd) · [文献记录](../../library/record.html?id=paper-5155623fae7ec122) · [参数卡](../../library/tpbm/leisman-2018-autism.qmd) · [三项研究对比](../../research/questions/autism-social-outcomes.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/leisman-2018-autism.qmd)

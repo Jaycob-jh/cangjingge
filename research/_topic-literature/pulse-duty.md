@@ -8,8 +8,16 @@
 <div id="topic-updates" data-topic-watch="pulse-duty"></div>
 <section class="topic-bibliography" aria-label="脉冲频率与占空比相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">23 篇论文</p>
+<p data-topic-count aria-live="polite">33 篇论文</p>
 <div class="topic-papers">
+<article id="paper-2f272cba38b6350400a0" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
+<p>2026 · Jia H; Liu S; Li Z · Brain Stimulation</p>
+<p class="topic-doi">10.1016/j.brs.2026.103282</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-0ecf066803bf908e">查看书目</a> · <a href="../notes/posts/jia-2026-home-sleep-eeg.html">论文笔记</a>
+</p>
+</article>
 <article id="paper-26e511b03ee613f10154" class="topic-paper">
 <h3><a href="https://doi.org/10.1186/s12984-026-02122-3">A specific transcranial near-infrared stimulation parameter combination targeting the motor cortex improves cortical excitability and hemodynamics</a></h3>
 <p>2026 · Xiaowei Ma; Li Liu; Ruijing Liang · Journal of NeuroEngineering and Rehabilitation</p>
@@ -67,6 +75,22 @@
 <a href="../library/record.html?id=paper-51ed3821c9ed3edc">查看书目</a>
 </p>
 </article>
+<article id="paper-faf860eb9aa6f12111ff" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/lsm.70140">Quantifying 808 nm Laser Penetration in Live Mouse Brain: A Comparison of Photodiode and Fiber Probe Methods for Transcranial Photobiomodulation Dosimetry</a></h3>
+<p>2026 · Wang Y; Wang J; Hu R · Lasers in surgery and medicine</p>
+<p class="topic-doi">10.1002/lsm.70140</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-ec4492f3ada221d6">查看书目</a> · <a href="../notes/posts/wang-2026-optical-detector-calibration.html">论文笔记</a> · <a href="../library/tpbm/wang-2026-optical-detector-calibration.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2026-optical-detector-calibration">加入对比</a>
+</p>
+</article>
+<article id="paper-7ab1a674811164c03e9e" class="topic-paper">
+<h3><a href="https://doi.org/10.1186/s12967-026-08734-6">Target-area dosimetry-guided photobiomodulation improves pathology and cognitive function in APPswe/PS1dE9 mice</a></h3>
+<p>2026 · Cao S; Chen Y; Li J · Journal of translational medicine</p>
+<p class="topic-doi">10.1186/s12967-026-08734-6</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-f0f099ff3a079db2">查看书目</a> · <a href="../notes/posts/cao-2026-target-dose.html">论文笔记</a> · <a href="../library/tpbm/cao-2026-target-dose.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cao-2026-target-dose">加入对比</a>
+</p>
+</article>
 <article id="paper-5f9ec3b63b93154d94b6" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurot.2026.e00937">The effectiveness of transcranial photobiomodulation therapy (tPBM) and transauricular vagus nerve stimulation (taVNS) on reducing alcohol craving.</a></h3>
 <p>2026 · Kwon M; Park M; Kim M · Neurotherapeutics</p>
@@ -84,6 +108,38 @@
 <a href="../library/record.html?id=paper-f36e48d7daf7351f">查看书目</a> · <a href="../notes/posts/zhang-2026-810-reversal-learning.html">论文笔记</a>
 </p>
 </article>
+<article id="paper-075c83df29b06a1431cb" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/jbio.70004">Advanced Intervention Effects of Pulsed and Steady Transcranial Photobiomodulation on Sleep, Mood, and EEG Signal Regulation</a></h3>
+<p>2025 · Zhang X; Miao X; Jiang H · Journal of biophotonics</p>
+<p class="topic-doi">10.1002/jbio.70004</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-265ad4497bf3cd21">查看书目</a> · <a href="../notes/posts/zhang-2025-acute-sleepiness.html">论文笔记</a> · <a href="../library/tpbm/zhang-2025-acute-sleepiness.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhang-2025-acute-sleepiness">加入对比</a>
+</p>
+</article>
+<article id="paper-7cfc5809162003ec589c" class="topic-paper">
+<h3><a href="https://doi.org/10.3389/frcha.2025.1477839">Transcranial photobiomodulation for reducing symptoms of autism spectrum disorder and modulating brain electrophysiology in children aged 2-7: an open label study</a></h3>
+<p>2025 · Fradkin Y; Anguera JA; Simon AJ · Frontiers in child and adolescent psychiatry</p>
+<p class="topic-doi">10.3389/frcha.2025.1477839</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-e490295d40417b27">查看书目</a> · <a href="../notes/posts/fradkin-2025-asd.html">论文笔记</a> · <a href="../library/tpbm/fradkin-2025-asd.html">参数与图表</a> · <a href="tpbm-compare.html?selected=fradkin-2025-asd">加入对比</a>
+</p>
+</article>
+<article id="paper-e2b9fdab8ecd913bbfe5" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.jad.2024.03.075">Brain-gut photobiomodulation restores cognitive alterations in chronically stressed mice through the regulation of Sirt1 and neuroinflammation.</a></h3>
+<p>2024 · Sancho-Balsells A; Borràs-Pernas S; Flotta F · Journal of affective disorders</p>
+<p class="topic-doi">10.1016/j.jad.2024.03.075</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-3d6c2ed5a4c36eb4">查看书目</a>
+</p>
+</article>
+<article id="paper-cf5aaf6e069d3ce02235" class="topic-paper">
+<h3><a href="https://doi.org/10.1111/jnc.16145">Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.</a></h3>
+<p>2024 · Lau AA; Jin K; Beard H · Journal of neurochemistry</p>
+<p class="topic-doi">10.1111/jnc.16145</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-947238c1e6bc4286">查看书目</a>
+</p>
+</article>
 <article id="paper-f1e5897162cd354407ed" class="topic-paper">
 <h3><a href="https://doi.org/10.1364/boe.505618">Technology of the photobiostimulation of the brain&#x27;s drainage system during sleep for improvement of learning and memory in male mice</a></h3>
 <p>2024 · O. Semyachkina-Glushkovskaya; I. Fedosov; A. Zaikin · Biomed Opt Express</p>
@@ -99,6 +155,14 @@
 <p class="topic-doi">10.1089/pho.2023.0178</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-5f037dc858180369">查看书目</a> · <a href="../library/tpbm/johnson-2024-rhae-neuromuscular.html">参数与图表</a> · <a href="tpbm-compare.html?selected=johnson-2024-rhae-neuromuscular">加入对比</a>
+</p>
+</article>
+<article id="paper-791b8fbbda0d32ccd39c" class="topic-paper">
+<h3><a href="https://doi.org/10.3389/fneur.2024.1221193">Transcranial photobiomodulation in children aged 2-6 years: a randomized sham-controlled clinical trial assessing safety, efficacy, and impact on autism spectrum disorder symptoms and brain electrophysiology</a></h3>
+<p>2024 · Y. Fradkin; L. De Taboada; M. Naeser · Front Neurol</p>
+<p class="topic-doi">10.3389/fneur.2024.1221193</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-401cf986d5fb97e1">查看书目</a> · <a href="../notes/posts/fradkin-2024-asd.html">论文笔记</a> · <a href="../library/tpbm/fradkin-2024-asd.html">参数与图表</a> · <a href="tpbm-compare.html?selected=fradkin-2024-asd">加入对比</a>
 </p>
 </article>
 <article id="paper-0de95fed8e5887e66ff1" class="topic-paper">
@@ -134,6 +198,14 @@
 <a href="../library/record.html?id=paper-a1a42ae6efb39e79">查看书目</a> · <a href="../library/tpbm/zomorrodi-2019.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zomorrodi-2019">加入对比</a>
 </p>
 </article>
+<article id="paper-f3e41659b4497e4c5e3c" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/5584_2018_234">Effects of Low-Level Laser Therapy in Autism Spectrum Disorder.</a></h3>
+<p>2018 · Leisman G; Machado C; Machado Y · Advances in experimental medicine and biology</p>
+<p class="topic-doi">10.1007/5584_2018_234</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-5155623fae7ec122">查看书目</a> · <a href="../notes/posts/leisman-2018-autism.html">论文笔记</a> · <a href="../library/tpbm/leisman-2018-autism.html">参数与图表</a> · <a href="tpbm-compare.html?selected=leisman-2018-autism">加入对比</a>
+</p>
+</article>
 <article id="paper-351a408b059531ee4ceb" class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.jbo.23.12.120901">Review of light parameters and photobiomodulation efficacy: dive into complexity</a></h3>
 <p>2018 · R. Zein; W. Selting; M. R. Hamblin · J Biomed Opt</p>
@@ -160,6 +232,14 @@
 <a href="../library/record.html?id=paper-da1787330e75729d">查看书目</a> · <a href="../notes/posts/berman-2017-dementia-helmet.html">论文笔记</a> · <a href="../library/tpbm/berman-2017-dementia-helmet.html">参数与图表</a> · <a href="tpbm-compare.html?selected=berman-2017-dementia-helmet">加入对比</a>
 </p>
 <p>头盔 LED 原文列 10 Hz、50% 占空比，阵列与总数描述有出入。</p>
+</article>
+<article id="paper-93198c25db4a49050764" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.neurobiolaging.2017.06.025">Transcranial low-level laser therapy improves brain mitochondrial function and cognitive impairment in D-galactose-induced aging mice.</a></h3>
+<p>2017 · Farzad Salehpour; Nahid Ahmadian; Seyed Hossein Rasta · Neurobiology of aging</p>
+<p class="topic-doi">10.1016/j.neurobiolaging.2017.06.025</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-3e7fd8a1a42870ea">查看书目</a> · <a href="../notes/posts/salehpour-2017-aging-laser.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2017-aging-laser.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2017-aging-laser">加入对比</a>
+</p>
 </article>
 <article id="paper-518dc219cc3ddce65bec" class="topic-paper">
 <h3><a href="https://doi.org/10.1089/neu.2011.2062">Near infrared transcranial laser therapy applied at various modes to mice following traumatic brain injury significantly reduces long-term neurological deficits.</a></h3>

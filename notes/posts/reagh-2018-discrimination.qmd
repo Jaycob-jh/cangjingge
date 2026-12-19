@@ -1,0 +1,26 @@
+---
+title: "海马活动越强，越能辨出两个相似物体吗？"
+date: 2026-12-17
+categories: [fMRI 脑网络]
+doi: "10.1016/j.neuron.2018.01.039"
+description: "老年组的齿状回与 CA3 反应较强，但相似物体辨别表现较差。"
+subtitle: "原文发表于 2018 年"
+---
+
+Reagh 等 · 2018 年《Neuron》正式刊载 · PMC 作者稿全文，方法与图 1、4、5、7
+
+[Functional Imbalance of Anterolateral Entorhinal Cortex and Hippocampal Dentate/CA3 Underlies Age-Related Object Pattern Separation Deficits](https://doi.org/10.1016/j.neuron.2018.01.039) · [PMID 29518359](https://pubmed.ncbi.nlm.nih.gov/29518359/)
+
+## 从“见过没”到“是不是同一个”
+
+20 名年轻成人和 20 名老年成人完成任务 fMRI。测试中既有见过的目标，也有相似但不同的物体或位置。图 1C 中两组辨认旧目标无明显差异，辨别相似干扰项时差异才更明显。
+
+[图 4–5](https://pmc.ncbi.nlm.nih.gov/articles/PMC5937538/#F5) 显示老年组左侧 DG/CA3 活动较高。老年组内，这两个区合并后的活动越强，物体干扰项的正确拒绝率反而越低（图 5A，r = −0.454，p = 0.044）。外侧前部内嗅皮层的活动与正确率正相关（图 5C，r = 0.46）。图 7 报告任务响应在参与者间的区域相关，不能用来判断哪一区驱动了另一区。
+
+## 怎样借到光刺激设计
+
+可以分别报告普通识别、相似物体辨别和反应时，再预先规定感兴趣的脑区与方向。比较真、假刺激后的行为变化，才能判断高 BOLD 是伴随表现改善，还是随任务变难而升高。本文没有施加光刺激。
+
+[按问题读](../issues/2026-12-17-aging-memory-measures.qmd) · [文献记录](../../library/record.html?id=paper-d8cde33580f75fcc)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/reagh-2018-discrimination.qmd)

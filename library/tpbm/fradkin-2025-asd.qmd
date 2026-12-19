@@ -1,0 +1,58 @@
+---
+title: "总分下降的孩子，人际关系分项也都变了吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Fradkin · 2025 · 患者**
+
+Transcranial photobiomodulation for reducing symptoms of autism spectrum disorder and modulating brain electrophysiology in children aged 2-7: an open label study
+
+*Frontiers in child and adolescent psychiatry* · [DOI: 10.3389/frcha.2025.1477839](https://doi.org/10.3389/frcha.2025.1477839) · [阅读全文](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf)
+
+阅读范围：正式版全文，页码按 PDF 顺序。两项报告共用注册号 NCT04660552，样本关系待核。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=fradkin-2025-asd){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>2–7 岁，正文 25 人入组、3 人退出、22 人完成。摘要写 23 人。<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=4" target="_blank" rel="noopener">PDF 第 4 页，入组流程及表 3</a></dd></div>
+<div><dt>研究设计</dt><dd>单组开放研究，无平行对照。<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=4" target="_blank" rel="noopener">PDF 第 4 页，入组流程及表 3</a></dd></div>
+<div><dt>波长</dt><dd>850 nm，6 枚 LED<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=3" target="_blank" rel="noopener">PDF 第 3 页，图 1 与递增方案</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>40 Hz 脉冲，占空比未见报告。<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=3" target="_blank" rel="noopener">PDF 第 3 页，图 1 与递增方案</a></dd></div>
+<div><dt>照射位置</dt><dd>覆盖前额、枕部、语言相关区域及默认网络部分节点。<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=3" target="_blank" rel="noopener">PDF 第 3 页，图 1 与递增方案</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>每枚 LED 最大光功率 150 mW，未列平均辐照度。<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=3" target="_blank" rel="noopener">PDF 第 3 页，图 1 与递增方案</a></dd></div>
+<div><dt>光斑</dt><dd>未报告单点面积。<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=3" target="_blank" rel="noopener">PDF 第 3 页，图 1 与递增方案</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>方法写两周递增，从 2 分钟开始，耐受后每次增加 2 分钟，最多 12 分钟。之后每周 2 次、8 周。<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=3" target="_blank" rel="noopener">PDF 第 3 页，图 1 与递增方案</a></dd></div>
+<div><dt>剂量</dt><dd>未见每次实测能量密度。<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=3" target="_blank" rel="noopener">PDF 第 3 页，图 1 与递增方案</a></dd></div>
+<div><dt>对照怎么做</dt><dd>无假刺激组。<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=4" target="_blank" rel="noopener">PDF 第 4 页，入组流程及表 3</a></dd></div>
+<div><dt>观察指标</dt><dd>CARS-2 分项，按儿童分别列出。<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=5" target="_blank" rel="noopener">PDF 第 5 页，表 4</a></dd></div>
+<div><dt>测量时间</dt><dd>干预前后评定，照射后尝试记录 EEG。<br><a href="https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=3" target="_blank" rel="noopener">PDF 第 3 页，图 1 与递增方案</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 表 3 总分均值从 36.45 到 29.68，平均下降 6.77 分（95% CI 5.36–8.19）。（[PDF 第 4 页，入组流程及表 3](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=4)）
+- 逐列核对表 4，22 人中有 6 人的人际关系分项未变，16 人下降。（[PDF 第 5 页，表 4](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=5)）
+- 图 3 的 δ 功率变化与量表改善相关（r = −0.59），无法从单组相关确定因果。（[PDF 第 7 页，图 3](https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1477839/pdf#page=7)）
+
+## 对实验设计有什么用
+
+摘要写 10 周，正文还出现 8 周。按阶段描述，不推算总次数。
+
+## 接着读
+
+- [孤独症量表总分下降，孩子和别人的互动也变多了吗？](../../research/questions/autism-social-outcomes.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="fradkin-2025-asd"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

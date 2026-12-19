@@ -1,0 +1,26 @@
+---
+title: "808 nm 和 1064 nm 都比基线好，能选出一个更好吗？"
+date: 2026-12-17
+categories: [经颅光刺激]
+doi: "10.1016/j.expneurol.2026.116165"
+description: "人群交叉试验没有检出波长间行为差异，小鼠实验只进一步检验了 808 nm。"
+subtitle: "原文发表于 2026 年"
+---
+
+Jiao 等 · 2026-12-10 在线首发 · 2027 年卷期 · 摘要阅读
+
+[Transcranial near-infrared irradiation rescues hippocampal synaptic plasticity and restores prefrontal PRPF31/ACTL6B expression in age-related cognitive decline](https://doi.org/10.1016/j.expneurol.2026.116165) · [PMID 43166789](https://pubmed.ncbi.nlm.nih.gov/43166789/)
+
+## 两段实验各比较什么
+
+30 名健康中老年成人分别接受 808 和 1064 nm 左侧背外侧前额叶照射，两次间隔至少 24 小时。摘要报告两种波长后 Corsi 空间广度的多项指标相对基线改善，直接比较两种波长时，校正后均未检出差异（p ≥ 0.148）。fNIRS 连接与任务血氧的结果也没有通过多重比较校正。这里的 fNIRS 是测量，不能当作额外刺激条件。
+
+作者随后在 24 月龄雄性小鼠中选用 808 nm 做 14 天干预。摘要报告新物体辨认、Y 迷宫和离体海马 CA1 长时程增强均有变化。动物阶段没有给出两波长之间的头对头比较。
+
+## 下一步怎么把问题拆开
+
+成人阶段先用假刺激或重复基线估计练习效应，再做波长间直接比较。动物阶段若要判断候选蛋白是否参与改变，应加能操纵这些蛋白的条件。摘要只提供结果方向和部分统计，组别参数、原图与实际照射次数留待全文核查。
+
+[按问题读](../issues/2026-12-17-aging-memory-measures.qmd) · [文献记录](../../library/record.html?id=paper-88519a6bb3f0c11d) · [剂量与疗程](../../research/topic-dose-course.qmd)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/jiao-2026-aging-translational.qmd)

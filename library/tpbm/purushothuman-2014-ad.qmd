@@ -1,0 +1,56 @@
+---
+title: "头皮收到 4 J/cm²，皮层也收到这么多吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Purushothuman · 2014 · 动物研究**
+
+Photobiomodulation with near infrared light mitigates Alzheimer's disease-related pathology in cerebral cortex - evidence from two transgenic mouse models
+
+*Alzheimer's research & therapy* · [DOI: 10.1186/alzrt232](https://doi.org/10.1186/alzrt232) · [阅读全文](https://link.springer.com/content/pdf/10.1186/alzrt232.pdf)
+
+阅读范围：正式版全文与图 6。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=purushothuman-2014-ad){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>K3 小鼠 5 月龄，APP/PS1 小鼠 7 月龄。APP/PS1 系列各组 6 只。<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2" target="_blank" rel="noopener">方法，PDF 第 2 页</a></dd></div>
+<div><dt>研究设计</dt><dd>两套实验独立进行。各含野生型关灯、模型关灯和模型照光。<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2" target="_blank" rel="noopener">方法，PDF 第 2 页</a></dd></div>
+<div><dt>波长</dt><dd>670 nm LED<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2" target="_blank" rel="noopener">方法，PDF 第 2 页</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>未列频率与占空比。<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2" target="_blank" rel="noopener">方法，PDF 第 2 页</a></dd></div>
+<div><dt>照射位置</dt><dd>LED 在头上方 1–2 cm。<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2" target="_blank" rel="noopener">方法，PDF 第 2 页</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>方法给出能量密度及时间。另用 C57BL/6 毛皮与颅骨测透射，估计约 2.5% 到达皮层。<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2" target="_blank" rel="noopener">方法，PDF 第 2 页</a></dd></div>
+<div><dt>光斑</dt><dd>未报告光斑面积。<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2" target="_blank" rel="noopener">方法，PDF 第 2 页</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每次 90 秒，每周 5 天，连续 4 周。<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2" target="_blank" rel="noopener">方法，PDF 第 2 页</a></dd></div>
+<div><dt>剂量</dt><dd>每次 4 J/cm²，四周报告累计 80 J/cm²。皮层剂量不按这两个数填写。<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2" target="_blank" rel="noopener">方法，PDF 第 2 页</a></dd></div>
+<div><dt>对照怎么做</dt><dd>同样束缚及放置设备但关灯。没有野生型照光组。作者称设备不发热，未给出测温读数。<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=2" target="_blank" rel="noopener">方法，PDF 第 2 页</a></dd></div>
+<div><dt>观察指标</dt><dd>APP/PS1 系列用 4G8 染色量化斑块负担。K3 系列另测 tau。<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=10" target="_blank" rel="noopener">图 6，PDF 第 10 页；结果见第 8 页</a></dd></div>
+<div><dt>测量时间</dt><dd>疗程后组织学取材。<br><a href="https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=10" target="_blank" rel="noopener">图 6，PDF 第 10 页；结果见第 8 页</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 6A、D，APP/PS1 照光组比模型对照组新皮层 Aβ 斑块负担降低逾 40%，海马降低逾 70%（正文比较 p < 0.001 和 p < 0.01）。（[图 6，PDF 第 10 页；结果见第 8 页](https://link.springer.com/content/pdf/10.1186/alzrt232.pdf#page=10)）
+
+## 对实验设计有什么用
+
+两种动物模型测的是不同病理，文中没有同批行为测量。毛皮和颅骨的透射估计不能替代靶区实测。
+
+## 接着读
+
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="purushothuman-2014-ad"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

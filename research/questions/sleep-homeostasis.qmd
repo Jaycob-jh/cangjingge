@@ -56,6 +56,18 @@ Fz 校正后 δ 功率，主动组 46.44、假刺激组 80.33 μV²（p < 0.001�
 
 [研究参数与结果](../../library/tpbm/li-2026-resting-dose-drift.qmd) · [图2·实验1的IAPF变化差](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig2) · [图4·等能量条件及合并101人](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig4) · [图5·wPLI、慢波与峰频漂移](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig5) · [方法·参与者、tPBM和分段](https://link.springer.com/article/10.1007/s12264-026-01754-8#Sec2) · [图1·三个独立实验及条件](https://link.springer.com/article/10.1007/s12264-026-01754-8#Fig1)
 
+### Zhao · 2022：第五晚睡眠效率差异，和多晚总体差异是两回事
+
+多晚总体检验和某一晚的组间读数检验不同问题。应预先规定主比较，给探索性单晚比较标明范围。
+
+[研究参数与结果](../../library/tpbm/zhao-2022-scd-sleep.qmd) · [方法，印刷页 1583–1584](https://doi.org/10.3233/jad-215715) · [图 1、睡眠结果和表 2，印刷页 1584–1585](https://doi.org/10.3233/jad-215715)
+
+### Zhang · 2025：照光后立即不困，测的是清醒感
+
+夜间入睡后清醒时间与清醒时自评困倦应分别设指标。一次试验不能提供多晚睡眠结果。
+
+[研究参数与结果](../../library/tpbm/zhang-2025-acute-sleepiness.qmd) · [方法 §2.2、2.3.5 与表 2，PDF 第 3–5 页](https://doi.org/10.1002/jbio.70004) · [图 6A 与 §3.1，PDF 第 6 页附近](https://doi.org/10.1002/jbio.70004)
+
 ## 做实验时看什么
 
 - 提前约定主要睡眠终点，把主观量表、体动推算和脑电分期分别解释。
@@ -70,5 +82,7 @@ Fz 校正后 δ 功率，主动组 46.44、假刺激组 80.33 μV²（p < 0.001�
 - [Salehpour · 2018：睡眠被剥夺时，照光能保住记忆吗？](../../library/tpbm/salehpour-2018-sleep-deprivation.qmd)
 - [Semyachkina-Glushkovskaya · 2023/2024：在睡眠和清醒时照光，学习和脑排液的变化一样吗？](../../library/tpbm/semyachkina-2023-sleep-drainage.qmd)
 - [Li · 2026：照光是在提高α功率，还是减慢静息漂移？](../../library/tpbm/li-2026-resting-dose-drift.qmd)
+- [Zhao · 2022：第五晚睡眠效率差异，和多晚总体差异是两回事](../../library/tpbm/zhao-2022-scd-sleep.qmd)
+- [Zhang · 2025：照光后立即不困，测的是清醒感](../../library/tpbm/zhang-2025-acute-sleepiness.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

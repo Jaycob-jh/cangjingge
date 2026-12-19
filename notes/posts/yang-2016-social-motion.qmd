@@ -1,0 +1,28 @@
+---
+title: "看到一组光点像人在动，脑反应能预测社交变化吗？"
+date: 2026-12-15
+categories: [fMRI 脑网络]
+doi: "10.1038/tp.2016.213"
+description: "20 名儿童接受行为训练。用完整人形动作和打乱的动作作对照，研究者比较了训练前的脑反应。"
+subtitle: "原文发表于 2016 年"
+---
+
+Yang 等 · 2016-11-15 首发 · 正式版全文阅读
+
+[Brain responses to biological motion predict treatment outcome in young children with autism.](https://doi.org/10.1038/tp.2016.213) · [PMID 27845779](https://pubmed.ncbi.nlm.nih.gov/27845779/)
+
+## 同样是光点，为什么还要打乱一次
+
+20 名孤独症儿童在训练前完成任务 fMRI。屏幕上的 16 个点标出人体主要关节的位置。播放时能看出一个人在活动，打乱后就很难看出完整人形。比较两种画面的脑反应，有助于区分对生物运动的反应和一般视觉运动反应。这里的光点是视觉任务材料，研究没有施加经颅光刺激。
+
+随后儿童接受 16 周关键反应训练。家长填写的社会反应量表 SRS 原始总分均值从 80.65 降至 65.85，见[图 1](https://www.nature.com/articles/tp2016213#Fig1)。
+
+## 表 2 中，哪种预测最容易高估
+
+[图 2 和表 2](https://www.nature.com/articles/tp2016213#Tab2) 列出与量表变化相关的四簇脑区，涉及社会知觉、注意等功能。以这些区域建模，留一法得到的预测值与实际变化相关 r = 0.85，用全脑则为 0.16。
+
+四簇区域先通过这批儿童的行为结果筛出。留一法并未提供独立队列的验证。借用到光刺激研究时，可预先确定感兴趣区，或在每轮训练集内重新选区。还要检验同一信号能否预测真刺激相对假刺激的额外变化。
+
+[按问题读](../issues/2026-12-15-autism-social-outcomes.qmd) · [文献记录](../../library/record.html?id=paper-4648c5dd6adab836)
+
+[编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/yang-2016-social-motion.qmd)

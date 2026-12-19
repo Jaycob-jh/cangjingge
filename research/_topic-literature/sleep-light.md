@@ -8,8 +8,16 @@
 <div id="topic-updates" data-topic-watch="sleep-light"></div>
 <section class="topic-bibliography" aria-label="睡眠与光刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">24 篇论文</p>
+<p data-topic-count aria-live="polite">26 篇论文</p>
 <div class="topic-papers">
+<article id="paper-2f272cba38b6350400a0" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
+<p>2026 · Jia H; Liu S; Li Z · Brain Stimulation</p>
+<p class="topic-doi">10.1016/j.brs.2026.103282</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-0ecf066803bf908e">查看书目</a> · <a href="../notes/posts/jia-2026-home-sleep-eeg.html">论文笔记</a>
+</p>
+</article>
 <article id="paper-876df65bd55d4c3d8f84" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s12264-026-01754-8">Dose-Dependent Stabilization of Resting-State Neural Dynamics by Transcranial Photobiomodulation</a></h3>
 <p>2026 · Yiwen Li; Yiyang Wang; Xuye Yuan · Neuroscience Bulletin</p>
@@ -77,6 +85,14 @@
 <p class="topic-doi">10.1097/htr.0000000000001203</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-09ce92fd93b9f4c9">查看书目</a>
+</p>
+</article>
+<article id="paper-075c83df29b06a1431cb" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/jbio.70004">Advanced Intervention Effects of Pulsed and Steady Transcranial Photobiomodulation on Sleep, Mood, and EEG Signal Regulation</a></h3>
+<p>2025 · Zhang X; Miao X; Jiang H · Journal of biophotonics</p>
+<p class="topic-doi">10.1002/jbio.70004</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-265ad4497bf3cd21">查看书目</a> · <a href="../notes/posts/zhang-2025-acute-sleepiness.html">论文笔记</a> · <a href="../library/tpbm/zhang-2025-acute-sleepiness.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhang-2025-acute-sleepiness">加入对比</a>
 </p>
 </article>
 <article id="paper-7909680894a4feb54f24" class="topic-paper">
@@ -161,7 +177,7 @@
 <p>2022 · X. Zhao; W. Du; J. Jiang · J Alzheimers Dis</p>
 <p class="topic-doi">10.3233/jad-215715</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-bc5dc2bfc1faa338">查看书目</a>
+<a href="../library/record.html?id=paper-bc5dc2bfc1faa338">查看书目</a> · <a href="../notes/posts/zhao-2022-scd-sleep.html">论文笔记</a> · <a href="../library/tpbm/zhao-2022-scd-sleep.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhao-2022-scd-sleep">加入对比</a>
 </p>
 </article>
 <article id="paper-9dbffa0774e70368fd8b" class="topic-paper">
