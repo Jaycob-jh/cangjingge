@@ -1,0 +1,58 @@
+---
+title: "Argibay 2019｜把每周照光次数提高，能否看到功能恢复？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Argibay · 2019 · 动物**
+
+Light-Emitting Diode Photobiomodulation After Cerebral Ischemia.
+
+*Frontiers in Neurology* · [DOI: 10.3389/fneur.2019.00911](https://doi.org/10.3389/fneur.2019.00911) · [阅读全文](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#F3)
+
+阅读范围：期刊全文，核对动物方法、图 2–3 和皮层透射估算。2019-08-22 在线。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=argibay-2019-stroke-led-recovery){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>大鼠短暂性大脑中动脉闭塞，每组 6 只<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated" target="_blank" rel="noopener">方法｜In vivo LED Photobiomodulation Neurorecovery Analysis</a></dd></div>
+<div><dt>研究设计</dt><dd>两种每周频次和未治疗对照，计划 12 周<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated" target="_blank" rel="noopener">方法｜In vivo LED Photobiomodulation Neurorecovery Analysis</a></dd></div>
+<div><dt>波长</dt><dd>830 nm<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated" target="_blank" rel="noopener">方法｜In vivo LED Photobiomodulation Neurorecovery Analysis</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续 LED<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated" target="_blank" rel="noopener">方法｜In vivo LED Photobiomodulation Neurorecovery Analysis</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛头部，清醒、自由活动，距光源 15 cm<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated" target="_blank" rel="noopener">方法｜In vivo LED Photobiomodulation Neurorecovery Analysis</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>入射 10 mW/cm²<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated" target="_blank" rel="noopener">方法｜In vivo LED Photobiomodulation Neurorecovery Analysis</a></dd></div>
+<div><dt>光斑</dt><dd>在 1 cm² 面积上报告入射辐照度；未另报告光斑几何形状<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated" target="_blank" rel="noopener">方法｜In vivo LED Photobiomodulation Neurorecovery Analysis</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>两照光组均 30 分钟/次；1 或 3 次/周<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated" target="_blank" rel="noopener">方法｜In vivo LED Photobiomodulation Neurorecovery Analysis</a></dd></div>
+<div><dt>剂量</dt><dd>入射 18 J/cm²；作者按透射估算皮层 0.28 J/cm²<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=0.28%20J%2Fcm" target="_blank" rel="noopener">结果｜皮层剂量的估算</a></dd></div>
+<div><dt>对照怎么做</dt><dd>缺血后未接受 LED 治疗<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated" target="_blank" rel="noopener">方法｜In vivo LED Photobiomodulation Neurorecovery Analysis</a></dd></div>
+<div><dt>观察指标</dt><dd>前爪刺激诱发 BOLD、圆筒前肢使用、T2 病灶体积<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#F2" target="_blank" rel="noopener">图 2｜诱发 BOLD</a></dd></div>
+<div><dt>测量时间</dt><dd>缺血后 24 小时启动，第 12 周仍有影像和行为随访<br><a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated" target="_blank" rel="noopener">方法｜In vivo LED Photobiomodulation Neurorecovery Analysis</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 2 及结果段：第 12 周未观察到缺血侧诱发 BOLD 恢复。（[图 2｜诱发 BOLD](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#F2)）
+- 图 3A–B：两组的前肢使用与病灶体积相对对照均未见显著改善。（[图 3A 和 3B｜行为与病灶](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#F3)）
+
+## 对实验设计有什么用
+
+把表面剂量、皮层估计剂量和随访时点写清楚。预先指定行为主终点，并将诱发 BOLD 和病灶作为独立指标。
+
+## 接着读
+
+- [卒中康复中，怎样判断照光带来的额外改善？](../../research/questions/stroke-functional-recovery.qmd)
+- [细胞保护能否转化为功能恢复？](../../research/questions/ischemia-functional-recovery.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="argibay-2019-stroke-led-recovery"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

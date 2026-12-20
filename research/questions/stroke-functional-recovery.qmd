@@ -32,6 +32,18 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/hassan-2026-chronic-stroke.qmd) · [方法 2.4 · 两组干预](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=2.4.%20Interventions) · [表 2 · NIHSS 及次要终点](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#t2-sha9) · [结果 3.4 · 出勤说明](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=Treatment%20compliance)
 
+### Lapchak · 2004：Lapchak 2004｜同一照光方案晚一点做，结果会变吗？
+
+25 mW/cm²、10 分钟时，方法段报告探头下局部脑温增加 0.8–1.8°C。表 3 记录全身温度。
+
+[研究参数与结果](../../library/tpbm/lapchak-2004-stroke-window.qmd) · [方法｜Laser Treatment，印刷页 1986](https://www.researchgate.net/publication/8550318_Transcranial_Infrared_Laser_Therapy_Improves_Clinical_Rating_Scores_After_Embolic_Strokes_in_Rabbits) · [方法局部测温与表 3｜印刷页 1986、1988](https://www.researchgate.net/publication/8550318_Transcranial_Infrared_Laser_Therapy_Improves_Clinical_Rating_Scores_After_Embolic_Strokes_in_Rabbits)
+
+### Argibay · 2019：Argibay 2019｜把每周照光次数提高，能否看到功能恢复？
+
+图 3A–B：两组的前肢使用与病灶体积相对对照均未见显著改善。
+
+[研究参数与结果](../../library/tpbm/argibay-2019-stroke-led-recovery.qmd) · [方法｜In vivo LED Photobiomodulation Neurorecovery Analysis](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated) · [图 3A 和 3B｜行为与病灶](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#F3)
+
 ## 做实验时看什么
 
 - 按发病到治疗的时间区分急性期和慢性期。
@@ -43,5 +55,7 @@ toc: true
 - [Hacke · 2014：急性缺血性卒中，90 天独立生活的比例有差异吗？](../../library/tpbm/hacke-2014-nest3.qmd)
 - [Feng · 2022/2023：卒中后七天光照，组织标记与恢复能说明到哪一步？](../../library/tpbm/feng-2023-stroke-astrocyte.qmd)
 - [Hassan · 2026：慢性缺血性卒中，标准康复加八周照光改善多少？](../../library/tpbm/hassan-2026-chronic-stroke.qmd)
+- [Lapchak · 2004：Lapchak 2004｜同一照光方案晚一点做，结果会变吗？](../../library/tpbm/lapchak-2004-stroke-window.qmd)
+- [Argibay · 2019：Argibay 2019｜把每周照光次数提高，能否看到功能恢复？](../../library/tpbm/argibay-2019-stroke-led-recovery.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

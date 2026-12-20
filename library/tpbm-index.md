@@ -79,6 +79,7 @@
 - [Meynaghizadeh-Zargar 等 · 2019：照光与药物联用后，激素下降更多，行为也改善更多吗？](../library/tpbm/meynaghizadeh-2019-stress-mb.qmd)
 - [Wang · 2019：α、β功率增大，已经说明人更清醒了吗？](../library/tpbm/wang-2019-eeg-rhythms.qmd)
 - [Santos · 2019：Santos 2019｜最快步速提高，日常步速也会提高吗？](../library/tpbm/santos-2019-parkinson-walking.qmd)
+- [Argibay · 2019：Argibay 2019｜把每周照光次数提高，能否看到功能恢复？](../library/tpbm/argibay-2019-stroke-led-recovery.qmd)
 - [Cassano 等 · 2018：同一项光照试验，为什么三种分析给出不同结果？](../library/tpbm/cassano-2018-elated2.qmd)
 - [Salehpour · 2018：睡眠被剥夺时，照光能保住记忆吗？](../library/tpbm/salehpour-2018-sleep-deprivation.qmd)
 - [Leisman · 2018：嗜睡与社交退缩合计少了多少分？](../library/tpbm/leisman-2018-autism.qmd)
@@ -108,3 +109,4 @@
 - [Uozumi · 2010：808 nm 照射后，小鼠靶区血流怎样变？](../library/tpbm/uozumi-2010-local-perfusion.qmd)
 - [Schiffer · 2009：单次照光后，症状变化维持多久？](../library/tpbm/schiffer-2009.qmd)
 - [Oron · 2006：照光后功能改善，梗死体积一定缩小吗？](../library/tpbm/oron-2006-stroke-function.qmd)
+- [Lapchak · 2004：Lapchak 2004｜同一照光方案晚一点做，结果会变吗？](../library/tpbm/lapchak-2004-stroke-window.qmd)

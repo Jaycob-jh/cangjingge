@@ -11567,6 +11567,209 @@
         }
       ],
       "interpretation": "夜间入睡后清醒时间与清醒时自评困倦应分别设指标。一次试验不能提供多晚睡眠结果。"
+    },
+    {
+      "id": "lapchak-2004-stroke-window",
+      "short": "Lapchak · 2004",
+      "year": 2004,
+      "title": "Transcranial infrared laser therapy improves clinical rating scores after embolic strokes in rabbits.",
+      "title_zh": "Lapchak 2004｜同一照光方案晚一点做，结果会变吗？",
+      "doi": "10.1161/01.str.0000131808.69640.b7",
+      "fulltext": "https://www.researchgate.net/publication/8550318_Transcranial_Infrared_Laser_Therapy_Improves_Clinical_Rating_Scores_After_Embolic_Strokes_in_Rabbits",
+      "journal": "Stroke",
+      "kind": "动物",
+      "questions": [
+        "ischemia-functional-recovery",
+        "stroke-functional-recovery"
+      ],
+      "measures": [
+        "神经行为",
+        "温度"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "未报告",
+      "reading": "正式版公开副本全文，核对方法、图 1–2 与表 3。2004-05-20 在线，8 月刊载。",
+      "sources": {
+        "m": {
+          "label": "方法｜Laser Treatment，印刷页 1986",
+          "url": "https://www.researchgate.net/publication/8550318_Transcranial_Infrared_Laser_Therapy_Improves_Clinical_Rating_Scores_After_Embolic_Strokes_in_Rabbits"
+        },
+        "r": {
+          "label": "图 1A、1B｜印刷页 1986",
+          "url": "https://www.researchgate.net/publication/8550318_Transcranial_Infrared_Laser_Therapy_Improves_Clinical_Rating_Scores_After_Embolic_Strokes_in_Rabbits"
+        },
+        "t": {
+          "label": "方法局部测温与表 3｜印刷页 1986、1988",
+          "url": "https://www.researchgate.net/publication/8550318_Transcranial_Infrared_Laser_Therapy_Improves_Clinical_Rating_Scores_After_Embolic_Strokes_in_Rabbits"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "雄性新西兰白兔，小血栓栓塞模型",
+          "source": "m"
+        },
+        "design": {
+          "value": "随机分组，两个辐照方案及各自的启动时间",
+          "source": "r"
+        },
+        "wavelength": {
+          "value": "808 ± 5 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "原文方法未明确报告时域模式",
+          "source": "m"
+        },
+        "target": {
+          "value": "前囟后正中头皮，探头贴皮肤",
+          "source": "m"
+        },
+        "spot": {
+          "value": "原文探头直径 2 cm，未将其当作实测光斑",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "3/24 小时组 7.5 mW/cm²；1/6 小时组 25 mW/cm²，设备设定口径",
+          "source": "r"
+        },
+        "duration": {
+          "value": "3/24 小时组 2 分钟；1/6 小时组 10 分钟",
+          "source": "r"
+        },
+        "dose": {
+          "value": "图 1 按辐照度设定和时长区分两档；脑内剂量未报",
+          "source": "r"
+        },
+        "control": {
+          "value": "两档设独立对照；图 1A 对照 n = 23，图 1B 对照 n = 27",
+          "source": "r"
+        },
+        "timing": {
+          "value": "栓塞后 1、3、6 或 24 小时起始；部分观察持续至第 21 天",
+          "source": "r"
+        },
+        "readout": {
+          "value": "P₅₀，以异常或死亡的二分类估计血栓量阈值",
+          "source": "r"
+        }
+      },
+      "results": [
+        {
+          "text": "同档 7.5 mW/cm²、2 分钟，图 1A 的 3 小时组 P₅₀ 2.21 mg，对照 0.97 mg，24 小时组为 1.23 mg。",
+          "source": "r"
+        },
+        {
+          "text": "25 mW/cm²、10 分钟时，方法段报告探头下局部脑温增加 0.8–1.8°C。表 3 记录全身温度。",
+          "source": "t"
+        }
+      ],
+      "interpretation": "要验证启动时间的作用，先让各时间组用同一光学方案和同步对照。把局部温度与行为分开记录，P₅₀ 只适用于这套动物模型。"
+    },
+    {
+      "id": "argibay-2019-stroke-led-recovery",
+      "short": "Argibay · 2019",
+      "year": 2019,
+      "title": "Light-Emitting Diode Photobiomodulation After Cerebral Ischemia.",
+      "title_zh": "Argibay 2019｜把每周照光次数提高，能否看到功能恢复？",
+      "doi": "10.3389/fneur.2019.00911",
+      "fulltext": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#F3",
+      "journal": "Frontiers in Neurology",
+      "kind": "动物",
+      "questions": [
+        "ischemia-functional-recovery",
+        "stroke-functional-recovery"
+      ],
+      "measures": [
+        "前肢行为",
+        "任务 fMRI",
+        "结构 MRI"
+      ],
+      "wavelengths": [
+        "830"
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊全文，核对动物方法、图 2–3 和皮层透射估算。2019-08-22 在线。",
+      "sources": {
+        "m": {
+          "label": "方法｜In vivo LED Photobiomodulation Neurorecovery Analysis",
+          "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated"
+        },
+        "r": {
+          "label": "图 2｜诱发 BOLD",
+          "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#F2"
+        },
+        "b": {
+          "label": "图 3A 和 3B｜行为与病灶",
+          "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#F3"
+        },
+        "d": {
+          "label": "结果｜皮层剂量的估算",
+          "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=0.28%20J%2Fcm"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "大鼠短暂性大脑中动脉闭塞，每组 6 只",
+          "source": "m"
+        },
+        "design": {
+          "value": "两种每周频次和未治疗对照，计划 12 周",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "830 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续 LED",
+          "source": "m"
+        },
+        "target": {
+          "value": "剃毛头部，清醒、自由活动，距光源 15 cm",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "入射 10 mW/cm²",
+          "source": "m"
+        },
+        "duration": {
+          "value": "两照光组均 30 分钟/次；1 或 3 次/周",
+          "source": "m"
+        },
+        "dose": {
+          "value": "入射 18 J/cm²；作者按透射估算皮层 0.28 J/cm²",
+          "source": "d"
+        },
+        "control": {
+          "value": "缺血后未接受 LED 治疗",
+          "source": "m"
+        },
+        "timing": {
+          "value": "缺血后 24 小时启动，第 12 周仍有影像和行为随访",
+          "source": "m"
+        },
+        "readout": {
+          "value": "前爪刺激诱发 BOLD、圆筒前肢使用、T2 病灶体积",
+          "source": "r"
+        },
+        "spot": {
+          "value": "在 1 cm² 面积上报告入射辐照度；未另报告光斑几何形状",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 2 及结果段：第 12 周未观察到缺血侧诱发 BOLD 恢复。",
+          "source": "r"
+        },
+        {
+          "text": "图 3A–B：两组的前肢使用与病灶体积相对对照均未见显著改善。",
+          "source": "b"
+        }
+      ],
+      "interpretation": "把表面剂量、皮层估计剂量和随访时点写清楚。预先指定行为主终点，并将诱发 BOLD 和病灶作为独立指标。"
     }
   ]
 }

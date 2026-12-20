@@ -1,0 +1,21 @@
+---
+title: "卒中后照光，行为变好时，病灶和脑网络也会一起恢复吗？"
+date: 2026-12-20
+categories: [安全与临床转化]
+---
+
+行为、病灶与脑网络可以沿不同时间过程变化。四篇研究分别比较启动时间、每周频次、嗅觉恢复和静息运动网络。过去 30 天未核实到符合该选题的新经颅光刺激原始研究，第三篇选用 2025 年的研究。
+
+1. [Lapchak 2004｜同一照光方案晚一点做，结果会变吗？](../posts/lapchak-2004-stroke-window.qmd)。图 1A 同用 7.5 mW/cm²、2 分钟，栓塞后 3 小时组的 P₅₀ 为 2.21 mg，对照为 0.97 mg。24 小时组为 1.23 mg，未显示优势。图 1B 的 1 与 6 小时组用的是另一档 25 mW/cm²、10 分钟，不能把所有柱都当成只改了启动时间。方法还记载高档照射期间探头下局部脑温增加 0.8–1.8°C。表 3 的全身温度比较与局部测温不同。
+
+2. [Argibay 2019｜把每周照光次数提高，能否看到功能恢复？](../posts/argibay-2019-stroke-led-recovery.qmd)。图 2 的代表性任务 fMRI 及结果段显示，随访到第 12 周，两种方案均未看到缺血侧前爪刺激诱发的 BOLD 恢复。图 3A 的前肢使用不对称和图 3B 的 T2 病灶体积，均未检出相对未治疗组的改善。每组只有 6 只，不能用阴性结果宣布所有频次等效。
+
+3. [Shalaby 2025｜嗅觉先恢复时，病灶还在吗？](../posts/shalaby-2025-olfactory-stroke-recovery.qmd)。摘要报告干预组到第 14 天更早恢复埋食任务表现，但第 28 天 MRI 仍见梗死。组别数值及完整统计需对照全文。埋食结果还可能受活动和觅食动机影响。
+
+4. [Nijboer 2017｜手功能变好，静息运动网络一定会变吗？](../posts/nijboer-2017-stroke-resting-motor-recovery.qmd)。从第 5 到 26 周，上肢评分平均增加约 4 分（p = 0.020）。表 3 的半球与访视交互未达显著（p = 0.447），缺血侧与对侧运动网络连接差异的变化与上肢评分改善也未检出相关。首个静息扫描在约第 5 周，因此不覆盖早期恢复最快的时段。
+
+## 对实验设计有什么用
+
+同一模型内先固定光学方案和对照，再比较启动时点。用干预前和预先确定的多次随访测量，将行为设为主要结局，结构和脑网络分别报告。动物结果和患者观察性纵向数据适合帮助选指标。
+
+[当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-20) · [卒中研究对比](../../research/tpbm-compare.html?question=stroke-functional-recovery) · [剂量与疗程](../../research/topic-dose-course.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-20-stroke-functional-endpoints.qmd)

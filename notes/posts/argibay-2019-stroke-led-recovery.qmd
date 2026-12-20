@@ -1,0 +1,23 @@
+---
+title: "Argibay 2019｜把每周照光次数提高，能否看到功能恢复？"
+date: 2026-12-20
+doi: "10.3389/fneur.2019.00911"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2019 年"
+---
+
+**阅读范围**　期刊全文，核对动物方法、图 2–3 和皮层透射估算。2019-08-22 在线。 PMID 31507516。
+
+## 怎么做
+
+随机分组的大鼠短暂性大脑中动脉闭塞模型。830 nm 连续 LED 从缺血后 24 小时开始，在清醒动物中每次 30 分钟。比较每周 1 次、3 次与缺血后未治疗，每组 6 只，计划随访 12 周。入射能量密度为 18 J/cm²，作者据组织透射实验估算皮层约 0.28 J/cm²。
+
+## 结果怎么读
+
+图 2 的代表性任务 fMRI 及结果段显示，随访到第 12 周，两种方案均未看到缺血侧前爪刺激诱发的 BOLD 恢复。图 3A 的前肢使用不对称和图 3B 的 T2 病灶体积，均未检出相对未治疗组的改善。每组只有 6 只，不能用阴性结果宣布所有频次等效。
+
+## 对实验设计有什么用
+
+把表面剂量、皮层估计剂量和随访时点写清楚。预先指定行为主终点，并将诱发 BOLD 和病灶作为独立指标。
+
+[原文](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full) · [图表或摘要出处](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#F3) · [所属导读](../issues/2026-12-20-stroke-functional-endpoints.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-20) · [剂量与疗程](../../research/topic-dose-course.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/argibay-2019-stroke-led-recovery.qmd)

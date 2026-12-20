@@ -1,17 +1,17 @@
 {
   "issues": [
     {
+      "title": "卒中后照光，行为变好时，病灶和脑网络也会一起恢复吗？",
+      "date": "2026-12-20",
+      "slug": "2026-12-20-stroke-functional-endpoints"
+    },
+    {
       "title": "小鼠照光后，淀粉样斑块变少就意味着记忆或脑网络恢复吗？",
       "date": "2026-12-19",
       "slug": "2026-12-19-amyloid-memory-connectivity"
-    },
-    {
-      "title": "照光后没那么困，和夜里少醒是一回事吗？",
-      "date": "2026-12-18",
-      "slug": "2026-12-18-sleepiness-versus-night-sleep"
     }
   ],
-  "papers": 2753,
-  "studies": 110,
+  "papers": 2755,
+  "studies": 112,
   "parameters": 322
 }

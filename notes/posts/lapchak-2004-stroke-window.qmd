@@ -1,0 +1,23 @@
+---
+title: "Lapchak 2004｜同一照光方案晚一点做，结果会变吗？"
+date: 2026-12-20
+doi: "10.1161/01.str.0000131808.69640.b7"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2004 年"
+---
+
+**阅读范围**　正式版公开副本全文，核对方法、图 1–2 与表 3。2004-05-20 在线，8 月刊载。 PMID 15155955。
+
+## 怎么做
+
+将雄性新西兰白兔随机分配到小血栓栓塞后的照光或对照组。两档方案分别比较不同启动时间，按行为分类估计使半数动物出现神经功能异常的血栓量 P₅₀。
+
+## 结果怎么读
+
+图 1A 同用 7.5 mW/cm²、2 分钟，栓塞后 3 小时组的 P₅₀ 为 2.21 mg，对照为 0.97 mg。24 小时组为 1.23 mg，未显示优势。图 1B 的 1 与 6 小时组用的是另一档 25 mW/cm²、10 分钟，不能把所有柱都当成只改了启动时间。方法还记载高档照射期间探头下局部脑温增加 0.8–1.8°C。表 3 的全身温度比较与局部测温不同。
+
+## 对实验设计有什么用
+
+要验证启动时间的作用，先让各时间组用同一光学方案和同步对照。把局部温度与行为分开记录，P₅₀ 只适用于这套动物模型。
+
+[原文](https://pubmed.ncbi.nlm.nih.gov/15155955/) · [图表或摘要出处](https://www.researchgate.net/publication/8550318_Transcranial_Infrared_Laser_Therapy_Improves_Clinical_Rating_Scores_After_Embolic_Strokes_in_Rabbits) · [所属导读](../issues/2026-12-20-stroke-functional-endpoints.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-20) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/lapchak-2004-stroke-window.qmd)

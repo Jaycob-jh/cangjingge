@@ -1754,7 +1754,9 @@
     "studies": [
       "hacke-2014-nest3",
       "feng-2023-stroke-astrocyte",
-      "hassan-2026-chronic-stroke"
+      "hassan-2026-chronic-stroke",
+      "lapchak-2004-stroke-window",
+      "argibay-2019-stroke-led-recovery"
     ],
     "evidence": [
       {
@@ -1784,6 +1786,24 @@
           "m",
           "r",
           "att"
+        ]
+      },
+      {
+        "study": "lapchak-2004-stroke-window",
+        "heading": "Lapchak 2004｜同一照光方案晚一点做，结果会变吗？",
+        "text": "25 mW/cm²、10 分钟时，方法段报告探头下局部脑温增加 0.8–1.8°C。表 3 记录全身温度。",
+        "sources": [
+          "m",
+          "t"
+        ]
+      },
+      {
+        "study": "argibay-2019-stroke-led-recovery",
+        "heading": "Argibay 2019｜把每周照光次数提高，能否看到功能恢复？",
+        "text": "图 3A–B：两组的前肢使用与病灶体积相对对照均未见显著改善。",
+        "sources": [
+          "m",
+          "b"
         ]
       }
     ],
@@ -1964,7 +1984,9 @@
     "answer": "组织指标改善提供细胞层面的证据，功能恢复还需要对应行为终点。两者可方向一致，也可能分离；短期改善与长期恢复要分别测量。",
     "studies": [
       "oron-2006-stroke-function",
-      "wider-2023-cardiac-arrest"
+      "wider-2023-cardiac-arrest",
+      "lapchak-2004-stroke-window",
+      "argibay-2019-stroke-led-recovery"
     ],
     "evidence": [
       {
@@ -1983,6 +2005,24 @@
         "sources": [
           "r",
           "d"
+        ]
+      },
+      {
+        "study": "lapchak-2004-stroke-window",
+        "heading": "Lapchak 2004｜同一照光方案晚一点做，结果会变吗？",
+        "text": "同档 7.5 mW/cm²、2 分钟，图 1A 的 3 小时组 P₅₀ 2.21 mg，对照 0.97 mg，24 小时组为 1.23 mg。",
+        "sources": [
+          "m",
+          "r"
+        ]
+      },
+      {
+        "study": "argibay-2019-stroke-led-recovery",
+        "heading": "Argibay 2019｜把每周照光次数提高，能否看到功能恢复？",
+        "text": "图 2 及结果段：第 12 周未观察到缺血侧诱发 BOLD 恢复。",
+        "sources": [
+          "m",
+          "r"
         ]
       }
     ],

@@ -179,6 +179,9 @@
         {
           "catalog_id": "paper-29b599a868830160",
           "context": "红外辐射的生物学效应、热效应与医学应用综述。"
+        },
+        {
+          "catalog_id": "paper-8d93e61e588075da"
         }
       ]
     },
@@ -354,6 +357,9 @@
         {
           "catalog_id": "paper-c708136f6697946f",
           "context": "scatterBrains：用于真实人头光传输建模的开源人头模型与探头位置数据库。"
+        },
+        {
+          "catalog_id": "paper-11143b8a41606436"
         }
       ]
     },
@@ -796,6 +802,15 @@
         {
           "catalog_id": "paper-35d05dbb01c07411",
           "context": "ENLIGHT 人类非视觉光效应实验室研究报告规范清单。"
+        },
+        {
+          "catalog_id": "paper-8d93e61e588075da"
+        },
+        {
+          "catalog_id": "paper-11143b8a41606436"
+        },
+        {
+          "catalog_id": "paper-231fd00f46dd0b0e"
         }
       ]
     },

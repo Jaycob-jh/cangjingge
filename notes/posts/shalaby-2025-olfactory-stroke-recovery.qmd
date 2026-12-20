@@ -1,0 +1,23 @@
+---
+title: "Shalaby 2025｜嗅觉先恢复时，病灶还在吗？"
+date: 2026-12-20
+doi: "10.1007/s12975-025-01343-3"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2025 年"
+---
+
+**阅读范围**　核对原刊和 PubMed 摘要，2025-05-13 正式版在线。全文和完整图表待核。 PMID 40358915。
+
+## 怎么做
+
+在小鼠嗅球光栓塞模型中，摘要报告从造模后第 2 至 7 天进行 808 nm 光生物调节。用埋食寻找任务观察嗅觉相关行为，并在第 7 与 28 天做 MRI。
+
+## 结果怎么读
+
+摘要报告干预组到第 14 天更早恢复埋食任务表现，但第 28 天 MRI 仍见梗死。组别数值及完整统计需对照全文。埋食结果还可能受活动和觅食动机影响。
+
+## 对实验设计有什么用
+
+同时记录嗅觉行为、活动和固定时点的 MRI。先设定想检验的是恢复更快，还是随访结束时组间差异仍存在。
+
+[原文](https://link.springer.com/article/10.1007/s12975-025-01343-3) · [图表或摘要出处](https://link.springer.com/article/10.1007/s12975-025-01343-3) · [所属导读](../issues/2026-12-20-stroke-functional-endpoints.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-20) · [剂量与疗程](../../research/topic-dose-course.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/shalaby-2025-olfactory-stroke-recovery.qmd)

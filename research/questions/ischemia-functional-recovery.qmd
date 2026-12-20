@@ -26,6 +26,18 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/wider-2023-cardiac-arrest.qmd) · [图5C、D·第4天细胞密度与神经评分](https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#Fig5) · [方法·猪模型和复苏后NIR](https://pmc.ncbi.nlm.nih.gov/articles/PMC10720207/#:~:text=NIR%20treatment%20and%20recovery)
 
+### Lapchak · 2004：Lapchak 2004｜同一照光方案晚一点做，结果会变吗？
+
+同档 7.5 mW/cm²、2 分钟，图 1A 的 3 小时组 P₅₀ 2.21 mg，对照 0.97 mg，24 小时组为 1.23 mg。
+
+[研究参数与结果](../../library/tpbm/lapchak-2004-stroke-window.qmd) · [方法｜Laser Treatment，印刷页 1986](https://www.researchgate.net/publication/8550318_Transcranial_Infrared_Laser_Therapy_Improves_Clinical_Rating_Scores_After_Embolic_Strokes_in_Rabbits) · [图 1A、1B｜印刷页 1986](https://www.researchgate.net/publication/8550318_Transcranial_Infrared_Laser_Therapy_Improves_Clinical_Rating_Scores_After_Embolic_Strokes_in_Rabbits)
+
+### Argibay · 2019：Argibay 2019｜把每周照光次数提高，能否看到功能恢复？
+
+图 2 及结果段：第 12 周未观察到缺血侧诱发 BOLD 恢复。
+
+[研究参数与结果](../../library/tpbm/argibay-2019-stroke-led-recovery.qmd) · [方法｜In vivo LED Photobiomodulation Neurorecovery Analysis](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated) · [图 2｜诱发 BOLD](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#F2)
+
 ## 做实验时看什么
 
 - 同一动物中配对行为与影像；终末组织学来自哪批动物要单列。
@@ -36,5 +48,7 @@ toc: true
 
 - [Oron · 2006：照光后功能改善，梗死体积一定缩小吗？](../../library/tpbm/oron-2006-stroke-function.qmd)
 - [Wider · 2023：心脏复苏后，怎样同时看细胞保护和神经功能？](../../library/tpbm/wider-2023-cardiac-arrest.qmd)
+- [Lapchak · 2004：Lapchak 2004｜同一照光方案晚一点做，结果会变吗？](../../library/tpbm/lapchak-2004-stroke-window.qmd)
+- [Argibay · 2019：Argibay 2019｜把每周照光次数提高，能否看到功能恢复？](../../library/tpbm/argibay-2019-stroke-led-recovery.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

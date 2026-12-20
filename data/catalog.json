@@ -82189,6 +82189,69 @@
       ],
       "reading_status": "已编目",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42923644/"
+    },
+    {
+      "id": "paper-231fd00f46dd0b0e",
+      "title": "Photobiomodulation Promotes Early Recovery of Olfactory Function and Modulates Neuroprotective Gene Expression in a Mouse Model of Ischemic Stroke",
+      "authors": [
+        "Reham A. Shalaby",
+        "Acquah Emmanuel",
+        "Fatemeh Dehgan Nezhad",
+        "Kohinur Akter",
+        "S. M. Abdus Salam",
+        "Jawoon Yi",
+        "Sang Seong Kim",
+        "Jihwan Park",
+        "Hyuk Sang Kwon",
+        "Kyung Hwa Lee",
+        "Young Ro Kim",
+        "Euiheon Chung"
+      ],
+      "year": 2025,
+      "doi": "10.1007/s12975-025-01343-3",
+      "pmid": "40358915",
+      "journal": "Translational Stroke Research",
+      "volume": "16",
+      "issue": "5",
+      "pages": "1723–1732",
+      "type": "journal-article",
+      "topics": [
+        "02",
+        "02.04",
+        "05",
+        "05.04"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://link.springer.com/article/10.1007/s12975-025-01343-3"
+    },
+    {
+      "id": "paper-0f6d3fe230fca864",
+      "title": "No changes in functional connectivity during motor recovery beyond 5 weeks after stroke; A longitudinal resting-state fMRI study",
+      "authors": [
+        "Tanja C. W. Nijboer",
+        "Floor E. Buma",
+        "Caroline Winters",
+        "Mariska J. Vansteensel",
+        "Gert Kwakkel",
+        "Nick F. Ramsey",
+        "Mathijs Raemaekers"
+      ],
+      "year": 2017,
+      "doi": "10.1371/journal.pone.0178017",
+      "pmid": "28594850",
+      "journal": "PLOS ONE",
+      "volume": "12",
+      "issue": "6",
+      "pages": "e0178017",
+      "type": "journal-article",
+      "topics": [
+        "01",
+        "01.05",
+        "05",
+        "05.04"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178017"
     }
   ]
 }

@@ -41890,6 +41890,28 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "strokeled2019-1"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "where": "方法｜In vivo LED Photobiomodulation Neurorecovery Analysis",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6713875/#:~:text=Because%20TBI%20represents%20the%20type%20of%20neurological%20damage%20closest%20to%20ischemic%20injury%2C%20we%20used",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "strokeled2019-1"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法｜In vivo LED Photobiomodulation Neurorecovery Analysis",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6713875/#:~:text=Because%20TBI%20represents%20the%20type%20of%20neurological%20damage%20closest%20to%20ischemic%20injury%2C%20we%20used",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "strokeled2019-1"
         }
       ]
     },
@@ -42028,6 +42050,28 @@
           "field": "Protocol_Note",
           "value": "两组各6只；不由每周次数×12周填写实际完成总次数。体外实验另设，不沿用动物疗程。",
           "where": "原文｜In vivo LED Photobiomodulation Neurorecovery Analysis",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6713875/#:~:text=Because%20TBI%20represents%20the%20type%20of%20neurological%20damage%20closest%20to%20ischemic%20injury%2C%20we%20used",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "strokeled2019-3"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "where": "方法｜In vivo LED Photobiomodulation Neurorecovery Analysis",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6713875/#:~:text=Because%20TBI%20represents%20the%20type%20of%20neurological%20damage%20closest%20to%20ischemic%20injury%2C%20we%20used",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "strokeled2019-3"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "方法｜In vivo LED Photobiomodulation Neurorecovery Analysis",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6713875/#:~:text=Because%20TBI%20represents%20the%20type%20of%20neurological%20damage%20closest%20to%20ischemic%20injury%2C%20we%20used",
           "source_note": "",
           "kind": "Direct",
