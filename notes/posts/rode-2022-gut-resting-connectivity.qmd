@@ -1,0 +1,23 @@
+---
+title: "Rode 2022｜干预从肠道开始，静息 fMRI 可以量什么？"
+date: 2026-12-21
+doi: "10.3390/cells11182922"
+categories: [fMRI 脑网络]
+subtitle: "原文发表于 2022 年"
+---
+
+**阅读范围**　2022-09-19 首发。正式版全文，核对交叉设计与表 1。 PMID 36139496。
+
+## 怎么做
+
+22 名健康成年人进入双盲、随机、安慰剂对照的交叉研究。益生菌与安慰剂各持续 4 周，中间洗脱 4 周。每段结束做静息 fMRI，以预设网络中的脑区为种子，比较与其他体素的连接。
+
+## 结果怎么读
+
+表 1 中，内侧前额叶种子与右中央后回、右顶上小叶连接的组块在益生菌期较强（t = 6.08，FDR 校正值 0.027）。部分其他连接向下变化。量表变化没有达到常用显著阈值。
+
+## 对实验设计有什么用
+
+如果要研究腹部照光后的脑网络效应，可借鉴匹配安慰对照、预设种子和校正多重比较；再补干预前 fMRI，固定采样和扫描时点。这篇测试的是益生菌，提供的是脑测量设计。
+
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9496704/) · [图表出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC9496704/pdf/#page=8) · [所属导读](../issues/2026-12-21-head-abdomen-controls.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-21) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/rode-2022-gut-resting-connectivity.qmd)

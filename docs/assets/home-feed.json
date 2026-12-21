@@ -1,17 +1,17 @@
 {
   "issues": [
     {
+      "title": "头和腹部一起照光，怎么知道哪一处起作用？",
+      "date": "2026-12-21",
+      "slug": "2026-12-21-head-abdomen-controls"
+    },
+    {
       "title": "卒中后照光，行为变好时，病灶和脑网络也会一起恢复吗？",
       "date": "2026-12-20",
       "slug": "2026-12-20-stroke-functional-endpoints"
-    },
-    {
-      "title": "小鼠照光后，淀粉样斑块变少就意味着记忆或脑网络恢复吗？",
-      "date": "2026-12-19",
-      "slug": "2026-12-19-amyloid-memory-connectivity"
     }
   ],
-  "papers": 2755,
-  "studies": 112,
-  "parameters": 322
+  "papers": 2757,
+  "studies": 115,
+  "parameters": 324
 }

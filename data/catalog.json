@@ -82252,6 +82252,63 @@
       ],
       "reading_status": "全文已读",
       "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178017"
+    },
+    {
+      "id": "paper-0590550d40c8aba2",
+      "title": "Remote photobiomodulation targeted at the abdomen or legs provides effective neuroprotection against parkinsonian MPTP insult",
+      "authors": [
+        "Gordon LC",
+        "Martin KL",
+        "Torres N",
+        "Benabid AL",
+        "Mitrofanis J",
+        "Stone J",
+        "Moro C",
+        "Johnstone DM"
+      ],
+      "year": 2023,
+      "doi": "10.1111/ejn.15973",
+      "pmid": "36949610",
+      "journal": "The European journal of neuroscience",
+      "volume": "57",
+      "issue": "9",
+      "pages": "1611-1624",
+      "type": "journal-article",
+      "topics": [
+        "02",
+        "02.04",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/"
+    },
+    {
+      "id": "paper-1b5766c1c56c4789",
+      "title": "Multi-Strain Probiotic Mixture Affects Brain Morphology and Resting State Brain Function in Healthy Subjects: An RCT",
+      "authors": [
+        "Rode J",
+        "Edebol Carlman HMT",
+        "König J",
+        "Hutchinson AN",
+        "Thunberg P",
+        "Persson J",
+        "Brummer RJ"
+      ],
+      "year": 2022,
+      "doi": "10.3390/cells11182922",
+      "pmid": "36139496",
+      "journal": "Cells",
+      "volume": "11",
+      "issue": "18",
+      "pages": "2922",
+      "type": "journal-article",
+      "topics": [
+        "01",
+        "01.05"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9496704/"
     }
   ]
 }

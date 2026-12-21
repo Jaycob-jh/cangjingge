@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="pulse-duty"></div>
 <section class="topic-bibliography" aria-label="脉冲频率与占空比相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">33 篇论文</p>
+<p data-topic-count aria-live="polite">34 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -204,6 +204,14 @@
 <p class="topic-doi">10.1007/5584_2018_234</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-5155623fae7ec122">查看书目</a> · <a href="../notes/posts/leisman-2018-autism.html">论文笔记</a> · <a href="../library/tpbm/leisman-2018-autism.html">参数与图表</a> · <a href="tpbm-compare.html?selected=leisman-2018-autism">加入对比</a>
+</p>
+</article>
+<article id="paper-a94793b8c6c8a021a5c4" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.trci.2017.12.003">Neuroprotective effect of a new photobiomodulation technique against Aβ(25-35) peptide-induced toxicity in mice: Novel hypothesis for therapeutic approach of Alzheimer&#x27;s disease suggested.</a></h3>
+<p>2018 · Blivet G; Meunier J; Roman FJ · Alzheimer&#x27;s &amp; dementia (New York, N. Y.)</p>
+<p class="topic-doi">10.1016/j.trci.2017.12.003</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-a7f334524f68737a">查看书目</a> · <a href="../notes/posts/blivet-2018-head-or-abdomen.html">论文笔记</a> · <a href="../library/tpbm/blivet-2018-head-or-abdomen.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blivet-2018-head-or-abdomen">加入对比</a>
 </p>
 </article>
 <article id="paper-351a408b059531ee4ceb" class="topic-paper">

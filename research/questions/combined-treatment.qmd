@@ -56,6 +56,24 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/zaizar-2023-fear.qmd) · [图 1 与 Randomization](https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#fig01) · [图 2 与 Results 的时间及情境对比](https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#fig02)
 
+### Blivet · 2018：Blivet 2018｜照头、照腹，还是两处一起照？
+
+联合 20 分钟组 Y 迷宫交替率 64.7%，模型组 47.6%；仅照头或腹组未见同样改善。
+
+[研究参数与结果](../../library/tpbm/blivet-2018-head-or-abdomen.qmd) · [原文附录 1｜设备、动物和照射方案](https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/#:~:text=Appendix%201) · [PDF 第 2 页｜图 1A–B 与结果 §2.1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2)
+
+### Gordon · 2023：Gordon 2023｜把照光位置移到腹部或腿，还能观察到脑内变化吗？
+
+小鼠腹部和腿部组减轻黑质 TH 阳性细胞损失，均 p < 0.0001 对 MPTP 假刺激。
+
+[研究参数与结果](../../library/tpbm/gordon-2023-head-abdomen-leg.qmd) · [PDF 第 4 页｜方法 §2.2.3，小鼠](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/pdf/#page=4) · [PDF 第 10 页｜图 5，小鼠组织学](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/pdf/#page=10)
+
+### Guimarães · 2026：Guimarães 2026｜头腹联合照光前后，粪便菌群读数变了什么？
+
+表 1：基线其他或未分类 93.14%，第二份样本的厚壁菌门 53.37%。相对丰度受分类成功比例影响。
+
+[研究参数与结果](../../library/tpbm/guimaraes-2026-head-abdomen-microbiome.qmd) · [PDF 第 3 页｜干预与采样](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600810/pdf/#page=3) · [PDF 第 4 页｜图 1 与表 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600810/pdf/#page=4)
+
 ## 做实验时看什么
 
 - 预先指定联合组与各单独干预组的直接比较。
@@ -70,5 +88,8 @@ toc: true
 - [Disner · 2016：Disner 2016｜注意训练先有反应，照光的收益会更大吗？](../../library/tpbm/disner-2016-attention-training.qmd)
 - [Barrett · 2025：Barrett 2025｜加光照的差异能维持到停照之后吗？](../../library/tpbm/barrett-2025-icbt-add-on.qmd)
 - [Zaizar · 2023：暴露训练后加照光，换个环境还会少害怕吗？](../../library/tpbm/zaizar-2023-fear.qmd)
+- [Blivet · 2018：Blivet 2018｜照头、照腹，还是两处一起照？](../../library/tpbm/blivet-2018-head-or-abdomen.qmd)
+- [Gordon · 2023：Gordon 2023｜把照光位置移到腹部或腿，还能观察到脑内变化吗？](../../library/tpbm/gordon-2023-head-abdomen-leg.qmd)
+- [Guimarães · 2026：Guimarães 2026｜头腹联合照光前后，粪便菌群读数变了什么？](../../library/tpbm/guimaraes-2026-head-abdomen-microbiome.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

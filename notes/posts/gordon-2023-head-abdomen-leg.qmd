@@ -1,0 +1,23 @@
+---
+title: "Gordon 2023｜把照光位置移到腹部或腿，还能观察到脑内变化吗？"
+date: 2026-12-21
+doi: "10.1111/ejn.15973"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2023 年"
+---
+
+**阅读范围**　2023-04-06 首发。正式版全文，核对 §2.1–2.2、图 5 与行为结果。 PMID 36949610。
+
+## 怎么做
+
+先在 3 只猕猴中探索，再在 MPTP 小鼠中验证。小鼠每组 10 只，采用 656 nm 连续红光，头部、腹部、双腿分别照射，另设 MPTP 假刺激和生理盐水对照。头与腹在各自组接受 180 秒、9 J/cm²，腿部为每条腿 90 秒、4.5 J/cm²。
+
+## 结果怎么读
+
+图 5A 显示，对比 MPTP 假刺激，腹部与腿部组均减轻黑质 TH 阳性细胞损失（均 p < 0.0001）。图 5B 另用 Nissl 计数检查细胞保留。本文也比较了行为，照光组在竖杆测验中未相对 MPTP 假刺激显示显著改善。猕猴每个部位只有一只，需与小鼠证据分读。
+
+## 对实验设计有什么用
+
+远端照射也可能改变脑组织读数。可设独立、隔光的远端组，同时报告组织和行为。若要判断变化是否经肠道传导，设计中还需记录肠道指标，并独立操纵待检验的通路。
+
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/) · [图表出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/pdf/#page=10) · [所属导读](../issues/2026-12-21-head-abdomen-controls.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-21) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [参数卡](../../library/tpbm/gordon-2023-head-abdomen-leg.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/gordon-2023-head-abdomen-leg.qmd)

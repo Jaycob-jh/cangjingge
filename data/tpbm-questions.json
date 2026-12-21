@@ -1825,7 +1825,10 @@
       "cao-2025-head-abdomen",
       "disner-2016-attention-training",
       "barrett-2025-icbt-add-on",
-      "zaizar-2023-fear"
+      "zaizar-2023-fear",
+      "blivet-2018-head-or-abdomen",
+      "gordon-2023-head-abdomen-leg",
+      "guimaraes-2026-head-abdomen-microbiome"
     ],
     "evidence": [
       {
@@ -1887,6 +1890,33 @@
         "sources": [
           "d",
           "r"
+        ]
+      },
+      {
+        "study": "blivet-2018-head-or-abdomen",
+        "heading": "Blivet 2018｜照头、照腹，还是两处一起照？",
+        "text": "联合 20 分钟组 Y 迷宫交替率 64.7%，模型组 47.6%；仅照头或腹组未见同样改善。",
+        "sources": [
+          "m",
+          "f"
+        ]
+      },
+      {
+        "study": "gordon-2023-head-abdomen-leg",
+        "heading": "Gordon 2023｜把照光位置移到腹部或腿，还能观察到脑内变化吗？",
+        "text": "小鼠腹部和腿部组减轻黑质 TH 阳性细胞损失，均 p < 0.0001 对 MPTP 假刺激。",
+        "sources": [
+          "m",
+          "f"
+        ]
+      },
+      {
+        "study": "guimaraes-2026-head-abdomen-microbiome",
+        "heading": "Guimarães 2026｜头腹联合照光前后，粪便菌群读数变了什么？",
+        "text": "表 1：基线其他或未分类 93.14%，第二份样本的厚壁菌门 53.37%。相对丰度受分类成功比例影响。",
+        "sources": [
+          "m",
+          "f"
         ]
       }
     ],

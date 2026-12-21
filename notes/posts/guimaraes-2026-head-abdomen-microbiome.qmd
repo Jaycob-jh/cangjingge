@@ -1,0 +1,23 @@
+---
+title: "Guimarães 2026｜头腹联合照光前后，粪便菌群读数变了什么？"
+date: 2026-12-21
+doi: "10.3389/fsysb.2026.1920618"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2026 年"
+---
+
+**阅读范围**　2026-09-10 首发。正式版全文，核对干预方案、图 1 与表 1。 PMID 42787064。
+
+## 怎么做
+
+一例儿童病例。方案为每日一次，连续 3 个月，每次先照右前额 10 分钟，再照下腹部 10 分钟。两组件均为 1064 nm LED，作者报告工作距离下平均辐照度约 54 mW/cm²。检测基线及干预结束两份粪便的 16S 扩增子。原文没有按天报告实际完成次数。
+
+## 结果怎么读
+
+表 1 中，基线样本 93.14% 归为其他或未分类；90 天后，厚壁菌门相对丰度为 53.37%。图 1 提醒，高丰度的若干序列仍无法分类至种。两份样本的可分类程度差异很大，不能据此判断菌群恢复健康，也无法拆开头部、腹部与时间的作用。
+
+## 对实验设计有什么用
+
+后续研究可在干预前后各收集多次样本，将取样、测序及分类流程固定，并分开设置头部、腹部和对照。若要讨论脑效应，再加入独立脑测量。
+
+[原文](https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2026.1920618/full) · [表 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600810/pdf/#page=4) · [图 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600810/pdf/#page=5) · [所属导读](../issues/2026-12-21-head-abdomen-controls.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-21) · [剂量与疗程](../../research/topic-dose-course.qmd) · [参数卡](../../library/tpbm/guimaraes-2026-head-abdomen-microbiome.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/guimaraes-2026-head-abdomen-microbiome.qmd)

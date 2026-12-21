@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">52 篇论文</p>
+<p data-topic-count aria-live="polite">53 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -194,6 +194,14 @@
 <a href="../library/record.html?id=paper-0b5b3738dc8bc757">查看书目</a> · <a href="../notes/posts/wider-2023-cardiac-arrest.html">论文笔记</a> · <a href="../library/tpbm/wider-2023-cardiac-arrest.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wider-2023-cardiac-arrest">加入对比</a>
 </p>
 <p>独立n=3温度曲线只显示20分钟；主体治疗2小时。</p>
+</article>
+<article id="paper-54902d918f9e4eab4e9c" class="topic-paper">
+<h3><a href="https://doi.org/10.1111/ejn.15973">Remote photobiomodulation targeted at the abdomen or legs provides effective neuroprotection against parkinsonian MPTP insult</a></h3>
+<p>2023 · Gordon LC; Martin KL; Torres N · The European journal of neuroscience</p>
+<p class="topic-doi">10.1111/ejn.15973</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-0590550d40c8aba2">查看书目</a> · <a href="../notes/posts/gordon-2023-head-abdomen-leg.html">论文笔记</a> · <a href="../library/tpbm/gordon-2023-head-abdomen-leg.html">参数与图表</a> · <a href="tpbm-compare.html?selected=gordon-2023-head-abdomen-leg">加入对比</a>
+</p>
 </article>
 <article id="paper-09a4f32ee7ec016ad37d" class="topic-paper">
 <h3><a href="https://doi.org/10.1017/s0033291721002270">Singular and combined effects of transcranial infrared laser stimulation and exposure therapy on pathological fear: a randomized clinical trial</a></h3>

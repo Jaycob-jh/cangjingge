@@ -1,0 +1,56 @@
+---
+title: "Blivet 2018｜照头、照腹，还是两处一起照？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Blivet · 2018 · 动物**
+
+Neuroprotective effect of a new photobiomodulation technique against Aβ25-35 peptide-induced toxicity in mice: Novel hypothesis for therapeutic approach of Alzheimer's disease suggested
+
+*Alzheimer's & dementia (New York, N. Y.)* · [DOI: 10.1016/j.trci.2017.12.003](https://doi.org/10.1016/j.trci.2017.12.003) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/)
+
+阅读范围：2018-02-02 首发。正式版全文，核对图 1、图 5–6 及方法与附录入口。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=blivet-2018-head-or-abdomen){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>脑室注射 Aβ₂₅–₃₅ 的小鼠<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/#:~:text=Appendix%201" target="_blank" rel="noopener">原文附录 1｜设备、动物和照射方案</a></dd></div>
+<div><dt>研究设计</dt><dd>图 1A 联合照射时长，图 1B 单一和联合部位。设备同时施加静磁场<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2" target="_blank" rel="noopener">PDF 第 2 页｜图 1A–B 与结果 §2.1</a></dd></div>
+<div><dt>波长</dt><dd>设备含 625 nm 红光 LED、850 nm LED 与 850 nm 激光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/#:~:text=Appendix%201" target="_blank" rel="noopener">原文附录 1｜设备、动物和照射方案</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>图 1：头部 10 Hz、腹部 1,000 Hz。其他实验另见对应图表<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2" target="_blank" rel="noopener">PDF 第 2 页｜图 1A–B 与结果 §2.1</a></dd></div>
+<div><dt>照射位置</dt><dd>头部、腹部与头腹联合<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2" target="_blank" rel="noopener">PDF 第 2 页｜图 1A–B 与结果 §2.1</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>附录列设备指标，图 1 各部位的实际组织辐照度未单独给出<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/#:~:text=Appendix%201" target="_blank" rel="noopener">原文附录 1｜设备、动物和照射方案</a></dd></div>
+<div><dt>光斑</dt><dd>按原文附录 1 的设备参数阅读，图 1 未给各组有效光斑<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/#:~:text=Appendix%201" target="_blank" rel="noopener">原文附录 1｜设备、动物和照射方案</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>联合 2.5、5、10、20 分钟；部位对比采用 20 分钟标签<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2" target="_blank" rel="noopener">PDF 第 2 页｜图 1A–B 与结果 §2.1</a></dd></div>
+<div><dt>剂量</dt><dd>图 1 不将设备名义输出作为头部和腹部的分部位剂量<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/#:~:text=Appendix%201" target="_blank" rel="noopener">原文附录 1｜设备、动物和照射方案</a></dd></div>
+<div><dt>对照怎么做</dt><dd>乱序肽对照与 Aβ₂₅–₃₅ 模型对照<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2" target="_blank" rel="noopener">PDF 第 2 页｜图 1A–B 与结果 §2.1</a></dd></div>
+<div><dt>观察指标</dt><dd>Y 迷宫自发交替率<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2" target="_blank" rel="noopener">PDF 第 2 页｜图 1A–B 与结果 §2.1</a></dd></div>
+<div><dt>测量时间</dt><dd>图 1A：2.5、5 分钟组每日 2 次；10、20 分钟组每日 1 次<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2" target="_blank" rel="noopener">PDF 第 2 页｜图 1A–B 与结果 §2.1</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 联合 20 分钟组 Y 迷宫交替率 64.7%，模型组 47.6%；仅照头或腹组未见同样改善。（[PDF 第 2 页｜图 1A–B 与结果 §2.1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2)）
+
+## 对实验设计有什么用
+
+用同一结局比较各个部位，保留双假刺激。联合组设置光与静磁场时，静磁场也应按问题进入对照设计。要检验协同，直接检验头部照射与腹部照射的交互项。
+
+## 接着读
+
+- [联合干预比单独照光多带来什么？](../../research/questions/combined-treatment.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="blivet-2018-head-or-abdomen"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

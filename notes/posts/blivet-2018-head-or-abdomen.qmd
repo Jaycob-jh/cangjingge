@@ -1,0 +1,23 @@
+---
+title: "Blivet 2018｜照头、照腹，还是两处一起照？"
+date: 2026-12-21
+doi: "10.1016/j.trci.2017.12.003"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2018 年"
+---
+
+**阅读范围**　2018-02-02 首发。正式版全文，核对图 1、图 5–6 及方法与附录入口。 PMID 29955652。
+
+## 怎么做
+
+在脑室注射 Aβ₂₅–₃₅ 的小鼠中，作者用带静磁场的 RGn500 设备，比较联合照射的时长和频次，并设立仅照头、仅照腹及模型对照。图 1 标注头部 10 Hz、腹部 1,000 Hz。图 5–6 对应另一批炎症实验，头腹频率不能沿用图 1 的设置。
+
+## 结果怎么读
+
+图 1B 的 Y 迷宫中，联合组自发交替率为 64.7%，模型组为 47.6%；仅照头或仅照腹的组未显示同样的改善。图 1A 还同时改变了单次时长和每日频次，两者的独立效应需要另测。
+
+## 对实验设计有什么用
+
+用同一结局比较各个部位，保留双假刺激。联合组设置光与静磁场时，静磁场也应按问题进入对照设计。要检验协同，直接检验头部照射与腹部照射的交互项。
+
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/) · [图表出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2) · [所属导读](../issues/2026-12-21-head-abdomen-controls.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-21) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [参数卡](../../library/tpbm/blivet-2018-head-or-abdomen.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/blivet-2018-head-or-abdomen.qmd)

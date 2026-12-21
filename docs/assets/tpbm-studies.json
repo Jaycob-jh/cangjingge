@@ -11770,6 +11770,292 @@
         }
       ],
       "interpretation": "把表面剂量、皮层估计剂量和随访时点写清楚。预先指定行为主终点，并将诱发 BOLD 和病灶作为独立指标。"
+    },
+    {
+      "id": "blivet-2018-head-or-abdomen",
+      "short": "Blivet · 2018",
+      "year": 2018,
+      "title": "Neuroprotective effect of a new photobiomodulation technique against Aβ25-35 peptide-induced toxicity in mice: Novel hypothesis for therapeutic approach of Alzheimer's disease suggested",
+      "title_zh": "Blivet 2018｜照头、照腹，还是两处一起照？",
+      "doi": "10.1016/j.trci.2017.12.003",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/",
+      "journal": "Alzheimer's & dementia (New York, N. Y.)",
+      "kind": "动物",
+      "questions": [
+        "combined-treatment"
+      ],
+      "measures": [
+        "Y 迷宫"
+      ],
+      "wavelengths": [
+        "625",
+        "850"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "2018-02-02 首发。正式版全文，核对图 1、图 5–6 及方法与附录入口。",
+      "sources": {
+        "m": {
+          "label": "原文附录 1｜设备、动物和照射方案",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/#:~:text=Appendix%201"
+        },
+        "f": {
+          "label": "PDF 第 2 页｜图 1A–B 与结果 §2.1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "脑室注射 Aβ₂₅–₃₅ 的小鼠",
+          "source": "m"
+        },
+        "design": {
+          "value": "图 1A 联合照射时长，图 1B 单一和联合部位。设备同时施加静磁场",
+          "source": "f"
+        },
+        "wavelength": {
+          "value": "设备含 625 nm 红光 LED、850 nm LED 与 850 nm 激光",
+          "source": "m"
+        },
+        "mode": {
+          "value": "图 1：头部 10 Hz、腹部 1,000 Hz。其他实验另见对应图表",
+          "source": "f"
+        },
+        "target": {
+          "value": "头部、腹部与头腹联合",
+          "source": "f"
+        },
+        "spot": {
+          "value": "按原文附录 1 的设备参数阅读，图 1 未给各组有效光斑",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "附录列设备指标，图 1 各部位的实际组织辐照度未单独给出",
+          "source": "m"
+        },
+        "duration": {
+          "value": "联合 2.5、5、10、20 分钟；部位对比采用 20 分钟标签",
+          "source": "f"
+        },
+        "dose": {
+          "value": "图 1 不将设备名义输出作为头部和腹部的分部位剂量",
+          "source": "m"
+        },
+        "control": {
+          "value": "乱序肽对照与 Aβ₂₅–₃₅ 模型对照",
+          "source": "f"
+        },
+        "timing": {
+          "value": "图 1A：2.5、5 分钟组每日 2 次；10、20 分钟组每日 1 次",
+          "source": "f"
+        },
+        "readout": {
+          "value": "Y 迷宫自发交替率",
+          "source": "f"
+        }
+      },
+      "results": [
+        {
+          "text": "联合 20 分钟组 Y 迷宫交替率 64.7%，模型组 47.6%；仅照头或腹组未见同样改善。",
+          "source": "f"
+        }
+      ],
+      "interpretation": "用同一结局比较各个部位，保留双假刺激。联合组设置光与静磁场时，静磁场也应按问题进入对照设计。要检验协同，直接检验头部照射与腹部照射的交互项。"
+    },
+    {
+      "id": "gordon-2023-head-abdomen-leg",
+      "short": "Gordon · 2023",
+      "year": 2023,
+      "title": "Remote photobiomodulation targeted at the abdomen or legs provides effective neuroprotection against parkinsonian MPTP insult",
+      "title_zh": "Gordon 2023｜把照光位置移到腹部或腿，还能观察到脑内变化吗？",
+      "doi": "10.1111/ejn.15973",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/",
+      "journal": "The European journal of neuroscience",
+      "kind": "动物",
+      "questions": [
+        "combined-treatment"
+      ],
+      "measures": [
+        "组织学",
+        "竖杆行为"
+      ],
+      "wavelengths": [
+        "656",
+        "670"
+      ],
+      "mode_filter": "连续光",
+      "reading": "2023-04-06 首发。正式版全文，核对 §2.1–2.2、图 5 与行为结果。",
+      "sources": {
+        "m": {
+          "label": "PDF 第 4 页｜方法 §2.2.3，小鼠",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/pdf/#page=4"
+        },
+        "p": {
+          "label": "PDF 第 3 页｜方法 §2.1.2，猕猴",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/pdf/#page=3"
+        },
+        "f": {
+          "label": "PDF 第 10 页｜图 5，小鼠组织学",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/pdf/#page=10"
+        },
+        "b": {
+          "label": "PDF 第 9 页｜小鼠竖杆行为",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/pdf/#page=9"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "MPTP 小鼠各组 n = 10，另有 3 只猕猴的探索比较",
+          "source": "m"
+        },
+        "design": {
+          "value": "小鼠头、腹、腿与假照分组；猕猴每个部位一只",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "猕猴 670 nm（此处）；小鼠 656 nm（另见 §2.2.3）",
+          "source": "p"
+        },
+        "mode": {
+          "value": "小鼠连续 LED；猕猴使用 WARP 10",
+          "source": "m"
+        },
+        "target": {
+          "value": "小鼠照剃毛后的头、腹或腿；腿部组隔光屏蔽其他部位",
+          "source": "m"
+        },
+        "spot": {
+          "value": "小鼠约 3 cm²；方法列 WARP 10 约 10 cm²",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "小鼠 50 mW/cm²；猕猴 §2.1.2 同报 50 mW/cm²",
+          "source": "m"
+        },
+        "duration": {
+          "value": "头或腹 180 秒，双腿各 90 秒",
+          "source": "m"
+        },
+        "dose": {
+          "value": "头或腹 9 J/cm²；每条腿 4.5 J/cm²",
+          "source": "m"
+        },
+        "control": {
+          "value": "小鼠 MPTP 假照光和生理盐水组；假刺激同样固定 180 秒并持设备，光源不出光",
+          "source": "m"
+        },
+        "timing": {
+          "value": "小鼠在 MPTP/生理盐水注射后次晨开始，方案每日一次、21 天；猕猴在给药后两个时点照光",
+          "source": "m"
+        },
+        "readout": {
+          "value": "黑质 TH 阳性、Nissl 染色计数及纹状体 TH 标记",
+          "source": "f"
+        }
+      },
+      "results": [
+        {
+          "text": "小鼠腹部和腿部组减轻黑质 TH 阳性细胞损失，均 p < 0.0001 对 MPTP 假刺激。",
+          "source": "f"
+        },
+        {
+          "text": "竖杆行为未检出照光相对模型假刺激的显著改善。",
+          "source": "b"
+        },
+        {
+          "text": "设备连续使用 5 分钟升温 1.4°C，原文此处测的是设备。",
+          "source": "m"
+        }
+      ],
+      "interpretation": "远端照射也可能改变脑组织读数。可设独立、隔光的远端组，同时报告组织和行为。若要判断变化是否经肠道传导，设计中还需记录肠道指标，并独立操纵待检验的通路。"
+    },
+    {
+      "id": "guimaraes-2026-head-abdomen-microbiome",
+      "short": "Guimarães · 2026",
+      "year": 2026,
+      "title": "Combined abdominal and transcranial photobiomodulation is associated with fecal microbiome restructuring: a systems microbiology pre-post case report",
+      "title_zh": "Guimarães 2026｜头腹联合照光前后，粪便菌群读数变了什么？",
+      "doi": "10.3389/fsysb.2026.1920618",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13600810/",
+      "journal": "Frontiers in systems biology",
+      "kind": "人体",
+      "questions": [
+        "combined-treatment"
+      ],
+      "measures": [
+        "粪便菌群"
+      ],
+      "wavelengths": [
+        "1064"
+      ],
+      "mode_filter": "未报告",
+      "reading": "2026-09-10 首发。正式版全文，核对干预方案、图 1 与表 1。",
+      "sources": {
+        "m": {
+          "label": "PDF 第 3 页｜干预与采样",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13600810/pdf/#page=3"
+        },
+        "f": {
+          "label": "PDF 第 4 页｜图 1 与表 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13600810/pdf/#page=4"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "1 名 6 岁儿童病例",
+          "source": "m"
+        },
+        "design": {
+          "value": "无对照的单病例前后观察，干预包含两个部位",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "1064 nm LED，设备发射范围 1050–1070 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "干预段未明确报告时域模式",
+          "source": "m"
+        },
+        "target": {
+          "value": "右前额，随后下腹部。两者属于同一次干预",
+          "source": "m"
+        },
+        "spot": {
+          "value": "三颗 LED 的总发光面 23.76 cm²；距离皮肤 7.5 mm",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "作者报告工作距离下平均约 54 mW/cm²",
+          "source": "m"
+        },
+        "duration": {
+          "value": "头部与腹部各 10 分钟",
+          "source": "m"
+        },
+        "dose": {
+          "value": "作者估算每个组件为 32.4 J/cm²",
+          "source": "m"
+        },
+        "control": {
+          "value": "基线自身对照，没有独立假刺激组",
+          "source": "m"
+        },
+        "timing": {
+          "value": "每日一次，约 3 个月；分析基线、90 天后粪便",
+          "source": "m"
+        },
+        "readout": {
+          "value": "16S 扩增子分类及相对丰度",
+          "source": "f"
+        }
+      },
+      "results": [
+        {
+          "text": "表 1：基线其他或未分类 93.14%，第二份样本的厚壁菌门 53.37%。相对丰度受分类成功比例影响。",
+          "source": "f"
+        }
+      ],
+      "interpretation": "后续研究可在干预前后各收集多次样本，将取样、测序及分类流程固定，并分开设置头部、腹部和对照。若要讨论脑效应，再加入独立脑测量。"
     }
   ],
   "question_titles": {

@@ -1,5 +1,45 @@
 [
   {
+    "identity": "doi:10.1016/j.trci.2017.12.003",
+    "title": "Blivet 2018｜照头、照腹，还是两处一起照？",
+    "topic": "经颅光刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/",
+    "texts": [
+      "**经典 · Blivet 2018（小鼠，全文）**。图 1B 中，Aβ 小鼠的 Y 迷宫交替率从模型组的 47.6% 到头腹联合组的 64.7%，单一部位组未显示同样改善。设备同时带静磁场，比较时要单独控制。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2)"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "identity": "doi:10.1111/ejn.15973",
+    "title": "Gordon 2023｜把照光位置移到腹部或腿，还能观察到脑内变化吗？",
+    "topic": "经颅光刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/",
+    "texts": [
+      "**代表研究 · Gordon 2023（动物，全文）**。在 MPTP 小鼠中，腹部组和腿部组相对假照光组都减轻了黑质 TH 阳性细胞损失（图 5A，p 值均小于 0.0001），竖杆测验未显示相应组间改善。组织与行为要分开读。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/pdf/#page=10)"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "identity": "doi:10.3389/fsysb.2026.1920618",
+    "title": "Guimarães 2026｜头腹联合照光前后，粪便菌群读数变了什么？",
+    "topic": "经颅光刺激",
+    "url": "https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2026.1920618/full",
+    "texts": [
+      "**近期补位 · Guimarães 2026（病例，全文）**。一例头腹联合照光报告。表 1 的基线样本有 93.14% 归为其他或未分类，90 天后厚壁菌门为 53.37%。两个样本的可分类程度差异很大，无法将菌群变化归到照光部位。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600810/pdf/#page=4)"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "identity": "doi:10.3390/cells11182922",
+    "title": "Rode 2022｜干预从肠道开始，静息 fMRI 可以量什么？",
+    "topic": "fMRI 脑网络",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9496704/",
+    "texts": [
+      "**脑网络 · Rode 2022（健康成人，全文）**。22 名健康成人交叉接受益生菌或安慰剂。表 1 中，内侧前额叶与右中央后回、顶上小叶的静息连接在益生菌期较强（FDR 校正值 0.027）。可借鉴它的安慰剂对照和网络分析。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9496704/pdf/#page=8)"
+    ],
+    "date": "2026-12-21"
+  },
+  {
     "identity": "doi:10.1161/01.str.0000131808.69640.b7",
     "title": "Lapchak 2004｜同一照光方案晚一点做，结果会变吗？",
     "topic": "经颅光刺激",
