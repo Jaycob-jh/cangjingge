@@ -1,0 +1,47 @@
+---
+title: "照光后胶质标记变了，怎样验证神经炎症？"
+toc: true
+---
+
+先看独立动物的组间比较。组织染色、组织匀浆指标和活动测量回答不同问题。要说明某类细胞介导，需要细胞特异测量及相应验证。
+
+[对比本页研究](../tpbm-compare.html?question=glial-markers) · [全部问题](../tpbm-questions.qmd)
+
+```{=html}
+<div id="topic-updates" data-topic-watch="question-glial-markers"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
+## 把研究放在一起看
+
+### Yang · 2018：Yang 2018｜梗死周围染色变淡，怎样核对炎症？
+
+图 7B：照光组 GFAP、Iba-1 荧光均低于无光照的卒中组（图注 n = 4–5，p 均小于 0.05）。
+
+[研究参数与结果](../../library/tpbm/yang-2018-stroke-glia.qmd) · [图 7B｜GFAP、Iba-1 信号](https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F7)
+
+### Tsai · 2022：Tsai 2022｜从一只大鼠量了很多细胞，证据有多强？
+
+CA1 的 GFAP 阳性细胞面积估计为 80.55 ± 7.69 μm²（PTZ）与 38.64 ± 4.51 μm²（PTZ＋照光）。作者选取少数具有代表性或强反应的动物，不能把细胞数作独立动物数。
+
+[研究参数与结果](../../library/tpbm/tsai-2022-seizure-glia.qmd) · [图 3C、表 2｜GFAP 阳性细胞面积](https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=8)
+
+### Kazmi · 2026：偏头痛小鼠照光或用药后，避光行为怎样变化？
+
+图 6：单光组较模型组的 miR-155 与 p-NF-κB 下降。IL-1β 的显著下降见于联合用药组；数据来自组织匀浆。
+
+[研究参数与结果](../../library/tpbm/kazmi-2026-migraine.qmd) · [图 6A–C｜TNC miR-155、p-NF-κB 与 IL-1β](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0006)
+
+## 做实验时看什么
+
+- 组织量化以动物为单位，嵌套统计区分切片和细胞。
+- 固定取材区域和时间，分开报告染色、蛋白、行为与神经活动。
+- 同时测到多类指标变化时，另做因果检验。
+
+## 相关研究
+
+- [Yang · 2018：Yang 2018｜梗死周围染色变淡，怎样核对炎症？](../../library/tpbm/yang-2018-stroke-glia.qmd)
+- [Tsai · 2022：Tsai 2022｜从一只大鼠量了很多细胞，证据有多强？](../../library/tpbm/tsai-2022-seizure-glia.qmd)
+- [Kazmi · 2026：偏头痛小鼠照光或用药后，避光行为怎样变化？](../../library/tpbm/kazmi-2026-migraine.qmd)
+
+[修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

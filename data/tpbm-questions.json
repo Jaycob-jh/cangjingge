@@ -1756,7 +1756,8 @@
       "feng-2023-stroke-astrocyte",
       "hassan-2026-chronic-stroke",
       "lapchak-2004-stroke-window",
-      "argibay-2019-stroke-led-recovery"
+      "argibay-2019-stroke-led-recovery",
+      "yang-2018-stroke-glia"
     ],
     "evidence": [
       {
@@ -1804,6 +1805,14 @@
         "sources": [
           "m",
           "b"
+        ]
+      },
+      {
+        "study": "yang-2018-stroke-glia",
+        "heading": "Yang 2018｜梗死周围染色变淡，怎样核对炎症？",
+        "text": "图 7B：照光组 GFAP、Iba-1 荧光均低于无光照的卒中组（图注 n = 4–5，p 均小于 0.05）。",
+        "sources": [
+          "f"
         ]
       }
     ],
@@ -2144,6 +2153,48 @@
       "先选清楚主要指标。总分会随多种行为一起变，单独报告预先选定的社交指标。",
       "让不知道分组的观察者，在同样时长的录像里分别数主动发起和回应。",
       "比较真、假刺激两组的变化。两篇论文登记号相同，核实样本关系前不合并人数。"
+    ]
+  },
+  {
+    "id": "glial-markers",
+    "title": "照光后胶质标记变了，怎样验证神经炎症？",
+    "intro": "比较胶质染色、炎症蛋白和功能读数各自来自什么样本。",
+    "answer": "先看独立动物的组间比较。组织染色、组织匀浆指标和活动测量回答不同问题。要说明某类细胞介导，需要细胞特异测量及相应验证。",
+    "studies": [
+      "yang-2018-stroke-glia",
+      "tsai-2022-seizure-glia",
+      "kazmi-2026-migraine"
+    ],
+    "evidence": [
+      {
+        "study": "yang-2018-stroke-glia",
+        "heading": "Yang 2018｜梗死周围染色变淡，怎样核对炎症？",
+        "text": "图 7B：照光组 GFAP、Iba-1 荧光均低于无光照的卒中组（图注 n = 4–5，p 均小于 0.05）。",
+        "sources": [
+          "f"
+        ]
+      },
+      {
+        "study": "tsai-2022-seizure-glia",
+        "heading": "Tsai 2022｜从一只大鼠量了很多细胞，证据有多强？",
+        "text": "CA1 的 GFAP 阳性细胞面积估计为 80.55 ± 7.69 μm²（PTZ）与 38.64 ± 4.51 μm²（PTZ＋照光）。作者选取少数具有代表性或强反应的动物，不能把细胞数作独立动物数。",
+        "sources": [
+          "f"
+        ]
+      },
+      {
+        "study": "kazmi-2026-migraine",
+        "heading": "偏头痛小鼠照光或用药后，避光行为怎样变化？",
+        "text": "图 6：单光组较模型组的 miR-155 与 p-NF-κB 下降。IL-1β 的显著下降见于联合用药组；数据来自组织匀浆。",
+        "sources": [
+          "inflammation"
+        ]
+      }
+    ],
+    "takeaways": [
+      "组织量化以动物为单位，嵌套统计区分切片和细胞。",
+      "固定取材区域和时间，分开报告染色、蛋白、行为与神经活动。",
+      "同时测到多类指标变化时，另做因果检验。"
     ]
   }
 ]

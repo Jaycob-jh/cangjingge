@@ -1,0 +1,23 @@
+---
+title: "Tsai 2022｜从一只大鼠量了很多细胞，证据有多强？"
+date: 2026-12-22
+doi: "10.1117/1.nph.9.1.015006"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2022 年"
+---
+
+**阅读范围**　2022-03-25 首发。正式版全文，核对 §2.1–2.4、图 3–4 和表 2。 PMID 35345494。
+
+## 怎么做
+
+研究从先前的惊厥模型实验选取青春期前后大鼠切片。先接受单次 808 nm 连续照光，再建立 PTZ 惊厥模型。GFAP 与 Iba-1 的定量选用了表现突出的配对样本，盐水组和照光加盐水组各分析一只。照射热效应在这篇文章中未实测。
+
+## 结果怎么读
+
+图 3C 与表 2 中，海马 CA1 区的 GFAP 阳性细胞面积，PTZ 组为 80.55 ± 7.69 μm²，照光加 PTZ 组为 38.64 ± 4.51 μm²。定量来自每条件一只入选大鼠的多处组织观测，这组数字适合描述样本内差异，不能视作独立动物的重复。
+
+## 对实验设计有什么用
+
+先确定入组与取材规则，再盲评全部预定动物。每只动物量多个细胞时，按动物汇总或显式建模细胞嵌套，区分细胞大小、标记表达和功能。
+
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/) · [图表与结果](https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=8) · [所属导读](../issues/2026-12-22-glial-markers-and-bold.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-22) · [参数卡](../../library/tpbm/tsai-2022-seizure-glia.qmd) · [胶质指标问题页](../../research/questions/glial-markers.html) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [编辑笔记源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/tsai-2022-seizure-glia.qmd)

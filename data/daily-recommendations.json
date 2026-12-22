@@ -1,5 +1,45 @@
 [
   {
+    "identity": "doi:10.1016/j.expneurol.2017.10.013",
+    "title": "Yang 2018｜梗死周围染色变淡，怎样核对炎症？",
+    "topic": "经颅光刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/",
+    "texts": [
+      "**经典 · Yang 2018（大鼠，接收稿全文）**。大鼠卒中后第 14 天，照光组梗死周围 GFAP 和 Iba-1 荧光较低（图 7B，每组 4–5 只），图 8A 的三种促炎因子也下降。组织蛋白变化只能定位到测过的组织。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F7)"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "identity": "doi:10.1117/1.nph.9.1.015006",
+    "title": "Tsai 2022｜从一只大鼠量了很多细胞，证据有多强？",
+    "topic": "经颅光刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/",
+    "texts": [
+      "**代表研究 · Tsai 2022（大鼠，全文）**。表 2 中，CA1 区 GFAP 阳性细胞平均面积从模型的 80.55 降到照光配对样本的 38.64 μm²。定量只用了每条件一只入选大鼠，不能把多测的细胞当成多只动物。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=8)"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "identity": "doi:10.1155/prm/1530362",
+    "title": "Kazmi 2026｜单独照光与联合用药，炎症读数一样吗？",
+    "topic": "经颅光刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/",
+    "texts": [
+      "**近期补位 · Kazmi 2026（小鼠，全文）**。图 6 中，偏头痛模型小鼠的 miR-155 和磷酸化 NF-κB 在单独照光后下降。IL-1β 的显著下降仅见于光加药组。保留单光和单药两组，才分得清各干预对应哪些读数。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0006)"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "identity": "doi:10.1002/glia.23454",
+    "title": "Takata 2018｜BOLD 变了，神经元放电也变了吗？",
+    "topic": "fMRI 脑网络",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29845643/",
+    "texts": [
+      "**fMRI 方法 · Takata 2018（小鼠，全文）**。清醒小鼠中，光遗传激活星形胶质细胞可诱发约 4.7% 的 BOLD 峰值（图 2D），图 3 未检出相应的放电增加。经颅光刺激研究可以借鉴它把血氧与电生理分别验证的做法。 [原文](https://www.docdroid.net/file/download/PglDCMK/takata2018-pdf.pdf#page=5)"
+    ],
+    "date": "2026-12-22"
+  },
+  {
     "identity": "doi:10.1016/j.trci.2017.12.003",
     "title": "Blivet 2018｜照头、照腹，还是两处一起照？",
     "topic": "经颅光刺激",

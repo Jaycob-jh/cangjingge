@@ -1,17 +1,17 @@
 {
   "issues": [
     {
+      "title": "光刺激后胶质标记变了，怎样验证炎症和脑功能也变了？",
+      "date": "2026-12-22",
+      "slug": "2026-12-22-glial-markers-and-bold"
+    },
+    {
       "title": "头和腹部一起照光，怎么知道哪一处起作用？",
       "date": "2026-12-21",
       "slug": "2026-12-21-head-abdomen-controls"
-    },
-    {
-      "title": "卒中后照光，行为变好时，病灶和脑网络也会一起恢复吗？",
-      "date": "2026-12-20",
-      "slug": "2026-12-20-stroke-functional-endpoints"
     }
   ],
-  "papers": 2757,
-  "studies": 115,
-  "parameters": 324
+  "papers": 2758,
+  "studies": 117,
+  "parameters": 325
 }

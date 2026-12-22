@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">53 篇论文</p>
+<p data-topic-count aria-live="polite">56 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -77,6 +77,14 @@
 <a href="../library/record.html?id=paper-75047c70dc581deb">查看书目</a> · <a href="../notes/posts/hassan-2026-chronic-stroke.html">论文笔记</a> · <a href="../library/tpbm/hassan-2026-chronic-stroke.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hassan-2026-chronic-stroke">加入对比</a>
 </p>
 <p>相同康复、相同放置与时长，假组发光器关闭。</p>
+</article>
+<article id="paper-9216dd5dd66078f60e6f" class="topic-paper">
+<h3><a href="https://doi.org/10.1155/prm/1530362">Transcranial Photobiomodulation Attenuates Neurogenic Inflammation and Sensory Hypersensitivity in a Nitroglycerin-Induced Migraine Model: Toward a Nonpharmacological Therapy.</a></h3>
+<p>2026 · Kazmi S; Vatandoust SM; Athari SZ · Pain Res Manag</p>
+<p class="topic-doi">10.1155/prm/1530362</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-977ee45b56c2be34">查看书目</a> · <a href="../notes/posts/kazmi-2026-migraine-inflammatory-readouts.html">论文笔记</a> · <a href="../library/tpbm/kazmi-2026-migraine.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kazmi-2026-migraine">加入对比</a>
+</p>
 </article>
 <article id="paper-9656698541aa60d3b472" class="topic-paper">
 <h3><a href="https://doi.org/10.7507/1001-5515.202512019">[A simulation study of photothermal effects in transcranial photobiomodulation]</a></h3>
@@ -254,6 +262,14 @@
 </p>
 <p>NIR-II 宽场照射结合光热纳米换能器实现自由活动小鼠深脑光热调控。</p>
 </article>
+<article id="paper-a51796aa67daff38bbb9" class="topic-paper">
+<h3><a href="https://doi.org/10.1117/1.nph.9.1.015006">Transcranial photobiomodulation (808 nm) attenuates pentylenetetrazole-induced seizures by suppressing hippocampal neuroinflammation, astrogliosis, and microgliosis in peripubertal rats</a></h3>
+<p>2022 · C. M. Tsai; S. F. Chang; C. C. Li · Neurophotonics</p>
+<p class="topic-doi">10.1117/1.nph.9.1.015006</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-4faf7d022fab19ae">查看书目</a> · <a href="../notes/posts/tsai-2022-seizure-glia.html">论文笔记</a> · <a href="../library/tpbm/tsai-2022-seizure-glia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=tsai-2022-seizure-glia">加入对比</a>
+</p>
+</article>
 <article id="paper-6e7317321341ebdbe0c6" class="topic-paper">
 <h3><a href="https://doi.org/10.1038/s41380-021-01088-z">Photobiomodulation prevents PTSD-like memory impairments in rats</a></h3>
 <p>2021 · Li Y; Dong Y; Yang L · Molecular psychiatry</p>
@@ -325,6 +341,14 @@
 <p class="topic-doi">10.1117/1.nph.5.1.011004</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-285cd0fa08c6dde9">查看书目</a> · <a href="../notes/posts/wang-2017-light-skin-heat-nirs.html">论文笔记</a> · <a href="../library/tpbm/wang-2017-heat.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2017-heat">加入对比</a>
+</p>
+</article>
+<article id="paper-3fa78c1e7365c3a70a5d" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.expneurol.2017.10.013">Photobiomodulation therapy promotes neurogenesis by improving post-stroke local microenvironment and stimulating neuroprogenitor cells</a></h3>
+<p>2018 · Yang L; Tucker D; Dong Y · Experimental neurology</p>
+<p class="topic-doi">10.1016/j.expneurol.2017.10.013</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-745255d0c5c1a845">查看书目</a> · <a href="../notes/posts/yang-2018-stroke-glia.html">论文笔记</a> · <a href="../library/tpbm/yang-2018-stroke-glia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=yang-2018-stroke-glia">加入对比</a>
 </p>
 </article>
 <article id="paper-47aeacb97b3f31d2f8c5" class="topic-paper">

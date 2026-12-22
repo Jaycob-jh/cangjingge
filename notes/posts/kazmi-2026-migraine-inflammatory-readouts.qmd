@@ -1,0 +1,23 @@
+---
+title: "Kazmi 2026｜单独照光与联合用药，炎症读数一样吗？"
+date: 2026-12-22
+doi: "10.1155/prm/1530362"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2026 年"
+---
+
+**阅读范围**　2026-10-17 首发。正式版全文，核对 §2.2–2.4、图 3、图 6 与图 8。 PMID 42888961。
+
+## 怎么做
+
+硝酸甘油模型小鼠分为模型对照、舒马曲坦、光刺激、联合干预，另设无造模假照射组。照光组枕部用 810 nm、10 Hz、88% 占空比，原报头皮能量密度 23.75 J/cm²，5 秒/次，每日一次、持续 9 天。示意图 8 写 808 nm，本篇参数沿用方法 §2.4 的 810 nm。
+
+## 结果怎么读
+
+图 6A–C 中，单独照光后 miR-155 和磷酸化 NF-κB 下降。IL-1β 只在光加药组相对模型组检测到显著下降（p 小于 0.05）。图 3 所示痛敏行为变化可与这些分子指标并读。分子取样来自三叉神经脊束核尾侧亚核的组织匀浆，没有细胞特异归因。
+
+## 对实验设计有什么用
+
+保留单光、单药、联合和同样操作的关灯对照。先定一个分子主终点和一个行为主终点。检验交互效应，再判断联合干预是否超过单独效果。
+
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/) · [图表与结果](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0006) · [所属导读](../issues/2026-12-22-glial-markers-and-bold.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-22) · [参数卡](../../library/tpbm/kazmi-2026-migraine.qmd) · [胶质指标问题页](../../research/questions/glial-markers.html) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [编辑笔记源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/kazmi-2026-migraine-inflammatory-readouts.qmd)

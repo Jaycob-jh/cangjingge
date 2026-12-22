@@ -39,6 +39,7 @@ Transcranial Photobiomodulation Attenuates Neurogenic Inflammation and Sensory H
 ## 结果怎么看
 
 - 图 5c 中，照光、用药和联合三组的亮区停留时间占比均高于模型组（各 p<0.001，每组 10 只）。图中标出的比较不足以判断两种治疗有协同作用。（[图 5 · 明暗箱实验](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0005)）
+- 图 6：单光组较模型组的 miR-155 与 p-NF-κB 下降。IL-1β 的显著下降见于联合用药组；数据来自组织匀浆。（[图 6A–C｜TNC miR-155、p-NF-κB 与 IL-1β](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0006)）
 
 ## 对实验设计有什么用
 
@@ -47,6 +48,7 @@ Transcranial Photobiomodulation Attenuates Neurogenic Inflammation and Sensory H
 ## 接着读
 
 - [联合干预比单独照光多带来什么？](../../research/questions/combined-treatment.qmd)
+- [照光后胶质标记变了，怎样验证神经炎症？](../../research/questions/glial-markers.qmd)
 
 ```{=html}
 <div id="study-reading-links" data-study="kazmi-2026-migraine"></div>

@@ -1,0 +1,56 @@
+---
+title: "Tsai 2022｜从一只大鼠量了很多细胞，证据有多强？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Tsai · 2022 · 动物**
+
+Transcranial photobiomodulation (808 nm) attenuates pentylenetetrazole-induced seizures by suppressing hippocampal neuroinflammation, astrogliosis, and microgliosis in peripubertal rats
+
+*Neurophotonics* · [DOI: 10.1117/1.nph.9.1.015006](https://doi.org/10.1117/1.nph.9.1.015006) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/)
+
+阅读范围：2022-03-25 首发。正式版全文，核对 §2.1–2.4、图 3–4 和表 2。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=tsai-2022-seizure-glia){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>青春期前后 Sprague–Dawley 大鼠，PTZ 惊厥模型<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜§2.1–2.2，样本和光源</a></dd></div>
+<div><dt>研究设计</dt><dd>先前实验选出的配对切片。定量含每条件一只选中大鼠的多处组织观测<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜§2.1–2.2，样本和光源</a></dd></div>
+<div><dt>波长</dt><dd>808 nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜§2.1–2.2，样本和光源</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续 GaAlAs 二极管激光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜§2.1–2.2，样本和光源</a></dd></div>
+<div><dt>照射位置</dt><dd>贴近头皮的激光探头<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜§2.1–2.2，样本和光源</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>头皮约 1.333 W/cm²；平均光功率 110 mW<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜§2.1–2.2，样本和光源</a></dd></div>
+<div><dt>光斑</dt><dd>中心椭圆光束面积 0.0825 cm²，外围有光晕<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜§2.1–2.2，样本和光源</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>一次 100 秒<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜§2.1–2.2，样本和光源</a></dd></div>
+<div><dt>剂量</dt><dd>头皮约 133.3 J/cm²，总辐射能量 11 J/只<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜§2.1–2.2，样本和光源</a></dd></div>
+<div><dt>对照怎么做</dt><dd>PTZ 无光照，另有盐水及照光＋盐水条件<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜§2.1–2.2，样本和光源</a></dd></div>
+<div><dt>观察指标</dt><dd>海马 GFAP 阳性细胞面积与 Iba-1 染色<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=8" target="_blank" rel="noopener">图 3C、表 2｜GFAP 阳性细胞面积</a></dd></div>
+<div><dt>测量时间</dt><dd>一次照光在 PTZ 给药前，组织分析取自既有配对样本<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页｜§2.1–2.2，样本和光源</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- CA1 的 GFAP 阳性细胞面积估计为 80.55 ± 7.69 μm²（PTZ）与 38.64 ± 4.51 μm²（PTZ＋照光）。作者选取少数具有代表性或强反应的动物，不能把细胞数作独立动物数。（[图 3C、表 2｜GFAP 阳性细胞面积](https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=8)）
+
+## 对实验设计有什么用
+
+先确定入组与取材规则，再盲评全部预定动物。每只动物量多个细胞时，按动物汇总或显式建模细胞嵌套，区分细胞大小、标记表达和功能。
+
+## 接着读
+
+- [照光后胶质标记变了，怎样验证神经炎症？](../../research/questions/glial-markers.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="tsai-2022-seizure-glia"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

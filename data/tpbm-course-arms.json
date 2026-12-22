@@ -68692,6 +68692,421 @@
           "course_plan_id": "guimaraes2026-combined-abdomen"
         }
       ]
+    },
+    {
+      "id": "yang2018-stroke-light",
+      "study_id": "yang-2018-stroke-glia",
+      "paper_id": "29056360",
+      "doi": "10.1016/j.expneurol.2017.10.013",
+      "title": "Photobiomodulation therapy promotes neurogenesis by improving post-stroke local microenvironment and stimulating neuroprogenitor cells",
+      "author": "Yang",
+      "year": "2018",
+      "label": "光栓塞卒中＋照光",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "图 1｜照射时间表",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "1",
+          "kind": "Converted",
+          "where": "图 1｜照射时间表",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F1",
+          "source_note": "原文七日换算为一周。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light",
+          "durationBasis": "on_and_elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "造模后第 1–7 天，每日同样固定并照光或关灯。原文未逐只报告实际完成次数。",
+          "kind": "Direct",
+          "where": "图 1｜照射时间表",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "350",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        },
+        {
+          "field": "Target",
+          "value": "梗死上方头皮",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-light"
+        }
+      ]
+    },
+    {
+      "id": "yang2018-stroke-sham",
+      "study_id": "yang-2018-stroke-glia",
+      "paper_id": "29056360",
+      "doi": "10.1016/j.expneurol.2017.10.013",
+      "title": "Photobiomodulation therapy promotes neurogenesis by improving post-stroke local microenvironment and stimulating neuroprogenitor cells",
+      "author": "Yang",
+      "year": "2018",
+      "label": "光栓塞卒中＋关灯，对照",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-sham"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "图 1｜照射时间表",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-sham"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "1",
+          "kind": "Converted",
+          "where": "图 1｜照射时间表",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F1",
+          "source_note": "原文七日换算为一周。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "kind": "Direct",
+          "where": "方法 §2.1、表 1｜造模后照射及设备",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-sham",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "造模后第 1–7 天，每日同样固定并照光或关灯。原文未逐只报告实际完成次数。",
+          "kind": "Direct",
+          "where": "图 1｜照射时间表",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "yang2018-stroke-sham"
+        }
+      ]
+    },
+    {
+      "id": "gonzalez-lima2025-bipolar-active",
+      "paper_id": "41144406",
+      "doi": "10.1109/tnsre.2025.3625855",
+      "title": "Machine Learning Prediction of the Cognitive Responses to Transcranial Prefrontal Photobiomodulation in Individuals With Bipolar Disorder Using Functional Near-Infrared Spectroscopy",
+      "author": "Gonzalez-Lima",
+      "year": "2025",
+      "label": "缓解期双相障碍 · 开放标签照光组",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "1",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "6",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "250",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        },
+        {
+          "field": "Target",
+          "value": "双侧前额 Fp1、Fp2",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "开放标签同一队列，fNIRS 是基线测量。方法写总时长 10 分钟，左右交替的分段句子有歧义，未拆分各侧时长或剂量。未给逐人出勤。",
+          "where": "公开接收稿｜II.B.1 光生物调节",
+          "source_url": "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy#:~:text=Photobiomodulation",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gonzalez-lima2025-bipolar-active"
+        }
+      ]
     }
   ],
   "documents": {
@@ -69249,6 +69664,9 @@
     ],
     "10.1186/s13195-025-01787-7": [
       "https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf"
+    ],
+    "10.1109/tnsre.2025.3625855": [
+      "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy"
     ]
   }
 }

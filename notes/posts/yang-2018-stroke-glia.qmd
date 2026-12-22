@@ -1,0 +1,23 @@
+---
+title: "Yang 2018｜梗死周围染色变淡，怎样核对炎症？"
+date: 2026-12-22
+doi: "10.1016/j.expneurol.2017.10.013"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2018 年"
+---
+
+**阅读范围**　2017-10-19 首发。公开接收稿全文，核对方法、表 1、图 1 和图 7–9。正式版 2018 年 1 月刊载。 PMID 29056360。
+
+## 怎么做
+
+雄性 Sprague–Dawley 大鼠随机分为无卒中、光栓塞卒中和卒中加光照三组。光栓塞造模结束后缝合头皮。随后第 1 至 7 天每日从头皮照射梗死上方，808 nm 连续光，每次 2 分钟。卒中对照同样固定，激光关闭。第 14 天取材。
+
+## 结果怎么读
+
+图 7B 中，照光组梗死周围的 GFAP 和 Iba-1 荧光都低于卒中关灯组（每组 4–5 只，按图注两项 p 均小于 0.05）。图 8A 的组织检测还看到 IL-6、TNF-α 和 IL-18 下降。图 9 是整块组织蛋白检测，不能判断每个小胶质细胞都改变了状态。
+
+## 对实验设计有什么用
+
+在预定脑区同时测胶质染色与炎症分子。想判断是哪种细胞产生变化，可用共标或细胞分离，把每只动物作为统计单位。
+
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/) · [图表与结果](https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F7) · [所属导读](../issues/2026-12-22-glial-markers-and-bold.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-22) · [参数卡](../../library/tpbm/yang-2018-stroke-glia.qmd) · [胶质指标问题页](../../research/questions/glial-markers.html) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [编辑笔记源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/yang-2018-stroke-glia.qmd)

@@ -7752,7 +7752,8 @@
       "journal": "Pain Res Manag",
       "kind": "动物研究",
       "questions": [
-        "combined-treatment"
+        "combined-treatment",
+        "glial-markers"
       ],
       "measures": [
         "明暗箱行为"
@@ -7775,6 +7776,10 @@
         "r": {
           "label": "图 5 · 明暗箱实验",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0005"
+        },
+        "inflammation": {
+          "label": "图 6A–C｜TNC miR-155、p-NF-κB 与 IL-1β",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0006"
         }
       },
       "fields": {
@@ -7831,6 +7836,10 @@
         {
           "text": "图 5c 中，照光、用药和联合三组的亮区停留时间占比均高于模型组（各 p<0.001，每组 10 只）。图中标出的比较不足以判断两种治疗有协同作用。",
           "source": "r"
+        },
+        {
+          "text": "图 6：单光组较模型组的 miR-155 与 p-NF-κB 下降。IL-1β 的显著下降见于联合用药组；数据来自组织匀浆。",
+          "source": "inflammation"
         }
       ],
       "interpretation": "用同一个终点直接比较联合与单项治疗，并报告交互检验，才能区分相加与协同。"
@@ -12056,6 +12065,198 @@
         }
       ],
       "interpretation": "后续研究可在干预前后各收集多次样本，将取样、测序及分类流程固定，并分开设置头部、腹部和对照。若要讨论脑效应，再加入独立脑测量。"
+    },
+    {
+      "id": "yang-2018-stroke-glia",
+      "short": "Yang · 2018",
+      "year": 2018,
+      "title": "Photobiomodulation therapy promotes neurogenesis by improving post-stroke local microenvironment and stimulating neuroprogenitor cells",
+      "title_zh": "Yang 2018｜梗死周围染色变淡，怎样核对炎症？",
+      "doi": "10.1016/j.expneurol.2017.10.013",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/",
+      "journal": "Experimental neurology",
+      "kind": "动物",
+      "questions": [
+        "glial-markers",
+        "stroke-functional-recovery"
+      ],
+      "measures": [
+        "组织染色",
+        "炎症因子"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "连续光",
+      "reading": "2017-10-19 首发。公开接收稿全文，核对方法、表 1、图 1 和图 7–9。正式版 2018 年 1 月刊载。",
+      "sources": {
+        "m": {
+          "label": "方法 §2.1、表 1｜造模后照射及设备",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment"
+        },
+        "f": {
+          "label": "图 7B｜GFAP、Iba-1 信号",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F7"
+        },
+        "i": {
+          "label": "图 8A｜促炎因子",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F8"
+        },
+        "d": {
+          "label": "图 1｜照射时间表",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F1"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "雄性 Sprague–Dawley 大鼠，光栓塞卒中模型",
+          "source": "m"
+        },
+        "design": {
+          "value": "随机分无卒中、卒中关灯及卒中照光；结局测量盲法",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "808 nm；设备表列 808 ± 3 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续光，红外二极管激光",
+          "source": "m"
+        },
+        "target": {
+          "value": "对应梗死区域的头皮，造模后已缝合",
+          "source": "m"
+        },
+        "spot": {
+          "value": "表 1 描述圆形光斑，未给治疗光斑面积；6 mm 是造模用白光",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "头皮 350 mW/cm²；方法另列皮层水平 25 mW/cm²",
+          "source": "m"
+        },
+        "duration": {
+          "value": "2 分钟/次",
+          "source": "m"
+        },
+        "dose": {
+          "value": "摘要报疗程头皮总能量 294 J。保留原文单位，未当作 J/cm²",
+          "source": "m"
+        },
+        "control": {
+          "value": "卒中组同样固定，激光关闭；另有无卒中对照",
+          "source": "m"
+        },
+        "timing": {
+          "value": "卒中后第 1–7 天每日照光，第 14 天取材",
+          "source": "d"
+        },
+        "readout": {
+          "value": "梗死周边 GFAP、Iba-1 荧光与组织炎症因子",
+          "source": "f"
+        }
+      },
+      "results": [
+        {
+          "text": "图 7B：照光组 GFAP、Iba-1 荧光均低于无光照的卒中组（图注 n = 4–5，p 均小于 0.05）。",
+          "source": "f"
+        },
+        {
+          "text": "图 8A：与卒中关灯组比较，照光组 TNF-α、IL-6 与 IL-18 下降。",
+          "source": "i"
+        }
+      ],
+      "interpretation": "在预定脑区同时测胶质染色与炎症分子。想判断是哪种细胞产生变化，可用共标或细胞分离，把每只动物作为统计单位。"
+    },
+    {
+      "id": "tsai-2022-seizure-glia",
+      "short": "Tsai · 2022",
+      "year": 2022,
+      "title": "Transcranial photobiomodulation (808 nm) attenuates pentylenetetrazole-induced seizures by suppressing hippocampal neuroinflammation, astrogliosis, and microgliosis in peripubertal rats",
+      "title_zh": "Tsai 2022｜从一只大鼠量了很多细胞，证据有多强？",
+      "doi": "10.1117/1.nph.9.1.015006",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/",
+      "journal": "Neurophotonics",
+      "kind": "动物",
+      "questions": [
+        "glial-markers"
+      ],
+      "measures": [
+        "组织染色"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "连续光",
+      "reading": "2022-03-25 首发。正式版全文，核对 §2.1–2.4、图 3–4 和表 2。",
+      "sources": {
+        "m": {
+          "label": "PDF 第 3 页｜§2.1–2.2，样本和光源",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=3"
+        },
+        "f": {
+          "label": "图 3C、表 2｜GFAP 阳性细胞面积",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=8"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "青春期前后 Sprague–Dawley 大鼠，PTZ 惊厥模型",
+          "source": "m"
+        },
+        "design": {
+          "value": "先前实验选出的配对切片。定量含每条件一只选中大鼠的多处组织观测",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "808 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续 GaAlAs 二极管激光",
+          "source": "m"
+        },
+        "target": {
+          "value": "贴近头皮的激光探头",
+          "source": "m"
+        },
+        "spot": {
+          "value": "中心椭圆光束面积 0.0825 cm²，外围有光晕",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "头皮约 1.333 W/cm²；平均光功率 110 mW",
+          "source": "m"
+        },
+        "duration": {
+          "value": "一次 100 秒",
+          "source": "m"
+        },
+        "dose": {
+          "value": "头皮约 133.3 J/cm²，总辐射能量 11 J/只",
+          "source": "m"
+        },
+        "control": {
+          "value": "PTZ 无光照，另有盐水及照光＋盐水条件",
+          "source": "m"
+        },
+        "timing": {
+          "value": "一次照光在 PTZ 给药前，组织分析取自既有配对样本",
+          "source": "m"
+        },
+        "readout": {
+          "value": "海马 GFAP 阳性细胞面积与 Iba-1 染色",
+          "source": "f"
+        }
+      },
+      "results": [
+        {
+          "text": "CA1 的 GFAP 阳性细胞面积估计为 80.55 ± 7.69 μm²（PTZ）与 38.64 ± 4.51 μm²（PTZ＋照光）。作者选取少数具有代表性或强反应的动物，不能把细胞数作独立动物数。",
+          "source": "f"
+        }
+      ],
+      "interpretation": "先确定入组与取材规则，再盲评全部预定动物。每只动物量多个细胞时，按动物汇总或显式建模细胞嵌套，区分细胞大小、标记表达和功能。"
     }
   ]
 }

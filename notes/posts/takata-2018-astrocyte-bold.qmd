@@ -1,0 +1,23 @@
+---
+title: "Takata 2018｜BOLD 变了，神经元放电也变了吗？"
+date: 2026-12-22
+doi: "10.1002/glia.23454"
+categories: [fMRI 脑网络]
+subtitle: "原文发表于 2018 年"
+---
+
+**阅读范围**　2018-05-30 首发。公开期刊版 PDF 全文，核对图 2–3 和对应方法。 PMID 29845643。
+
+## 怎么做
+
+清醒转基因小鼠的不同组，分别用光遗传学激活表达 ChR2 的神经元或星形胶质细胞，记录诱发 BOLD。另做多单位放电和局部场电位记录，并检查 c-fos mRNA。
+
+## 结果怎么读
+
+图 2B、D 的首次诱发 BOLD 峰值在神经元组和星形胶质组分别为 6.1% 与 4.7%（n = 12、9，p = 0.03）。图 3 的星形胶质组未检出相应放电增加。这是诱发反应实验，不能用幅度比较两类细胞对静息功能连接的贡献。
+
+## 对实验设计有什么用
+
+把 fMRI 血氧响应、电生理以及对应时点分开报告。若照光后 BOLD 有变化，可用独立血流或神经活动测量检验解释。
+
+[原文](https://pubmed.ncbi.nlm.nih.gov/29845643/) · [图表与结果](https://www.docdroid.net/file/download/PglDCMK/takata2018-pdf.pdf#page=5) · [所属导读](../issues/2026-12-22-glial-markers-and-bold.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-22) · [编辑笔记源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/takata-2018-astrocyte-bold.qmd)

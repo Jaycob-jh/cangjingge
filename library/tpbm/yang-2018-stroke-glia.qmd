@@ -1,0 +1,58 @@
+---
+title: "Yang 2018｜梗死周围染色变淡，怎样核对炎症？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Yang · 2018 · 动物**
+
+Photobiomodulation therapy promotes neurogenesis by improving post-stroke local microenvironment and stimulating neuroprogenitor cells
+
+*Experimental neurology* · [DOI: 10.1016/j.expneurol.2017.10.013](https://doi.org/10.1016/j.expneurol.2017.10.013) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/)
+
+阅读范围：2017-10-19 首发。公开接收稿全文，核对方法、表 1、图 1 和图 7–9。正式版 2018 年 1 月刊载。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=yang-2018-stroke-glia){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>雄性 Sprague–Dawley 大鼠，光栓塞卒中模型<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment" target="_blank" rel="noopener">方法 §2.1、表 1｜造模后照射及设备</a></dd></div>
+<div><dt>研究设计</dt><dd>随机分无卒中、卒中关灯及卒中照光；结局测量盲法<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment" target="_blank" rel="noopener">方法 §2.1、表 1｜造模后照射及设备</a></dd></div>
+<div><dt>波长</dt><dd>808 nm；设备表列 808 ± 3 nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment" target="_blank" rel="noopener">方法 §2.1、表 1｜造模后照射及设备</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光，红外二极管激光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment" target="_blank" rel="noopener">方法 §2.1、表 1｜造模后照射及设备</a></dd></div>
+<div><dt>照射位置</dt><dd>对应梗死区域的头皮，造模后已缝合<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment" target="_blank" rel="noopener">方法 §2.1、表 1｜造模后照射及设备</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>头皮 350 mW/cm²；方法另列皮层水平 25 mW/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment" target="_blank" rel="noopener">方法 §2.1、表 1｜造模后照射及设备</a></dd></div>
+<div><dt>光斑</dt><dd>表 1 描述圆形光斑，未给治疗光斑面积；6 mm 是造模用白光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment" target="_blank" rel="noopener">方法 §2.1、表 1｜造模后照射及设备</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>2 分钟/次<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment" target="_blank" rel="noopener">方法 §2.1、表 1｜造模后照射及设备</a></dd></div>
+<div><dt>剂量</dt><dd>摘要报疗程头皮总能量 294 J。保留原文单位，未当作 J/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment" target="_blank" rel="noopener">方法 §2.1、表 1｜造模后照射及设备</a></dd></div>
+<div><dt>对照怎么做</dt><dd>卒中组同样固定，激光关闭；另有无卒中对照<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#:~:text=For%20laser%20treatment" target="_blank" rel="noopener">方法 §2.1、表 1｜造模后照射及设备</a></dd></div>
+<div><dt>观察指标</dt><dd>梗死周边 GFAP、Iba-1 荧光与组织炎症因子<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F7" target="_blank" rel="noopener">图 7B｜GFAP、Iba-1 信号</a></dd></div>
+<div><dt>测量时间</dt><dd>卒中后第 1–7 天每日照光，第 14 天取材<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F1" target="_blank" rel="noopener">图 1｜照射时间表</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 7B：照光组 GFAP、Iba-1 荧光均低于无光照的卒中组（图注 n = 4–5，p 均小于 0.05）。（[图 7B｜GFAP、Iba-1 信号](https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F7)）
+- 图 8A：与卒中关灯组比较，照光组 TNF-α、IL-6 与 IL-18 下降。（[图 8A｜促炎因子](https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F8)）
+
+## 对实验设计有什么用
+
+在预定脑区同时测胶质染色与炎症分子。想判断是哪种细胞产生变化，可用共标或细胞分离，把每只动物作为统计单位。
+
+## 接着读
+
+- [卒中康复中，怎样判断照光带来的额外改善？](../../research/questions/stroke-functional-recovery.qmd)
+- [照光后胶质标记变了，怎样验证神经炎症？](../../research/questions/glial-markers.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="yang-2018-stroke-glia"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

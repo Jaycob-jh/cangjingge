@@ -82309,6 +82309,39 @@
       ],
       "reading_status": "全文已读",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9496704/"
+    },
+    {
+      "id": "paper-72ee9dc121650383",
+      "title": "Optogenetic astrocyte activation evokes BOLD fMRI response with oxygen consumption without neuronal activity modulation",
+      "authors": [
+        "Takata N",
+        "Sugiura Y",
+        "Yoshida K",
+        "Koizumi M",
+        "Hiroshi N",
+        "Honda K",
+        "Yano R",
+        "Komaki Y",
+        "Matsui K",
+        "Suematsu M",
+        "Mimura M",
+        "Okano H",
+        "Tanaka KF"
+      ],
+      "year": 2018,
+      "doi": "10.1002/glia.23454",
+      "pmid": "29845643",
+      "journal": "Glia",
+      "volume": "66",
+      "issue": "9",
+      "pages": "2013-2023",
+      "type": "journal-article",
+      "topics": [
+        "01",
+        "01.05"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29845643/"
     }
   ]
 }

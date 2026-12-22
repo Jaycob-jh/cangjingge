@@ -44,6 +44,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/argibay-2019-stroke-led-recovery.qmd) · [方法｜In vivo LED Photobiomodulation Neurorecovery Analysis](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#:~:text=LED%2DPBM%20was%20initiated) · [图 3A 和 3B｜行为与病灶](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00911/full#F3)
 
+### Yang · 2018：Yang 2018｜梗死周围染色变淡，怎样核对炎症？
+
+图 7B：照光组 GFAP、Iba-1 荧光均低于无光照的卒中组（图注 n = 4–5，p 均小于 0.05）。
+
+[研究参数与结果](../../library/tpbm/yang-2018-stroke-glia.qmd) · [图 7B｜GFAP、Iba-1 信号](https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F7)
+
 ## 做实验时看什么
 
 - 按发病到治疗的时间区分急性期和慢性期。
@@ -57,5 +63,6 @@ toc: true
 - [Hassan · 2026：慢性缺血性卒中，标准康复加八周照光改善多少？](../../library/tpbm/hassan-2026-chronic-stroke.qmd)
 - [Lapchak · 2004：Lapchak 2004｜同一照光方案晚一点做，结果会变吗？](../../library/tpbm/lapchak-2004-stroke-window.qmd)
 - [Argibay · 2019：Argibay 2019｜把每周照光次数提高，能否看到功能恢复？](../../library/tpbm/argibay-2019-stroke-led-recovery.qmd)
+- [Yang · 2018：Yang 2018｜梗死周围染色变淡，怎样核对炎症？](../../library/tpbm/yang-2018-stroke-glia.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)
