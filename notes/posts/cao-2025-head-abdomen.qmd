@@ -26,4 +26,4 @@ Cao 等，2025-11-22 首发于《Microorganisms》。阅读开放获取的期刊
 
 预先选定一个水迷宫主要指标，并直接检验两种照射位置的差值。两组分别与假刺激的显著性不同，不能据此判定两种位置之间有差异或等效。
 
-[本期问题](../issues/2026-12-04-head-or-body.qmd) · [期刊原文](https://doi.org/10.3390/microorganisms13122659) · [研究对比卡](../../library/tpbm/cao-2025-head-abdomen.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/cao-2025-head-abdomen.qmd)
+[本期问题](../issues/2026-12-04-head-or-body.qmd) · [期刊原文](https://doi.org/10.3390/microorganisms13122659) · [查看参数与图表](../../library/tpbm/cao-2025-head-abdomen.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/cao-2025-head-abdomen.qmd)

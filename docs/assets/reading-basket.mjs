@@ -1,4 +1,4 @@
-import {bibtex,loadCatalog} from './citations.mjs';
+import {bibtex,loadCatalog} from './citations.mjs?v=20261222-copy';
 import {extractPubmedIds} from './catalog-search.mjs';
 import {downloadFile,normalizeDoi,ris} from './research-exports.mjs';
 
@@ -161,7 +161,7 @@ function showList(data, ids) {
   };
   if(validChoices.size){
     toolbar.append(compare);
-    content.append(node('p','勾选最多 5 篇已有参数卡的论文，带入研究对比。'));
+    content.append(node('p','最多选 5 篇有实验参数的论文一起比较。'));
   }else if(!data.studyIndex)content.append(node('p','研究对比目录暂时无法加载。'));
   for(const record of records){
     const li=node('li');

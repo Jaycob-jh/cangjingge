@@ -10,7 +10,7 @@ De Havas 等，2011-08-18 在线，2012 刊期 · 26 名健康成人 · 期刊�
 
 [DOI 10.1016/j.neuroimage.2011.08.026](https://doi.org/10.1016/j.neuroimage.2011.08.026) · PMID 21872664
 
-[所属导读](../issues/2026-11-10-sleep-endpoints.qmd)
+[查看相关研究问题](../issues/2026-11-10-sleep-endpoints.qmd)
 
 ## 怎么做
 
@@ -24,4 +24,4 @@ De Havas 等，2011-08-18 在线，2012 刊期 · 26 名健康成人 · 期刊�
 
 若用第二天 fMRI 评估睡前照射，记录前夜睡眠和扫描时的清醒状态，预先区分睡眠介导的变化与刺激的直接效应。
 
-[原文定位](https://sleepcognition-lab.org/wp-content/uploads/2022/01/2012_2_Sleepdeprivationreducesdefaultmodenetworkconnectivityandanti-correlationduringrestandtaskperformance.pdf#page=5) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/de-havas-2012-sleep-pressure-fmri.qmd)
+[原文定位](https://sleepcognition-lab.org/wp-content/uploads/2022/01/2012_2_Sleepdeprivationreducesdefaultmodenetworkconnectivityandanti-correlationduringrestandtaskperformance.pdf#page=5) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/de-havas-2012-sleep-pressure-fmri.qmd)

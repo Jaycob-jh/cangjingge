@@ -12,7 +12,7 @@ Sorg 等 · 2007-11-14 期刊上线 · [DOI 10.1073/pnas.0708803104](https://doi
 
 阅读范围 · 期刊正式版全文，图 2–3 和海马连接结果
 
-[所属导读](../issues/2026-11-14-memory-default-network.qmd)
+[查看相关研究问题](../issues/2026-11-14-memory-default-network.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Sorg 等 · 2007-11-14 期刊上线 · [DOI 10.1073/pnas.0708803104](https://doi
 
 把海马—PCC 连边作为预设的补充终点，与整个 DMN 的平均连接分别报告。横断面差异可用来选测量指标，治疗后的变化方向交给随机试验检验。
 
-[网络组间脑图（图 2）](https://pmc.ncbi.nlm.nih.gov/articles/PMC2141850/#F2) · [海马—PCC 连接（结果）](https://pmc.ncbi.nlm.nih.gov/articles/PMC2141850/#sec5) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/sorg-2007-amci-hippocampus-pcc.qmd)
+[网络组间脑图（图 2）](https://pmc.ncbi.nlm.nih.gov/articles/PMC2141850/#F2) · [海马—PCC 连接（结果）](https://pmc.ncbi.nlm.nih.gov/articles/PMC2141850/#sec5) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/sorg-2007-amci-hippocampus-pcc.qmd)

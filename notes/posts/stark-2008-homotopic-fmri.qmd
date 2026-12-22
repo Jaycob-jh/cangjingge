@@ -10,7 +10,7 @@ Stark 等，2008-12-17 · 62 名健康成人 · 公开作者稿方法和结果�
 
 [DOI 10.1523/JNEUROSCI.4544-08.2008](https://doi.org/10.1523/JNEUROSCI.4544-08.2008) · PMID 19091966
 
-[所属导读](../issues/2026-11-11-unilateral-bilateral.qmd)
+[查看相关研究问题](../issues/2026-11-11-unilateral-bilateral.qmd)
 
 ## 怎么做
 
@@ -24,6 +24,6 @@ Stark 等，2008-12-17 · 62 名健康成人 · 公开作者稿方法和结果�
 
 先用图谱或独立数据确定两侧同名区，再估计各自的基线连接。分析时区分区域本来就同步与主动刺激引起的额外变化。
 
-[原文图 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC4113425/#F4) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/stark-2008-homotopic-fmri.qmd)
+[原文图 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC4113425/#F4) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/stark-2008-homotopic-fmri.qmd)
 
 [期刊勘误](https://pmc.ncbi.nlm.nih.gov/articles/PMC6665624/)

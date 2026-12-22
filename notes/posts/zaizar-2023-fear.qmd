@@ -28,6 +28,6 @@ Zaizar 等 · 2021-07-21 网络首发，2023 年卷期 · 阅读 PMC 作者稿�
 
 [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#:~:text=In%20the%20two%20monotherapy%20conditions) 用每周期 5 秒出光模拟热感。单独刺激在两侧交替，作者按整个 8 分钟计算 120 J/cm²。引用时要注明时间口径，别给左右两侧各记一次整段剂量。
 
-[按问题读 · 当场放松，还是记住了安全？](../issues/2026-12-14-fear-recall.qmd) · [文献记录](../../library/record.html?id=paper-2650825752aeb7cd) · [参数卡](../../library/tpbm/zaizar-2023-fear.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
+[按问题读 · 当场放松，还是记住了安全？](../issues/2026-12-14-fear-recall.qmd) · [文献记录](../../library/record.html?id=paper-2650825752aeb7cd) · [查看参数与图表](../../library/tpbm/zaizar-2023-fear.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
 
 [编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/zaizar-2023-fear.qmd)

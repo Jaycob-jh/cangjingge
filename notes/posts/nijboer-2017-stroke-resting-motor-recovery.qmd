@@ -20,4 +20,4 @@ subtitle: "原文发表于 2017 年"
 
 在干预研究中把影像基线放在首次干预前，确保影像和行为用同一随访窗口。同时预先规定行为和网络的独立检验。
 
-[原文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178017) · [图表或摘要出处](https://doi.org/10.1371/journal.pone.0178017.t003) · [所属导读](../issues/2026-12-20-stroke-functional-endpoints.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-20) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/nijboer-2017-stroke-resting-motor-recovery.qmd)
+[原文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178017) · [图表或摘要出处](https://doi.org/10.1371/journal.pone.0178017.t003) · [查看相关研究问题](../issues/2026-12-20-stroke-functional-endpoints.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-20) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/nijboer-2017-stroke-resting-motor-recovery.qmd)

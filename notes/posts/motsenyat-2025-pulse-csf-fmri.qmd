@@ -12,7 +12,7 @@ Motsenyat 等 · 2025-11-26 上线，2026 年刊期 · [DOI 10.1016/j.brs.2025.1
 
 阅读范围 · 期刊正式版全文及原刊补充材料，表 1–5、图 7、补表 S2
 
-[所属导读](../issues/2026-11-16-compare-pulse-frequency.qmd)
+[查看相关研究问题](../issues/2026-11-16-compare-pulse-frequency.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Motsenyat 等 · 2025-11-26 上线，2026 年刊期 · [DOI 10.1016/j.brs.2025.1
 
 若主要问题是频率，给每人做完两种频率，并在同波长、同辐照度下比较。把频率效应与频率乘辐照度的交互分开报告，预先定义感兴趣区和照中指标。
 
-[期刊全文（表 1–5、图 7，在 PDF 第 1 页）](https://pbmfoundation.org/wp-content/uploads/2026/01/Modulating-cerebrospinal-fluid-dynamics-using-pulsed-photobiomodulation-Brain-Stimulation-Basic-.pdf#page=1) · [原刊补充材料（补表 S2）](https://ars.els-cdn.com/content/image/1-s2.0-S1935861X25003900-mmc1.docx) · [研究对比卡](../../library/tpbm/motsenyat-2025-pulse-csf.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/motsenyat-2025-pulse-csf-fmri.qmd)
+[期刊全文（表 1–5、图 7，在 PDF 第 1 页）](https://pbmfoundation.org/wp-content/uploads/2026/01/Modulating-cerebrospinal-fluid-dynamics-using-pulsed-photobiomodulation-Brain-Stimulation-Basic-.pdf#page=1) · [原刊补充材料（补表 S2）](https://ars.els-cdn.com/content/image/1-s2.0-S1935861X25003900-mmc1.docx) · [查看参数与图表](../../library/tpbm/motsenyat-2025-pulse-csf.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/motsenyat-2025-pulse-csf-fmri.qmd)

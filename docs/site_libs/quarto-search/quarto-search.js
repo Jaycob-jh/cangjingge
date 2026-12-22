@@ -151,7 +151,7 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
         const waiting = state.status === "loading" || state.status === "stalled";
         const found = state.collections?.some(group => group.items.length);
         status.textContent = state.query?.trim() && (waiting || !found)
-          ? (waiting ? "正在查找论文、专题与笔记…" : "暂无直接匹配，可到完整目录继续查找。")
+          ? (waiting ? "正在查找论文、专题与笔记…" : "没找到直接匹配的结果，可换个关键词去文献库查找。")
           : "";
         status.hidden = !status.textContent;
       }
@@ -1524,7 +1524,7 @@ function matchCatalogPapers(query, catalogTerms) {
     text: highlightMatch(query, paper.text)
   }));
 }
-const catalogRevision = "bef94d8cb2f7ac28";
+const catalogRevision = "ad73de2d1134d433";
 async function fetchCatalogIndex(path) {
   const url = new URL(path, location.href);
   let cache;

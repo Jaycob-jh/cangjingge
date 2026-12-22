@@ -10,7 +10,7 @@ Kazmi 等，2026-10-25 首发 · 雄性小鼠 · 期刊预校样摘要与亮点�
 
 [DOI 10.1016/j.jphotobiol.2026.113583](https://doi.org/10.1016/j.jphotobiol.2026.113583)
 
-[所属导读](../issues/2026-11-09-mood-mechanism.qmd)
+[查看相关研究问题](../issues/2026-11-09-mood-mechanism.qmd)
 
 ## 怎么做
 
@@ -24,4 +24,4 @@ Kazmi 等，2026-10-25 首发 · 雄性小鼠 · 期刊预校样摘要与亮点�
 
 先排除运动能力改变对行为任务的影响，再用阻断或救援实验判断某条分子通路是否必要。
 
-[原文定位](https://www.sciencedirect.com/science/article/abs/pii/S1011134426002307) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/kazmi-2026-microgravity-mood.qmd)
+[原文定位](https://www.sciencedirect.com/science/article/abs/pii/S1011134426002307) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/kazmi-2026-microgravity-mood.qmd)

@@ -25,6 +25,6 @@ Li 等 · 2021-05-05 首发 · 期刊全文阅读，核对方法、结果和图�
 
 [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#:~:text=Under%20restraint) 列出 808 nm 连续光、25 mW/cm²、1.5 cm² 和 120 秒。按均匀照射计算得到 4.5 J，作者另报 3 J/day。两者暂不能对齐，保留原值，不把 3 J 当作每平方厘米剂量。
 
-[按问题读 · 当场放松，还是记住了安全？](../issues/2026-12-14-fear-recall.qmd) · [文献记录](../../library/record.html?id=paper-57c8fa595831c3f2) · [参数卡](../../library/tpbm/li-2021-underwater.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
+[按问题读 · 当场放松，还是记住了安全？](../issues/2026-12-14-fear-recall.qmd) · [文献记录](../../library/record.html?id=paper-57c8fa595831c3f2) · [查看参数与图表](../../library/tpbm/li-2021-underwater.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
 
 [编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/li-2021-underwater.qmd)

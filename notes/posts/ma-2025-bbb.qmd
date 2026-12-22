@@ -21,6 +21,6 @@ Ma 等 · 2025-06-23 首发 · 正式全文、主要图表及 2026 勘误
 
 把光照位置、渗漏、血管结构与行为分别记录，再检验它们是否按预期顺序变化。想验证 AMPK 是否介导小鼠的行为变化，需要在同一动物设计中操纵该通路。论文的阻断证据来自细胞实验。图 9E 重新定量、9F 和 9G 更换，复核以勘误为准。[图 9 勘误](https://doi.org/10.1186/s13195-025-01906-4)
 
-[按问题读](../issues/2026-12-16-model-target-dose.qmd) · [文献记录](../../library/record.html?id=paper-221427e38e82fdae) · [参数卡](../../library/tpbm/ma-2025-bbb.qmd) · [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
+[按问题读](../issues/2026-12-16-model-target-dose.qmd) · [文献记录](../../library/record.html?id=paper-221427e38e82fdae) · [查看参数与图表](../../library/tpbm/ma-2025-bbb.qmd) · [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
 
 [编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/ma-2025-bbb.qmd)

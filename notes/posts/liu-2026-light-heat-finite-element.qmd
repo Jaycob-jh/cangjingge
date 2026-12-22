@@ -12,7 +12,7 @@ subtitle: "原文发表于 2026 年"
 
 阅读范围 · 期刊正式版全文，方法 §1.1–1.4、图 4–5、表 3
 
-[所属导读](../issues/2026-11-15-light-vs-skin-warming.qmd)
+[查看相关研究问题](../issues/2026-11-15-light-vs-skin-warming.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ subtitle: "原文发表于 2026 年"
 
 把头皮与灰质温度作为两个待检验量，先用实测头皮温度曲线验证模型，再评估组织参数和边界条件如何影响深部预测。稳态结果无法给出特定照射时长的升温曲线。
 
-[模型与光斑（方法 1.1）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13519816/#s02.01) · [各组织温度分布（图 4）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13519816/#Figure4) · [各辐照度的峰温（图 5）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13519816/#Figure5) · [不同波长（表 3）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13519816/#Table3) · [研究对比卡](../../library/tpbm/liu-2026-photothermal-fem.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/liu-2026-light-heat-finite-element.qmd)
+[模型与光斑（方法 1.1）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13519816/#s02.01) · [各组织温度分布（图 4）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13519816/#Figure4) · [各辐照度的峰温（图 5）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13519816/#Figure5) · [不同波长（表 3）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13519816/#Table3) · [查看参数与图表](../../library/tpbm/liu-2026-photothermal-fem.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/liu-2026-light-heat-finite-element.qmd)

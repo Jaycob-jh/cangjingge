@@ -12,7 +12,7 @@ Meynaghizadeh-Zargar 等 · 2019-08-01 上线，2020 年刊期 · [DOI 10.1007/s
 
 阅读范围 · 期刊全文 PDF，方法、图 2–6、图 8
 
-[所属导读](../issues/2026-11-18-stress-hormones-behavior.qmd)
+[查看相关研究问题](../issues/2026-11-18-stress-hormones-behavior.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Meynaghizadeh-Zargar 等 · 2019-08-01 上线，2020 年刊期 · [DOI 10.1007/s
 
 给联合干预保留两个单独组，分别检验行为和激素的组间差异。选择检测指标时确认试剂测的是皮质醇还是皮质酮，并统一采样时刻。
 
-[图 2–3，焦虑样行为与物体识别](https://d-nb.info/1202108199/34#page=5) · [图 6，血清皮质醇](https://d-nb.info/1202108199/34#page=7) · [研究对比卡](../../library/tpbm/meynaghizadeh-2019-stress-mb.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/meynaghizadeh-2019-stress-methylene-blue.qmd)
+[图 2–3，焦虑样行为与物体识别](https://d-nb.info/1202108199/34#page=5) · [图 6，血清皮质醇](https://d-nb.info/1202108199/34#page=7) · [查看参数与图表](../../library/tpbm/meynaghizadeh-2019-stress-mb.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/meynaghizadeh-2019-stress-methylene-blue.qmd)

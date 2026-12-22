@@ -12,7 +12,7 @@ Yang 等 · 2026-05-10 上线 · [DOI 10.1002/brx2.70048](https://doi.org/10.100
 
 阅读范围 · Wiley 正式版全文，方法 §2.3–2.7、表 1–2、图 4、6–7
 
-[所属导读](../issues/2026-11-17-individual-optical-dose.qmd)
+[查看相关研究问题](../issues/2026-11-17-individual-optical-dose.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Yang 等 · 2026-05-10 上线 · [DOI 10.1002/brx2.70048](https://doi.org/10.100
 
 跨物种比较先看同一解剖靶区的光分布。比较不同直径时，应明确固定的是总功率还是头皮辐照度，并同时报告浅表与靶区读数。
 
-[图 4，分层通量](https://onlinelibrary.wiley.com/doi/10.1002/brx2.70048#:~:text=Quantitative%20analysis%20of%20light%20fluence%20and%20photon%20absorption%20in%20mouse%20and%20human%20head%20models.) · [图 6，光束直径比较](https://onlinelibrary.wiley.com/doi/10.1002/brx2.70048#:~:text=The%20impact%20of%20different%20source%20diameters%20on%20light%20propagation.) · [研究对比卡](../../library/tpbm/yang-2026-mouse-human-fluence.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/yang-2026-mouse-human-light-delivery.qmd)
+[图 4，分层通量](https://onlinelibrary.wiley.com/doi/10.1002/brx2.70048#:~:text=Quantitative%20analysis%20of%20light%20fluence%20and%20photon%20absorption%20in%20mouse%20and%20human%20head%20models.) · [图 6，光束直径比较](https://onlinelibrary.wiley.com/doi/10.1002/brx2.70048#:~:text=The%20impact%20of%20different%20source%20diameters%20on%20light%20propagation.) · [查看参数与图表](../../library/tpbm/yang-2026-mouse-human-fluence.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/yang-2026-mouse-human-light-delivery.qmd)

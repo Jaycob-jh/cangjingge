@@ -12,7 +12,7 @@ Wang 等 · 2017-09-19 在线，2018 年刊期 · [DOI 10.1117/1.nph.5.1.011004]
 
 阅读范围 · 期刊正式版全文，方法 §2.2–2.4、图 4–7
 
-[所属导读](../issues/2026-11-15-light-vs-skin-warming.qmd)
+[查看相关研究问题](../issues/2026-11-15-light-vs-skin-warming.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Wang 等 · 2017-09-19 在线，2018 年刊期 · [DOI 10.1117/1.nph.5.1.011004]
 
 先测照光时的皮肤温度曲线，再设计按时间变化的热对照。给光谱加短距离通道，并标明温度探头和光谱探头相对照射区的位置，以判断读数里有多少来自浅表组织。
 
-[温度轨迹（图 4）](https://pmc.ncbi.nlm.nih.gov/articles/PMC5603720/#f4) · [血氧与代谢（图 6）](https://pmc.ncbi.nlm.nih.gov/articles/PMC5603720/#f6) · [研究对比卡](../../library/tpbm/wang-2017-heat.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/wang-2017-light-skin-heat-nirs.qmd)
+[温度轨迹（图 4）](https://pmc.ncbi.nlm.nih.gov/articles/PMC5603720/#f4) · [血氧与代谢（图 6）](https://pmc.ncbi.nlm.nih.gov/articles/PMC5603720/#f6) · [查看参数与图表](../../library/tpbm/wang-2017-heat.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/wang-2017-light-skin-heat-nirs.qmd)

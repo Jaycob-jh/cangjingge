@@ -23,6 +23,6 @@ Fradkin 等 · 2024-04-26 首发 · 正式版全文阅读
 
 [摘要的脑电结果](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1221193/pdf#page=1) 显示，只有 17 人至少测了两次脑电。δ 和 θ 功率的组别与时间交互均为 p = 0.07。若要检验脑电能否解释行为变化，应报告同一批儿童的两项数据，并比较有、无脑电记录者的差别。
 
-[按问题读](../issues/2026-12-15-autism-social-outcomes.qmd) · [文献记录](../../library/record.html?id=paper-401cf986d5fb97e1) · [参数卡](../../library/tpbm/fradkin-2024-asd.qmd) · [三项研究对比](../../research/questions/autism-social-outcomes.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
+[按问题读](../issues/2026-12-15-autism-social-outcomes.qmd) · [文献记录](../../library/record.html?id=paper-401cf986d5fb97e1) · [查看参数与图表](../../library/tpbm/fradkin-2024-asd.qmd) · [三项研究对比](../../research/questions/autism-social-outcomes.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
 
 [编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/fradkin-2024-asd.qmd)

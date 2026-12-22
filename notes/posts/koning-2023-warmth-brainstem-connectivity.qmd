@@ -12,7 +12,7 @@ Koning 等 · 2023-05-09 在线 · [DOI 10.3390/brainsci13050777](https://doi.or
 
 阅读范围 · 期刊正式版全文，方法、图 1 和表 2
 
-[所属导读](../issues/2026-11-15-light-vs-skin-warming.qmd)
+[查看相关研究问题](../issues/2026-11-15-light-vs-skin-warming.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Koning 等 · 2023-05-09 在线 · [DOI 10.3390/brainsci13050777](https://doi.or
 
 借用它的感觉对照和分段分析。把照射前的预期、照射时的温热感和照射后的指标分开，并记录逐次温热评分与条件猜测。
 
-[温热对照与刺激分段（期刊全文）](https://pmc.ncbi.nlm.nih.gov/articles/PMC10216620/#sec2-brainsci-13-00777) · [连边统计（表 2，PDF 第 8 页）](https://www.mdpi.com/2076-3425/13/5/777/pdf?version=1683633734#page=8) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/koning-2023-warmth-brainstem-connectivity.qmd)
+[温热对照与刺激分段（期刊全文）](https://pmc.ncbi.nlm.nih.gov/articles/PMC10216620/#sec2-brainsci-13-00777) · [连边统计（表 2，PDF 第 8 页）](https://www.mdpi.com/2076-3425/13/5/777/pdf?version=1683633734#page=8) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/koning-2023-warmth-brainstem-connectivity.qmd)

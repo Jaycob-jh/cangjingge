@@ -12,7 +12,7 @@ Mazaheri 等 · 2026-10-18 上线，超出本次 30 天窗口一天 · [DOI 10.1
 
 阅读范围 · 期刊正式版全文，方法 §2.1–2.5、图 2–8，以及补充图 1 的图注与 A–B 熔解曲线
 
-[所属导读](../issues/2026-11-18-stress-hormones-behavior.qmd)
+[查看相关研究问题](../issues/2026-11-18-stress-hormones-behavior.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Mazaheri 等 · 2026-10-18 上线，超出本次 30 天窗口一天 · [DOI 10.1
 
 提前选一个主要行为终点，另列基因和激素指标。检验药物与照光的交互后，再判断联合是否增加收益。RNA 检测的样本数按生物样本计算。
 
-[图 2–3，炎症相关基因](https://pmc.ncbi.nlm.nih.gov/articles/PMC13743380/#fig0010) · [图 7–8，开放臂行为](https://pmc.ncbi.nlm.nih.gov/articles/PMC13743380/#fig0035) · [研究对比卡](../../library/tpbm/mazaheri-2026-stress-melatonin.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/mazaheri-2026-stress-melatonin-genes.qmd)
+[图 2–3，炎症相关基因](https://pmc.ncbi.nlm.nih.gov/articles/PMC13743380/#fig0010) · [图 7–8，开放臂行为](https://pmc.ncbi.nlm.nih.gov/articles/PMC13743380/#fig0035) · [查看参数与图表](../../library/tpbm/mazaheri-2026-stress-melatonin.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/mazaheri-2026-stress-melatonin-genes.qmd)

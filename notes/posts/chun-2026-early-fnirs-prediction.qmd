@@ -12,7 +12,7 @@ Chun 等 · 2026-02-12 首发；本期用近年研究补位 · [DOI 10.3389/fnag
 
 阅读范围 · 正式版 PDF 方法与结果、图 1–6、表 1–3；实际查看图 4–6、表 3；未读补充材料
 
-[所属导读](../issues/2026-11-21-early-response-prediction.qmd)
+[查看相关研究问题](../issues/2026-11-21-early-response-prediction.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Chun 等 · 2026-02-12 首发；本期用近年研究补位 · [DOI 10.3389/fnag
 
 这里已有交叉验证，不应只读摘要或全样本拟合值。下一步应独立验证，并与基线认知和临床变量比较。43 人中有 14 人因 fNIRS 质量被剔除，需要记录这种缺失是否偏向特定人群。对照未接受干预，这套预测仍不能单独识别“光照相对假刺激的特异获益”。
 
-[图 4，早期指标与认知结局](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=9) · [图 5–6、表 3，验证与特征稳定性](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=10) · [方法 2.6，折内优化](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=5) · [研究对比卡](../../library/tpbm/chun-2026-early-response.qmd) · [同主题问题](../../research/questions/early-response.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/chun-2026-early-fnirs-prediction.qmd)
+[图 4，早期指标与认知结局](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=9) · [图 5–6、表 3，验证与特征稳定性](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=10) · [方法 2.6，折内优化](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=5) · [查看参数与图表](../../library/tpbm/chun-2026-early-response.qmd) · [同主题问题](../../research/questions/early-response.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/chun-2026-early-fnirs-prediction.qmd)

@@ -5,7 +5,7 @@ description: "用离体颅骨、活体探头和个体 fMRI，把光学测量与�
 categories: [刺激参数与剂量]
 ---
 
-[全部导读](../questions.qmd) · [编辑本期](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-12-optical-measurement-plane.qmd)
+[查看全部研究问题](../questions.qmd) · [编辑本期](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-12-optical-measurement-plane.qmd)
 
 今天比较的是三件容易混在一起的事：标本能透过多少光、探头接到了多少光，以及目标功能网络在哪里。过去 30 天未找到更贴近探头标定且此前未讲的原始研究，第三篇回选 2026 年 4 月首发的实验。
 

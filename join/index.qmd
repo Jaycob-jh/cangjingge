@@ -1,5 +1,5 @@
 ---
-title: "补充文献与纠错"
+title: "推荐论文或纠错"
 toc: false
 page-layout: full
 ---
@@ -8,10 +8,10 @@ page-layout: full
 
 <ol class="zk-steps" aria-label="使用步骤"><li>提供论文题名、DOI 或公开链接；</li><li>写一句推荐理由；</li><li>通过下方 GitHub 入口提交。</li></ol>
 
-[自己整理 DOI 或 PDF，下载可编辑草稿](../research/reading-intake.qmd)
+[用 DOI 或 PDF 整理论文草稿](../research/reading-intake.qmd)
 
 ## 分享笔记或指出错误
 
 分享笔记时，写明论文题名，并标出讨论的页码、图号或表号。纠错请附页面链接和建议改法。
 
-[在 GitHub 提交建议](https://github.com/Jaycob-jh/cangjingge/issues) · [查看仓库和贡献模板](https://github.com/Jaycob-jh/cangjingge)
+[在 GitHub 提交建议](https://github.com/Jaycob-jh/cangjingge/issues) · [查看提交示例](https://github.com/Jaycob-jh/cangjingge)

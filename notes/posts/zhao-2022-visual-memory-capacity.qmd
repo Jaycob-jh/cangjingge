@@ -12,7 +12,7 @@ Zhao 等 · 2022-12-02 首发 · [DOI 10.1126/sciadv.abq3211](https://doi.org/10
 
 阅读范围 · 期刊正式版全文，图 1、2、4、5
 
-[所属导读](../issues/2026-11-12-memory-vs-response.qmd)
+[查看相关研究问题](../issues/2026-11-12-memory-vs-response.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Zhao 等 · 2022-12-02 首发 · [DOI 10.1126/sciadv.abq3211](https://doi.org/10
 
 在同一套变化检测任务中同时报告 K、命中、虚报和反应时，方便判断效应落在哪一项。若要直接比较波长或照射侧，预先设置相应的条件间对比。
 
-[原文图表](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936045/#F1) · [脑电结果（图 2）](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936045/#F2) · [波长与侧别（图 4–5）](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936045/#F4) · [研究对比卡](../../library/tpbm/zhao-2022.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/zhao-2022-visual-memory-capacity.qmd)
+[原文图表](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936045/#F1) · [脑电结果（图 2）](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936045/#F2) · [波长与侧别（图 4–5）](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936045/#F4) · [查看参数与图表](../../library/tpbm/zhao-2022.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/zhao-2022-visual-memory-capacity.qmd)

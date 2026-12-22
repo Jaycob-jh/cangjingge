@@ -23,6 +23,6 @@ LED 也出光，功率未列。这个设计比较两种设备条件，不能单�
 
 这个分项把嗜睡和社交退缩合在一起。孩子清醒的时间变长，也可能使分数降低。下一次可以把清醒时间、主动发起互动的次数和对他人邀请的回应分别记录。
 
-[按问题读](../issues/2026-12-15-autism-social-outcomes.qmd) · [文献记录](../../library/record.html?id=paper-5155623fae7ec122) · [参数卡](../../library/tpbm/leisman-2018-autism.qmd) · [三项研究对比](../../research/questions/autism-social-outcomes.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
+[按问题读](../issues/2026-12-15-autism-social-outcomes.qmd) · [文献记录](../../library/record.html?id=paper-5155623fae7ec122) · [查看参数与图表](../../library/tpbm/leisman-2018-autism.qmd) · [三项研究对比](../../research/questions/autism-social-outcomes.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
 
 [编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/leisman-2018-autism.qmd)

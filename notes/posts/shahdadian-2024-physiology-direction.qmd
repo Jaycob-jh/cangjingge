@@ -23,4 +23,4 @@ Shahdadian、Wang、Liu · *Scientific Reports* · 2024 年 5 月 3 日 · 正�
 
 [正式全文](https://doi.org/10.1038/s41598-024-59879-7) · [表 1、图 1](https://www.nature.com/articles/s41598-024-59879-7.pdf#page=3) · [图 6](https://www.nature.com/articles/s41598-024-59879-7#Fig6) · [PubMed（38702415）](https://pubmed.ncbi.nlm.nih.gov/38702415/)
 
-[回到本期](../issues/2026-12-11-perfusion-neural-behavior.qmd) · [编辑笔记源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/shahdadian-2024-physiology-direction.qmd)
+[回到本期](../issues/2026-12-11-perfusion-neural-behavior.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/shahdadian-2024-physiology-direction.qmd)

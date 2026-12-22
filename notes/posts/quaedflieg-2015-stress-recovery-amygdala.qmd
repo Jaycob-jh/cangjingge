@@ -12,7 +12,7 @@ Quaedflieg 等 · 2015-05-06 上线 · [DOI 10.1371/journal.pone.0124141](https:
 
 阅读范围 · PLOS 正式版全文，图 1–5、表 1–2
 
-[所属导读](../issues/2026-11-18-stress-hormones-behavior.qmd)
+[查看相关研究问题](../issues/2026-11-18-stress-hormones-behavior.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Quaedflieg 等 · 2015-05-06 上线 · [DOI 10.1371/journal.pone.0124141](https:
 
 光刺激研究可借用多时点扫描和重复激素采样，固定照射、应激、任务与扫描之间的间隔。以主动和假刺激的时间变化差异为主要比较，避免将自然恢复计入照光效应。
 
-[图 1–2，扫描与激素时间线](https://pmc.ncbi.nlm.nih.gov/articles/PMC4422669/#pone.0124141.g001) · [图 4，分阶段连接变化](https://pmc.ncbi.nlm.nih.gov/articles/PMC4422669/#pone.0124141.g004) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/quaedflieg-2015-stress-recovery-amygdala.qmd)
+[图 1–2，扫描与激素时间线](https://pmc.ncbi.nlm.nih.gov/articles/PMC4422669/#pone.0124141.g001) · [图 4，分阶段连接变化](https://pmc.ncbi.nlm.nih.gov/articles/PMC4422669/#pone.0124141.g004) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/quaedflieg-2015-stress-recovery-amygdala.qmd)

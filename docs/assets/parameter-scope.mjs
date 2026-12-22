@@ -3,11 +3,11 @@ export const isPendingValue=item=>Boolean(item?.pending||item?.source_review_req
 export const scopeOptions={
  powerPlane:{quantity:'power',label:'功率位置',choices:{surface:'表面 / 入射处',brain:'脑内（不限估算/实测）',brain_estimated:'估算脑内',brain_measured:'实测脑内',ex_vivo_skull:'离体颅骨内侧'}},
  doseBasis:{quantity:'dose',label:'剂量：平均 / 峰值',choices:{average:'平均',peak:'峰值'}},
- powerBasis:{quantity:'power',label:'功率口径',choices:{average:'平均',peak:'峰值'}},
- irradianceBasis:{quantity:'irradiance',label:'辐照度口径',choices:{average:'平均',peak:'峰值'}},
+ powerBasis:{quantity:'power',label:'功率类型',choices:{average:'平均',peak:'峰值'}},
+ irradianceBasis:{quantity:'irradiance',label:'辐照度类型',choices:{average:'平均',peak:'峰值'}},
  irradiancePlane:{quantity:'irradiance',label:'辐照度位置',choices:{surface:'表面 / 入射处',brain:'脑内（不限估算/实测）',brain_estimated:'估算脑内',brain_measured:'实测脑内',ex_vivo_skull:'离体颅骨内侧'}},
  dosePlane:{quantity:'dose',label:'剂量位置',choices:{surface:'表面 / 入射处',brain:'脑内（不限估算/实测）',brain_estimated:'估算脑内',brain_measured:'实测脑内',ex_vivo_skull:'离体颅骨内侧'}},
- durationBasis:{quantity:'duration',label:'时间口径',choices:{on:'累计点亮',elapsed:'设备运行 / 总历时',per_site:'每个照射点'}},
+ durationBasis:{quantity:'duration',label:'照射计时方式',choices:{on:'累计点亮',elapsed:'设备运行 / 总历时',per_site:'每个照射点'}},
 };
 const normalize=text=>String(text||'').normalize('NFKC').replace(/毫瓦/g,'mW').replace(/平方厘米/g,'cm2').replace(/焦耳/g,'J');
 const stripNegative=text=>text.replace(/(?:不是|并非|未测得|未实测|not\s+(?:measured|a|the))[^，,；;。]*/gi,'');

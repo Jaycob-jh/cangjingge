@@ -2,7 +2,7 @@ let catalogPromise;
 export function loadCatalog() {
   if (!catalogPromise) {
     catalogPromise = fetch(new URL('catalog.json', import.meta.url)).then(response => {
-      if (!response.ok) throw Error('目录暂未载入');
+      if (!response.ok) throw Error('文献库暂时无法加载');
       return response.json();
     }).catch(error => { catalogPromise = undefined; throw error; });
   }
@@ -14,6 +14,10 @@ export function recordStage(record, links = []) {
   if (!['已编目', '摘要已读'].includes(stored)) return stored;
   if (links.some(link => link.kind === 'study')) return '全文已读';
   return stored;
+}
+
+export function recordStageLabel(stage) {
+  return stage === '已编目' ? '仅收录' : stage;
 }
 
 const types = {book:'book', 'edited-book':'book', bookSection:'incollection','book-chapter':'incollection',thesis:'phdthesis',dissertation:'phdthesis',report:'techreport',manual:'manual',preprint:'misc','posted-content':'misc'};

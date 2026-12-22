@@ -13,7 +13,7 @@ Dole 等 · 2026-11-11 期刊在线，2026-07-09 预印本 · [DOI 10.1016/j.neu
 
 阅读范围 · 期刊在线版摘要和 medRxiv v1 全文；正文图表读数来自预印本
 
-[所属导读](../issues/2026-11-13-bold-vascular-response.qmd)
+[查看相关研究问题](../issues/2026-11-13-bold-vascular-response.qmd)
 
 ## 怎么做
 
@@ -27,4 +27,4 @@ Dole 等 · 2026-11-11 期刊在线，2026-07-09 预印本 · [DOI 10.1016/j.neu
 
 把动作表现、任务 BOLD 与血管反应分开测。若要判断年龄是否调节刺激效应，可直接检验年龄、照前后与主动／假刺激的交互，并报告估计值及区间。
 
-[期刊摘要](https://pubmed.ncbi.nlm.nih.gov/43014490/) · [预印本脑图（图 4）](https://www.medrxiv.org/content/10.64898/2026.07.06.26357423v1.full#F4) · [预印本动作结果（图 1）](https://www.medrxiv.org/content/10.64898/2026.07.06.26357423v1.full#F1) · [预印本校正统计（表 3）](https://www.medrxiv.org/content/10.64898/2026.07.06.26357423v1.full#T3) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/dole-2026-finger-bold-aging.qmd)
+[期刊摘要](https://pubmed.ncbi.nlm.nih.gov/43014490/) · [预印本脑图（图 4）](https://www.medrxiv.org/content/10.64898/2026.07.06.26357423v1.full#F4) · [预印本动作结果（图 1）](https://www.medrxiv.org/content/10.64898/2026.07.06.26357423v1.full#F1) · [预印本校正统计（表 3）](https://www.medrxiv.org/content/10.64898/2026.07.06.26357423v1.full#T3) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/dole-2026-finger-bold-aging.qmd)

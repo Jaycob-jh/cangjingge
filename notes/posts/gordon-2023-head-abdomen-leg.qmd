@@ -20,4 +20,4 @@ subtitle: "原文发表于 2023 年"
 
 远端照射也可能改变脑组织读数。可设独立、隔光的远端组，同时报告组织和行为。若要判断变化是否经肠道传导，设计中还需记录肠道指标，并独立操纵待检验的通路。
 
-[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/) · [图表出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/pdf/#page=10) · [所属导读](../issues/2026-12-21-head-abdomen-controls.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-21) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [参数卡](../../library/tpbm/gordon-2023-head-abdomen-leg.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/gordon-2023-head-abdomen-leg.qmd)
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/) · [图表出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947039/pdf/#page=10) · [查看相关研究问题](../issues/2026-12-21-head-abdomen-controls.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-21) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [查看参数与图表](../../library/tpbm/gordon-2023-head-abdomen-leg.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/gordon-2023-head-abdomen-leg.qmd)

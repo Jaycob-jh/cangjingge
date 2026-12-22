@@ -1,11 +1,11 @@
 ---
-title: "文献条目"
+title: "文献详情"
 toc: false
 css: ../assets/catalog-evidence.css
 ---
 
 <div id="catalog-record" aria-live="polite"><p>正在载入书目信息……</p></div>
 
-[返回完整文献目录](index.qmd)
+[返回文献库](index.qmd)
 
 <script src="../assets/catalog.js?v=20261211-metadata"></script>

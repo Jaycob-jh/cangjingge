@@ -10,7 +10,7 @@ Coelho 等，2025-05-13 · 33 名重性抑郁障碍成人 · 正式版全文
 
 [DOI 10.3390/jcm14103402](https://doi.org/10.3390/jcm14103402)
 
-[所属导读](../issues/2026-11-09-mood-mechanism.qmd)
+[查看相关研究问题](../issues/2026-11-09-mood-mechanism.qmd)
 
 ## 怎么做
 
@@ -24,4 +24,4 @@ Coelho 等，2025-05-13 · 33 名重性抑郁障碍成人 · 正式版全文
 
 先检验主动对假刺激的变化差，再判断脑指标能否解释症状变化。不同档位同时改变了时间、辐照度或脉冲方式。
 
-[原文定位](https://mdpi-res.com/d_attachment/jcm/jcm-14-03402/article_deploy/jcm-14-03402.pdf#page=9) · [研究对比卡](../../library/tpbm/coelho-2025.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/coelho-2025-depression-mrs.qmd)
+[原文定位](https://mdpi-res.com/d_attachment/jcm/jcm-14-03402/article_deploy/jcm-14-03402.pdf#page=9) · [查看参数与图表](../../library/tpbm/coelho-2025.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/coelho-2025-depression-mrs.qmd)

@@ -12,7 +12,7 @@ Pilot study comparing effects of infrared neuromodulation and transcranial magne
 
 [DOI 10.3389/fnhum.2025.1514087](https://doi.org/10.3389/fnhum.2025.1514087) · [PMID 40183072](https://pubmed.ncbi.nlm.nih.gov/40183072/)
 
-[所属导读 · 光刺激后手指敲得更快，说明学会了动作序列吗？](../issues/2026-11-08-motor-performance-learning.qmd)
+[查看相关研究问题 · 光刺激后手指敲得更快，说明学会了动作序列吗？](../issues/2026-11-08-motor-performance-learning.qmd)
 
 ## 怎么做
 
@@ -28,4 +28,4 @@ Pilot study comparing effects of infrared neuromodulation and transcranial magne
 
 按固定节奏做扫描任务，可以比较相似动作下的脑信号；另设自定速度的行为测试，才能检验刺激是否提高运动表现。小样本探索结果适合用来预设靶区和验证指标。
 
-[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11966418/#F3) · [研究对比卡](../../library/tpbm/bibb-2025.qmd) · [编辑这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/bibb-2025-light-somatomotor-fmri.qmd)
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11966418/#F3) · [查看参数与图表](../../library/tpbm/bibb-2025.qmd) · [编辑这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/bibb-2025-light-somatomotor-fmri.qmd)

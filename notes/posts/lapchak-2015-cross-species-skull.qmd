@@ -8,7 +8,7 @@ categories: [经颅光刺激]
 
 2015-06-03，PLOS ONE 正式版 · PMID 26039354
 
-[所属导读](../issues/2026-12-12-optical-measurement-plane.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/lapchak-2015-cross-species-skull.qmd)
+[查看相关研究问题](../issues/2026-12-12-optical-measurement-plane.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/lapchak-2015-cross-species-skull.qmd)
 
 **对象** 小鼠、大鼠、兔离体颅骨和 18 具人离体颅盖骨。
 

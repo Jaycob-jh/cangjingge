@@ -23,6 +23,6 @@ Purushothuman 等 · 2014-01-03 首发 · 正式全文、方法与图 6
 
 如果想把组织变化和认知挂钩，需要同一批动物的行为测试。本文没有报告这项配对。复现实验时，先写清表面剂量、透射估计和组织取样位置，再对齐三个位置；否则 4 J/cm² 很容易出现在不同的物理量口径下。
 
-[按问题读](../issues/2026-12-16-model-target-dose.qmd) · [文献记录](../../library/record.html?id=paper-e7d63f88150ca05f) · [参数卡](../../library/tpbm/purushothuman-2014-ad.qmd) · [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
+[按问题读](../issues/2026-12-16-model-target-dose.qmd) · [文献记录](../../library/record.html?id=paper-e7d63f88150ca05f) · [查看参数与图表](../../library/tpbm/purushothuman-2014-ad.qmd) · [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
 
 [编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/purushothuman-2014-ad.qmd)

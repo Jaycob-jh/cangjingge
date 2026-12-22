@@ -23,4 +23,4 @@ APP/PS1 小鼠接受 810 nm、10 Hz 脉冲 LED。摘要列出 540 秒/天、每�
 
 [原刊摘要](https://journals.sagepub.com/doi/abs/10.1177/25785478261465371) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42380069/)
 
-[阅读这组导读](../issues/2026-12-19-amyloid-memory-connectivity.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/zhang-2026-810-reversal-learning.qmd)
+[查看相关研究问题](../issues/2026-12-19-amyloid-memory-connectivity.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/zhang-2026-810-reversal-learning.qmd)

@@ -15,7 +15,7 @@
 <p>2026 · Jia H; Liu S; Li Z · Brain Stimulation</p>
 <p class="topic-doi">10.1016/j.brs.2026.103282</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-0ecf066803bf908e">查看书目</a> · <a href="../notes/posts/jia-2026-home-sleep-eeg.html">论文笔记</a>
+<a href="../library/record.html?id=paper-0ecf066803bf908e">查看文献详情</a> · <a href="../notes/posts/jia-2026-home-sleep-eeg.html">论文笔记</a>
 </p>
 </article>
 <article id="paper-257d9a6e4bd5cecfdcd5" class="topic-paper">
@@ -23,7 +23,7 @@
 <p>2026 · Zhang Z; Wu Z; He D · Neuromodulation : journal of the International Neuromodulation Society</p>
 <p class="topic-doi">10.1016/j.neurom.2026.04.008</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-bc6b1c265b3245a3">查看书目</a>
+<a href="../library/record.html?id=paper-bc6b1c265b3245a3">查看文献详情</a>
 </p>
 <p>研究用假照射作对照，并在小鼠脑内测温。摘要报告温升小于 0.5 °C。</p>
 </article>
@@ -32,7 +32,7 @@
 <p>2026 · Yiwen Li; Yiyang Wang; Xuye Yuan · Neuroscience Bulletin</p>
 <p class="topic-doi">10.1007/s12264-026-01754-8</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-4e950972d9d83304">查看书目</a> · <a href="../notes/posts/li-2026-resting-dose-drift.html">论文笔记</a> · <a href="../library/tpbm/li-2026-resting-dose-drift.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2026-resting-dose-drift">加入对比</a>
+<a href="../library/record.html?id=paper-4e950972d9d83304">查看文献详情</a> · <a href="../notes/posts/li-2026-resting-dose-drift.html">论文笔记</a> · <a href="../library/tpbm/li-2026-resting-dose-drift.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2026-resting-dose-drift">加入对比</a>
 </p>
 </article>
 <article id="paper-38f36b92726aae751cde" class="topic-paper">
@@ -40,7 +40,7 @@
 <p>2026 · A. R. Guillen; D. Q. Truong; P. C. Faria · Neuromodulation</p>
 <p class="topic-doi">10.1016/j.neurom.2025.06.003</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-a0638dd939dd0976">查看书目</a>
+<a href="../library/record.html?id=paper-a0638dd939dd0976">查看文献详情</a>
 </p>
 </article>
 <article id="paper-e6fa48ce2b5f590c40e3" class="topic-paper">
@@ -48,7 +48,7 @@
 <p>2026 · Liu P; Zhang S; Wang H · Behavioral and brain functions : BBF</p>
 <p class="topic-doi">10.1186/s12993-026-00334-0</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-f56657c04080982c">查看书目</a> · <a href="../notes/posts/liu-2026-neonatal-hypoxia.html">论文笔记</a> · <a href="../library/tpbm/liu-2026-neonatal-hypoxia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2026-neonatal-hypoxia">加入对比</a>
+<a href="../library/record.html?id=paper-f56657c04080982c">查看文献详情</a> · <a href="../notes/posts/liu-2026-neonatal-hypoxia.html">论文笔记</a> · <a href="../library/tpbm/liu-2026-neonatal-hypoxia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2026-neonatal-hypoxia">加入对比</a>
 </p>
 <p>头皮红外测温在基线 ±0.3 °C 以内。损伤对照和假手术组接受相同操作，均不照光。</p>
 </article>
@@ -57,7 +57,7 @@
 <p>2026 · Guimarães Elaine Cristina; Alves Leandro Procópio; Neto Osmar Pinto · Journal of Biophotonics</p>
 <p class="topic-doi">10.1002/jbio.70408</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-66f1daf11364734f">查看书目</a> · <a href="../notes/posts/guimaraes-2026-supraorbital-fixed-order.html">论文笔记</a> · <a href="../library/tpbm/guimaraes-2026-supraorbital-fixed-order.html">参数与图表</a> · <a href="tpbm-compare.html?selected=guimaraes-2026-supraorbital-fixed-order">加入对比</a>
+<a href="../library/record.html?id=paper-66f1daf11364734f">查看文献详情</a> · <a href="../notes/posts/guimaraes-2026-supraorbital-fixed-order.html">论文笔记</a> · <a href="../library/tpbm/guimaraes-2026-supraorbital-fixed-order.html">参数与图表</a> · <a href="tpbm-compare.html?selected=guimaraes-2026-supraorbital-fixed-order">加入对比</a>
 </p>
 </article>
 <article id="paper-33d472ebaf87667eb049" class="topic-paper">
@@ -65,7 +65,7 @@
 <p>2026 · Wheeler A; Baldwin TW; Young E · Psychophysiology</p>
 <p class="topic-doi">10.1111/psyp.70473</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-7a3d0ba81ab585d0">查看书目</a> · <a href="../notes/posts/wheeler-2026-error-conflict.html">论文笔记</a>
+<a href="../library/record.html?id=paper-7a3d0ba81ab585d0">查看文献详情</a> · <a href="../notes/posts/wheeler-2026-error-conflict.html">论文笔记</a>
 </p>
 <p>2026-11-30 首发：go/no-go 摘要未显示行为获益，全文与参数待核。</p>
 </article>
@@ -74,7 +74,7 @@
 <p>2026 · Hassan M; Al Balah O; Hegazy A · Journal of the Saudi Heart Association</p>
 <p class="topic-doi">10.37616/2212-5043.1481</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-75047c70dc581deb">查看书目</a> · <a href="../notes/posts/hassan-2026-chronic-stroke.html">论文笔记</a> · <a href="../library/tpbm/hassan-2026-chronic-stroke.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hassan-2026-chronic-stroke">加入对比</a>
+<a href="../library/record.html?id=paper-75047c70dc581deb">查看文献详情</a> · <a href="../notes/posts/hassan-2026-chronic-stroke.html">论文笔记</a> · <a href="../library/tpbm/hassan-2026-chronic-stroke.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hassan-2026-chronic-stroke">加入对比</a>
 </p>
 <p>相同康复、相同放置与时长，假组发光器关闭。</p>
 </article>
@@ -83,7 +83,7 @@
 <p>2026 · Kazmi S; Vatandoust SM; Athari SZ · Pain Res Manag</p>
 <p class="topic-doi">10.1155/prm/1530362</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-977ee45b56c2be34">查看书目</a> · <a href="../notes/posts/kazmi-2026-migraine-inflammatory-readouts.html">论文笔记</a> · <a href="../library/tpbm/kazmi-2026-migraine.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kazmi-2026-migraine">加入对比</a>
+<a href="../library/record.html?id=paper-977ee45b56c2be34">查看文献详情</a> · <a href="../notes/posts/kazmi-2026-migraine-inflammatory-readouts.html">论文笔记</a> · <a href="../library/tpbm/kazmi-2026-migraine.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kazmi-2026-migraine">加入对比</a>
 </p>
 </article>
 <article id="paper-9656698541aa60d3b472" class="topic-paper">
@@ -91,7 +91,7 @@
 <p>2026 · Liu X; Xia J; Pan J · Sheng wu yi xue gong cheng xue za zhi = Journal of biomedical engineering = Shengwu yixue gongchengxue zazhi</p>
 <p class="topic-doi">10.7507/1001-5515.202512019</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-2b18497f0b9e73ce">查看书目</a> · <a href="../notes/posts/liu-2026-light-heat-finite-element.html">论文笔记</a> · <a href="../library/tpbm/liu-2026-photothermal-fem.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2026-photothermal-fem">加入对比</a>
+<a href="../library/record.html?id=paper-2b18497f0b9e73ce">查看文献详情</a> · <a href="../notes/posts/liu-2026-light-heat-finite-element.html">论文笔记</a> · <a href="../library/tpbm/liu-2026-photothermal-fem.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2026-photothermal-fem">加入对比</a>
 </p>
 </article>
 <article id="paper-075c83df29b06a1431cb" class="topic-paper">
@@ -99,7 +99,7 @@
 <p>2025 · Zhang X; Miao X; Jiang H · Journal of biophotonics</p>
 <p class="topic-doi">10.1002/jbio.70004</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-265ad4497bf3cd21">查看书目</a> · <a href="../notes/posts/zhang-2025-acute-sleepiness.html">论文笔记</a> · <a href="../library/tpbm/zhang-2025-acute-sleepiness.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhang-2025-acute-sleepiness">加入对比</a>
+<a href="../library/record.html?id=paper-265ad4497bf3cd21">查看文献详情</a> · <a href="../notes/posts/zhang-2025-acute-sleepiness.html">论文笔记</a> · <a href="../library/tpbm/zhang-2025-acute-sleepiness.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhang-2025-acute-sleepiness">加入对比</a>
 </p>
 </article>
 <article id="paper-d0fb52436787608a2546" class="topic-paper">
@@ -107,7 +107,7 @@
 <p>2025 · Barrett DW; Beevers CG; Gonzalez-Lima F · Biological psychiatry global open science</p>
 <p class="topic-doi">10.1016/j.bpsgos.2025.100449</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-10ec67e3e5634294">查看书目</a> · <a href="../notes/posts/barrett-2025-icbt-add-on.html">论文笔记</a> · <a href="../library/tpbm/barrett-2025-icbt-add-on.html">参数与图表</a> · <a href="tpbm-compare.html?selected=barrett-2025-icbt-add-on">加入对比</a>
+<a href="../library/record.html?id=paper-10ec67e3e5634294">查看文献详情</a> · <a href="../notes/posts/barrett-2025-icbt-add-on.html">论文笔记</a> · <a href="../library/tpbm/barrett-2025-icbt-add-on.html">参数与图表</a> · <a href="tpbm-compare.html?selected=barrett-2025-icbt-add-on">加入对比</a>
 </p>
 <p>右前额照射与短时出光假刺激。表 2 面剂量的计算口径待核。</p>
 </article>
@@ -116,7 +116,7 @@
 <p>2025 · Trofimov AO; Kalinkina E; Medvedeva A · Journal of biomedical optics</p>
 <p class="topic-doi">10.1117/1.jbo.30.s2.s23908</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-b627386fc534be4a">查看书目</a> · <a href="../notes/posts/trofimov-2025-eye-tracking.html">论文笔记</a> · <a href="../library/tpbm/trofimov-2025-eye-tracking.html">参数与图表</a> · <a href="tpbm-compare.html?selected=trofimov-2025-eye-tracking">加入对比</a>
+<a href="../library/record.html?id=paper-b627386fc534be4a">查看文献详情</a> · <a href="../notes/posts/trofimov-2025-eye-tracking.html">论文笔记</a> · <a href="../library/tpbm/trofimov-2025-eye-tracking.html">参数与图表</a> · <a href="tpbm-compare.html?selected=trofimov-2025-eye-tracking">加入对比</a>
 </p>
 </article>
 <article id="paper-8ca253ba8ad2f23bf3c2" class="topic-paper">
@@ -124,7 +124,7 @@
 <p>2025 · Stevens AR; Hadis M; Thareja A · Bioeng Transl Med</p>
 <p class="topic-doi">10.1002/btm2.10727</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-fcee789cba9c3145">查看书目</a> · <a href="../library/tpbm/stevens-2024-transmitted-dose.html">参数与图表</a> · <a href="tpbm-compare.html?selected=stevens-2024-transmitted-dose">加入对比</a>
+<a href="../library/record.html?id=paper-fcee789cba9c3145">查看文献详情</a> · <a href="../library/tpbm/stevens-2024-transmitted-dose.html">参数与图表</a> · <a href="tpbm-compare.html?selected=stevens-2024-transmitted-dose">加入对比</a>
 </p>
 </article>
 <article id="paper-374f6068b6e97c517340" class="topic-paper">
@@ -132,7 +132,7 @@
 <p>2025 · Andrey T; Viktoria A; Alexander S · Frontiers of optoelectronics</p>
 <p class="topic-doi">10.1007/s12200-025-00168-0</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-12df8da7f25bd3a0">查看书目</a> · <a href="../library/tpbm/sleep-aging-2025.html">参数与图表</a> · <a href="tpbm-compare.html?selected=sleep-aging-2025">加入对比</a>
+<a href="../library/record.html?id=paper-12df8da7f25bd3a0">查看文献详情</a> · <a href="../library/tpbm/sleep-aging-2025.html">参数与图表</a> · <a href="tpbm-compare.html?selected=sleep-aging-2025">加入对比</a>
 </p>
 <p>1050 nm 脉冲照射时，研究者分别测量颅骨表面和脑表面温度。方法节给出测温位置和时间间隔。</p>
 </article>
@@ -141,7 +141,7 @@
 <p>2025 · Ta-Wei Guu; Paolo Cassano; Wan-Jing Li · Journal of Affective Disorders</p>
 <p class="topic-doi">10.1016/j.jad.2024.12.065</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-577cf7c3da355a65">查看书目</a> · <a href="../notes/posts/guu-2025-home-mdd-sleep.html">论文笔记</a>
+<a href="../library/record.html?id=paper-577cf7c3da355a65">查看文献详情</a> · <a href="../notes/posts/guu-2025-home-mdd-sleep.html">论文笔记</a>
 </p>
 </article>
 <article id="paper-4579b669ea2dbac27c62" class="topic-paper">
@@ -149,7 +149,7 @@
 <p>2024 · Alexander R Guillen; Dennis Q Truong; Paula Cristina Faria · 2024 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)</p>
 <p class="topic-doi">10.1109/embc53108.2024.10782579</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-97f70525b879e87c">查看书目</a>
+<a href="../library/record.html?id=paper-97f70525b879e87c">查看文献详情</a>
 </p>
 </article>
 <article id="paper-d0b4e056b581ad3f9455" class="topic-paper">
@@ -157,7 +157,7 @@
 <p>2024 · S. Shahdadian; X. Wang; H. Liu · Sci Rep</p>
 <p class="topic-doi">10.1038/s41598-024-59879-7</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-77175625285c56cb">查看书目</a> · <a href="../notes/posts/shahdadian-2024-physiology-direction.html">论文笔记</a> · <a href="../library/tpbm/shahdadian-2024-physiology-direction.html">参数与图表</a> · <a href="tpbm-compare.html?selected=shahdadian-2024-physiology-direction">加入对比</a>
+<a href="../library/record.html?id=paper-77175625285c56cb">查看文献详情</a> · <a href="../notes/posts/shahdadian-2024-physiology-direction.html">论文笔记</a> · <a href="../library/tpbm/shahdadian-2024-physiology-direction.html">参数与图表</a> · <a href="tpbm-compare.html?selected=shahdadian-2024-physiology-direction">加入对比</a>
 </p>
 </article>
 <article id="paper-7c8b079f1fbee80ba5cb" class="topic-paper">
@@ -165,7 +165,7 @@
 <p>2024 · Akila Weerasekera; David Richer Araujo Coelho; Eva-Maria Ratai · Lasers in Medical Science</p>
 <p class="topic-doi">10.1007/s10103-024-04198-6</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-70af8a046600fb26">查看书目</a>
+<a href="../library/record.html?id=paper-70af8a046600fb26">查看文献详情</a>
 </p>
 </article>
 <article id="paper-562bbc6efad5218da3dc" class="topic-paper">
@@ -173,7 +173,7 @@
 <p>2024 · M. Y. Sander; X. Zhu · Rep Prog Phys</p>
 <p class="topic-doi">10.1088/1361-6633/ad4729</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-3244c82147140627">查看书目</a>
+<a href="../library/record.html?id=paper-3244c82147140627">查看文献详情</a>
 </p>
 <p>红外神经调控（INM）物理与热/光热机制综述。</p>
 </article>
@@ -182,7 +182,7 @@
 <p>2024 · Y. Fradkin; L. De Taboada; M. Naeser · Front Neurol</p>
 <p class="topic-doi">10.3389/fneur.2024.1221193</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-401cf986d5fb97e1">查看书目</a> · <a href="../notes/posts/fradkin-2024-asd.html">论文笔记</a> · <a href="../library/tpbm/fradkin-2024-asd.html">参数与图表</a> · <a href="tpbm-compare.html?selected=fradkin-2024-asd">加入对比</a>
+<a href="../library/record.html?id=paper-401cf986d5fb97e1">查看文献详情</a> · <a href="../notes/posts/fradkin-2024-asd.html">论文笔记</a> · <a href="../library/tpbm/fradkin-2024-asd.html">参数与图表</a> · <a href="tpbm-compare.html?selected=fradkin-2024-asd">加入对比</a>
 </p>
 </article>
 <article id="paper-4b90b62c2eef22a1c578" class="topic-paper">
@@ -190,7 +190,7 @@
 <p>2024 · Karr JE; Iverson GL; Boudreau N · Brain Inj</p>
 <p class="topic-doi">10.1080/02699052.2024.2309258</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-5658e08d3840bf9d">查看书目</a>
+<a href="../library/record.html?id=paper-5658e08d3840bf9d">查看文献详情</a>
 </p>
 <p>9 名轻度脑外伤后持续症状患者先经历假刺激期。6 周干预后，2 人在神经心理测验中改善，主观问卷与客观测验结果并不一致。</p>
 </article>
@@ -199,7 +199,7 @@
 <p>2023 · Joseph M. Wider; Erin Gruley; Paul T. Morse · Critical Care</p>
 <p class="topic-doi">10.1186/s13054-023-04745-7</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-0b5b3738dc8bc757">查看书目</a> · <a href="../notes/posts/wider-2023-cardiac-arrest.html">论文笔记</a> · <a href="../library/tpbm/wider-2023-cardiac-arrest.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wider-2023-cardiac-arrest">加入对比</a>
+<a href="../library/record.html?id=paper-0b5b3738dc8bc757">查看文献详情</a> · <a href="../notes/posts/wider-2023-cardiac-arrest.html">论文笔记</a> · <a href="../library/tpbm/wider-2023-cardiac-arrest.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wider-2023-cardiac-arrest">加入对比</a>
 </p>
 <p>独立n=3温度曲线只显示20分钟；主体治疗2小时。</p>
 </article>
@@ -208,7 +208,7 @@
 <p>2023 · Gordon LC; Martin KL; Torres N · The European journal of neuroscience</p>
 <p class="topic-doi">10.1111/ejn.15973</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-0590550d40c8aba2">查看书目</a> · <a href="../notes/posts/gordon-2023-head-abdomen-leg.html">论文笔记</a> · <a href="../library/tpbm/gordon-2023-head-abdomen-leg.html">参数与图表</a> · <a href="tpbm-compare.html?selected=gordon-2023-head-abdomen-leg">加入对比</a>
+<a href="../library/record.html?id=paper-0590550d40c8aba2">查看文献详情</a> · <a href="../notes/posts/gordon-2023-head-abdomen-leg.html">论文笔记</a> · <a href="../library/tpbm/gordon-2023-head-abdomen-leg.html">参数与图表</a> · <a href="tpbm-compare.html?selected=gordon-2023-head-abdomen-leg">加入对比</a>
 </p>
 </article>
 <article id="paper-09a4f32ee7ec016ad37d" class="topic-paper">
@@ -216,7 +216,7 @@
 <p>2023 · Zaizar ED; Papini S; Gonzalez-Lima F · Psychological medicine</p>
 <p class="topic-doi">10.1017/s0033291721002270</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-2650825752aeb7cd">查看书目</a> · <a href="../notes/posts/zaizar-2023-fear.html">论文笔记</a> · <a href="../library/tpbm/zaizar-2023-fear.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zaizar-2023-fear">加入对比</a>
+<a href="../library/record.html?id=paper-2650825752aeb7cd">查看文献详情</a> · <a href="../notes/posts/zaizar-2023-fear.html">论文笔记</a> · <a href="../library/tpbm/zaizar-2023-fear.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zaizar-2023-fear">加入对比</a>
 </p>
 </article>
 <article id="paper-f1861b2d59e0353be408" class="topic-paper">
@@ -224,7 +224,7 @@
 <p>2023 · Paolillo FR; Luccas GAA; Parizotto NA · J Biophotonics</p>
 <p class="topic-doi">10.1002/jbio.202200260</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-3a0ede792c08386a">查看书目</a>
+<a href="../library/record.html?id=paper-3a0ede792c08386a">查看文献详情</a>
 </p>
 <p>卒中试验两组都用肢体神经肌肉电刺激，只切换经颅激光的开关。50 Hz 属于肢体电刺激。另有离体组织的光穿透观察。</p>
 </article>
@@ -233,7 +233,7 @@
 <p>2022 · Blivet G; Relano-Gines A; Wachtel M · Journal of Alzheimer&#x27;s disease : JAD</p>
 <p class="topic-doi">10.3233/jad-220467</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-1050208c5d7fe57a">查看书目</a> · <a href="../notes/posts/blivet-2022-head-abdomen.html">论文笔记</a> · <a href="../library/tpbm/blivet-2022-head-abdomen.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blivet-2022-head-abdomen">加入对比</a>
+<a href="../library/record.html?id=paper-1050208c5d7fe57a">查看文献详情</a> · <a href="../notes/posts/blivet-2022-head-abdomen.html">论文笔记</a> · <a href="../library/tpbm/blivet-2022-head-abdomen.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blivet-2022-head-abdomen">加入对比</a>
 </p>
 </article>
 <article id="paper-e7919caff901d3c8b3ec" class="topic-paper">
@@ -241,7 +241,7 @@
 <p>2022 · X. Zhao; W. Du; J. Jiang · J Alzheimers Dis</p>
 <p class="topic-doi">10.3233/jad-215715</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-bc5dc2bfc1faa338">查看书目</a> · <a href="../notes/posts/zhao-2022-scd-sleep.html">论文笔记</a> · <a href="../library/tpbm/zhao-2022-scd-sleep.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhao-2022-scd-sleep">加入对比</a>
+<a href="../library/record.html?id=paper-bc5dc2bfc1faa338">查看文献详情</a> · <a href="../notes/posts/zhao-2022-scd-sleep.html">论文笔记</a> · <a href="../library/tpbm/zhao-2022-scd-sleep.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhao-2022-scd-sleep">加入对比</a>
 </p>
 </article>
 <article id="paper-5943180d4325d0e8e5df" class="topic-paper">
@@ -249,7 +249,7 @@
 <p>2022 · S. Shahdadian; X. Wang; H. Wanniarachchi · J Neural Eng</p>
 <p class="topic-doi">10.1088/1741-2552/ac9ede</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-5fe1f47305e3fcb1">查看书目</a> · <a href="../notes/posts/shahdadian-2022-eeg-power-network.html">论文笔记</a> · <a href="../library/tpbm/shahdadian-2022.html">参数与图表</a> · <a href="tpbm-compare.html?selected=shahdadian-2022">加入对比</a>
+<a href="../library/record.html?id=paper-5fe1f47305e3fcb1">查看文献详情</a> · <a href="../notes/posts/shahdadian-2022-eeg-power-network.html">论文笔记</a> · <a href="../library/tpbm/shahdadian-2022.html">参数与图表</a> · <a href="tpbm-compare.html?selected=shahdadian-2022">加入对比</a>
 </p>
 <p>45 人闭眼静息交叉实验；功率和网络指标变化分开读，未做认知任务。</p>
 </article>
@@ -258,7 +258,7 @@
 <p>2022 · X. Wu; Y. Jiang; N. J. Rommelfanger · Nat Biomed Eng</p>
 <p class="topic-doi">10.1038/s41551-022-00862-w</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-d859570af21b772b">查看书目</a>
+<a href="../library/record.html?id=paper-d859570af21b772b">查看文献详情</a>
 </p>
 <p>NIR-II 宽场照射结合光热纳米换能器实现自由活动小鼠深脑光热调控。</p>
 </article>
@@ -267,7 +267,7 @@
 <p>2022 · C. M. Tsai; S. F. Chang; C. C. Li · Neurophotonics</p>
 <p class="topic-doi">10.1117/1.nph.9.1.015006</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-4faf7d022fab19ae">查看书目</a> · <a href="../notes/posts/tsai-2022-seizure-glia.html">论文笔记</a> · <a href="../library/tpbm/tsai-2022-seizure-glia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=tsai-2022-seizure-glia">加入对比</a>
+<a href="../library/record.html?id=paper-4faf7d022fab19ae">查看文献详情</a> · <a href="../notes/posts/tsai-2022-seizure-glia.html">论文笔记</a> · <a href="../library/tpbm/tsai-2022-seizure-glia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=tsai-2022-seizure-glia">加入对比</a>
 </p>
 </article>
 <article id="paper-6e7317321341ebdbe0c6" class="topic-paper">
@@ -275,7 +275,7 @@
 <p>2021 · Li Y; Dong Y; Yang L · Molecular psychiatry</p>
 <p class="topic-doi">10.1038/s41380-021-01088-z</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-49de376d3b3dc76e">查看书目</a> · <a href="../notes/posts/li-2021-stress-memory-atp-corticosterone.html">论文笔记</a> · <a href="../library/tpbm/li-2021-stress-memory-atp.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2021-stress-memory-atp">加入对比</a>
+<a href="../library/record.html?id=paper-49de376d3b3dc76e">查看文献详情</a> · <a href="../notes/posts/li-2021-stress-memory-atp-corticosterone.html">论文笔记</a> · <a href="../library/tpbm/li-2021-stress-memory-atp.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2021-stress-memory-atp">加入对比</a>
 </p>
 </article>
 <article id="paper-98afa0d9804062a73e49" class="topic-paper">
@@ -283,7 +283,7 @@
 <p>2021 · Cardoso FDS; Mansur FCB; Lopes-Martins RÁB · Frontiers in cellular neuroscience</p>
 <p class="topic-doi">10.3389/fncel.2021.683127</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-be16faffe6e09a03">查看书目</a> · <a href="../notes/posts/cardoso-2021-aged-signaling.html">论文笔记</a> · <a href="../library/tpbm/cardoso-2021-aged-signaling.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cardoso-2021-aged-signaling">加入对比</a>
+<a href="../library/record.html?id=paper-be16faffe6e09a03">查看文献详情</a> · <a href="../notes/posts/cardoso-2021-aged-signaling.html">论文笔记</a> · <a href="../library/tpbm/cardoso-2021-aged-signaling.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cardoso-2021-aged-signaling">加入对比</a>
 </p>
 </article>
 <article id="paper-3b0d02f69fd11bcd1828" class="topic-paper">
@@ -291,7 +291,7 @@
 <p>2021 · X. Wang; H. Wanniarachchi; A. Wu · Sci Rep</p>
 <p class="topic-doi">10.1038/s41598-021-97987-w</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-f661ea53c0815f7f">查看书目</a> · <a href="../notes/posts/wang-2021-heat-sham-eeg-topography.html">论文笔记</a> · <a href="../library/tpbm/wang-2021-eeg-heat.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2021-eeg-heat">加入对比</a>
+<a href="../library/record.html?id=paper-f661ea53c0815f7f">查看文献详情</a> · <a href="../notes/posts/wang-2021-heat-sham-eeg-topography.html">论文笔记</a> · <a href="../library/tpbm/wang-2021-eeg-heat.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2021-eeg-heat">加入对比</a>
 </p>
 </article>
 <article id="paper-008aa900dfa94a280c4d" class="topic-paper">
@@ -299,7 +299,7 @@
 <p>2020 · M. G. Figueiro Longo; C. O. Tan; S. T. Chan · JAMA Netw Open</p>
 <p class="topic-doi">10.1001/jamanetworkopen.2020.17337</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-722c21133592b456">查看书目</a> · <a href="../notes/posts/longo-2020-tbi-sham-recovery.html">论文笔记</a> · <a href="../library/tpbm/longo-2020.html">参数与图表</a> · <a href="tpbm-compare.html?selected=longo-2020">加入对比</a>
+<a href="../library/record.html?id=paper-722c21133592b456">查看文献详情</a> · <a href="../notes/posts/longo-2020-tbi-sham-recovery.html">论文笔记</a> · <a href="../library/tpbm/longo-2020.html">参数与图表</a> · <a href="tpbm-compare.html?selected=longo-2020">加入对比</a>
 </p>
 </article>
 <article id="paper-6f6dee0f5f8b94a6f761" class="topic-paper">
@@ -307,7 +307,7 @@
 <p>2020 · G. M. Dmochowski; A. D. Shereen; D. Berisha · Cereb Cortex Commun</p>
 <p class="topic-doi">10.1093/texcom/tgaa004</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-7cb00b971f39ec9f">查看书目</a> · <a href="../notes/posts/dmochowski-2020-light-fmri.html">论文笔记</a> · <a href="../library/tpbm/dmochowski-2020.html">参数与图表</a> · <a href="tpbm-compare.html?selected=dmochowski-2020">加入对比</a>
+<a href="../library/record.html?id=paper-7cb00b971f39ec9f">查看文献详情</a> · <a href="../notes/posts/dmochowski-2020-light-fmri.html">论文笔记</a> · <a href="../library/tpbm/dmochowski-2020.html">参数与图表</a> · <a href="tpbm-compare.html?selected=dmochowski-2020">加入对比</a>
 </p>
 </article>
 <article id="paper-120626f72cffd0c72b7e" class="topic-paper">
@@ -315,7 +315,7 @@
 <p>2019 · Santos L; Olmo-Aguado SD; Valenzuela PL · Brain stimulation</p>
 <p class="topic-doi">10.1016/j.brs.2019.02.009</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-a8f200bf2b429934">查看书目</a> · <a href="../notes/posts/santos-2019-parkinson-walking.html">论文笔记</a> · <a href="../library/tpbm/santos-2019-parkinson-walking.html">参数与图表</a> · <a href="tpbm-compare.html?selected=santos-2019-parkinson-walking">加入对比</a>
+<a href="../library/record.html?id=paper-a8f200bf2b429934">查看文献详情</a> · <a href="../notes/posts/santos-2019-parkinson-walking.html">论文笔记</a> · <a href="../library/tpbm/santos-2019-parkinson-walking.html">参数与图表</a> · <a href="tpbm-compare.html?selected=santos-2019-parkinson-walking">加入对比</a>
 </p>
 <p>对照各区块短时出光，未将其归入主动照射组。</p>
 </article>
@@ -324,7 +324,7 @@
 <p>2019 · X. Wang; J. P. Dmochowski; L. Zeng · Neurophotonics</p>
 <p class="topic-doi">10.1117/1.nph.6.2.025013</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-d74c2b4ad688fbe7">查看书目</a> · <a href="../notes/posts/wang-2019-eeg-rhythms.html">论文笔记</a> · <a href="../library/tpbm/wang-2019-eeg-rhythms.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2019-eeg-rhythms">加入对比</a>
+<a href="../library/record.html?id=paper-d74c2b4ad688fbe7">查看文献详情</a> · <a href="../notes/posts/wang-2019-eeg-rhythms.html">论文笔记</a> · <a href="../library/tpbm/wang-2019-eeg-rhythms.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2019-eeg-rhythms">加入对比</a>
 </p>
 </article>
 <article id="paper-f3e41659b4497e4c5e3c" class="topic-paper">
@@ -332,7 +332,7 @@
 <p>2018 · Leisman G; Machado C; Machado Y · Advances in experimental medicine and biology</p>
 <p class="topic-doi">10.1007/5584_2018_234</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-5155623fae7ec122">查看书目</a> · <a href="../notes/posts/leisman-2018-autism.html">论文笔记</a> · <a href="../library/tpbm/leisman-2018-autism.html">参数与图表</a> · <a href="tpbm-compare.html?selected=leisman-2018-autism">加入对比</a>
+<a href="../library/record.html?id=paper-5155623fae7ec122">查看文献详情</a> · <a href="../notes/posts/leisman-2018-autism.html">论文笔记</a> · <a href="../library/tpbm/leisman-2018-autism.html">参数与图表</a> · <a href="tpbm-compare.html?selected=leisman-2018-autism">加入对比</a>
 </p>
 </article>
 <article id="paper-d866101a4923ca5d01b7" class="topic-paper">
@@ -340,7 +340,7 @@
 <p>2018 · X. Wang; D. D. Reddy; S. S. Nalawade · Neurophotonics</p>
 <p class="topic-doi">10.1117/1.nph.5.1.011004</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-285cd0fa08c6dde9">查看书目</a> · <a href="../notes/posts/wang-2017-light-skin-heat-nirs.html">论文笔记</a> · <a href="../library/tpbm/wang-2017-heat.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2017-heat">加入对比</a>
+<a href="../library/record.html?id=paper-285cd0fa08c6dde9">查看文献详情</a> · <a href="../notes/posts/wang-2017-light-skin-heat-nirs.html">论文笔记</a> · <a href="../library/tpbm/wang-2017-heat.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2017-heat">加入对比</a>
 </p>
 </article>
 <article id="paper-3fa78c1e7365c3a70a5d" class="topic-paper">
@@ -348,7 +348,7 @@
 <p>2018 · Yang L; Tucker D; Dong Y · Experimental neurology</p>
 <p class="topic-doi">10.1016/j.expneurol.2017.10.013</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-745255d0c5c1a845">查看书目</a> · <a href="../notes/posts/yang-2018-stroke-glia.html">论文笔记</a> · <a href="../library/tpbm/yang-2018-stroke-glia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=yang-2018-stroke-glia">加入对比</a>
+<a href="../library/record.html?id=paper-745255d0c5c1a845">查看文献详情</a> · <a href="../notes/posts/yang-2018-stroke-glia.html">论文笔记</a> · <a href="../library/tpbm/yang-2018-stroke-glia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=yang-2018-stroke-glia">加入对比</a>
 </p>
 </article>
 <article id="paper-47aeacb97b3f31d2f8c5" class="topic-paper">
@@ -356,7 +356,7 @@
 <p>2017 · S. R. Tsai; M. R. Hamblin · J Photochem Photobiol B</p>
 <p class="topic-doi">10.1016/j.jphotobiol.2017.04.014</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-29b599a868830160">查看书目</a>
+<a href="../library/record.html?id=paper-29b599a868830160">查看文献详情</a>
 </p>
 <p>红外辐射的生物学效应、热效应与医学应用综述。</p>
 </article>
@@ -365,7 +365,7 @@
 <p>2017 · N. J. Blanco; W. T. Maddox; F. Gonzalez-Lima · J Neuropsychol</p>
 <p class="topic-doi">10.1111/jnp.12074</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-2553e3630e08f1b3">查看书目</a> · <a href="../notes/posts/blanco-2017-executive-wcst.html">论文笔记</a> · <a href="../library/tpbm/blanco-2017-executive-wcst.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blanco-2017-executive-wcst">加入对比</a>
+<a href="../library/record.html?id=paper-2553e3630e08f1b3">查看文献详情</a> · <a href="../notes/posts/blanco-2017-executive-wcst.html">论文笔记</a> · <a href="../library/tpbm/blanco-2017-executive-wcst.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blanco-2017-executive-wcst">加入对比</a>
 </p>
 <p>经典卡片分类实验：每处照四分钟，八个区块是一访视，低剂量对照仍照光。</p>
 </article>
@@ -374,7 +374,7 @@
 <p>2017 · Yung-Bin Kim; Dahee Jung; Joonhee Park · Journal of Thermal Biology</p>
 <p class="topic-doi">10.1016/j.jtherbio.2017.07.005</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-3dc9cafea0808853">查看书目</a>
+<a href="../library/record.html?id=paper-3dc9cafea0808853">查看文献详情</a>
 </p>
 <p>人体温觉阈值参考：8名男性参与者接受头皮与前额温觉测试；不是光刺激实验，也不是热安全阈值。</p>
 </article>
@@ -383,7 +383,7 @@
 <p>2017 · Farzad Salehpour; Nahid Ahmadian; Seyed Hossein Rasta · Neurobiology of aging</p>
 <p class="topic-doi">10.1016/j.neurobiolaging.2017.06.025</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-3e7fd8a1a42870ea">查看书目</a> · <a href="../notes/posts/salehpour-2017-aging-laser.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2017-aging-laser.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2017-aging-laser">加入对比</a>
+<a href="../library/record.html?id=paper-3e7fd8a1a42870ea">查看文献详情</a> · <a href="../notes/posts/salehpour-2017-aging-laser.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2017-aging-laser.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2017-aging-laser">加入对比</a>
 </p>
 </article>
 <article id="paper-515d5778c28c491c515b" class="topic-paper">
@@ -391,7 +391,7 @@
 <p>2016 · Mina Nourhashemi; Mahdi Mahmoudzadeh; Fabrice Wallois · Neurophotonics</p>
 <p class="topic-doi">10.1117/1.nph.3.1.015001</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-622870a2e5956ca4">查看书目</a>
+<a href="../library/record.html?id=paper-622870a2e5956ca4">查看文献详情</a>
 </p>
 <p>测量方法参考：光学脑成像中的温升，不是光刺激干预。</p>
 </article>
@@ -400,7 +400,7 @@
 <p>2016 · S. G. Disner; C. G. Beevers; F. Gonzalez-Lima · Brain Stimul</p>
 <p class="topic-doi">10.1016/j.brs.2016.05.009</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-d91593e46ae4015d">查看书目</a> · <a href="../notes/posts/disner-2016-attention-training.html">论文笔记</a> · <a href="../library/tpbm/disner-2016-attention-training.html">参数与图表</a> · <a href="tpbm-compare.html?selected=disner-2016-attention-training">加入对比</a>
+<a href="../library/record.html?id=paper-d91593e46ae4015d">查看文献详情</a> · <a href="../notes/posts/disner-2016-attention-training.html">论文笔记</a> · <a href="../library/tpbm/disner-2016-attention-training.html">参数与图表</a> · <a href="tpbm-compare.html?selected=disner-2016-attention-training">加入对比</a>
 </p>
 <p>主动光与右侧短时出光假刺激；图 3–4 关注训练初期的反应。</p>
 </article>
@@ -409,7 +409,7 @@
 <p>2014 · Purushothuman S; Johnstone DM; Nandasena C · Alzheimer&#x27;s research &amp; therapy</p>
 <p class="topic-doi">10.1186/alzrt232</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-e7d63f88150ca05f">查看书目</a> · <a href="../notes/posts/purushothuman-2014-ad.html">论文笔记</a> · <a href="../library/tpbm/purushothuman-2014-ad.html">参数与图表</a> · <a href="tpbm-compare.html?selected=purushothuman-2014-ad">加入对比</a>
+<a href="../library/record.html?id=paper-e7d63f88150ca05f">查看文献详情</a> · <a href="../notes/posts/purushothuman-2014-ad.html">论文笔记</a> · <a href="../library/tpbm/purushothuman-2014-ad.html">参数与图表</a> · <a href="tpbm-compare.html?selected=purushothuman-2014-ad">加入对比</a>
 </p>
 </article>
 <article id="paper-370704a5091c9eef2376" class="topic-paper">
@@ -417,7 +417,7 @@
 <p>2014 · Hacke W; Schellinger PD; Albers GW · Stroke</p>
 <p class="topic-doi">10.1161/strokeaha.114.005795</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-f8e6581f6bdf9387">查看书目</a> · <a href="../notes/posts/hacke-2014-nest3.html">论文笔记</a> · <a href="../library/tpbm/hacke-2014-nest3.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hacke-2014-nest3">加入对比</a>
+<a href="../library/record.html?id=paper-f8e6581f6bdf9387">查看文献详情</a> · <a href="../notes/posts/hacke-2014-nest3.html">论文笔记</a> · <a href="../library/tpbm/hacke-2014-nest3.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hacke-2014-nest3">加入对比</a>
 </p>
 <p>定位和操作一致，假组不出光。</p>
 </article>
@@ -426,7 +426,7 @@
 <p>2013 · International Commission on Non-Ionizing Radiation Protection (ICNIRP) · Health Phys</p>
 <p class="topic-doi">10.1097/hp.0b013e3182983fd4</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-1519c5ca53bf7c91">查看书目</a>
+<a href="../library/record.html?id=paper-1519c5ca53bf7c91">查看文献详情</a>
 </p>
 <p>ICNIRP 180 nm–1,000 μm 激光辐射暴露限值指南，常用于热安全与暴露上限参考。</p>
 </article>
@@ -435,7 +435,7 @@
 <p>2011 · Jon Joensen; Jan Hendrik Demmink; Mark I. Johnson · Photomedicine and Laser Surgery</p>
 <p class="topic-doi">10.1089/pho.2010.2793</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-4092f720308a3a3f">查看书目</a>
+<a href="../library/record.html?id=paper-4092f720308a3a3f">查看文献详情</a>
 </p>
 <p>人体皮肤测温参考：比较 810 与 904 nm 激光；照射部位不是头部，不作为经颅疗效研究。</p>
 </article>
@@ -444,7 +444,7 @@
 <p>2011 · De Taboada L; Yu J; El-Amouri S · J Alzheimers Dis</p>
 <p class="topic-doi">10.3233/jad-2010-100894</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-3dc6ce0842c6c0a8">查看书目</a> · <a href="../notes/posts/de-taboada-2011-amyloid-808.html">论文笔记</a> · <a href="../library/tpbm/de-taboada-2011-amyloid-808.html">参数与图表</a> · <a href="tpbm-compare.html?selected=de-taboada-2011-amyloid-808">加入对比</a>
+<a href="../library/record.html?id=paper-3dc6ce0842c6c0a8">查看文献详情</a> · <a href="../notes/posts/de-taboada-2011-amyloid-808.html">论文笔记</a> · <a href="../library/tpbm/de-taboada-2011-amyloid-808.html">参数与图表</a> · <a href="tpbm-compare.html?selected=de-taboada-2011-amyloid-808">加入对比</a>
 </p>
 </article>
 <article id="paper-e147c7b3411b12ca42fe" class="topic-paper">
@@ -452,7 +452,7 @@
 <p>2010 · Y. Uozumi; H. Nawashiro; S. Sato · Lasers Surg Med</p>
 <p class="topic-doi">10.1002/lsm.20938</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-92654eb22be1f4ec">查看书目</a> · <a href="../notes/posts/uozumi-2010-local-perfusion.html">论文笔记</a> · <a href="../library/tpbm/uozumi-2010-local-perfusion.html">参数与图表</a> · <a href="tpbm-compare.html?selected=uozumi-2010-local-perfusion">加入对比</a>
+<a href="../library/record.html?id=paper-92654eb22be1f4ec">查看文献详情</a> · <a href="../notes/posts/uozumi-2010-local-perfusion.html">论文笔记</a> · <a href="../library/tpbm/uozumi-2010-local-perfusion.html">参数与图表</a> · <a href="tpbm-compare.html?selected=uozumi-2010-local-perfusion">加入对比</a>
 </p>
 </article>
 <article id="paper-223583d16c9c868f7e92" class="topic-paper">
@@ -460,7 +460,7 @@
 <p>2006 · Ilic S; Leichliter S; Streeter J · Photomedicine and laser surgery</p>
 <p class="topic-doi">10.1089/pho.2006.24.458</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-c6a3e132bbe1fa97">查看书目</a>
+<a href="../library/record.html?id=paper-c6a3e132bbe1fa97">查看文献详情</a>
 </p>
 <p>研究考察功率密度和照射模式。作者将最高功率密度连续照射组的神经和组织损伤归因为热损伤。</p>
 </article>
@@ -469,7 +469,7 @@
 <p>2006 · A. Oron; U. Oron; J. Chen · Stroke</p>
 <p class="topic-doi">10.1161/01.str.0000242775.14642.b8</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-6873432ae5479f4e">查看书目</a> · <a href="../notes/posts/oron-2006-stroke-function.html">论文笔记</a> · <a href="../library/tpbm/oron-2006-stroke-function.html">参数与图表</a> · <a href="tpbm-compare.html?selected=oron-2006-stroke-function">加入对比</a>
+<a href="../library/record.html?id=paper-6873432ae5479f4e">查看文献详情</a> · <a href="../notes/posts/oron-2006-stroke-function.html">论文笔记</a> · <a href="../library/tpbm/oron-2006-stroke-function.html">参数与图表</a> · <a href="tpbm-compare.html?selected=oron-2006-stroke-function">加入对比</a>
 </p>
 <p>约1°C温升来自四倍于治疗剂量的标定；不能移用于治疗组。</p>
 </article>
@@ -478,7 +478,7 @@
 <p>2004 · P. A. Lapchak; J. Wei; J. A. Zivin · Stroke</p>
 <p class="topic-doi">10.1161/01.str.0000131808.69640.b7</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-8d93e61e588075da">查看书目</a> · <a href="../notes/posts/lapchak-2004-stroke-window.html">论文笔记</a> · <a href="../library/tpbm/lapchak-2004-stroke-window.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lapchak-2004-stroke-window">加入对比</a>
+<a href="../library/record.html?id=paper-8d93e61e588075da">查看文献详情</a> · <a href="../notes/posts/lapchak-2004-stroke-window.html">论文笔记</a> · <a href="../library/tpbm/lapchak-2004-stroke-window.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lapchak-2004-stroke-window">加入对比</a>
 </p>
 </article>
 </div>

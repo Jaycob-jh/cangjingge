@@ -92,7 +92,7 @@ website:
             href: people/index.qmd
           - text: "学术成果"
             href: publications/index.qmd
-          - text: "补充文献与纠错"
+          - text: "推荐论文或纠错"
             href: join/index.qmd
     right:
       - icon: github
@@ -104,7 +104,7 @@ website:
     limit: 20
   page-footer:
     left: "© 2026 藏经阁 Cangjingge"
-    right: "[补充文献与纠错](https://jaycob-jh.github.io/cangjingge/join/)"
+    right: "[推荐论文或纠错](https://jaycob-jh.github.io/cangjingge/join/)"
   back-to-top-navigation: true
 
 format:

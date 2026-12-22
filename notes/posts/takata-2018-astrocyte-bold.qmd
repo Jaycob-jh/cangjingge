@@ -20,4 +20,4 @@ subtitle: "原文发表于 2018 年"
 
 把 fMRI 血氧响应、电生理以及对应时点分开报告。若照光后 BOLD 有变化，可用独立血流或神经活动测量检验解释。
 
-[原文](https://pubmed.ncbi.nlm.nih.gov/29845643/) · [图表与结果](https://www.docdroid.net/file/download/PglDCMK/takata2018-pdf.pdf#page=5) · [所属导读](../issues/2026-12-22-glial-markers-and-bold.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-22) · [编辑笔记源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/takata-2018-astrocyte-bold.qmd)
+[原文](https://pubmed.ncbi.nlm.nih.gov/29845643/) · [图表与结果](https://www.docdroid.net/file/download/PglDCMK/takata2018-pdf.pdf#page=5) · [查看相关研究问题](../issues/2026-12-22-glial-markers-and-bold.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-22) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/takata-2018-astrocyte-bold.qmd)

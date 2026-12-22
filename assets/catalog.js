@@ -11,11 +11,11 @@
   };
   const scriptURL = document.currentScript.src;
   try {
-    const catalogModule = import(new URL('citations.mjs', scriptURL));
+    const catalogModule = import(new URL('citations.mjs?v=20261222-copy', scriptURL));
     const readingModule = import(new URL('reading-links.js', scriptURL));
     const basketModule = import(new URL('reading-basket.mjs', scriptURL));
     const searchModule = import(new URL('catalog-search.mjs', scriptURL));
-    const [catalog, reading, {citationTools, recordStage}, {renderReadingLinks},
+    const [catalog, reading, {citationTools, recordStage, recordStageLabel}, {renderReadingLinks},
       {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery}, {basketButton}] = await Promise.all([
       catalogModule.then(module => module.loadCatalog()), readingModule.then(module => module.readingIndex),
       catalogModule, readingModule, searchModule, basketModule
@@ -24,7 +24,7 @@
     const stage = r => recordStage(r, reading.records[r.id]);
     const methodReference = r => r.reading_status === '方法参考';
     const matchUsage = (r, usage) => !usage || (usage === 'method' ? methodReference(r) : hasNote(r));
-    const progress = r => [stage(r), methodReference(r) && '方法参考', hasNote(r) && '有论文笔记'].filter(Boolean).join(' · ');
+    const progress = r => [recordStageLabel(stage(r)), methodReference(r) && '方法参考', hasNote(r) && '有论文笔记'].filter(Boolean).join(' · ');
     const topics = new Map(catalog.topics.map(t => [t.id, t]));
     const topicName = id => topics.get(id)?.name || id;
     const typeName = type => ({
@@ -62,7 +62,7 @@
       const count = reading.armCounts?.[pmid];
       if (!count) return;
       const box = node('details', undefined, 'catalog-evidence');
-      box.append(node('summary', '看实验组证据（' + count + ' 组或阶段）'));
+      box.append(node('summary', '查看实验组参数（' + count + ' 组或阶段）'));
       const body = node('div');
       box.append(body);
       let loading = false;
@@ -85,7 +85,7 @@
       const record = catalog.records.find(r => r.id === recordId || r.aliases?.includes(recordId));
       detail.replaceChildren();
       if (!record) {
-        detail.append(node("p", "未找到这个文献条目，请返回目录检索。"));
+        detail.append(node("p", "找不到这篇文献，请返回文献库搜索。"));
         return;
       }
       document.querySelector("h1").textContent = record.title;
@@ -94,7 +94,7 @@
       const entries=reading.records[record.id]||[];
       const paths=node('nav',undefined,'record-paths');
       paths.setAttribute('aria-label','这篇论文的研究资料');
-      for(const [kind,label] of [['parameters','实验组与参数'],['study','参数卡与图表'],['compare','研究对比'],['note','论文笔记']]){
+      for(const [kind,label] of [['parameters','实验组与参数'],['study','查看参数与图表'],['compare','研究对比'],['note','论文笔记']]){
         const item=entries.find(x=>x.kind===kind);
         if(item)paths.append(link(label,new URL('../'+item.href,scriptURL).href));
       }
@@ -354,8 +354,8 @@
     });
     render();
   } catch (error) {
-    if (detail) detail.replaceChildren(node("p", "目录载入失败，请刷新页面重试。"));
-    else document.getElementById("catalog-count").textContent = "目录载入失败，请刷新页面重试。";
+    if (detail) detail.replaceChildren(node("p", "文献库未能加载，请刷新重试。"));
+    else document.getElementById("catalog-count").textContent = "文献库未能加载，请刷新重试。";
     console.error(error);
   }
 })();

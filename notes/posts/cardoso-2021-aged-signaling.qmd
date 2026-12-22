@@ -21,6 +21,6 @@ Cardoso 等 · 2021-09-03 首发 · 正式全文、方法与图 1–2
 
 可以在取材前做一次延迟辨认，保留总探索时间和容易、困难条件下的正确率，再和取材结果配对。如果还要检验光照是否使老龄表现接近年轻个体，应另设年轻对照。前期整理核过这篇的疗程，本次补读的是图 2 和它对实验设计的启发。
 
-[按问题读](../issues/2026-12-17-aging-memory-measures.qmd) · [文献记录](../../library/record.html?id=paper-be16faffe6e09a03) · [剂量与疗程](../../research/topic-dose-course.qmd) · [参数卡](../../library/tpbm/cardoso-2021-aged-signaling.qmd) · [注意与记忆](../../research/questions/cognition.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
+[按问题读](../issues/2026-12-17-aging-memory-measures.qmd) · [文献记录](../../library/record.html?id=paper-be16faffe6e09a03) · [剂量与疗程](../../research/topic-dose-course.qmd) · [查看参数与图表](../../library/tpbm/cardoso-2021-aged-signaling.qmd) · [注意与记忆](../../research/questions/cognition.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
 
 [编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/cardoso-2021-aged-signaling.qmd)

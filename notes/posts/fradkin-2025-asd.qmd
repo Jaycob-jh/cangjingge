@@ -23,6 +23,6 @@ Fradkin 等 · 2025-01-29 首发 · 正式版全文阅读
 
 这篇和 [2024 年的随机试验](fradkin-2024-asd.qmd) 都引用了 [NCT04660552](https://clinicaltrials.gov/study/NCT04660552)。两篇的样本关系尚未核清，不能直接把参与人数加在一起。下一次可在入组时就选定一个社交行为指标，按相同时间窗重复测量。
 
-[按问题读](../issues/2026-12-15-autism-social-outcomes.qmd) · [文献记录](../../library/record.html?id=paper-e490295d40417b27) · [参数卡](../../library/tpbm/fradkin-2025-asd.qmd) · [三项研究对比](../../research/questions/autism-social-outcomes.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd)
+[按问题读](../issues/2026-12-15-autism-social-outcomes.qmd) · [文献记录](../../library/record.html?id=paper-e490295d40417b27) · [查看参数与图表](../../library/tpbm/fradkin-2025-asd.qmd) · [三项研究对比](../../research/questions/autism-social-outcomes.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd)
 
 [编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/fradkin-2025-asd.qmd)

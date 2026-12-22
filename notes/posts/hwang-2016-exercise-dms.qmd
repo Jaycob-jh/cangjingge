@@ -9,7 +9,7 @@ subtitle: "原文发表于 2016 年"
 
 Hwang 等 · 正式版首发 2016-05-25 · [DOI 10.1007/s10103-016-1962-3](https://doi.org/10.1007/s10103-016-1962-3) · [PubMed 27220529](https://pubmed.ncbi.nlm.nih.gov/27220529/)
 
-[所属导读](../issues/2026-12-13-memory-practice.qmd) · [文献记录](../../library/record.html?id=paper-d149af7ec8d31685) · [剂量与疗程](../../research/topic-dose-course.qmd)
+[查看相关研究问题](../issues/2026-12-13-memory-practice.qmd) · [文献记录](../../library/record.html?id=paper-d149af7ec8d31685) · [剂量与疗程](../../research/topic-dose-course.qmd)
 
 **研究对象与阅读范围**　60 名健康年轻成人。阅读期刊和 PubMed 摘要，尚未核对全文图表。
 

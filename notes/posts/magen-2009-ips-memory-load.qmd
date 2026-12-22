@@ -12,7 +12,7 @@ Magen 等 · 2009-02-14 在线 · [DOI 10.1016/j.neuropsychologia.2009.02.015](h
 
 阅读范围 · 公开作者稿全文，图 2–4
 
-[所属导读](../issues/2026-11-12-memory-vs-response.qmd)
+[查看相关研究问题](../issues/2026-11-12-memory-vs-response.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Magen 等 · 2009-02-14 在线 · [DOI 10.1016/j.neuropsychologia.2009.02.015](h
 
 要解释光刺激后的顶叶信号，可以同时操纵负荷和延迟，并预先区分编码、保持和提取时窗。联合观察行为 K 与 BOLD 负荷曲线，检验变化是否集中在容量相关条件。
 
-[原文图表](https://pmc.ncbi.nlm.nih.gov/articles/PMC2757282/#F2) · [顶内沟活动时间曲线（图 3）](https://pmc.ncbi.nlm.nih.gov/articles/PMC2757282/#F3) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/magen-2009-ips-memory-load.qmd)
+[原文图表](https://pmc.ncbi.nlm.nih.gov/articles/PMC2757282/#F2) · [顶内沟活动时间曲线（图 3）](https://pmc.ncbi.nlm.nih.gov/articles/PMC2757282/#F3) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/magen-2009-ips-memory-load.qmd)

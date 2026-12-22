@@ -9,7 +9,7 @@ subtitle: "原文发表于 2025 年"
 
 Yang 等 · 正式版首发 2025-06-06 · [DOI 10.1016/j.neuroimage.2025.121305](https://doi.org/10.1016/j.neuroimage.2025.121305) · [PubMed 40482941](https://pubmed.ncbi.nlm.nih.gov/40482941/)
 
-[所属导读](../issues/2026-12-13-memory-practice.qmd) · [文献记录](../../library/record.html?id=paper-416f7c4e8d7ddc11) · [剂量与疗程](../../research/topic-dose-course.qmd)
+[查看相关研究问题](../issues/2026-12-13-memory-practice.qmd) · [文献记录](../../library/record.html?id=paper-416f7c4e8d7ddc11) · [剂量与疗程](../../research/topic-dose-course.qmd)
 
 **研究对象与阅读范围**　55 名右利手健康老年人。核读正式版摘要与期刊研究要点，尚未核对全文图表。
 

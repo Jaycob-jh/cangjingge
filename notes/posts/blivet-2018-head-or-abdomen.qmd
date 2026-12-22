@@ -20,4 +20,4 @@ subtitle: "原文发表于 2018 年"
 
 用同一结局比较各个部位，保留双假刺激。联合组设置光与静磁场时，静磁场也应按问题进入对照设计。要检验协同，直接检验头部照射与腹部照射的交互项。
 
-[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/) · [图表出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2) · [所属导读](../issues/2026-12-21-head-abdomen-controls.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-21) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [参数卡](../../library/tpbm/blivet-2018-head-or-abdomen.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/blivet-2018-head-or-abdomen.qmd)
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/) · [图表出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC6021268/pdf/#page=2) · [查看相关研究问题](../issues/2026-12-21-head-abdomen-controls.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-21) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [查看参数与图表](../../library/tpbm/blivet-2018-head-or-abdomen.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/blivet-2018-head-or-abdomen.qmd)

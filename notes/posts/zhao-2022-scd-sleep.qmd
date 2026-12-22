@@ -21,6 +21,6 @@ Zhao 等 · 2022-04-27 在线发表 · 期刊排版版全文，方法、图 1、
 
 可以在开试验前指定主要夜晚或多晚平均作为主终点。若对每晚都感兴趣，就把各晚的估计值一并报告，并处理多次比较。原文方法写六天，讨论用五天来描述。疗程记录保留这个差异，不据此填写个人到场次数。
 
-[按问题读](../issues/2026-12-18-sleepiness-versus-night-sleep.qmd) · [文献记录](../../library/record.html?id=paper-bc5dc2bfc1faa338) · [参数卡](../../library/tpbm/zhao-2022-scd-sleep.qmd) · [睡眠专题](../../research/topic-sleep-light.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
+[按问题读](../issues/2026-12-18-sleepiness-versus-night-sleep.qmd) · [文献记录](../../library/record.html?id=paper-bc5dc2bfc1faa338) · [查看参数与图表](../../library/tpbm/zhao-2022-scd-sleep.qmd) · [睡眠专题](../../research/topic-sleep-light.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
 
 [编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/zhao-2022-scd-sleep.qmd)

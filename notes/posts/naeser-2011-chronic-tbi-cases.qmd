@@ -12,7 +12,7 @@ Naeser 等 · 2010-12-23 首发；2011 年卷期 · [DOI 10.1089/pho.2010.2814](
 
 阅读范围 · PMC 正文的方法、两例病程、图 1、3–4 图注与神经心理测验结果
 
-[所属导读](../issues/2026-11-19-injury-recovery.qmd)
+[查看相关研究问题](../issues/2026-11-19-injury-recovery.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Naeser 等 · 2010-12-23 首发；2011 年卷期 · [DOI 10.1089/pho.2010.2814](
 
 它帮助确定后续试验可测哪些认知和日常功能。正式验证时，应固定药物、记录全部照射部位，并用假刺激和重复基线估计练习效应；病例前后改善本身还不能给出光照的独立效应。
 
-[图 4，第二例认知前后测](https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#f4) · [方法，两种 LED 装置](https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#:~:text=LED%20Devices) · [研究对比卡](../../library/tpbm/naeser-2011-tbi-cases.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/naeser-2011-chronic-tbi-cases.qmd)
+[图 4，第二例认知前后测](https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#f4) · [方法，两种 LED 装置](https://pmc.ncbi.nlm.nih.gov/articles/PMC3104287/#:~:text=LED%20Devices) · [查看参数与图表](../../library/tpbm/naeser-2011-tbi-cases.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/naeser-2011-chronic-tbi-cases.qmd)

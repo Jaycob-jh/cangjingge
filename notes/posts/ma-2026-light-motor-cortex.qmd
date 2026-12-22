@@ -9,7 +9,7 @@ subtitle: "原文发表于 2026 年"
 
 Ma 等 · *Journal of NeuroEngineering and Rehabilitation* · 2026 · 已接收稿全文阅读
 
-[所属导读：刺激后，变的是行为、脑血流，还是脑网络？](../issues/2026-11-06-stimulation-measures.qmd)
+[查看相关研究问题：刺激后，变的是行为、脑血流，还是脑网络？](../issues/2026-11-06-stimulation-measures.qmd)
 
 ## 怎么做
 

@@ -12,7 +12,7 @@ Rashidi-Ranjbar 等 · 2025-08-24 预印本上线，2026-06-03 期刊上线 · [
 
 阅读范围 · 期刊正式版摘要与 medRxiv v1 全文，图 1、4A 来自预印本
 
-[所属导读](../issues/2026-11-14-memory-default-network.qmd)
+[查看相关研究问题](../issues/2026-11-14-memory-default-network.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Rashidi-Ranjbar 等 · 2025-08-24 预印本上线，2026-06-03 期刊上线 · [
 
 以指定的延迟记忆指标和 DMN 指标做组间前后差异检验，再在有成对数据的参与者中估计二者变化的关联。固定照后扫描时点，并处理多重比较。
 
-[正式版摘要](https://pubmed.ncbi.nlm.nih.gov/42231857/) · [预印本全文（图 1、4A）](https://www.medrxiv.org/content/10.1101/2025.08.19.25333989v1.full.pdf) · [预印本 DOI](https://doi.org/10.1101/2025.08.19.25333989) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/rashidi-ranjbar-2026-mci-memory-dmn.qmd)
+[正式版摘要](https://pubmed.ncbi.nlm.nih.gov/42231857/) · [预印本全文（图 1、4A）](https://www.medrxiv.org/content/10.1101/2025.08.19.25333989v1.full.pdf) · [预印本 DOI](https://doi.org/10.1101/2025.08.19.25333989) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/rashidi-ranjbar-2026-mci-memory-dmn.qmd)

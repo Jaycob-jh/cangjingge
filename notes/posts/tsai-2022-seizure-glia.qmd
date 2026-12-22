@@ -20,4 +20,4 @@ subtitle: "原文发表于 2022 年"
 
 先确定入组与取材规则，再盲评全部预定动物。每只动物量多个细胞时，按动物汇总或显式建模细胞嵌套，区分细胞大小、标记表达和功能。
 
-[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/) · [图表与结果](https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=8) · [所属导读](../issues/2026-12-22-glial-markers-and-bold.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-22) · [参数卡](../../library/tpbm/tsai-2022-seizure-glia.qmd) · [胶质指标问题页](../../research/questions/glial-markers.html) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [编辑笔记源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/tsai-2022-seizure-glia.qmd)
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/) · [图表与结果](https://pmc.ncbi.nlm.nih.gov/articles/PMC8955735/pdf/#page=8) · [查看相关研究问题](../issues/2026-12-22-glial-markers-and-bold.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-22) · [查看参数与图表](../../library/tpbm/tsai-2022-seizure-glia.qmd) · [胶质指标问题页](../../research/questions/glial-markers.html) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/tsai-2022-seizure-glia.qmd)

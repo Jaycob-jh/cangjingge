@@ -10,7 +10,7 @@ Tian 等，2016-01-12 在线 · 每个实验 9 名健康成人，6 人重复参�
 
 [DOI 10.1002/lsm.22471](https://doi.org/10.1002/lsm.22471) · PMID 26817446
 
-[所属导读](../issues/2026-11-11-unilateral-bilateral.qmd)
+[查看相关研究问题](../issues/2026-11-11-unilateral-bilateral.qmd)
 
 ## 怎么做
 
@@ -24,4 +24,4 @@ Tian 等，2016-01-12 在线 · 每个实验 9 名健康成人，6 人重复参�
 
 双侧同步记录并用短间距通道或生理记录评估头皮、呼吸和心率贡献。两条曲线一起上升还不足以区分局部血流与跨半球效应。
 
-[原文定位](https://pmc.ncbi.nlm.nih.gov/articles/PMC5066697/#lsm22471-fig-0004) · [研究对比卡](../../library/tpbm/tian-2016.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/tian-2016-bilateral-oxygenation.qmd)
+[原文定位](https://pmc.ncbi.nlm.nih.gov/articles/PMC5066697/#lsm22471-fig-0004) · [查看参数与图表](../../library/tpbm/tian-2016.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/tian-2016-bilateral-oxygenation.qmd)

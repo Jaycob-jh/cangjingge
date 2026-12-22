@@ -1,6 +1,6 @@
 // Course facts are explicit, source-linked arm/phase records, never inherited from another group.
 export const courseNumeric={perWeek:['每周次数','Sessions_Per_Week'],perDay:['每日次数','Sessions_Per_Day'],courseWeeks:['持续 · 周（本方案或阶段）','Course_Weeks']};
-export const courseSelectors={countBasis:['总次数口径','Session_Count_Basis',{Planned:'方案规定',Completed:'实际完成'}],armType:['照射组别','Intervention_Arm',{Active:'真刺激',Sham:'假刺激',Comparator:'其他对照'}]};
+export const courseSelectors={countBasis:['总次数类型','Session_Count_Basis',{Planned:'方案规定',Completed:'实际完成'}],armType:['照射组别','Intervention_Arm',{Active:'真刺激',Sham:'假刺激',Comparator:'其他对照'}]};
 export const courseKeys=new Set([...Object.keys(courseNumeric),...Object.keys(courseSelectors)]);
 const origin=p=>p.doi?'https://doi.org/'+encodeURI(p.doi):'https://pubmed.ncbi.nlm.nih.gov/'+p.id+'/';
 export function sourceURL(item,paper){return /^https:\/\//i.test(item.source_url||'')?item.source_url:/^PMC\d+$/.test(item.source_pmc||'')?'https://pmc.ncbi.nlm.nih.gov/articles/'+item.source_pmc+'/':/^\d+$/.test(item.source_pmid||'')?'https://pubmed.ncbi.nlm.nih.gov/'+item.source_pmid+'/':origin(paper);}

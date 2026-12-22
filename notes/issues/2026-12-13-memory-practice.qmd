@@ -20,4 +20,4 @@ description: "答得更准，任务血氧反而下降。用四个实验拆开重
 
 同时记录命中、虚报和反应时，把静息连接与任务血氧分开分析。即使两种信号方向相反，也要先核对测量状态和分析人群。
 
-[剂量与疗程](../../research/topic-dose-course.qmd) · [对比 Hu 与 Qu](../../research/tpbm-compare.html?selected=hu-2023-nback,qu-2022) · [问题导读](../questions.qmd) · [编辑导读](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-13-memory-practice.qmd)
+[剂量与疗程](../../research/topic-dose-course.qmd) · [对比 Hu 与 Qu](../../research/tpbm-compare.html?selected=hu-2023-nback,qu-2022) · [查看全部研究问题](../questions.qmd) · [编辑研究问题](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-13-memory-practice.qmd)

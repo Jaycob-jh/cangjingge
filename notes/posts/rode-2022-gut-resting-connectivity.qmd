@@ -20,4 +20,4 @@ subtitle: "原文发表于 2022 年"
 
 如果要研究腹部照光后的脑网络效应，可借鉴匹配安慰对照、预设种子和校正多重比较；再补干预前 fMRI，固定采样和扫描时点。这篇测试的是益生菌，提供的是脑测量设计。
 
-[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9496704/) · [图表出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC9496704/pdf/#page=8) · [所属导读](../issues/2026-12-21-head-abdomen-controls.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-21) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/rode-2022-gut-resting-connectivity.qmd)
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9496704/) · [图表出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC9496704/pdf/#page=8) · [查看相关研究问题](../issues/2026-12-21-head-abdomen-controls.qmd) · [当天荐读](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-21) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/rode-2022-gut-resting-connectivity.qmd)

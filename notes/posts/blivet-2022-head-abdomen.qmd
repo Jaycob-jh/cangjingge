@@ -21,4 +21,4 @@ Blivet 等，2022-09-26 首发于《Journal of Alzheimer's disease : JAD》。�
 
 比较联合设备与假设备，可以评估这套包含光和静磁场的干预。若想估计头部和腹部各自的贡献，需要增加单独照头和单独照腹两组，并控制静磁场等共同干预。
 
-[本期问题](../issues/2026-12-04-head-or-body.qmd) · [期刊原文](https://doi.org/10.3233/jad-220467) · [研究对比卡](../../library/tpbm/blivet-2022-head-abdomen.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [假刺激怎么设置](../../research/topic-heat-sham.qmd) · [脉冲与占空比](../../research/topic-pulse-duty.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/blivet-2022-head-abdomen.qmd)
+[本期问题](../issues/2026-12-04-head-or-body.qmd) · [期刊原文](https://doi.org/10.3233/jad-220467) · [查看参数与图表](../../library/tpbm/blivet-2022-head-abdomen.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [假刺激怎么设置](../../research/topic-heat-sham.qmd) · [脉冲与占空比](../../research/topic-pulse-duty.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/blivet-2022-head-abdomen.qmd)

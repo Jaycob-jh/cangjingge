@@ -12,7 +12,7 @@ Chao · 2019-02-13 期刊上线 · [DOI 10.1089/photob.2018.4555](https://doi.or
 
 阅读范围 · 期刊正式版 PDF 全文，方法、表 2–4 和图 3–5
 
-[所属导读](../issues/2026-11-14-memory-default-network.qmd)
+[查看相关研究问题](../issues/2026-11-14-memory-default-network.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Chao · 2019-02-13 期刊上线 · [DOI 10.1089/photob.2018.4555](https://doi.or
 
 保留刺激前后影像和认知双测量，增加外观与操作一致的假刺激。预先定义连接的组间变化量，以及每个人连接变化与认知变化的关联。
 
-[认知轨迹（图 3）](https://www.vielight.com/wp-content/uploads/2020/01/Brain_Photobiomodulation_Alzheimers_Chao_2019.pdf#page=5) · [认知均值（表 3）](https://www.vielight.com/wp-content/uploads/2020/01/Brain_Photobiomodulation_Alzheimers_Chao_2019.pdf#page=4) · [连接结果（表 4、图 5）](https://www.vielight.com/wp-content/uploads/2020/01/Brain_Photobiomodulation_Alzheimers_Chao_2019.pdf#page=6) · [设备参数（表 2）](https://www.vielight.com/wp-content/uploads/2020/01/Brain_Photobiomodulation_Alzheimers_Chao_2019.pdf#page=3) · [研究对比卡](../../library/tpbm/chao-2019-dementia-dmn.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/chao-2019-dementia-default-network.qmd)
+[认知轨迹（图 3）](https://www.vielight.com/wp-content/uploads/2020/01/Brain_Photobiomodulation_Alzheimers_Chao_2019.pdf#page=5) · [认知均值（表 3）](https://www.vielight.com/wp-content/uploads/2020/01/Brain_Photobiomodulation_Alzheimers_Chao_2019.pdf#page=4) · [连接结果（表 4、图 5）](https://www.vielight.com/wp-content/uploads/2020/01/Brain_Photobiomodulation_Alzheimers_Chao_2019.pdf#page=6) · [设备参数（表 2）](https://www.vielight.com/wp-content/uploads/2020/01/Brain_Photobiomodulation_Alzheimers_Chao_2019.pdf#page=3) · [查看参数与图表](../../library/tpbm/chao-2019-dementia-dmn.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/chao-2019-dementia-default-network.qmd)

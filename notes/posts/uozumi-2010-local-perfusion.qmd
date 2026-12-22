@@ -25,4 +25,4 @@ Uozumi 等 · *Lasers in Surgery and Medicine* · 馆藏正式全文，核对方
 
 [期刊摘要](https://doi.org/10.1002/lsm.20938) · [PubMed（20662034）](https://pubmed.ncbi.nlm.nih.gov/20662034/) · [公开 PDF 第 2 页](https://irp.cdn-website.com/d0b1e5e4/files/uploaded/Targeted%20Increase%20in%20Cerebral%20Blood%20Flow%20by%20Transcranial%20Near-Infrared%20Laser%20Irradiation.pdf#page=2)
 
-[回到本期](../issues/2026-12-11-perfusion-neural-behavior.qmd) · [编辑笔记源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/uozumi-2010-local-perfusion.qmd)
+[回到本期](../issues/2026-12-11-perfusion-neural-behavior.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/uozumi-2010-local-perfusion.qmd)

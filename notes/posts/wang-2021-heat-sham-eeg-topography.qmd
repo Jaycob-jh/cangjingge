@@ -12,7 +12,7 @@ Wang 等 · 2021-09-23 在线 · [DOI 10.1038/s41598-021-97987-w](https://doi.or
 
 阅读范围 · 期刊正式版正文，图 1、3–5
 
-[所属导读](../issues/2026-11-15-light-vs-skin-warming.qmd)
+[查看相关研究问题](../issues/2026-11-15-light-vs-skin-warming.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Wang 等 · 2021-09-23 在线 · [DOI 10.1038/s41598-021-97987-w](https://doi.or
 
 若要提高可比性，可在同一批人内交叉做照光、热匹配无光和无加热假刺激，平衡访视顺序。预先指定 α、β 及分析时间窗，并记录困倦与温热感。
 
-[照射和热探头时序（图 1）](https://pmc.ncbi.nlm.nih.gov/articles/PMC8460746/#Fig1) · [光与热的频带差异（图 5）](https://pmc.ncbi.nlm.nih.gov/articles/PMC8460746/#Fig5) · [研究对比卡](../../library/tpbm/wang-2021-eeg-heat.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/wang-2021-heat-sham-eeg-topography.qmd)
+[照射和热探头时序（图 1）](https://pmc.ncbi.nlm.nih.gov/articles/PMC8460746/#Fig1) · [光与热的频带差异（图 5）](https://pmc.ncbi.nlm.nih.gov/articles/PMC8460746/#Fig5) · [查看参数与图表](../../library/tpbm/wang-2021-eeg-heat.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/wang-2021-heat-sham-eeg-topography.qmd)

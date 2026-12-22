@@ -134,6 +134,7 @@ fMRI 与脑网络|fMRI and brain networks
 论文解读|Paper notes
 阅读笔记|Notes
 已编目|Catalogued
+仅收录|Citation only
 摘要已读|Abstract read
 全文已读|Full text read
 精读完成|Reviewed in depth
@@ -594,7 +595,98 @@ Google 学术|Google Scholar
 参数、疗程与原文定位怎么看？|Reading parameters, schedules and sources
 展开实验组，查看参数、治疗阶段和出处；|Expand an arm to see parameters, phases and sources.
 按每周次数、周数或总次数筛选，区分方案与实际完成；|Filter by frequency, duration or total sessions. Distinguish planned and completed sessions.
-在“参数口径”中选择峰值或平均值、头皮或脑内剂量、点亮或运行时间。|Choose peak or average, scalp or brain dose, and light-on or elapsed time.`.split("\n").map(line=>line.split("|")));
+在“参数口径”中选择峰值或平均值、头皮或脑内剂量、点亮或运行时间。|Choose peak or average, scalp or brain dose, and light-on or elapsed time.
+推荐论文或纠错|Suggest a paper or report an error
+自动查找|Auto search
+查论文、比实验参数、看原文图表。|Find papers, compare parameters and check the original figures.
+按推荐日期读论文|Read papers by recommendation date
+最近更新的研究问题|Recently added research questions
+查看全部研究问题|Browse all research questions
+用 DOI 或 PDF 整理论文草稿|Start a paper draft from a DOI or PDF
+查看提交示例|View contribution templates
+查找文献|Find papers
+用途或笔记|Research use or notes
+去 PubMed 等数据库查找|Search PubMed and other databases
+点击数据库名称，用同一关键词继续查找。|Choose a database to search with the same keywords.
+怎么查找文献？|How do I find a paper?
+已整理的论文|Reviewed papers
+文献详情|Paper details
+按推荐日期查看论文和解读（北京时间）。|Find papers and their write-ups by recommendation date (Beijing time).
+没找到符合条件的推荐，请调整筛选。|No recommendations match. Try different filters.
+显示更多推荐|Show more recommendations
+按研究问题读论文|Browse papers by research question
+用 Qwen 帮你找证据|Find evidence with Qwen
+输入光刺激研究问题|Enter a light stimulation research question
+试试这些问题|Try these questions
+搜索可直接使用。Qwen 帮你从结果里挑选证据，首次需下载约 869 MB，之后可用浏览器缓存。|Search works immediately. Qwen selects evidence from the results and uses a cached download of about 869 MB.
+怎么核对研究结果？|How do I verify a finding?
+辐照度类型|Irradiance type
+照射计时方式|How time is measured
+用 Qwen 识别筛选条件|Extract filters with Qwen
+识别筛选条件|Extract filters
+用已有研究核对方案|Check your plan against published studies
+输入实验方案|Enter your study plan
+输入方案后，逐组查看哪些参数相符。若本组没有记录，可到原文核对。|Enter a plan to check which parameters match within each group. Check the paper for unlisted values.
+下载核对结果|Download the plan check
+筛选实验条件|Filter by study conditions
+添加或修改|Add or edit
+已核对的参数优先|Verified parameters first
+表格|Table
+卡片|Cards
+计算并标出我的剂量|Calculate and plot my dose
+取消范围筛选|Clear the range filter
+按范围筛选|Filter by range
+选择数据点，查看原文|Select a data point to view its source
+怎么查参数、疗程和出处？|How do I find parameters, schedules and sources?
+按需选择峰值或平均值、头皮或脑内剂量，以及点亮时间或总运行时间。|Choose peak or average values, scalp or brain dose, and light-on or elapsed time.
+文献中的参数说明|Parameters reported in the paper
+待核对的记录|Records to verify
+查看可比较的全部论文|See all papers available to compare
+这里按论文比较设计和结果。要比较实验组或治疗阶段，请|Compare papers here. To compare study groups or treatment phases,
+整理论文草稿|Organize a paper draft
+核对文献并新建草稿|Check the library and start a draft
+从 PDF 提取文字|Extract text from a PDF
+提取所选页面|Extract the selected pages
+此浏览器的草稿|Draft in this browser
+保存到此浏览器|Save in this browser
+打开已保存草稿|Open the saved draft
+删除已保存草稿|Delete the saved draft
+核对 Crossref 记录|Check the Crossref record
+PDF 摘录（待核对）|PDF excerpts to verify
+个人备注（随草稿保存）|Personal notes saved with the draft
+下载可编辑草稿（.json）|Download editable draft (.json)
+下载论文笔记模板（.qmd）|Download paper note template (.qmd)
+下载草稿后可重新打开继续编辑。也可下载笔记模板，交给维护者核对后发布。|Download the draft to edit later, or send the note template for review.
+最多选 5 篇有实验参数的论文一起比较。|Compare up to five papers with experiment parameters.
+总次数类型|Session count type
+仅按论文记录 · 未区分实验组|Paper-level record · no group details
+仅按论文记录|Paper-level record
+展开全部参数和出处|Show all parameters and sources
+没有找到符合条件且已核对的参数。|No verified parameters match these conditions.
+去参数页查看待核对的记录|View records to verify on the parameter page
+部分条件未识别。可以改写问题，也可以在参数页手动筛选。|Some conditions were not recognized. Try rephrasing or setting filters on the parameters page.
+打开参数页后，只会按光照条件筛选。|Only light exposure filters transfer to the parameters page.
+修改参数筛选条件|Adjust the parameter filters
+手动筛选参数|Set parameter filters manually
+没找到符合条件的证据。请调整问题，或查看下方待核对的记录。|No evidence matches. Try adjusting the question or review the records below.
+查看参数与图表|View parameters and figures
+先显示 12 篇已整理全文的论文。可补充条件缩小范围。|Showing 12 papers with reviewed full text. Add conditions to narrow the results.
+测温与参数类型|Temperature and parameter types
+本组还有参数待核对|This group has more parameters to verify
+这些参数待核对，可先查看原文。|These parameters still need verification. Check the paper.
+没有实验组符合这些条件，可查看下方论文的参数说明。|No study group matches these conditions. See the notes from the papers below.
+只找到待核对的记录，见下方。|Only records that need verification matched.
+没有匹配结果。可减少条件，或改用更宽泛的部位。|No matches. Remove a filter or try a broader target.
+试试去掉一项条件。结果可能含待核对的记录。|Try removing one filter. Results may include records that need verification.
+找不到这篇文献，请返回文献库搜索。|Paper not found. Search the library to try again.
+文献库未能加载，请刷新重试。|The library failed to load. Refresh to try again.
+已打开保存的草稿。可勾选「自动保存」继续编辑。|Saved draft opened. You can turn on autosave before editing.
+已按原文核对这一组的数据（仍是草稿）|I checked this group against the paper (still a draft)
+文献库已收录，沿用原分类。|Paper found in the library. Its existing categories are retained.
+文献库中还没找到这篇论文。草稿可下载后提交。|Paper not found in the library. Download the draft when ready to submit it.
+输入 DOI 或题名新建草稿，也可以打开之前保存的草稿。|Enter a DOI or title to start, or open a saved draft.
+查看相关研究问题|View the related research question
+编辑研究问题|Edit research question`.split("\n").map(line=>line.split("|")));
 
 // The source language stays in the document and data files. Localize only public UI.
 const key='cangjingge-ui-language';

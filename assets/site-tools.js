@@ -1,6 +1,6 @@
 (() => {
   const root = new URL('../', document.currentScript.src);
-  import(new URL('assets/language.mjs',root)).catch(()=>console.warn('Language switch unavailable'));
+  import(new URL('assets/language.mjs?v=20261222-copy',root)).catch(()=>console.warn('Language switch unavailable'));
   import(new URL('assets/reading-basket.mjs',root)).then(({mountBasket,basketButton})=>{
     mountBasket();
     function addButton(target, scope) {
@@ -31,13 +31,13 @@
             card.classList.add('basket-note-card');
           }
         }
-      }).catch(error=>console.warn('笔记暂存入口暂未载入',error));
+      }).catch(error=>console.warn('笔记的收藏按钮未能加载',error));
     }
     if(/\/(?:notes\/posts|library\/tpbm)\//.test(location.pathname)){
       const related=document.querySelector('.zk-related-reading');
       if(related)addButton(related.querySelector('nav')||related,related);
     }
-  }).catch(error=>console.warn('文献暂存暂不可用',error));
+  }).catch(error=>console.warn('收藏文献暂不可用',error));
   function showLibraryLink(input) {
     if (!input?.matches('.aa-Input')) return;
     const panel = input.closest('.aa-DetachedFormContainer') || input.closest('form');
@@ -70,7 +70,7 @@
     date.prepend('笔记于 ');
   }
   if (location.pathname.includes('/library/papers/')) {
-    import(new URL('assets/citations.mjs', root)).then(async ({loadCatalog, citationTools, recordStage}) => {
+    import(new URL('assets/citations.mjs?v=20261222-copy', root)).then(async ({loadCatalog, citationTools, recordStage, recordStageLabel}) => {
       const record = (await loadCatalog()).records.find(r => r.curated_path && location.pathname.endsWith('/library/' + r.curated_path));
       if (!record) return;
       const actions = citationTools(record);
@@ -80,7 +80,7 @@
       const {readingIndex} = await import(new URL('assets/reading-links.js', root));
       const links = (await readingIndex).records[record.id] || [];
       const state = document.createElement('small');
-      state.textContent = '文献库阅读进度 · ' + recordStage(record, links);
+      state.textContent = '阅读进度 · ' + recordStageLabel(recordStage(record, links));
       actions.append(state);
       for (const label of document.querySelectorAll('main li strong')) {
         if (label.textContent.trim() === '阅读进度：') label.textContent = '这篇论文的整理范围：';

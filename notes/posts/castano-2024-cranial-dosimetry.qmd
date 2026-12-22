@@ -8,7 +8,7 @@ categories: [经颅光刺激]
 
 2024-02-22，Lasers in Medical Science 正式版 · PMID 38386189
 
-[所属导读](../issues/2026-12-12-optical-measurement-plane.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/castano-2024-cranial-dosimetry.qmd)
+[查看相关研究问题](../issues/2026-12-12-optical-measurement-plane.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/castano-2024-cranial-dosimetry.qmd)
 
 **对象** 25 具成人离体颅盖骨，Fp1/Fp2 各取一块，共 50 块。
 

@@ -1,4 +1,4 @@
-import {bibtex,loadCatalog} from './citations.mjs';
+import {bibtex,loadCatalog} from './citations.mjs?v=20261222-copy';
 
 const normalizeDoi = value => String(value ?? '').trim().toLowerCase().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/)/,'');
 export {normalizeDoi};

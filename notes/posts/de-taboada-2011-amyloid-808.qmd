@@ -23,4 +23,4 @@ subtitle: "原文发表于 2011 年"
 
 [原刊](https://doi.org/10.3233/jad-2010-100894) · [表 1](https://www.researchgate.net/figure/Laser-parameters-for-the-study_tbl1_49643755) · [公开全文副本（图 2 与图 4）](https://www.researchgate.net/publication/49643755_Transcranial_Laser_Therapy_Attenuates_Amyloid-b_Peptide_Neuropathology_in_Amyloid-b_Protein_Precursor_Transgenic_Mice)
 
-[阅读这组导读](../issues/2026-12-19-amyloid-memory-connectivity.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/de-taboada-2011-amyloid-808.qmd)
+[查看相关研究问题](../issues/2026-12-19-amyloid-memory-connectivity.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/de-taboada-2011-amyloid-808.qmd)

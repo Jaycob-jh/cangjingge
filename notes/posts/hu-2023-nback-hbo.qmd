@@ -9,7 +9,7 @@ subtitle: "原文发表于 2023 年"
 
 Hu 等 · 正式版首发 2023-03-20 · [DOI 10.1109/jbhi.2023.3259069](https://doi.org/10.1109/jbhi.2023.3259069) · [PubMed 37030744](https://pubmed.ncbi.nlm.nih.gov/37030744/)
 
-[所属导读](../issues/2026-12-13-memory-practice.qmd) · [文献记录](../../library/record.html?id=paper-3afec9e91f521b8d) · [剂量与疗程](../../research/topic-dose-course.qmd)
+[查看相关研究问题](../issues/2026-12-13-memory-practice.qmd) · [文献记录](../../library/record.html?id=paper-3afec9e91f521b8d) · [剂量与疗程](../../research/topic-dose-course.qmd)
 
 **研究对象与阅读范围**　61 名健康老年人入组，4 人因 fNIRS 信号质量排除。核读期刊全文文字、方法、图 1、4、6 图注和对应结果。以下统计量取自正文，未从曲线估值，未核对补充材料。
 

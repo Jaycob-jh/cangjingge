@@ -10,7 +10,7 @@ Saltmarche 等，2017-02-10 在线 · 5 名轻至中重度痴呆患者 · 期刊
 
 [DOI 10.1089/pho.2016.4227](https://doi.org/10.1089/pho.2016.4227) · PMID 28186867
 
-[所属导读](../issues/2026-11-10-sleep-endpoints.qmd)
+[查看相关研究问题](../issues/2026-11-10-sleep-endpoints.qmd)
 
 ## 怎么做
 
@@ -24,4 +24,4 @@ Saltmarche 等，2017-02-10 在线 · 5 名轻至中重度痴呆患者 · 期刊
 
 保留家属观察作为补充。若要检验夜间觉醒是否减少，增加统一的睡眠日志或夜间脑电，并设置盲法对照。
 
-[原文定位](https://rcastoragev2.blob.core.windows.net/795c2207d8751a986544dc4da7e2b8db/PMC5568598.pdf#page=7) · [研究对比卡](../../library/tpbm/saltmarche-2017.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/saltmarche-2017-sleep-reports.qmd)
+[原文定位](https://rcastoragev2.blob.core.windows.net/795c2207d8751a986544dc4da7e2b8db/PMC5568598.pdf#page=7) · [查看参数与图表](../../library/tpbm/saltmarche-2017.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/saltmarche-2017-sleep-reports.qmd)

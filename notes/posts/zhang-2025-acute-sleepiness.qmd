@@ -21,6 +21,6 @@ Zhang 等 · 2025-03-18 首发 · 期刊排版版全文，方法、表 2 与图 
 
 如果研究目标同时包括白天清醒和睡眠，分别预先定义指标。在干预后当场问有多困，再用独立的夜间记录看睡了多久、醒了多久，避开两种量纲之间的推断。
 
-[按问题读](../issues/2026-12-18-sleepiness-versus-night-sleep.qmd) · [文献记录](../../library/record.html?id=paper-265ad4497bf3cd21) · [参数卡](../../library/tpbm/zhang-2025-acute-sleepiness.qmd) · [睡眠专题](../../research/topic-sleep-light.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd)
+[按问题读](../issues/2026-12-18-sleepiness-versus-night-sleep.qmd) · [文献记录](../../library/record.html?id=paper-265ad4497bf3cd21) · [查看参数与图表](../../library/tpbm/zhang-2025-acute-sleepiness.qmd) · [睡眠专题](../../research/topic-sleep-light.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd)
 
 [编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/zhang-2025-acute-sleepiness.qmd)

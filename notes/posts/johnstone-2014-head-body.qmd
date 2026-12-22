@@ -21,4 +21,4 @@ Johnstone 等，2014-05-21 首发于《Neuroscience》。阅读期刊全文正�
 
 保留遮光的远端照射对照，同步测靶区是否真的收到光。这样能检验远端效应，传递信号的组织和分子还需要单独验证。
 
-[本期问题](../issues/2026-12-04-head-or-body.qmd) · [期刊原文](https://doi.org/10.1016/j.neuroscience.2014.05.023) · [研究对比卡](../../library/tpbm/johnstone-2014-head-body.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/johnstone-2014-head-body.qmd)
+[本期问题](../issues/2026-12-04-head-or-body.qmd) · [期刊原文](https://doi.org/10.1016/j.neuroscience.2014.05.023) · [查看参数与图表](../../library/tpbm/johnstone-2014-head-body.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/johnstone-2014-head-body.qmd)

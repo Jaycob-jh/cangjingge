@@ -11,7 +11,7 @@ Jia 等，2026-10-07 上线 · 200 名健康成人随机分组，172 人提供�
 
 [DOI 10.2139/ssrn.7560350](https://doi.org/10.2139/ssrn.7560350)
 
-[所属导读](../issues/2026-11-10-sleep-endpoints.qmd)
+[查看相关研究问题](../issues/2026-11-10-sleep-endpoints.qmd)
 
 ## 怎么做
 
@@ -25,7 +25,7 @@ Jia 等，2026-10-07 上线 · 200 名健康成人随机分组，172 人提供�
 
 预先分开“参数之间谁更好”和“是否优于假刺激”两个问题，并为主要比较保留足够样本。
 
-[原文定位](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7560350) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/jia-2026-home-sleep-eeg.qmd)
+[原文定位](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7560350) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/jia-2026-home-sleep-eeg.qmd)
 
 ## 正式发表更新 · 2026-12-18 {#published-2026-12-18}
 
@@ -37,4 +37,4 @@ Jia 等，2026-10-07 上线 · 200 名健康成人随机分组，172 人提供�
 
 公开摘要没有给出这次比较的完整图表和逐人出勤。上面的 29.8 分钟来自预印本记录，正式版的对应数值仍需对照正文核实。
 
-[本期导读](../issues/2026-12-18-sleepiness-versus-night-sleep.qmd) · [正式文献记录](../../library/record.html?id=paper-0ecf066803bf908e) · [睡眠专题](../../research/topic-sleep-light.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)
+[查看相关研究问题](../issues/2026-12-18-sleepiness-versus-night-sleep.qmd) · [正式文献记录](../../library/record.html?id=paper-0ecf066803bf908e) · [睡眠专题](../../research/topic-sleep-light.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)

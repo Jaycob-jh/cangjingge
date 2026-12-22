@@ -8,7 +8,7 @@ categories: [经颅光刺激]
 
 2026-04-24 首发，8 月卷期，Lasers in Surgery and Medicine 正式全文 · PMID 42027001
 
-[所属导读](../issues/2026-12-12-optical-measurement-plane.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/wang-2026-optical-detector-calibration.qmd)
+[查看相关研究问题](../issues/2026-12-12-optical-measurement-plane.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/wang-2026-optical-detector-calibration.qmd)
 
 **对象** 3 只小鼠新鲜离体头部用于探头比较，另 6 只麻醉活鼠用于深度测量。
 

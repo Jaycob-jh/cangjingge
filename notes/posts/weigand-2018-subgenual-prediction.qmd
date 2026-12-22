@@ -10,7 +10,7 @@ Weigand 等，2017-11-10 在线，2018 刊期 · 接受 rTMS 的抑郁患者队�
 
 [DOI 10.1016/j.biopsych.2017.10.028](https://doi.org/10.1016/j.biopsych.2017.10.028) · PMID 29274805
 
-[所属导读](../issues/2026-11-09-mood-mechanism.qmd)
+[查看相关研究问题](../issues/2026-11-09-mood-mechanism.qmd)
 
 ## 怎么做
 
@@ -24,4 +24,4 @@ PubMed 图注报告，第二队列的主动刺激中，连接与症状改善的�
 
 光刺激可以借鉴独立定义连接指标和预先验证预测的做法。若要检验预测是否只适用于主动照射，直接检验连接与治疗条件的交互。
 
-[原文定位](https://pubmed.ncbi.nlm.nih.gov/29274805/) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/weigand-2018-subgenual-prediction.qmd)
+[原文定位](https://pubmed.ncbi.nlm.nih.gov/29274805/) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/weigand-2018-subgenual-prediction.qmd)

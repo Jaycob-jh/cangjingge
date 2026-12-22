@@ -6,7 +6,7 @@ import {makeEvidencePacket,validateEvidenceSelection} from './evidence-grounding
 import {retrieveEvidence,restoreParameterRows,asksSleepOutcome} from './tpbm-evidence.mjs?v=20261212';
 const $=id=>document.getElementById(id), node=(tag,text)=>{const e=document.createElement(tag);if(text)e.textContent=text;return e;};
 const link=(text,url)=>{const e=node('a',text);e.href=url;return e;};
-const labels={population:'研究对象',design:'研究设计',wavelength:'波长',mode:'照射模式',target:'靶点',irradiance:'辐照度',spot:'光斑',duration:'时间',dose:'剂量',control:'对照',readout:'测量',timing:'测量时间',perWeek:'每周次数',perDay:'每日次数',courseWeeks:'持续周数',countBasis:'次数口径',armType:'照射组别',sessions:'总次数',power:'功率',wave:'波长',frequency:'脉冲频率',duty:'占空比',subject:'对象',health:'健康状态',temperature:'测温'};
+const labels={population:'研究对象',design:'研究设计',wavelength:'波长',mode:'照射模式',target:'靶点',irradiance:'辐照度',spot:'光斑',duration:'时间',dose:'剂量',control:'对照',readout:'测量',timing:'测量时间',perWeek:'每周次数',perDay:'每日次数',courseWeeks:'持续周数',countBasis:'总次数类型',armType:'照射组别',sessions:'总次数',power:'功率',wave:'波长',frequency:'脉冲频率',duty:'占空比',subject:'对象',health:'健康状态',temperature:'测温'};
 let index,studies,currentResult,lastQuestion='',revision=0,modelBusy=false;const form=$('evidence-form'),input=$('evidence-question'),status=$('evidence-status'),results=$('evidence-results');
 const picked=new Map();
 const units={wave:' nm',duration:' 分钟',frequency:' Hz',duty:'%',power:' mW',irradiance:' mW/cm²',dose:' J/cm²',spot:' cm²',sessions:' 次',perWeek:' 次/周',perDay:' 次/日',courseWeeks:' 周'};
@@ -34,7 +34,7 @@ function renderPicked(){
  const url=new URL(location.href);url.searchParams.delete('picked');for(const key of picked.keys())url.searchParams.append('picked',key);history.replaceState(null,'',url);
  if(picked.size){box.append(node('h2','已选 '+picked.size+' / 5 条参数记录'));
   for(const row of picked.values()){
-   const p=node('p',(row.paper.author||row.paper.title)+' · '+(row.paper.group_labels?.[row.group]||row.group||'文献层记录'));
+   const p=node('p',(row.paper.author||row.paper.title)+' · '+(row.paper.group_labels?.[row.group]||row.group||'仅按论文记录'));
    const remove=node('button','移除');remove.type='button';remove.onclick=()=>{picked.delete(row.key);renderPicked();};p.append(' ',remove);box.append(p);
   }
   const target=new URL('tpbm-parameters.html',location.href);target.searchParams.set('filters','1');for(const key of picked.keys())target.searchParams.append('picked',key);target.hash='parameter-picked';
@@ -54,7 +54,7 @@ function addGroupButton(row,card){
 function sourceParagraph(parent,text,source){const p=node('p',text+' ');if(source)p.append(link(source.label,source.url));parent.append(p);}
 function groupCard(row){
  const card=node('article');card.dataset.groupKey=row.paper.id+':'+row.group;
-   const count=row.entries.find(e=>e.field==='Total_Sessions');const heading=row.paper.group_labels?.[row.group]||row.group||'文献层记录 · 组别未拆分';
+   const count=row.entries.find(e=>e.field==='Total_Sessions');const heading=row.paper.group_labels?.[row.group]||row.group||'仅按论文记录 · 未区分实验组';
    const showCount=row.group&&count&&!/[\d一二三四五六七八九十百]+\s*次/.test(heading);
    card.append(node('h3',heading+(showCount?' · '+count.value+' 次':'')),node('p',[row.paper.author,row.paper.year].filter(Boolean).join(' · ')));
    card.prepend(recordBadges(row));const identity=link(row.paper.title,row.paper.doi?'https://doi.org/'+encodeURI(row.paper.doi):'https://pubmed.ncbi.nlm.nih.gov/'+row.paper.id+'/');identity.className='record-paper-title';identity.title=row.paper.title;card.append(identity,recordHighlights(row));
@@ -62,7 +62,7 @@ function groupCard(row){
     const temperature=row.entries.filter(e=>e.field==='Temperature_Measured');
     if(temperature.length)card.append(recordFields({...row,entries:temperature},index.fields));
    }
-   const details=node('details');details.className='record-details';details.append(node('summary','全部参数与原文定位（'+row.entries.length+'）'),recordFields(row,index.fields));card.append(details);
+   const details=node('details');details.className='record-details';details.append(node('summary','展开全部参数和出处（'+row.entries.length+'）'),recordFields(row,index.fields));card.append(details);
    const study=studies.studies.find(s=>s.id===row.paper.card||s.doi?.toLowerCase()===row.paper.doi?.toLowerCase());
    const figures=study?Object.values(study.sources).filter(s=>/图|表|fig|table/i.test(s.label)):[];
    if(figures.length){const p=node('p','论文图表（按原文核对组别）：');for(const source of figures)p.append(link(source.label,source.url),' · ');details.append(p);}
@@ -101,18 +101,18 @@ function parameterResults(result,question){
   }
   const more=node('button','查看更多参数记录');more.type='button';more.className='evidence-more';more.onclick=appendRows;
   if(rows.length)appendRows();
-  else list.append(node('p','没有找到符合这组条件的已核参数记录。'));
+  else list.append(node('p','没有找到符合条件且已核对的参数。'));
   pending.hidden=!clues.length;
   pending.open=false;
   if(clues.length){
-   pending.append(node('summary',clues.length+' 条参数记录含待核字段'));
+   pending.append(node('summary',clues.length+' 条参数记录还需核对'));
    for(const row of clues.slice(0,5)){
     const article=node('article');
     article.append(node('h3',row.paper.title),node('p',row.paper.group_labels?.[row.group]||row.group||'文献记录'),recordFields(row,index.fields));
     pending.append(article);
    }
    if(clues.length>5)pending.append(node('p','先查看 5 条。可到参数筛选展开完整清单。'));
-   if(active!==-1||variants.length===1)pending.append(parameterLink('在参数筛选查看待核项',question,variants[Math.max(0,active)]));
+   if(active!==-1||variants.length===1)pending.append(parameterLink('去参数页查看待核对的记录',question,variants[Math.max(0,active)]));
   }
   renderPicked();
  }
@@ -144,7 +144,7 @@ function run(){
  const result=retrieveEvidence(index,studies,question);currentResult=result;
  $('evidence-selected').replaceChildren();$('evidence-ai-status').textContent='';
  $('evidence-ai').disabled=modelBusy||!result.cards.length;
- status.textContent=result.recognized ? `找到 ${result.cards.length} 篇全文卡、${result.groups.length} 条有原文定位的参数记录。${result.documentCandidates?.length?'另有 '+result.documentCandidates.length+' 篇文献可核对。':''}` : '问题中有尚未识别的限定，见下方。可以改写，或直接打开参数筛选。';
+ status.textContent=result.recognized ? `找到 ${result.cards.length} 篇已整理全文的论文、${result.groups.length} 条附原文出处的参数记录。${result.documentCandidates?.length?'另有 '+result.documentCandidates.length+' 篇文献可核对。':''}` : '部分条件未识别。可以改写问题，也可以在参数页手动筛选。';
  if(result.outsideScope){
    status.textContent='这篇论文属于另一类研究，已从经颅光刺激参数比较中排除。';
    results.append(link('查看 PubMed 记录','https://pubmed.ncbi.nlm.nih.gov/'+result.outsideScope.pmid+'/'));
@@ -159,21 +159,21 @@ function run(){
  }
  const refinements=node('div');refinements.className='evidence-refinements';results.append(refinements);
  if(result.recognized||result.canCarryFilters){
-  if(variants.length>1 && /睡眠|失眠|sleep/i.test(question))refinements.append(node('span','转到参数页只带入光照条件，不限睡眠结局。'));
+  if(variants.length>1 && /睡眠|失眠|sleep/i.test(question))refinements.append(node('span','打开参数页后，只会按光照条件筛选。'));
   for(const filters of variants){
-   const label=result.canCarryFilters?'只按已识别的实验参数查找':variants.length===1?'打开参数筛选，继续调整条件':'筛选 '+conditionText(variantEntries(filters,variants));
+   const label=result.canCarryFilters?'只按已识别的实验参数查找':variants.length===1?'修改参数筛选条件':'筛选 '+conditionText(variantEntries(filters,variants));
    refinements.append(parameterLink(label,question,filters));
   }
- }else refinements.append(link('打开参数筛选，手动填写条件','tpbm-parameters.html'));
+ }else refinements.append(link('手动筛选参数','tpbm-parameters.html'));
  const groupsAnchor=node('div');results.append(groupsAnchor);
  const ids=result.cards.slice(0,5).map(s=>s.id);
  if(ids.length>1)refinements.append(link('对比这 '+ids.length+' 篇论文','tpbm-compare.html?selected='+encodeURIComponent(ids.join(','))));
- if(result.recognized&&variants.length===1&&!result.cards.length&&!result.groups.length&&!result.documentCandidates?.length)results.append(node('p','没有找到已整理的匹配证据。可修改问题，或查看下方待核记录。'));
+ if(result.recognized&&variants.length===1&&!result.cards.length&&!result.groups.length&&!result.documentCandidates?.length)results.append(node('p','没找到符合条件的证据。请调整问题，或查看下方待核对的记录。'));
  const studiesSection=node('section');studiesSection.id='evidence-studies';
  for(const study of result.cards.slice(0,12)){
   const card=node('article');card.className='evidence-study-card';card.append(node('p',study.short+' · '+study.journal),node('h2',study.title_zh||study.title));
   if(study.fields.population){const population=node('p',study.fields.population.value);population.className='record-meta';card.append(population);}
-  for(const hint of result.scopeHints||[]){if(hint.study.id!==study.id)continue;sourceParagraph(card,'口径线索：'+hint.text,hint.source);}
+  for(const hint of result.scopeHints||[]){if(hint.study.id!==study.id)continue;sourceParagraph(card,'参数说明：'+hint.text,hint.source);}
   if(result.conditionalCards?.includes(study.id))card.append(node('p','含相关参数，具体组别见原文研究设计。'));
   if(study.results[0])sourceParagraph(card,study.results[0].text,study.sources[study.results[0].source]);
   const details=node('details');details.className='record-details';details.append(node('summary','研究设计、全部结果与出处'));
@@ -182,9 +182,9 @@ function run(){
   }details.append(list,node('h3','原文结果'));
   for(const item of study.results)sourceParagraph(details,item.text,study.sources[item.source]);
   details.append(node('p',study.interpretation),node('p','阅读范围：'+study.reading));card.append(details);
-  const actions=node('div');actions.className='record-actions';actions.append(link('研究详情','../library/tpbm/'+study.id+'.html'),link('原文',study.fulltext),link('加入论文对比','tpbm-compare.html?selected='+encodeURIComponent(study.id)));card.append(actions);studiesSection.append(card);
+  const actions=node('div');actions.className='record-actions';actions.append(link('查看参数与图表','../library/tpbm/'+study.id+'.html'),link('原文',study.fulltext),link('加入论文对比','tpbm-compare.html?selected='+encodeURIComponent(study.id)));card.append(actions);studiesSection.append(card);
  }results.append(studiesSection);
- if(result.cards.length>12)results.append(node('p','先显示12篇全文卡。补充对象、波长或其他条件可缩小范围。'));
+ if(result.cards.length>12)results.append(node('p','先显示 12 篇已整理全文的论文。可补充条件缩小范围。'));
  if(result.recognized&&(result.groups.length||result.pending.length||variants.length>1)){
   results.insertBefore(parameterResults(result,question),groupsAnchor);
  }
@@ -197,13 +197,13 @@ function run(){
    for(const[key,c]of fields)sourceParagraph(article,(labels[key]||key)+'：'+c.text,c.source);
    article.append(node('h4','原文报告的结果'));
    for(const item of study.results)sourceParagraph(article,item.text,study.sources[item.source]);
-   article.append(link('参数卡与图表出处','../library/tpbm/'+study.id+'.html'),' · ',link('加入文献对比','tpbm-compare.html?selected='+encodeURIComponent(study.id)));section.append(article);
+   article.append(link('查看参数与图表','../library/tpbm/'+study.id+'.html'),' · ',link('加入文献对比','tpbm-compare.html?selected='+encodeURIComponent(study.id)));section.append(article);
   }
   if(result.documentCandidates.length>6)section.append(node('p','先显示6篇文献。可补充条件缩小范围。'));results.append(section);
  }
  renderPicked();
  if(result.pendingScopeHints?.length){
-  const pending=node('details');pending.append(node('summary',result.pendingScopeHints.length+' 条文献口径待核'));
+  const pending=node('details');pending.append(node('summary',result.pendingScopeHints.length+' 条论文参数说明待核对'));
   for(const h of result.pendingScopeHints)sourceParagraph(pending,h.study.short+'：'+h.text,h.source);
   results.append(pending);
  }

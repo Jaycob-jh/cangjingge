@@ -12,7 +12,7 @@ Papi 等 · 2022-09-28 期刊上线 · [DOI 10.5114/pm.2022.119794](https://doi.
 
 阅读范围 · 期刊正式版全文，干预方法、图 4–7
 
-[所属导读](../issues/2026-11-14-memory-default-network.qmd)
+[查看相关研究问题](../issues/2026-11-14-memory-default-network.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Papi 等 · 2022-09-28 期刊上线 · [DOI 10.5114/pm.2022.119794](https://doi.
 
 把总体量表、反应速度和正确率分别报告。若要回答记忆与网络是否一起变，应加一个预先指定的记忆任务，并同步测静息连接。复现实验还需先核清有效出光时间与实际剂量。
 
-[MMSE（图 4）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9551363/#F4) · [反应时（图 5）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9551363/#F5) · [正确率（图 6）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9551363/#F6) · [照射方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC9551363/#S2_4) · [研究对比卡](../../library/tpbm/papi-2022-mci-attention.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/papi-2022-mci-cognition-attention.qmd)
+[MMSE（图 4）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9551363/#F4) · [反应时（图 5）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9551363/#F5) · [正确率（图 6）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9551363/#F6) · [照射方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC9551363/#S2_4) · [查看参数与图表](../../library/tpbm/papi-2022-mci-attention.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/papi-2022-mci-cognition-attention.qmd)

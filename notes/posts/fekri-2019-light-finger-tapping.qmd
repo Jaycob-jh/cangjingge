@@ -12,7 +12,7 @@ Short-term Effects of Transcranial Near-Infrared Photobiomodulation on Motor Per
 
 [DOI 10.15171/jlms.2019.51](https://doi.org/10.15171/jlms.2019.51)
 
-[所属导读 · 光刺激后手指敲得更快，说明学会了动作序列吗？](../issues/2026-11-08-motor-performance-learning.qmd)
+[查看相关研究问题 · 光刺激后手指敲得更快，说明学会了动作序列吗？](../issues/2026-11-08-motor-performance-learning.qmd)
 
 ## 怎么做
 
@@ -28,4 +28,4 @@ Short-term Effects of Transcranial Near-Infrared Photobiomodulation on Motor Per
 
 把前后差与假刺激组的前后差直接比较。单指敲击数适合测即刻动作速度；如果问题是序列学习，需要另外测序列准确率和延迟保留。
 
-[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6885909/#T2) · [研究对比卡](../../library/tpbm/fekri-2019.qmd) · [编辑这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/fekri-2019-light-finger-tapping.qmd)
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6885909/#T2) · [查看参数与图表](../../library/tpbm/fekri-2019.qmd) · [编辑这篇笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/fekri-2019-light-finger-tapping.qmd)

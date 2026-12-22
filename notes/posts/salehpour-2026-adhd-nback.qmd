@@ -12,7 +12,7 @@ Salehpour 等 · 2026-07-14 首发，2026-10-09 期刊正式版 · [DOI 10.1186/
 
 阅读范围 · 期刊正式版全文，图 3、9、10；补表 S1–S2 列用药
 
-[所属导读](../issues/2026-11-12-memory-vs-response.qmd)
+[查看相关研究问题](../issues/2026-11-12-memory-vs-response.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Salehpour 等 · 2026-07-14 首发，2026-10-09 期刊正式版 · [DOI 10.1186/
 
 在 2-back 中分别报告命中、虚报、正确拒绝和反应时，检验改善是否集中于抑制误按。若要解释任务阶段的血氧变化，可把静息与任务分开建模。
 
-[原文图表](https://pmc.ncbi.nlm.nih.gov/articles/PMC13651166/#Fig9) · [照射部位（图 3）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13651166/#Fig3) · [前额血氧（图 10）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13651166/#Fig10) · [研究对比卡](../../library/tpbm/salehpour-2026-adhd.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/salehpour-2026-adhd-nback.qmd)
+[原文图表](https://pmc.ncbi.nlm.nih.gov/articles/PMC13651166/#Fig9) · [照射部位（图 3）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13651166/#Fig3) · [前额血氧（图 10）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13651166/#Fig10) · [查看参数与图表](../../library/tpbm/salehpour-2026-adhd.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/salehpour-2026-adhd-nback.qmd)

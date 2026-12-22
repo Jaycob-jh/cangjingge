@@ -23,6 +23,6 @@ Salehpour 等 · 2017-07-06 在线发表 · 期刊全文，方法与图 3–7
 
 以上图表见原刊 144–147 页。
 
-[按问题读](../issues/2026-12-17-aging-memory-measures.qmd) · [文献记录](../../library/record.html?id=paper-3e7fd8a1a42870ea) · [剂量与疗程](../../research/topic-dose-course.qmd) · [参数卡](../../library/tpbm/salehpour-2017-aging-laser.qmd) · [注意与记忆](../../research/questions/cognition.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd)
+[按问题读](../issues/2026-12-17-aging-memory-measures.qmd) · [文献记录](../../library/record.html?id=paper-3e7fd8a1a42870ea) · [剂量与疗程](../../research/topic-dose-course.qmd) · [查看参数与图表](../../library/tpbm/salehpour-2017-aging-laser.qmd) · [注意与记忆](../../research/questions/cognition.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd)
 
 [编辑本页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/salehpour-2017-aging-laser.qmd)

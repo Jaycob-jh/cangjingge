@@ -12,7 +12,7 @@ Lee 等 · 2024 年；PubMed 记载电子出版日期为 10 月 8 日 · [DOI 10
 
 阅读范围 · 正式论文的 PubMed / Europe PMC 公开摘要；未取得可核对的全文图表
 
-[所属导读](../issues/2026-11-21-early-response-prediction.qmd)
+[查看相关研究问题](../issues/2026-11-21-early-response-prediction.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Lee 等 · 2024 年；PubMed 记载电子出版日期为 10 月 8 日 · [DOI 10
 
 如果要在治疗前预测，可同时收静息和简短任务数据，比较它们在相同验证流程下的增益。这篇与 2026 年 Chun 研究使用同一队列，不能当作独立复现。取得全文后再补照射参数、图表和验证细节，当前不进入参数对比台。
 
-[正式论文摘要](https://pubmed.ncbi.nlm.nih.gov/39331542/) · [原刊条目](https://ieeexplore.ieee.org/document/10697190/) · [同主题问题](../../research/questions/early-response.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/lee-2024-baseline-fnirs-prediction.qmd)
+[正式论文摘要](https://pubmed.ncbi.nlm.nih.gov/39331542/) · [原刊条目](https://ieeexplore.ieee.org/document/10697190/) · [同主题问题](../../research/questions/early-response.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/lee-2024-baseline-fnirs-prediction.qmd)

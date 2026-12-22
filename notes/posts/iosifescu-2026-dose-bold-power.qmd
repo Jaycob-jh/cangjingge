@@ -12,7 +12,7 @@ Iosifescu 等 · 2026-08-13 在线 · [DOI 10.1016/j.brs.2026.103185](https://do
 
 阅读范围 · 公开作者稿正文，方法、图 2 和表 3
 
-[所属导读](../issues/2026-11-13-bold-vascular-response.qmd)
+[查看相关研究问题](../issues/2026-11-13-bold-vascular-response.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Iosifescu 等 · 2026-08-13 在线 · [DOI 10.1016/j.brs.2026.103185](https://do
 
 比较剂量时，先固定出光方式和分析时窗，再直接检验各条件相对假刺激的变化。BOLD 波动功率与任务诱发振幅要分别报告。
 
-[原文图表](https://pmc.ncbi.nlm.nih.gov/articles/PMC13656166/#T3) · [四条件与扫描时序（方法）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13656166/#S6) · [个体功率变化（图 2）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13656166/#F2) · [研究对比卡](../../library/tpbm/iosifescu-2026-bold-power.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/iosifescu-2026-dose-bold-power.qmd)
+[原文图表](https://pmc.ncbi.nlm.nih.gov/articles/PMC13656166/#T3) · [四条件与扫描时序（方法）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13656166/#S6) · [个体功率变化（图 2）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13656166/#F2) · [查看参数与图表](../../library/tpbm/iosifescu-2026-bold-power.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/iosifescu-2026-dose-bold-power.qmd)

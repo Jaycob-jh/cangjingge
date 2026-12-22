@@ -8,7 +8,7 @@ categories: [fMRI 脑网络]
 
 Neuron，2017-08-16 卷期；书目未核得独立首发日 · PMID 28757305
 
-[所属导读](../issues/2026-12-12-optical-measurement-plane.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/gordon-2017-precision-functional-mapping.qmd)
+[查看相关研究问题](../issues/2026-12-12-optical-measurement-plane.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/gordon-2017-precision-functional-mapping.qmd)
 
 **对象** 10 名成人，每人约 5 小时静息态及约 6 小时任务 fMRI。
 

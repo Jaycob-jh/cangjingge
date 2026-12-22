@@ -12,7 +12,7 @@ Arias 等 · 2026-05-04 上线 · [DOI 10.1007/s11357-026-02278-9](https://doi.o
 
 阅读范围 · 期刊正式版全文，照射方法、图 1–3 和图 6
 
-[所属导读](../issues/2026-11-16-compare-pulse-frequency.qmd)
+[查看相关研究问题](../issues/2026-11-16-compare-pulse-frequency.qmd)
 
 ## 怎么做
 
@@ -26,6 +26,6 @@ Arias 等 · 2026-05-04 上线 · [DOI 10.1007/s11357-026-02278-9](https://doi.o
 
 把行为、细胞标记和脑电频率锁定列为不同终点。若要判断年龄是否改变频率效应，两个年龄层都应接受相同的频率条件与比较时程。
 
-[照射条件（方法）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13356192/#Sec4) · [代谢与 c-Fos（图 2）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13356192/#Fig2) · [老年组（图 6）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13356192/#Fig6) · [研究对比卡](../../library/tpbm/arias-2026-theta-gamma-rats.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/arias-2026-pulse-rat-cfos.qmd)
+[照射条件（方法）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13356192/#Sec4) · [代谢与 c-Fos（图 2）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13356192/#Fig2) · [老年组（图 6）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13356192/#Fig6) · [查看参数与图表](../../library/tpbm/arias-2026-theta-gamma-rats.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/arias-2026-pulse-rat-cfos.qmd)
 
 [脉冲频率与占空比专题](../../research/topic-pulse-duty.qmd) · [加入对比](../../research/tpbm-compare.html?selected=arias-2026-theta-gamma-rats)

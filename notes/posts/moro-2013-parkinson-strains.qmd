@@ -12,7 +12,7 @@ Moro 等 · 2013-03-27 首发 · [DOI 10.1186/1471-2202-14-40](https://doi.org/1
 
 阅读范围 · 正式版 PDF 方法与结果、图 1–4；实际查看图 2、4，PDF 第 2、4–6 页
 
-[所属导读](../issues/2026-11-20-parkinson-motor-controls.qmd)
+[查看相关研究问题](../issues/2026-11-20-parkinson-motor-controls.qmd)
 
 ## 怎么做
 
@@ -26,4 +26,4 @@ Moro 等 · 2013-03-27 首发 · [DOI 10.1186/1471-2202-14-40](https://doi.org/1
 
 动物试验同时保留无损伤加光和损伤假照射组，分别报告组织学和运动终点。这里的照射与毒素损伤同期进行，不能直接套用为慢性帕金森病患者的治疗方案。
 
-[图 2，细胞计数](https://link.springer.com/content/pdf/10.1186/1471-2202-14-40.pdf#page=4) · [图 4，分品系运动轨迹](https://link.springer.com/content/pdf/10.1186/1471-2202-14-40.pdf#page=6) · [研究对比卡](../../library/tpbm/moro-2013-mptp-strains.qmd) · [同主题问题](../../research/questions/parkinson-motor.qmd) · [编辑札记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/moro-2013-parkinson-strains.qmd)
+[图 2，细胞计数](https://link.springer.com/content/pdf/10.1186/1471-2202-14-40.pdf#page=4) · [图 4，分品系运动轨迹](https://link.springer.com/content/pdf/10.1186/1471-2202-14-40.pdf#page=6) · [查看参数与图表](../../library/tpbm/moro-2013-mptp-strains.qmd) · [同主题问题](../../research/questions/parkinson-motor.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/moro-2013-parkinson-strains.qmd)
