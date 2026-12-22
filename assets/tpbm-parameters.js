@@ -505,7 +505,7 @@ function render() {
     const display=selectors[key]?.[2]?.[value]||value;
     const chip = node('button', label + '：' + display + (invalid.includes(key) ? '（检查格式）' : '') + ' ×');
     chip.type = 'button';
-    chip.setAttribute('aria-label', '移除' + label + '：' + value);
+    chip.setAttribute('aria-label', '移除' + label + '：' + display);
     chip.onclick = () => { inputs[key].value = ''; visibleConditions.delete(key); refresh(); (activeFilters.querySelector('button') || showResults).focus(); };
     activeFilters.append(chip);
   }

@@ -68,4 +68,4 @@ listing:
 
 推荐新文献时，可提供 DOI 或原文链接。
 
-<script src="../assets/catalog.js?v=20261222-copy"></script>
+<script src="../assets/catalog.js?v=20261223-bilingual"></script>

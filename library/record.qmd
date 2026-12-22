@@ -8,4 +8,4 @@ css: ../assets/catalog-evidence.css
 
 [返回文献库](index.qmd)
 
-<script src="../assets/catalog.js?v=20261211-metadata"></script>
+<script src="../assets/catalog.js?v=20261223-bilingual"></script>

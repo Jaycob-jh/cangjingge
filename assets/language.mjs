@@ -1,7 +1,7 @@
 // Chinese UI text | English UI text
 const labels=new Map(`首页|Home
 文献库|Library
-光刺激证据|tPBM evidence
+光刺激证据|Evidence search
 论文笔记|Paper notes
 每日推荐|Daily recommendations
 按推送日期读论文|Browse by send date
@@ -130,7 +130,7 @@ fMRI 与脑网络|fMRI and brain networks
 下一页|Next
 引用这篇文献|Cite
 参数与图表|Parameters and figures
-加入对比|Compare
+加入对比|Add to comparison
 论文解读|Paper notes
 阅读笔记|Notes
 已编目|Catalogued
@@ -204,7 +204,7 @@ fMRI 与脑网络|fMRI and brain networks
 这些结果怎样用？|How to read these results
 实验参数 · 经颅光刺激|tPBM parameters
 按实验条件、PMID 或 DOI 查找|Search by protocol, PMID or DOI
-例如：健康成人，右额，1064 nm，8分钟，有假刺激|Try 1064 nm or a DOI
+例如：健康成人，右额，1064 nm，8分钟，有假刺激|E.g. human 1064 nm 8 min sham
 查找研究|Find studies
 右额 · 1064 nm|Right forehead · 1064 nm
 810 nm · 头部与腹部照射|810 nm · head and abdomen
@@ -288,7 +288,7 @@ fMRI 与脑网络|fMRI and brain networks
 全部测量位置|All sites
 研究对比 · 经颅光刺激|Compare tPBM studies
 按整篇研究比较设计与结论。需要对到某个实验组或治疗阶段？|Compare designs and findings across papers. For individual arms or phases,
-查看实验参数|see parameters
+查看实验参数|View parameters
 搜索研究|Search studies
 作者、题名、DOI、参数或结果|Author, title or DOI
 研究问题|Research question
@@ -686,7 +686,360 @@ PDF 摘录（待核对）|PDF excerpts to verify
 文献库中还没找到这篇论文。草稿可下载后提交。|Paper not found in the library. Download the draft when ready to submit it.
 输入 DOI 或题名新建草稿，也可以打开之前保存的草稿。|Enter a DOI or title to start, or open a saved draft.
 查看相关研究问题|View the related research question
-编辑研究问题|Edit research question`.split("\n").map(line=>line.split("|")));
+编辑研究问题|Edit research question
+公开数据库检索|Search public databases
+文献分页（结果前）|Pagination before results
+文献分页（结果后）|Pagination after results
+论文发表信息|Publication details
+阅读入口|Reading links
+文献库匹配|Matching papers
+专题与笔记|Topics and notes
+正在查找论文、专题与笔记…|Searching papers, topics and notes…
+没找到直接匹配的结果，可换个关键词去文献库查找。|No direct matches. Try different keywords in the library.
+这篇论文的研究资料|Resources for this paper
+期刊论文|Journal article
+勘误|Correction
+图书|Book
+书籍章节|Book chapter
+学位论文|Thesis
+报告|Report
+课程讲义|Lecture notes
+软件手册|Software manual
+作者信息整理中|Author details pending
+实验组与参数|Study groups and parameters
+查看原始资料|View original source
+整理这篇论文 · 补充实验参数|Draft notes or add parameters for this paper
+原文摘要|Original abstract
+摘要暂未载入|Abstract unavailable
+随机对照试验|Randomized controlled trial
+临床试验|Clinical trial
+荟萃分析|Meta-analysis
+综述|Review
+系统综述|Systematic review
+比较研究|Comparative study
+病例报告|Case report
+多中心研究|Multicenter study
+对照临床试验|Controlled clinical trial
+Ⅱ 期临床试验|Phase II clinical trial
+Ⅲ 期临床试验|Phase III clinical trial
+已撤稿|Retracted
+社论|Editorial
+评论|Comment
+来信|Letter
+在 PubMed 读摘要|Read the abstract on PubMed
+查看原文摘要|View original abstract
+正在载入摘要……|Loading abstract…
+开放全文|Open full text
+转载许可|License
+摘要暂未载入，可稍后重试或打开 PubMed。|The abstract could not load. Retry or open PubMed.
+阅读摘要|Reading summary
+阅读已整理卡片|Read the paper summary
+相关问题与延伸阅读|Related questions and further reading
+排序：题名|Sort: Title
+没有匹配文献，可更换检索词或分类。|No matching papers. Try different keywords or filters.
+正在读取实验组…|Loading study groups…
+证据暂未载入，可收起后重试，或打开「查看实验参数」。|The study groups could not load. Reopen this section or use “View study parameters”.
+实验组未载入|Study groups unavailable
+没有同篇实验组|No study-group data for this paper
+实验组或治疗阶段|Study group or treatment phase
+打开原文|Open the original paper
+直接报告|Directly reported
+单位换算|Unit conversion
+计算值|Calculated
+待核|Needs verification
+复制本组参数和出处|Copy group parameters and sources
+本组参数和出处|Group parameters and sources
+已选中，可手动复制|Selected. Copy manually.
+用这组开始对比|Compare this study group
+文献库暂时无法加载|The library could not load
+复制文本引用|Copy citation
+复制 BibTeX|Copy BibTeX
+请选择并复制引用|Select and copy the citation
+查看文献详情|View paper details
+查看文献记录|View paper details
+这篇论文的整理范围：|What was reviewed:
+已选实验组对比|Selected study groups
+已选参数对比|Selected study groups
+已选条件|Active filters
+常用条件|Common filters
+手动筛选|Manual filters
+检索结果|Results
+结果显示方式|Results layout
+用数值范围筛选下方结果|Filter results by numeric range
+例如：健康成人，右额，810 nm，脉冲光，每周 3 次，持续 8 周|E.g. 810 nm, 20 min, 50% duty cycle
+研究对象与部位|Population and site
+光学参数|Optical parameters
+疗程与阶段|Treatment schedule and phases
+加入对比 ＋|Add to comparison
+加入研究对比|Add to comparison
+加入参数对比|Add to comparison
+加入文献对比|Add to comparison
+加入论文对比|Add to comparison
+已加入对比|Added to comparison
+已加入 ✓|Added to comparison
+改条件|Edit filters
+按组查证据|Find evidence by study group
+请分开填写多组条件。|Enter each set of conditions separately.
+当前筛选已保留。|Your current filters are still applied.
+已填入可识别条件，请核对或补充。|Review or add to the filters we identified.
+没有可填入的参数，已保留屏幕上的筛选。|No filters were recognized. Your current filters are still applied.
+正在读取参数，载入后将显示结果。|Loading parameters. Results will appear when ready.
+请先输入问题。|Enter a question first.
+正在准备 Qwen2.5 1.5B……|Preparing Qwen2.5 1.5B…
+正在解析筛选条件……|Finding filters in your query…
+筛选已编辑，本次模型结果未应用。|Filters changed while the model was running. Its results were discarded.
+Qwen 已填入条件，请检查是否漏掉限定词。|Qwen added filters. Check that all your conditions are included.
+已保留当前筛选。|Your current filters are still applied.
+本次未能使用 Qwen，已用常见条件解析，可手动修正。|Qwen was unavailable. Review or edit the filters found without it.
+本次未能使用 Qwen，已保留屏幕上的筛选。|Qwen was unavailable. Your current filters are still applied.
+收起对比|Hide comparison
+展开对比|Show comparison
+逐项对比参数与出处|Compare parameters and sources
+复制对比链接|Copy comparison link
+链接已复制|Link copied
+对比链接|Comparison link
+请复制链接|Copy this link
+导出证据笔记|Download evidence notes
+对比这些论文的设计与结果|Compare study designs and results
+已导出 Markdown 核对报告。|Plan check downloaded as Markdown.
+研究索引加载失败，请刷新页面重试。|The study index could not load. Refresh to try again.
+方案已修改，重新核对后可导出报告。|Your plan changed. Run the check again to download a new report.
+正在加载研究索引，完成后自动核对。|Loading studies. The check will start automatically.
+没有识别到可核对的条件，请写出对象、波长、靶点、剂量或疗程。|No conditions were recognized. Enter a population, wavelength, target, dose or schedule.
+没有一条记录同时满足全部条件。|No study group matches all conditions.
+没有找到可逐项核对的实验组。可以减少条件，或直接查看下面的手动筛选。|No study groups found. Remove a condition or try the manual filters below.
+完全匹配|Exact match
+含待核|Some values need verification
+部分匹配|Partial match
+相符|Matches
+不同|Different
+本组尚无记录|Not recorded for this group
+参数结果表，可横向滚动|Parameter table, scroll horizontally
+研究 · 实验组|Study and group
+操作|Actions
+见本组详情|See group details
+未记录|Not recorded
+原文定位|Location in paper
+持续周期|Treatment duration
+实际完成均值|Mean sessions completed
+含待复核字段|Some values need verification
+已核参数|Verified parameters
+组别详情、疗程与出处|Group details, schedule and sources
+先核对来源|Check sources first
+论文主要结果（整篇）|Main findings across the paper
+检查筛选条件|Check your filters
+查看匹配情况和建议|View matches and suggestions
+实验计算器 · 当前条件无可绘制点|Dose calculator · No points match these filters
+以下按文献列出，尚未拆成独立实验组。请按出处核对具体条件。|These parameters are listed by paper. Check the source for the conditions of each study group.
+图中所选范围没有匹配的实验组。|No study groups match the selected range.
+参数类型待核对|Parameter type needs verification
+混合对象|Mixed populations
+对象未标|Population unspecified
+与方案数值相近的研究|Studies with similar parameters
+仅看明确为表面平均值或表面连续光的记录|Only include confirmed surface averages or continuous-wave surface values
+当前范围内没有可比较的实验组。|No comparable study groups in this range.
+平均或连续光|Average or continuous wave
+需核对口径|Measurement basis needs verification
+下限须小于或等于上限。|The lower bound must be at most the upper bound.
+此点重叠的实验组|Study groups at this point
+波长出处|Wavelength source
+能量密度出处|Fluence source
+辐照度出处|Irradiance source
+测温出处|Temperature source
+皮肤|Skin
+皮层|Cortex
+颅骨|Skull
+其他位置|Other location
+只看这个实验组|Show only this group
+实验组 / 阶段|Study group or phase
+原文位置|Location in paper
+打开论文|Open the paper
+这组的行为结果|Behavioral results for this group
+所选记录的参数对比，可横向滚动|Selected group parameters, scroll horizontally
+参数|Parameters
+换算值|Converted
+研究设计|Study design
+连续光 / 脉冲|Continuous or pulsed
+照射位置|Illumination site
+辐照度 / 功率|Irradiance or power
+光斑|Spot size
+时间与疗程|Timing and schedule
+对照怎么做|Control conditions
+测量时间|Measurement timing
+主要结果|Main findings
+比较时注意|Points to consider
+当前没有标明波长的研究。|No matching studies report a wavelength.
+已选论文对比|Selected studies for comparison
+清空已选|Clear selection
+已复制，可以分享当前筛选和已选研究。|Link copied with the current filters and selected studies.
+复制此链接：|Copy this link:
+没有符合条件的研究。试试减少筛选条件。|No studies match. Try fewer filters.
+点击方法标签查看原文。测温可能来自独立实验，假刺激不代表盲法成功。单点、单次与整个疗程的剂量分开比较。|Open the method labels for sources. Temperatures may come from a separate experiment. Check how blinding was assessed. Compare per-site, per-session and total course doses separately.
+研究对比表，可横向滚动|Study comparison table, scroll horizontally
+经颅光刺激：参数、设计与结果|tPBM: parameters, design and results
+比较项目|Comparison item
+隐藏表述完全相同的行|Hide identical rows
+研究数据暂未载入，请刷新重试。下方文字目录仍可阅读。|Study data did not load. Refresh or browse the list below.
+导出对比表|Export comparison
+复制到 Word / Excel|Copy to Word or Excel
+可在 Word 或 Excel 粘贴表格。若浏览器限制复制，请打开下载的表格文件。|Paste the table into Word or Excel. If copying is unavailable, open the downloaded table.
+下载 CSV|Download CSV
+下载 LaTeX|Download LaTeX
+下载 Markdown|Download Markdown
+暂时无法在文献库匹配所选论文。|The selected papers could not be matched in the library.
+已生成下载文件。|Download ready.
+EEG、fNIRS、fMRI分别测什么？|What do EEG, fNIRS and fMRI measure?
+对比导出|Comparison export
+问题示例|Example questions
+研究设计、全部结果与出处|Study design, all results and sources
+其他研究|Other research
+作者（分号分隔）|Authors (separate with semicolons)
+卷|Volume
+期|Issue
+页码 / 文章号|Pages or article number
+可填已有分类 ID 或新主题名称|Enter a category ID or new topic name
+在此浏览器自动保存此草稿|Autosave this draft in this browser
+尚未保存本机副本。自动保存默认关闭。|No draft saved in this browser. Autosave is off by default.
+打开草稿（.json）|Open draft (.json)
+查询 Crossref|Search Crossref
+没有 DOI 时填题名|Enter the title if there is no DOI
+添加一条参数或结果|Add a parameter or result
+经颅电刺激（tES）|Transcranial electrical stimulation (tES)
+经颅磁刺激（TMS）|Transcranial magnetic stimulation (TMS)
+脑电（EEG，含睡眠）|EEG (including sleep)
+起始页|First page
+结束页|Last page
+选择 PDF|Choose PDF
+补充分类（逗号分隔）|Additional categories (comma-separated)
+草稿已建立。请核对文献信息，再按实验组整理。|Draft created. Verify the paper details before recording study groups.
+皮温|Skin temperature
+行为|Behavior
+MR测温|MR thermometry
+量表|Rating scales
+扩散MRI|Diffusion MRI
+透射测量|Optical transmission measurements
+光传播模拟|Light propagation simulation
+睡眠脑电|Sleep EEG
+体动记录|Actigraphy
+睡眠量表|Sleep scales
+腺苷|Adenosine
+光传输模型|Light transport model
+组织学|Histology
+脑脊液信号|Cerebrospinal fluid signal
+光传输|Light transport
+激素|Hormones
+氧化应激|Oxidative stress
+基因表达|Gene expression
+认知行为|Cognitive behavior
+眼动|Eye movements
+不良事件|Adverse events
+运动行为|Motor behavior
+认知|Cognition
+预测模型|Predictive model
+线粒体|Mitochondria
+荧光示踪|Fluorescent tracing
+单单位|Single-unit recording
+蛋白表达|Protein expression
+炎症标记|Inflammatory markers
+细胞实验|Cell experiments
+临床量表|Clinical scales
+明暗箱行为|Light–dark box behavior
+荧光成像|Fluorescence imaging
+神经功能评分|Neurological scores
+离体光学测量|Ex vivo optical measurements
+热成像|Thermal imaging
+免疫荧光|Immunofluorescence
+脑内测温|Intracranial temperature measurement
+抑郁量表|Depression scales
+注意偏向|Attentional bias
+步速|Gait speed
+运动评分|Motor scores
+淀粉样蛋白|Amyloid
+激光多普勒|Laser Doppler
+未单列|Not reported separately
+电生理|Electrophysiology
+睡眠|Sleep
+脑电|EEG
+神经行为|Neurobehavior
+前肢行为|Forelimb behavior
+任务 fMRI|Task fMRI
+结构 MRI|Structural MRI
+Y 迷宫|Y-maze
+竖杆行为|Pole test behavior
+粪便菌群|Fecal microbiota
+组织染色|Tissue staining
+炎症因子|Inflammatory mediators
+怎样区分光照与加热效应？|How can we separate light and heating effects?
+脑电、血氧和功能连接为什么会给出不同结果？|Why might EEG, blood oxygenation and connectivity give different results?
+注意与记忆改善，应该看哪些指标？|Which outcomes show changes in attention or memory?
+单次与重复照射，哪些变化能持续？|Which effects persist after single or repeated sessions?
+相同头皮剂量，进入脑内的光一样多吗？|Does the same scalp dose deliver the same light to the brain?
+光刺激后，主观睡眠与脑电指标是否同步变化？|Do reported sleep and EEG change together after light stimulation?
+应激后，行为改善一定伴随激素下降吗？|Does behavioral improvement after stress always come with lower hormone levels?
+帕金森病运动改善，怎样分清光照与其他干预？|How can we isolate the effect of light on motor outcomes in Parkinson’s disease?
+早期脑反应，能预测十二周后的认知获益吗？|Can early brain responses predict cognitive improvements at 12 weeks?
+抑郁分数下降，怎样判断照光的额外作用？|How can we identify what light adds to depression treatment?
+卒中康复中，怎样判断照光带来的额外改善？|How can we identify what light adds to stroke rehabilitation?
+联合干预比单独照光多带来什么？|What does combined treatment add to light alone?
+同一套光照参数，用在睡眠和清醒时，结果一样吗？|Do the same parameters give similar results during sleep and wakefulness?
+脑外伤动物实验比波长，光强应该在哪里匹配？|Where should irradiance be matched in animal TBI wavelength comparisons?
+细胞保护能否转化为功能恢复？|Does cellular protection translate into functional recovery?
+小鼠照光后，淀粉样斑块变少就意味着记忆或脑网络恢复吗？|Does lower amyloid plaque burden indicate memory or network recovery in mice?
+孤独症量表总分下降，孩子和别人的互动也变多了吗？|Do lower autism scale scores also reflect more social interaction?
+照光后胶质标记变了，怎样验证神经炎症？|How can glial marker changes after light exposure be linked to neuroinflammation?
+阅读进度从「仅收录」到「精读已整理」。「仅收录」表示目前有论文的基本信息。精读笔记标出关键结果的原文页码或图表。|“Citation only” means basic paper details are available. In-depth notes link key findings to the original pages or figures.
+启用 JavaScript 后可搜索完整文献库。下方也可直接浏览已整理的论文。|Enable JavaScript to search the full library, or browse the reviewed papers below.
+正在载入文献目录……|Loading the library…
+打开论文卡片可查文献信息、研究内容和相关笔记。|Open a paper to find its details, findings and notes.
+推荐新文献时，可提供 DOI 或原文链接。|Use a DOI or original link when suggesting a paper.
+交互对比需要JavaScript。也可以阅读下方文字目录。|Enable JavaScript to compare studies, or browse the list below.
+EEG记录脑电，fNIRS测血氧，bbNIRS还可观察oxCCO代谢相关变化，fMRI记录磁共振信号及其相关性，ASL测脑灌注，MEP观察运动通路响应。不同指标分开比较。|EEG records electrical activity, fNIRS measures blood oxygenation and bbNIRS can track changes related to oxCCO. fMRI measures MR signals and their correlations, ASL measures brain perfusion, and MEPs assess motor pathway responses. Compare each measure separately.
+当前浏览器不支持 WebGPU，仍可直接查证据。|WebGPU is unavailable in this browser. Direct search is still available.
+阅读入口暂未载入，请刷新重试。|Reading links did not load. Refresh to try again.
+再次查找|Search again
+已复制所列文献的链接。|Link to these papers copied.
+已移除这篇文献。|Paper removed.
+已将分享文献存入本机。|Shared papers saved in this browser.
+一次可对比 5 篇。|You can compare up to five papers.
+这篇论文暂未匹配到文献库记录。|This paper could not be matched in the library.
+研究对比目录暂未载入。|The comparison list did not load.
+摘要，辐照度与剂量口径|Abstract, irradiance and dose definitions
+账户登录|Sign in
+查找本专题论文|Find papers in this topic
+没有匹配论文，试试更短的词或 DOI。|No papers match. Try a shorter search or a DOI.
+修改论文列表|Edit the paper list
+关注本专题|Follow this topic
+关注本问题|Follow this question
+关注保存在此浏览器。|Followed topics are saved in this browser.
+关注后，再来可看到新增论文、参数和笔记。|Follow to see new papers, parameters and notes on your next visit.
+已关注，从本次开始比较。|Followed. Updates will be tracked from now on.
+已读完当前更新。|You’re up to date.
+标为已读|Mark as read
+本次更新已读。|Updates marked as read.
+取消关注|Unfollow
+已取消关注。|Unfollowed.
+我关注的专题和问题|Followed topics and questions
+浏览器未能保存关注设置。|Your follow settings could not be saved.
+当前浏览器无法读取关注设置。|Your follow settings could not load.
+请选择一个时间条件：每点照射多久、整次用了多久，或累计点亮多久|Choose time per site, elapsed session time, or total light-on time
+尚未支持该复合单位，请换成mW、mW/cm²、J/cm²或分钟|That compound unit is unsupported. Use mW, mW/cm², J/cm² or minutes
+尚未自动应用排除口径，请直接选择需要的口径|Exclusions are not applied automatically. Select the measurement basis you want
+平均值与峰值请分别查询，避免把两个口径合成一个条件|Search separately for average and peak values
+请为该口径的数值写明单位|Include a unit for this value
+同一参数有多个数值或口径，请分开查询|Search separately for different values or measurement bases
+该数值的限定没有对应筛选项，请明确参数名称或分开查询|This qualifier has no matching filter. Specify the parameter or search separately
+该参数的平均或峰值口径尚不能筛选，请明确参数名称|Peak and average filters need a specific parameter
+辐照度|Irradiance
+能量密度|Fluence
+照射时长|Exposure duration
+疗程与次数|Schedule and session count
+排除条件尚未自动应用，请核对筛选；当前结果不保证满足排除要求。|Exclusions are not applied automatically. Check the filters against your intended exclusions.
+检索可列出研究用过的参数；研究条件不同，不能据此自动判定最佳方案。|Search shows parameters used in published studies. Study conditions vary, so the results cannot identify an optimal protocol.
+结果见各研究卡，请结合对象、剂量和对照阅读。|Read each study’s results alongside its population, dose and controls.
+请改写为对象、波长、靶点、剂量或疗程。|Enter a population, wavelength, target, dose or schedule.
+正在载入研究……|Loading studies…
+正在加载证据……|Loading evidence…
+正在载入参数分布……|Loading the parameter chart…`.split("\n").map(line=>line.split("|")));
 
 // The source language stays in the document and data files. Localize only public UI.
 const key='cangjingge-ui-language';
@@ -698,21 +1051,97 @@ const landing=['','library/','library/record.html','notes/','notes/questions.htm
 const sourceLang=document.documentElement.lang||'zh';
 const originalTitle=document.title;
 const originals=new WeakMap();
-const fields=['aria-label','placeholder','title','alt'];
+const fields=['aria-label','placeholder','title','alt','label'];
 const excluded='.lang-switch,script,style,code,pre,kbd,textarea,[contenteditable],.saved-popover a,.aa-Item,.aa-InputWrapper,.listing-description,.listing-title,.topic-doi,.basket-list a,[translate=no]';
-const chrome='#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools';
+const chrome='#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools,.topic-bibliography,#topic-updates,[data-topic-overview],.zk-reading-links,.record-citations';
 let lang='zh';
 try{if(localStorage.getItem(key)==='en')lang='en';}catch{}
+
+const countLabels = [
+  [/^匹配 ([\d,]+) 条，共 ([\d,]+) 条$/, '$1 of $2 papers'],
+  [/^查看实验组参数（(\d+) 组或阶段）$/, 'View study parameters ($1 groups or phases)'],
+  [/^对象、疗程与其他记录（(\d+)）$/, 'Population, schedule and other records ($1)'],
+  [/^待核字段（(\d+)）$/, 'Fields to verify ($1)'],
+  [/^查看 (\d+) 篇研究 · (\d+) 条记录$/, 'View $1 studies · $2 records'],
+  [/^再显示 (\d+) 条$/, 'Show $1 more'],
+  [/^已选 (\d+) 项$/, '$1 filters applied'],
+  [/^已选对比 · (\d+ \/ 5)$/, 'Selected for comparison · $1'],
+  [/^已选 (\d+ \/ 5) 条参数记录$/, 'Selected study groups · $1'],
+  [/^待核对的记录\s*·\s*(\d+) 条(?: · (\d+) 条论文参数说明待核对)?$/, (_, count, notes) => count + ' records to verify' + (notes ? ' · ' + notes + ' paper-level notes to verify' : '')],
+  [/^(\d+) 条已核参数记录 · (\d+) 条待核记录$/, '$1 verified records · $2 to verify'],
+  [/^(\d+) 条参数记录还需核对$/, '$1 parameter records to verify'],
+  [/^(\d+) 条论文参数说明待核对$/, '$1 paper-level notes to verify'],
+  [/^找到 (\d+) 篇已整理全文的论文、(\d+) 条附原文出处的参数记录。(?:另有 (\d+) 篇文献可核对。)?$/, (_, papers, records, extra) => papers + ' papers with reviewed full text · ' + records + ' source-linked records' + (extra ? ' · ' + extra + ' additional papers to check' : '')],
+  [/^文献中的参数说明 · (\d+) 条$/, 'Parameters reported in the paper · $1 records'],
+  [/^已在同一实验组逐项核对 (\d+) 个条件。/, 'Checked $1 conditions within each study group.'],
+  [/^找到 (\d+) 条完全匹配。$/, 'Found $1 exact matches.'],
+  [/^未解析条件：(.+)；以下结果未按这些条件筛选。$/, 'These conditions were not applied: $1.'],
+  [/^无法解析：(.+)。$/, 'Unrecognized: $1.'],
+  [/^请回原文核对「(.+)」，当前筛选尚未覆盖这些时间条件。$/, 'Check these timing conditions in the paper: $1. They are not applied as filters.'],
+  [/^(完全匹配|部分匹配|含待核|条件) (\d+)$/, (_, label, n) => (labels.get(label) || 'Conditions') + ': ' + n],
+  [/^已导出 (\d+) 篇引用。$/, 'Exported $1 citations.'],
+  [/^图中 ([\d,]+) 个实验组 · ([\d,]+) 篇文献。$/, '$1 study groups from $2 papers.'],
+  [/^此处有 (\d+) 个实验组，可用下方列表查看各组。$/, '$1 study groups overlap here. Use the list below to view them.'],
+  [/^已联动下方结果 · (\d+) 组$/, 'Results filtered to $1 groups'],
+  [/^(\d+) 组$/, '$1 groups'],
+  [/^(\d+) 条记录$/, '$1 records'],
+  [/^共 (\d+) 期荐读$/, '$1 reading guides'],
+  [/^PubMed 页面 · (\d+)$/, 'PubMed · $1'],
+  [/^PMC 原文 · (PMC\d+)$/, 'Full text on PMC · $1'],
+  [/^按头皮点位和实验方法筛选 · (.+)$/, (_, value) => 'Filter by scalp location and method · ' + enParts(value)],
+  [/^去掉“(.+?)”后可查 (\d+) 条记录$/, (_, filter, n) => 'Remove “' + enParts(filter) + '” to see ' + n + ' records'],
+  [/^([^，]+)，(\d+) 篇$/, (_, label, n) => enParts(label) + ', ' + n + ' papers'],
+  [/^([\d.]+) nm，([^，]+)，(\d+) 篇$/, (_, wavelength, kind, n) => wavelength + ' nm, ' + enParts(kind) + ', ' + n + ' papers'],
+];
+function enParts(text) {
+  if(labels.has(text))return labels.get(text);
+  return text.split(' · ').map(part => {
+    const direct=labels.get(part);
+    if(direct)return direct;
+    const pair=part.match(/^([^：]+)：(.*)$/);
+    if(pair&&labels.has(pair[1]))return labels.get(pair[1])+': '+(labels.get(pair[2])||pair[2]);
+    return part;
+  }).join(' · ');
+}
+const filterNames={检索:'Search',方向:'Area',主题:'Topic',进度:'Reading status',合集:'Collection'};
+function runtimeLabel(text, el) {
+  for(const [pattern, replacement] of countLabels) {
+    if(pattern.test(text))return text.replace(pattern,replacement);
+  }
+  const choice=text.match(/^(展开全部参数和出处|测温出处)（(.+)）$/);
+  if(choice)return labels.get(choice[1])+' ('+enParts(choice[2])+')';
+  const prefixed=text.match(/^(移除条件|移除检索|阅读进度|作者|未筛选|请修正数值范围)：\s*(.+)$/);
+  if(prefixed) {
+    const prefix={移除条件:'Remove filter',移除检索:'Remove search',阅读进度:'Reading status',作者:'Authors',未筛选:'Not applied',请修正数值范围:'Check the numeric range for'}[prefixed[1]];
+    return prefix+': '+(prefixed[1]==='作者'||prefixed[1]==='移除检索'?prefixed[2]:enParts(prefixed[2]));
+  }
+  if(el.matches('.zk-catalog-filter-chip,#parameter-filter-chips button')) {
+    const chip=text.match(/^(移除)?([^：×]+)(?:：(.+?))?(（检查格式）)?( ×)?$/);
+    if(chip) {
+      const [,remove,field,value,invalid,close]=chip;
+      const isQuery=field==='检索'||field==='靶点'||field==='题名 / DOI / PMID';
+      const label=filterNames[field]||labels.get(field)||field;
+      return (remove?'Remove filter: ':'')+label+(value?': '+(isQuery?value:enParts(value)):'')+(invalid?' (check format)':'')+(close||'');
+    }
+  }
+  const picked=text.match(/^(加入|移除) (.+)$/);
+  if(picked&&el.matches('#tpbm-workbench button,#parameter-picked button,#evidence-picked button'))return (picked[1]==='加入'?'Add to comparison: ':'Remove from comparison: ')+picked[2];
+  const suffix=text.match(/^(.+)文献$/);
+  if(el.matches('#catalog-view-title h2')&&suffix&&labels.has(suffix[1]))return labels.get(suffix[1])+' papers';
+  if(text.startsWith('＋ '))return '+ '+enParts(text.slice(2));
+  if(text.startsWith('论文解读：'))return 'Paper notes: '+text.slice('论文解读：'.length);
+  if(text.startsWith('打开论文 · '))return 'Open the paper · '+text.slice('打开论文 · '.length).replace(/^PDF 第 ([\d–-]+) 页/, 'PDF p. $1');
+  if(text.startsWith('PubMed 类型 · '))return 'Publication type · '+text.slice(12).split(' / ').map(enParts).join(' / ');
+  if(text.includes(' · ')||text.includes('：'))return enParts(text);
+  return text;
+}
+
+
 function english(text,el){
   if(text==='经颅光刺激'&&el.closest('.home-samples'))return 'tPBM';
-  if(text==='光刺激证据'&&el.closest('.home-modes'))return 'Evidence';
   if(text==='保存检索'&&el.closest('.home-saved'))return 'Saved';
   if(text==='文献库'&&el.closest('.home-modes'))return 'Papers';
   if(text==='研究专题'&&el.closest('.atlas-tools'))return 'Research topics';
-  if(el.closest('.tool-tabs')){
-    if(text==='证据检索')return 'Evidence';
-    if(text==='研究对比')return 'Compare';
-  }
   if(text==='NEUROMODULATION')return 'RESEARCH COLLECTION';
   if(text==='题名、DOI 或实验条件')return 'Title or DOI';
   if(text==='题名、作者、期刊、年份、DOI、PMID 或文献 ID')return 'Title, author or DOI';
@@ -727,6 +1156,12 @@ function english(text,el){
   }
   if(labels.has(text))return labels.get(text);
   if(!/[\u3400-\u9fff]/.test(text))return text;
+  if(el.matches('[role=status],.tool-feedback')){
+    const messages=text.split(/(?<=。)(?=\s*\S)/);
+    if(messages.length>1)return messages.map(message=>english(message.trim(),el)).join(' ');
+  }
+  const dynamic=runtimeLabel(text,el);
+  if(dynamic!==text)return dynamic;
   return text
     .replace(/^已选 (\d+) \/ 5 篇$/,'Selected $1 / 5')
     .replace(/^([\d,]+) 条记录 · 已标波长 (.+)$/,'$1 records · $2')
@@ -736,7 +1171,7 @@ function english(text,el){
     .replace(/^收藏文献（(\d+)）$/,'Saved ($1)')
     .replace(/^移除检索 (.*)$/,'Remove search $1')
     .replace(/^在完整文献库中查「(.*)」$/,'Search the library for “$1”')
-    .replace(/^([\d,]+) 天 · ([\d,]+) 条推荐$/,'$1 days · $2 recommendations')
+    .replace(/^([\d,]+) 天 · ([\d,]+) 条推荐$/,(_,days,n)=>days+(days==='1'?' day':' days')+' · '+n+(n==='1'?' recommendation':' recommendations'))
     .replace(/^共 ([\d,]+) 条文献$/,'$1 references')
     .replace(/^(\d+) \/ (\d+) 篇研究 · 全文整理 · 可选 1–5 篇对比$/,'$1 of $2 full-text studies · Compare up to 5')
     .replace(/^(\d+) 条参数记录 · (\d+) 篇研究$/,'$1 parameter records · $2 studies')
@@ -758,7 +1193,8 @@ function localize(node,field=''){
   const prev=record?.[field];
   const source=prev?.written===value?prev.source:value;
   const trimmed=source.trim();
-  const translated=lang==='en'?english(trimmed,el):trimmed;
+  const alternate=field==='aria-label'?el.getAttribute('data-ui-en-label'):field?'':el.getAttribute('data-ui-en');
+  const translated=lang==='en'?(alternate||english(trimmed,el)):trimmed;
   const next=source.replace(trimmed,()=>translated);
   if(next===value)return;
   const memory=record||{};
@@ -794,7 +1230,8 @@ function change(next){
   document.documentElement.setAttribute('xml:lang',document.documentElement.lang);
   document.documentElement.dataset.ui=lang;
   const title=originalTitle.split(' – ')[0];
-  document.title=en?(home?'Neuromodulation Library · Cangjingge':(labels.get(title)||title)+' · Cangjingge'):originalTitle;
+  const paperTitle=page==='library/record.html'?document.querySelector('#catalog-record')?.dataset.paperTitle:'';
+  document.title=en?(home?'Neuromodulation Library · Cangjingge':(paperTitle||labels.get(title)||title)+' · Cangjingge'):(paperTitle?paperTitle+' – 藏经阁 Cangjingge':originalTitle);
   for(const button of switcher.children)button.setAttribute('aria-pressed',String(button.lang===lang));
   document.querySelectorAll(chrome+(landing?',main,.zk-team-page':'')).forEach(apply);
   if(!landing){

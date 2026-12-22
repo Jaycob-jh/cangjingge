@@ -88,8 +88,9 @@
         detail.append(node("p", "找不到这篇文献，请返回文献库搜索。"));
         return;
       }
+      detail.dataset.paperTitle = record.title;
       document.querySelector("h1").textContent = record.title;
-      document.title = record.title + " – 藏经阁 Cangjingge";
+      document.title = record.title + (document.documentElement.dataset.ui === "en" ? " · Cangjingge" : " – 藏经阁 Cangjingge");
       detail.append(node("p", record.authors.join("; ") || "作者信息整理中"), node("p", citation(record)));
       const entries=reading.records[record.id]||[];
       const paths=node('nav',undefined,'record-paths');
@@ -189,7 +190,7 @@
       query: value => "检索：" + value.trim(),
       topic: value => "方向：" + topicName(value),
       subtopic: value => "主题：" + topicName(value),
-      stage: value => "进度：" + value,
+      stage: value => "进度：" + recordStageLabel(value),
       usage: value => value === "method" ? "方法参考" : "有论文笔记",
       collection: value => "合集：" + topicName(value),
       sort: value => value === "title" ? "排序：题名" : ""
@@ -343,11 +344,7 @@
       render({focusFilter: true});
     });
     get("clear").addEventListener("click", () => {
-      get("query").value = "";
-      get("topic").value = "";
-      get("subtopic").value = "";
-      get("stage").value = "";
-      get("sort").value = "year";
+      for (const id of controls) get(id).value = id === "sort" ? "year" : "";
       subtopics();
       page = 1;
       render({focusQuery: true});
