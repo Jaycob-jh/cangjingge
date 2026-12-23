@@ -44,6 +44,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/santos-2019-parkinson-walking.qmd) · [原刊 PDF 第 2 页 · 表 1](https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=2)
 
+### Battesha · 2025：帕金森病 940 nm 多部位照射与常规康复比较
+
+表 3 治疗后光刺激组 LOS 49.16、康复组 43.32（p = 0.001）。UPDRS 26.63 对 31.84（p = 0.008）。比较的是两套干预策略。
+
+[研究参数与结果](../../library/tpbm/battesha-2025-parkinson-multisite-course.qmd) · [正式版 PDF 第 5–6 页，表 3 与图 2](https://doi.org/10.1007/s10103-025-04628-z)
+
 ## 做实验时看什么
 
 - 固定药物评估间隔和运动训练量，预先指定主要运动终点；基线和随访评分采用同一版本。
@@ -57,5 +63,6 @@ toc: true
 - [Saltmarche 等 · 2025：加上运动训练后，怎样解读光照的长期结果？](../../library/tpbm/saltmarche-2025-parkinson-exercise.qmd)
 - [Johnstone · 2014：遮住小鼠头部，只照背部，黑质细胞还会变化吗？](../../library/tpbm/johnstone-2014-head-body.qmd)
 - [Santos · 2019：Santos 2019｜最快步速提高，日常步速也会提高吗？](../../library/tpbm/santos-2019-parkinson-walking.qmd)
+- [Battesha · 2025：帕金森病 940 nm 多部位照射与常规康复比较](../../library/tpbm/battesha-2025-parkinson-multisite-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

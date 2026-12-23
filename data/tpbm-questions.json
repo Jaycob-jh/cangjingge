@@ -23,7 +23,8 @@
       "stevens-2024-transmitted-dose",
       "oron-2006-stroke-function",
       "berman-2017-dementia-helmet",
-      "ilic-2006-rat-safety-course"
+      "ilic-2006-rat-safety-course",
+      "salehpour-2016-red-nir-stress-course"
     ],
     "evidence": [
       {
@@ -178,6 +179,14 @@
         "study": "ilic-2006-rat-safety-course",
         "heading": "完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较",
         "text": "图 6 并列未照射对照与 7.5、75 mW/cm² 的连续或脉冲重复照射组。作者未观察到组间明显组织学改变，神经功能结果正文报告、未展示读数。图 5 的高剂量连续光皮层损伤来自另外的实验。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "salehpour-2016-red-nir-stress-course",
+        "heading": "慢性轻度应激大鼠 630 与 810 nm 头皮照射三周",
+        "text": "图 3a 的不动时间较应激无治疗组，810 nm 与西酞普兰均下降（p < 0.05），630 nm 比较未达显著（p = 0.169）。",
         "sources": [
           "r"
         ]
@@ -1040,7 +1049,9 @@
       "odonnell-2021-bipolar-course",
       "kerppers-2020-945nm-course",
       "wang-2023-gad-820-course",
-      "pinto-2023-spasticity-rehab-course"
+      "pinto-2023-spasticity-rehab-course",
+      "battesha-2025-parkinson-multisite-course",
+      "lai-2025-nursing-home-light-course"
     ],
     "evidence": [
       {
@@ -1368,6 +1379,22 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "battesha-2025-parkinson-multisite-course",
+        "heading": "帕金森病 940 nm 多部位照射与常规康复比较",
+        "text": "表 3 治疗后光刺激组 LOS 49.16、康复组 43.32（p = 0.001）。UPDRS 26.63 对 31.84（p = 0.008）。比较的是两套干预策略。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "lai-2025-nursing-home-light-course",
+        "heading": "养老院 660/850 nm 头帽照射六周的单组可行性研究",
+        "text": "表 2 的 PSQI 平均分从 13.13 降到 7.58（p < 0.001），耳温从 36.40 ℃ 升至 36.49 ℃（p = 0.003）。来自同一组前后比较。耳温读数无法代替照射处头皮温度。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1407,7 +1434,8 @@
       "chen-2024-rchi-course",
       "chen-2013-rabbit-thermal-course",
       "mccarthy-2010-parietal-course",
-      "ilic-2006-rat-safety-course"
+      "ilic-2006-rat-safety-course",
+      "salehpour-2016-red-nir-stress-course"
     ],
     "evidence": [
       {
@@ -1637,6 +1665,14 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "salehpour-2016-red-nir-stress-course",
+        "heading": "慢性轻度应激大鼠 630 与 810 nm 头皮照射三周",
+        "text": "图 3a 的不动时间较应激无治疗组，810 nm 与西酞普兰均下降（p < 0.05），630 nm 比较未达显著（p = 0.169）。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1659,7 +1695,8 @@
       "li-2026-resting-dose-drift",
       "zhao-2022-scd-sleep",
       "zhang-2025-acute-sleepiness",
-      "blokina-2024-eeg-sleep-course"
+      "blokina-2024-eeg-sleep-course",
+      "lai-2025-nursing-home-light-course"
     ],
     "evidence": [
       {
@@ -1752,6 +1789,14 @@
         "study": "blokina-2024-eeg-sleep-course",
         "heading": "老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激",
         "text": "图 10 报告老龄动物 NREM 照射后脑组织可溶性 Aβ 下降至接近成年参照水平，清醒照射未见同样下降。图 8–9 的颈深淋巴结荧光来自另外的单次实验。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "lai-2025-nursing-home-light-course",
+        "heading": "养老院 660/850 nm 头帽照射六周的单组可行性研究",
+        "text": "表 2 的 PSQI 平均分从 13.13 降到 7.58（p < 0.001），耳温从 36.40 ℃ 升至 36.49 ℃（p = 0.003）。来自同一组前后比较。耳温读数无法代替照射处头皮温度。",
         "sources": [
           "r"
         ]
@@ -1848,7 +1893,8 @@
       "herkes-2023-parkinson-helmet",
       "saltmarche-2025-parkinson-exercise",
       "johnstone-2014-head-body",
-      "santos-2019-parkinson-walking"
+      "santos-2019-parkinson-walking",
+      "battesha-2025-parkinson-multisite-course"
     ],
     "evidence": [
       {
@@ -1891,6 +1937,14 @@
         "study": "santos-2019-parkinson-walking",
         "heading": "最快步速提高，日常步速也会提高吗？",
         "text": "表 1：最快 10 米用时主动组 4.9 → 4.3 秒，假刺激 5.0 → 5.0 秒，组间变化 p = 0.001。主要运动终点 p = 0.470，自选步速 p = 0.215。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "battesha-2025-parkinson-multisite-course",
+        "heading": "帕金森病 940 nm 多部位照射与常规康复比较",
+        "text": "表 3 治疗后光刺激组 LOS 49.16、康复组 43.32（p = 0.001）。UPDRS 26.63 对 31.84（p = 0.008）。比较的是两套干预策略。",
         "sources": [
           "r"
         ]
@@ -1948,7 +2002,8 @@
       "disner-2016-attention-training",
       "barrett-2025-icbt-add-on",
       "hao-2024-mdd-course",
-      "kerppers-2020-945nm-course"
+      "kerppers-2020-945nm-course",
+      "salehpour-2016-red-nir-stress-course"
     ],
     "evidence": [
       {
@@ -1996,6 +2051,14 @@
         "study": "kerppers-2020-945nm-course",
         "heading": "额窦区每日 945 nm LED 与关灯对照",
         "text": "图 1 和结果段报告，照射组 HADS 焦虑分量表由 10.75 ± 2.49 降至 6.66 ± 2.50（组内 p = 0.015）。文中抑郁分量表复用了相同的数值，保留为待核。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "salehpour-2016-red-nir-stress-course",
+        "heading": "慢性轻度应激大鼠 630 与 810 nm 头皮照射三周",
+        "text": "图 3a 的不动时间较应激无治疗组，810 nm 与西酞普兰均下降（p < 0.05），630 nm 比较未达显著（p = 0.169）。",
         "sources": [
           "r"
         ]
@@ -2112,7 +2175,8 @@
       "horner-2020-combined-course",
       "flora-2024-opioid-course",
       "paolillo-2023-stroke-course",
-      "pinto-2023-spasticity-rehab-course"
+      "pinto-2023-spasticity-rehab-course",
+      "garcez-2025-boccia-fixed-order"
     ],
     "evidence": [
       {
@@ -2239,6 +2303,14 @@
         "study": "pinto-2023-spasticity-rehab-course",
         "heading": "痉挛患者经颅照射联合心肺康复的分组与疗程",
         "text": "作者论文表 8 比较两组基线至第 8、12 周的归一化股直肌 RMS 变化。表 9 比较双下肢差异。第 12 周较基线，真刺激组的等长及等张下蹲双侧差异都下降。两组运动耐量均有改善，结果应结合共同的康复干预和小样本解读。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "garcez-2025-boccia-fixed-order",
+        "heading": "地滚球运动员先假刺激一周、再真刺激一周的运动测试",
+        "text": "图 3 的盒与球测试显示真刺激阶段后，60 秒内转移球数改善，优势手更明显。图 5–6 给出垂直触碰结果。假刺激固定在首周，仍需考虑练习与顺序效应。",
         "sources": [
           "r"
         ]

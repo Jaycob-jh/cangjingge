@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="pulse-duty"></div>
 <section class="topic-bibliography" aria-label="脉冲频率与占空比相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">43 篇论文</p>
+<p data-topic-count aria-live="polite">44 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -313,6 +313,14 @@
 <a href="../library/record.html?id=paper-3e7fd8a1a42870ea">查看文献详情</a> · <a href="../notes/posts/salehpour-2017-aging-laser.html">论文笔记</a> · <a href="../library/tpbm/salehpour-2017-aging-laser.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2017-aging-laser">加入对比</a>
 </p>
 </article>
+<article id="paper-3fc28b7494250d17115c" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/lsm.22542">Therapeutic effects of 10-HzPulsed wave lasers in rat depression model: A comparison between near-infrared and red wavelengths</a></h3>
+<p>2016 · Salehpour F; Rasta SH; Mohaddes G · Lasers in surgery and medicine</p>
+<p class="topic-doi">10.1002/lsm.22542</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-ad00a234490dc2d4">查看文献详情</a> · <a href="../library/tpbm/salehpour-2016-red-nir-stress-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2016-red-nir-stress-course">加入对比</a>
+</p>
+</article>
 <article id="paper-3ddccdc75f2b55f72e4f" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neulet.2013.07.049">Thermal effects of transcranial near-infrared laser irradiation on rabbit cortex</a></h3>
 <p>2013 · Chen Y; De Taboada L; O&#x27;Connor M · Neuroscience letters</p>
@@ -351,7 +359,7 @@
 <p>2006 · Ilic S; Leichliter S; Streeter J · Photomedicine and laser surgery</p>
 <p class="topic-doi">10.1089/pho.2006.24.458</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-c6a3e132bbe1fa97">查看文献详情</a>
+<a href="../library/record.html?id=paper-c6a3e132bbe1fa97">查看文献详情</a> · <a href="../library/tpbm/ilic-2006-rat-safety-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=ilic-2006-rat-safety-course">加入对比</a>
 </p>
 <p>在完整大鼠脑比较 808 nm 连续光与脉冲光，同时改变功率密度和照射次数。结合神经检查与组织学结果解读。</p>
 </article>

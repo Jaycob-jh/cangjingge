@@ -74,6 +74,12 @@ Fz 校正后 δ 功率，主动组 46.44、假刺激组 80.33 μV²（p < 0.001�
 
 [研究参数与结果](../../library/tpbm/blokina-2024-eeg-sleep-course.qmd) · [期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）](https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A)
 
+### Lai · 2025：养老院 660/850 nm 头帽照射六周的单组可行性研究
+
+表 2 的 PSQI 平均分从 13.13 降到 7.58（p < 0.001），耳温从 36.40 ℃ 升至 36.49 ℃（p = 0.003）。来自同一组前后比较。耳温读数无法代替照射处头皮温度。
+
+[研究参数与结果](../../library/tpbm/lai-2025-nursing-home-light-course.qmd) · [正式版 PDF 第 4–5 页，Results、表 2](https://doi.org/10.1016/j.gerinurse.2025.103498)
+
 ## 做实验时看什么
 
 - 提前约定主要睡眠终点，把主观量表、体动推算和脑电分期分别解释。
@@ -91,5 +97,6 @@ Fz 校正后 δ 功率，主动组 46.44、假刺激组 80.33 μV²（p < 0.001�
 - [Zhao · 2022：第五晚睡眠效率差异，和多晚总体差异是两回事](../../library/tpbm/zhao-2022-scd-sleep.qmd)
 - [Zhang · 2025：照光后立即不困，测的是清醒感](../../library/tpbm/zhang-2025-acute-sleepiness.qmd)
 - [Blokina · 2024：老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激](../../library/tpbm/blokina-2024-eeg-sleep-course.qmd)
+- [Lai · 2025：养老院 660/850 nm 头帽照射六周的单组可行性研究](../../library/tpbm/lai-2025-nursing-home-light-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

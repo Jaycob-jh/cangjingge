@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="sleep-light"></div>
 <section class="topic-bibliography" aria-label="睡眠与光刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">27 篇论文</p>
+<p data-topic-count aria-live="polite">28 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -101,6 +101,14 @@
 <p class="topic-doi">10.3389/fnbeh.2025.1542462</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-7eec1d9e53ff2b4d">查看文献详情</a>
+</p>
+</article>
+<article id="paper-a2b000c73da69306daed" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.gerinurse.2025.103498">Low-level light therapy for sleep quality, fatigue, depression, and cold limbs in older adults in nursing homes: A feasibility trial.</a></h3>
+<p>2025 · Lai IH; Tai CJ; Chien LY · Geriatric nursing (New York, N.Y.)</p>
+<p class="topic-doi">10.1016/j.gerinurse.2025.103498</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-020dbee3480443f9">查看文献详情</a> · <a href="../library/tpbm/lai-2025-nursing-home-light-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lai-2025-nursing-home-light-course">加入对比</a>
 </p>
 </article>
 <article id="paper-374f6068b6e97c517340" class="topic-paper">

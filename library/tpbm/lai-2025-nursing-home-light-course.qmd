@@ -1,0 +1,57 @@
+---
+title: "养老院 660/850 nm 头帽照射六周的单组可行性研究"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Lai · 2025 · 患者**
+
+Low-level light therapy for sleep quality, fatigue, depression, and cold limbs in older adults in nursing homes: A feasibility trial.
+
+*Geriatric Nursing* · [DOI: 10.1016/j.gerinurse.2025.103498](https://doi.org/10.1016/j.gerinurse.2025.103498) · [阅读全文](https://doi.org/10.1016/j.gerinurse.2025.103498)
+
+阅读范围：正式版全文，核对方法、图 1、表 2。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=lai-2025-nursing-home-light-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>124 名 65 岁及以上养老院住民入组。4 人转院，120 人完成干预。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 3–4 页，图 1 与依从性结果</a></dd></div>
+<div><dt>研究设计</dt><dd>单组前后测，记录排程偏离和不良反应。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 2–3 页，Interventions、Measures</a></dd></div>
+<div><dt>波长</dt><dd>头帽使用 660 和 850 nm 两种波长。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 2–3 页，Interventions、Measures</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>方法未明确连续或脉冲。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 2–3 页，Interventions、Measures</a></dd></div>
+<div><dt>照射位置</dt><dd>头部给光，覆盖 GV20、GV24、ST8、SJ20、GB20、DU16 等位置。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 2–3 页，Interventions、Measures</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>未报告头皮实测辐照度。设备总光功率上限 10 W。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 2–3 页，Interventions、Measures</a></dd></div>
+<div><dt>光斑</dt><dd>八条软带式头帽，未给有效照射面积。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 2–3 页，Interventions、Measures</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每周 3 次、6 周，每次 30 分钟。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 2–3 页，Interventions、Measures</a></dd></div>
+<div><dt>剂量</dt><dd>方法未直接报告头皮或脑内能量密度。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 2–3 页，Interventions、Measures</a></dd></div>
+<div><dt>对照怎么做</dt><dd>单组设计，使用干预前测量作比较。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 2–3 页，Interventions、Measures</a></dd></div>
+<div><dt>观察指标</dt><dd>睡眠质量 PSQI、疲劳 BFI、抑郁 GDS、四肢发冷以及耳温。耳温用于干预前后全身体温比较。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 4–5 页，Results、表 2</a></dd></div>
+<div><dt>测量时间</dt><dd>120 人完成方案，13 人曾因就医改到次日补做。论文未分列逐人累计次数。<br><a href="https://doi.org/10.1016/j.gerinurse.2025.103498" target="_blank" rel="noopener">正式版 PDF 第 3–4 页，图 1 与依从性结果</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 表 2 的 PSQI 平均分从 13.13 降到 7.58（p < 0.001），耳温从 36.40 ℃ 升至 36.49 ℃（p = 0.003）。来自同一组前后比较。耳温读数无法代替照射处头皮温度。（[正式版 PDF 第 4–5 页，Results、表 2](https://doi.org/10.1016/j.gerinurse.2025.103498)）
+
+## 对实验设计有什么用
+
+可参考补做流程和出勤日志。若要判断照射处热效应，测量位置与采样时点须单独设计。
+
+## 接着读
+
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+- [光刺激后，主观睡眠与脑电指标是否同步变化？](../../research/questions/sleep-homeostasis.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="lai-2025-nursing-home-light-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

@@ -230,6 +230,18 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 
 [研究参数与结果](../../library/tpbm/pinto-2023-spasticity-rehab-course.qmd) · [作者博士论文 §7、表 3、7–9 与图 12–15｜样本、心率变异性与肌电](https://repositorio.univap.br/server/api/core/bitstreams/8ac7df8d-db16-403b-9114-b78586bcd185/content#page=64)
 
+### Battesha · 2025：帕金森病 940 nm 多部位照射与常规康复比较
+
+表 3 治疗后光刺激组 LOS 49.16、康复组 43.32（p = 0.001）。UPDRS 26.63 对 31.84（p = 0.008）。比较的是两套干预策略。
+
+[研究参数与结果](../../library/tpbm/battesha-2025-parkinson-multisite-course.qmd) · [正式版 PDF 第 5–6 页，表 3 与图 2](https://doi.org/10.1007/s10103-025-04628-z)
+
+### Lai · 2025：养老院 660/850 nm 头帽照射六周的单组可行性研究
+
+表 2 的 PSQI 平均分从 13.13 降到 7.58（p < 0.001），耳温从 36.40 ℃ 升至 36.49 ℃（p = 0.003）。来自同一组前后比较。耳温读数无法代替照射处头皮温度。
+
+[研究参数与结果](../../library/tpbm/lai-2025-nursing-home-light-course.qmd) · [正式版 PDF 第 4–5 页，Results、表 2](https://doi.org/10.1016/j.gerinurse.2025.103498)
+
 ## 做实验时看什么
 
 - 把即时反应、疗程末结果和停用后保持分别设定测量时间。
@@ -276,5 +288,7 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 - [Kerppers · 2020：额窦区每日 945 nm LED 与关灯对照](../../library/tpbm/kerppers-2020-945nm-course.qmd)
 - [Wang · 2023：左前额叶 820 nm 照射 14 天的广泛性焦虑试验](../../library/tpbm/wang-2023-gad-820-course.qmd)
 - [Pinto · 2023：痉挛患者经颅照射联合心肺康复的分组与疗程](../../library/tpbm/pinto-2023-spasticity-rehab-course.qmd)
+- [Battesha · 2025：帕金森病 940 nm 多部位照射与常规康复比较](../../library/tpbm/battesha-2025-parkinson-multisite-course.qmd)
+- [Lai · 2025：养老院 660/850 nm 头帽照射六周的单组可行性研究](../../library/tpbm/lai-2025-nursing-home-light-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

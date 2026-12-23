@@ -170,6 +170,12 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 
 [研究参数与结果](../../library/tpbm/ilic-2006-rat-safety-course.qmd) · [正式版 pp. 463、465｜Study 3 Results、图 6 与五次照射](https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=five%20consecutive%20doses)
 
+### Salehpour · 2016：慢性轻度应激大鼠 630 与 810 nm 头皮照射三周
+
+图 3a 的不动时间较应激无治疗组，810 nm 与西酞普兰均下降（p < 0.05），630 nm 比较未达显著（p = 0.169）。
+
+[研究参数与结果](../../library/tpbm/salehpour-2016-red-nir-stress-course.qmd) · [正式版 pp. 698–699，Forced Swimming Test、图 3](https://doi.org/10.1002/lsm.22542)
+
 ## 做实验时看什么
 
 - 头皮剂量、模型预测的脑内剂量和实测脑信号分别保存。
@@ -204,5 +210,6 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 - [Chen · 2013：兔皮层测温与同日三次照射后的组织学](../../library/tpbm/chen-2013-rabbit-thermal-course.qmd)
 - [McCarthy · 2010：双侧顶区 808 nm 照射一次或三次后的大鼠长期组织学](../../library/tpbm/mccarthy-2010-parietal-course.qmd)
 - [Ilic · 2006：完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较](../../library/tpbm/ilic-2006-rat-safety-course.qmd)
+- [Salehpour · 2016：慢性轻度应激大鼠 630 与 810 nm 头皮照射三周](../../library/tpbm/salehpour-2016-red-nir-stress-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

@@ -14299,7 +14299,7 @@
       "title": "Transcranial photobiomodulation therapy associated with cardiorespiratory rehabilitation in spastic subjects.",
       "title_zh": "痉挛患者经颅照射联合心肺康复的分组与疗程",
       "doi": "10.1007/s10103-023-03922-y",
-      "fulltext": "https://repositorio.univap.br/server/api/core/bitstreams/8ac7df8d-db16-403b-9114-b78586bcd185/content",
+      "fulltext": "https://doi.org/10.1007/s10103-023-03922-y",
       "journal": "Lasers in Medical Science",
       "kind": "患者",
       "questions": [
@@ -14311,9 +14311,12 @@
         "表面肌电",
         "运动耐量"
       ],
-      "wavelengths": [],
+      "wavelengths": [
+        "680",
+        "808"
+      ],
       "mode_filter": "未明确",
-      "reading": "作者博士论文全文及期刊正式版摘要，期刊正文待补",
+      "reading": "正式版全文及作者博士论文，核对各版本的设备规格，并以正式版方法记录本研究",
       "sources": {
         "m": {
           "label": "作者博士论文 §6.9、表 2、图 4｜印刷 pp. 51–52，方案与头皮位置",
@@ -14326,6 +14329,14 @@
         "r": {
           "label": "作者博士论文 §7、表 3、7–9 与图 12–15｜样本、心率变异性与肌电",
           "url": "https://repositorio.univap.br/server/api/core/bitstreams/8ac7df8d-db16-403b-9114-b78586bcd185/content#page=64"
+        },
+        "v": {
+          "label": "正式版 PDF 第 3 页，Physiotherapeutic Intervention 与图 1",
+          "url": "https://doi.org/10.1007/s10103-023-03922-y"
+        },
+        "vr": {
+          "label": "正式版 PDF 第 4–8 页，表 1、3–4 与图 4–5",
+          "url": "https://doi.org/10.1007/s10103-023-03922-y"
         }
       },
       "fields": {
@@ -14338,24 +14349,24 @@
           "source": "m"
         },
         "wavelength": {
-          "value": "期刊摘要写 680/808 nm、三枚激光器。作者博士论文表 2 写 660/808 nm、六枚激光器。波长和器件数量待期刊全文核对后纳入筛选。",
-          "source": "m"
+          "value": "正式版正文为六枚激光器，680 和 808 nm 各三枚。摘要写三枚激光器，博士论文表 2 写 660/808 nm。",
+          "source": "v"
         },
         "target": {
           "value": "按 10–20 系统依次在 F7、Fpz、F8 操作。",
           "source": "m"
         },
         "duration": {
-          "value": "两组康复计划为每周 2 次，持续 12 周，每次康复 1 小时。光照发生在康复开头静息阶段。",
-          "source": "m"
+          "value": "12 周，每周 2 次。正式版方法给出 F7、Fpz、F8 各照射 60 秒。每次康复程序为 1 小时。",
+          "source": "v"
         },
         "control": {
           "value": "假刺激保留设备声音，关闭出光。两组均做有氧与下肢力量训练。",
           "source": "m"
         },
         "timing": {
-          "value": "在第 8 周和第 12 周评估，原文公开材料未列逐人照射出勤。",
-          "source": "j"
+          "value": "基线、第 8 周和第 12 周评估。正式版未逐人报告累计照射次数。",
+          "source": "vr"
         },
         "readout": {
           "value": "运动耐量、心率变异性与股直肌表面肌电。",
@@ -14366,25 +14377,416 @@
           "source": "m"
         },
         "irradiance": {
-          "value": "先按各版本独立记录。论文摘要的 100 mW/激光器和博士论文表 2 的功率密度属于不同指标。",
-          "source": "m"
+          "value": "每枚激光器 100 mW，方法报告 5.55 W/cm²。",
+          "source": "v"
         },
         "spot": {
-          "value": "博士论文表 2 报告每束激光的光斑面积。因为设备描述跨版本有差异，未纳入数值筛选。",
-          "source": "m"
+          "value": "每枚激光器光斑 0.018 cm²。",
+          "source": "v"
         },
         "dose": {
-          "value": "两份材料都写 36 J。递送点位与能量的对应需以期刊方法核对。",
-          "source": "m"
+          "value": "正式版方法给出 333.33 J/cm² 和 36 J。36 J 的段落未明示是否为三个头皮位置的总和，保留原文口径。",
+          "source": "v"
         }
       },
       "results": [
         {
           "text": "作者论文表 8 比较两组基线至第 8、12 周的归一化股直肌 RMS 变化。表 9 比较双下肢差异。第 12 周较基线，真刺激组的等长及等张下蹲双侧差异都下降。两组运动耐量均有改善，结果应结合共同的康复干预和小样本解读。",
           "source": "r"
+        },
+        {
+          "text": "正式版表 1 两组 6 分钟步行距离较基线增加，组间未检出统计学差异。表 3–4 和图 4–5 展示股直肌肌电变化，指标与测量动作应分开解读。",
+          "source": "vr"
         }
       ],
       "interpretation": "跨来源冲突集中在硬件描述。相符的组别、位置、治疗与评估阶段可以复用，光学值需与最终报告核对。"
+    },
+    {
+      "id": "garcez-2025-boccia-fixed-order",
+      "short": "de Morais Garcez · 2025",
+      "year": 2025,
+      "title": "Effects of transcranial photobiomodulation on fine motor skills in boccia para-athletes.",
+      "title_zh": "地滚球运动员先假刺激一周、再真刺激一周的运动测试",
+      "doi": "10.1111/php.14060",
+      "fulltext": "https://doi.org/10.1111/php.14060",
+      "journal": "Photochemistry and Photobiology",
+      "kind": "患者",
+      "questions": [
+        "combined-treatment"
+      ],
+      "measures": [
+        "手部灵巧度",
+        "肢内协调"
+      ],
+      "wavelengths": [
+        "660"
+      ],
+      "mode_filter": "未明确",
+      "reading": "正式版全文及作者硕士论文，核对期刊方法和图 1–6",
+      "sources": {
+        "m": {
+          "label": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "url": "https://doi.org/10.1111/php.14060"
+        },
+        "r": {
+          "label": "正式版 pp. 899–900，Results、图 3–6",
+          "url": "https://doi.org/10.1111/php.14060"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "6 名地滚球运动员。研究对同一批人重复测量。",
+          "source": "r"
+        },
+        "design": {
+          "value": "固定顺序，首周为铝箔遮盖假刺激，次周为真刺激。基线、第一周末和第二周末评估。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "660 nm 红光在正文及图 1 一致。近红外在方法写 850 nm，图 1 图注写 830 nm，待核实。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "LED 头盔。正式版方法未明确脉冲或连续输出。",
+          "source": "m"
+        },
+        "target": {
+          "value": "反向佩戴头盔，将头盔原本的后侧朝前额。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "每枚 LED 10 mW，原文报告每枚 LED 的功率密度 10 mW/cm²。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "头盔共 204 枚 LED。未单列有效头皮光斑面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每周隔日 3 次，每次 15 分钟。图 2 分开两周，第二周真刺激为第 9、11、13 天。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "原文报告每枚 LED 9 J/cm²。未把装置的总输出用作头皮每点剂量。",
+          "source": "m"
+        },
+        "control": {
+          "value": "铝箔遮住 LED，受试者戴黑色护目镜。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "盒与球测试、离散水平及垂直触碰、连续垂直触碰。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "图 2 给予定访视顺序，正文未列个人累计实际次数。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 3 的盒与球测试显示真刺激阶段后，60 秒内转移球数改善，优势手更明显。图 5–6 给出垂直触碰结果。假刺激固定在首周，仍需考虑练习与顺序效应。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "这个流程适合核对盲法、头盔摆位和重复运动测试。评估刺激效应时需处理固定顺序的影响。"
+    },
+    {
+      "id": "battesha-2025-parkinson-multisite-course",
+      "short": "Battesha · 2025",
+      "year": 2025,
+      "title": "Posture stability and functional activity changes after transcranial photobiomodulation for patients with parkinson's disease: A randomized controlled trial.",
+      "title_zh": "帕金森病 940 nm 多部位照射与常规康复比较",
+      "doi": "10.1007/s10103-025-04628-z",
+      "fulltext": "https://doi.org/10.1007/s10103-025-04628-z",
+      "journal": "Lasers in Medical Science",
+      "kind": "患者",
+      "questions": [
+        "parkinson-motor",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "运动量表",
+        "姿势稳定性"
+      ],
+      "wavelengths": [
+        "940"
+      ],
+      "mode_filter": "未明确",
+      "reading": "正式版全文，核对方法、参与者流程图和表 3",
+      "sources": {
+        "m": {
+          "label": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "url": "https://doi.org/10.1007/s10103-025-04628-z"
+        },
+        "c": {
+          "label": "正式版 PDF 第 4 页，Group B conventional physiotherapy 与表 1",
+          "url": "https://doi.org/10.1007/s10103-025-04628-z"
+        },
+        "r": {
+          "label": "正式版 PDF 第 5–6 页，表 3 与图 2",
+          "url": "https://doi.org/10.1007/s10103-025-04628-z"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "38 人随机分为光刺激与常规康复组，各 19 人。",
+          "source": "m"
+        },
+        "design": {
+          "value": "论文方法记录 940 nm 重复照射。注册装置栏描述单次 1064 nm，本卡保留该差异并使用正式版方法。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "正式版 940 nm。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "手持激光指示装置，论文未明确说明连续或脉冲输出。",
+          "source": "m"
+        },
+        "target": {
+          "value": "双侧各四处，包括后上颈、鼻内、用于瞄准 STN 的头皮点和相对更前外侧的头皮点。作者以解剖位置说明靶向，未提供脑内实际剂量。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "正式版方法报告 6.0 mW/cm²。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "正式版方法未报告有效光斑面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每点 90 秒。每轮出光 12 分钟加休息 3 分钟，重复后每日总历时 30 分钟。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "正式版方法未直接报告每点能量密度。",
+          "source": "m"
+        },
+        "control": {
+          "value": "B 组做常规康复，12 周，每周 3 次，每次 20 分钟。",
+          "source": "c"
+        },
+        "readout": {
+          "value": "Biodex 姿势稳定极限 LOS、UPDRS 量表。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "真刺激方案每周 5 天，12 周，原文列 60 次。图 1 两组各 19 人参加 12 周评估，未给逐人出勤。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "表 3 治疗后光刺激组 LOS 49.16、康复组 43.32（p = 0.001）。UPDRS 26.63 对 31.84（p = 0.008）。比较的是两套干预策略。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "刺激涉及头皮、鼻内和后上颈，设计与对比时应把组合路径、组间对照和测量时点一并核对。"
+    },
+    {
+      "id": "salehpour-2016-red-nir-stress-course",
+      "short": "Salehpour · 2016",
+      "year": 2016,
+      "title": "Therapeutic effects of 10-HzPulsed wave lasers in rat depression model: A comparison between near-infrared and red wavelengths.",
+      "title_zh": "慢性轻度应激大鼠 630 与 810 nm 头皮照射三周",
+      "doi": "10.1002/lsm.22542",
+      "fulltext": "https://doi.org/10.1002/lsm.22542",
+      "journal": "Lasers in Surgery and Medicine",
+      "kind": "动物",
+      "questions": [
+        "depression-controls",
+        "penetration",
+        "wavelength-pulse"
+      ],
+      "measures": [
+        "强迫游泳",
+        "离体透射率"
+      ],
+      "wavelengths": [
+        "630",
+        "810"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "正式版全文，核对论文 pp. 696–699、703 和图 1–3、表 1",
+      "sources": {
+        "m": {
+          "label": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "url": "https://doi.org/10.1002/lsm.22542"
+        },
+        "s": {
+          "label": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "url": "https://doi.org/10.1002/lsm.22542"
+        },
+        "t": {
+          "label": "正式版 pp. 698–699，Transmission Measurements、表 1",
+          "url": "https://doi.org/10.1002/lsm.22542"
+        },
+        "d": {
+          "label": "正式版 p. 703，Conclusion 直接报告方案 12 次",
+          "url": "https://doi.org/10.1002/lsm.22542"
+        },
+        "r": {
+          "label": "正式版 pp. 698–699，Forced Swimming Test、图 3",
+          "url": "https://doi.org/10.1002/lsm.22542"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "雄性 Wistar 大鼠。造模后设红光、近红外、西酞普兰和应激无治疗，另有未应激参照。",
+          "source": "s"
+        },
+        "design": {
+          "value": "分两波长光照和药物对照。图 1 分开造模、干预与行为测试。",
+          "source": "s"
+        },
+        "wavelength": {
+          "value": "630 nm 和 810 nm 分属两个独立照射组。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "两组都写 10 Hz 脉冲。方法同时列 50% 占空比和 2 ms，正文未给出可统一解释的时序定义。",
+          "source": "m"
+        },
+        "target": {
+          "value": "剃毛后前额区上方头皮正中，探头经水滴耦合接触。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "探头端红光 89 mW/cm²，近红外 562 mW/cm²。标称设备功率与探头端功率分别报告。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "探头端直径 3 mm，光束面积 0.07 cm²。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "光照每周 4 次，持续 3 周。结论直接报告 12 次方案。",
+          "source": "d"
+        },
+        "dose": {
+          "value": "按透射实验估算两组前额皮层表面每次 1.18 ± 0.01 J/cm²。",
+          "source": "t"
+        },
+        "control": {
+          "value": "有应激未治疗、西酞普兰及未应激参照。频闪光属于应激造模的一环。",
+          "source": "s"
+        },
+        "readout": {
+          "value": "强迫游泳、高架十字迷宫、血糖及血清皮质醇。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "3 周照射阶段。药物组 21 个连续用药日，独立于光刺激日程。",
+          "source": "s"
+        }
+      },
+      "results": [
+        {
+          "text": "图 3a 的不动时间较应激无治疗组，810 nm 与西酞普兰均下降（p < 0.05），630 nm 比较未达显著（p = 0.169）。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "剂量比较应明确探头端与估算皮层表面。论文同时报告透射率和行为结果，可分别核对波长、能量和读数。"
+    },
+    {
+      "id": "lai-2025-nursing-home-light-course",
+      "short": "Lai · 2025",
+      "year": 2025,
+      "title": "Low-level light therapy for sleep quality, fatigue, depression, and cold limbs in older adults in nursing homes: A feasibility trial.",
+      "title_zh": "养老院 660/850 nm 头帽照射六周的单组可行性研究",
+      "doi": "10.1016/j.gerinurse.2025.103498",
+      "fulltext": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+      "journal": "Geriatric Nursing",
+      "kind": "患者",
+      "questions": [
+        "sleep-homeostasis",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "睡眠量表",
+        "疲劳量表",
+        "耳温"
+      ],
+      "wavelengths": [
+        "660",
+        "850"
+      ],
+      "mode_filter": "未明确",
+      "reading": "正式版全文，核对方法、图 1、表 2",
+      "sources": {
+        "m": {
+          "label": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "url": "https://doi.org/10.1016/j.gerinurse.2025.103498"
+        },
+        "c": {
+          "label": "正式版 PDF 第 3–4 页，图 1 与依从性结果",
+          "url": "https://doi.org/10.1016/j.gerinurse.2025.103498"
+        },
+        "r": {
+          "label": "正式版 PDF 第 4–5 页，Results、表 2",
+          "url": "https://doi.org/10.1016/j.gerinurse.2025.103498"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "124 名 65 岁及以上养老院住民入组。4 人转院，120 人完成干预。",
+          "source": "c"
+        },
+        "design": {
+          "value": "单组前后测，记录排程偏离和不良反应。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "头帽使用 660 和 850 nm 两种波长。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "方法未明确连续或脉冲。",
+          "source": "m"
+        },
+        "target": {
+          "value": "头部给光，覆盖 GV20、GV24、ST8、SJ20、GB20、DU16 等位置。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "未报告头皮实测辐照度。设备总光功率上限 10 W。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "八条软带式头帽，未给有效照射面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每周 3 次、6 周，每次 30 分钟。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "方法未直接报告头皮或脑内能量密度。",
+          "source": "m"
+        },
+        "control": {
+          "value": "单组设计，使用干预前测量作比较。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "睡眠质量 PSQI、疲劳 BFI、抑郁 GDS、四肢发冷以及耳温。耳温用于干预前后全身体温比较。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "120 人完成方案，13 人曾因就医改到次日补做。论文未分列逐人累计次数。",
+          "source": "c"
+        }
+      },
+      "results": [
+        {
+          "text": "表 2 的 PSQI 平均分从 13.13 降到 7.58（p < 0.001），耳温从 36.40 ℃ 升至 36.49 ℃（p = 0.003）。来自同一组前后比较。耳温读数无法代替照射处头皮温度。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "可参考补做流程和出勤日志。若要判断照射处热效应，测量位置与采样时点须单独设计。"
     }
   ],
   "question_titles": {

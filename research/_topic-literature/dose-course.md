@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">120 篇论文</p>
+<p data-topic-count aria-live="polite">123 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -240,6 +240,14 @@
 </p>
 <p>联合干预：磁刺激与光生物调节。</p>
 </article>
+<article id="paper-aa0cb07bf3bfcc2fe24b" class="topic-paper">
+<h3><a href="https://doi.org/10.1111/php.14060">Effects of transcranial photobiomodulation on fine motor skills in boccia para-athletes</a></h3>
+<p>2025 · de Morais Garcez E; Baptista A; Hamblin MR · Photochemistry and photobiology</p>
+<p class="topic-doi">10.1111/php.14060</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-6c92e3925d110dab">查看文献详情</a> · <a href="../library/tpbm/garcez-2025-boccia-fixed-order.html">参数与图表</a> · <a href="tpbm-compare.html?selected=garcez-2025-boccia-fixed-order">加入对比</a>
+</p>
+</article>
 <article id="paper-d62062e8e3fd2f202e88" class="topic-paper">
 <h3><a href="https://doi.org/10.3390/microorganisms13122659">Gut Microbiota-Targeted Photobiomodulation Ameliorates Alzheimer&#x27;s Pathology via the Gut-Brain Axis: Comparable Efficacy to Transcranial Irradiation.</a></h3>
 <p>2025 · Cao S; Shi X; Chen Y · Microorganisms</p>
@@ -255,6 +263,14 @@
 <p class="topic-doi">10.1093/milmed/usaf227</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-caa90b1c8b62e5de">查看文献详情</a> · <a href="../library/tpbm/lundie-2025-two-sessions-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lundie-2025-two-sessions-course">加入对比</a>
+</p>
+</article>
+<article id="paper-a2b000c73da69306daed" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.gerinurse.2025.103498">Low-level light therapy for sleep quality, fatigue, depression, and cold limbs in older adults in nursing homes: A feasibility trial.</a></h3>
+<p>2025 · Lai IH; Tai CJ; Chien LY · Geriatric nursing (New York, N.Y.)</p>
+<p class="topic-doi">10.1016/j.gerinurse.2025.103498</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-020dbee3480443f9">查看文献详情</a> · <a href="../library/tpbm/lai-2025-nursing-home-light-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lai-2025-nursing-home-light-course">加入对比</a>
 </p>
 </article>
 <article id="paper-c0fc27eba03bf4655cb8" class="topic-paper">
@@ -294,7 +310,7 @@
 <p>2025 · Battesha HHM; Mohamed HS; Shafeek MM · Lasers in medical science</p>
 <p class="topic-doi">10.1007/s10103-025-04628-z</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-7a04da908cc453fc">查看文献详情</a> · <a href="../notes/posts/battesha-2025-parkinson-balance.html">论文笔记</a>
+<a href="../library/record.html?id=paper-7a04da908cc453fc">查看文献详情</a> · <a href="../notes/posts/battesha-2025-parkinson-balance.html">论文笔记</a> · <a href="../library/tpbm/battesha-2025-parkinson-multisite-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=battesha-2025-parkinson-multisite-course">加入对比</a>
 </p>
 <p>评估窗口 12 周，实际阶段和剂量待全文。</p>
 </article>
@@ -867,6 +883,14 @@
 <a href="../library/record.html?id=paper-e6efd6ece60650c4">查看文献详情</a>
 </p>
 <p>低强度光疗精准辐射度量学与功率/剂量测量方法参考。</p>
+</article>
+<article id="paper-3fc28b7494250d17115c" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/lsm.22542">Therapeutic effects of 10-HzPulsed wave lasers in rat depression model: A comparison between near-infrared and red wavelengths</a></h3>
+<p>2016 · Salehpour F; Rasta SH; Mohaddes G · Lasers in surgery and medicine</p>
+<p class="topic-doi">10.1002/lsm.22542</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-ad00a234490dc2d4">查看文献详情</a> · <a href="../library/tpbm/salehpour-2016-red-nir-stress-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=salehpour-2016-red-nir-stress-course">加入对比</a>
+</p>
 </article>
 <article id="paper-db6cfa1bb849534fbd00" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2016.05.009">Transcranial Laser Stimulation as Neuroenhancement for Attention Bias Modification in Adults with Elevated Depression Symptoms</a></h3>

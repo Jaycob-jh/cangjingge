@@ -79802,10 +79802,10 @@
         },
         {
           "field": "Protocol_Note",
-          "value": "按博士论文 §6.9，两组每次康复开头先做真刺激或关灯操作。逐人出勤未报告。器件与波长存在版本差异，待期刊正文核对。",
+          "value": "正式版方法确认先做真刺激或关灯操作，再做康复训练。设备规格以正式版正文为依据，摘要与博士论文的差异见参数卡。原文未列逐人出勤。",
           "kind": "Direct",
-          "where": "作者博士论文 §6.9、表 2、图 4｜印刷 pp. 51–52，方案与头皮位置",
-          "source_url": "https://repositorio.univap.br/server/api/core/bitstreams/8ac7df8d-db16-403b-9114-b78586bcd185/content#page=51",
+          "where": "正式版 PDF 第 3 页，Physiotherapeutic Intervention 与图 1",
+          "source_url": "https://doi.org/10.1007/s10103-023-03922-y",
           "source_note": "",
           "pending": false,
           "source_review_required": false,
@@ -79854,6 +79854,98 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "pinto-2023-spasticity-rehab-course-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "680",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Physiotherapeutic Intervention 与图 1",
+          "source_url": "https://doi.org/10.1007/s10103-023-03922-y",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pinto-2023-spasticity-rehab-course-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Physiotherapeutic Intervention 与图 1",
+          "source_url": "https://doi.org/10.1007/s10103-023-03922-y",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pinto-2023-spasticity-rehab-course-active"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Physiotherapeutic Intervention 与图 1",
+          "source_url": "https://doi.org/10.1007/s10103-023-03922-y",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pinto-2023-spasticity-rehab-course-active"
+        },
+        {
+          "field": "Power_mW",
+          "value": "100",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Physiotherapeutic Intervention 与图 1",
+          "source_url": "https://doi.org/10.1007/s10103-023-03922-y",
+          "source_note": "每枚激光器的输出。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pinto-2023-spasticity-rehab-course-active",
+          "powerPlane": "surface"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "0.018",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Physiotherapeutic Intervention 与图 1",
+          "source_url": "https://doi.org/10.1007/s10103-023-03922-y",
+          "source_note": "每枚激光器。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pinto-2023-spasticity-rehab-course-active"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "5550",
+          "kind": "Converted",
+          "where": "正式版 PDF 第 3 页，Physiotherapeutic Intervention 与图 1",
+          "source_url": "https://doi.org/10.1007/s10103-023-03922-y",
+          "source_note": "正式版为 5.55 W/cm²。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pinto-2023-spasticity-rehab-course-active",
+          "irradiancePlane": "surface"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "333.33",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Physiotherapeutic Intervention 与图 1",
+          "source_url": "https://doi.org/10.1007/s10103-023-03922-y",
+          "source_note": "正式版方法的能量密度。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pinto-2023-spasticity-rehab-course-active",
+          "dosePlane": "surface"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1",
+          "kind": "Converted",
+          "where": "正式版 PDF 第 3 页，Physiotherapeutic Intervention 与图 1",
+          "source_url": "https://doi.org/10.1007/s10103-023-03922-y",
+          "source_note": "正式版为每点 60 秒。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "pinto-2023-spasticity-rehab-course-active",
+          "durationBasis": "per_site"
         }
       ]
     },
@@ -79914,10 +80006,10 @@
         },
         {
           "field": "Protocol_Note",
-          "value": "按博士论文 §6.9，两组每次康复开头先做真刺激或关灯操作。逐人出勤未报告。器件与波长存在版本差异，待期刊正文核对。",
+          "value": "正式版方法确认先做真刺激或关灯操作，再做康复训练。设备规格以正式版正文为依据，摘要与博士论文的差异见参数卡。原文未列逐人出勤。",
           "kind": "Direct",
-          "where": "作者博士论文 §6.9、表 2、图 4｜印刷 pp. 51–52，方案与头皮位置",
-          "source_url": "https://repositorio.univap.br/server/api/core/bitstreams/8ac7df8d-db16-403b-9114-b78586bcd185/content#page=51",
+          "where": "正式版 PDF 第 3 页，Physiotherapeutic Intervention 与图 1",
+          "source_url": "https://doi.org/10.1007/s10103-023-03922-y",
           "source_note": "",
           "pending": false,
           "source_review_required": false,
@@ -79966,6 +80058,1594 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "pinto-2023-spasticity-rehab-course-sham"
+        }
+      ]
+    },
+    {
+      "id": "garcez-2025-boccia-fixed-order-week1-sham",
+      "study_id": "garcez-2025-boccia-fixed-order",
+      "paper_id": "39838713",
+      "doi": "10.1111/php.14060",
+      "title": "Effects of transcranial photobiomodulation on fine motor skills in boccia para-athletes.",
+      "author": "de Morais Garcez",
+      "year": "2025",
+      "label": "第 1 周 · 铝箔遮光假刺激",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week1-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week1-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week1-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week1-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同一批人先做假刺激。总次数按图 2 的三个排定位置记录。",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week1-sham"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week1-sham"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "1",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week1-sham"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "3",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week1-sham"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "图 2：基线后、第 3 天、第 5 天",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week1-sham"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week1-sham"
+        }
+      ]
+    },
+    {
+      "id": "garcez-2025-boccia-fixed-order-week2-active",
+      "study_id": "garcez-2025-boccia-fixed-order",
+      "paper_id": "39838713",
+      "doi": "10.1111/php.14060",
+      "title": "Effects of transcranial photobiomodulation on fine motor skills in boccia para-athletes.",
+      "author": "de Morais Garcez",
+      "year": "2025",
+      "label": "第 2 周 · 反向头盔真刺激",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "文中 850 nm 与图 1 图注 830 nm 并存，近红外波长待核。图 2 为计划，逐人出勤未列。",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "1",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "3",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "图 2：第 9、11、13 天",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Target",
+          "value": "头盔反戴，增强前额照射",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "660",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Power_mW",
+          "value": "10",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "每枚 LED。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "10",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "原文每枚 LED 报告值。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "9",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "每枚 LED。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active"
+        },
+        {
+          "field": "Duration_min",
+          "value": "15",
+          "kind": "Direct",
+          "where": "正式版 pp. 897–898，Transcranial Photobiomodulation Procedure、图 1–2",
+          "source_url": "https://doi.org/10.1111/php.14060",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcez-2025-boccia-fixed-order-week2-active",
+          "durationBasis": "elapsed"
+        }
+      ]
+    },
+    {
+      "id": "battesha-2025-parkinson-multisite-course-a-combined",
+      "study_id": "battesha-2025-parkinson-multisite-course",
+      "paper_id": "41114920",
+      "doi": "10.1007/s10103-025-04628-z",
+      "title": "Posture stability and functional activity changes after transcranial photobiomodulation for patients with parkinson's disease: A randomized controlled trial.",
+      "author": "Battesha",
+      "year": "2025",
+      "label": "A 组 · 头皮、鼻内与后上颈联合照射",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同一个实验组使用多个部位，原文没有独立照射单一部位的组。60 次是原文方案，未报告逐人实际次数。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "5",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "12",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "60",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Target",
+          "value": "双侧后上颈、鼻内及两处头皮点，共四类位置",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "940",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "6",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        },
+        {
+          "field": "Duration_min",
+          "value": "30",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1.5",
+          "kind": "Converted",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "原文每点 90 秒。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "每轮出光 12 分钟、休息 3 分钟，重复后每日历时 30 分钟",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-combined"
+        }
+      ]
+    },
+    {
+      "id": "battesha-2025-parkinson-multisite-course-b-rehab",
+      "study_id": "battesha-2025-parkinson-multisite-course",
+      "paper_id": "41114920",
+      "doi": "10.1007/s10103-025-04628-z",
+      "title": "Posture stability and functional activity changes after transcranial photobiomodulation for patients with parkinson's disease: A randomized controlled trial.",
+      "author": "Battesha",
+      "year": "2025",
+      "label": "B 组 · 常规康复",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 4 页，Group B conventional physiotherapy 与表 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-rehab"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 4 页，Group B conventional physiotherapy 与表 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-rehab"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 4 页，Group B conventional physiotherapy 与表 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-rehab"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 4 页，Group B conventional physiotherapy 与表 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-rehab"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "此行只记录康复安排。训练次数和光刺激次数各自独立。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 4 页，Group B conventional physiotherapy 与表 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-rehab"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 4 页，Group B conventional physiotherapy 与表 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-rehab"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "12",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 4 页，Group B conventional physiotherapy 与表 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-rehab"
+        },
+        {
+          "field": "Duration_min",
+          "value": "20",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 4 页，Group B conventional physiotherapy 与表 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-rehab",
+          "durationBasis": "elapsed"
+        }
+      ]
+    },
+    {
+      "id": "battesha-2025-parkinson-multisite-course-a-followup",
+      "study_id": "battesha-2025-parkinson-multisite-course",
+      "paper_id": "41114920",
+      "doi": "10.1007/s10103-025-04628-z",
+      "title": "Posture stability and functional activity changes after transcranial photobiomodulation for patients with parkinson's disease: A randomized controlled trial.",
+      "author": "Battesha",
+      "year": "2025",
+      "label": "A 组 · 治疗后评估",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-followup"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-followup"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-followup"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-followup"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "图 1 仅给随访人数，逐人照射次数未报告。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-followup"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "图 1 报告 19 人参加 12 周治疗后评估，失访和中止人数均为 0。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-a-followup"
+        }
+      ]
+    },
+    {
+      "id": "battesha-2025-parkinson-multisite-course-b-followup",
+      "study_id": "battesha-2025-parkinson-multisite-course",
+      "paper_id": "41114920",
+      "doi": "10.1007/s10103-025-04628-z",
+      "title": "Posture stability and functional activity changes after transcranial photobiomodulation for patients with parkinson's disease: A randomized controlled trial.",
+      "author": "Battesha",
+      "year": "2025",
+      "label": "B 组 · 治疗后评估",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-followup"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-followup"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-followup"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-followup"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "图 1 仅给随访人数，逐人照射次数未报告。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-followup"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "图 1 报告 19 人参加 12 周治疗后评估，失访和中止人数均为 0。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，Interventions 与参与者流程图 1",
+          "source_url": "https://doi.org/10.1007/s10103-025-04628-z",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "battesha-2025-parkinson-multisite-course-b-followup"
+        }
+      ]
+    },
+    {
+      "id": "salehpour-2016-red-nir-stress-course-red",
+      "study_id": "salehpour-2016-red-nir-stress-course",
+      "paper_id": "27367569",
+      "doi": "10.1002/lsm.22542",
+      "title": "Therapeutic effects of 10-HzPulsed wave lasers in rat depression model: A comparison between near-infrared and red wavelengths.",
+      "author": "Salehpour",
+      "year": "2016",
+      "label": "630 nm · 三周照射",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "原文结论直接给出 12 次方案。实际逐只次数未列。50% 与 2 ms 的时序定义待核。",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "4",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "3",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "12",
+          "kind": "Direct",
+          "where": "正式版 p. 703，Conclusion 直接报告方案 12 次",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Target",
+          "value": "前额区上方剃毛头皮正中",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "630",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "10",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Power_mW",
+          "value": "6.2",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "探头端实测中心值。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red",
+          "powerPlane": "surface"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "0.07",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "89",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "探头端。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red",
+          "irradiancePlane": "surface"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "1.18",
+          "kind": "Direct",
+          "where": "正式版 pp. 698–699，Transmission Measurements、表 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "依据透射数据估算的前额皮层表面值。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-red",
+          "dosePlane": "brain_estimated"
+        }
+      ]
+    },
+    {
+      "id": "salehpour-2016-red-nir-stress-course-nir",
+      "study_id": "salehpour-2016-red-nir-stress-course",
+      "paper_id": "27367569",
+      "doi": "10.1002/lsm.22542",
+      "title": "Therapeutic effects of 10-HzPulsed wave lasers in rat depression model: A comparison between near-infrared and red wavelengths.",
+      "author": "Salehpour",
+      "year": "2016",
+      "label": "810 nm · 三周照射",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "原文结论直接给出 12 次方案。实际逐只次数未列。50% 与 2 ms 的时序定义待核。",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "4",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "3",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "12",
+          "kind": "Direct",
+          "where": "正式版 p. 703，Conclusion 直接报告方案 12 次",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Target",
+          "value": "前额区上方剃毛头皮正中",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "810",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "10",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Power_mW",
+          "value": "39.3",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "探头端实测中心值。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir",
+          "powerPlane": "surface"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "0.07",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "562",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Laser Treatment、图 1–2",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "探头端。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir",
+          "irradiancePlane": "surface"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "1.18",
+          "kind": "Direct",
+          "where": "正式版 pp. 698–699，Transmission Measurements、表 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "依据透射数据估算的前额皮层表面值。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-nir",
+          "dosePlane": "brain_estimated"
+        }
+      ]
+    },
+    {
+      "id": "salehpour-2016-red-nir-stress-course-stress-only",
+      "study_id": "salehpour-2016-red-nir-stress-course",
+      "paper_id": "27367569",
+      "doi": "10.1002/lsm.22542",
+      "title": "Therapeutic effects of 10-HzPulsed wave lasers in rat depression model: A comparison between near-infrared and red wavelengths.",
+      "author": "Salehpour",
+      "year": "2016",
+      "label": "慢性应激 · 不干预",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-stress-only"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-stress-only"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-stress-only"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-stress-only"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "图 1 标明应激对照在干预期不接受治疗。",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-stress-only"
+        }
+      ]
+    },
+    {
+      "id": "salehpour-2016-red-nir-stress-course-drug",
+      "study_id": "salehpour-2016-red-nir-stress-course",
+      "paper_id": "27367569",
+      "doi": "10.1002/lsm.22542",
+      "title": "Therapeutic effects of 10-HzPulsed wave lasers in rat depression model: A comparison between near-infrared and red wavelengths.",
+      "author": "Salehpour",
+      "year": "2016",
+      "label": "慢性应激 · 西酞普兰",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-drug"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-drug"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-drug"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-drug"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "药物连续 21 天，未纳入照射次数。",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-drug"
+        }
+      ]
+    },
+    {
+      "id": "salehpour-2016-red-nir-stress-course-unstressed",
+      "study_id": "salehpour-2016-red-nir-stress-course",
+      "paper_id": "27367569",
+      "doi": "10.1002/lsm.22542",
+      "title": "Therapeutic effects of 10-HzPulsed wave lasers in rat depression model: A comparison between near-infrared and red wavelengths.",
+      "author": "Salehpour",
+      "year": "2016",
+      "label": "未应激参照",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-unstressed"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-unstressed"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-unstressed"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-unstressed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "未进入慢性应激造模或光刺激治疗。",
+          "kind": "Direct",
+          "where": "正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1",
+          "source_url": "https://doi.org/10.1002/lsm.22542",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "salehpour-2016-red-nir-stress-course-unstressed"
+        }
+      ]
+    },
+    {
+      "id": "lai-2025-nursing-home-light-course-head-plan",
+      "study_id": "lai-2025-nursing-home-light-course",
+      "paper_id": "40633237",
+      "doi": "10.1016/j.gerinurse.2025.103498",
+      "title": "Low-level light therapy for sleep quality, fatigue, depression, and cold limbs in older adults in nursing homes: A feasibility trial.",
+      "author": "Lai",
+      "year": "2025",
+      "label": "头帽照射 · 六周方案",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-head-plan"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Mixed",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-head-plan"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-head-plan"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-head-plan"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每周 3 次持续 6 周，原文未以确切单人次数列出总量。耳温是独立结局。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-head-plan"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-head-plan"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "6",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-head-plan"
+        },
+        {
+          "field": "Target",
+          "value": "头帽覆盖 GV20、GV24、ST8、SJ20、GB20、DU16",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-head-plan"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "660",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-head-plan"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "850",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-head-plan"
+        },
+        {
+          "field": "Duration_min",
+          "value": "30",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 2–3 页，Interventions、Measures",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-head-plan",
+          "durationBasis": "elapsed"
+        }
+      ]
+    },
+    {
+      "id": "lai-2025-nursing-home-light-course-completion",
+      "study_id": "lai-2025-nursing-home-light-course",
+      "paper_id": "40633237",
+      "doi": "10.1016/j.gerinurse.2025.103498",
+      "title": "Low-level light therapy for sleep quality, fatigue, depression, and cold limbs in older adults in nursing homes: A feasibility trial.",
+      "author": "Lai",
+      "year": "2025",
+      "label": "头帽照射 · 完成情况",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3–4 页，图 1 与依从性结果",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-completion"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Mixed",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3–4 页，图 1 与依从性结果",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-completion"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3–4 页，图 1 与依从性结果",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-completion"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3–4 页，图 1 与依从性结果",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-completion"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "原文列方案完成情况，未列逐人实际次数。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3–4 页，图 1 与依从性结果",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-completion"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "124 人入组，4 人转院退出。120 人完成干预，其中 13 人曾改到次日补做。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3–4 页，图 1 与依从性结果",
+          "source_url": "https://doi.org/10.1016/j.gerinurse.2025.103498",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "lai-2025-nursing-home-light-course-completion"
         }
       ]
     }
@@ -80555,7 +82235,20 @@
     ],
     "10.1007/s10103-023-03922-y": [
       "https://repositorio.univap.br/server/api/core/bitstreams/8ac7df8d-db16-403b-9114-b78586bcd185/content",
-      "https://link.springer.com/article/10.1007/s10103-023-03922-y"
+      "https://link.springer.com/article/10.1007/s10103-023-03922-y",
+      "https://doi.org/10.1007/s10103-023-03922-y"
+    ],
+    "10.1111/php.14060": [
+      "https://doi.org/10.1111/php.14060"
+    ],
+    "10.1007/s10103-025-04628-z": [
+      "https://doi.org/10.1007/s10103-025-04628-z"
+    ],
+    "10.1002/lsm.22542": [
+      "https://doi.org/10.1002/lsm.22542"
+    ],
+    "10.1016/j.gerinurse.2025.103498": [
+      "https://doi.org/10.1016/j.gerinurse.2025.103498"
     ]
   }
 }

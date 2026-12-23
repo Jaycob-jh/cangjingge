@@ -104,6 +104,12 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 
 [研究参数与结果](../../library/tpbm/pinto-2023-spasticity-rehab-course.qmd) · [作者博士论文 §7、表 3、7–9 与图 12–15｜样本、心率变异性与肌电](https://repositorio.univap.br/server/api/core/bitstreams/8ac7df8d-db16-403b-9114-b78586bcd185/content#page=64)
 
+### de Morais Garcez · 2025：地滚球运动员先假刺激一周、再真刺激一周的运动测试
+
+图 3 的盒与球测试显示真刺激阶段后，60 秒内转移球数改善，优势手更明显。图 5–6 给出垂直触碰结果。假刺激固定在首周，仍需考虑练习与顺序效应。
+
+[研究参数与结果](../../library/tpbm/garcez-2025-boccia-fixed-order.qmd) · [正式版 pp. 899–900，Results、图 3–6](https://doi.org/10.1111/php.14060)
+
 ## 做实验时看什么
 
 - 预先指定联合组与各单独干预组的直接比较。
@@ -126,5 +132,6 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 - [Flora · 2024：阿片使用障碍康复中加入 8 周头盔照射](../../library/tpbm/flora-2024-opioid-course.qmd)
 - [Paolillo · 2023：卒中后头部激光联合患侧肢体电刺激](../../library/tpbm/paolillo-2023-stroke-course.qmd)
 - [Pinto · 2023：痉挛患者经颅照射联合心肺康复的分组与疗程](../../library/tpbm/pinto-2023-spasticity-rehab-course.qmd)
+- [de Morais Garcez · 2025：地滚球运动员先假刺激一周、再真刺激一周的运动测试](../../library/tpbm/garcez-2025-boccia-fixed-order.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

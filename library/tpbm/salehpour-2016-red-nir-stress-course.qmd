@@ -1,0 +1,58 @@
+---
+title: "慢性轻度应激大鼠 630 与 810 nm 头皮照射三周"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Salehpour · 2016 · 动物**
+
+Therapeutic effects of 10-HzPulsed wave lasers in rat depression model: A comparison between near-infrared and red wavelengths.
+
+*Lasers in Surgery and Medicine* · [DOI: 10.1002/lsm.22542](https://doi.org/10.1002/lsm.22542) · [阅读全文](https://doi.org/10.1002/lsm.22542)
+
+阅读范围：正式版全文，核对论文 pp. 696–699、703 和图 1–3、表 1。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=salehpour-2016-red-nir-stress-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>雄性 Wistar 大鼠。造模后设红光、近红外、西酞普兰和应激无治疗，另有未应激参照。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1</a></dd></div>
+<div><dt>研究设计</dt><dd>分两波长光照和药物对照。图 1 分开造模、干预与行为测试。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1</a></dd></div>
+<div><dt>波长</dt><dd>630 nm 和 810 nm 分属两个独立照射组。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 pp. 696–697，Laser Treatment、图 1–2</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>两组都写 10 Hz 脉冲。方法同时列 50% 占空比和 2 ms，正文未给出可统一解释的时序定义。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 pp. 696–697，Laser Treatment、图 1–2</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛后前额区上方头皮正中，探头经水滴耦合接触。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 pp. 696–697，Laser Treatment、图 1–2</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>探头端红光 89 mW/cm²，近红外 562 mW/cm²。标称设备功率与探头端功率分别报告。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 pp. 696–697，Laser Treatment、图 1–2</a></dd></div>
+<div><dt>光斑</dt><dd>探头端直径 3 mm，光束面积 0.07 cm²。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 pp. 696–697，Laser Treatment、图 1–2</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>光照每周 4 次，持续 3 周。结论直接报告 12 次方案。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 p. 703，Conclusion 直接报告方案 12 次</a></dd></div>
+<div><dt>剂量</dt><dd>按透射实验估算两组前额皮层表面每次 1.18 ± 0.01 J/cm²。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 pp. 698–699，Transmission Measurements、表 1</a></dd></div>
+<div><dt>对照怎么做</dt><dd>有应激未治疗、西酞普兰及未应激参照。频闪光属于应激造模的一环。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1</a></dd></div>
+<div><dt>观察指标</dt><dd>强迫游泳、高架十字迷宫、血糖及血清皮质醇。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 pp. 698–699，Forced Swimming Test、图 3</a></dd></div>
+<div><dt>测量时间</dt><dd>3 周照射阶段。药物组 21 个连续用药日，独立于光刺激日程。<br><a href="https://doi.org/10.1002/lsm.22542" target="_blank" rel="noopener">正式版 pp. 696–697，Experimental Design、Citalopram Treatment 与图 1</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 3a 的不动时间较应激无治疗组，810 nm 与西酞普兰均下降（p < 0.05），630 nm 比较未达显著（p = 0.169）。（[正式版 pp. 698–699，Forced Swimming Test、图 3](https://doi.org/10.1002/lsm.22542)）
+
+## 对实验设计有什么用
+
+剂量比较应明确探头端与估算皮层表面。论文同时报告透射率和行为结果，可分别核对波长、能量和读数。
+
+## 接着读
+
+- [波长和脉冲怎么选？](../../research/questions/wavelength-pulse.qmd)
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+- [抑郁分数下降，怎样判断照光的额外作用？](../../research/questions/depression-controls.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="salehpour-2016-red-nir-stress-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)
