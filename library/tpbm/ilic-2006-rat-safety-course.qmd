@@ -1,0 +1,58 @@
+---
+title: "完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Ilic · 2006 · 动物**
+
+Effects of power densities, continuous and pulse frequencies, and number of sessions of low-level laser therapy on intact rat brain.
+
+*Photomedicine and Laser Surgery* · [DOI: 10.1089/pho.2006.24.458](https://doi.org/10.1089/pho.2006.24.458) · [阅读全文](https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain)
+
+阅读范围：作者存档的正式版全文，核对 pp. 459–465 与图 5–6。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=ilic-2006-rat-safety-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>2–3 月龄雄性 Sprague–Dawley 大鼠。Study 3 对照 3 只，四个照射组各 8 只。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Study%203%20consisted%20of%20a%20total%20of%2035%20rats" target="_blank" rel="noopener">正式版 p. 459｜Study 3 分组与 28 天随访</a></dd></div>
+<div><dt>研究设计</dt><dd>Study 1 为单剂量随访，Study 2 单列较高剂量及模式，Study 3 比较连续五天的低剂量重复照射。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Experimental%20procedure%20and%20laser%20irradiation" target="_blank" rel="noopener">正式版 p. 459｜Methods / Experimental procedure 与 Study 3 分组</a></dd></div>
+<div><dt>波长</dt><dd>808 nm GaAlAs 激光。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Experimental%20procedure%20and%20laser%20irradiation" target="_blank" rel="noopener">正式版 p. 459｜Methods / Experimental procedure 与 Study 3 分组</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>Study 3 分连续和 70 Hz 脉冲两种。原文未在该组的方法中给出可核实的占空比。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Experimental%20procedure%20and%20laser%20irradiation" target="_blank" rel="noopener">正式版 p. 459｜Methods / Experimental procedure 与 Study 3 分组</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛后在头部顶区照射。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Experimental%20procedure%20and%20laser%20irradiation" target="_blank" rel="noopener">正式版 p. 459｜Methods / Experimental procedure 与 Study 3 分组</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>Study 3 为 7.5 或 75 mW/cm²。基于皮肤颅骨透射与光束扩散估算，属于脑表面剂量。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Experimental%20procedure%20and%20laser%20irradiation" target="_blank" rel="noopener">正式版 p. 459｜Methods / Experimental procedure 与 Study 3 分组</a></dd></div>
+<div><dt>光斑</dt><dd>Study 3 光纤探头直径 2 mm。Study 2b 改用 3.5 mm 探头。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Experimental%20procedure%20and%20laser%20irradiation" target="_blank" rel="noopener">正式版 p. 459｜Methods / Experimental procedure 与 Study 3 分组</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每次 2 分钟。Study 3 图 6 给出连续五次。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=five%20consecutive%20doses" target="_blank" rel="noopener">正式版 pp. 463、465｜Study 3 Results、图 6 与五次照射</a></dd></div>
+<div><dt>剂量</dt><dd>Study 3 为 0.9 或 9 J/cm²。原文在方法中给出按估算辐照度配对的能量密度。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Experimental%20procedure%20and%20laser%20irradiation" target="_blank" rel="noopener">正式版 p. 459｜Methods / Experimental procedure 与 Study 3 分组</a></dd></div>
+<div><dt>对照怎么做</dt><dd>Study 3 设未照射对照，未分列对照出勤。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Study%203%20consisted%20of%20a%20total%20of%2035%20rats" target="_blank" rel="noopener">正式版 p. 459｜Study 3 分组与 28 天随访</a></dd></div>
+<div><dt>观察指标</dt><dd>神经功能评分及组织学。图 6 比较 Study 3 的分组皮层切片。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=five%20consecutive%20doses" target="_blank" rel="noopener">正式版 pp. 463、465｜Study 3 Results、图 6 与五次照射</a></dd></div>
+<div><dt>测量时间</dt><dd>Study 3 连续五天重复照射，随访 28 天。其他实验的测量时间在各自条件中定义。<br><a href="https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Study%203%20consisted%20of%20a%20total%20of%2035%20rats" target="_blank" rel="noopener">正式版 p. 459｜Study 3 分组与 28 天随访</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 6 并列未照射对照与 7.5、75 mW/cm² 的连续或脉冲重复照射组。作者未观察到组间明显组织学改变，神经功能结果正文报告、未展示读数。图 5 的高剂量连续光皮层损伤来自另外的实验。（[正式版 pp. 463、465｜Study 3 Results、图 6 与五次照射](https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=five%20consecutive%20doses)）
+
+## 对实验设计有什么用
+
+比较热效应时保留照射模式、估算剂量所在平面及探头直径。图 5 的损伤条件与图 6 的五日疗程分别判读。
+
+## 接着读
+
+- [波长和脉冲怎么选？](../../research/questions/wavelength-pulse.qmd)
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="ilic-2006-rat-safety-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

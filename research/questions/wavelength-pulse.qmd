@@ -110,6 +110,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/berman-2017-dementia-helmet.qmd) · [结果 · 样本与探索性统计](https://pmc.ncbi.nlm.nih.gov/articles/PMC5459322/#:~:text=Any%20statistical%20analysis%20of%20a%20small%20pilot%20study)
 
+### Ilic · 2006：完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较
+
+图 6 并列未照射对照与 7.5、75 mW/cm² 的连续或脉冲重复照射组。作者未观察到组间明显组织学改变，神经功能结果正文报告、未展示读数。图 5 的高剂量连续光皮层损伤来自另外的实验。
+
+[研究参数与结果](../../library/tpbm/ilic-2006-rat-safety-course.qmd) · [正式版 pp. 463、465｜Study 3 Results、图 6 与五次照射](https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=five%20consecutive%20doses)
+
 ## 做实验时看什么
 
 - 波长、波形、峰值功率、平均功率、占空比和总能量分别记录；只写“40 Hz”不够。
@@ -136,5 +142,6 @@ toc: true
 - [Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？](../../library/tpbm/stevens-2024-transmitted-dose.qmd)
 - [Oron · 2006：照光后功能改善，梗死体积一定缩小吗？](../../library/tpbm/oron-2006-stroke-function.qmd)
 - [Berman · 2017：Berman 2017｜小样本里，认知分数提高说明什么？](../../library/tpbm/berman-2017-dementia-helmet.qmd)
+- [Ilic · 2006：完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较](../../library/tpbm/ilic-2006-rat-safety-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

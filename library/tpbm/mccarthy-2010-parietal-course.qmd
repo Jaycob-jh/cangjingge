@@ -1,0 +1,57 @@
+---
+title: "双侧顶区 808 nm 照射一次或三次后的大鼠长期组织学"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**McCarthy · 2010 · 动物**
+
+Long-term safety of single and multiple infrared transcranial laser treatments in Sprague-Dawley rats.
+
+*Photomedicine and Laser Surgery* · [DOI: 10.1089/pho.2009.2581](https://doi.org/10.1089/pho.2009.2581) · [阅读全文](https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats)
+
+阅读范围：作者存档的正式版全文，核对方法、表 1–4 与结果。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=mccarthy-2010-parietal-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>180 只健康 Sprague–Dawley 大鼠，按性别和处理随机分成 A–F 六组，各 30 只。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Study%20design" target="_blank" rel="noopener">正式版 p. 664｜试验设计与表 1</a></dd></div>
+<div><dt>研究设计</dt><dd>A/B 为三日假刺激，C/D 为单日照射，E/F 为三日照射。每对组分别对应雄性和雌性。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Study%20design" target="_blank" rel="noopener">正式版 p. 664｜试验设计与表 1</a></dd></div>
+<div><dt>波长</dt><dd>808 ± 10 nm 连续近红外激光。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Previous%20transmission" target="_blank" rel="noopener">正式版 pp. 663–664｜装置、头皮标称剂量与既往透射估算</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Previous%20transmission" target="_blank" rel="noopener">正式版 pp. 663–664｜装置、头皮标称剂量与既往透射估算</a></dd></div>
+<div><dt>照射位置</dt><dd>接触头皮，先右顶区，再左顶区。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Experimental%20procedure%20and%20transcranial%20laser%20therapy" target="_blank" rel="noopener">正式版 p. 664｜双侧依次照射与两侧间隔</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>每点头皮标称 2,230 mW/cm²。皮层表面 10 mW/cm²，依据既往透射数据估计。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Previous%20transmission" target="_blank" rel="noopener">正式版 pp. 663–664｜装置、头皮标称剂量与既往透射估算</a></dd></div>
+<div><dt>光斑</dt><dd>探头标称直径 2 mm。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Previous%20transmission" target="_blank" rel="noopener">正式版 pp. 663–664｜装置、头皮标称剂量与既往透射估算</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>单侧 2 分钟。左右两侧至少间隔 5 分钟。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Experimental%20procedure%20and%20transcranial%20laser%20therapy" target="_blank" rel="noopener">正式版 p. 664｜双侧依次照射与两侧间隔</a></dd></div>
+<div><dt>剂量</dt><dd>每点头皮标称 268 J/cm²。皮层表面对应标称 1.2 J/cm²。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Previous%20transmission" target="_blank" rel="noopener">正式版 pp. 663–664｜装置、头皮标称剂量与既往透射估算</a></dd></div>
+<div><dt>对照怎么做</dt><dd>A/B 组在第 1、3、5 天接受同样的麻醉与备皮流程，表 1 标记无出光。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Study%20design" target="_blank" rel="noopener">正式版 p. 664｜试验设计与表 1</a></dd></div>
+<div><dt>观察指标</dt><dd>表 2–3 分性别报告血液学。表 4 比较脑及垂体组织学。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Histopathology" target="_blank" rel="noopener">正式版 pp. 665–666｜表 2–4，血液学及脑、垂体组织学</a></dd></div>
+<div><dt>测量时间</dt><dd>一年随访报告 163/180 完成研究。该数字是全样本随访完成数，未列逐只累计照射次数。<br><a href="https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=completed%20the%20study" target="_blank" rel="noopener">正式版 p. 665｜一年随访、提前终止与组织学样本</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 表 2–3 中各组血液学指标落在同龄实验室大鼠历史参考范围内。表 4 比较六组病理，作者未发现归因于照射的脑组织病变。C 组 1 只大鼠发现脑膜瘤，作者未据单例认定与照射有关。（[正式版 pp. 665–666｜表 2–4，血液学及脑、垂体组织学](https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Histopathology)）
+
+## 对实验设计有什么用
+
+该设计可区分单日与多日照射。头皮标称值和皮层估算值应分别比较，一年随访人数也与逐只照射完成次数分开。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="mccarthy-2010-parietal-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">65 篇论文</p>
+<p data-topic-count aria-live="polite">67 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -268,6 +268,14 @@
 </p>
 <p>卒中试验两组都用肢体神经肌肉电刺激，只切换经颅激光的开关。50 Hz 属于肢体电刺激。另有离体组织的光穿透观察。</p>
 </article>
+<article id="paper-7261c4164589d991a250" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10103-023-03922-y">Transcranial photobiomodulation therapy associated with cardiorespiratory rehabilitation in spastic subjects</a></h3>
+<p>2023 · Pinto AP; Lemos SL; de Almeida Fagundes A · Lasers in medical science</p>
+<p class="topic-doi">10.1007/s10103-023-03922-y</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-8688e664aa9bd0e4">查看文献详情</a> · <a href="../library/tpbm/pinto-2023-spasticity-rehab-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=pinto-2023-spasticity-rehab-course">加入对比</a>
+</p>
+</article>
 <article id="paper-464ac35e66443ec57765" class="topic-paper">
 <h3><a href="https://doi.org/10.3233/jad-220467">A Randomized, Double-Blind, and Sham-Controlled Trial of an Innovative Brain-Gut Photobiomodulation Therapy: Safety and Patient Compliance</a></h3>
 <p>2022 · Blivet G; Relano-Gines A; Wachtel M · Journal of Alzheimer&#x27;s disease : JAD</p>
@@ -519,6 +527,14 @@
 <a href="../library/record.html?id=paper-3dc6ce0842c6c0a8">查看文献详情</a> · <a href="../notes/posts/de-taboada-2011-amyloid-808.html">论文笔记</a> · <a href="../library/tpbm/de-taboada-2011-amyloid-808.html">参数与图表</a> · <a href="tpbm-compare.html?selected=de-taboada-2011-amyloid-808">加入对比</a>
 </p>
 </article>
+<article id="paper-9f2e0ba4341ef836f54f" class="topic-paper">
+<h3><a href="https://doi.org/10.1089/pho.2009.2581">Long-term safety of single and multiple infrared transcranial laser treatments in Sprague-Dawley rats.</a></h3>
+<p>2010 · McCarthy TJ; De Taboada L; Hildebrandt PK · Photomed Laser Surg</p>
+<p class="topic-doi">10.1089/pho.2009.2581</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-19cdf341e59296b7">查看文献详情</a> · <a href="../library/tpbm/mccarthy-2010-parietal-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=mccarthy-2010-parietal-course">加入对比</a>
+</p>
+</article>
 <article id="paper-e147c7b3411b12ca42fe" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/lsm.20938">Targeted increase in cerebral blood flow by transcranial near-infrared laser irradiation</a></h3>
 <p>2010 · Y. Uozumi; H. Nawashiro; S. Sato · Lasers Surg Med</p>
@@ -532,7 +548,7 @@
 <p>2006 · Ilic S; Leichliter S; Streeter J · Photomedicine and laser surgery</p>
 <p class="topic-doi">10.1089/pho.2006.24.458</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-c6a3e132bbe1fa97">查看文献详情</a>
+<a href="../library/record.html?id=paper-c6a3e132bbe1fa97">查看文献详情</a> · <a href="../library/tpbm/ilic-2006-rat-safety-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=ilic-2006-rat-safety-course">加入对比</a>
 </p>
 <p>研究考察功率密度和照射模式。作者将最高功率密度连续照射组的神经和组织损伤归因为热损伤。</p>
 </article>

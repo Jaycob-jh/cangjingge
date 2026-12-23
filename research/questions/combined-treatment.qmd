@@ -98,6 +98,12 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 
 [研究参数与结果](../../library/tpbm/paolillo-2023-stroke-course.qmd) · [正式版 §3.2 与表 3｜前后功能比较](https://www.researchgate.net/publication/366313780_THE_EFFECTS_OF_TRANSCRANIAL_LASER_PHOTOBIOMODULATION_AND_NEUROMUSCULAR_ELECTRICAL_STIMULATION_IN_THE_TREATMENT_OF_POST-STROKE_DYSFUNCTIONS#:~:text=Data%20pre%20and%20post-treatment)
 
+### Pinto · 2023：痉挛患者经颅照射联合心肺康复的分组与疗程
+
+作者论文表 8 比较两组基线至第 8、12 周的归一化股直肌 RMS 变化。表 9 比较双下肢差异。第 12 周较基线，真刺激组的等长及等张下蹲双侧差异都下降。两组运动耐量均有改善，结果应结合共同的康复干预和小样本解读。
+
+[研究参数与结果](../../library/tpbm/pinto-2023-spasticity-rehab-course.qmd) · [作者博士论文 §7、表 3、7–9 与图 12–15｜样本、心率变异性与肌电](https://repositorio.univap.br/server/api/core/bitstreams/8ac7df8d-db16-403b-9114-b78586bcd185/content#page=64)
+
 ## 做实验时看什么
 
 - 预先指定联合组与各单独干预组的直接比较。
@@ -119,5 +125,6 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 - [Horner · 2020：生酮干预合并头部与鼻内照射的单病例](../../library/tpbm/horner-2020-combined-course.qmd)
 - [Flora · 2024：阿片使用障碍康复中加入 8 周头盔照射](../../library/tpbm/flora-2024-opioid-course.qmd)
 - [Paolillo · 2023：卒中后头部激光联合患侧肢体电刺激](../../library/tpbm/paolillo-2023-stroke-course.qmd)
+- [Pinto · 2023：痉挛患者经颅照射联合心肺康复的分组与疗程](../../library/tpbm/pinto-2023-spasticity-rehab-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

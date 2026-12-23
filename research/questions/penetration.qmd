@@ -158,6 +158,18 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 
 [研究参数与结果](../../library/tpbm/chen-2013-rabbit-thermal-course.qmd) · [刊载页 101–102，图 2–3、§3.1–3.2｜温升与组织学](https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Brain%20temperature%20measurement)
 
+### McCarthy · 2010：双侧顶区 808 nm 照射一次或三次后的大鼠长期组织学
+
+表 2–3 中各组血液学指标落在同龄实验室大鼠历史参考范围内。表 4 比较六组病理，作者未发现归因于照射的脑组织病变。C 组 1 只大鼠发现脑膜瘤，作者未据单例认定与照射有关。
+
+[研究参数与结果](../../library/tpbm/mccarthy-2010-parietal-course.qmd) · [正式版 pp. 665–666｜表 2–4，血液学及脑、垂体组织学](https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Histopathology)
+
+### Ilic · 2006：完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较
+
+图 6 并列未照射对照与 7.5、75 mW/cm² 的连续或脉冲重复照射组。作者未观察到组间明显组织学改变，神经功能结果正文报告、未展示读数。图 5 的高剂量连续光皮层损伤来自另外的实验。
+
+[研究参数与结果](../../library/tpbm/ilic-2006-rat-safety-course.qmd) · [正式版 pp. 463、465｜Study 3 Results、图 6 与五次照射](https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=five%20consecutive%20doses)
+
 ## 做实验时看什么
 
 - 头皮剂量、模型预测的脑内剂量和实测脑信号分别保存。
@@ -190,5 +202,7 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 - [Salehpour · 2018：老龄小鼠连续两周照射的实验方案](../../library/tpbm/salehpour-2018-jove-course.qmd)
 - [Chen · 2024：重复闭合性头伤大鼠的 20 天照射](../../library/tpbm/chen-2024-rchi-course.qmd)
 - [Chen · 2013：兔皮层测温与同日三次照射后的组织学](../../library/tpbm/chen-2013-rabbit-thermal-course.qmd)
+- [McCarthy · 2010：双侧顶区 808 nm 照射一次或三次后的大鼠长期组织学](../../library/tpbm/mccarthy-2010-parietal-course.qmd)
+- [Ilic · 2006：完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较](../../library/tpbm/ilic-2006-rat-safety-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

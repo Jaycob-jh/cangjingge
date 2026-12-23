@@ -16,8 +16,12 @@ def inventory(base,courses,decisions=None):
         repeated=any(any(float(n)>1 for n in re.findall(r'\d+(?:\.\d+)?',str(e['value']))) for e in counts)
         status='has_reviewed_course_records' if arms else 'needs_original_course_review' if repeated else 'no_multiple_session_clue'
         decision=decisions.get(p['id'])
-        if not arms and decision and decision.get('status') in {'crossover_visits_not_course','outside_cranial_scope'}:
-            status=decision['status']
+        if decision:
+            decision_status=decision.get('status')
+            if decision_status=='needs_original_course_review':
+                status=decision_status
+            elif not arms and decision_status in {'crossover_visits_not_course','outside_cranial_scope'}:
+                status=decision_status
         rows.append(dict(pmid=p['id'],doi=p.get('doi',''),title=p['title'],status=status,multiple_session_clue=repeated,
                          original_counts=counts,reviewed_arm_ids=[a['id'] for a in arms],
                          review_decision=decision,

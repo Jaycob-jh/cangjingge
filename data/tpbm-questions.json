@@ -22,7 +22,8 @@
       "wu-2012-tbi-wavelengths",
       "stevens-2024-transmitted-dose",
       "oron-2006-stroke-function",
-      "berman-2017-dementia-helmet"
+      "berman-2017-dementia-helmet",
+      "ilic-2006-rat-safety-course"
     ],
     "evidence": [
       {
@@ -172,6 +173,14 @@
         "sources": [
           "a"
         ]
+      },
+      {
+        "study": "ilic-2006-rat-safety-course",
+        "heading": "完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较",
+        "text": "图 6 并列未照射对照与 7.5、75 mW/cm² 的连续或脉冲重复照射组。作者未观察到组间明显组织学改变，神经功能结果正文报告、未展示读数。图 5 的高剂量连续光皮层损伤来自另外的实验。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -206,7 +215,9 @@
       "zaizar-2023-fear",
       "paolillo-2023-stroke-course",
       "chen-2013-rabbit-thermal-course",
-      "shirokov-2025-gbm-course"
+      "shirokov-2025-gbm-course",
+      "mccarthy-2010-parietal-course",
+      "ilic-2006-rat-safety-course"
     ],
     "evidence": [
       {
@@ -372,6 +383,22 @@
         "study": "shirokov-2025-gbm-course",
         "heading": "成年与老龄胶质母细胞瘤大鼠的 14 天照射",
         "text": "图 1c、1e 显示，在 6 月龄肿瘤大鼠中，照射组的肿瘤体积更小且生存改善；24 月龄组未观察到相同改善。图 2d–e 单列健康动物的一次照射引流试验。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "mccarthy-2010-parietal-course",
+        "heading": "双侧顶区 808 nm 照射一次或三次后的大鼠长期组织学",
+        "text": "表 2–3 中各组血液学指标落在同龄实验室大鼠历史参考范围内。表 4 比较六组病理，作者未发现归因于照射的脑组织病变。C 组 1 只大鼠发现脑膜瘤，作者未据单例认定与照射有关。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "ilic-2006-rat-safety-course",
+        "heading": "完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较",
+        "text": "图 6 并列未照射对照与 7.5、75 mW/cm² 的连续或脉冲重复照射组。作者未观察到组间明显组织学改变，神经功能结果正文报告、未展示读数。图 5 的高剂量连续光皮层损伤来自另外的实验。",
         "sources": [
           "r"
         ]
@@ -1012,7 +1039,8 @@
       "flora-2024-opioid-course",
       "odonnell-2021-bipolar-course",
       "kerppers-2020-945nm-course",
-      "wang-2023-gad-820-course"
+      "wang-2023-gad-820-course",
+      "pinto-2023-spasticity-rehab-course"
     ],
     "evidence": [
       {
@@ -1332,6 +1360,14 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "pinto-2023-spasticity-rehab-course",
+        "heading": "痉挛患者经颅照射联合心肺康复的分组与疗程",
+        "text": "作者论文表 8 比较两组基线至第 8、12 周的归一化股直肌 RMS 变化。表 9 比较双下肢差异。第 12 周较基线，真刺激组的等长及等张下蹲双侧差异都下降。两组运动耐量均有改善，结果应结合共同的康复干预和小样本解读。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1369,7 +1405,9 @@
       "athari-2026-dose-synaptic-memory",
       "salehpour-2018-jove-course",
       "chen-2024-rchi-course",
-      "chen-2013-rabbit-thermal-course"
+      "chen-2013-rabbit-thermal-course",
+      "mccarthy-2010-parietal-course",
+      "ilic-2006-rat-safety-course"
     ],
     "evidence": [
       {
@@ -1580,6 +1618,22 @@
         "study": "chen-2013-rabbit-thermal-course",
         "heading": "兔皮层测温与同日三次照射后的组织学",
         "text": "图 2 的连续光测温中，估算皮层 55.6 mW/cm² 未观察到升温，111.1 mW/cm² 平均升约 0.5 °C。作者认为脉冲测温可能受探头干扰。图 3 对两个三次照射组的代表性切片未见明显坏死或神经细胞损伤。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "mccarthy-2010-parietal-course",
+        "heading": "双侧顶区 808 nm 照射一次或三次后的大鼠长期组织学",
+        "text": "表 2–3 中各组血液学指标落在同龄实验室大鼠历史参考范围内。表 4 比较六组病理，作者未发现归因于照射的脑组织病变。C 组 1 只大鼠发现脑膜瘤，作者未据单例认定与照射有关。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "ilic-2006-rat-safety-course",
+        "heading": "完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较",
+        "text": "图 6 并列未照射对照与 7.5、75 mW/cm² 的连续或脉冲重复照射组。作者未观察到组间明显组织学改变，神经功能结果正文报告、未展示读数。图 5 的高剂量连续光皮层损伤来自另外的实验。",
         "sources": [
           "r"
         ]
@@ -2057,7 +2111,8 @@
       "salehpour-2019-multimodal-course",
       "horner-2020-combined-course",
       "flora-2024-opioid-course",
-      "paolillo-2023-stroke-course"
+      "paolillo-2023-stroke-course",
+      "pinto-2023-spasticity-rehab-course"
     ],
     "evidence": [
       {
@@ -2176,6 +2231,14 @@
         "study": "paolillo-2023-stroke-course",
         "heading": "卒中后头部激光联合患侧肢体电刺激",
         "text": "图 4A 报告照射即刻头皮部分测点升温；表 3 报告真光联合组转移积木数增加。皮肤温度与脑内温度是不同测量。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "pinto-2023-spasticity-rehab-course",
+        "heading": "痉挛患者经颅照射联合心肺康复的分组与疗程",
+        "text": "作者论文表 8 比较两组基线至第 8、12 周的归一化股直肌 RMS 变化。表 9 比较双下肢差异。第 12 周较基线，真刺激组的等长及等张下蹲双侧差异都下降。两组运动耐量均有改善，结果应结合共同的康复干预和小样本解读。",
         "sources": [
           "r"
         ]

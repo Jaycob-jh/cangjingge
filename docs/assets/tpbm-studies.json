@@ -14088,6 +14088,303 @@
         }
       ],
       "interpretation": "研究给出每日分段时序、各组完成疗程与完成随访人数，可用于设计出勤记录和明确主要量表终点。"
+    },
+    {
+      "id": "mccarthy-2010-parietal-course",
+      "short": "McCarthy · 2010",
+      "year": 2010,
+      "title": "Long-term safety of single and multiple infrared transcranial laser treatments in Sprague-Dawley rats.",
+      "title_zh": "双侧顶区 808 nm 照射一次或三次后的大鼠长期组织学",
+      "doi": "10.1089/pho.2009.2581",
+      "fulltext": "https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats",
+      "journal": "Photomedicine and Laser Surgery",
+      "kind": "动物",
+      "questions": [
+        "penetration",
+        "heat-control"
+      ],
+      "measures": [
+        "血液学",
+        "脑与垂体组织学"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "连续光",
+      "reading": "作者存档的正式版全文，核对方法、表 1–4 与结果",
+      "sources": {
+        "m": {
+          "label": "正式版 p. 664｜试验设计与表 1",
+          "url": "https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Study%20design"
+        },
+        "d": {
+          "label": "正式版 pp. 663–664｜装置、头皮标称剂量与既往透射估算",
+          "url": "https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Previous%20transmission"
+        },
+        "t": {
+          "label": "正式版 p. 664｜双侧依次照射与两侧间隔",
+          "url": "https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Experimental%20procedure%20and%20transcranial%20laser%20therapy"
+        },
+        "c": {
+          "label": "正式版 p. 665｜一年随访、提前终止与组织学样本",
+          "url": "https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=completed%20the%20study"
+        },
+        "r": {
+          "label": "正式版 pp. 665–666｜表 2–4，血液学及脑、垂体组织学",
+          "url": "https://www.researchgate.net/publication/47509002_Long-Term_Safety_of_Single_and_Multiple_Infrared_Transcranial_Laser_Treatments_in_Sprague-Dawley_Rats#:~:text=Histopathology"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "180 只健康 Sprague–Dawley 大鼠，按性别和处理随机分成 A–F 六组，各 30 只。",
+          "source": "m"
+        },
+        "design": {
+          "value": "A/B 为三日假刺激，C/D 为单日照射，E/F 为三日照射。每对组分别对应雄性和雌性。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "808 ± 10 nm 连续近红外激光。",
+          "source": "d"
+        },
+        "target": {
+          "value": "接触头皮，先右顶区，再左顶区。",
+          "source": "t"
+        },
+        "irradiance": {
+          "value": "每点头皮标称 2,230 mW/cm²。皮层表面 10 mW/cm²，依据既往透射数据估计。",
+          "source": "d"
+        },
+        "spot": {
+          "value": "探头标称直径 2 mm。",
+          "source": "d"
+        },
+        "duration": {
+          "value": "单侧 2 分钟。左右两侧至少间隔 5 分钟。",
+          "source": "t"
+        },
+        "dose": {
+          "value": "每点头皮标称 268 J/cm²。皮层表面对应标称 1.2 J/cm²。",
+          "source": "d"
+        },
+        "control": {
+          "value": "A/B 组在第 1、3、5 天接受同样的麻醉与备皮流程，表 1 标记无出光。",
+          "source": "m"
+        },
+        "timing": {
+          "value": "一年随访报告 163/180 完成研究。该数字是全样本随访完成数，未列逐只累计照射次数。",
+          "source": "c"
+        },
+        "readout": {
+          "value": "表 2–3 分性别报告血液学。表 4 比较脑及垂体组织学。",
+          "source": "r"
+        },
+        "mode": {
+          "value": "连续光。",
+          "source": "d"
+        }
+      },
+      "results": [
+        {
+          "text": "表 2–3 中各组血液学指标落在同龄实验室大鼠历史参考范围内。表 4 比较六组病理，作者未发现归因于照射的脑组织病变。C 组 1 只大鼠发现脑膜瘤，作者未据单例认定与照射有关。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "该设计可区分单日与多日照射。头皮标称值和皮层估算值应分别比较，一年随访人数也与逐只照射完成次数分开。"
+    },
+    {
+      "id": "ilic-2006-rat-safety-course",
+      "short": "Ilic · 2006",
+      "year": 2006,
+      "title": "Effects of power densities, continuous and pulse frequencies, and number of sessions of low-level laser therapy on intact rat brain.",
+      "title_zh": "完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较",
+      "doi": "10.1089/pho.2006.24.458",
+      "fulltext": "https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain",
+      "journal": "Photomedicine and Laser Surgery",
+      "kind": "动物",
+      "questions": [
+        "heat-control",
+        "penetration",
+        "wavelength-pulse"
+      ],
+      "measures": [
+        "神经功能评分",
+        "皮层组织学"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "连续与脉冲",
+      "reading": "作者存档的正式版全文，核对 pp. 459–465 与图 5–6",
+      "sources": {
+        "m": {
+          "label": "正式版 p. 459｜Methods / Experimental procedure 与 Study 3 分组",
+          "url": "https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Experimental%20procedure%20and%20laser%20irradiation"
+        },
+        "s": {
+          "label": "正式版 p. 459｜Study 3 分组与 28 天随访",
+          "url": "https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=Study%203%20consisted%20of%20a%20total%20of%2035%20rats"
+        },
+        "a": {
+          "label": "正式版 pp. 463–464、图 5｜高剂量独立实验和热损伤",
+          "url": "https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=FIG.%205.%20Study%202b."
+        },
+        "r": {
+          "label": "正式版 pp. 463、465｜Study 3 Results、图 6 与五次照射",
+          "url": "https://www.researchgate.net/publication/6847198_Effects_of_Power_Densities_Continuous_and_Pulse_Frequencies_and_Number_of_Sessions_of_Low-Level_Laser_Therapy_on_Intact_Rat_Brain#:~:text=five%20consecutive%20doses"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "2–3 月龄雄性 Sprague–Dawley 大鼠。Study 3 对照 3 只，四个照射组各 8 只。",
+          "source": "s"
+        },
+        "design": {
+          "value": "Study 1 为单剂量随访，Study 2 单列较高剂量及模式，Study 3 比较连续五天的低剂量重复照射。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "808 nm GaAlAs 激光。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "Study 3 分连续和 70 Hz 脉冲两种。原文未在该组的方法中给出可核实的占空比。",
+          "source": "m"
+        },
+        "target": {
+          "value": "剃毛后在头部顶区照射。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "Study 3 为 7.5 或 75 mW/cm²。基于皮肤颅骨透射与光束扩散估算，属于脑表面剂量。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "Study 3 光纤探头直径 2 mm。Study 2b 改用 3.5 mm 探头。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每次 2 分钟。Study 3 图 6 给出连续五次。",
+          "source": "r"
+        },
+        "dose": {
+          "value": "Study 3 为 0.9 或 9 J/cm²。原文在方法中给出按估算辐照度配对的能量密度。",
+          "source": "m"
+        },
+        "control": {
+          "value": "Study 3 设未照射对照，未分列对照出勤。",
+          "source": "s"
+        },
+        "readout": {
+          "value": "神经功能评分及组织学。图 6 比较 Study 3 的分组皮层切片。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "Study 3 连续五天重复照射，随访 28 天。其他实验的测量时间在各自条件中定义。",
+          "source": "s"
+        }
+      },
+      "results": [
+        {
+          "text": "图 6 并列未照射对照与 7.5、75 mW/cm² 的连续或脉冲重复照射组。作者未观察到组间明显组织学改变，神经功能结果正文报告、未展示读数。图 5 的高剂量连续光皮层损伤来自另外的实验。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "比较热效应时保留照射模式、估算剂量所在平面及探头直径。图 5 的损伤条件与图 6 的五日疗程分别判读。"
+    },
+    {
+      "id": "pinto-2023-spasticity-rehab-course",
+      "short": "Pinto · 2023",
+      "year": 2023,
+      "title": "Transcranial photobiomodulation therapy associated with cardiorespiratory rehabilitation in spastic subjects.",
+      "title_zh": "痉挛患者经颅照射联合心肺康复的分组与疗程",
+      "doi": "10.1007/s10103-023-03922-y",
+      "fulltext": "https://repositorio.univap.br/server/api/core/bitstreams/8ac7df8d-db16-403b-9114-b78586bcd185/content",
+      "journal": "Lasers in Medical Science",
+      "kind": "患者",
+      "questions": [
+        "repeated-clinical",
+        "combined-treatment"
+      ],
+      "measures": [
+        "心率变异性",
+        "表面肌电",
+        "运动耐量"
+      ],
+      "wavelengths": [],
+      "mode_filter": "未明确",
+      "reading": "作者博士论文全文及期刊正式版摘要，期刊正文待补",
+      "sources": {
+        "m": {
+          "label": "作者博士论文 §6.9、表 2、图 4｜印刷 pp. 51–52，方案与头皮位置",
+          "url": "https://repositorio.univap.br/server/api/core/bitstreams/8ac7df8d-db16-403b-9114-b78586bcd185/content#page=51"
+        },
+        "j": {
+          "label": "期刊正式版摘要｜分组、设备与评估时间",
+          "url": "https://link.springer.com/article/10.1007/s10103-023-03922-y#Abs1"
+        },
+        "r": {
+          "label": "作者博士论文 §7、表 3、7–9 与图 12–15｜样本、心率变异性与肌电",
+          "url": "https://repositorio.univap.br/server/api/core/bitstreams/8ac7df8d-db16-403b-9114-b78586bcd185/content#page=64"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "痉挛患者 15 人，真刺激加康复 8 人，关灯加康复 7 人。",
+          "source": "j"
+        },
+        "design": {
+          "value": "两组执行相同的心肺康复，每次先在静息阶段做真刺激或关灯操作。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "期刊摘要写 680/808 nm、三枚激光器。作者博士论文表 2 写 660/808 nm、六枚激光器。波长和器件数量待期刊全文核对后纳入筛选。",
+          "source": "m"
+        },
+        "target": {
+          "value": "按 10–20 系统依次在 F7、Fpz、F8 操作。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "两组康复计划为每周 2 次，持续 12 周，每次康复 1 小时。光照发生在康复开头静息阶段。",
+          "source": "m"
+        },
+        "control": {
+          "value": "假刺激保留设备声音，关闭出光。两组均做有氧与下肢力量训练。",
+          "source": "m"
+        },
+        "timing": {
+          "value": "在第 8 周和第 12 周评估，原文公开材料未列逐人照射出勤。",
+          "source": "j"
+        },
+        "readout": {
+          "value": "运动耐量、心率变异性与股直肌表面肌电。",
+          "source": "r"
+        },
+        "mode": {
+          "value": "公开材料未明确说明连续或脉冲。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "先按各版本独立记录。论文摘要的 100 mW/激光器和博士论文表 2 的功率密度属于不同指标。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "博士论文表 2 报告每束激光的光斑面积。因为设备描述跨版本有差异，未纳入数值筛选。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "两份材料都写 36 J。递送点位与能量的对应需以期刊方法核对。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "作者论文表 8 比较两组基线至第 8、12 周的归一化股直肌 RMS 变化。表 9 比较双下肢差异。第 12 周较基线，真刺激组的等长及等张下蹲双侧差异都下降。两组运动耐量均有改善，结果应结合共同的康复干预和小样本解读。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "跨来源冲突集中在硬件描述。相符的组别、位置、治疗与评估阶段可以复用，光学值需与最终报告核对。"
     }
   ],
   "question_titles": {
