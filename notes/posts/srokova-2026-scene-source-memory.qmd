@@ -1,0 +1,23 @@
+---
+title: "Monier 2026｜记得见过，和记得在哪里见过"
+date: 2026-12-23
+doi: "10.1093/cercor/bhag124"
+categories: [fMRI 脑网络]
+subtitle: "原文发表于 2026 年"
+---
+
+**阅读范围**　2026-09-01 在线。读正式版全文方法、图 11、表 12 和补表 S6 的索引。 PMID 42691502。
+
+## 怎么做
+
+任务 fMRI 纳入 24 名年轻和 27 名老年成人。先学习词与物体或场景图片的配对，随后区分词是否见过、当时配的是场景还是物体。以心理生理交互（PPI）估计两类成功提取试次中的任务相关连接。
+
+## 结果怎么读
+
+表 12 的场景提取分析中，场景相关的内侧顶叶区（MPA）与左额中回连接同来源记忆的关系受年龄组影响（交互校正 p = 0.018）。图 11 的分组分析中，年轻组检测到正相关，老年组未检测到。研究没有光照干预。
+
+## 对实验设计有什么用
+
+人类照光实验可以把物项识别和场景来源记忆分开，分别分析编码和提取。预先指定脑区及年龄交互，避免把观察到的连接当作刺激的作用机制。
+
+[期刊原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13541281/) · [图表与结果](https://pmc.ncbi.nlm.nih.gov/articles/PMC13541281/pdf/#page=15) · [所属导读](../issues/2026-12-23-spatial-memory-strategy.qmd) · [当天推荐](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-23) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/srokova-2026-scene-source-memory.qmd)

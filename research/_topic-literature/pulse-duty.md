@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="pulse-duty"></div>
 <section class="topic-bibliography" aria-label="脉冲频率与占空比相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">38 篇论文</p>
+<p data-topic-count aria-live="polite">40 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -66,6 +66,14 @@
 <a href="../library/record.html?id=paper-8965439d0ad1d212">查看文献详情</a> · <a href="../notes/posts/athari-2026-dose-synaptic-memory.html">论文笔记</a> · <a href="../library/tpbm/athari-2026-dose-synaptic-memory.html">参数与图表</a> · <a href="tpbm-compare.html?selected=athari-2026-dose-synaptic-memory">加入对比</a>
 </p>
 <p>大鼠剂量比较：8/16/32 J/cm² 指估算皮层剂量；没有睡眠终点。</p>
+</article>
+<article id="paper-a7812b5a208e10fec265" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.physbeh.2025.115135">Photobiomodulation enhances cognitive function in aging rats and modulates cytochrome c oxidase activity and c-Fos expression in memory-related circuits</a></h3>
+<p>2026 · Rodríguez-Fernández L; Zorzo C; Gutiérrez-Menéndez A · Physiology &amp; behavior</p>
+<p class="topic-doi">10.1016/j.physbeh.2025.115135</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-e189f6935c82995a">查看文献详情</a> · <a href="../notes/posts/rodriguez-fernandez-2026-aging-reversal.html">论文笔记</a> · <a href="../library/tpbm/rodriguez-fernandez-2026-aging-reversal.html">参数与图表</a> · <a href="tpbm-compare.html?selected=rodriguez-fernandez-2026-aging-reversal">加入对比</a>
+</p>
 </article>
 <article id="paper-bc0050d499d3ff4ed71c" class="topic-paper">
 <h3><a href="https://doi.org/10.1101/2025.05.26.656199">Pulsed forehead photobiomodulation alters EEG power independent of pulsation frequency entrainment</a></h3>
@@ -204,6 +212,14 @@
 <p class="topic-doi">10.3233/jad-220467</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-1050208c5d7fe57a">查看文献详情</a> · <a href="../notes/posts/blivet-2022-head-abdomen.html">论文笔记</a> · <a href="../library/tpbm/blivet-2022-head-abdomen.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blivet-2022-head-abdomen">加入对比</a>
+</p>
+</article>
+<article id="paper-a8914dbb35682f830219" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.physbeh.2020.113291">Photobiomodulation effects on active brain networks during a spatial memory task</a></h3>
+<p>2021 · Gutiérrez-Menéndez A; Cid-Duarte S; Banqueri M · Physiology &amp; behavior</p>
+<p class="topic-doi">10.1016/j.physbeh.2020.113291</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-26be52d3da265ab0">查看文献详情</a> · <a href="../notes/posts/gutierrez-menendez-2021-reversal.html">论文笔记</a> · <a href="../library/tpbm/gutierrez-menendez-2021-reversal.html">参数与图表</a> · <a href="tpbm-compare.html?selected=gutierrez-menendez-2021-reversal">加入对比</a>
 </p>
 </article>
 <article id="paper-18dc2d640401cbed4b61" class="topic-paper">

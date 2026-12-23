@@ -2367,5 +2367,71 @@
       "固定取材区域和时间，分开报告染色、蛋白、行为与神经活动。",
       "同时测到多类指标变化时，另做因果检验。"
     ]
+  },
+  {
+    "id": "spatial-memory-strategy",
+    "title": "照光后更快找到平台，是记住了位置，还是换了搜索策略？",
+    "intro": "把学习阶段的路径、撤台后的记忆与换位后的策略拆开。",
+    "answer": "训练得更快后，撤掉平台测原位置停留。再把平台移开，测新旧位置选择。组间直接比较这些表现，同时报告速度。",
+    "studies": [
+      "gutierrez-menendez-2021-reversal",
+      "rodriguez-fernandez-2026-aging-reversal",
+      "jara-2026-samp8-spatial-memory"
+    ],
+    "evidence": [
+      {
+        "study": "gutierrez-menendez-2021-reversal",
+        "heading": "Gutiérrez-Menéndez 2021｜换了平台，两组都找得到吗？",
+        "text": "图 2B–C：换位后两组各自更偏向新目标象限，无光 p < 0.035、照光 p = 0.036。",
+        "sources": [
+          "f"
+        ]
+      },
+      {
+        "study": "gutierrez-menendez-2021-reversal",
+        "heading": "Gutiérrez-Menéndez 2021｜换了平台，两组都找得到吗？",
+        "text": "图 3B：做任务的照光组 CA1 的 CCO 活性低于任务对照（p = 0.005）。",
+        "sources": [
+          "c"
+        ]
+      },
+      {
+        "study": "rodriguez-fernandez-2026-aging-reversal",
+        "heading": "Rodríguez-Fernández 2026｜撤掉平台后看它往哪找",
+        "text": "图 4：换位当天照光组偏向新目标区（p ≤ 0.001），关灯组组内 p = 0.085。图内两项检验都在各自组内。",
+        "sources": [
+          "f"
+        ]
+      },
+      {
+        "study": "rodriguez-fernandez-2026-aging-reversal",
+        "heading": "Rodríguez-Fernández 2026｜撤掉平台后看它往哪找",
+        "text": "图 7：各训练日和换位日，未检出游速组间差异。",
+        "sources": [
+          "s"
+        ]
+      },
+      {
+        "study": "jara-2026-samp8-spatial-memory",
+        "heading": "Jara 2026｜找得更快，撤台后的记忆也更好吗？",
+        "text": "图 8E：第 10 天找到平台约需 32 对 47 秒（照光对关灯，图上估读）。",
+        "sources": [
+          "f"
+        ]
+      },
+      {
+        "study": "jara-2026-samp8-spatial-memory",
+        "heading": "Jara 2026｜找得更快，撤台后的记忆也更好吗？",
+        "text": "第 19 页及补图 2B–C：第 11 天撤台探测未检出原平台目标区停留的组间差异。",
+        "sources": [
+          "s"
+        ]
+      }
+    ],
+    "takeaways": [
+      "分别预设找平台用时、撤掉平台后的原目标区停留，以及换位置后对新旧目标区的选择。",
+      "同步记录速度、路径和可见平台表现，并直接检验照光组与对照组在各阶段的差值。",
+      "加任务 fMRI 时，分开学习与提取，预先指定连接、行为指标和年龄交互。"
+    ]
   }
 ]

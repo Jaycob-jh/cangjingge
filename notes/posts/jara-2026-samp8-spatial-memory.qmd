@@ -1,0 +1,23 @@
+---
+title: "Jara 2026｜找得更快，撤台后的记忆也更好吗？"
+date: 2026-12-23
+doi: "10.1186/s12964-026-03078-6"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2026 年"
+---
+
+**阅读范围**　原刊 2026-08-06 首发。读 PMC 正式版全文方法、表 1、图 8 和对补图 2 的结果说明。 PMID 43087008。
+
+## 怎么做
+
+7 月龄 SAMP8 雄性和雌性小鼠接受 630 nm 头部 LED 或相同放置时长的关灯对照。表 1 的在体照射为 4.74 mW/cm²、0.59 J/cm²、125 秒，每日一次持续五周。离体海马使用另一块照射设备和单独参数。
+
+## 结果怎么读
+
+图 8E 第 10 天，训练时照光组找到水迷宫平台约需 32 秒，对照约 47 秒（图上估读，p < 0.05）。第 11 天撤台后，原平台象限及平台区停留未检出组间差异（补图 2B–C，正文第 19 页）。
+
+## 对实验设计有什么用
+
+把训练用时和撤台后的记忆表现预先列成两个终点。跟踪路线，记录速度，并区分代表性轨迹与整组统计。
+
+[期刊原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/) · [图表与结果](https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=18) · [所属导读](../issues/2026-12-23-spatial-memory-strategy.qmd) · [当天推荐](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-23) · [参数卡](../../library/tpbm/jara-2026-samp8-spatial-memory.qmd) · [研究问题](../../research/questions/spatial-memory-strategy.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/jara-2026-samp8-spatial-memory.qmd)

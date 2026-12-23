@@ -1,0 +1,65 @@
+---
+title: "照光后更快找到平台，是记住了位置，还是换了搜索策略？"
+toc: true
+---
+
+训练得更快后，撤掉平台测原位置停留。再把平台移开，测新旧位置选择。组间直接比较这些表现，同时报告速度。
+
+[对比本页研究](../tpbm-compare.html?question=spatial-memory-strategy) · [全部问题](../tpbm-questions.qmd)
+
+```{=html}
+<div id="topic-updates" data-topic-watch="question-spatial-memory-strategy"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
+## 把研究放在一起看
+
+### Gutiérrez-Menéndez · 2021：Gutiérrez-Menéndez 2021｜换了平台，两组都找得到吗？
+
+图 2B–C：换位后两组各自更偏向新目标象限，无光 p < 0.035、照光 p = 0.036。
+
+[研究参数与结果](../../library/tpbm/gutierrez-menendez-2021-reversal.qmd) · [接收校样图 2、§3.1｜换位后象限停留](https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1)
+
+### Gutiérrez-Menéndez · 2021：Gutiérrez-Menéndez 2021｜换了平台，两组都找得到吗？
+
+图 3B：做任务的照光组 CA1 的 CCO 活性低于任务对照（p = 0.005）。
+
+[研究参数与结果](../../library/tpbm/gutierrez-menendez-2021-reversal.qmd) · [接收校样图 3B、§3.2｜组织 CCO 活性](https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1)
+
+### Rodríguez-Fernández · 2026：Rodríguez-Fernández 2026｜撤掉平台后看它往哪找
+
+图 4：换位当天照光组偏向新目标区（p ≤ 0.001），关灯组组内 p = 0.085。图内两项检验都在各自组内。
+
+[研究参数与结果](../../library/tpbm/rodriguez-fernandez-2026-aging-reversal.qmd) · [PDF 第 6 页图 4｜各日目标象限的停留比例](https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=6)
+
+### Rodríguez-Fernández · 2026：Rodríguez-Fernández 2026｜撤掉平台后看它往哪找
+
+图 7：各训练日和换位日，未检出游速组间差异。
+
+[研究参数与结果](../../library/tpbm/rodriguez-fernandez-2026-aging-reversal.qmd) · [PDF 第 7 页图 7｜游速组间比较](https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=7)
+
+### Jara · 2026：Jara 2026｜找得更快，撤台后的记忆也更好吗？
+
+图 8E：第 10 天找到平台约需 32 对 47 秒（照光对关灯，图上估读）。
+
+[研究参数与结果](../../library/tpbm/jara-2026-samp8-spatial-memory.qmd) · [PDF 第 18 页图 8E｜水迷宫第 10 天训练用时](https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=18)
+
+### Jara · 2026：Jara 2026｜找得更快，撤台后的记忆也更好吗？
+
+第 19 页及补图 2B–C：第 11 天撤台探测未检出原平台目标区停留的组间差异。
+
+[研究参数与结果](../../library/tpbm/jara-2026-samp8-spatial-memory.qmd) · [PDF 第 19 页及补图 2B–C｜撤台后保留测试](https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=19)
+
+## 做实验时看什么
+
+- 分别预设找平台用时、撤掉平台后的原目标区停留，以及换位置后对新旧目标区的选择。
+- 同步记录速度、路径和可见平台表现，并直接检验照光组与对照组在各阶段的差值。
+- 加任务 fMRI 时，分开学习与提取，预先指定连接、行为指标和年龄交互。
+
+## 相关研究
+
+- [Gutiérrez-Menéndez · 2021：Gutiérrez-Menéndez 2021｜换了平台，两组都找得到吗？](../../library/tpbm/gutierrez-menendez-2021-reversal.qmd)
+- [Rodríguez-Fernández · 2026：Rodríguez-Fernández 2026｜撤掉平台后看它往哪找](../../library/tpbm/rodriguez-fernandez-2026-aging-reversal.qmd)
+- [Jara · 2026：Jara 2026｜找得更快，撤台后的记忆也更好吗？](../../library/tpbm/jara-2026-samp8-spatial-memory.qmd)
+
+[修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

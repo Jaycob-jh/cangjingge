@@ -1,0 +1,23 @@
+---
+title: "照光后更快找到平台，是记住了位置，还是换了搜索策略？"
+date: 2026-12-23
+categories: [认知与睡眠]
+---
+
+找平台用时是训练表现。撤掉平台后往哪里找，可以看记住了什么。移动平台后是否还找旧位置，可以看会不会改变策略。第三篇是 2026 年 8 月上线的近期补位研究。
+
+1. [Gutiérrez-Menéndez 2021｜换了平台，两组都找得到吗？](../posts/gutierrez-menendez-2021-reversal.qmd)。图 2B–C 中，换位置后两组都偏向新目标区（无光 p < 0.035，照光 p = 0.036，组内比较）。图 3B 中，做任务的照光组 CA1 的细胞色素 c 氧化酶（CCO）活性低于任务对照（p = 0.005）。两类读数回答不同问题。
+
+2. [Rodríguez-Fernández 2026｜撤掉平台后看它往哪找](../posts/rodriguez-fernandez-2026-aging-reversal.qmd)。图 4 的换位探测试次里，照光组偏向新目标象限（p ≤ 0.001），关灯组未检出象限偏好（p = 0.085）。这是两个组内对比。图 7 未检出两组游速差异。表 1 的 21.78 J/cm² 对应疗程表述，单次采用 §2.2 的约 1.98 J/cm²。
+
+3. [Jara 2026｜找得更快，撤台后的记忆也更好吗？](../posts/jara-2026-samp8-spatial-memory.qmd)。图 8E 第 10 天，训练时照光组找到水迷宫平台约需 32 秒，对照约 47 秒（图上估读，p < 0.05）。第 11 天撤台后，原平台象限及平台区停留未检出组间差异（补图 2B–C，正文第 19 页）。
+
+4. [Monier 2026｜记得见过，和记得在哪里见过](../posts/srokova-2026-scene-source-memory.qmd)。表 12 的场景提取分析中，场景相关的内侧顶叶区（MPA）与左额中回连接同来源记忆的关系受年龄组影响（交互校正 p = 0.018）。图 11 的分组分析中，年轻组检测到正相关，老年组未检测到。研究没有光照干预。
+
+## 对实验设计有什么用
+
+1. 分别预设找平台用时、撤掉平台后的原目标区停留，以及换位置后对新旧目标区的选择。
+2. 同步记录速度、路径和可见平台表现，并直接检验照光组与对照组在各阶段的差值。
+3. 加任务 fMRI 时，分开学习与提取，预先指定连接、行为指标和年龄交互。
+
+[当天推荐](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-23) · [比较实验参数](../../research/tpbm-compare.html?question=spatial-memory-strategy) · [研究问题](../../research/questions/spatial-memory-strategy.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-23-spatial-memory-strategy.qmd)

@@ -1,0 +1,57 @@
+---
+title: "Jara 2026｜找得更快，撤台后的记忆也更好吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Jara · 2026 · 动物**
+
+Red630 light transcranial LED therapy enhances mitochondrial function and synaptic integrity in the hippocampus, attenuating memory loss in aged SAMP8 mice
+
+*Cell communication and signaling : CCS* · [DOI: 10.1186/s12964-026-03078-6](https://doi.org/10.1186/s12964-026-03078-6) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/)
+
+阅读范围：原刊 2026-08-06 首发。读 PMC 正式版全文方法、表 1、图 8 和对补图 2 的结果说明。。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=jara-2026-samp8-spatial-memory){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>7 月龄雌雄 SAMP8 小鼠<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页 LED devices｜头部照射与等时关灯</a></dd></div>
+<div><dt>研究设计</dt><dd>头部 LED 与等时关灯比较；另有独立离体实验<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页 LED devices｜头部照射与等时关灯</a></dd></div>
+<div><dt>波长</dt><dd>630 nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4" target="_blank" rel="noopener">PDF 第 4 页表 1｜在体与离体参数</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>每次为连续 LED 照射<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4" target="_blank" rel="noopener">PDF 第 4 页表 1｜在体与离体参数</a></dd></div>
+<div><dt>照射位置</dt><dd>小鼠头部颅区<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4" target="_blank" rel="noopener">PDF 第 4 页表 1｜在体与离体参数</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>在体 4.74 mW/cm²，表 1 在体光功率 10.9 mW<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4" target="_blank" rel="noopener">PDF 第 4 页表 1｜在体与离体参数</a></dd></div>
+<div><dt>光斑</dt><dd>在体照射面积 2.3 cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4" target="_blank" rel="noopener">PDF 第 4 页表 1｜在体与离体参数</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>单次 125 秒<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4" target="_blank" rel="noopener">PDF 第 4 页表 1｜在体与离体参数</a></dd></div>
+<div><dt>剂量</dt><dd>在体原报单次 0.59 J/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4" target="_blank" rel="noopener">PDF 第 4 页表 1｜在体与离体参数</a></dd></div>
+<div><dt>对照怎么做</dt><dd>同样操作和时长，光源关停<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3" target="_blank" rel="noopener">PDF 第 3 页 LED devices｜头部照射与等时关灯</a></dd></div>
+<div><dt>观察指标</dt><dd>训练到台时间与撤台后目标区停留<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=18" target="_blank" rel="noopener">PDF 第 18 页图 8E｜水迷宫第 10 天训练用时</a></dd></div>
+<div><dt>测量时间</dt><dd>原文方案每日一次、持续五周<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4" target="_blank" rel="noopener">PDF 第 4 页表 1｜在体与离体参数</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 8E：第 10 天找到平台约需 32 对 47 秒（照光对关灯，图上估读）。（[PDF 第 18 页图 8E｜水迷宫第 10 天训练用时](https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=18)）
+- 第 19 页及补图 2B–C：第 11 天撤台探测未检出原平台目标区停留的组间差异。（[PDF 第 19 页及补图 2B–C｜撤台后保留测试](https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=19)）
+
+## 对实验设计有什么用
+
+把训练用时和撤台后的记忆表现预先列成两个终点。跟踪路线，记录速度，并区分代表性轨迹与整组统计。
+
+## 接着读
+
+- [照光后更快找到平台，是记住了位置，还是换了搜索策略？](../../research/questions/spatial-memory-strategy.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="jara-2026-samp8-spatial-memory"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

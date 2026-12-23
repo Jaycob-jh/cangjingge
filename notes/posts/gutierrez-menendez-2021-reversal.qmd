@@ -1,0 +1,23 @@
+---
+title: "Gutiérrez-Menéndez 2021｜换了平台，两组都找得到吗？"
+date: 2026-12-23
+doi: "10.1016/j.physbeh.2020.113291"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2021 年"
+---
+
+**阅读范围**　2020-12-16 在线，2021 年 3 月刊载。读校样全文 §2–3、图 2–3。 PMID 33338484。
+
+## 怎么做
+
+28 只 3 月龄雄性 Wistar 大鼠分成有无水迷宫任务、各有无光照的四组。两照光组在眼后前部剃毛区经颅照射，1064 nm、30 mW。每日运行 60 分钟，按 20 秒亮、40 秒灭循环，共五天。行为组先学平台位置，最后把平台移到对侧象限。
+
+## 结果怎么读
+
+图 2B–C 中，换位置后两组都偏向新目标区（无光 p < 0.035，照光 p = 0.036，组内比较）。图 3B 中，做任务的照光组 CA1 的细胞色素 c 氧化酶（CCO）活性低于任务对照（p = 0.005）。两类读数回答不同问题。
+
+## 对实验设计有什么用
+
+保留有无任务的两套对照，按训练、撤台和换位分别报告。若要说明照光让换位表现更好，应直接比较两组的改变。
+
+[期刊原文](https://doi.org/10.1016/j.physbeh.2020.113291) · [图表与结果](https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1) · [所属导读](../issues/2026-12-23-spatial-memory-strategy.qmd) · [当天推荐](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-23) · [参数卡](../../library/tpbm/gutierrez-menendez-2021-reversal.qmd) · [研究问题](../../research/questions/spatial-memory-strategy.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/gutierrez-menendez-2021-reversal.qmd)

@@ -13210,6 +13210,308 @@
         }
       ],
       "interpretation": "交叉试验宜分开记录次序、基线访视、真刺激和假刺激次数。左右交替属于同一次访视。"
+    },
+    {
+      "id": "gutierrez-menendez-2021-reversal",
+      "short": "Gutiérrez-Menéndez · 2021",
+      "year": 2021,
+      "title": "Photobiomodulation effects on active brain networks during a spatial memory task",
+      "title_zh": "Gutiérrez-Menéndez 2021｜换了平台，两组都找得到吗？",
+      "doi": "10.1016/j.physbeh.2020.113291",
+      "fulltext": "https://doi.org/10.1016/j.physbeh.2020.113291",
+      "journal": "Physiology & behavior",
+      "kind": "动物",
+      "questions": [
+        "spatial-memory-strategy"
+      ],
+      "measures": [
+        "空间行为",
+        "组织染色"
+      ],
+      "wavelengths": [
+        "1064"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "2020-12-16 在线，2021 年 3 月刊载。读校样全文 §2–3、图 2–3。",
+      "sources": {
+        "m": {
+          "label": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1"
+        },
+        "f": {
+          "label": "接收校样图 2、§3.1｜换位后象限停留",
+          "url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1"
+        },
+        "c": {
+          "label": "接收校样图 3B、§3.2｜组织 CCO 活性",
+          "url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "28 只 3 月龄雄性 Wistar 大鼠",
+          "source": "m"
+        },
+        "design": {
+          "value": "随机四组，有无任务与有无照射相交",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "1064 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "20 秒开、40 秒关，60 循环",
+          "source": "m"
+        },
+        "target": {
+          "value": "眼后前部已剃毛头皮，主要针对额部",
+          "source": "m"
+        },
+        "spot": {
+          "value": "校样 §2.3 未报告光斑面积",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "原报功率 30 mW，校样 §2.3 未报告辐照度",
+          "source": "m"
+        },
+        "duration": {
+          "value": "60 分钟运行/天",
+          "source": "m"
+        },
+        "dose": {
+          "value": "原报施加剂量 20 J/cm²，未作为脑内能量密度",
+          "source": "m"
+        },
+        "control": {
+          "value": "任务组与无任务组各有无光对照，校样未详述等时关灯操作",
+          "source": "m"
+        },
+        "readout": {
+          "value": "目标象限停留、找平台时间及 CCO 组织活性",
+          "source": "f"
+        },
+        "timing": {
+          "value": "照射持续五天，换位日不照射；换位结束 90 分钟后取材",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 2B–C：换位后两组各自更偏向新目标象限，无光 p < 0.035、照光 p = 0.036。",
+          "source": "f"
+        },
+        {
+          "text": "图 3B：做任务的照光组 CA1 的 CCO 活性低于任务对照（p = 0.005）。",
+          "source": "c"
+        }
+      ],
+      "interpretation": "保留有无任务的两套对照，按训练、撤台和换位分别报告。若要说明照光让换位表现更好，应直接比较两组的改变。"
+    },
+    {
+      "id": "rodriguez-fernandez-2026-aging-reversal",
+      "short": "Rodríguez-Fernández · 2026",
+      "year": 2026,
+      "title": "Photobiomodulation enhances cognitive function in aging rats and modulates cytochrome c oxidase activity and c-Fos expression in memory-related circuits",
+      "title_zh": "Rodríguez-Fernández 2026｜撤掉平台后看它往哪找",
+      "doi": "10.1016/j.physbeh.2025.115135",
+      "fulltext": "https://doi.org/10.1016/j.physbeh.2025.115135",
+      "journal": "Physiology & behavior",
+      "kind": "动物",
+      "questions": [
+        "spatial-memory-strategy"
+      ],
+      "measures": [
+        "空间行为",
+        "游速"
+      ],
+      "wavelengths": [
+        "810"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "2025-10-17 在线，2026 年卷期。读正式版全文 §2–3、表 1、图 1 和图 4–7。",
+      "sources": {
+        "m": {
+          "label": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2"
+        },
+        "t": {
+          "label": "PDF 第 3 页图 1、表 1｜照射日程与设备参数",
+          "url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=3"
+        },
+        "f": {
+          "label": "PDF 第 6 页图 4｜各日目标象限的停留比例",
+          "url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=6"
+        },
+        "s": {
+          "label": "PDF 第 7 页图 7｜游速组间比较",
+          "url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=7"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "18 只 9 月龄雄性 Wistar 大鼠",
+          "source": "m"
+        },
+        "design": {
+          "value": "随机照光或关灯，每组 9 只",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "810 nm",
+          "source": "t"
+        },
+        "mode": {
+          "value": "40 Hz 脉冲激光，载内占空比 50%，脱离对齐时另有等待暂停",
+          "source": "m"
+        },
+        "target": {
+          "value": "标记前额叶投影区域的剃毛头皮",
+          "source": "m"
+        },
+        "spot": {
+          "value": "约 0.10 cm²",
+          "source": "t"
+        },
+        "irradiance": {
+          "value": "约 5.5 mW/cm²，表 1，未明列峰值或平均口径",
+          "source": "t"
+        },
+        "duration": {
+          "value": "程序累计 12 分钟，每次点亮 6 分钟；平均等候在内约 45 分钟/只",
+          "source": "m"
+        },
+        "dose": {
+          "value": "单次约 1.98 J/cm²；表 1 的 21.78 J/cm² 随 11 天方案列出",
+          "source": "m"
+        },
+        "control": {
+          "value": "同样操作、激光关灯",
+          "source": "m"
+        },
+        "timing": {
+          "value": "习惯化后连续 11 天（图 1 第 6–16 天）",
+          "source": "t"
+        },
+        "readout": {
+          "value": "换位时新目标象限停留比例和游速",
+          "source": "f"
+        }
+      },
+      "results": [
+        {
+          "text": "图 4：换位当天照光组偏向新目标区（p ≤ 0.001），关灯组组内 p = 0.085。图内两项检验都在各自组内。",
+          "source": "f"
+        },
+        {
+          "text": "图 7：各训练日和换位日，未检出游速组间差异。",
+          "source": "s"
+        }
+      ],
+      "interpretation": "同时记录旧位置停留、新位置停留和游速，预先设定组间的换位指标。只凭一组显著、另一组不显著，无法确定两组差多少。"
+    },
+    {
+      "id": "jara-2026-samp8-spatial-memory",
+      "short": "Jara · 2026",
+      "year": 2026,
+      "title": "Red630 light transcranial LED therapy enhances mitochondrial function and synaptic integrity in the hippocampus, attenuating memory loss in aged SAMP8 mice",
+      "title_zh": "Jara 2026｜找得更快，撤台后的记忆也更好吗？",
+      "doi": "10.1186/s12964-026-03078-6",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/",
+      "journal": "Cell communication and signaling : CCS",
+      "kind": "动物",
+      "questions": [
+        "spatial-memory-strategy"
+      ],
+      "measures": [
+        "空间行为",
+        "探测试次"
+      ],
+      "wavelengths": [
+        "630"
+      ],
+      "mode_filter": "连续光",
+      "reading": "原刊 2026-08-06 首发。读 PMC 正式版全文方法、表 1、图 8 和对补图 2 的结果说明。",
+      "sources": {
+        "m": {
+          "label": "PDF 第 3 页 LED devices｜头部照射与等时关灯",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3"
+        },
+        "t": {
+          "label": "PDF 第 4 页表 1｜在体与离体参数",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4"
+        },
+        "f": {
+          "label": "PDF 第 18 页图 8E｜水迷宫第 10 天训练用时",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=18"
+        },
+        "s": {
+          "label": "PDF 第 19 页及补图 2B–C｜撤台后保留测试",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=19"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "7 月龄雌雄 SAMP8 小鼠",
+          "source": "m"
+        },
+        "design": {
+          "value": "头部 LED 与等时关灯比较；另有独立离体实验",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "630 nm",
+          "source": "t"
+        },
+        "mode": {
+          "value": "每次为连续 LED 照射",
+          "source": "t"
+        },
+        "target": {
+          "value": "小鼠头部颅区",
+          "source": "t"
+        },
+        "spot": {
+          "value": "在体照射面积 2.3 cm²",
+          "source": "t"
+        },
+        "irradiance": {
+          "value": "在体 4.74 mW/cm²，表 1 在体光功率 10.9 mW",
+          "source": "t"
+        },
+        "dose": {
+          "value": "在体原报单次 0.59 J/cm²",
+          "source": "t"
+        },
+        "duration": {
+          "value": "单次 125 秒",
+          "source": "t"
+        },
+        "timing": {
+          "value": "原文方案每日一次、持续五周",
+          "source": "t"
+        },
+        "control": {
+          "value": "同样操作和时长，光源关停",
+          "source": "m"
+        },
+        "readout": {
+          "value": "训练到台时间与撤台后目标区停留",
+          "source": "f"
+        }
+      },
+      "results": [
+        {
+          "text": "图 8E：第 10 天找到平台约需 32 对 47 秒（照光对关灯，图上估读）。",
+          "source": "f"
+        },
+        {
+          "text": "第 19 页及补图 2B–C：第 11 天撤台探测未检出原平台目标区停留的组间差异。",
+          "source": "s"
+        }
+      ],
+      "interpretation": "把训练用时和撤台后的记忆表现预先列成两个终点。跟踪路线，记录速度，并区分代表性轨迹与整组统计。"
     }
   ],
   "question_titles": {
@@ -13231,6 +13533,7 @@
     "ischemia-functional-recovery": "细胞保护能否转化为功能恢复？",
     "amyloid-memory": "小鼠照光后，淀粉样斑块变少就意味着记忆或脑网络恢复吗？",
     "autism-social-outcomes": "孤独症量表总分下降，孩子和别人的互动也变多了吗？",
-    "glial-markers": "照光后胶质标记变了，怎样验证神经炎症？"
+    "glial-markers": "照光后胶质标记变了，怎样验证神经炎症？",
+    "spatial-memory-strategy": "照光后更快找到平台，是记住了位置，还是换了搜索策略？"
   }
 }

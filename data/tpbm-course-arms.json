@@ -74476,6 +74476,694 @@
           "course_plan_id": "odonnell-2021-bipolar-course-sham-first-phase2-active-completed"
         }
       ]
+    },
+    {
+      "id": "gutierrez-menendez-2021-reversal-untested-light",
+      "study_id": "gutierrez-menendez-2021-reversal",
+      "paper_id": "33338484",
+      "doi": "10.1016/j.physbeh.2020.113291",
+      "title": "Photobiomodulation effects on active brain networks during a spatial memory task",
+      "author": "Gutiérrez-Menéndez",
+      "year": "2021",
+      "label": "无行为任务＋照光（C+PBM）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-untested-light"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-untested-light"
+        },
+        {
+          "field": "Power_mW",
+          "value": "30",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-untested-light"
+        },
+        {
+          "field": "Target",
+          "value": "眼后前部头皮",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-untested-light"
+        },
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-untested-light"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-untested-light"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-untested-light"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每日同一小时运行，连续 5 天。20 秒开、40 秒关为同次内循环；原文未列逐只完成次数。",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-untested-light"
+        },
+        {
+          "field": "Duration_min",
+          "value": "60",
+          "kind": "Direct",
+          "durationBasis": "elapsed",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-untested-light"
+        }
+      ]
+    },
+    {
+      "id": "gutierrez-menendez-2021-reversal-task-light",
+      "study_id": "gutierrez-menendez-2021-reversal",
+      "paper_id": "33338484",
+      "doi": "10.1016/j.physbeh.2020.113291",
+      "title": "Photobiomodulation effects on active brain networks during a spatial memory task",
+      "author": "Gutiérrez-Menéndez",
+      "year": "2021",
+      "label": "水迷宫任务＋照光（BC+PBM）",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-task-light"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1064",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-task-light"
+        },
+        {
+          "field": "Power_mW",
+          "value": "30",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-task-light"
+        },
+        {
+          "field": "Target",
+          "value": "眼后前部头皮",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-task-light"
+        },
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-task-light"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-task-light"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-task-light"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每日同一小时运行，连续 5 天。20 秒开、40 秒关为同次内循环；原文未列逐只完成次数。",
+          "kind": "Direct",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-task-light"
+        },
+        {
+          "field": "Duration_min",
+          "value": "60",
+          "kind": "Direct",
+          "durationBasis": "elapsed",
+          "where": "接收校样 §2.1、§2.3｜分组与照射方案",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/60725/Photobiomodulation%20effects%20on%20active%20brain%20networks%20during%20a%20spatial_postprint.pdf?sequence=1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "gutierrez-menendez-2021-reversal-task-light"
+        }
+      ]
+    },
+    {
+      "id": "rodriguez-fernandez-2026-aging-reversal-active",
+      "study_id": "rodriguez-fernandez-2026-aging-reversal",
+      "paper_id": "41110494",
+      "doi": "10.1016/j.physbeh.2025.115135",
+      "title": "Photobiomodulation enhances cognitive function in aging rats and modulates cytochrome c oxidase activity and c-Fos expression in memory-related circuits",
+      "author": "Rodríguez-Fernández",
+      "year": "2026",
+      "label": "前额照光",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "PDF 第 3 页图 1、表 1｜照射日程与设备参数",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "810",
+          "kind": "Direct",
+          "where": "PDF 第 3 页图 1、表 1｜照射日程与设备参数",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "PDF 第 3 页图 1、表 1｜照射日程与设备参数",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "40",
+          "kind": "Direct",
+          "where": "PDF 第 3 页图 1、表 1｜照射日程与设备参数",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "50",
+          "kind": "Direct",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        },
+        {
+          "field": "Target",
+          "value": "前额叶上方头皮",
+          "kind": "Direct",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        },
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "预先设定连续 11 天；每日头皮剂量约 1.98 J/cm²，表中疗程剂量不按单次筛选。未报告逐只实际照射次数。",
+          "kind": "Direct",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        },
+        {
+          "field": "Duration_min",
+          "value": "6",
+          "kind": "Direct",
+          "durationBasis": "on",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-active"
+        }
+      ]
+    },
+    {
+      "id": "rodriguez-fernandez-2026-aging-reversal-sham",
+      "study_id": "rodriguez-fernandez-2026-aging-reversal",
+      "paper_id": "41110494",
+      "doi": "10.1016/j.physbeh.2025.115135",
+      "title": "Photobiomodulation enhances cognitive function in aging rats and modulates cytochrome c oxidase activity and c-Fos expression in memory-related circuits",
+      "author": "Rodríguez-Fernández",
+      "year": "2026",
+      "label": "相同流程关灯",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "PDF 第 3 页图 1、表 1｜照射日程与设备参数",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-sham"
+        },
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "前额照光组与关灯组按相同 11 天方案执行。实际完成次数未逐只报告；关灯组不赋予有效照射剂量或点亮时间。",
+          "kind": "Direct",
+          "where": "PDF 第 2 页 §2.1–2.2｜分组、单次剂量及点亮时间",
+          "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rodriguez-fernandez-2026-aging-reversal-sham"
+        }
+      ]
+    },
+    {
+      "id": "jara-2026-samp8-spatial-memory-active",
+      "study_id": "jara-2026-samp8-spatial-memory",
+      "paper_id": "43087008",
+      "doi": "10.1186/s12964-026-03078-6",
+      "title": "Red630 light transcranial LED therapy enhances mitochondrial function and synaptic integrity in the hippocampus, attenuating memory loss in aged SAMP8 mice",
+      "author": "Jara",
+      "year": "2026",
+      "label": "SAMP8 头部 LED",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "PDF 第 4 页表 1｜在体与离体参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "5",
+          "kind": "Direct",
+          "where": "PDF 第 4 页表 1｜在体与离体参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "630",
+          "kind": "Direct",
+          "where": "PDF 第 4 页表 1｜在体与离体参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "kind": "Direct",
+          "where": "PDF 第 4 页表 1｜在体与离体参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "kind": "Direct",
+          "where": "PDF 第 4 页表 1｜在体与离体参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Power_mW",
+          "value": "10.9",
+          "kind": "Direct",
+          "where": "PDF 第 4 页表 1｜在体与离体参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "4.74",
+          "kind": "Direct",
+          "where": "PDF 第 4 页表 1｜在体与离体参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Target",
+          "value": "头部颅区",
+          "kind": "Direct",
+          "where": "PDF 第 4 页表 1｜在体与离体参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "PDF 第 3 页 LED devices｜头部照射与等时关灯",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "PDF 第 3 页 LED devices｜头部照射与等时关灯",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "PDF 第 3 页 LED devices｜头部照射与等时关灯",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每日连续照射 125 秒，持续 5 周。无逐只出勤或原文明确总次数。离体条件独立。",
+          "kind": "Direct",
+          "where": "PDF 第 3 页 LED devices｜头部照射与等时关灯",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2.083333",
+          "kind": "Converted",
+          "durationBasis": "on_and_elapsed",
+          "where": "PDF 第 4 页表 1｜在体与离体参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4",
+          "source_note": "原文 125 秒，换算为分钟。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-active"
+        }
+      ]
+    },
+    {
+      "id": "jara-2026-samp8-spatial-memory-sham",
+      "study_id": "jara-2026-samp8-spatial-memory",
+      "paper_id": "43087008",
+      "doi": "10.1186/s12964-026-03078-6",
+      "title": "Red630 light transcranial LED therapy enhances mitochondrial function and synaptic integrity in the hippocampus, attenuating memory loss in aged SAMP8 mice",
+      "author": "Jara",
+      "year": "2026",
+      "label": "SAMP8 等时关灯",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "PDF 第 3 页 LED devices｜头部照射与等时关灯",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-sham"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "5",
+          "kind": "Direct",
+          "where": "PDF 第 4 页表 1｜在体与离体参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-sham"
+        },
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "PDF 第 3 页 LED devices｜头部照射与等时关灯",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "PDF 第 3 页 LED devices｜头部照射与等时关灯",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "PDF 第 3 页 LED devices｜头部照射与等时关灯",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "与 LED 组等时放置，光源关闭。方案五周，未报告逐只实际完成次数。",
+          "kind": "Direct",
+          "where": "PDF 第 3 页 LED devices｜头部照射与等时关灯",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2.083333",
+          "kind": "Converted",
+          "durationBasis": "elapsed",
+          "where": "PDF 第 3 页 LED devices｜头部照射与等时关灯",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=3",
+          "source_note": "原文 125 秒，换算为分钟。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "jara-2026-samp8-spatial-memory-sham"
+        }
+      ]
     }
   ],
   "documents": {

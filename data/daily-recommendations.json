@@ -50,6 +50,46 @@
     ]
   },
   {
+    "identity": "doi:10.1016/j.physbeh.2020.113291",
+    "title": "Gutiérrez-Menéndez 2021｜换了平台，两组都找得到吗？",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1016/j.physbeh.2020.113291",
+    "texts": [
+      "**早期研究 · Gutiérrez-Menéndez（大鼠，期刊校样全文）**。图 2 中，年轻大鼠有无照光都能转向新的平台位置。图 3B 的海马 CA1 酶活性却有组间差异（p = 0.005）。行为和脑组织读数可以分别检验。 [期刊原文](https://doi.org/10.1016/j.physbeh.2020.113291)"
+    ],
+    "date": "2026-12-23"
+  },
+  {
+    "identity": "doi:10.1016/j.physbeh.2025.115135",
+    "title": "Rodríguez-Fernández 2026｜撤掉平台后看它往哪找",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1016/j.physbeh.2025.115135",
+    "texts": [
+      "**代表研究 · Rodríguez-Fernández（大鼠，正式版全文）**。平台换位后，照光大鼠在撤台探测中偏向新位置，关灯组未检出偏好（图 4）。论文比较的是各组内部的象限停留，还需要直接检验两组的换位表现。 [期刊原文](https://doi.org/10.1016/j.physbeh.2025.115135)"
+    ],
+    "date": "2026-12-23"
+  },
+  {
+    "identity": "doi:10.1186/s12964-026-03078-6",
+    "title": "Jara 2026｜找得更快，撤台后的记忆也更好吗？",
+    "topic": "经颅光刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/",
+    "texts": [
+      "**近期补位 · Jara（小鼠，正式版全文）**。630 nm 照光组训练第 10 天找平台更快（图 8E，约 32 对 47 秒）。第 11 天撤掉平台，原位置停留未检出组间差异。训练用时和撤台记忆要各报一个结果。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=18)"
+    ],
+    "date": "2026-12-23"
+  },
+  {
+    "identity": "doi:10.1093/cercor/bhag124",
+    "title": "Monier 2026｜记得见过，和记得在哪里见过",
+    "topic": "fMRI 脑网络",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13541281/",
+    "texts": [
+      "**fMRI 方法 · Monier（健康成人，正式版全文）**。任务 fMRI 把“见过这个词”和“记得它配的是场景还是物体”分开。场景提取时，内侧顶叶区与左额中回的连接和来源记忆的关系随年龄组变化（表 12，交互校正 p = 0.018）。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13541281/pdf/#page=15)"
+    ],
+    "date": "2026-12-23"
+  },
+  {
     "identity": "doi:10.1016/j.expneurol.2017.10.013",
     "title": "Yang 2018｜梗死周围染色变淡，怎样核对炎症？",
     "topic": "经颅光刺激",
@@ -88,6 +128,26 @@
       "**fMRI 方法 · Takata 2018（小鼠，全文）**。清醒小鼠中，光遗传激活星形胶质细胞可诱发约 4.7% 的 BOLD 峰值（图 2D），图 3 未检出相应的放电增加。经颅光刺激研究可以借鉴它把血氧与电生理分别验证的做法。 [原文](https://www.docdroid.net/file/download/PglDCMK/takata2018-pdf.pdf#page=5)"
     ],
     "date": "2026-12-22"
+  },
+  {
+    "date": "2026-12-22",
+    "identity": "doi:10.1038/s41467-026-80528-2",
+    "title": "从病灶与刺激位置推导记忆网络候选靶点",
+    "topic": "经颅磁刺激",
+    "url": "https://www.nature.com/articles/s41467-026-80528-2",
+    "texts": [
+      "英文标题：A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites\n\n方法类别：TMS／脑网络靶点；同时纳入病灶及脑内刺激资料。\n\n来源与日期：Calvin W. Howard 等；Nature Communications；2026年12月21日。\n\n研究设计：整合12个数据集、1247人的资料，其中TMS资料82人；另用3个保留数据集检验，并分析21项既有阿尔茨海默病刺激试验。\n\n关键结果：与语言情景记忆变化有关的位置收敛到共同网络；靶点与该网络的重叠程度，与既有试验效应量相关。\n\n为什么值得关注：通过不同证据来源推导候选网络，并保留独立数据进行检验。\n\n对 TLS/tPBM 的可迁移启示：可将网络定位与个体光传播模型结合，先确认靶区可达性，再开展预先定义的验证。\n\n证据边界：这是多数据集综合分析，并非1247人的新随机试验；回顾性关联尚不能证明按该网络选靶能提高疗效。\n\n原文：[期刊原文](https://www.nature.com/articles/s41467-026-80528-2)"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "identity": "doi:10.1186/s12984-026-02260-8",
+    "title": "tDCS联合镜像治疗：用多次基线EEG观察跨疗程变化",
+    "topic": "经颅电刺激",
+    "url": "https://doi.org/10.1186/s12984-026-02260-8",
+    "texts": [
+      "英文标题：Continuous neuroplastic changes of mirror therapy combined with transcranial direct current stimulation in chronic stroke: a double-blinded randomized controlled trial\n\n方法类别：TES／tDCS／EEG。\n\n来源与日期：Tsai-Yu Shih 等；Journal of NeuroEngineering and Rehabilitation；12月21日接受稿上线。\n\n研究设计：既有三组随机试验的纵向EEG分析；正文报告36人随机，33人有可分析EEG，每组11人。4周共同训练期间，分析8次会话的刺激前静息EEG。\n\n关键结果：运动前区与初级运动皮层刺激组呈现不同频段、半球和时间相关的连接及网络指标变化。\n\n为什么值得关注：观察治疗过程中多次测量的轨迹，补充仅比较治疗前后的设计。\n\n对 TLS/tPBM 的可迁移启示：固定EEG采集状态与时间，区分急性效应和跨疗程变化，并报告随机与实际分析样本量。\n\n证据边界：同一样本已有部分结局发表，本篇不是独立复制；网络指标与临床改善的直接联系仍待建立，也没有随访EEG。\n\n原文：[期刊原文](https://doi.org/10.1186/s12984-026-02260-8)"
+    ]
   },
   {
     "identity": "doi:10.1016/j.trci.2017.12.003",
@@ -170,6 +230,16 @@
     "date": "2026-12-20"
   },
   {
+    "date": "2026-12-20",
+    "identity": "doi:10.1016/j.neucli.2026.103225",
+    "title": "CSP/MEP 比值升高，不能直接解释为皮层抑制增强",
+    "topic": "经颅电刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211214/",
+    "texts": [
+      "英文标题：Cerebellar iTBS modulates cortical excitability in spinocerebellar ataxia type 3: A TMS-EMG study\n\n方法类别：TMS／iTBS／肌电。\n\n来源与日期：Yiting He 等；Neurophysiologie Clinique；12月18日发表、12月19日数据库收录，标注「延迟收录」。\n\n研究设计：38名脊髓小脑性共济失调3型患者，随机、双盲、假刺激对照，各19人；接受21天双侧小脑 iTBS，测量运动诱发电位（MEP）、皮层静默期（CSP）及临床评分。\n\n关键结果：真刺激后右半球 MEP 降低，CSP/MEP 比值升高，但CSP时长未显著改变；比值升高主要由分母MEP下降驱动。\n\n为什么值得关注：说明复合指标的变化可能来自组成部分，不能仅凭比值名称赋予机制解释。\n\n对 TLS/tPBM 的可迁移启示：若用比值或归一化指标评估光刺激，应同步报告分子、分母和原始数值，并检验半球与时间因素。\n\n证据边界：仅核实正式摘要；比值与临床改善的相关属于探索性结果。样本较小，评估未采用MRI导航，不能据此确立抑制机制或长期疗效。\n\n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43211214/)"
+    ]
+  },
+  {
     "date": "2026-12-19",
     "identity": "doi:10.3233/jad-2010-100894",
     "title": "De Taboada 2011｜斑块体积与总 Aβ42 会一起下降吗？",
@@ -207,6 +277,26 @@
     "url": "https://doi.org/10.1523/JNEUROSCI.4762-13.2014",
     "texts": [
       "**脑网络 · Grandjean 2014｜全文。** 静息态 fMRI 的图 7C 中，斑块面积与双侧脑连接的相关系数只有 0.08。后续照光实验可以预先选定一条脑连接，和行为、组织结果一起追踪。[原刊](https://doi.org/10.1523/JNEUROSCI.4762-13.2014)"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "identity": "doi:10.1177/15459683261511636",
+    "title": "小脑蚓部 iTBS 辅助卒中康复：46人随机试验",
+    "topic": "经颅磁刺激",
+    "url": "https://doi.org/10.1177/15459683261511636",
+    "texts": [
+      "英文标题：Cerebellar Vermis Intermittent Theta-Burst Stimulation for Post-Stroke Balance Dysfunction: A Randomized Controlled Trial\n\n方法类别：TMS／iTBS／fNIRS。\n\n来源与日期：Yi Chen 等；Neurorehabilitation and Neural Repair；2026年12月18日在线。\n\n研究设计：46名卒中患者，真／假刺激各23人，均结合标准物理治疗，干预3周；主要终点为Berg平衡量表（BBS）。\n\n关键结果：3周末真刺激组BBS为51.57分，假刺激组为46.87分（P＝0.026）；部分动态平衡指标及脑区血氧信号也出现组间差异。\n\n为什么值得关注：将平衡功能主要终点、仪器测量和皮层血氧读出结合起来。\n\n对 TLS/tPBM 的可迁移启示：同步设置行为与生理指标，并明确共同康复治疗，便于判断刺激的附加作用。\n\n证据边界：仅核实出版商摘要；上述分数是终点评分，并非改善幅度。长期获益、盲法执行及次要终点校正仍待全文核查，血氧变化不能单独证明机制。\n\n原文：[期刊原文](https://doi.org/10.1177/15459683261511636)"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "identity": "doi:10.1109/jbhi.2026.3761424",
+    "title": "TIS 调制频率与作用区覆盖，可能共同影响癫痫放电抑制",
+    "topic": "经颅电刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204557/",
+    "texts": [
+      "英文标题：Frequency-Specific Transcranial Temporal Interference Stimulation of Mesial Temporal Networks Produces Antiepileptic Effects in Drug-Resistant Epilepsy\n\n方法类别：TES／TIS；采用侵入式SEEG读出。\n\n来源与日期：Tianyi Yan 等；IEEE Journal of Biomedical and Health Informatics；12月17日发表、12月18日收录，标注「延迟收录」。\n\n研究设计：9名因临床需要接受SEEG监测的药物难治性癫痫患者，随机、单盲、交叉比较130 Hz与1 Hz幅度调制频率，结合个体电场建模。\n\n关键结果：发作间期放电抑制主要见于发作起始区与刺激作用区重叠时；130 Hz条件反应较快，1 Hz条件较延迟。\n\n为什么值得关注：同时检验频率、实际作用区与病理靶区的关系，提供颅内生理证据。\n\n对 TLS/tPBM 的可迁移启示：分别验证靶区剂量覆盖和效应时间窗，避免仅凭设备标称靶点解释结果。\n\n证据边界：依据正式摘要；样本小，未确认独立假刺激条件。发作间期放电减少不能直接解释为临床发作减少或长期疗效。\n\n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43204557/)"
     ]
   },
   {

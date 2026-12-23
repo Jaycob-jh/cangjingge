@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">59 篇论文</p>
+<p data-topic-count aria-live="polite">61 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -51,6 +51,22 @@
 <a href="../library/record.html?id=paper-f56657c04080982c">查看文献详情</a> · <a href="../notes/posts/liu-2026-neonatal-hypoxia.html">论文笔记</a> · <a href="../library/tpbm/liu-2026-neonatal-hypoxia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2026-neonatal-hypoxia">加入对比</a>
 </p>
 <p>头皮红外测温在基线 ±0.3 °C 以内。损伤对照和假手术组接受相同操作，均不照光。</p>
+</article>
+<article id="paper-a7812b5a208e10fec265" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.physbeh.2025.115135">Photobiomodulation enhances cognitive function in aging rats and modulates cytochrome c oxidase activity and c-Fos expression in memory-related circuits</a></h3>
+<p>2026 · Rodríguez-Fernández L; Zorzo C; Gutiérrez-Menéndez A · Physiology &amp; behavior</p>
+<p class="topic-doi">10.1016/j.physbeh.2025.115135</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-e189f6935c82995a">查看文献详情</a> · <a href="../notes/posts/rodriguez-fernandez-2026-aging-reversal.html">论文笔记</a> · <a href="../library/tpbm/rodriguez-fernandez-2026-aging-reversal.html">参数与图表</a> · <a href="tpbm-compare.html?selected=rodriguez-fernandez-2026-aging-reversal">加入对比</a>
+</p>
+</article>
+<article id="paper-b4fcec67559fd3c8f247" class="topic-paper">
+<h3><a href="https://doi.org/10.1186/s12964-026-03078-6">Red630 light transcranial LED therapy enhances mitochondrial function and synaptic integrity in the hippocampus, attenuating memory loss in aged SAMP8 mice</a></h3>
+<p>2026 · Jara C; Venegas-Zamora L; Catenaccio A · Cell communication and signaling : CCS</p>
+<p class="topic-doi">10.1186/s12964-026-03078-6</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-990e00cdadbcac2f">查看文献详情</a> · <a href="../notes/posts/jara-2026-samp8-spatial-memory.html">论文笔记</a> · <a href="../library/tpbm/jara-2026-samp8-spatial-memory.html">参数与图表</a> · <a href="tpbm-compare.html?selected=jara-2026-samp8-spatial-memory">加入对比</a>
+</p>
 </article>
 <article id="paper-334adcbca444d7518a5c" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/jbio.70408">Supraorbital Near‐Infrared Stimulation and Portable EEG: An Exploratory Fixed‐Order Study of Spectral Markers and Signal Quality</a></h3>

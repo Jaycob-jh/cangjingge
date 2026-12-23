@@ -1,0 +1,23 @@
+---
+title: "Rodríguez-Fernández 2026｜撤掉平台后看它往哪找"
+date: 2026-12-23
+doi: "10.1016/j.physbeh.2025.115135"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2026 年"
+---
+
+**阅读范围**　2025-10-17 在线，2026 年卷期。读正式版全文 §2–3、表 1、图 1 和图 4–7。 PMID 41110494。
+
+## 怎么做
+
+18 只 9 月龄雄性 Wistar 大鼠随机分成前额照光或相同操作关灯组。跟踪系统仅在靶点对齐时允许 810 nm、40 Hz 照射。每次程序累计 12 分钟，按方法的 50% 脉冲占空比实际点亮 6 分钟，连做 11 天。约 45 分钟的单鼠平均流程时间含等待。
+
+## 结果怎么读
+
+图 4 的换位探测试次里，照光组偏向新目标象限（p ≤ 0.001），关灯组未检出象限偏好（p = 0.085）。这是两个组内对比。图 7 未检出两组游速差异。表 1 的 21.78 J/cm² 对应疗程表述，单次采用 §2.2 的约 1.98 J/cm²。
+
+## 对实验设计有什么用
+
+同时记录旧位置停留、新位置停留和游速，预先设定组间的换位指标。只凭一组显著、另一组不显著，无法确定两组差多少。
+
+[期刊原文](https://doi.org/10.1016/j.physbeh.2025.115135) · [图表与结果](https://digibuo.uniovi.es/dspace/bitstream/handle/10651/80814/2025.%20Rofriguez-Fern%C3%A1ndez.%209%20months.pdf?sequence=1#page=6) · [所属导读](../issues/2026-12-23-spatial-memory-strategy.qmd) · [当天推荐](https://jaycob-jh.github.io/cangjingge/notes/daily.html?date=2026-12-23) · [参数卡](../../library/tpbm/rodriguez-fernandez-2026-aging-reversal.qmd) · [研究问题](../../research/questions/spatial-memory-strategy.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/rodriguez-fernandez-2026-aging-reversal.qmd)
