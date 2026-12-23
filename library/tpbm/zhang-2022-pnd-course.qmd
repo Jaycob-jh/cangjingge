@@ -1,0 +1,56 @@
+---
+title: "术后小鼠的近红外照射与空间行为"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Zhang · 2022 · 动物**
+
+Transcranial Photobiomodulation Therapy Ameliorates Perioperative Neurocognitive Disorder Through Modulation of Mitochondrial Function in Aged Mice.
+
+*Neuroscience* · [DOI: 10.1016/j.neuroscience.2021.12.033](https://doi.org/10.1016/j.neuroscience.2021.12.033) · [阅读全文](https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf)
+
+阅读范围：开放正式版，核对分组、照射、图 1 和图 2。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=zhang-2022-pnd-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>18 月龄雄性 C57BL/6 小鼠，22 只/组<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2–3 页｜分组、经颅照射方法与图 1</a></dd></div>
+<div><dt>研究设计</dt><dd>随机四组：未手术、未手术＋照射、手术模型、手术模型＋照射。<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2–3 页｜分组、经颅照射方法与图 1</a></dd></div>
+<div><dt>波长</dt><dd>810 nm<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2–3 页｜分组、经颅照射方法与图 1</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>同段同时写连续波和 88% 占空比，模式不选定。<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2–3 页｜分组、经颅照射方法与图 1</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛头皮，眼后和耳前区域<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2–3 页｜分组、经颅照射方法与图 1</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>原文报 40 mW/cm²，未明示峰值或平均。<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2–3 页｜分组、经颅照射方法与图 1</a></dd></div>
+<div><dt>光斑</dt><dd>剃毛头皮区域约 1 cm²，方法未独立标定实际光斑。<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2–3 页｜分组、经颅照射方法与图 1</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>日间每日 2 次，每次 15 分钟、间隔 2 小时，连续两周。<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2–3 页｜分组、经颅照射方法与图 1</a></dd></div>
+<div><dt>剂量</dt><dd>原文估算前额皮层 5.76 J/cm²、海马 2.16 J/cm²，按脑区分别读；未当作头皮单次剂量。<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2–3 页｜分组、经颅照射方法与图 1</a></dd></div>
+<div><dt>对照怎么做</dt><dd>未手术对照和手术模型对照无照射；原文未写等时关灯。<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2–3 页｜分组、经颅照射方法与图 1</a></dd></div>
+<div><dt>观察指标</dt><dd>Barnes 迷宫找到目标孔的时间、错误孔数。<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=6" target="_blank" rel="noopener">正式版 PDF 第 6 页图 2E–F｜Barnes 迷宫</a></dd></div>
+<div><dt>测量时间</dt><dd>图 1 的 14 天指疗程天数，行为测量在其后。<br><a href="https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2–3 页｜分组、经颅照射方法与图 1</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 2E–F：训练后第 1、8 天，手术＋照射组找到目标孔用时与错孔数低于手术模型组（图注每组 22 只）。（[正式版 PDF 第 6 页图 2E–F｜Barnes 迷宫](https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=6)）
+
+## 对实验设计有什么用
+
+按手术状态比较照射和对照。分开记录照射日程、随访测试和在各脑区估算的剂量。
+
+## 接着读
+
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="zhang-2022-pnd-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

@@ -164,6 +164,24 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/cardoso-2021-aged-signaling.qmd) · [方法 Laser and Control Protocol](https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#:~:text=The%20rats%20were%20randomly%20distributed) · [图 2，海马蛋白表达和活化](https://pmc.ncbi.nlm.nih.gov/articles/PMC8446546/#F2)
 
+### Zhang · 2022：术后小鼠的近红外照射与空间行为
+
+图 2E–F：训练后第 1、8 天，手术＋照射组找到目标孔用时与错孔数低于手术模型组（图注每组 22 只）。
+
+[研究参数与结果](../../library/tpbm/zhang-2022-pnd-course.qmd) · [正式版 PDF 第 6 页图 2E–F｜Barnes 迷宫](https://www.sciencedirect.com/science/article/pii/S0306452221006643/pdf#page=6)
+
+### Salehpour · 2018：老龄小鼠连续两周照射的实验方案
+
+Representative Results：原文报告老龄照射组相对老龄关灯组空间行为和海马 ATP 有改善。光透射用的是另一套功率和样本。
+
+[研究参数与结果](../../library/tpbm/salehpour-2018-jove-course.qmd) · [JoVE 正式版 Representative Results｜Barnes 迷宫和海马 ATP](https://www.jove.com/t/59076/a-protocol-for-transcranial-photobiomodulation-therapy-in-mice#:~:text=Representative%20Results)
+
+### Lundie · 2025：两次照光访视中的任务表现
+
+图 2：高负荷方向记忆的 K 值约 4.70 对 2.58（照光对假刺激，p = 0.039）；颜色任务未见同样差异。
+
+[研究参数与结果](../../library/tpbm/lundie-2025-two-sessions-course.qmd) · [正式版 Results · Working Memory，图 2｜方向和颜色任务](https://oup.silverchair-cdn.com/article-minimal/8256308#532557314)
+
 ## 做实验时看什么
 
 - 预先选定一个主要行为指标，避免看完结果再挑任务。
@@ -199,5 +217,8 @@ toc: true
 - [Hu · 2023：连续照光后，3-back 表现提高，任务血氧为何下降？](../../library/tpbm/hu-2023-nback.qmd)
 - [Salehpour · 2017：迷宫成绩和线粒体指标是否同步？](../../library/tpbm/salehpour-2017-aging-laser.qmd)
 - [Cardoso · 2021：海马 Akt 活化后，论文有没有测记忆？](../../library/tpbm/cardoso-2021-aged-signaling.qmd)
+- [Zhang · 2022：术后小鼠的近红外照射与空间行为](../../library/tpbm/zhang-2022-pnd-course.qmd)
+- [Salehpour · 2018：老龄小鼠连续两周照射的实验方案](../../library/tpbm/salehpour-2018-jove-course.qmd)
+- [Lundie · 2025：两次照光访视中的任务表现](../../library/tpbm/lundie-2025-two-sessions-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

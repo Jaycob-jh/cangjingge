@@ -140,6 +140,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/athari-2026-dose-synaptic-memory.qmd) · [tPBM 方法｜正式 PDF 第 3–4 页，入射与估算皮层剂量](https://link.springer.com/content/pdf/10.1007/s10103-026-05108-8.pdf#page=3)
 
+### Salehpour · 2018：老龄小鼠连续两周照射的实验方案
+
+Representative Results：原文报告老龄照射组相对老龄关灯组空间行为和海马 ATP 有改善。光透射用的是另一套功率和样本。
+
+[研究参数与结果](../../library/tpbm/salehpour-2018-jove-course.qmd) · [JoVE 正式版 Representative Results｜Barnes 迷宫和海马 ATP](https://www.jove.com/t/59076/a-protocol-for-transcranial-photobiomodulation-therapy-in-mice#:~:text=Representative%20Results)
+
 ## 做实验时看什么
 
 - 头皮剂量、模型预测的脑内剂量和实测脑信号分别保存。
@@ -169,5 +175,6 @@ toc: true
 - [Ma · 2025：光箱里的光强，能代表海马收到的光吗？](../../library/tpbm/ma-2025-bbb.qmd)
 - [Cao · 2026：同为 20 mW/cm²，前额叶和海马的光一样多吗？](../../library/tpbm/cao-2026-target-dose.qmd)
 - [Athari · 2026：记忆和突触反应改善时，剂量越高越好吗？](../../library/tpbm/athari-2026-dose-synaptic-memory.qmd)
+- [Salehpour · 2018：老龄小鼠连续两周照射的实验方案](../../library/tpbm/salehpour-2018-jove-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

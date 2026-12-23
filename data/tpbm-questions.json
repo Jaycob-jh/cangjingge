@@ -654,7 +654,10 @@
       "shahdadian-2022",
       "hu-2023-nback",
       "salehpour-2017-aging-laser",
-      "cardoso-2021-aged-signaling"
+      "cardoso-2021-aged-signaling",
+      "zhang-2022-pnd-course",
+      "salehpour-2018-jove-course",
+      "lundie-2025-two-sessions-course"
     ],
     "evidence": [
       {
@@ -890,6 +893,30 @@
           "m",
           "r"
         ]
+      },
+      {
+        "study": "zhang-2022-pnd-course",
+        "heading": "术后小鼠的近红外照射与空间行为",
+        "text": "图 2E–F：训练后第 1、8 天，手术＋照射组找到目标孔用时与错孔数低于手术模型组（图注每组 22 只）。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "salehpour-2018-jove-course",
+        "heading": "老龄小鼠连续两周照射的实验方案",
+        "text": "Representative Results：原文报告老龄照射组相对老龄关灯组空间行为和海马 ATP 有改善。光透射用的是另一套功率和样本。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "lundie-2025-two-sessions-course",
+        "heading": "两次照光访视中的任务表现",
+        "text": "图 2：高负荷方向记忆的 K 值约 4.70 对 2.58（照光对假刺激，p = 0.039）；颜色任务未见同样差异。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -933,7 +960,9 @@
       "blivet-2022-head-abdomen",
       "berman-2017-dementia-helmet",
       "santos-2019-parkinson-walking",
-      "hu-2023-nback"
+      "hu-2023-nback",
+      "salehpour-2019-multimodal-course",
+      "horner-2020-combined-course"
     ],
     "evidence": [
       {
@@ -1197,6 +1226,22 @@
           "r2",
           "l"
         ]
+      },
+      {
+        "study": "salehpour-2019-multimodal-course",
+        "heading": "头部与鼻内照射分阶段加入的单病例",
+        "text": "表 2：同一人 MoCA 从 18 到 24、工作记忆问卷从 53 到 10。病例设计无法把变化归因于任何一个照射部位。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "horner-2020-combined-course",
+        "heading": "生酮干预合并头部与鼻内照射的单病例",
+        "text": "Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无法估计照射的单独作用。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1231,7 +1276,8 @@
       "purushothuman-2014-ad",
       "ma-2025-bbb",
       "cao-2026-target-dose",
-      "athari-2026-dose-synaptic-memory"
+      "athari-2026-dose-synaptic-memory",
+      "salehpour-2018-jove-course"
     ],
     "evidence": [
       {
@@ -1420,6 +1466,14 @@
         "text": "方法列 26.7、53.3、106.7 J/cm² 入射表面剂量，对应估算皮层约 8、16、32 J/cm²。三个时长分别为 5、10、20 秒。31% 透射为估算参数。",
         "sources": [
           "p"
+        ]
+      },
+      {
+        "study": "salehpour-2018-jove-course",
+        "heading": "老龄小鼠连续两周照射的实验方案",
+        "text": "Representative Results：原文报告老龄照射组相对老龄关灯组空间行为和海马 ATP 有改善。光透射用的是另一套功率和样本。",
+        "sources": [
+          "r"
         ]
       }
     ],
@@ -1837,7 +1891,9 @@
       "zaizar-2023-fear",
       "blivet-2018-head-or-abdomen",
       "gordon-2023-head-abdomen-leg",
-      "guimaraes-2026-head-abdomen-microbiome"
+      "guimaraes-2026-head-abdomen-microbiome",
+      "salehpour-2019-multimodal-course",
+      "horner-2020-combined-course"
     ],
     "evidence": [
       {
@@ -1926,6 +1982,22 @@
         "sources": [
           "m",
           "f"
+        ]
+      },
+      {
+        "study": "salehpour-2019-multimodal-course",
+        "heading": "头部与鼻内照射分阶段加入的单病例",
+        "text": "表 2：同一人 MoCA 从 18 到 24、工作记忆问卷从 53 到 10。病例设计无法把变化归因于任何一个照射部位。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "horner-2020-combined-course",
+        "heading": "生酮干预合并头部与鼻内照射的单病例",
+        "text": "Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无法估计照射的单独作用。",
+        "sources": [
+          "r"
         ]
       }
     ],

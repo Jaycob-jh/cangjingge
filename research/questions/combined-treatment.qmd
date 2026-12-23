@@ -74,6 +74,18 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/guimaraes-2026-head-abdomen-microbiome.qmd) · [PDF 第 3 页｜干预与采样](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600810/pdf/#page=3) · [PDF 第 4 页｜图 1 与表 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600810/pdf/#page=4)
 
+### Salehpour · 2019：头部与鼻内照射分阶段加入的单病例
+
+表 2：同一人 MoCA 从 18 到 24、工作记忆问卷从 53 到 10。病例设计无法把变化归因于任何一个照射部位。
+
+[研究参数与结果](../../library/tpbm/salehpour-2019-multimodal-course.qmd) · [正式版第 163 页表 2｜干预前后读数](https://www.researchgate.net/publication/327703461_Rapid_Reversal_of_Cognitive_Decline_Olfactory_Dysfunction_and_Quality_of_Life_Using_Multi-Modality_Photobiomodulation_Therapy_Case_Report#:~:text=Descriptive%20Data%20of%20Patients)
+
+### Horner · 2020：生酮干预合并头部与鼻内照射的单病例
+
+Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无法估计照射的单独作用。
+
+[研究参数与结果](../../library/tpbm/horner-2020-combined-course.qmd) · [期刊校样 Results（第 5–6 页）｜MoCA 前后与检查时点](https://www.academia.edu/112341445/Nutritional_Ketosis_and_photobiomodulation_remediate_mitochondria_warding_off_Alzheimer_s_disease_in_a_diabetic_ApoE4_patient_with_mild_cognitive_impairment_A_case_report#:~:text=The%20MoCA%20score%20improved)
+
 ## 做实验时看什么
 
 - 预先指定联合组与各单独干预组的直接比较。
@@ -91,5 +103,7 @@ toc: true
 - [Blivet · 2018：Blivet 2018｜照头、照腹，还是两处一起照？](../../library/tpbm/blivet-2018-head-or-abdomen.qmd)
 - [Gordon · 2023：Gordon 2023｜把照光位置移到腹部或腿，还能观察到脑内变化吗？](../../library/tpbm/gordon-2023-head-abdomen-leg.qmd)
 - [Guimarães · 2026：Guimarães 2026｜头腹联合照光前后，粪便菌群读数变了什么？](../../library/tpbm/guimaraes-2026-head-abdomen-microbiome.qmd)
+- [Salehpour · 2019：头部与鼻内照射分阶段加入的单病例](../../library/tpbm/salehpour-2019-multimodal-course.qmd)
+- [Horner · 2020：生酮干预合并头部与鼻内照射的单病例](../../library/tpbm/horner-2020-combined-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)
