@@ -26,6 +26,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/zhang-2026-glia-amyloid.qmd) · [正式期刊全文，图 4G](https://pmc.ncbi.nlm.nih.gov/articles/PMC13287457/)
 
+### Blokina · 2024：老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激
+
+图 10 报告老龄动物 NREM 照射后脑组织可溶性 Aβ 下降至接近成年参照水平，清醒照射未见同样下降。图 8–9 的颈深淋巴结荧光来自另外的单次实验。
+
+[研究参数与结果](../../library/tpbm/blokina-2024-eeg-sleep-course.qmd) · [期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）](https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A)
+
 ## 做实验时看什么
 
 - 安排年龄匹配的对照，用同一只动物配对行为、连接和组织结果。
@@ -35,5 +41,6 @@ toc: true
 
 - [De Taboada 2011：斑块体积与总 Aβ42 会一起下降吗？](../../library/tpbm/de-taboada-2011-amyloid-808.qmd)
 - [Bowen Zhang 2026：40 Hz 和连续光改变的是同一个细胞反应吗？](../../library/tpbm/zhang-2026-glia-amyloid.qmd)
+- [Blokina · 2024：老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激](../../library/tpbm/blokina-2024-eeg-sleep-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

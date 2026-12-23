@@ -1011,7 +1011,8 @@
       "hao-2024-mdd-course",
       "flora-2024-opioid-course",
       "odonnell-2021-bipolar-course",
-      "kerppers-2020-945nm-course"
+      "kerppers-2020-945nm-course",
+      "wang-2023-gad-820-course"
     ],
     "evidence": [
       {
@@ -1323,6 +1324,14 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "wang-2023-gad-820-course",
+        "heading": "左前额叶 820 nm 照射 14 天的广泛性焦虑试验",
+        "text": "图 3A 的 HAMA 在治疗结束时真刺激组较关灯组低 7.42 分。分层模型报告组间疗效差异 p = 0.021。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1595,7 +1604,8 @@
       "semyachkina-2023-sleep-drainage",
       "li-2026-resting-dose-drift",
       "zhao-2022-scd-sleep",
-      "zhang-2025-acute-sleepiness"
+      "zhang-2025-acute-sleepiness",
+      "blokina-2024-eeg-sleep-course"
     ],
     "evidence": [
       {
@@ -1683,6 +1693,14 @@
           "m",
           "r"
         ]
+      },
+      {
+        "study": "blokina-2024-eeg-sleep-course",
+        "heading": "老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激",
+        "text": "图 10 报告老龄动物 NREM 照射后脑组织可溶性 Aβ 下降至接近成年参照水平，清醒照射未见同样下降。图 8–9 的颈深淋巴结荧光来自另外的单次实验。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1701,7 +1719,8 @@
       "li-2021-stress-memory-atp",
       "mazaheri-2026-stress-melatonin",
       "li-2021-underwater",
-      "kerppers-2020-945nm-course"
+      "kerppers-2020-945nm-course",
+      "wang-2023-gad-820-course"
     ],
     "evidence": [
       {
@@ -1746,6 +1765,14 @@
         "study": "kerppers-2020-945nm-course",
         "heading": "额窦区每日 945 nm LED 与关灯对照",
         "text": "图 1 和结果段报告，照射组 HADS 焦虑分量表由 10.75 ± 2.49 降至 6.66 ± 2.50（组内 p = 0.015）。文中抑郁分量表复用了相同的数值，保留为待核。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "wang-2023-gad-820-course",
+        "heading": "左前额叶 820 nm 照射 14 天的广泛性焦虑试验",
+        "text": "图 3A 的 HAMA 在治疗结束时真刺激组较关灯组低 7.42 分。分层模型报告组间疗效差异 p = 0.021。",
         "sources": [
           "r"
         ]
@@ -2166,7 +2193,8 @@
     "answer": "在青年雄鼠中，睡眠照光组比清醒照光组更快达到训练标准。老龄鼠实验也观察到睡眠照光组相对无光对照的差异，但两项研究报告的组间检验不同。",
     "studies": [
       "semyachkina-2023-sleep-drainage",
-      "sleep-aging-2025"
+      "sleep-aging-2025",
+      "blokina-2024-eeg-sleep-course"
     ],
     "evidence": [
       {
@@ -2183,6 +2211,14 @@
         "text": "图 3d，睡眠照光组脑内 Aβ 荧光为 4.80 ± 0.45，清醒照光组为 7.12 ± 0.83，对照组为 7.62 ± 0.48（任意单位，均值 ± SEM）。作者报告睡眠组相对对照有差异，清醒组相对对照未达显著。",
         "sources": [
           "f3",
+          "r"
+        ]
+      },
+      {
+        "study": "blokina-2024-eeg-sleep-course",
+        "heading": "老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激",
+        "text": "图 10 报告老龄动物 NREM 照射后脑组织可溶性 Aβ 下降至接近成年参照水平，清醒照射未见同样下降。图 8–9 的颈深淋巴结荧光来自另外的单次实验。",
+        "sources": [
           "r"
         ]
       }
@@ -2312,7 +2348,8 @@
     "answer": "同一干预在不同指标上的结果可以分离。要回答记忆或网络有没有恢复，需要记录对应指标及其组间差异。",
     "studies": [
       "de-taboada-2011-amyloid-808",
-      "zhang-2026-glia-amyloid"
+      "zhang-2026-glia-amyloid",
+      "blokina-2024-eeg-sleep-course"
     ],
     "evidence": [
       {
@@ -2327,6 +2364,14 @@
         "study": "zhang-2026-glia-amyloid",
         "heading": "40 Hz 和连续光改变的是同一个细胞反应吗？",
         "text": "图 4G 的 CA1 中，40 Hz 组斑块周围小胶质细胞信号约为 5xFAD 对照的两倍（p = 0.03）。CA2/3 更明显的变化见于连续组，约为对照的 2.5 倍（p = 0.003）。图量化的是斑块附近的细胞反应，并未直接追踪清除速率。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "blokina-2024-eeg-sleep-course",
+        "heading": "老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激",
+        "text": "图 10 报告老龄动物 NREM 照射后脑组织可溶性 Aβ 下降至接近成年参照水平，清醒照射未见同样下降。图 8–9 的颈深淋巴结荧光来自另外的单次实验。",
         "sources": [
           "r"
         ]

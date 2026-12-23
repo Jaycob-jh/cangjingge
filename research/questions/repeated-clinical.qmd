@@ -218,6 +218,12 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 
 [研究参数与结果](../../library/tpbm/kerppers-2020-945nm-course.qmd) · [正式版 Results、图 1–2｜HADS 焦虑与抑郁分量表](https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Figure%201%20shows%20the%20mean%20values)
 
+### Wang · 2023：左前额叶 820 nm 照射 14 天的广泛性焦虑试验
+
+图 3A 的 HAMA 在治疗结束时真刺激组较关灯组低 7.42 分。分层模型报告组间疗效差异 p = 0.021。
+
+[研究参数与结果](../../library/tpbm/wang-2023-gad-820-course.qmd) · [正式版 §3.2、图 3A｜HAMA 的组间变化](https://www.sciencedirect.com/science/article/pii/S0361923023001077#:~:text=The%20HLM%20showed%20that%20the%20HAMA%20scores)
+
 ## 做实验时看什么
 
 - 把即时反应、疗程末结果和停用后保持分别设定测量时间。
@@ -262,5 +268,6 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 - [Flora · 2024：阿片使用障碍康复中加入 8 周头盔照射](../../library/tpbm/flora-2024-opioid-course.qmd)
 - [O’Donnell · 2021：双相障碍老年患者的双侧额极交叉照射](../../library/tpbm/odonnell-2021-bipolar-course.qmd)
 - [Kerppers · 2020：额窦区每日 945 nm LED 与关灯对照](../../library/tpbm/kerppers-2020-945nm-course.qmd)
+- [Wang · 2023：左前额叶 820 nm 照射 14 天的广泛性焦虑试验](../../library/tpbm/wang-2023-gad-820-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

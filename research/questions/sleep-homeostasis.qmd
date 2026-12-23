@@ -68,6 +68,12 @@ Fz 校正后 δ 功率，主动组 46.44、假刺激组 80.33 μV²（p < 0.001�
 
 [研究参数与结果](../../library/tpbm/zhang-2025-acute-sleepiness.qmd) · [方法 §2.2、2.3.5 与表 2，PDF 第 3–5 页](https://doi.org/10.1002/jbio.70004) · [图 6A 与 §3.1，PDF 第 6 页附近](https://doi.org/10.1002/jbio.70004)
 
+### Blokina · 2024：老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激
+
+图 10 报告老龄动物 NREM 照射后脑组织可溶性 Aβ 下降至接近成年参照水平，清醒照射未见同样下降。图 8–9 的颈深淋巴结荧光来自另外的单次实验。
+
+[研究参数与结果](../../library/tpbm/blokina-2024-eeg-sleep-course.qmd) · [期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）](https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A)
+
 ## 做实验时看什么
 
 - 提前约定主要睡眠终点，把主观量表、体动推算和脑电分期分别解释。
@@ -84,5 +90,6 @@ Fz 校正后 δ 功率，主动组 46.44、假刺激组 80.33 μV²（p < 0.001�
 - [Li · 2026：照光是在提高α功率，还是减慢静息漂移？](../../library/tpbm/li-2026-resting-dose-drift.qmd)
 - [Zhao · 2022：第五晚睡眠效率差异，和多晚总体差异是两回事](../../library/tpbm/zhao-2022-scd-sleep.qmd)
 - [Zhang · 2025：照光后立即不困，测的是清醒感](../../library/tpbm/zhang-2025-acute-sleepiness.qmd)
+- [Blokina · 2024：老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激](../../library/tpbm/blokina-2024-eeg-sleep-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

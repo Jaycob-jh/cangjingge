@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="wavelength-penetration"></div>
 <section class="topic-bibliography" aria-label="波长与光穿透相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">52 篇论文</p>
+<p data-topic-count aria-live="polite">53 篇论文</p>
 <div class="topic-papers">
 <article id="paper-257d9a6e4bd5cecfdcd5" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurom.2026.04.008">Auditory Cortex Photobiomodulation Ameliorates Tinnitus-like Behavior by Reversing Synaptic Excitation/Inhibition Imbalance in Mice.</a></h3>
@@ -173,6 +173,14 @@
 <p class="topic-doi">10.1002/jbio.202300343</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-e9c373ef08c59148">查看文献详情</a> · <a href="../library/tpbm/chen-2024-rchi-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chen-2024-rchi-course">加入对比</a>
+</p>
+</article>
+<article id="paper-aee38f3b900971c83c20" class="topic-paper">
+<h3><a href="https://doi.org/10.3791/67035">Photobiomodulation under Electroencephalographic Controls of Sleep for Stimulation of Lymphatic Removal of Toxins from Mouse Brain</a></h3>
+<p>2024 · Blokina I; Iluykov E; Myagkov D · Journal of visualized experiments : JoVE</p>
+<p class="topic-doi">10.3791/67035</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-43130babea84f5b5">查看文献详情</a> · <a href="../library/tpbm/blokina-2024-eeg-sleep-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blokina-2024-eeg-sleep-course">加入对比</a>
 </p>
 </article>
 <article id="paper-91e821e4affeb31120cc" class="topic-paper">

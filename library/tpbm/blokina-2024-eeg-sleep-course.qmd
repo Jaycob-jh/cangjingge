@@ -1,0 +1,58 @@
+---
+title: "老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Blokina · 2024 · 动物**
+
+Photobiomodulation under Electroencephalographic Controls of Sleep for Stimulation of Lymphatic Removal of Toxins from Mouse Brain.
+
+*Journal of Visualized Experiments* · [DOI: 10.3791/67035](https://doi.org/10.3791/67035) · [阅读全文](https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for)
+
+阅读范围：JoVE 正式版网页正文，核对 Protocol §§4、7–9 与图 8–10 图注。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=blokina-2024-eeg-sleep-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>结果按成年（2–3 月龄）与老龄（16–18 月龄）雄鼠分层，Results 写 BALB/c。英文 Summary 写 C57BL/6。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A" target="_blank" rel="noopener">期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）</a></dd></div>
+<div><dt>研究设计</dt><dd>先在成年清醒小鼠筛剂量及波长，再比较老龄小鼠睡眠门控与清醒照射。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A" target="_blank" rel="noopener">期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）</a></dd></div>
+<div><dt>波长</dt><dd>10 天阶段为 1050 nm。880 和 1300 nm 用于前期独立的波长与模式比较。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%209%3A" target="_blank" rel="noopener">期刊正文 Results 第二阶段、图 9｜成年清醒小鼠的波长与模式比较</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>10 天阶段用脉冲 LED。NREM 组仅在符合脑电条件时开启，转入 REM 或醒来后停止，累计达到该次目标剂量时结束。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=under%20EEG%20control%20of%20NREM%20sleep" target="_blank" rel="noopener">期刊正文 Protocol §4、§7、§9｜头部装置、睡眠门控与 ELISA</a></dd></div>
+<div><dt>照射位置</dt><dd>头部经颅给光，支架固定在枕骨。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=under%20EEG%20control%20of%20NREM%20sleep" target="_blank" rel="noopener">期刊正文 Protocol §4、§7、§9｜头部装置、睡眠门控与 ELISA</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>10 天组未分列动物头部实际辐照度。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A" target="_blank" rel="noopener">期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）</a></dd></div>
+<div><dt>光斑</dt><dd>支架尺寸与有效照射光斑是不同指标。10 天组未单列后者。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=under%20EEG%20control%20of%20NREM%20sleep" target="_blank" rel="noopener">期刊正文 Protocol §4、§7、§9｜头部装置、睡眠门控与 ELISA</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>10 天是疗程时间。NREM 组单次一直累计到目标剂量，实际历时与逐只完成次数未给出。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=under%20EEG%20control%20of%20NREM%20sleep" target="_blank" rel="noopener">期刊正文 Protocol §4、§7、§9｜头部装置、睡眠门控与 ELISA</a></dd></div>
+<div><dt>剂量</dt><dd>图 10 标注 30 J/cm²。早期单次剂量比较见图 8。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A" target="_blank" rel="noopener">期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）</a></dd></div>
+<div><dt>对照怎么做</dt><dd>图 10 有成年及老龄基线参照。两老龄照射条件为 EEG 确认 NREM 与清醒。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A" target="_blank" rel="noopener">期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）</a></dd></div>
+<div><dt>观察指标</dt><dd>图 8–9 为颈深淋巴结荧光示踪，图 10 为脑组织可溶性 Aβ（pg/mL）。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A" target="_blank" rel="noopener">期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）</a></dd></div>
+<div><dt>测量时间</dt><dd>装置准备、成年动物单次实验及老龄动物 10 天阶段分开。<br><a href="https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A" target="_blank" rel="noopener">期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 10 报告老龄动物 NREM 照射后脑组织可溶性 Aβ 下降至接近成年参照水平，清醒照射未见同样下降。图 8–9 的颈深淋巴结荧光来自另外的单次实验。（[期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）](https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A)）
+
+## 对实验设计有什么用
+
+按 EEG 判定的状态定义启动与暂停条件。用光剂量和光照日志分开比较状态效应与实际给光时程。
+
+## 接着读
+
+- [光刺激后，主观睡眠与脑电指标是否同步变化？](../../research/questions/sleep-homeostasis.qmd)
+- [同一套光照参数，用在睡眠和清醒时，结果一样吗？](../../research/questions/sleep-wake-timing.qmd)
+- [小鼠照光后，淀粉样斑块变少就意味着记忆或脑网络恢复吗？](../../research/questions/amyloid-memory.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="blokina-2024-eeg-sleep-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

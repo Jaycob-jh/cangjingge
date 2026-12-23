@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">116 篇论文</p>
+<p data-topic-count aria-live="polite">118 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -396,6 +396,14 @@
 <a href="../library/record.html?id=paper-e9c373ef08c59148">查看文献详情</a> · <a href="../library/tpbm/chen-2024-rchi-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chen-2024-rchi-course">加入对比</a>
 </p>
 </article>
+<article id="paper-aee38f3b900971c83c20" class="topic-paper">
+<h3><a href="https://doi.org/10.3791/67035">Photobiomodulation under Electroencephalographic Controls of Sleep for Stimulation of Lymphatic Removal of Toxins from Mouse Brain</a></h3>
+<p>2024 · Blokina I; Iluykov E; Myagkov D · Journal of visualized experiments : JoVE</p>
+<p class="topic-doi">10.3791/67035</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-43130babea84f5b5">查看文献详情</a> · <a href="../library/tpbm/blokina-2024-eeg-sleep-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blokina-2024-eeg-sleep-course">加入对比</a>
+</p>
+</article>
 <article id="paper-f1e5897162cd354407ed" class="topic-paper">
 <h3><a href="https://doi.org/10.1364/boe.505618">Technology of the photobiostimulation of the brain&#x27;s drainage system during sleep for improvement of learning and memory in male mice</a></h3>
 <p>2024 · O. Semyachkina-Glushkovskaya; I. Fedosov; A. Zaikin · Biomed Opt Express</p>
@@ -437,6 +445,14 @@
 <a href="../library/record.html?id=paper-5658e08d3840bf9d">查看文献详情</a>
 </p>
 <p>9 名轻度脑外伤后持续症状患者先经历假刺激期。6 周干预后，2 人在神经心理测验中改善，主观问卷与客观测验结果并不一致。</p>
+</article>
+<article id="paper-6b118f0cdf1f4b2a5022" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.brainresbull.2023.110682">820-nm Transcranial near-infrared stimulation on the left DLPFC relieved anxiety: A randomized, double-blind, sham-controlled study</a></h3>
+<p>2023 · Wang H; Song P; Hou Y · Brain research bulletin</p>
+<p class="topic-doi">10.1016/j.brainresbull.2023.110682</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-efafef3dac6ce47f">查看文献详情</a> · <a href="../library/tpbm/wang-2023-gad-820-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2023-gad-820-course">加入对比</a>
+</p>
 </article>
 <article id="paper-152768044c1adbcada13" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.eclinm.2023.102338">A novel transcranial photobiomodulation device to address motor signs of Parkinson&#x27;s disease: a parallel randomised feasibility study</a></h3>

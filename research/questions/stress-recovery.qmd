@@ -44,6 +44,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/kerppers-2020-945nm-course.qmd) · [正式版 Results、图 1–2｜HADS 焦虑与抑郁分量表](https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Figure%201%20shows%20the%20mean%20values)
 
+### Wang · 2023：左前额叶 820 nm 照射 14 天的广泛性焦虑试验
+
+图 3A 的 HAMA 在治疗结束时真刺激组较关灯组低 7.42 分。分层模型报告组间疗效差异 p = 0.021。
+
+[研究参数与结果](../../library/tpbm/wang-2023-gad-820-course.qmd) · [正式版 §3.2、图 3A｜HAMA 的组间变化](https://www.sciencedirect.com/science/article/pii/S0361923023001077#:~:text=The%20HLM%20showed%20that%20the%20HAMA%20scores)
+
 ## 做实验时看什么
 
 - 先明确行为指标的含义。危险情境中的冻结增加可对应记忆保存，开放臂探索增加则常用于描述较低的焦虑样行为。
@@ -57,5 +63,6 @@ toc: true
 - [Mazaheri 等 · 2026：炎症基因下降时，焦虑样行为也会同步改善吗？](../../library/tpbm/mazaheri-2026-stress-melatonin.qmd)
 - [Li · 2021（水下创伤）：创伤后照光，大鼠当场就会多探索吗？](../../library/tpbm/li-2021-underwater.qmd)
 - [Kerppers · 2020：额窦区每日 945 nm LED 与关灯对照](../../library/tpbm/kerppers-2020-945nm-course.qmd)
+- [Wang · 2023：左前额叶 820 nm 照射 14 天的广泛性焦虑试验](../../library/tpbm/wang-2023-gad-820-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)
