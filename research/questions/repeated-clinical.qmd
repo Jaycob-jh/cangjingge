@@ -212,6 +212,12 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 
 [研究参数与结果](../../library/tpbm/odonnell-2021-bipolar-course.qmd) · [期刊正文表 4A–B｜同一参与者的任务结果](https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS)
 
+### Kerppers · 2020：额窦区每日 945 nm LED 与关灯对照
+
+图 1 和结果段报告，照射组 HADS 焦虑分量表由 10.75 ± 2.49 降至 6.66 ± 2.50（组内 p = 0.015）。文中抑郁分量表复用了相同的数值，保留为待核。
+
+[研究参数与结果](../../library/tpbm/kerppers-2020-945nm-course.qmd) · [正式版 Results、图 1–2｜HADS 焦虑与抑郁分量表](https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Figure%201%20shows%20the%20mean%20values)
+
 ## 做实验时看什么
 
 - 把即时反应、疗程末结果和停用后保持分别设定测量时间。
@@ -255,5 +261,6 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 - [Hao · 2024：左额极连续照射 14 天的抑郁症先导研究](../../library/tpbm/hao-2024-mdd-course.qmd)
 - [Flora · 2024：阿片使用障碍康复中加入 8 周头盔照射](../../library/tpbm/flora-2024-opioid-course.qmd)
 - [O’Donnell · 2021：双相障碍老年患者的双侧额极交叉照射](../../library/tpbm/odonnell-2021-bipolar-course.qmd)
+- [Kerppers · 2020：额窦区每日 945 nm LED 与关灯对照](../../library/tpbm/kerppers-2020-945nm-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

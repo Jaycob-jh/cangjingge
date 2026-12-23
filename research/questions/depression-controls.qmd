@@ -44,6 +44,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/hao-2024-mdd-course.qmd) · [正式版 PDF 第 5 页图 3–4｜治疗前后及随访量表](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=5)
 
+### Kerppers · 2020：额窦区每日 945 nm LED 与关灯对照
+
+图 1 和结果段报告，照射组 HADS 焦虑分量表由 10.75 ± 2.49 降至 6.66 ± 2.50（组内 p = 0.015）。文中抑郁分量表复用了相同的数值，保留为待核。
+
+[研究参数与结果](../../library/tpbm/kerppers-2020-945nm-course.qmd) · [正式版 Results、图 1–2｜HADS 焦虑与抑郁分量表](https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Figure%201%20shows%20the%20mean%20values)
+
 ## 做实验时看什么
 
 - 固定既有治疗、就诊频率和评估日程，随机比较真实与匹配假照射。
@@ -57,5 +63,6 @@ toc: true
 - [Disner · 2016：Disner 2016｜注意训练先有反应，照光的收益会更大吗？](../../library/tpbm/disner-2016-attention-training.qmd)
 - [Barrett · 2025：Barrett 2025｜加光照的差异能维持到停照之后吗？](../../library/tpbm/barrett-2025-icbt-add-on.qmd)
 - [Hao · 2024：左额极连续照射 14 天的抑郁症先导研究](../../library/tpbm/hao-2024-mdd-course.qmd)
+- [Kerppers · 2020：额窦区每日 945 nm LED 与关灯对照](../../library/tpbm/kerppers-2020-945nm-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

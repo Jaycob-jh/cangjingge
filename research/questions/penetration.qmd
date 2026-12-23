@@ -152,6 +152,12 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 
 [研究参数与结果](../../library/tpbm/chen-2024-rchi-course.qmd) · [正式版 PDF 第 3 页图 1D–F 与第 5 页 §3.1｜行为测试](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=3)
 
+### Chen · 2013：兔皮层测温与同日三次照射后的组织学
+
+图 2 的连续光测温中，估算皮层 55.6 mW/cm² 未观察到升温，111.1 mW/cm² 平均升约 0.5 °C。作者认为脉冲测温可能受探头干扰。图 3 对两个三次照射组的代表性切片未见明显坏死或神经细胞损伤。
+
+[研究参数与结果](../../library/tpbm/chen-2013-rabbit-thermal-course.qmd) · [刊载页 101–102，图 2–3、§3.1–3.2｜温升与组织学](https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Brain%20temperature%20measurement)
+
 ## 做实验时看什么
 
 - 头皮剂量、模型预测的脑内剂量和实测脑信号分别保存。
@@ -183,5 +189,6 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 - [Athari · 2026：记忆和突触反应改善时，剂量越高越好吗？](../../library/tpbm/athari-2026-dose-synaptic-memory.qmd)
 - [Salehpour · 2018：老龄小鼠连续两周照射的实验方案](../../library/tpbm/salehpour-2018-jove-course.qmd)
 - [Chen · 2024：重复闭合性头伤大鼠的 20 天照射](../../library/tpbm/chen-2024-rchi-course.qmd)
+- [Chen · 2013：兔皮层测温与同日三次照射后的组织学](../../library/tpbm/chen-2013-rabbit-thermal-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

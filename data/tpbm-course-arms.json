@@ -75164,6 +75164,1888 @@
           "course_plan_id": "jara-2026-samp8-spatial-memory-sham"
         }
       ]
+    },
+    {
+      "id": "chen-2013-rabbit-thermal-course-cw",
+      "study_id": "chen-2013-rabbit-thermal-course",
+      "paper_id": "23933199",
+      "doi": "10.1016/j.neulet.2013.07.049",
+      "title": "Thermal effects of transcranial near-infrared laser irradiation on rabbit cortex.",
+      "author": "Chen",
+      "year": "2013",
+      "label": "组织学 · 连续光",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "三次组织学照射为同日三个时点，逐只出勤未单列。各组估算皮层剂量见参数卡表 1。",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        },
+        {
+          "field": "Target",
+          "value": "头皮中线，前囟后方",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "原文 808 ± 10 nm。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw",
+          "durationBasis": "on_and_elapsed"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "3",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "同日第 0、1、2 小时",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-cw"
+        }
+      ]
+    },
+    {
+      "id": "chen-2013-rabbit-thermal-course-pw",
+      "study_id": "chen-2013-rabbit-thermal-course",
+      "paper_id": "23933199",
+      "doi": "10.1016/j.neulet.2013.07.049",
+      "title": "Thermal effects of transcranial near-infrared laser irradiation on rabbit cortex.",
+      "author": "Chen",
+      "year": "2013",
+      "label": "组织学 · 100 Hz 脉冲",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "三次组织学照射为同日三个时点，逐只出勤未单列。各组估算皮层剂量见参数卡表 1。",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Target",
+          "value": "头皮中线，前囟后方",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "原文 808 ± 10 nm。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "3",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "同日第 0、1、2 小时",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "100",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "20",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-pw"
+        }
+      ]
+    },
+    {
+      "id": "chen-2013-rabbit-thermal-course-sham",
+      "study_id": "chen-2013-rabbit-thermal-course",
+      "paper_id": "23933199",
+      "doi": "10.1016/j.neulet.2013.07.049",
+      "title": "Thermal effects of transcranial near-infrared laser irradiation on rabbit cortex.",
+      "author": "Chen",
+      "year": "2013",
+      "label": "组织学 · 关激光",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "方法明确对照探头放置 2 分钟且关激光，未单列关灯程序的重复时点。",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-sham"
+        },
+        {
+          "field": "Target",
+          "value": "剃毛头皮",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-sham",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "source_url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chen-2013-rabbit-thermal-course-sham"
+        }
+      ]
+    },
+    {
+      "id": "rojas-2012-extinction-course-exp2-active",
+      "study_id": "rojas-2012-extinction-course",
+      "paper_id": "22850314",
+      "doi": "10.3233/jad-2012-120817",
+      "title": "Low-level light therapy improves cortical metabolic capacity and memory retention.",
+      "author": "Rojas",
+      "year": "2012",
+      "label": "实验 2 · 消退训练后 · 头顶红光",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "训练第 5–8 日共四次消退，每次训练后等候 15 分钟再进入照射箱或暗箱。逐只照射完成次数未报告。",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Target",
+          "value": "头顶部",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "4",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "660",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "9",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "5.4",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-active"
+        }
+      ]
+    },
+    {
+      "id": "rojas-2012-extinction-course-exp2-dark",
+      "study_id": "rojas-2012-extinction-course",
+      "paper_id": "22850314",
+      "doi": "10.3233/jad-2012-120817",
+      "title": "Low-level light therapy improves cortical metabolic capacity and memory retention.",
+      "author": "Rojas",
+      "year": "2012",
+      "label": "实验 2 · 消退训练后 · 暗箱对照",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-dark"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-dark"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-dark"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-dark"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "训练第 5–8 日共四次消退，每次训练后等候 15 分钟再进入照射箱或暗箱。逐只照射完成次数未报告。",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-dark"
+        },
+        {
+          "field": "Target",
+          "value": "头顶部",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-dark"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-dark"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "4",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-dark"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-dark",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "source_url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "rojas-2012-extinction-course-exp2-dark"
+        }
+      ]
+    },
+    {
+      "id": "kerppers-2020-945nm-course-active",
+      "study_id": "kerppers-2020-945nm-course",
+      "paper_id": "32144511",
+      "doi": "10.1007/s10103-020-02983-7",
+      "title": "Study of transcranial photobiomodulation at 945-nm wavelength: anxiety and depression.",
+      "author": "Kerppers",
+      "year": "2020",
+      "label": "额窦区 · 真刺激",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-active"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-active"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-active"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-active"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "方法记载每日处理，连续 30 天。原文未给逐人完成次数。摘要与方法的能量密度数字不同。",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-active"
+        },
+        {
+          "field": "Target",
+          "value": "额窦上方",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-active"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-active"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1.4167",
+          "kind": "Converted",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "原文单次 1 分 25 秒。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-active",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-active"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "945",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-active"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-active"
+        }
+      ]
+    },
+    {
+      "id": "kerppers-2020-945nm-course-sham",
+      "study_id": "kerppers-2020-945nm-course",
+      "paper_id": "32144511",
+      "doi": "10.1007/s10103-020-02983-7",
+      "title": "Study of transcranial photobiomodulation at 945-nm wavelength: anxiety and depression.",
+      "author": "Kerppers",
+      "year": "2020",
+      "label": "额窦区 · 关灯对照",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-sham"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "方法记载每日处理，连续 30 天。原文未给逐人完成次数。同址放置关灯设备。",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-sham"
+        },
+        {
+          "field": "Target",
+          "value": "额窦上方",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-sham"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-sham"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1.4167",
+          "kind": "Converted",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "原文单次 1 分 25 秒。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-sham",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "source_url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "kerppers-2020-945nm-course-sham"
+        }
+      ]
+    },
+    {
+      "id": "shirokov-2025-gbm-course-6mo-course-light",
+      "study_id": "shirokov-2025-gbm-course",
+      "paper_id": "39973556",
+      "doi": "10.24976/discov.med.202537193.27",
+      "title": "Mechanisms of Age Differences in the Effectiveness of Phototherapy of Glioblastoma.",
+      "author": "Shirokov",
+      "year": "2025",
+      "label": "6 月龄 · 肿瘤队列 · 14 天 · 照射",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每日处理连续 14 天。原文未列逐只实际完成次数，0.42 kJ/cm² 为累积量。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light"
+        },
+        {
+          "field": "Target",
+          "value": "剃毛头部，LED 头板",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1050",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light"
+        },
+        {
+          "field": "Duration_min",
+          "value": "61",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Duration_min",
+          "value": "51",
+          "kind": "Calculated",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "三个各 17 分钟亮灯区间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light",
+          "durationBasis": "on"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "kind": "Converted",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "原文连续 14 天。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-light"
+        }
+      ]
+    },
+    {
+      "id": "shirokov-2025-gbm-course-6mo-course-control",
+      "study_id": "shirokov-2025-gbm-course",
+      "paper_id": "39973556",
+      "doi": "10.24976/discov.med.202537193.27",
+      "title": "Mechanisms of Age Differences in the Effectiveness of Phototherapy of Glioblastoma.",
+      "author": "Shirokov",
+      "year": "2025",
+      "label": "6 月龄 · 肿瘤队列 · 14 天 · 无照射",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-control"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-control"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-control"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-control"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "按年龄匹配无照射对照。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-course-control"
+        }
+      ]
+    },
+    {
+      "id": "shirokov-2025-gbm-course-6mo-single-light",
+      "study_id": "shirokov-2025-gbm-course",
+      "paper_id": "39973556",
+      "doi": "10.24976/discov.med.202537193.27",
+      "title": "Mechanisms of Age Differences in the Effectiveness of Phototherapy of Glioblastoma.",
+      "author": "Shirokov",
+      "year": "2025",
+      "label": "6 月龄 · 健康引流实验 · 单次 · 照射",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "图 2d–e 的单次照射用于引流示踪，单次报告 30 J/cm²。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light"
+        },
+        {
+          "field": "Target",
+          "value": "剃毛头部，LED 头板",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1050",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light"
+        },
+        {
+          "field": "Duration_min",
+          "value": "61",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Duration_min",
+          "value": "51",
+          "kind": "Calculated",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "三个各 17 分钟亮灯区间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light",
+          "durationBasis": "on"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "30",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-light"
+        }
+      ]
+    },
+    {
+      "id": "shirokov-2025-gbm-course-6mo-single-control",
+      "study_id": "shirokov-2025-gbm-course",
+      "paper_id": "39973556",
+      "doi": "10.24976/discov.med.202537193.27",
+      "title": "Mechanisms of Age Differences in the Effectiveness of Phototherapy of Glioblastoma.",
+      "author": "Shirokov",
+      "year": "2025",
+      "label": "6 月龄 · 健康引流实验 · 单次 · 无照射",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 6–7 页，图 2d–e 与结果｜健康动物单次照射后 FITC 示踪",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-control"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 6–7 页，图 2d–e 与结果｜健康动物单次照射后 FITC 示踪",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-control"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 6–7 页，图 2d–e 与结果｜健康动物单次照射后 FITC 示踪",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-control"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 6–7 页，图 2d–e 与结果｜健康动物单次照射后 FITC 示踪",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-control"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "按年龄匹配无照射对照。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 6–7 页，图 2d–e 与结果｜健康动物单次照射后 FITC 示踪",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-6mo-single-control"
+        }
+      ]
+    },
+    {
+      "id": "shirokov-2025-gbm-course-24mo-course-light",
+      "study_id": "shirokov-2025-gbm-course",
+      "paper_id": "39973556",
+      "doi": "10.24976/discov.med.202537193.27",
+      "title": "Mechanisms of Age Differences in the Effectiveness of Phototherapy of Glioblastoma.",
+      "author": "Shirokov",
+      "year": "2025",
+      "label": "24 月龄 · 肿瘤队列 · 14 天 · 照射",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每日处理连续 14 天。原文未列逐只实际完成次数，0.42 kJ/cm² 为累积量。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light"
+        },
+        {
+          "field": "Target",
+          "value": "剃毛头部，LED 头板",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1050",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light"
+        },
+        {
+          "field": "Duration_min",
+          "value": "61",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Duration_min",
+          "value": "51",
+          "kind": "Calculated",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "三个各 17 分钟亮灯区间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light",
+          "durationBasis": "on"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "kind": "Converted",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "原文连续 14 天。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-light"
+        }
+      ]
+    },
+    {
+      "id": "shirokov-2025-gbm-course-24mo-course-control",
+      "study_id": "shirokov-2025-gbm-course",
+      "paper_id": "39973556",
+      "doi": "10.24976/discov.med.202537193.27",
+      "title": "Mechanisms of Age Differences in the Effectiveness of Phototherapy of Glioblastoma.",
+      "author": "Shirokov",
+      "year": "2025",
+      "label": "24 月龄 · 肿瘤队列 · 14 天 · 无照射",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-control"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-control"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-control"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-control"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "按年龄匹配无照射对照。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-course-control"
+        }
+      ]
+    },
+    {
+      "id": "shirokov-2025-gbm-course-24mo-single-light",
+      "study_id": "shirokov-2025-gbm-course",
+      "paper_id": "39973556",
+      "doi": "10.24976/discov.med.202537193.27",
+      "title": "Mechanisms of Age Differences in the Effectiveness of Phototherapy of Glioblastoma.",
+      "author": "Shirokov",
+      "year": "2025",
+      "label": "24 月龄 · 健康引流实验 · 单次 · 照射",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "图 2d–e 的单次照射用于引流示踪，单次报告 30 J/cm²。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light"
+        },
+        {
+          "field": "Target",
+          "value": "剃毛头部，LED 头板",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1050",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light"
+        },
+        {
+          "field": "Duration_min",
+          "value": "61",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Duration_min",
+          "value": "51",
+          "kind": "Calculated",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "三个各 17 分钟亮灯区间。",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light",
+          "durationBasis": "on"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "1",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "30",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-light"
+        }
+      ]
+    },
+    {
+      "id": "shirokov-2025-gbm-course-24mo-single-control",
+      "study_id": "shirokov-2025-gbm-course",
+      "paper_id": "39973556",
+      "doi": "10.24976/discov.med.202537193.27",
+      "title": "Mechanisms of Age Differences in the Effectiveness of Phototherapy of Glioblastoma.",
+      "author": "Shirokov",
+      "year": "2025",
+      "label": "24 月龄 · 健康引流实验 · 单次 · 无照射",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 6–7 页，图 2d–e 与结果｜健康动物单次照射后 FITC 示踪",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-control"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 6–7 页，图 2d–e 与结果｜健康动物单次照射后 FITC 示踪",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-control"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 6–7 页，图 2d–e 与结果｜健康动物单次照射后 FITC 示踪",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-control"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 6–7 页，图 2d–e 与结果｜健康动物单次照射后 FITC 示踪",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-control"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "按年龄匹配无照射对照。",
+          "kind": "Direct",
+          "where": "正式版 PDF 第 6–7 页，图 2d–e 与结果｜健康动物单次照射后 FITC 示踪",
+          "source_url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "shirokov-2025-gbm-course-24mo-single-control"
+        }
+      ]
     }
   ],
   "documents": {
@@ -75724,6 +77606,18 @@
     ],
     "10.1109/tnsre.2025.3625855": [
       "https://www.researchgate.net/publication/396966361_Machine_Learning_Prediction_of_the_Cognitive_Responses_to_Transcranial_Prefrontal_Photobiomodulation_in_Individuals_with_Bipolar_Disorder_Using_Functional_Near-Infrared_Spectroscopy"
+    ],
+    "10.1016/j.neulet.2013.07.049": [
+      "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex"
+    ],
+    "10.3233/jad-2012-120817": [
+      "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima"
+    ],
+    "10.1007/s10103-020-02983-7": [
+      "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression"
+    ],
+    "10.24976/discov.med.202537193.27": [
+      "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf"
     ]
   }
 }

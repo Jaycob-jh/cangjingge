@@ -13512,6 +13512,380 @@
         }
       ],
       "interpretation": "把训练用时和撤台后的记忆表现预先列成两个终点。跟踪路线，记录速度，并区分代表性轨迹与整组统计。"
+    },
+    {
+      "id": "chen-2013-rabbit-thermal-course",
+      "short": "Chen · 2013",
+      "year": 2013,
+      "title": "Thermal effects of transcranial near-infrared laser irradiation on rabbit cortex.",
+      "title_zh": "兔皮层测温与同日三次照射后的组织学",
+      "doi": "10.1016/j.neulet.2013.07.049",
+      "fulltext": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex",
+      "journal": "Neuroscience Letters",
+      "kind": "动物",
+      "questions": [
+        "heat-control",
+        "penetration"
+      ],
+      "measures": [
+        "组织测温",
+        "组织学"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "未明确",
+      "reading": "正式版全文",
+      "sources": {
+        "m": {
+          "label": "刊载页 100，§2.1–2.3｜照射、热探针、组织学实验",
+          "url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Histological%20staining"
+        },
+        "d": {
+          "label": "刊载页 100，表 1｜皮层估算辐照度与剂量",
+          "url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Values%20for%20the%20cortical%20power%20density"
+        },
+        "r": {
+          "label": "刊载页 101–102，图 2–3、§3.1–3.2｜温升与组织学",
+          "url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Brain%20temperature%20measurement"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "成年雄性新西兰白兔。",
+          "source": "m"
+        },
+        "design": {
+          "value": "测温实验与清醒动物的重复照射组织学实验独立。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "808 ± 10 nm。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续或 100 Hz 脉冲，脉冲占空比 20%。",
+          "source": "m"
+        },
+        "target": {
+          "value": "剃毛头皮中线、前囟后方。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "表 1 为估算皮层值。组织学：连续 22.2 mW/cm²；脉冲峰值 111.1 mW/cm²、平均 22.2 mW/cm²。",
+          "source": "d"
+        },
+        "spot": {
+          "value": "表 1 的皮层剂量估算采用 5 mm 光束与 2% 透射。",
+          "source": "d"
+        },
+        "duration": {
+          "value": "2 分钟。组织学先照射一次，之后第 1 和第 2 小时各重复一次。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "表 1 中两个组织学照射组的单次皮层估算能量密度均为 2.7 J/cm²。",
+          "source": "d"
+        },
+        "control": {
+          "value": "组织学对照为 2 分钟探头接触，激光关闭。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "皮层实时温度、H&E 和 Nissl 染色。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "组织学于三次照射后 24 小时。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 2 的连续光测温中，估算皮层 55.6 mW/cm² 未观察到升温，111.1 mW/cm² 平均升约 0.5 °C。作者认为脉冲测温可能受探头干扰。图 3 对两个三次照射组的代表性切片未见明显坏死或神经细胞损伤。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "温升读数对应独立的急性测温队列。重复照射组的结局为组织染色。"
+    },
+    {
+      "id": "rojas-2012-extinction-course",
+      "short": "Rojas · 2012",
+      "year": 2012,
+      "title": "Low-level light therapy improves cortical metabolic capacity and memory retention.",
+      "title_zh": "四次恐惧消退训练后的头顶红光",
+      "doi": "10.3233/jad-2012-120817",
+      "fulltext": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima",
+      "journal": "Journal of Alzheimer’s Disease",
+      "kind": "动物",
+      "questions": [
+        "cognition"
+      ],
+      "measures": [
+        "动物行为"
+      ],
+      "wavelengths": [
+        "660"
+      ],
+      "mode_filter": "未明确",
+      "reading": "正式版全文文字，核对实验 2、表 1–2",
+      "sources": {
+        "m": {
+          "label": "正式版 743–744 页，实验 2、表 1｜训练与照射时序",
+          "url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory"
+        },
+        "r": {
+          "label": "正式版 745–746 页，实验 2 结果、表 2｜冻结行为",
+          "url": "https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=Behavioral%20effects%20of%20LLLT"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "实验 2：Long–Evans 大鼠，照射组 11 只、暗箱对照组 10 只。",
+          "source": "m"
+        },
+        "design": {
+          "value": "配对组比较，逐日进行消退训练。单次照射的实验 3 与剂量实验 4 独立。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "660 nm LED。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "正文未报告脉冲频率。",
+          "source": "m"
+        },
+        "target": {
+          "value": "垂直照射头顶，灯阵非接触。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "头顶照射面 9 mW/cm²。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "用灯阵覆盖头部；有效光斑面积未单列。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "四次每日消退训练后各延迟 15 分钟，照射 10 分钟，对照在暗箱中等时停留。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "每次 5.4 J/cm²；结果表中的累积量按测量前已实施过的照射计算。",
+          "source": "m"
+        },
+        "control": {
+          "value": "相同箱体与处置时间，保持黑暗。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "条件刺激下冻结行为。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "恐惧消退训练第 5–8 日。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "实验 2 表 2 显示，第二次消退测验时，照射组冻结比例为 18.6%，暗箱对照为 34.5%（p < 0.05）。消退场次与组别的交互 p = 0.047。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "行为测验发生在该次照射之前。解读当日表现时应对照前一次照射的时点。"
+    },
+    {
+      "id": "kerppers-2020-945nm-course",
+      "short": "Kerppers · 2020",
+      "year": 2020,
+      "title": "Study of transcranial photobiomodulation at 945-nm wavelength: anxiety and depression.",
+      "title_zh": "额窦区每日 945 nm LED 与关灯对照",
+      "doi": "10.1007/s10103-020-02983-7",
+      "fulltext": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression",
+      "journal": "Lasers in Medical Science",
+      "kind": "患者",
+      "questions": [
+        "depression-controls",
+        "stress-recovery",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "情绪量表"
+      ],
+      "wavelengths": [
+        "945"
+      ],
+      "mode_filter": "未明确",
+      "reading": "正式版全文，核对方法、图 1–2",
+      "sources": {
+        "m": {
+          "label": "正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件",
+          "url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups"
+        },
+        "r": {
+          "label": "正式版 Results、图 1–2｜HADS 焦虑与抑郁分量表",
+          "url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Figure%201%20shows%20the%20mean%20values"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "22 名 17–25 岁大学生，每组 11 人，按 HADS 分量表筛选。",
+          "source": "m"
+        },
+        "design": {
+          "value": "真光与关灯两组；焦虑和抑郁是同一批参与者的分量表。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "945 nm，7 枚 LED。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "LED；正文未报告频率或占空比。",
+          "source": "m"
+        },
+        "target": {
+          "value": "额窦上方，装置规定距离 1 cm。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "方法写 110 mW，为功率量纲。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "7 枚 LED 形成单束，有效面积未明确。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每天 85 秒，连续 30 天；真光与关灯处理同址同长。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "摘要与方法分别为 9.35 和 9.25 J/cm²，未用于数值筛选。",
+          "source": "m"
+        },
+        "control": {
+          "value": "假刺激设备关闭。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "HADS、面孔与图案任务、握力。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "基线和 30 天后；逐人出勤未单列。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 1 和结果段报告，照射组 HADS 焦虑分量表由 10.75 ± 2.49 降至 6.66 ± 2.50（组内 p = 0.015）。文中抑郁分量表复用了相同的数值，保留为待核。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "可用等时关灯对照比较两组，但应单列主要组间检验、出勤及照射剂量实测。"
+    },
+    {
+      "id": "shirokov-2025-gbm-course",
+      "short": "Shirokov · 2025",
+      "year": 2025,
+      "title": "Mechanisms of Age Differences in the Effectiveness of Phototherapy of Glioblastoma.",
+      "title_zh": "成年与老龄胶质母细胞瘤大鼠的 14 天照射",
+      "doi": "10.24976/discov.med.202537193.27",
+      "fulltext": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf",
+      "journal": "Discovery Medicine",
+      "kind": "动物",
+      "questions": [
+        "heat-control"
+      ],
+      "measures": [
+        "组织测温",
+        "动物生存",
+        "MRI"
+      ],
+      "wavelengths": [
+        "1050"
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "正式版全文",
+      "sources": {
+        "m": {
+          "label": "正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验",
+          "url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3"
+        },
+        "g": {
+          "label": "正式版 PDF 第 2、5–6 页，Subjects、图 1–2｜年龄、PBM 与对照",
+          "url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=2"
+        },
+        "r": {
+          "label": "正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标",
+          "url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5"
+        },
+        "s": {
+          "label": "正式版 PDF 第 6–7 页，图 2d–e 与结果｜健康动物单次照射后 FITC 示踪",
+          "url": "https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=6"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "6 月龄和 24 月龄雄性 Wistar 大鼠。",
+          "source": "g"
+        },
+        "design": {
+          "value": "同龄肿瘤组比较 14 天照射与无照射；另设健康动物的单次引流试验。",
+          "source": "g"
+        },
+        "wavelength": {
+          "value": "1050 nm LED。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "文中写脉冲模式，单次由三个 17 分钟照射区间和两次 5 分钟停顿组成。",
+          "source": "m"
+        },
+        "target": {
+          "value": "LED 头板固定于剃毛头部。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "作者仅给颅骨处光强上限 0.5 W/cm²。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "方法未单列有效面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "单次历时 61 分钟，三个亮灯区间累计 51 分钟；肿瘤队列每日处理 14 天。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "引流单次 30 J/cm²，肿瘤队列 14 天累计 0.42 kJ/cm²。",
+          "source": "m"
+        },
+        "control": {
+          "value": "每个年龄均有无照射对照。",
+          "source": "g"
+        },
+        "readout": {
+          "value": "肿瘤体积、生存曲线、颅内压、含水量及引流示踪。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "胶质瘤接种 4 周后进入照射阶段。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 1c、1e 显示，在 6 月龄肿瘤大鼠中，照射组的肿瘤体积更小且生存改善；24 月龄组未观察到相同改善。图 2d–e 单列健康动物的一次照射引流试验。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "年龄、疾病状态与观察终点分别配对。单次示踪读数与肿瘤队列的 14 天疗程各有独立对照。"
     }
   ],
   "question_titles": {

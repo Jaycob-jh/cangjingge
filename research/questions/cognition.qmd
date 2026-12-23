@@ -188,6 +188,12 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 
 [研究参数与结果](../../library/tpbm/odonnell-2021-bipolar-course.qmd) · [期刊正文表 4A–B｜同一参与者的任务结果](https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS)
 
+### Rojas · 2012：四次恐惧消退训练后的头顶红光
+
+实验 2 表 2 显示，第二次消退测验时，照射组冻结比例为 18.6%，暗箱对照为 34.5%（p < 0.05）。消退场次与组别的交互 p = 0.047。
+
+[研究参数与结果](../../library/tpbm/rojas-2012-extinction-course.qmd) · [正式版 745–746 页，实验 2 结果、表 2｜冻结行为](https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=Behavioral%20effects%20of%20LLLT)
+
 ## 做实验时看什么
 
 - 预先选定一个主要行为指标，避免看完结果再挑任务。
@@ -227,5 +233,6 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 - [Salehpour · 2018：老龄小鼠连续两周照射的实验方案](../../library/tpbm/salehpour-2018-jove-course.qmd)
 - [Lundie · 2025：两次照光访视中的任务表现](../../library/tpbm/lundie-2025-two-sessions-course.qmd)
 - [O’Donnell · 2021：双相障碍老年患者的双侧额极交叉照射](../../library/tpbm/odonnell-2021-bipolar-course.qmd)
+- [Rojas · 2012：四次恐惧消退训练后的头顶红光](../../library/tpbm/rojas-2012-extinction-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

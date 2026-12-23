@@ -1,0 +1,58 @@
+---
+title: "额窦区每日 945 nm LED 与关灯对照"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Kerppers · 2020 · 患者**
+
+Study of transcranial photobiomodulation at 945-nm wavelength: anxiety and depression.
+
+*Lasers in Medical Science* · [DOI: 10.1007/s10103-020-02983-7](https://doi.org/10.1007/s10103-020-02983-7) · [阅读全文](https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression)
+
+阅读范围：正式版全文，核对方法、图 1–2。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=kerppers-2020-945nm-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>22 名 17–25 岁大学生，每组 11 人，按 HADS 分量表筛选。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups" target="_blank" rel="noopener">正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件</a></dd></div>
+<div><dt>研究设计</dt><dd>真光与关灯两组；焦虑和抑郁是同一批参与者的分量表。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups" target="_blank" rel="noopener">正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件</a></dd></div>
+<div><dt>波长</dt><dd>945 nm，7 枚 LED。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups" target="_blank" rel="noopener">正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>LED；正文未报告频率或占空比。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups" target="_blank" rel="noopener">正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件</a></dd></div>
+<div><dt>照射位置</dt><dd>额窦上方，装置规定距离 1 cm。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups" target="_blank" rel="noopener">正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>方法写 110 mW，为功率量纲。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups" target="_blank" rel="noopener">正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件</a></dd></div>
+<div><dt>光斑</dt><dd>7 枚 LED 形成单束，有效面积未明确。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups" target="_blank" rel="noopener">正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每天 85 秒，连续 30 天；真光与关灯处理同址同长。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups" target="_blank" rel="noopener">正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件</a></dd></div>
+<div><dt>剂量</dt><dd>摘要与方法分别为 9.35 和 9.25 J/cm²，未用于数值筛选。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups" target="_blank" rel="noopener">正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件</a></dd></div>
+<div><dt>对照怎么做</dt><dd>假刺激设备关闭。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups" target="_blank" rel="noopener">正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件</a></dd></div>
+<div><dt>观察指标</dt><dd>HADS、面孔与图案任务、握力。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Figure%201%20shows%20the%20mean%20values" target="_blank" rel="noopener">正式版 Results、图 1–2｜HADS 焦虑与抑郁分量表</a></dd></div>
+<div><dt>测量时间</dt><dd>基线和 30 天后；逐人出勤未单列。<br><a href="https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Sample%20groups" target="_blank" rel="noopener">正式版 Materials and methods，Sample groups 与 Method｜组别、照射与关灯条件</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 1 和结果段报告，照射组 HADS 焦虑分量表由 10.75 ± 2.49 降至 6.66 ± 2.50（组内 p = 0.015）。文中抑郁分量表复用了相同的数值，保留为待核。（[正式版 Results、图 1–2｜HADS 焦虑与抑郁分量表](https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Figure%201%20shows%20the%20mean%20values)）
+
+## 对实验设计有什么用
+
+可用等时关灯对照比较两组，但应单列主要组间检验、出勤及照射剂量实测。
+
+## 接着读
+
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+- [应激后，行为改善一定伴随激素下降吗？](../../research/questions/stress-recovery.qmd)
+- [抑郁分数下降，怎样判断照光的额外作用？](../../research/questions/depression-controls.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="kerppers-2020-945nm-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

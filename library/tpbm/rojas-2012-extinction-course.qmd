@@ -1,0 +1,56 @@
+---
+title: "四次恐惧消退训练后的头顶红光"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Rojas · 2012 · 动物**
+
+Low-level light therapy improves cortical metabolic capacity and memory retention.
+
+*Journal of Alzheimer’s Disease* · [DOI: 10.3233/jad-2012-120817](https://doi.org/10.3233/jad-2012-120817) · [阅读全文](https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima)
+
+阅读范围：正式版全文文字，核对实验 2、表 1–2。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=rojas-2012-extinction-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>实验 2：Long–Evans 大鼠，照射组 11 只、暗箱对照组 10 只。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory" target="_blank" rel="noopener">正式版 743–744 页，实验 2、表 1｜训练与照射时序</a></dd></div>
+<div><dt>研究设计</dt><dd>配对组比较，逐日进行消退训练。单次照射的实验 3 与剂量实验 4 独立。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory" target="_blank" rel="noopener">正式版 743–744 页，实验 2、表 1｜训练与照射时序</a></dd></div>
+<div><dt>波长</dt><dd>660 nm LED。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory" target="_blank" rel="noopener">正式版 743–744 页，实验 2、表 1｜训练与照射时序</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>正文未报告脉冲频率。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory" target="_blank" rel="noopener">正式版 743–744 页，实验 2、表 1｜训练与照射时序</a></dd></div>
+<div><dt>照射位置</dt><dd>垂直照射头顶，灯阵非接触。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory" target="_blank" rel="noopener">正式版 743–744 页，实验 2、表 1｜训练与照射时序</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>头顶照射面 9 mW/cm²。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory" target="_blank" rel="noopener">正式版 743–744 页，实验 2、表 1｜训练与照射时序</a></dd></div>
+<div><dt>光斑</dt><dd>用灯阵覆盖头部；有效光斑面积未单列。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory" target="_blank" rel="noopener">正式版 743–744 页，实验 2、表 1｜训练与照射时序</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>四次每日消退训练后各延迟 15 分钟，照射 10 分钟，对照在暗箱中等时停留。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory" target="_blank" rel="noopener">正式版 743–744 页，实验 2、表 1｜训练与照射时序</a></dd></div>
+<div><dt>剂量</dt><dd>每次 5.4 J/cm²；结果表中的累积量按测量前已实施过的照射计算。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory" target="_blank" rel="noopener">正式版 743–744 页，实验 2、表 1｜训练与照射时序</a></dd></div>
+<div><dt>对照怎么做</dt><dd>相同箱体与处置时间，保持黑暗。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory" target="_blank" rel="noopener">正式版 743–744 页，实验 2、表 1｜训练与照射时序</a></dd></div>
+<div><dt>观察指标</dt><dd>条件刺激下冻结行为。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=Behavioral%20effects%20of%20LLLT" target="_blank" rel="noopener">正式版 745–746 页，实验 2 结果、表 2｜冻结行为</a></dd></div>
+<div><dt>测量时间</dt><dd>恐惧消退训练第 5–8 日。<br><a href="https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=LLLT%20effects%20on%20extinction%20memory" target="_blank" rel="noopener">正式版 743–744 页，实验 2、表 1｜训练与照射时序</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 实验 2 表 2 显示，第二次消退测验时，照射组冻结比例为 18.6%，暗箱对照为 34.5%（p < 0.05）。消退场次与组别的交互 p = 0.047。（[正式版 745–746 页，实验 2 结果、表 2｜冻结行为](https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=Behavioral%20effects%20of%20LLLT)）
+
+## 对实验设计有什么用
+
+行为测验发生在该次照射之前。解读当日表现时应对照前一次照射的时点。
+
+## 接着读
+
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="rojas-2012-extinction-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

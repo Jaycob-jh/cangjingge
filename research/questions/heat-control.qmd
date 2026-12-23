@@ -116,6 +116,18 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/paolillo-2023-stroke-course.qmd) · [正式版 §3.2 与表 3｜前后功能比较](https://www.researchgate.net/publication/366313780_THE_EFFECTS_OF_TRANSCRANIAL_LASER_PHOTOBIOMODULATION_AND_NEUROMUSCULAR_ELECTRICAL_STIMULATION_IN_THE_TREATMENT_OF_POST-STROKE_DYSFUNCTIONS#:~:text=Data%20pre%20and%20post-treatment)
 
+### Chen · 2013：兔皮层测温与同日三次照射后的组织学
+
+图 2 的连续光测温中，估算皮层 55.6 mW/cm² 未观察到升温，111.1 mW/cm² 平均升约 0.5 °C。作者认为脉冲测温可能受探头干扰。图 3 对两个三次照射组的代表性切片未见明显坏死或神经细胞损伤。
+
+[研究参数与结果](../../library/tpbm/chen-2013-rabbit-thermal-course.qmd) · [刊载页 101–102，图 2–3、§3.1–3.2｜温升与组织学](https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Brain%20temperature%20measurement)
+
+### Shirokov · 2025：成年与老龄胶质母细胞瘤大鼠的 14 天照射
+
+图 1c、1e 显示，在 6 月龄肿瘤大鼠中，照射组的肿瘤体积更小且生存改善；24 月龄组未观察到相同改善。图 2d–e 单列健康动物的一次照射引流试验。
+
+[研究参数与结果](../../library/tpbm/shirokov-2025-gbm-course.qmd) · [正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标](https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5)
+
 ## 做实验时看什么
 
 - 记录温度随时间的变化、测点与测量精度，不只报刺激前后各一个温度。
@@ -143,5 +155,7 @@ toc: true
 - [Uozumi · 2010：808 nm 照射后，小鼠靶区血流怎样变？](../../library/tpbm/uozumi-2010-local-perfusion.qmd)
 - [Zaizar · 2023：暴露训练后加照光，换个环境还会少害怕吗？](../../library/tpbm/zaizar-2023-fear.qmd)
 - [Paolillo · 2023：卒中后头部激光联合患侧肢体电刺激](../../library/tpbm/paolillo-2023-stroke-course.qmd)
+- [Chen · 2013：兔皮层测温与同日三次照射后的组织学](../../library/tpbm/chen-2013-rabbit-thermal-course.qmd)
+- [Shirokov · 2025：成年与老龄胶质母细胞瘤大鼠的 14 天照射](../../library/tpbm/shirokov-2025-gbm-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

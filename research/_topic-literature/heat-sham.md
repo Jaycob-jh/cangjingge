@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">61 篇论文</p>
+<p data-topic-count aria-live="polite">64 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -133,6 +133,14 @@
 <p class="topic-doi">10.1093/milmed/usaf227</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-caa90b1c8b62e5de">查看文献详情</a> · <a href="../library/tpbm/lundie-2025-two-sessions-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lundie-2025-two-sessions-course">加入对比</a>
+</p>
+</article>
+<article id="paper-c0fc27eba03bf4655cb8" class="topic-paper">
+<h3><a href="https://doi.org/10.24976/discov.med.202537193.27">Mechanisms of Age Differences in the Effectiveness of Phototherapy of Glioblastoma.</a></h3>
+<p>2025 · Shirokov A; Navolokin N; Bucharskaya A · Discovery medicine</p>
+<p class="topic-doi">10.24976/discov.med.202537193.27</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-659c6d25ffaa413c">查看文献详情</a> · <a href="../library/tpbm/shirokov-2025-gbm-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=shirokov-2025-gbm-course">加入对比</a>
 </p>
 </article>
 <article id="paper-ccd32a4a69108e8ba0a0" class="topic-paper">
@@ -342,6 +350,14 @@
 <a href="../library/record.html?id=paper-7cb00b971f39ec9f">查看文献详情</a> · <a href="../notes/posts/dmochowski-2020-light-fmri.html">论文笔记</a> · <a href="../library/tpbm/dmochowski-2020.html">参数与图表</a> · <a href="tpbm-compare.html?selected=dmochowski-2020">加入对比</a>
 </p>
 </article>
+<article id="paper-461e6a88ca9f9118475a" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10103-020-02983-7">Study of transcranial photobiomodulation at 945-nm wavelength: anxiety and depression</a></h3>
+<p>2020 · Kerppers FK; Dos Santos KMMG; Cordeiro MER · Lasers in medical science</p>
+<p class="topic-doi">10.1007/s10103-020-02983-7</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-35ecbae755f3cf63">查看文献详情</a> · <a href="../library/tpbm/kerppers-2020-945nm-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kerppers-2020-945nm-course">加入对比</a>
+</p>
+</article>
 <article id="paper-120626f72cffd0c72b7e" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2019.02.009">Photobiomodulation in Parkinson&#x27;s disease: A randomized controlled trial.</a></h3>
 <p>2019 · Santos L; Olmo-Aguado SD; Valenzuela PL · Brain stimulation</p>
@@ -469,6 +485,14 @@
 <a href="../library/record.html?id=paper-1519c5ca53bf7c91">查看文献详情</a>
 </p>
 <p>ICNIRP 180 nm–1,000 μm 激光辐射暴露限值指南，常用于热安全与暴露上限参考。</p>
+</article>
+<article id="paper-3ddccdc75f2b55f72e4f" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.neulet.2013.07.049">Thermal effects of transcranial near-infrared laser irradiation on rabbit cortex</a></h3>
+<p>2013 · Chen Y; De Taboada L; O&#x27;Connor M · Neuroscience letters</p>
+<p class="topic-doi">10.1016/j.neulet.2013.07.049</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-fbd701bbeeaf3bd0">查看文献详情</a> · <a href="../library/tpbm/chen-2013-rabbit-thermal-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chen-2013-rabbit-thermal-course">加入对比</a>
+</p>
 </article>
 <article id="paper-b669f1db36492f1d112a" class="topic-paper">
 <h3><a href="https://doi.org/10.1089/pho.2010.2793">The Thermal Effects of Therapeutic Lasers with 810 and 904 nm Wavelengths on Human Skin</a></h3>

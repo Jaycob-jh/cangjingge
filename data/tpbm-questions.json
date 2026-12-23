@@ -204,7 +204,9 @@
       "trofimov-2025-eye-tracking",
       "uozumi-2010-local-perfusion",
       "zaizar-2023-fear",
-      "paolillo-2023-stroke-course"
+      "paolillo-2023-stroke-course",
+      "chen-2013-rabbit-thermal-course",
+      "shirokov-2025-gbm-course"
     ],
     "evidence": [
       {
@@ -354,6 +356,22 @@
         "study": "paolillo-2023-stroke-course",
         "heading": "卒中后头部激光联合患侧肢体电刺激",
         "text": "图 4A 报告照射即刻头皮部分测点升温；表 3 报告真光联合组转移积木数增加。皮肤温度与脑内温度是不同测量。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "chen-2013-rabbit-thermal-course",
+        "heading": "兔皮层测温与同日三次照射后的组织学",
+        "text": "图 2 的连续光测温中，估算皮层 55.6 mW/cm² 未观察到升温，111.1 mW/cm² 平均升约 0.5 °C。作者认为脉冲测温可能受探头干扰。图 3 对两个三次照射组的代表性切片未见明显坏死或神经细胞损伤。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "shirokov-2025-gbm-course",
+        "heading": "成年与老龄胶质母细胞瘤大鼠的 14 天照射",
+        "text": "图 1c、1e 显示，在 6 月龄肿瘤大鼠中，照射组的肿瘤体积更小且生存改善；24 月龄组未观察到相同改善。图 2d–e 单列健康动物的一次照射引流试验。",
         "sources": [
           "r"
         ]
@@ -667,7 +685,8 @@
       "zhang-2022-pnd-course",
       "salehpour-2018-jove-course",
       "lundie-2025-two-sessions-course",
-      "odonnell-2021-bipolar-course"
+      "odonnell-2021-bipolar-course",
+      "rojas-2012-extinction-course"
     ],
     "evidence": [
       {
@@ -935,6 +954,14 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "rojas-2012-extinction-course",
+        "heading": "四次恐惧消退训练后的头顶红光",
+        "text": "实验 2 表 2 显示，第二次消退测验时，照射组冻结比例为 18.6%，暗箱对照为 34.5%（p < 0.05）。消退场次与组别的交互 p = 0.047。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -983,7 +1010,8 @@
       "horner-2020-combined-course",
       "hao-2024-mdd-course",
       "flora-2024-opioid-course",
-      "odonnell-2021-bipolar-course"
+      "odonnell-2021-bipolar-course",
+      "kerppers-2020-945nm-course"
     ],
     "evidence": [
       {
@@ -1287,6 +1315,14 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "kerppers-2020-945nm-course",
+        "heading": "额窦区每日 945 nm LED 与关灯对照",
+        "text": "图 1 和结果段报告，照射组 HADS 焦虑分量表由 10.75 ± 2.49 降至 6.66 ± 2.50（组内 p = 0.015）。文中抑郁分量表复用了相同的数值，保留为待核。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1323,7 +1359,8 @@
       "cao-2026-target-dose",
       "athari-2026-dose-synaptic-memory",
       "salehpour-2018-jove-course",
-      "chen-2024-rchi-course"
+      "chen-2024-rchi-course",
+      "chen-2013-rabbit-thermal-course"
     ],
     "evidence": [
       {
@@ -1529,6 +1566,14 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "chen-2013-rabbit-thermal-course",
+        "heading": "兔皮层测温与同日三次照射后的组织学",
+        "text": "图 2 的连续光测温中，估算皮层 55.6 mW/cm² 未观察到升温，111.1 mW/cm² 平均升约 0.5 °C。作者认为脉冲测温可能受探头干扰。图 3 对两个三次照射组的代表性切片未见明显坏死或神经细胞损伤。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1655,7 +1700,8 @@
       "meynaghizadeh-2019-stress-mb",
       "li-2021-stress-memory-atp",
       "mazaheri-2026-stress-melatonin",
-      "li-2021-underwater"
+      "li-2021-underwater",
+      "kerppers-2020-945nm-course"
     ],
     "evidence": [
       {
@@ -1693,6 +1739,14 @@
         "sources": [
           "d",
           "a",
+          "r"
+        ]
+      },
+      {
+        "study": "kerppers-2020-945nm-course",
+        "heading": "额窦区每日 945 nm LED 与关灯对照",
+        "text": "图 1 和结果段报告，照射组 HADS 焦虑分量表由 10.75 ± 2.49 降至 6.66 ± 2.50（组内 p = 0.015）。文中抑郁分量表复用了相同的数值，保留为待核。",
+        "sources": [
           "r"
         ]
       }
@@ -1812,7 +1866,8 @@
       "cassano-2018-elated2",
       "disner-2016-attention-training",
       "barrett-2025-icbt-add-on",
-      "hao-2024-mdd-course"
+      "hao-2024-mdd-course",
+      "kerppers-2020-945nm-course"
     ],
     "evidence": [
       {
@@ -1852,6 +1907,14 @@
         "study": "hao-2024-mdd-course",
         "heading": "左额极连续照射 14 天的抑郁症先导研究",
         "text": "图 3 报告 11 人治疗后 HAMD-17、HAMA 和 PSQI 下降。图 4 仅纳入 5 名完成随访者，PSQI 的各次成对比较未达到校正阈值。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "kerppers-2020-945nm-course",
+        "heading": "额窦区每日 945 nm LED 与关灯对照",
+        "text": "图 1 和结果段报告，照射组 HADS 焦虑分量表由 10.75 ± 2.49 降至 6.66 ± 2.50（组内 p = 0.015）。文中抑郁分量表复用了相同的数值，保留为待核。",
         "sources": [
           "r"
         ]

@@ -1,0 +1,56 @@
+---
+title: "成年与老龄胶质母细胞瘤大鼠的 14 天照射"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Shirokov · 2025 · 动物**
+
+Mechanisms of Age Differences in the Effectiveness of Phototherapy of Glioblastoma.
+
+*Discovery Medicine* · [DOI: 10.24976/discov.med.202537193.27](https://doi.org/10.24976/discov.med.202537193.27) · [阅读全文](https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf)
+
+阅读范围：正式版全文。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=shirokov-2025-gbm-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>6 月龄和 24 月龄雄性 Wistar 大鼠。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=2" target="_blank" rel="noopener">正式版 PDF 第 2、5–6 页，Subjects、图 1–2｜年龄、PBM 与对照</a></dd></div>
+<div><dt>研究设计</dt><dd>同龄肿瘤组比较 14 天照射与无照射；另设健康动物的单次引流试验。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=2" target="_blank" rel="noopener">正式版 PDF 第 2、5–6 页，Subjects、图 1–2｜年龄、PBM 与对照</a></dd></div>
+<div><dt>波长</dt><dd>1050 nm LED。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>文中写脉冲模式，单次由三个 17 分钟照射区间和两次 5 分钟停顿组成。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验</a></dd></div>
+<div><dt>照射位置</dt><dd>LED 头板固定于剃毛头部。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>作者仅给颅骨处光强上限 0.5 W/cm²。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验</a></dd></div>
+<div><dt>光斑</dt><dd>方法未单列有效面积。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>单次历时 61 分钟，三个亮灯区间累计 51 分钟；肿瘤队列每日处理 14 天。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验</a></dd></div>
+<div><dt>剂量</dt><dd>引流单次 30 J/cm²，肿瘤队列 14 天累计 0.42 kJ/cm²。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验</a></dd></div>
+<div><dt>对照怎么做</dt><dd>每个年龄均有无照射对照。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=2" target="_blank" rel="noopener">正式版 PDF 第 2、5–6 页，Subjects、图 1–2｜年龄、PBM 与对照</a></dd></div>
+<div><dt>观察指标</dt><dd>肿瘤体积、生存曲线、颅内压、含水量及引流示踪。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5" target="_blank" rel="noopener">正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标</a></dd></div>
+<div><dt>测量时间</dt><dd>胶质瘤接种 4 周后进入照射阶段。<br><a href="https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页，PBM of GBM、Optical Monitoring of CSF Drainage｜分开 14 天和单次实验</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 1c、1e 显示，在 6 月龄肿瘤大鼠中，照射组的肿瘤体积更小且生存改善；24 月龄组未观察到相同改善。图 2d–e 单列健康动物的一次照射引流试验。（[正式版 PDF 第 5 页，图 1c–f｜肿瘤体积、生存及引流指标](https://storage.discovmed.com/DM/application/10.24976/Discov.Med.202537193.27.pdf#page=5)）
+
+## 对实验设计有什么用
+
+年龄、疾病状态与观察终点分别配对。单次示踪读数与肿瘤队列的 14 天疗程各有独立对照。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="shirokov-2025-gbm-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)
