@@ -110,6 +110,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/zaizar-2023-fear.qmd) · [方法 · Laser stimulation，单独刺激与暴露后刺激](https://pmc.ncbi.nlm.nih.gov/articles/PMC9976021/#:~:text=In%20the%20two%20monotherapy%20conditions)
 
+### Paolillo · 2023：卒中后头部激光联合患侧肢体电刺激
+
+图 4A 报告照射即刻头皮部分测点升温；表 3 报告真光联合组转移积木数增加。皮肤温度与脑内温度是不同测量。
+
+[研究参数与结果](../../library/tpbm/paolillo-2023-stroke-course.qmd) · [正式版 §3.2 与表 3｜前后功能比较](https://www.researchgate.net/publication/366313780_THE_EFFECTS_OF_TRANSCRANIAL_LASER_PHOTOBIOMODULATION_AND_NEUROMUSCULAR_ELECTRICAL_STIMULATION_IN_THE_TREATMENT_OF_POST-STROKE_DYSFUNCTIONS#:~:text=Data%20pre%20and%20post-treatment)
+
 ## 做实验时看什么
 
 - 记录温度随时间的变化、测点与测量精度，不只报刺激前后各一个温度。
@@ -136,5 +142,6 @@ toc: true
 - [Trofimov · 2025：一次额颞光刺激能改变双眼运动协调吗？](../../library/tpbm/trofimov-2025-eye-tracking.qmd)
 - [Uozumi · 2010：808 nm 照射后，小鼠靶区血流怎样变？](../../library/tpbm/uozumi-2010-local-perfusion.qmd)
 - [Zaizar · 2023：暴露训练后加照光，换个环境还会少害怕吗？](../../library/tpbm/zaizar-2023-fear.qmd)
+- [Paolillo · 2023：卒中后头部激光联合患侧肢体电刺激](../../library/tpbm/paolillo-2023-stroke-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

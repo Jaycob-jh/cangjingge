@@ -1,0 +1,57 @@
+---
+title: "双相障碍老年患者的双侧额极交叉照射"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**O’Donnell · 2021 · 患者**
+
+Transcranial Infrared Laser Stimulation Improves Cognition in Older Bipolar Patients: Proof of Concept Study.
+
+*Journal of Geriatric Psychiatry and Neurology* · [DOI: 10.1177/0891988720988906](https://doi.org/10.1177/0891988720988906) · [阅读全文](https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study)
+
+阅读范围：期刊正文，核对表 1、图 1、Results 与表 4；2021 年在线首发，2022 年编入卷期。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=odonnell-2021-bipolar-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>5 名病情稳定的老年双相障碍患者。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Five%20participants%20with%20an%20average%20age" target="_blank" rel="noopener">期刊正文 Results 与表 4｜五人完成研究、五次激光后的结果</a></dd></div>
+<div><dt>研究设计</dt><dd>随机先接受真光或假刺激，两阶段交换，各阶段首访为基线。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Crossover%20Control%20Study%20Design" target="_blank" rel="noopener">期刊正文表 1、TILS 方法及图 1（公开在线排版第 3–4 页）｜访视、双侧部位和照射</a></dd></div>
+<div><dt>波长</dt><dd>真刺激 1064 nm；假刺激仅 650 nm 导引光。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=forehead%20cumulative%20fluence" target="_blank" rel="noopener">期刊正文 TILS/Sham placebo 方法与图 1｜单侧剂量、红色导引光</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光，左右每分钟交替。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=forehead%20cumulative%20fluence" target="_blank" rel="noopener">期刊正文 TILS/Sham placebo 方法与图 1｜单侧剂量、红色导引光</a></dd></div>
+<div><dt>照射位置</dt><dd>双侧前额极 BA10；每侧各 5 分钟。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=forehead%20cumulative%20fluence" target="_blank" rel="noopener">期刊正文 TILS/Sham placebo 方法与图 1｜单侧剂量、红色导引光</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>真光 250 mW/cm²；假光辐照度数值与正文所给相对比例不符。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=forehead%20cumulative%20fluence" target="_blank" rel="noopener">期刊正文 TILS/Sham placebo 方法与图 1｜单侧剂量、红色导引光</a></dd></div>
+<div><dt>光斑</dt><dd>真光光斑 13.6 cm²。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=forehead%20cumulative%20fluence" target="_blank" rel="noopener">期刊正文 TILS/Sham placebo 方法与图 1｜单侧剂量、红色导引光</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每阶段 6 次访视，5 次干预，约每周一次；每次 10 分钟。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Crossover%20Control%20Study%20Design" target="_blank" rel="noopener">期刊正文表 1、TILS 方法及图 1（公开在线排版第 3–4 页）｜访视、双侧部位和照射</a></dd></div>
+<div><dt>剂量</dt><dd>表面每侧 75 J/cm²；按作者分别记录区域值。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=forehead%20cumulative%20fluence" target="_blank" rel="noopener">期刊正文 TILS/Sham placebo 方法与图 1｜单侧剂量、红色导引光</a></dd></div>
+<div><dt>对照怎么做</dt><dd>假刺激保留 650 nm 导引光，不发 1064 nm。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=forehead%20cumulative%20fluence" target="_blank" rel="noopener">期刊正文 TILS/Sham placebo 方法与图 1｜单侧剂量、红色导引光</a></dd></div>
+<div><dt>观察指标</dt><dd>任务切换、持续注意、延迟样本匹配和语言流畅性。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS" target="_blank" rel="noopener">期刊正文表 4A–B｜同一参与者的任务结果</a></dd></div>
+<div><dt>测量时间</dt><dd>原文表 1 为两阶段及 3–4 周洗脱；结果报告 5 人完成研究。<br><a href="https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Crossover%20Control%20Study%20Design" target="_blank" rel="noopener">期刊正文表 1、TILS 方法及图 1（公开在线排版第 3–4 页）｜访视、双侧部位和照射</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 表 4A–B 中 5 人里有 4 人在连线任务 B 用时、4 人在持续注意任务诱饵正确率上改善。5 人先导研究，个体结果和顺序效应需要一并看。（[期刊正文表 4A–B｜同一参与者的任务结果](https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS)）
+
+## 对实验设计有什么用
+
+交叉试验宜分开记录次序、基线访视、真刺激和假刺激次数。左右交替属于同一次访视。
+
+## 接着读
+
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="odonnell-2021-bipolar-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

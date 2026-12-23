@@ -1,0 +1,57 @@
+---
+title: "阿片使用障碍康复中加入 8 周头盔照射"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Flora · 2024 · 患者**
+
+Transcranial Photobiomodulation Therapy as an Intervention for Opioid Cravings and Depression: A Pilot Cohort Study.
+
+*Photobiomodulation, Photomedicine, and Laser Surgery* · [DOI: 10.1089/photob.2024.0032](https://doi.org/10.1089/photob.2024.0032) · [阅读全文](https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf)
+
+阅读范围：正式版公开副本，核对 Experiment 与表 1–4。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=flora-2024-opioid-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>招募 50 人，39 人完成研究（照射组 17、无照射组 22）。<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页 Results｜样本流失和完成研究的人数</a></dd></div>
+<div><dt>研究设计</dt><dd>在成瘾康复期间比较有无额外头盔照射，先导队列。<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2 页 Experiment 与第 3 页表 1｜设备和计划次数</a></dd></div>
+<div><dt>波长</dt><dd>810 nm<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2 页 Experiment 与第 3 页表 1｜设备和计划次数</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>方法与表 1 未报告连续或脉冲。<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2 页 Experiment 与第 3 页表 1｜设备和计划次数</a></dd></div>
+<div><dt>照射位置</dt><dd>头部 LED 头盔。<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2 页 Experiment 与第 3 页表 1｜设备和计划次数</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>设备平均 60 mW/cm²。<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2 页 Experiment 与第 3 页表 1｜设备和计划次数</a></dd></div>
+<div><dt>光斑</dt><dd>未单列有效照射面积。<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2 页 Experiment 与第 3 页表 1｜设备和计划次数</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每周 2 次，8 周，每次 3 分钟；表 1 明列总 16 次。<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2 页 Experiment 与第 3 页表 1｜设备和计划次数</a></dd></div>
+<div><dt>剂量</dt><dd>表 1 单次 10.8 J/cm²，报告累计 172.8 J/cm²。<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2 页 Experiment 与第 3 页表 1｜设备和计划次数</a></dd></div>
+<div><dt>对照怎么做</dt><dd>对照组无光照，未设置假头盔。<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2 页 Experiment 与第 3 页表 1｜设备和计划次数</a></dd></div>
+<div><dt>观察指标</dt><dd>渴求强度、时长与频率、自控、PHQ-9。<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=4" target="_blank" rel="noopener">正式版 PDF 第 4 页表 4｜两组的渴求和抑郁量表比较</a></dd></div>
+<div><dt>测量时间</dt><dd>基线与 8 周后。<br><a href="https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3" target="_blank" rel="noopener">正式版 PDF 第 2 页 Experiment 与第 3 页表 1｜设备和计划次数</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 表 4 中渴求强度（p = 0.005）、渴求频率（p = 0.002）和 PHQ-9 总分（p = 0.001）的组间比较有差异。（[正式版 PDF 第 4 页表 4｜两组的渴求和抑郁量表比较](https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=4)）
+
+## 对实验设计有什么用
+
+相似设计可给照射条件配同等访视和假头盔，并分开记录照射出勤和量表完成。
+
+## 接着读
+
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+- [联合干预比单独照光多带来什么？](../../research/questions/combined-treatment.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="flora-2024-opioid-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

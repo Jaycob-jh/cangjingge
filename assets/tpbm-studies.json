@@ -12723,6 +12723,493 @@
         }
       ],
       "interpretation": "两次实验访视可按实际完成次数检索。每次内部三段照射和其后的任务都不能另算一次访视。"
+    },
+    {
+      "id": "hao-2024-mdd-course",
+      "short": "Hao · 2024",
+      "year": 2024,
+      "title": "Efficacy of transcranial photobiomodulation in the treatment for major depressive disorder: A TMS-EEG and pilot study.",
+      "title_zh": "左额极连续照射 14 天的抑郁症先导研究",
+      "doi": "10.1111/phpp.12957",
+      "fulltext": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957",
+      "journal": "Photodermatology, Photoimmunology & Photomedicine",
+      "kind": "患者",
+      "questions": [
+        "depression-controls",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "情绪量表",
+        "睡眠量表"
+      ],
+      "wavelengths": [
+        "820"
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式版全文，核对图 1–4 与表 1–2",
+      "sources": {
+        "m": {
+          "label": "正式版 PDF 第 3–4 页 §2.3、表 1–2｜照射方法和剂量",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=4"
+        },
+        "c": {
+          "label": "正式版 PDF 第 3 页图 1 与第 4 页 §3｜治疗前后评估和随访退出",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=3"
+        },
+        "r": {
+          "label": "正式版 PDF 第 5 页图 3–4｜治疗前后及随访量表",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=5"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "11 名重度抑郁障碍患者；另有 5 名健康人只参加 TMS–EEG 测量。",
+          "source": "m"
+        },
+        "design": {
+          "value": "单组治疗前后比较；健康人用于脑电比较；4 周和 8 周为随访。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "820 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续光",
+          "source": "m"
+        },
+        "target": {
+          "value": "左额极 Fp1，探头接触头皮。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "靶区表面 310 mW/cm²。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "0.785 cm²。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每天一次，每次 16 分钟，连续 14 天。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "表 2 单次表面辐照量 297.6 J/cm²；文中按既有透射率估算的皮层能量为 J，另行说明。",
+          "source": "m"
+        },
+        "control": {
+          "value": "无假光对照。TMS–EEG 用于测量。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "HAMD-17、HAMA、PSQI 及 TMS–EEG。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "11 人参加治疗前后评估，5 人完成 4 周及 8 周随访。",
+          "source": "c"
+        }
+      },
+      "results": [
+        {
+          "text": "图 3 报告 11 人治疗后 HAMD-17、HAMA 和 PSQI 下降。图 4 仅纳入 5 名完成随访者，PSQI 的各次成对比较未达到校正阈值。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "设计重复照射研究时，可分别定义疗程结束与随访评估，并独立记录光照出勤。"
+    },
+    {
+      "id": "flora-2024-opioid-course",
+      "short": "Flora · 2024",
+      "year": 2024,
+      "title": "Transcranial Photobiomodulation Therapy as an Intervention for Opioid Cravings and Depression: A Pilot Cohort Study.",
+      "title_zh": "阿片使用障碍康复中加入 8 周头盔照射",
+      "doi": "10.1089/photob.2024.0032",
+      "fulltext": "https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf",
+      "journal": "Photobiomodulation, Photomedicine, and Laser Surgery",
+      "kind": "患者",
+      "questions": [
+        "repeated-clinical",
+        "combined-treatment"
+      ],
+      "measures": [
+        "渴求量表",
+        "抑郁量表"
+      ],
+      "wavelengths": [
+        "810"
+      ],
+      "mode_filter": "未明确",
+      "reading": "正式版公开副本，核对 Experiment 与表 1–4",
+      "sources": {
+        "m": {
+          "label": "正式版 PDF 第 2 页 Experiment 与第 3 页表 1｜设备和计划次数",
+          "url": "https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3"
+        },
+        "c": {
+          "label": "正式版 PDF 第 3 页 Results｜样本流失和完成研究的人数",
+          "url": "https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=3"
+        },
+        "r": {
+          "label": "正式版 PDF 第 4 页表 4｜两组的渴求和抑郁量表比较",
+          "url": "https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=4"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "招募 50 人，39 人完成研究（照射组 17、无照射组 22）。",
+          "source": "c"
+        },
+        "design": {
+          "value": "在成瘾康复期间比较有无额外头盔照射，先导队列。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "810 nm",
+          "source": "m"
+        },
+        "mode": {
+          "value": "方法与表 1 未报告连续或脉冲。",
+          "source": "m"
+        },
+        "target": {
+          "value": "头部 LED 头盔。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "设备平均 60 mW/cm²。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "未单列有效照射面积。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每周 2 次，8 周，每次 3 分钟；表 1 明列总 16 次。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "表 1 单次 10.8 J/cm²，报告累计 172.8 J/cm²。",
+          "source": "m"
+        },
+        "control": {
+          "value": "对照组无光照，未设置假头盔。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "渴求强度、时长与频率、自控、PHQ-9。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "基线与 8 周后。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "表 4 中渴求强度（p = 0.005）、渴求频率（p = 0.002）和 PHQ-9 总分（p = 0.001）的组间比较有差异。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "相似设计可给照射条件配同等访视和假头盔，并分开记录照射出勤和量表完成。"
+    },
+    {
+      "id": "chen-2024-rchi-course",
+      "short": "Chen · 2024",
+      "year": 2024,
+      "title": "Photobiomodulation therapy alleviates repeated closed head injury-induced anxiety-like behaviors.",
+      "title_zh": "重复闭合性头伤大鼠的 20 天照射",
+      "doi": "10.1002/jbio.202300343",
+      "fulltext": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343",
+      "journal": "Journal of Biophotonics",
+      "kind": "动物",
+      "questions": [
+        "tbi-wavelength-dose",
+        "penetration"
+      ],
+      "measures": [
+        "焦虑样行为",
+        "组织光传输"
+      ],
+      "wavelengths": [
+        "808"
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式版全文，核对 §2.1、图 1A–F 与行为结果",
+      "sources": {
+        "m": {
+          "label": "正式版 PDF 第 2–4 页 §2.1 与图 1A、1C｜造模、照射及关灯对照",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=2"
+        },
+        "t": {
+          "label": "正式版 PDF 第 3 页图 1C｜照射设备和头皮、皮层辐照度",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=3"
+        },
+        "r": {
+          "label": "正式版 PDF 第 3 页图 1D–F 与第 5 页 §3.1｜行为测试",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=3"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "32 只雄性 Sprague–Dawley 大鼠，四组。",
+          "source": "m"
+        },
+        "design": {
+          "value": "正常、正常加照射、重复头伤、重复头伤加照射。造模图标注三次撞击。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "808 ± 3 nm",
+          "source": "t"
+        },
+        "mode": {
+          "value": "连续激光",
+          "source": "t"
+        },
+        "target": {
+          "value": "头部经头皮照射；图 1C 分列皮层读数。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "头皮 350 mW/cm²；皮层实测 25 mW/cm²。",
+          "source": "t"
+        },
+        "spot": {
+          "value": "1.5 cm²。",
+          "source": "t"
+        },
+        "duration": {
+          "value": "每日 2 分钟，连续 20 天。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "采用图 1C 直接报告的辐照度；方法未单列单次能量密度。",
+          "source": "m"
+        },
+        "control": {
+          "value": "头伤对照在方法段明确关激光；正常对照在图 1A 标为无 PBM。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "开放臂进入次数、开放臂停留时间、旷场指标、Barnes 迷宫。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "第 20 天进入行为评估。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 1D–E 的开放臂与旷场指标在头伤照射组相对头伤对照改善（图注组间符号 p < 0.05，每组 8 只）；图 1F 未发现模型引发空间学习记忆缺陷。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "分开记录反复撞击的日期、照射日程以及头皮和皮层辐照度。"
+    },
+    {
+      "id": "paolillo-2023-stroke-course",
+      "short": "Paolillo · 2023",
+      "year": 2023,
+      "title": "The effects of transcranial laser photobiomodulation and neuromuscular electrical stimulation in the treatment of post-stroke dysfunctions.",
+      "title_zh": "卒中后头部激光联合患侧肢体电刺激",
+      "doi": "10.1002/jbio.202200260",
+      "fulltext": "https://www.researchgate.net/publication/366313780_THE_EFFECTS_OF_TRANSCRANIAL_LASER_PHOTOBIOMODULATION_AND_NEUROMUSCULAR_ELECTRICAL_STIMULATION_IN_THE_TREATMENT_OF_POST-STROKE_DYSFUNCTIONS",
+      "journal": "Journal of Biophotonics",
+      "kind": "患者",
+      "questions": [
+        "stroke-functional-recovery",
+        "combined-treatment",
+        "heat-control"
+      ],
+      "measures": [
+        "头皮测温",
+        "手部灵巧度",
+        "卒中康复"
+      ],
+      "wavelengths": [
+        "660",
+        "808",
+        "980"
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式出版全文副本，核对 §2.1、表 1、图 4 与表 3",
+      "sources": {
+        "m": {
+          "label": "正式版 §2.1.1–2.1.3 与表 1（第 2–4 页）｜组别、照射部位与每周计划",
+          "url": "https://www.researchgate.net/publication/366313780_THE_EFFECTS_OF_TRANSCRANIAL_LASER_PHOTOBIOMODULATION_AND_NEUROMUSCULAR_ELECTRICAL_STIMULATION_IN_THE_TREATMENT_OF_POST-STROKE_DYSFUNCTIONS#:~:text=Irradiation%20parameters%20of%20laser%20prototype"
+        },
+        "r": {
+          "label": "正式版 §3.2 与表 3｜前后功能比较",
+          "url": "https://www.researchgate.net/publication/366313780_THE_EFFECTS_OF_TRANSCRANIAL_LASER_PHOTOBIOMODULATION_AND_NEUROMUSCULAR_ELECTRICAL_STIMULATION_IN_THE_TREATMENT_OF_POST-STROKE_DYSFUNCTIONS#:~:text=Data%20pre%20and%20post-treatment"
+        },
+        "t": {
+          "label": "正式版 §3.1 与图 4A｜头部皮肤热成像",
+          "url": "https://www.researchgate.net/publication/366313780_THE_EFFECTS_OF_TRANSCRANIAL_LASER_PHOTOBIOMODULATION_AND_NEUROMUSCULAR_ELECTRICAL_STIMULATION_IN_THE_TREATMENT_OF_POST-STROKE_DYSFUNCTIONS#:~:text=Thermal%20responses"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "脑卒中后偏瘫患者；离体透射另作为实验。",
+          "source": "m"
+        },
+        "design": {
+          "value": "实际头部激光加 NMES 对照关闭头部激光加同样 NMES。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "660、808、980 nm，各 4 枚激光二极管。",
+          "source": "m"
+        },
+        "mode": {
+          "value": "连续，接触式逐区域照射。",
+          "source": "m"
+        },
+        "target": {
+          "value": "头部 15 区；电刺激另施加于患侧腕伸和踝背屈相关肌肉。",
+          "source": "m"
+        },
+        "irradiance": {
+          "value": "表 1 报每簇 400.8 mW/cm²；原表的跨区域合计不视作单点强度。",
+          "source": "m"
+        },
+        "spot": {
+          "value": "表 1 报每束激光靶面光斑 1.8 cm²、整簇装置面积 72.68 cm²。",
+          "source": "m"
+        },
+        "duration": {
+          "value": "每周 1 次，3 个月；表 1 共 12 次。头部每区 1 分钟，共 15 分钟；NMES 共 30 分钟。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "表 1 报每区域 24 J/cm²、全头各区加总单次 648 J。",
+          "source": "m"
+        },
+        "control": {
+          "value": "假刺激组关头部激光，两组均开 NMES。",
+          "source": "m"
+        },
+        "readout": {
+          "value": "皮肤热成像、手部灵巧度及其他临床量表。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "电刺激先开始 5 分钟，再与激光或假光处理重叠；疗程前后评估。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "图 4A 比较照射前后头皮测点，毛发区域中心及边缘、无毛发区中心的皮肤温度上升。",
+          "source": "t"
+        },
+        {
+          "text": "图 4A 报告照射即刻头皮部分测点升温；表 3 报告真光联合组转移积木数增加。皮肤温度与脑内温度是不同测量。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "联合干预要保留各部位、重叠时间与各组件对照。表 1 的每区量和跨区域合计量应分开比较。"
+    },
+    {
+      "id": "odonnell-2021-bipolar-course",
+      "short": "O’Donnell · 2021",
+      "year": 2021,
+      "title": "Transcranial Infrared Laser Stimulation Improves Cognition in Older Bipolar Patients: Proof of Concept Study.",
+      "title_zh": "双相障碍老年患者的双侧额极交叉照射",
+      "doi": "10.1177/0891988720988906",
+      "fulltext": "https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study",
+      "journal": "Journal of Geriatric Psychiatry and Neurology",
+      "kind": "患者",
+      "questions": [
+        "cognition",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "认知灵活性",
+        "持续注意"
+      ],
+      "wavelengths": [
+        "1064"
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊正文，核对表 1、图 1、Results 与表 4；2021 年在线首发，2022 年编入卷期",
+      "sources": {
+        "m": {
+          "label": "期刊正文表 1、TILS 方法及图 1（公开在线排版第 3–4 页）｜访视、双侧部位和照射",
+          "url": "https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Crossover%20Control%20Study%20Design"
+        },
+        "t": {
+          "label": "期刊正文 TILS/Sham placebo 方法与图 1｜单侧剂量、红色导引光",
+          "url": "https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=forehead%20cumulative%20fluence"
+        },
+        "c": {
+          "label": "期刊正文 Results 与表 4｜五人完成研究、五次激光后的结果",
+          "url": "https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Five%20participants%20with%20an%20average%20age"
+        },
+        "r": {
+          "label": "期刊正文表 4A–B｜同一参与者的任务结果",
+          "url": "https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "5 名病情稳定的老年双相障碍患者。",
+          "source": "c"
+        },
+        "design": {
+          "value": "随机先接受真光或假刺激，两阶段交换，各阶段首访为基线。",
+          "source": "m"
+        },
+        "wavelength": {
+          "value": "真刺激 1064 nm；假刺激仅 650 nm 导引光。",
+          "source": "t"
+        },
+        "mode": {
+          "value": "连续光，左右每分钟交替。",
+          "source": "t"
+        },
+        "target": {
+          "value": "双侧前额极 BA10；每侧各 5 分钟。",
+          "source": "t"
+        },
+        "irradiance": {
+          "value": "真光 250 mW/cm²；假光辐照度数值与正文所给相对比例不符。",
+          "source": "t"
+        },
+        "spot": {
+          "value": "真光光斑 13.6 cm²。",
+          "source": "t"
+        },
+        "duration": {
+          "value": "每阶段 6 次访视，5 次干预，约每周一次；每次 10 分钟。",
+          "source": "m"
+        },
+        "dose": {
+          "value": "表面每侧 75 J/cm²；按作者分别记录区域值。",
+          "source": "t"
+        },
+        "control": {
+          "value": "假刺激保留 650 nm 导引光，不发 1064 nm。",
+          "source": "t"
+        },
+        "readout": {
+          "value": "任务切换、持续注意、延迟样本匹配和语言流畅性。",
+          "source": "r"
+        },
+        "timing": {
+          "value": "原文表 1 为两阶段及 3–4 周洗脱；结果报告 5 人完成研究。",
+          "source": "m"
+        }
+      },
+      "results": [
+        {
+          "text": "表 4A–B 中 5 人里有 4 人在连线任务 B 用时、4 人在持续注意任务诱饵正确率上改善。5 人先导研究，个体结果和顺序效应需要一并看。",
+          "source": "r"
+        }
+      ],
+      "interpretation": "交叉试验宜分开记录次序、基线访视、真刺激和假刺激次数。左右交替属于同一次访视。"
     }
   ],
   "question_titles": {

@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="wavelength-penetration"></div>
 <section class="topic-bibliography" aria-label="波长与光穿透相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">51 篇论文</p>
+<p data-topic-count aria-live="polite">52 篇论文</p>
 <div class="topic-papers">
 <article id="paper-257d9a6e4bd5cecfdcd5" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurom.2026.04.008">Auditory Cortex Photobiomodulation Ameliorates Tinnitus-like Behavior by Reversing Synaptic Excitation/Inhibition Imbalance in Mice.</a></h3>
@@ -167,6 +167,14 @@
 <a href="../library/record.html?id=paper-947238c1e6bc4286">查看文献详情</a>
 </p>
 </article>
+<article id="paper-a841d8e4046aa495b843" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/jbio.202300343">Photobiomodulation therapy alleviates repeated closed head injury-induced anxiety-like behaviors</a></h3>
+<p>2024 · Chen Z; Li M; Wu C · Journal of biophotonics</p>
+<p class="topic-doi">10.1002/jbio.202300343</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-e9c373ef08c59148">查看文献详情</a> · <a href="../library/tpbm/chen-2024-rchi-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chen-2024-rchi-course">加入对比</a>
+</p>
+</article>
 <article id="paper-91e821e4affeb31120cc" class="topic-paper">
 <h3><a href="https://doi.org/10.1186/s13054-023-04745-7">Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest</a></h3>
 <p>2023 · Joseph M. Wider; Erin Gruley; Paul T. Morse · Critical Care</p>
@@ -199,7 +207,7 @@
 <p>2023 · Paolillo FR; Luccas GAA; Parizotto NA · J Biophotonics</p>
 <p class="topic-doi">10.1002/jbio.202200260</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-3a0ede792c08386a">查看文献详情</a>
+<a href="../library/record.html?id=paper-3a0ede792c08386a">查看文献详情</a> · <a href="../library/tpbm/paolillo-2023-stroke-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=paolillo-2023-stroke-course">加入对比</a>
 </p>
 <p>卒中试验两组都用肢体神经肌肉电刺激，只切换经颅激光的开关。50 Hz 属于肢体电刺激。另有离体组织的光穿透观察。</p>
 </article>

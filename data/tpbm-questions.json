@@ -203,7 +203,8 @@
       "shahdadian-2024-physiology-direction",
       "trofimov-2025-eye-tracking",
       "uozumi-2010-local-perfusion",
-      "zaizar-2023-fear"
+      "zaizar-2023-fear",
+      "paolillo-2023-stroke-course"
     ],
     "evidence": [
       {
@@ -347,6 +348,14 @@
         "text": "每周期出光 5 秒模拟热感。5 秒的能量密度不能代表整次累计剂量。",
         "sources": [
           "m"
+        ]
+      },
+      {
+        "study": "paolillo-2023-stroke-course",
+        "heading": "卒中后头部激光联合患侧肢体电刺激",
+        "text": "图 4A 报告照射即刻头皮部分测点升温；表 3 报告真光联合组转移积木数增加。皮肤温度与脑内温度是不同测量。",
+        "sources": [
+          "r"
         ]
       }
     ],
@@ -657,7 +666,8 @@
       "cardoso-2021-aged-signaling",
       "zhang-2022-pnd-course",
       "salehpour-2018-jove-course",
-      "lundie-2025-two-sessions-course"
+      "lundie-2025-two-sessions-course",
+      "odonnell-2021-bipolar-course"
     ],
     "evidence": [
       {
@@ -917,6 +927,14 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "odonnell-2021-bipolar-course",
+        "heading": "双相障碍老年患者的双侧额极交叉照射",
+        "text": "表 4A–B 中 5 人里有 4 人在连线任务 B 用时、4 人在持续注意任务诱饵正确率上改善。5 人先导研究，个体结果和顺序效应需要一并看。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -962,7 +980,10 @@
       "santos-2019-parkinson-walking",
       "hu-2023-nback",
       "salehpour-2019-multimodal-course",
-      "horner-2020-combined-course"
+      "horner-2020-combined-course",
+      "hao-2024-mdd-course",
+      "flora-2024-opioid-course",
+      "odonnell-2021-bipolar-course"
     ],
     "evidence": [
       {
@@ -1242,6 +1263,30 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "hao-2024-mdd-course",
+        "heading": "左额极连续照射 14 天的抑郁症先导研究",
+        "text": "图 3 报告 11 人治疗后 HAMD-17、HAMA 和 PSQI 下降。图 4 仅纳入 5 名完成随访者，PSQI 的各次成对比较未达到校正阈值。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "flora-2024-opioid-course",
+        "heading": "阿片使用障碍康复中加入 8 周头盔照射",
+        "text": "表 4 中渴求强度（p = 0.005）、渴求频率（p = 0.002）和 PHQ-9 总分（p = 0.001）的组间比较有差异。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "odonnell-2021-bipolar-course",
+        "heading": "双相障碍老年患者的双侧额极交叉照射",
+        "text": "表 4A–B 中 5 人里有 4 人在连线任务 B 用时、4 人在持续注意任务诱饵正确率上改善。5 人先导研究，个体结果和顺序效应需要一并看。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1277,7 +1322,8 @@
       "ma-2025-bbb",
       "cao-2026-target-dose",
       "athari-2026-dose-synaptic-memory",
-      "salehpour-2018-jove-course"
+      "salehpour-2018-jove-course",
+      "chen-2024-rchi-course"
     ],
     "evidence": [
       {
@@ -1472,6 +1518,14 @@
         "study": "salehpour-2018-jove-course",
         "heading": "老龄小鼠连续两周照射的实验方案",
         "text": "Representative Results：原文报告老龄照射组相对老龄关灯组空间行为和海马 ATP 有改善。光透射用的是另一套功率和样本。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "chen-2024-rchi-course",
+        "heading": "重复闭合性头伤大鼠的 20 天照射",
+        "text": "图 1D–E 的开放臂与旷场指标在头伤照射组相对头伤对照改善（图注组间符号 p < 0.05，每组 8 只）；图 1F 未发现模型引发空间学习记忆缺陷。",
         "sources": [
           "r"
         ]
@@ -1757,7 +1811,8 @@
       "cassano-2015",
       "cassano-2018-elated2",
       "disner-2016-attention-training",
-      "barrett-2025-icbt-add-on"
+      "barrett-2025-icbt-add-on",
+      "hao-2024-mdd-course"
     ],
     "evidence": [
       {
@@ -1792,6 +1847,14 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "hao-2024-mdd-course",
+        "heading": "左额极连续照射 14 天的抑郁症先导研究",
+        "text": "图 3 报告 11 人治疗后 HAMD-17、HAMA 和 PSQI 下降。图 4 仅纳入 5 名完成随访者，PSQI 的各次成对比较未达到校正阈值。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1811,7 +1874,8 @@
       "hassan-2026-chronic-stroke",
       "lapchak-2004-stroke-window",
       "argibay-2019-stroke-led-recovery",
-      "yang-2018-stroke-glia"
+      "yang-2018-stroke-glia",
+      "paolillo-2023-stroke-course"
     ],
     "evidence": [
       {
@@ -1868,6 +1932,14 @@
         "sources": [
           "f"
         ]
+      },
+      {
+        "study": "paolillo-2023-stroke-course",
+        "heading": "卒中后头部激光联合患侧肢体电刺激",
+        "text": "图 4A 报告照射即刻头皮部分测点升温；表 3 报告真光联合组转移积木数增加。皮肤温度与脑内温度是不同测量。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -1893,7 +1965,9 @@
       "gordon-2023-head-abdomen-leg",
       "guimaraes-2026-head-abdomen-microbiome",
       "salehpour-2019-multimodal-course",
-      "horner-2020-combined-course"
+      "horner-2020-combined-course",
+      "flora-2024-opioid-course",
+      "paolillo-2023-stroke-course"
     ],
     "evidence": [
       {
@@ -1999,6 +2073,22 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "flora-2024-opioid-course",
+        "heading": "阿片使用障碍康复中加入 8 周头盔照射",
+        "text": "表 4 中渴求强度（p = 0.005）、渴求频率（p = 0.002）和 PHQ-9 总分（p = 0.001）的组间比较有差异。",
+        "sources": [
+          "r"
+        ]
+      },
+      {
+        "study": "paolillo-2023-stroke-course",
+        "heading": "卒中后头部激光联合患侧肢体电刺激",
+        "text": "图 4A 报告照射即刻头皮部分测点升温；表 3 报告真光联合组转移积木数增加。皮肤温度与脑内温度是不同测量。",
+        "sources": [
+          "r"
+        ]
       }
     ],
     "takeaways": [
@@ -2048,7 +2138,8 @@
     "studies": [
       "wu-2012-tbi-wavelengths",
       "stevens-2024-transmitted-dose",
-      "chen-2025-tbi-led"
+      "chen-2025-tbi-led",
+      "chen-2024-rchi-course"
     ],
     "evidence": [
       {
@@ -2079,6 +2170,14 @@
           "t",
           "p",
           "f1"
+        ]
+      },
+      {
+        "study": "chen-2024-rchi-course",
+        "heading": "重复闭合性头伤大鼠的 20 天照射",
+        "text": "图 1D–E 的开放臂与旷场指标在头伤照射组相对头伤对照改善（图注组间符号 p < 0.05，每组 8 只）；图 1F 未发现模型引发空间学习记忆缺陷。",
+        "sources": [
+          "r"
         ]
       }
     ],

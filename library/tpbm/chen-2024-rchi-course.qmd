@@ -1,0 +1,57 @@
+---
+title: "重复闭合性头伤大鼠的 20 天照射"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Chen · 2024 · 动物**
+
+Photobiomodulation therapy alleviates repeated closed head injury-induced anxiety-like behaviors.
+
+*Journal of Biophotonics* · [DOI: 10.1002/jbio.202300343](https://doi.org/10.1002/jbio.202300343) · [阅读全文](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343)
+
+阅读范围：正式版全文，核对 §2.1、图 1A–F 与行为结果。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=chen-2024-rchi-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>32 只雄性 Sprague–Dawley 大鼠，四组。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=2" target="_blank" rel="noopener">正式版 PDF 第 2–4 页 §2.1 与图 1A、1C｜造模、照射及关灯对照</a></dd></div>
+<div><dt>研究设计</dt><dd>正常、正常加照射、重复头伤、重复头伤加照射。造模图标注三次撞击。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=2" target="_blank" rel="noopener">正式版 PDF 第 2–4 页 §2.1 与图 1A、1C｜造模、照射及关灯对照</a></dd></div>
+<div><dt>波长</dt><dd>808 ± 3 nm<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页图 1C｜照射设备和头皮、皮层辐照度</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续激光<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页图 1C｜照射设备和头皮、皮层辐照度</a></dd></div>
+<div><dt>照射位置</dt><dd>头部经头皮照射；图 1C 分列皮层读数。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=2" target="_blank" rel="noopener">正式版 PDF 第 2–4 页 §2.1 与图 1A、1C｜造模、照射及关灯对照</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>头皮 350 mW/cm²；皮层实测 25 mW/cm²。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页图 1C｜照射设备和头皮、皮层辐照度</a></dd></div>
+<div><dt>光斑</dt><dd>1.5 cm²。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页图 1C｜照射设备和头皮、皮层辐照度</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每日 2 分钟，连续 20 天。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=2" target="_blank" rel="noopener">正式版 PDF 第 2–4 页 §2.1 与图 1A、1C｜造模、照射及关灯对照</a></dd></div>
+<div><dt>剂量</dt><dd>采用图 1C 直接报告的辐照度；方法未单列单次能量密度。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=2" target="_blank" rel="noopener">正式版 PDF 第 2–4 页 §2.1 与图 1A、1C｜造模、照射及关灯对照</a></dd></div>
+<div><dt>对照怎么做</dt><dd>头伤对照在方法段明确关激光；正常对照在图 1A 标为无 PBM。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=2" target="_blank" rel="noopener">正式版 PDF 第 2–4 页 §2.1 与图 1A、1C｜造模、照射及关灯对照</a></dd></div>
+<div><dt>观察指标</dt><dd>开放臂进入次数、开放臂停留时间、旷场指标、Barnes 迷宫。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页图 1D–F 与第 5 页 §3.1｜行为测试</a></dd></div>
+<div><dt>测量时间</dt><dd>第 20 天进入行为评估。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=2" target="_blank" rel="noopener">正式版 PDF 第 2–4 页 §2.1 与图 1A、1C｜造模、照射及关灯对照</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 1D–E 的开放臂与旷场指标在头伤照射组相对头伤对照改善（图注组间符号 p < 0.05，每组 8 只）；图 1F 未发现模型引发空间学习记忆缺陷。（[正式版 PDF 第 3 页图 1D–F 与第 5 页 §3.1｜行为测试](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=3)）
+
+## 对实验设计有什么用
+
+分开记录反复撞击的日期、照射日程以及头皮和皮层辐照度。
+
+## 接着读
+
+- [相同头皮剂量，进入脑内的光一样多吗？](../../research/questions/penetration.qmd)
+- [脑外伤动物实验比波长，光强应该在哪里匹配？](../../research/questions/tbi-wavelength-dose.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="chen-2024-rchi-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

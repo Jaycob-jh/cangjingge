@@ -146,6 +146,12 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 
 [研究参数与结果](../../library/tpbm/salehpour-2018-jove-course.qmd) · [JoVE 正式版 Representative Results｜Barnes 迷宫和海马 ATP](https://www.jove.com/t/59076/a-protocol-for-transcranial-photobiomodulation-therapy-in-mice#:~:text=Representative%20Results)
 
+### Chen · 2024：重复闭合性头伤大鼠的 20 天照射
+
+图 1D–E 的开放臂与旷场指标在头伤照射组相对头伤对照改善（图注组间符号 p < 0.05，每组 8 只）；图 1F 未发现模型引发空间学习记忆缺陷。
+
+[研究参数与结果](../../library/tpbm/chen-2024-rchi-course.qmd) · [正式版 PDF 第 3 页图 1D–F 与第 5 页 §3.1｜行为测试](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=3)
+
 ## 做实验时看什么
 
 - 头皮剂量、模型预测的脑内剂量和实测脑信号分别保存。
@@ -176,5 +182,6 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 - [Cao · 2026：同为 20 mW/cm²，前额叶和海马的光一样多吗？](../../library/tpbm/cao-2026-target-dose.qmd)
 - [Athari · 2026：记忆和突触反应改善时，剂量越高越好吗？](../../library/tpbm/athari-2026-dose-synaptic-memory.qmd)
 - [Salehpour · 2018：老龄小鼠连续两周照射的实验方案](../../library/tpbm/salehpour-2018-jove-course.qmd)
+- [Chen · 2024：重复闭合性头伤大鼠的 20 天照射](../../library/tpbm/chen-2024-rchi-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

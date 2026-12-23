@@ -86,6 +86,18 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 
 [研究参数与结果](../../library/tpbm/horner-2020-combined-course.qmd) · [期刊校样 Results（第 5–6 页）｜MoCA 前后与检查时点](https://www.academia.edu/112341445/Nutritional_Ketosis_and_photobiomodulation_remediate_mitochondria_warding_off_Alzheimer_s_disease_in_a_diabetic_ApoE4_patient_with_mild_cognitive_impairment_A_case_report#:~:text=The%20MoCA%20score%20improved)
 
+### Flora · 2024：阿片使用障碍康复中加入 8 周头盔照射
+
+表 4 中渴求强度（p = 0.005）、渴求频率（p = 0.002）和 PHQ-9 总分（p = 0.001）的组间比较有差异。
+
+[研究参数与结果](../../library/tpbm/flora-2024-opioid-course.qmd) · [正式版 PDF 第 4 页表 4｜两组的渴求和抑郁量表比较](https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=4)
+
+### Paolillo · 2023：卒中后头部激光联合患侧肢体电刺激
+
+图 4A 报告照射即刻头皮部分测点升温；表 3 报告真光联合组转移积木数增加。皮肤温度与脑内温度是不同测量。
+
+[研究参数与结果](../../library/tpbm/paolillo-2023-stroke-course.qmd) · [正式版 §3.2 与表 3｜前后功能比较](https://www.researchgate.net/publication/366313780_THE_EFFECTS_OF_TRANSCRANIAL_LASER_PHOTOBIOMODULATION_AND_NEUROMUSCULAR_ELECTRICAL_STIMULATION_IN_THE_TREATMENT_OF_POST-STROKE_DYSFUNCTIONS#:~:text=Data%20pre%20and%20post-treatment)
+
 ## 做实验时看什么
 
 - 预先指定联合组与各单独干预组的直接比较。
@@ -105,5 +117,7 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 - [Guimarães · 2026：Guimarães 2026｜头腹联合照光前后，粪便菌群读数变了什么？](../../library/tpbm/guimaraes-2026-head-abdomen-microbiome.qmd)
 - [Salehpour · 2019：头部与鼻内照射分阶段加入的单病例](../../library/tpbm/salehpour-2019-multimodal-course.qmd)
 - [Horner · 2020：生酮干预合并头部与鼻内照射的单病例](../../library/tpbm/horner-2020-combined-course.qmd)
+- [Flora · 2024：阿片使用障碍康复中加入 8 周头盔照射](../../library/tpbm/flora-2024-opioid-course.qmd)
+- [Paolillo · 2023：卒中后头部激光联合患侧肢体电刺激](../../library/tpbm/paolillo-2023-stroke-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

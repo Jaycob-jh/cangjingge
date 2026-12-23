@@ -1,0 +1,57 @@
+---
+title: "左额极连续照射 14 天的抑郁症先导研究"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Hao · 2024 · 患者**
+
+Efficacy of transcranial photobiomodulation in the treatment for major depressive disorder: A TMS-EEG and pilot study.
+
+*Photodermatology, Photoimmunology & Photomedicine* · [DOI: 10.1111/phpp.12957](https://doi.org/10.1111/phpp.12957) · [阅读全文](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957)
+
+阅读范围：正式版全文，核对图 1–4 与表 1–2。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=hao-2024-mdd-course){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>11 名重度抑郁障碍患者；另有 5 名健康人只参加 TMS–EEG 测量。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=4" target="_blank" rel="noopener">正式版 PDF 第 3–4 页 §2.3、表 1–2｜照射方法和剂量</a></dd></div>
+<div><dt>研究设计</dt><dd>单组治疗前后比较；健康人用于脑电比较；4 周和 8 周为随访。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=4" target="_blank" rel="noopener">正式版 PDF 第 3–4 页 §2.3、表 1–2｜照射方法和剂量</a></dd></div>
+<div><dt>波长</dt><dd>820 nm<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=4" target="_blank" rel="noopener">正式版 PDF 第 3–4 页 §2.3、表 1–2｜照射方法和剂量</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=4" target="_blank" rel="noopener">正式版 PDF 第 3–4 页 §2.3、表 1–2｜照射方法和剂量</a></dd></div>
+<div><dt>照射位置</dt><dd>左额极 Fp1，探头接触头皮。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=4" target="_blank" rel="noopener">正式版 PDF 第 3–4 页 §2.3、表 1–2｜照射方法和剂量</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>靶区表面 310 mW/cm²。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=4" target="_blank" rel="noopener">正式版 PDF 第 3–4 页 §2.3、表 1–2｜照射方法和剂量</a></dd></div>
+<div><dt>光斑</dt><dd>0.785 cm²。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=4" target="_blank" rel="noopener">正式版 PDF 第 3–4 页 §2.3、表 1–2｜照射方法和剂量</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每天一次，每次 16 分钟，连续 14 天。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=4" target="_blank" rel="noopener">正式版 PDF 第 3–4 页 §2.3、表 1–2｜照射方法和剂量</a></dd></div>
+<div><dt>剂量</dt><dd>表 2 单次表面辐照量 297.6 J/cm²；文中按既有透射率估算的皮层能量为 J，另行说明。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=4" target="_blank" rel="noopener">正式版 PDF 第 3–4 页 §2.3、表 1–2｜照射方法和剂量</a></dd></div>
+<div><dt>对照怎么做</dt><dd>无假光对照。TMS–EEG 用于测量。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=4" target="_blank" rel="noopener">正式版 PDF 第 3–4 页 §2.3、表 1–2｜照射方法和剂量</a></dd></div>
+<div><dt>观察指标</dt><dd>HAMD-17、HAMA、PSQI 及 TMS–EEG。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=5" target="_blank" rel="noopener">正式版 PDF 第 5 页图 3–4｜治疗前后及随访量表</a></dd></div>
+<div><dt>测量时间</dt><dd>11 人参加治疗前后评估，5 人完成 4 周及 8 周随访。<br><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=3" target="_blank" rel="noopener">正式版 PDF 第 3 页图 1 与第 4 页 §3｜治疗前后评估和随访退出</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 3 报告 11 人治疗后 HAMD-17、HAMA 和 PSQI 下降。图 4 仅纳入 5 名完成随访者，PSQI 的各次成对比较未达到校正阈值。（[正式版 PDF 第 5 页图 3–4｜治疗前后及随访量表](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=5)）
+
+## 对实验设计有什么用
+
+设计重复照射研究时，可分别定义疗程结束与随访评估，并独立记录光照出勤。
+
+## 接着读
+
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+- [抑郁分数下降，怎样判断照光的额外作用？](../../research/questions/depression-controls.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="hao-2024-mdd-course"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

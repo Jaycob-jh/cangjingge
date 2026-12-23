@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">105 篇论文</p>
+<p data-topic-count aria-live="polite">110 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -348,12 +348,28 @@
 <a href="../library/record.html?id=paper-70af8a046600fb26">查看文献详情</a>
 </p>
 </article>
+<article id="paper-4c5d29e4abb55913d859" class="topic-paper">
+<h3><a href="https://doi.org/10.1111/phpp.12957">Efficacy of transcranial photobiomodulation in the treatment for major depressive disorder: A TMS-EEG and pilot study</a></h3>
+<p>2024 · Hao W; Dai X; Wei M · Photodermatology, photoimmunology &amp; photomedicine</p>
+<p class="topic-doi">10.1111/phpp.12957</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-794be8b9c52dc8c4">查看文献详情</a> · <a href="../library/tpbm/hao-2024-mdd-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hao-2024-mdd-course">加入对比</a>
+</p>
+</article>
 <article id="paper-cf5aaf6e069d3ce02235" class="topic-paper">
 <h3><a href="https://doi.org/10.1111/jnc.16145">Photobiomodulation in the infrared spectrum reverses the expansion of circulating natural killer cells and brain microglial activation in Sanfilippo mice.</a></h3>
 <p>2024 · Lau AA; Jin K; Beard H · Journal of neurochemistry</p>
 <p class="topic-doi">10.1111/jnc.16145</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-947238c1e6bc4286">查看文献详情</a>
+</p>
+</article>
+<article id="paper-a841d8e4046aa495b843" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/jbio.202300343">Photobiomodulation therapy alleviates repeated closed head injury-induced anxiety-like behaviors</a></h3>
+<p>2024 · Chen Z; Li M; Wu C · Journal of biophotonics</p>
+<p class="topic-doi">10.1002/jbio.202300343</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-e9c373ef08c59148">查看文献详情</a> · <a href="../library/tpbm/chen-2024-rchi-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chen-2024-rchi-course">加入对比</a>
 </p>
 </article>
 <article id="paper-f1e5897162cd354407ed" class="topic-paper">
@@ -371,6 +387,14 @@
 <p class="topic-doi">10.1089/pho.2023.0178</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-5f037dc858180369">查看文献详情</a> · <a href="../library/tpbm/johnson-2024-rhae-neuromuscular.html">参数与图表</a> · <a href="tpbm-compare.html?selected=johnson-2024-rhae-neuromuscular">加入对比</a>
+</p>
+</article>
+<article id="paper-7ac236647b37af4d0928" class="topic-paper">
+<h3><a href="https://doi.org/10.1089/photob.2024.0032">Transcranial Photobiomodulation Therapy as an Intervention for Opioid Cravings and Depression: A Pilot Cohort Study</a></h3>
+<p>2024 · Flora J; Watson Huffer K · Photobiomodulation, photomedicine, and laser surgery</p>
+<p class="topic-doi">10.1089/photob.2024.0032</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-72eda342cf81c9e8">查看文献详情</a> · <a href="../library/tpbm/flora-2024-opioid-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=flora-2024-opioid-course">加入对比</a>
 </p>
 </article>
 <article id="paper-791b8fbbda0d32ccd39c" class="topic-paper">
@@ -448,6 +472,14 @@
 <a href="../library/record.html?id=paper-8b73c7e32c910982">查看文献详情</a> · <a href="../notes/posts/chaudhari-2023-pvt-repeated.html">论文笔记</a> · <a href="../library/tpbm/chaudhari-2023-pvt-repeated.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chaudhari-2023-pvt-repeated">加入对比</a>
 </p>
 </article>
+<article id="paper-f1861b2d59e0353be408" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/jbio.202200260">The effects of transcranial laser photobiomodulation and neuromuscular electrical stimulation in the treatment of post-stroke dysfunctions.</a></h3>
+<p>2023 · Paolillo FR; Luccas GAA; Parizotto NA · J Biophotonics</p>
+<p class="topic-doi">10.1002/jbio.202200260</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-3a0ede792c08386a">查看文献详情</a> · <a href="../library/tpbm/paolillo-2023-stroke-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=paolillo-2023-stroke-course">加入对比</a>
+</p>
+</article>
 <article id="paper-464ac35e66443ec57765" class="topic-paper">
 <h3><a href="https://doi.org/10.3233/jad-220467">A Randomized, Double-Blind, and Sham-Controlled Trial of an Innovative Brain-Gut Photobiomodulation Therapy: Safety and Patient Compliance</a></h3>
 <p>2022 · Blivet G; Relano-Gines A; Wachtel M · Journal of Alzheimer&#x27;s disease : JAD</p>
@@ -487,6 +519,14 @@
 <p class="topic-doi">10.1117/1.nph.9.3.035005</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-bb2f16946908e838">查看文献详情</a> · <a href="../notes/posts/qu-2022-seven-day-memory.html">论文笔记</a> · <a href="../library/tpbm/qu-2022.html">参数与图表</a> · <a href="tpbm-compare.html?selected=qu-2022">加入对比</a>
+</p>
+</article>
+<article id="paper-5fd5acb697ba5090d68e" class="topic-paper">
+<h3><a href="https://doi.org/10.1177/0891988720988906">Transcranial Infrared Laser Stimulation Improves Cognition in Older Bipolar Patients: Proof of Concept Study</a></h3>
+<p>2022 · O&#x27;Donnell CM; Barrett DW; Fink LH · Journal of geriatric psychiatry and neurology</p>
+<p class="topic-doi">10.1177/0891988720988906</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-8a7868d642bf62b7">查看文献详情</a> · <a href="../library/tpbm/odonnell-2021-bipolar-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=odonnell-2021-bipolar-course">加入对比</a>
 </p>
 </article>
 <article id="paper-086dd7154c89d50c0f2a" class="topic-paper">

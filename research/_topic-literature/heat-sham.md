@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">58 篇论文</p>
+<p data-topic-count aria-live="polite">59 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -232,7 +232,7 @@
 <p>2023 · Paolillo FR; Luccas GAA; Parizotto NA · J Biophotonics</p>
 <p class="topic-doi">10.1002/jbio.202200260</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-3a0ede792c08386a">查看文献详情</a>
+<a href="../library/record.html?id=paper-3a0ede792c08386a">查看文献详情</a> · <a href="../library/tpbm/paolillo-2023-stroke-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=paolillo-2023-stroke-course">加入对比</a>
 </p>
 <p>卒中试验两组都用肢体神经肌肉电刺激，只切换经颅激光的开关。50 Hz 属于肢体电刺激。另有离体组织的光穿透观察。</p>
 </article>
@@ -269,6 +269,14 @@
 <a href="../library/record.html?id=paper-d859570af21b772b">查看文献详情</a>
 </p>
 <p>NIR-II 宽场照射结合光热纳米换能器实现自由活动小鼠深脑光热调控。</p>
+</article>
+<article id="paper-5fd5acb697ba5090d68e" class="topic-paper">
+<h3><a href="https://doi.org/10.1177/0891988720988906">Transcranial Infrared Laser Stimulation Improves Cognition in Older Bipolar Patients: Proof of Concept Study</a></h3>
+<p>2022 · O&#x27;Donnell CM; Barrett DW; Fink LH · Journal of geriatric psychiatry and neurology</p>
+<p class="topic-doi">10.1177/0891988720988906</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-8a7868d642bf62b7">查看文献详情</a> · <a href="../library/tpbm/odonnell-2021-bipolar-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=odonnell-2021-bipolar-course">加入对比</a>
+</p>
 </article>
 <article id="paper-a51796aa67daff38bbb9" class="topic-paper">
 <h3><a href="https://doi.org/10.1117/1.nph.9.1.015006">Transcranial photobiomodulation (808 nm) attenuates pentylenetetrazole-induced seizures by suppressing hippocampal neuroinflammation, astrogliosis, and microgliosis in peripubertal rats</a></h3>

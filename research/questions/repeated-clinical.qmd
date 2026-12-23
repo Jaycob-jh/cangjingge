@@ -194,6 +194,24 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 
 [研究参数与结果](../../library/tpbm/horner-2020-combined-course.qmd) · [期刊校样 Results（第 5–6 页）｜MoCA 前后与检查时点](https://www.academia.edu/112341445/Nutritional_Ketosis_and_photobiomodulation_remediate_mitochondria_warding_off_Alzheimer_s_disease_in_a_diabetic_ApoE4_patient_with_mild_cognitive_impairment_A_case_report#:~:text=The%20MoCA%20score%20improved)
 
+### Hao · 2024：左额极连续照射 14 天的抑郁症先导研究
+
+图 3 报告 11 人治疗后 HAMD-17、HAMA 和 PSQI 下降。图 4 仅纳入 5 名完成随访者，PSQI 的各次成对比较未达到校正阈值。
+
+[研究参数与结果](../../library/tpbm/hao-2024-mdd-course.qmd) · [正式版 PDF 第 5 页图 3–4｜治疗前后及随访量表](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=5)
+
+### Flora · 2024：阿片使用障碍康复中加入 8 周头盔照射
+
+表 4 中渴求强度（p = 0.005）、渴求频率（p = 0.002）和 PHQ-9 总分（p = 0.001）的组间比较有差异。
+
+[研究参数与结果](../../library/tpbm/flora-2024-opioid-course.qmd) · [正式版 PDF 第 4 页表 4｜两组的渴求和抑郁量表比较](https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=4)
+
+### O’Donnell · 2021：双相障碍老年患者的双侧额极交叉照射
+
+表 4A–B 中 5 人里有 4 人在连线任务 B 用时、4 人在持续注意任务诱饵正确率上改善。5 人先导研究，个体结果和顺序效应需要一并看。
+
+[研究参数与结果](../../library/tpbm/odonnell-2021-bipolar-course.qmd) · [期刊正文表 4A–B｜同一参与者的任务结果](https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS)
+
 ## 做实验时看什么
 
 - 把即时反应、疗程末结果和停用后保持分别设定测量时间。
@@ -234,5 +252,8 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 - [Hu · 2023：连续照光后，3-back 表现提高，任务血氧为何下降？](../../library/tpbm/hu-2023-nback.qmd)
 - [Salehpour · 2019：头部与鼻内照射分阶段加入的单病例](../../library/tpbm/salehpour-2019-multimodal-course.qmd)
 - [Horner · 2020：生酮干预合并头部与鼻内照射的单病例](../../library/tpbm/horner-2020-combined-course.qmd)
+- [Hao · 2024：左额极连续照射 14 天的抑郁症先导研究](../../library/tpbm/hao-2024-mdd-course.qmd)
+- [Flora · 2024：阿片使用障碍康复中加入 8 周头盔照射](../../library/tpbm/flora-2024-opioid-course.qmd)
+- [O’Donnell · 2021：双相障碍老年患者的双侧额极交叉照射](../../library/tpbm/odonnell-2021-bipolar-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

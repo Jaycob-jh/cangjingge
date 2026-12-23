@@ -182,6 +182,12 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 
 [研究参数与结果](../../library/tpbm/lundie-2025-two-sessions-course.qmd) · [正式版 Results · Working Memory，图 2｜方向和颜色任务](https://oup.silverchair-cdn.com/article-minimal/8256308#532557314)
 
+### O’Donnell · 2021：双相障碍老年患者的双侧额极交叉照射
+
+表 4A–B 中 5 人里有 4 人在连线任务 B 用时、4 人在持续注意任务诱饵正确率上改善。5 人先导研究，个体结果和顺序效应需要一并看。
+
+[研究参数与结果](../../library/tpbm/odonnell-2021-bipolar-course.qmd) · [期刊正文表 4A–B｜同一参与者的任务结果](https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS)
+
 ## 做实验时看什么
 
 - 预先选定一个主要行为指标，避免看完结果再挑任务。
@@ -220,5 +226,6 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 - [Zhang · 2022：术后小鼠的近红外照射与空间行为](../../library/tpbm/zhang-2022-pnd-course.qmd)
 - [Salehpour · 2018：老龄小鼠连续两周照射的实验方案](../../library/tpbm/salehpour-2018-jove-course.qmd)
 - [Lundie · 2025：两次照光访视中的任务表现](../../library/tpbm/lundie-2025-two-sessions-course.qmd)
+- [O’Donnell · 2021：双相障碍老年患者的双侧额极交叉照射](../../library/tpbm/odonnell-2021-bipolar-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

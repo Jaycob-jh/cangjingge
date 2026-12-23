@@ -50,6 +50,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/yang-2018-stroke-glia.qmd) · [图 7B｜GFAP、Iba-1 信号](https://pmc.ncbi.nlm.nih.gov/articles/PMC5723531/#F7)
 
+### Paolillo · 2023：卒中后头部激光联合患侧肢体电刺激
+
+图 4A 报告照射即刻头皮部分测点升温；表 3 报告真光联合组转移积木数增加。皮肤温度与脑内温度是不同测量。
+
+[研究参数与结果](../../library/tpbm/paolillo-2023-stroke-course.qmd) · [正式版 §3.2 与表 3｜前后功能比较](https://www.researchgate.net/publication/366313780_THE_EFFECTS_OF_TRANSCRANIAL_LASER_PHOTOBIOMODULATION_AND_NEUROMUSCULAR_ELECTRICAL_STIMULATION_IN_THE_TREATMENT_OF_POST-STROKE_DYSFUNCTIONS#:~:text=Data%20pre%20and%20post-treatment)
+
 ## 做实验时看什么
 
 - 按发病到治疗的时间区分急性期和慢性期。
@@ -64,5 +70,6 @@ toc: true
 - [Lapchak · 2004：Lapchak 2004｜同一照光方案晚一点做，结果会变吗？](../../library/tpbm/lapchak-2004-stroke-window.qmd)
 - [Argibay · 2019：Argibay 2019｜把每周照光次数提高，能否看到功能恢复？](../../library/tpbm/argibay-2019-stroke-led-recovery.qmd)
 - [Yang · 2018：Yang 2018｜梗死周围染色变淡，怎样核对炎症？](../../library/tpbm/yang-2018-stroke-glia.qmd)
+- [Paolillo · 2023：卒中后头部激光联合患侧肢体电刺激](../../library/tpbm/paolillo-2023-stroke-course.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)
