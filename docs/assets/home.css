@@ -21,7 +21,7 @@ body:has(.atlas-home) #quarto-header .navbar {
   background:var(--sky)!important; box-shadow:none; border-bottom:1px solid #cfecff22; padding:12px 0;
 }
 body:has(.atlas-home) #quarto-header .navbar-container.container-fluid {
-  width:var(--atlas-width); max-width:none; padding:0; margin:auto;
+  width:min(97%,1440px); max-width:none; padding:0 12px; margin:auto;
 }
 body:has(.atlas-home) #quarto-header :is(.navbar-brand,.navbar-title,.nav-link,.quarto-navigation-tool,.basket-toggle,.navbar-toggler,.quarto-navbar-tools,.aa-DetachedSearchButton) {
   color:#e5efff!important; background-color:transparent!important; border-color:#adcfff55;
@@ -50,6 +50,9 @@ body:has(.atlas-home) #quarto-header :is(.quarto-color-scheme-toggle .bi,.navbar
 .atlas-home #home-search .home-modes button:is([aria-pressed=true],:hover) {color:var(--aqua)!important;border-bottom-color:currentColor!important}
 .atlas-home .home-entry {background:#fff!important;box-shadow:0 8px 26px #0002; border:0;border-radius:13px;padding:7px;margin:13px 0 15px;gap:7px; color:#4a6682;color-scheme:light}
 .atlas-home .home-entry svg {margin-left:12px;flex:none}
+body.quarto-dark .atlas-home .home-entry { background:#162a46!important; color:#bdd5ee; color-scheme:dark; }
+body.quarto-dark .atlas-home #home-search .home-entry input { color:#edf6ff!important; }
+body.quarto-dark .atlas-home #home-search .home-entry input::placeholder { color:#b8cce2!important; }
 .atlas-home .home-entry:focus-within {box-shadow:0 0 0 4px #70f9ec70}
 .atlas-home #home-search .home-entry input {background:transparent!important;color:#162b43!important;border:0!important;font-size:17px;padding:.4rem .2rem}
 .atlas-home #home-search .home-entry input::placeholder {color:#566b83!important;opacity:1}

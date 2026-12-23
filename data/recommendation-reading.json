@@ -1,0 +1,268 @@
+{
+  "2026-08-27|doi:10.1038/s41386-026-02516-w": {
+    "evidence": [
+      {
+        "label": "结果段｜组别 × 刺激条件",
+        "url": "https://www.nature.com/articles/s41386-026-02516-w#:~:text=revealed%20a%20significant%20interaction%20between%20group%20and%20stimulation"
+      }
+    ],
+    "locator": "结果段｜安慰剂组别与刺激的交互",
+    "scope": "原推送未注明 · 本次核对公开正文结果"
+  },
+  "2026-09-17|doi:10.1002/gps3.70059": {
+    "scope": "仅核对书目信息"
+  },
+  "2026-09-28|doi:10.34133/bmef.0313": {
+    "evidence": [
+      {
+        "label": "第 8 页｜脑网络",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13594423/pdf/#page=8"
+      },
+      {
+        "label": "第 9 页｜TMS–EEG",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13594423/pdf/#page=9"
+      }
+    ],
+    "locator": "正式版 PDF 第 8–9 页｜网络连接和 TMS–EEG",
+    "scope": "作者接收稿"
+  },
+  "2026-10-07|doi:10.1002/epi4.70354": {
+    "scope": "仅核对书目信息"
+  },
+  "2026-11-07|doi:10.1038/s41598-026-75995-y_reference.pdf": {
+    "locator": "图 8、图 10",
+    "scope": "作者稿或校样全文",
+    "section": "question"
+  },
+  "2026-11-10|doi:10.1016/j.neuroimage.2011.08.026": {
+    "locator": "图 3、图 4",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-10|doi:10.1089/pho.2016.4227": {
+    "locator": "表 2、表 4、表 3",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-13|doi:10.1002/hbm.20307": {
+    "locator": "图 2C、图 5",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-14|doi:10.1073/pnas.0708803104": {
+    "locator": "图 2–3、图 2",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-14|doi:10.1089/photob.2018.4555": {
+    "locator": "表 2–4、图 3–5、表 3、图 3A、图 5",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-14|doi:10.5114/pm.2022.119794": {
+    "locator": "图 4–7、图 4、图 5、图 6",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-15|doi:10.1117/1.nph.5.1.011004": {
+    "locator": "图 4–7、图 6A、图 4、图 6",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-15|doi:10.3390/brainsci13050777": {
+    "locator": "图 1、表 2",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-15|doi:10.7507/1001-5515.202512019": {
+    "locator": "图 4–5、表 3、图 4、图 5",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-16|doi:10.3389/fnhum.2026.1966062": {
+    "evidence": [
+      {
+        "label": "结果段｜校正后的组间差异",
+        "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1966062/full#:~:text=After%20adjusting%20for%20baseline%20values"
+      }
+    ],
+    "locator": "表 3–4、图 4｜认知和血氧读数",
+    "scope": "公开正文｜表 3–4 已复核"
+  },
+  "2026-11-17|doi:10.1364/boe.570066": {
+    "locator": "图 1、图 7、图 8",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-18|doi:10.1007/s00415-026-14268-0": {
+    "evidence": [
+      {
+        "label": "结果段｜临床指标",
+        "url": "https://link.springer.com/article/10.1007/s00415-026-14268-0#:~:text=The%20GLMMs%20for%20the%20timepoints%20T0%E2%80%93T2"
+      }
+    ],
+    "locator": "表 3–6 与图 3｜失用症；结果段｜UPDRS-III",
+    "scope": "公开正文｜结果段已复核"
+  },
+  "2026-11-18|doi:10.1007/s10103-019-02851-z": {
+    "scope": "摘要阅读",
+    "section": "question"
+  },
+  "2026-11-18|doi:10.1016/j.ibneur.2026.10.009": {
+    "locator": "图 2–8、图 1、图 2–3、图 7–8、图 5",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-18|doi:10.1038/s41380-021-01088-z": {
+    "locator": "图 2、图 1–2、补图 S1、图 1B、图 2B",
+    "scope": "作者稿或校样全文",
+    "section": "question"
+  },
+  "2026-11-18|doi:10.1371/journal.pone.0124141": {
+    "locator": "图 1–5、表 1–2、图 4A、图 4B、图 1–2",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-11-19|doi:10.1007/s00415-026-14243-9": {
+    "evidence": [
+      {
+        "label": "结果段｜拒绝次数校正估计",
+        "url": "https://link.springer.com/article/10.1007/s00415-026-14243-9#:~:text=There%20was%20a%20significantly%20higher%20number%20of%20rejected%20stimulations"
+      }
+    ],
+    "locator": "结果段的校正估计与图 2 的未校正数据",
+    "scope": "公开正文｜结果段已复核"
+  },
+  "2026-11-23|doi:10.1016/j.biopsych.2012.04.028": {
+    "evidence": [
+      {
+        "label": "期刊 PDF 第 3 页图 2",
+        "url": "https://tmslab.org/publications/465.pdf#page=3"
+      }
+    ],
+    "locator": "图 2｜刺激位置与膝下扣带的静息态连接",
+    "scope": "公开全文"
+  },
+  "2026-11-26|doi:10.1162/jocn.2009.21331": {
+    "evidence": [
+      {
+        "label": "原文图 2",
+        "url": "https://www.researchgate.net/publication/26762744_The_Unrested_Resting_Brain_Sleep_Deprivation_Alters_Activity_within_the_Default-mode_Network#:~:text=Group%2Dlevel%20differences%20in%20task%2Dinduced%20deactivation"
+      }
+    ],
+    "locator": "图 2｜缺觉与对照的任务去激活",
+    "scope": "全文与图注"
+  },
+  "2026-11-30|doi:10.1523/jneurosci.1004-10.2010": {
+    "evidence": [
+      {
+        "label": "正文｜两种网络的 EEG–fMRI 关联",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6633365/#:~:text=Channel%2Dfrequency%20spectra"
+      }
+    ],
+    "locator": "图 1–2｜警觉网络与背侧注意网络的频段对照",
+    "scope": "全文阅读"
+  },
+  "2026-12-02|doi:10.3389/fnins.2026.1978224": {
+    "evidence": [
+      {
+        "label": "期刊全文讨论入口",
+        "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1978224/full"
+      }
+    ],
+    "locator": "正文关于刺激时脑状态与个体化策略的讨论",
+    "scope": "公开正文｜综述"
+  },
+  "2026-12-06|doi:10.1088/1741-2552/ac9ede": {
+    "locator": "原文结果段",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-12-06|doi:10.1111/jnp.12074": {
+    "locator": "原文结果段",
+    "scope": "作者稿或校样全文",
+    "section": "question"
+  },
+  "2026-12-06|doi:10.1126/science.1089910": {
+    "locator": "原文结果段",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-12-11|doi:10.1016/j.neuroimage.2009.04.048": {
+    "locator": "表 7",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-12-13|doi:10.1176/appi.ajp.161.4.745": {
+    "locator": "图 1",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-12-14|doi:10.1016/j.biopsych.2006.10.011": {
+    "locator": "图 4–5",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-12-14|doi:10.1017/s0033291721002270": {
+    "locator": "原文结果段",
+    "scope": "作者稿或校样全文",
+    "section": "question"
+  },
+  "2026-12-16|doi:10.1186/alzrt232": {
+    "locator": "图 6A、图 6",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-12-16|doi:10.1186/s12967-026-08734-6": {
+    "locator": "图 1、图 3D、补图 S1–S5",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-12-16|doi:10.1186/s13195-025-01787-7": {
+    "locator": "图 2D、图 1–2、图 9",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-12-17|doi:10.1016/j.neurobiolaging.2017.06.025": {
+    "evidence": [
+      {
+        "label": "期刊 PDF 第 5 页｜迷宫",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/2018/03/Transcranial-low-level-laser-therapy-improves-brain_Article.pdf#page=5"
+      },
+      {
+        "label": "期刊 PDF 第 8 页｜ATP 和活性氧",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/2018/03/Transcranial-low-level-laser-therapy-improves-brain_Article.pdf#page=8"
+      }
+    ],
+    "locator": "图 4A、图 7C–D｜迷宫探测、ATP 和活性氧",
+    "scope": "全文阅读"
+  },
+  "2026-12-22|doi:10.1186/s12984-026-02260-8": {
+    "evidence": [
+      {
+        "label": "结果段｜样本和重复 EEG 测量",
+        "url": "https://link.springer.com/article/10.1186/s12984-026-02260-8#:~:text=Thirty%2Dsix%20participants%20were%20recruited"
+      },
+      {
+        "label": "表 2｜各刺激组跨疗程结果",
+        "url": "https://link.springer.com/article/10.1186/s12984-026-02260-8#:~:text=Summary%20of%20significant%20EEG%20changes%20across%20intervention%20sessions"
+      }
+    ],
+    "locator": "图 2、表 2 及图 3–6",
+    "scope": "原推送未注明 · 本次核对公开正文结果"
+  },
+  "2026-12-23|doi:10.1186/s12888-026-08996-w": {
+    "evidence": [
+      {
+        "label": "表 5｜强迫症量表的组间比较",
+        "url": "https://link.springer.com/article/10.1186/s12888-026-08996-w#:~:text=Estimated%20marginal%20means%20adjusted%20for%20baseline"
+      },
+      {
+        "label": "结果段｜电极层面 FDR 校正",
+        "url": "https://link.springer.com/article/10.1186/s12888-026-08996-w#:~:text=Across%20the%2019%20electrodes%20and%20five%20frequency%20bands"
+      }
+    ],
+    "locator": "表 5、图 2 与脑电校正结果",
+    "scope": "原推送未注明 · 本次核对公开正文结果"
+  }
+}

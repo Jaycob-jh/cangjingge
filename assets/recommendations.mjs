@@ -2,6 +2,8 @@ const form = document.querySelector('.recommendation-controls');
 const query = document.querySelector('#recommendation-query');
 const topic = document.querySelector('#recommendation-topic');
 const date = document.querySelector('#recommendation-date');
+const source = document.querySelector('#recommendation-source');
+const lanes = [...document.querySelectorAll('.recommendation-source')];
 const clear = document.querySelector('#recommendation-reset');
 const count = document.querySelector('#recommendation-count');
 const empty = document.querySelector('#recommendation-empty');
@@ -18,6 +20,7 @@ const cards = [...document.querySelectorAll('.recommendation-card')].map(element
     element,
     date: element.dataset.date,
     topics: JSON.parse(element.dataset.topics),
+    source: element.dataset.source,
     search: normalize([element.dataset.search, body?.textContent || '', articleIds].join(' ')),
   };
 });
@@ -30,6 +33,7 @@ const oldCategory = new URLSearchParams(location.hash.slice(1)).get('category');
 query.value = params.get('keyword') || '';
 topic.value = params.get('topic') || oldCategory || '';
 date.value = params.get('date') || '';
+source.value = params.get('source') || '';
 
 let limit = pageSize;
 function render() {
@@ -39,6 +43,7 @@ function render() {
   for (const card of cards) {
     const match = (!topic.value || card.topics.includes(topic.value)) &&
       (!date.value || card.date === date.value) &&
+      (!source.value || card.source === source.value) &&
       words.every(word => card.search.includes(word));
     if (match) {
       matches += 1;
@@ -47,6 +52,7 @@ function render() {
     card.element.hidden = !match || (grouped ? matchedDays.size : matches) > limit;
   }
   const pages = grouped ? matchedDays.size : matches;
+  for (const lane of lanes) lane.hidden = !lane.querySelector('.recommendation-card:not([hidden])');
   for (const group of groups) {
     group.hidden = !group.querySelector('.recommendation-card:not([hidden])');
   }
@@ -58,7 +64,7 @@ function render() {
 function filter(event) {
   if (event?.isComposing) return;
   const url = new URL(location.href);
-  for (const [name, value] of [['keyword', query.value.trim()], ['topic', topic.value], ['date', date.value]]) {
+  for (const [name, value] of [['keyword', query.value.trim()], ['topic', topic.value], ['date', date.value], ['source', source.value]]) {
     if (value) url.searchParams.set(name, value);
     else url.searchParams.delete(name);
   }
@@ -72,8 +78,9 @@ query.addEventListener('input', filter);
 query.addEventListener('compositionend', filter);
 topic.addEventListener('change', filter);
 date.addEventListener('change', filter);
+source.addEventListener('change', filter);
 clear.addEventListener('click', () => {
-  query.value = topic.value = date.value = '';
+  query.value = topic.value = date.value = source.value = '';
   filter();
   query.focus();
 });

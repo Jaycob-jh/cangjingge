@@ -670,6 +670,30 @@ PDF 摘录（待核对）|PDF excerpts to verify
 手动筛选参数|Set parameter filters manually
 没找到符合条件的证据。请调整问题，或查看下方待核对的记录。|No evidence matches. Try adjusting the question or review the records below.
 查看参数与图表|View parameters and figures
+
+文献日报|Literature digest
+推荐类型|Recommendation type
+全部类型|All types
+分享这条推荐|Share this recommendation
+结果出处|Result location
+原推送未注明|Not stated in the original recommendation
+阅读范围|Reading scope
+文献编号|Publication identifiers
+摘要阅读|Abstract reviewed
+全文阅读|Full text reviewed
+作者稿或校样全文|Author manuscript or proof reviewed
+部分图表|Selected figures and tables
+摘要与公开图表|Abstract and public figures
+仅核对书目信息|Bibliographic details checked
+本次核对公开正文结果|Public results checked in this review
+全文与图注|Full text and figure captions
+公开全文|Public full text
+预印本 DOI|Preprint DOI
+题名、作者、DOI、PMID 或研究问题|Title, author, DOI, PMID or research question
+英文题名待核|English title pending verification
+DOI／PMID 待核|DOI / PMID pending verification
+查看导读|View reading guide
+按北京时间查看文献日报和按问题读。|Browse literature digests and reading guides by Beijing date.
 先显示 12 篇已整理全文的论文。可补充条件缩小范围。|Showing 12 papers with reviewed full text. Add conditions to narrow the results.
 测温与参数类型|Temperature and parameter types
 本组还有参数待核对|This group has more parameters to verify
@@ -1085,6 +1109,7 @@ const countLabels = [
   [/^已联动下方结果 · (\d+) 组$/, 'Results filtered to $1 groups'],
   [/^(\d+) 组$/, '$1 groups'],
   [/^(\d+) 条记录$/, '$1 records'],
+  [/^(\d+) 天 · (\d+) 条推荐$/, '$1 dates · $2 recommendations'],
   [/^共 (\d+) 期荐读$/, '$1 reading guides'],
   [/^PubMed 页面 · (\d+)$/, 'PubMed · $1'],
   [/^PMC 原文 · (PMC\d+)$/, 'Full text on PMC · $1'],

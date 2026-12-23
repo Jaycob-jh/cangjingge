@@ -160,7 +160,7 @@ def main():
     for doi, source in uncatalogued_public_dois(catalog, studies, notes):
         print(f'公开目录待补：{doi}（{source}）')
     index = compile_links(catalog, studies, questions, topics, notes, publications, members, identities)
-    render_archive(catalog, notes, studies, primary_doi, catalog_pmid, publications=publications)
+    public_issues = []
     # Only public, rendered issues. Do not read external drafts or private notes.
     issues = []
     for page in sorted((ROOT / 'notes/issues').glob('*.qmd'), reverse=True):
@@ -168,9 +168,10 @@ def main():
         front = raw.split('---', 2)[1] if raw.startswith('---') else ''
         if not re.match(r'^\d{4}-\d{2}-\d{2}-', page.stem) or re.search(r'(?mi)^draft:\s*true', front):
             continue
-        issues.append(dict(title=note_title(raw, page.stem), date=page.stem[:10], slug=page.stem))
-        if len(issues) == 2:
-            break
+        public_issues.append((page.stem, raw))
+        if len(issues) < 2:
+            issues.append(dict(title=note_title(raw, page.stem), date=page.stem[:10], slug=page.stem))
+    render_archive(catalog, notes, studies, primary_doi, catalog_pmid, publications=publications, issues=public_issues)
     def checked(entries):
         return any(not e.get('pending') and not e.get('source_review_required') for e in entries)
     param_ids = {p['id'] for p in parameters['papers'] if p['id'] not in excluded

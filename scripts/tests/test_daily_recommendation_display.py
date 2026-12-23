@@ -1,0 +1,68 @@
+
+import sys
+from pathlib import Path
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from daily_recommendations import (dated_issues, equivalent_url, merge, message_markup,
+                                   reading_scope, results_locations, text_metadata)
+
+
+class DailyRecommendationDisplayTests(unittest.TestCase):
+    def test_markdown_keeps_primary_link_once_in_presentation(self):
+        source = 'https://example.com/article'
+        raw = '**来源**　*BMC Psychiatry*\n原文：[期刊原文]('+source+')'
+        result = message_markup(raw, source)
+        self.assertIn('<em>BMC Psychiatry</em>', result)
+        self.assertIn('<strong>来源</strong>', result)
+        self.assertNotIn(source, result)
+        self.assertIn('*BMC Psychiatry*', raw)
+
+    def test_preserves_links_to_distinct_figure_and_pdf_page(self):
+        source = 'https://example.com/paper'
+        raw = '[论文]('+source+')\n\n[图 5]('+source+'#fig5)\n\n[表 3]('+source+'.pdf#page=20)'
+        result = message_markup(raw, source)
+        self.assertNotIn('href="'+source+'"', result)
+        self.assertIn(source+'#fig5', result)
+        self.assertIn(source+'.pdf#page=20', result)
+        self.assertNotEqual(equivalent_url(source), equivalent_url(source+'#fig5'))
+
+    def test_inlined_body_link_is_safe_and_preserved(self):
+        source='https://example.com/fig(a)'
+        raw='<script>bad</script> [原文]('+source+') *期刊*'
+        result=message_markup(raw, source, inline_sources={equivalent_url(source)})
+        self.assertIn('&lt;script&gt;', result)
+        self.assertIn(source, result)
+        self.assertNotIn('<script>',result)
+
+    def test_reading_scope_uses_reading_not_availability(self):
+        self.assertEqual(reading_scope('**阅读范围**　校样全文，核对结果和图 3。'), '作者稿或校样全文')
+        self.assertEqual(reading_scope('目前仅核实题录，未能取得可核查摘要或全文。'), '仅核对书目信息')
+        self.assertEqual(reading_scope('依据公开摘要。全文待补。'), '摘要阅读')
+        self.assertEqual(reading_scope('原文：[期刊全文](https://example.com/paper)'), '')
+        self.assertEqual(reading_scope('正式发表，建议阅读全文。'), '')
+        self.assertEqual(reading_scope('局限。待核查线索：另一篇已读全文。'), '')
+        self.assertEqual(text_metadata('英文标题：An English title','英文标题'), 'An English title')
+
+    def test_result_label_survives_even_with_same_primary_url(self):
+        source='https://example.com/article'
+        study=dict(results=[dict(source='r',text='照射后的差异')],
+                   sources={'r':dict(url=source,label='原文表 4，第 6 页')})
+        label, links=results_locations('报告组间差异','',study,source)
+        self.assertIn('表 4',label)
+        self.assertEqual(len(links),1)
+
+    def test_issue_does_not_reclassify_same_paper_on_another_date(self):
+        issues=[('2026-12-23-minimal','[读论文](../posts/example.qmd#section)')]
+        lookup=dated_issues(issues)
+        self.assertEqual(lookup[('2026-12-23','example')],'2026-12-23-minimal')
+        self.assertNotIn(('2026-12-22','example'),lookup)
+
+    def test_old_batch_format_is_idempotent(self):
+        row=dict(date='2026-12-23',identity='doi:10.1016/example',title='推荐',topic='光刺激',
+                 url='https://example.com/paper',texts=['**原推送**　*保持原文*'])
+        self.assertEqual(merge([row],[row]),[row])
+
+
+if __name__ == '__main__':
+    unittest.main()
