@@ -21,7 +21,7 @@ function element(tag, text) {
   if (text !== undefined) node.textContent = text;
   return node;
 }
-import {fieldWithUnit,groupLabel,formattedValue,locationText,isEnglish} from './parameter-labels.mjs';
+import {fieldWithUnit,groupLabel,formattedValue,locationText,isEnglish,description} from './parameter-labels.mjs';
 const evidenceType = {Direct:'直接报告', Converted:'单位换算', Calculated:'计算值'};
 function status(item) {
   return item.pending || item.source_review_required ? '待核' : evidenceType[item.kind];
@@ -36,7 +36,11 @@ export async function showArms(container, record, pmid, fieldNames) {
   const labels = {...courseFieldLabels(fieldNames), Duration_min:'照射时长'};
   const switcher = element('label', '实验组或治疗阶段');
   const select = element('select');
-  for (const arm of arms) select.add(new Option(arm.label, arm.id));
+  for (const arm of arms) {
+    const option=new Option(arm.label,arm.id);
+    option.dataset.uiEn=description(arm.label,true);
+    select.add(option);
+  }
   switcher.append(select);
   const panel = element('div');
   container.replaceChildren(switcher, panel);
@@ -53,6 +57,7 @@ export async function showArms(container, record, pmid, fieldNames) {
         const value = courseValue(item);
         const dd = element('dd');
         const a = element('a', item.where || '打开原文');
+        if(item.where)a.dataset.uiEn=locationText(item.where,true);
         a.href = sourceURL(item, paper);
         a.target = '_blank';
         a.rel = 'noopener';
@@ -60,11 +65,15 @@ export async function showArms(container, record, pmid, fieldNames) {
         const shown=element('strong', value);
         shown.dataset.uiEn=formattedValue(item,value,true);
         dd.append(shown, kind, a);
-        if (item.source_note) dd.append(element('p', item.source_note));
+        if (item.source_note) {
+          const note=element('p',item.source_note);
+          note.dataset.uiEn=description(item.source_note,true);
+          dd.append(note);
+        }
         const name=element('dt',label);name.dataset.uiEn=fieldWithUnit(item.field,true);
         dl.append(name, dd);
         lines.push(()=>isEnglish()?name.dataset.uiEn+': '+shown.dataset.uiEn+' ('+kind.textContent+')':label + '：' + value + '（' + kind.textContent + '）',()=>locationText(a.textContent) + ' ' + a.href);
-        if (item.source_note) lines.push(item.source_note);
+        if (item.source_note) lines.push(()=>description(item.source_note));
       }
       return dl;
     }

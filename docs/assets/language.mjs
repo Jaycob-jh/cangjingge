@@ -1,4 +1,4 @@
-import {translations} from './parameter-labels.mjs';
+import {translations,description} from './parameter-labels.mjs';
 // Chinese UI text | English UI text
 const labels=new Map(`赵晨光|Chenguang Zhao
 李智林|Zhilin Li
@@ -1261,7 +1261,7 @@ const originalTitle=document.title;
 const originals=new WeakMap();
 const fields=['aria-label','placeholder','title','alt','label'];
 const excluded='.lang-switch,script,style,code,pre,kbd,textarea,[contenteditable],.saved-popover a,.aa-Item,.aa-InputWrapper,.listing-description,.listing-title,.topic-doi,.basket-list a,[translate=no]';
-const chrome='.tp-study-actions,.meeting-copy,.study-flags,#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools,.topic-bibliography,#topic-updates,[data-topic-overview],.zk-reading-links,.record-citations';
+const chrome='.tp-study-fields,.tp-study-actions,.meeting-copy,.study-flags,#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools,.topic-bibliography,#topic-updates,[data-topic-overview],.zk-reading-links,.record-citations';
 let lang='zh';
 try{if(localStorage.getItem(key)==='en')lang='en';}catch{}
 
@@ -1357,6 +1357,9 @@ function english(text,el){
   if(text==='经颅光刺激'&&el.closest('button,.btn'))return 'tPBM';
   if(text==='背外侧前额叶'&&el.matches('[data-site]'))return 'DLPFC';
   if(text==='波长、辐照度与时长齐全'&&el.matches('[data-method]'))return 'λ, irradiance & duration';
+  const wording=description(text,true);
+  if(wording!==text&&el.closest('.research-tools,.tp-card,#tpbm-workbench,.tp-study-fields,.record-fields,#catalog-record,.record-evidence,main select'))return wording;
+  if(el.closest('.tp-study-fields dd'))return text;
   if(el.closest('.tool-tabs')){
     const short={'证据检索':'Evidence','研究对比':'Compare','实验参数':'Parameters','参数图谱':'Parameters'}[text];
     if(short)return short;
@@ -1422,7 +1425,7 @@ function localize(node,field=''){
   const prev=record?.[field];
   const source=prev?.written===value?prev.source:value;
   const trimmed=source.trim();
-  const alternate=field==='aria-label'?el.getAttribute('data-ui-en-label'):field?'':el.getAttribute('data-ui-en');
+  const alternate=field==='aria-label'?el.getAttribute('data-ui-en-label'):field==='title'?el.getAttribute('data-ui-en-title'):field?'':el.getAttribute('data-ui-en');
   const translated=lang==='en'?(alternate||english(trimmed,el)):trimmed;
   const next=source.replace(trimmed,()=>translated);
   if(next===value)return;

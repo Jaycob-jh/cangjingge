@@ -1,4 +1,4 @@
-import {isEnglish} from './parameter-labels.mjs';
+import {isEnglish,description} from './parameter-labels.mjs';
 import {bibtex,loadCatalog} from './citations.mjs?v=20261222-copy';
 
 const normalizeDoi = value => String(value ?? '').trim().toLowerCase().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/)/,'');
@@ -34,7 +34,7 @@ export function comparisonData(studies, labels) {
       const items = study.fields[key]?.parts || (key === 'results' ? study.results : study.fields[key] ? [study.fields[key]] : []);
       return items.map(item => {
         const source = study.sources[item.source];
-        return [item.text || item.value, source && '['+source.label+'] '+source.url].filter(Boolean).join(' · ');
+        return [description(item.text || item.value), source && '['+description(source.label)+'] '+source.url].filter(Boolean).join(' · ');
       }).join('\n');
     })]),
   ];

@@ -4,6 +4,7 @@ project:
   resources:
     - rss.xml
     - assets/parameter-labels.mjs
+    - assets/parameter-english.mjs
     - assets/search-intent.mjs
     - assets/match-detail.mjs
     - assets/workspace.mjs

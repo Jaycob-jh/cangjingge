@@ -1,5 +1,5 @@
 import {loadCatalog} from './citations.mjs?v=20261222-copy';
-import {groupLabel,fieldLabel,fieldWithUnit,formattedValue,locationText} from './parameter-labels.mjs';
+import {groupLabel,fieldLabel,fieldWithUnit,formattedValue,locationText,description} from './parameter-labels.mjs';
 import {courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-field-links';
 import {dailyMetadata} from './daily-metadata.mjs';
 const base='https://jaycob-jh.github.io/cangjingge/';
@@ -49,7 +49,7 @@ export function armButton(row,labels){
    const lines=citation({...p,pmid:/^\d+$/.test(p.id)?p.id:''},'research/tpbm-parameters.html?filters=1&f_paper='+encodeURIComponent(p.id)+'&picked='+encodeURIComponent(row.key));
    lines.push('### '+clean(groupLabel(row)));
    for(const e of row.entries.filter(e=>!e.pending&&!e.source_review_required)){
-     lines.push('- '+clean(en()?fieldWithUnit(e.field):e.field==='Duration_min'?'照射时长':labels[e.field]||fieldLabel(e.field))+' · '+clean(formattedValue(e,courseValue(e)))+' ['+clean(locationText(e.where||t('出处','Source')))+'](<'+sourceURL(e,p)+'>) '+clean(e.source_note));
+     lines.push('- '+clean(en()?fieldWithUnit(e.field):e.field==='Duration_min'?'照射时长':labels[e.field]||fieldLabel(e.field))+' · '+clean(formattedValue(e,courseValue(e)))+' ['+clean(locationText(e.where||t('出处','Source')))+'](<'+sourceURL(e,p)+'>) '+clean(description(e.source_note)));
    }
    lines.push('',t('- 可借鉴点：对照本组的照射部位、时长和测量条件。','- Compare the exposure site, duration and measurement conditions for this group.'),t('- 局限：只列本条已核字段，未列出的结果和实际出勤需回原文核实。','- Only verified fields are listed. Check the paper for omitted outcomes and actual attendance.'));
    return lines.join('\n');
@@ -61,7 +61,7 @@ export function paperButton(record){
   const lines=citation(record,record.card?'library/tpbm/'+record.card+'.html':'library/record.html?id='+record.id);
   if(s){
     for(const k of ['population','design','target','wavelength','mode','irradiance','duration','dose','control']){
-      const field=s.fields[k];if(field)lines.push('- '+clean(field.value)+t(' [出处](<',' [Source](<')+s.sources[field.source].url+'>)');
+      const field=s.fields[k];if(field)lines.push('- '+clean(description(field.value))+t(' [出处](<',' [Source](<')+s.sources[field.source].url+'>)');
     }
     for(const r of s.results)lines.push(t('- 发现：','- Finding: ')+clean(r.text)+' ['+clean(s.sources[r.source].label)+'](<'+s.sources[r.source].url+'>)');
     lines.push(t('- 可借鉴点：','- Design note: ')+clean(s.interpretation),t('- 证据范围：','- Reading scope: ')+clean(s.reading));

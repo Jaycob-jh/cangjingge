@@ -1,4 +1,4 @@
-import {groupLabel,fieldWithUnit,formattedValue} from './parameter-labels.mjs';
+import {groupLabel,fieldWithUnit,formattedValue,locationText,description,isEnglish} from './parameter-labels.mjs';
 import {courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-wavelength';
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const values=(row,key)=>row.entries.filter(e=>e.field===key).map(e=>courseValue(e));
@@ -20,6 +20,7 @@ function citation(item, paper) {
   const pinpoint = Boolean(new URL(href).hash);
   const label = pinpoint ? item.where || '原文位置' : item.where ? '打开论文 · ' + item.where : '打开论文';
   const a = el('a', label, 'record-source');
+  a.dataset.uiEn=(pinpoint?'':'Open paper · ')+locationText(item.where||'Source',true);
   a.href = href;
   a.target = '_blank';
   a.rel = 'noopener';
@@ -45,10 +46,14 @@ export function recordHighlights(row) {
       const typeLabel = evidenceType(item);
       a.title = [label, typeLabel, a.textContent].filter(Boolean).join(' · ');
       a.setAttribute('aria-label', text + ' · ' + a.title);
+      const locator=a.dataset.uiEn;
       a.textContent = text;
       const english=formattedValue(item,courseValue(item),true);
       const suffix={Sessions_Per_Week:'/week',Sessions_Per_Day:'/day',Course_Weeks:/ days?$/.test(english)?'':+english===1?' week':' weeks',Total_Sessions:+english===1?' session':' sessions'}[item.field]??units[item.field];
       a.dataset.uiEn=english+suffix;
+      const evidence={'待核':'Needs review','直接报告':'Reported','单位换算':'Converted','计算值':'Calculated'}[typeLabel];
+      a.dataset.uiEnTitle=[fieldWithUnit(item.field,true),evidence,locator].filter(Boolean).join(' · ');
+      a.dataset.uiEnLabel=a.dataset.uiEn+' · '+a.dataset.uiEnTitle;
       a.className = 'record-value-link';
       if (value.childNodes.length) value.append(' · ');
       value.append(a);
@@ -78,7 +83,11 @@ export function recordFields(row, labels) {
     const type = evidenceType(item);
     if (type) li.append(el('span', type, 'record-evidence-type'));
     li.append(citation(item, row.paper));
-    if (item.source_note) li.append(el('span', item.source_note, 'record-source-note'));
+    if (item.source_note) {
+      const note=el('span', item.source_note, 'record-source-note');
+      note.dataset.uiEn=description(item.source_note,true);
+      li.append(note);
+    }
     list.append(li);
   }
   return list;
@@ -91,7 +100,7 @@ export function recordComparison(rows,labels){
  const present=new Set(rows.flatMap(row=>row.entries.map(e=>e.field)));const keys=[...order.filter(k=>present.has(k)),...[...present].filter(k=>!order.includes(k))];const body=el('tbody');
  for(const key of keys){const tr=el('tr'),th=el('th',key==='Duration_min'?'照射时长':labels[key]||key);th.dataset.uiEn=fieldWithUnit(key,true);th.scope='row';tr.append(th);
   for(const row of rows){const td=el('td'),items=row.entries.filter(e=>e.field===key);if(!items.length)td.textContent='未记录';
-   for(const item of items){const d=el('div',formattedValue(item,courseValue(item)));const a=el('a',item.where||'原文定位','record-source');a.href=sourceURL(item,row.paper);d.append(a);const note=[item.source_note,{Converted:'换算值',Calculated:'计算值'}[item.kind]].filter(Boolean).join(' · ');if(note)d.append(el('span',note,'record-source-note'));td.append(d);}tr.append(td);
+   for(const item of items){const d=el('div',formattedValue(item,courseValue(item)));const a=el('a',locationText(item.where||'原文定位'),'record-source');a.href=sourceURL(item,row.paper);d.append(a);const note=[description(item.source_note),(isEnglish()?{Converted:'Converted',Calculated:'Calculated'}:{Converted:'换算值',Calculated:'计算值'})[item.kind]].filter(Boolean).join(' · ');if(note)d.append(el('span',note,'record-source-note'));td.append(d);}tr.append(td);
   }body.append(tr);
  }table.append(body);wrap.append(table);return wrap;
 }

@@ -1,4 +1,4 @@
-import {groupLabel,fieldWithUnit,formattedValue,locationText,isEnglish} from './parameter-labels.mjs';
+import {groupLabel,fieldWithUnit,formattedValue,locationText,isEnglish,description} from './parameter-labels.mjs';
 import {saveControl} from './workspace.mjs';
 import {reason,matrixButtons} from './match-detail.mjs';
 import {heatLabels} from './search-intent.mjs';
@@ -302,7 +302,7 @@ function downloadEvidence(rows) {
   for (const item of row.entries) {
    if (item.pending || item.source_review_required) continue;
    const label = isEnglish()?fieldWithUnit(item.field):item.field === 'Duration_min' ? '照射时长' : data.fields[item.field] || item.field;
-   const note = [item.source_note, {Converted:'换算值', Calculated:'计算值'}[item.kind]].filter(Boolean).join(' · ');
+   const note = [description(item.source_note), (isEnglish()?{Converted:'Converted',Calculated:'Calculated'}:{Converted:'换算值',Calculated:'计算值'})[item.kind]].filter(Boolean).join(' · ');
    const locator = markdownText(locationText(item.where || (isEnglish()?'Source':'原文')));
    const address = new URL(sourceURL(item, row.paper)).href.replace(/>/g, '%3E');
    lines.push('- ' + markdownText(label) + '　' + markdownText(formattedValue(item,courseValue(item)))
@@ -451,7 +451,7 @@ function renderList(target, rows, limit, more, allowCompare) {
           const label={Sessions_Per_Week:'每周次数',Sessions_Per_Day:'每日次数',Course_Weeks:'持续周期',Total_Sessions:'总次数',Completed_Sessions_Mean:'实际完成均值'}[item.field];
           if(label)block.prepend(node('small',label));
         }
-        if(item.kind!=='Direct'||item.pending||item.source_review_required)block.append(node('small',item.pending||item.source_review_required?'待核':({Converted:'换算值',Calculated:'计算值'}[item.kind]||'')));
+        if(item.kind!=='Direct'||item.pending||item.source_review_required)block.append(node('small',item.pending||item.source_review_required?'待核':((isEnglish()?{Converted:'Converted',Calculated:'Calculated'}:{Converted:'换算值',Calculated:'计算值'})[item.kind]||'')));
         cell.append(block);
       }
       return cell;

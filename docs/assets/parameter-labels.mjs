@@ -1,3 +1,4 @@
+import {descriptions} from './parameter-english.mjs';
 // Presentation only. Keep original values, group keys and citations in the index.
 export const isEnglish=()=>globalThis.document?.documentElement?.dataset?.ui==='en';
 export const names={
@@ -37,28 +38,9 @@ const values={
  Brief_Light:['短暂出光','Brief light'],Low_Dose:['低剂量','Low dose'],Planned:['方案规定','Planned'],
  Completed:['实际完成','Completed'],Active:['真刺激','Active stimulation'],Comparator:['其他对照','Other control']
 };
-// Do not translate these in general prose or use them for matching.
-const groups={
- '真刺激 · 一次访视':'Active stimulation · single visit',
- '黑帽阻光假刺激 · 一次访视':'Light-blocking black cap sham · single visit',
- '低剂量对照 · 一次访视（15人）':'Low-dose control · single visit (n = 15)',
- 'COVID脑雾 · 头盔组四周':'COVID brain fog · helmet, 4 weeks',
- 'COVID脑雾 · 全身光床比较组四周':'COVID brain fog · whole-body light bed comparator, 4 weeks',
- '三个月 · 头部真光＋电刺激':'3 months · active head illumination + electrical stimulation',
- '三个月 · 头部假光＋电刺激':'3 months · sham head illumination + electrical stimulation',
- '630 nm · 三周照射':'630 nm · 3 weeks of exposure',
- '810 nm · 三周照射':'810 nm · 3 weeks of exposure',
- '主动治疗周 · 1周7次':'Active treatment week · 7 sessions in 1 week',
- '重复假刺激周 · 1周7次':'Repeated sham week · 7 sessions in 1 week',
- 'TBI+1064nm LED组 · 14天':'TBI + 1064 nm LED · 14 days',
- '网络CBT+主动TILS组 · 4周':'Online CBT + active TILS · 4 weeks',
- '缓解期双相障碍 · 右前额组件':'Bipolar disorder in remission · right prefrontal component',
- 'WT · 卒中前四天预处理':'WT · 4 days of preconditioning before stroke',
- 'S1176A · 卒中前四天预处理':'S1176A · 4 days of preconditioning before stroke',
- 'TBI病例系列 · 原定八次':'TBI case series · 8 planned sessions',
- '健康老年人 · 第1–7天主动tPBM':'Healthy older adults · active tPBM on days 1–7',
- '中老年认知实验队列 · 每周一次五周':'Middle-aged and older adults · weekly for 5 weeks'
-};
+export function description(text,en=isEnglish()){
+ return en?descriptions.get(text)??text:text;
+}
 const armLabels={InVitro:['体外','In vitro'],Model:['模型','Model'],Imaging:['成像','Imaging'],
  Nasal:['鼻内','Intranasal'],HeadRed:['头部红光','Head · red light'],HeadNIR:['头部近红外光','Head · near infrared'],
  ShamDevice:['假刺激设备','Sham device'],Peripheral:['外周','Peripheral'],BrainSurface:['脑表面','Brain surface'],
@@ -67,7 +49,7 @@ const armLabels={InVitro:['体外','In vitro'],Model:['模型','Model'],Imaging:
  Cell:['细胞实验实测','Cell measurement'],ThermalSample:['测温样本','Temperature sample'],
  InVivo:['在体','In vivo'],Head:['头部','Head'],Active:values.Active,Sham:values.Sham,
  '缓解期双相障碍 · 左前额组件':['缓解期双相障碍 · 左前额组件','Bipolar disorder in remission · left prefrontal component']};
-export const translations=[...Object.entries(groups),...Object.values(names),...Object.values(values),...Object.values(armLabels)];
+export const translations=[...Object.values(names),...Object.values(values),...Object.values(armLabels)];
 export function fieldLabel(key,en=isEnglish()){
  return names[key]?.[+en]??key.replaceAll('_',' ');
 }
@@ -81,17 +63,18 @@ export function groupLabel(row,en=isEnglish()){
  const key=row.paper.group_labels?.[row.group]||row.group;
  if(!key)return en?'Paper level':'文献记录';
  const label=key.replaceAll('主动光','真刺激');
- if(en&&Object.hasOwn(groups,label))return groups[label];
- if(en&&/^同一病例系列实际完成子集 · [568]次$/.test(label))return 'Case series subset · '+label.match(/[568]/)[0]+' sessions completed';
+ if(en&&descriptions.has(label))return descriptions.get(label);
  return armLabels[key]?.[+en]??label;
 }
 export function locationText(v,en=isEnglish()){
+ if(en&&descriptions.has(v))return descriptions.get(v);
  return en?v.replace(/^原文\s*(?=PDF)/,'').replace(/方法｜/g,'Methods · ').replace(/结果｜/g,'Results · ').replace(/^方法\s*(?=\d)/,'Methods ').replace('摘要及',' Abstract and ').replace('头盔组','helmet group').replace(/PDF\s*第?\s*(\d+)\s*页/g,'PDF p. $1').replace(/第\s*(\d+)\s*页/g,'p. $1')
    .replace(/图\s*(\d+)/g,'Fig. $1').replace(/表\s*(\d+)/g,'Table $1'):v;
 }
 
 export function formattedValue(item,zh,en=isEnglish()){
  if(!en)return zh;
+ if(descriptions.has(item.value))return descriptions.get(item.value);
  const v=enumLabel(item.field,item.value,true);
  if(v!==item.value||item.field==='Temperature_Measured')return v;
  if(item.field==='Target')return ({左前额:'Left prefrontal',右前额:'Right prefrontal',左前额叶:'Left prefrontal cortex',右前额叶:'Right prefrontal cortex'})[v]||v;
