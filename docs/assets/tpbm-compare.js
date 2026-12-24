@@ -27,11 +27,14 @@
       }
       return wrap;
     }
+    let rebuildParameters;
     const studies=data.studies, byid=new Map(studies.map(s=>[s.id,s]));
     const armKeys=new URLSearchParams(location.search).getAll('arm');
     if(armKeys.length){
-      const {fallbackStudies}=await import(new URL('match-detail.mjs',scriptURL));
-      for(const s of await fallbackStudies(armKeys)){byid.set(s.id,s);flagMap.set(s,[]);}
+      const {fallbackStudies,parameterStudies}=await import(new URL('match-detail.mjs',scriptURL));
+      const rows=(await fallbackStudies(armKeys)).flatMap(s=>s.parameterRows);
+      rebuildParameters=()=>{for(const s of parameterStudies(rows)){byid.set(s.id,s);flagMap.set(s,[]);}};
+      rebuildParameters();
     }
     const questionOptions = Object.entries(data.question_titles || shortTitles)
       .map(([id, title]) => [id, shortTitles[id] || title]);
@@ -89,6 +92,9 @@
     const compare=node('section',undefined,'tp-comparison');compare.id='comparison';compare.setAttribute('aria-label','已选论文对比');root.append(compare);
     const cards=node('div',undefined,'tp-cards');root.append(cards);
     const mobileJump=button('查看已选对比',()=>{compare.scrollIntoView({behavior:'auto'});compare.querySelector('h2').focus();},'tp-mobile-jump tp-primary');root.append(mobileJump);
+    if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{
+      mobileJump.hidden=entry.isIntersecting;
+    }).observe(compare);
     function syncURL(){const u=new URL(location.href);u.searchParams.delete('q');for(const[k,v]of Object.entries(state)){const key=k==='q'?'query':k;if(v)u.searchParams.set(key,v);else u.searchParams.delete(key);}if(selected.length)u.searchParams.set('selected',selected.join(','));else u.searchParams.delete('selected');history.replaceState(null,'',u);}
     function source(s,key){const r=s.sources[key];const a=link(r.label,r.url);a.className='tp-source';a.target='_blank';a.rel='noopener';return a;}
     function toggle(id){notice.textContent='';if(selected.includes(id))selected=selected.filter(x=>x!==id);else if(selected.length<5)selected.push(id);else{notice.textContent='最多同时比较 5 篇，请先移除一篇。';return;}syncURL();renderCards();renderCompare();const b=[...cards.querySelectorAll('button[data-study-id]')].find(b=>b.dataset.studyId===id);if(b)b.focus({preventScroll:true});}
@@ -140,6 +146,15 @@
         .observe(navbar,{attributes:true,attributeFilter:['class','style']});
     }
     alignHeader();
+    document.addEventListener('cangjingge:language',()=>{
+      const different=compare.querySelector('.tp-differences input')?.checked;
+      const open=[...compare.querySelectorAll('details')].map(d=>d.open);
+      const offset=compare.querySelector('.tp-table-wrap')?.scrollLeft;
+      rebuildParameters?.();renderCompare();
+      if(different)compare.querySelector('.tp-differences input')?.click();
+      compare.querySelectorAll('details').forEach((d,i)=>{if(i<open.length)d.open=open[i]});
+      if(offset)compare.querySelector('.tp-table-wrap').scrollLeft=offset;
+    });
     addEventListener('popstate',()=>{readURL();for(const k in inputs)inputs[k].value=state[k];renderCards();renderCompare();});
     renderCards();renderCompare();
     if(selected.length&&location.hash==='#comparison')requestAnimationFrame(()=>compare.scrollIntoView({behavior:'instant'}));

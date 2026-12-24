@@ -1,3 +1,5 @@
+import {siteLabels,methodLabels} from './research-map.mjs';
+import {groupLabel,fieldLabel,enumLabel,locationText,names,formattedValue} from './parameter-labels.mjs';
 import {fields,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261212';
 import {heatLabels,thermal,heatKeys} from './search-intent.mjs';
 import {courseValue,composeCourseIndex,sourceURL} from './tpbm-course.mjs?v=20261202-field-links';
@@ -7,8 +9,7 @@ const en=()=>globalThis.document?.documentElement.dataset.ui==='en';
 const t=(zh,eng)=>en()?eng:zh;
 const node=(tag,value)=>{const el=document.createElement(tag);el.textContent=value;return el};
 const clean=e=>!e.pending&&!e.source_review_required;
-const arm=r=>(r.paper.group_labels?.[r.group]||r.group||t('文献记录','Paper level')).replaceAll('主动光','真刺激');
-const terms={Subject_Type:'对象',Health_Status:'健康状态',Control_Type:'对照',Target:'靶点',Temperature_Measured:'测温',Session_Count_Basis:'次数类型',Total_Sessions:'总次数',Completed_Sessions_Mean:'平均次数',Completers_N:'完成者人数',Light_Mode:'光模式',Wavelength_nm:'波长',Pulse_Frequency_Hz:'频率'};
+const arm=r=>groupLabel(r);
 const tempFields=/^(Temperature_|Max_Delta_T|Mean_Delta_T|Thermal_Matched)/;
 function heatText(row){
  const flags=thermal(row.entries.filter(clean),row.group);
@@ -39,10 +40,15 @@ export function reason(row,filters){
  box.append(node('summary',t('匹配依据','Match details')+' · '+heatText(row)));
  const states={Direct:['符合（原文直接报告）','Direct report'],Converted:['符合（单位换算）','Unit conversion'],Calculated:['计算值','Calculated'],other:['来自同论文其他实验组','Another group only'],nr:['原文未报告','Not reported'],missing:['本组未核实或未报告','Unverified or not reported for this group'],metadata:['文献信息','Citation'],rule:['按记录筛选','Record filter']};
  for(const c of explain(row,filters)){
-  const label=en()?(c.field||c.key).replaceAll('_',' '):terms[c.field]||c.field||c.key;
-  const line=node('p',label+' · '+c.value+' · '+t(...(states[c.status]||states.rule)));
+  const label=scopeOptions[c.key]?.label||fieldLabel(c.key==='excludeAnimal'?c.key:c.field||c.key);
+  const choices={site:siteLabels,method:methodLabels,sham:{no:t('明确无假刺激','No sham control')},
+   excludeAnimal:{yes:t('非动物（已明确对象）','Non-animal population specified')}};
+  const value=scopeOptions[c.key]?.choices[c.value]||choices[c.key]?.[c.value]||
+    (c.key==='temperature'&&heatLabels[c.value]?t(...heatLabels[c.value]):enumLabel(c.field,c.value));
+  const line=node('p','');
+  line.append(node('span',label),' · ',node('span',value),' · ',node('span',t(...(states[c.status]||states.rule))));
   for(const item of c.items){
-   const a=node('a',(en()?item.value:courseValue(item))+' · '+(item.where||t('原文','Source')));
+   const a=node('a',(item.field!==c.field?fieldLabel(item.field)+' · ':'')+formattedValue(item,courseValue(item))+' · '+locationText(item.where||t('原文','Source')));
    a.href=sourceURL(item,row.paper);a.target='_blank';a.rel='noopener';line.append(' ',a);
   }
   box.append(line);
@@ -50,27 +56,27 @@ export function reason(row,filters){
  return box;
 }
 const groups={population:['Subject_Type','Health_Status'],design:['Intervention_Arm'],wavelength:['Wavelength_nm'],mode:['Light_Mode','Pulse_Frequency_Hz','Duty_Cycle_pct'],target:['Target'],irradiance:['Irradiance_mW_cm2','Power_mW'],spot:['Spot_Area_cm2'],duration:['Duration_min','Sessions_Per_Week','Sessions_Per_Day','Course_Weeks','Total_Sessions','Session_Count_Basis','Completed_Sessions_Mean','Completers_N'],dose:['Fluence_J_cm2'],control:['Control_Type','Sham_Method'],readout:['Measurement_Type','Temperature_Measured','Mean_Delta_T_C','Max_Delta_T_C','Temperature_Location'],timing:['Treatment_Interval','Temperature_Timepoint'],results:['Behavioral_Outcome']};
-const units={Wavelength_nm:'nm',Power_mW:'mW',Irradiance_mW_cm2:'mW/cm²',Fluence_J_cm2:'J/cm²',Spot_Area_cm2:'cm²',Pulse_Frequency_Hz:'Hz',Duty_Cycle_pct:'%',Duration_min:'min',Mean_Delta_T_C:'°C',Max_Delta_T_C:'°C'};
 function facts(r,keys){
  return r.entries.filter(e=>clean(e)&&keys.includes(e.field)).map(e=>{
-  const name=en()?e.field.replaceAll('_',' '):terms[e.field]||e.field.replaceAll('_',' ');
-  const text=name+' '+e.value+' '+(units[e.field]||'')+' ['+(e.where||t('原文','Source'))+']';
+  const value=formattedValue(e,courseValue(e));
+  const unit=e.field==='Duration_min'?'':names[e.field]?.[2];
+  const text=[fieldLabel(e.field),value,unit,'['+locationText(e.where||t('原文','Source'))+']'].filter(x=>x!=null&&x!=='').join(' ');
   return {text,url:sourceURL(e,r.paper)};
  });
 }
 export function matrix(rows,studies=[]){
  const header=t('研究|实验组与阶段|波长|辐照度与功率|能量密度|疗程与时长|测温证据|对照|主要结果|原文定位','Study|Group and phase|Wavelength|Irradiance and power|Fluence|Course and duration|Temperature|Control|Findings|Sources').split('|');
  return [header,...rows.filter(r=>!r.pending).map(r=>{
-   const links=new Set(),read=k=>facts(r,groups[k]).map(f=>{links.add(f.text+' '+f.url);return f.text}).join(' / ');
+   const links=new Set(),read=(k,keys=groups[k])=>facts(r,keys).map(f=>{links.add(f.text+' '+f.url);return f.text}).join(' / ');
    const study=studies.find(s=>s.id===r.paper.card);
    const finding=read('results')||study?.results.map(result=>{
     const src=study.sources[result.source];links.add(src.label+' '+src.url);return t('论文层面','Paper level')+' · '+result.text;
    }).join(' / ')||t('未提取','Not extracted');
-   return [r.paper.title,arm(r),read('wavelength'),read('irradiance'),read('dose'),read('duration'),[heatText(r),read('readout')].join(' '),read('control'),finding,[...links].join('\n')||sourceURL({},r.paper)];
+   return [r.paper.title,arm(r),read('wavelength'),read('irradiance'),read('dose'),read('duration'),[heatText(r),read('readout',groups.readout.filter(k=>k!=='Measurement_Type'))].join(' '),read('control'),finding,[...links].join('\n')||sourceURL({},r.paper)];
  })];
 }
 export function matrixButtons(rows,studies){
- const box=node('div',t('导出当前证据矩阵','Export evidence matrix'));box.className='matrix-actions';
+ const box=node('div','');box.append(node('strong',t('导出当前证据矩阵','Export evidence matrix')));box.className='matrix-actions';
  const data=()=>matrix(rows,studies);
  for(const [label,fn] of [['Word / Excel',async b=>{await copyTable(data());b.textContent=t('表格已准备好','Table ready')}],['CSV',()=>downloadFile('evidence.csv',comparisonCsv(data()),'text/csv')],['Markdown',()=>downloadFile('evidence.md',comparisonMarkdown(data()),'text/markdown')]]){
   const b=node('button',label);b.type='button';b.onclick=()=>fn(b);box.append(b);

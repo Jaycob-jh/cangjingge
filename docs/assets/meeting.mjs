@@ -1,8 +1,10 @@
 import {loadCatalog} from './citations.mjs?v=20261222-copy';
+import {groupLabel,fieldLabel,fieldWithUnit,formattedValue,locationText} from './parameter-labels.mjs';
 import {courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-field-links';
 import {dailyMetadata} from './daily-metadata.mjs';
 const base='https://jaycob-jh.github.io/cangjingge/';
 const en=()=>document.documentElement.dataset.ui==='en';
+const t=(zh,eng)=>en()?eng:zh;
 const clean=s=>String(s||'').trim().replace(/\s+/g,' ').replace(/[\\*_\[\]<>]/g,'\\$&');
 const doi=d=>String(d||'').toLowerCase().trim().replace(/^(?:doi:\s*|https?:\/\/doi.org\/)/,'');
 const root=new URL('../',import.meta.url);
@@ -16,14 +18,16 @@ function citation(record,back){
   if(record.doi)lines.push('- DOI: '+record.doi);
   if(record.pmid)lines.push('- PMID: '+record.pmid);
   const original=record.doi?'https://doi.org/'+doi(record.doi):record.pmid?'https://pubmed.ncbi.nlm.nih.gov/'+record.pmid+'/':record.url;
-  if(original)lines.push('- [原文](<'+original+'>)');
-  lines.push('- [藏经阁](<'+base+back+'>)','');
+  if(original)lines.push(t('- [原文](<','- [Source](<')+original+'>)');
+  lines.push(t('- [藏经阁](<','- [Cangjingge](<')+base+back+'>)','');
   return lines;
 }
 export function copyControl(make){
  const b=document.createElement('button');
  b.type='button';b.className='meeting-copy';
- b.textContent='复制组会笔记 (MD)';
+ const label='复制组会笔记';
+ b.textContent=label;
+ b.title='复制组会笔记 (MD)';b.dataset.uiEnLabel='Copy meeting notes (Markdown)';b.setAttribute('aria-label',b.title);
  b.onclick=async()=>{
    b.disabled=true;
    try{
@@ -35,7 +39,7 @@ export function copyControl(make){
        b.after(text);text.select();text.onblur=()=>text.remove();
      }
    }catch{b.textContent='加载失败，点击重试'}
-   finally{setTimeout(()=>{b.disabled=false;b.textContent='复制组会笔记 (MD)'},1600)}
+   finally{setTimeout(()=>{b.disabled=false;b.textContent=label},1600)}
  };
  return b;
 }
@@ -43,11 +47,11 @@ export function armButton(row,labels){
  return copyControl(()=>{
    const p=row.paper;
    const lines=citation({...p,pmid:/^\d+$/.test(p.id)?p.id:''},'research/tpbm-parameters.html?filters=1&f_paper='+encodeURIComponent(p.id)+'&picked='+encodeURIComponent(row.key));
-   lines.push('### '+clean(p.group_labels?.[row.group]||row.group||'文献记录'));
+   lines.push('### '+clean(groupLabel(row)));
    for(const e of row.entries.filter(e=>!e.pending&&!e.source_review_required)){
-     lines.push('- '+clean(labels[e.field]||e.field)+' · '+clean(courseValue(e))+' ['+clean(e.where||'出处')+'](<'+sourceURL(e,p)+'>) '+clean(e.source_note));
+     lines.push('- '+clean(en()?fieldWithUnit(e.field):e.field==='Duration_min'?'照射时长':labels[e.field]||fieldLabel(e.field))+' · '+clean(formattedValue(e,courseValue(e)))+' ['+clean(locationText(e.where||t('出处','Source')))+'](<'+sourceURL(e,p)+'>) '+clean(e.source_note));
    }
-   lines.push('','- 可借鉴点：对照本组的照射部位、时长和测量条件。','- 局限：只列本条已核字段，未列出的结果和实际出勤需回原文核实。');
+   lines.push('',t('- 可借鉴点：对照本组的照射部位、时长和测量条件。','- Compare the exposure site, duration and measurement conditions for this group.'),t('- 局限：只列本条已核字段，未列出的结果和实际出勤需回原文核实。','- Only verified fields are listed. Check the paper for omitted outcomes and actual attendance.'));
    return lines.join('\n');
  });
 }
@@ -57,13 +61,13 @@ export function paperButton(record){
   const lines=citation(record,record.card?'library/tpbm/'+record.card+'.html':'library/record.html?id='+record.id);
   if(s){
     for(const k of ['population','design','target','wavelength','mode','irradiance','duration','dose','control']){
-      const field=s.fields[k];if(field)lines.push('- '+clean(field.value)+' [出处](<'+s.sources[field.source].url+'>)');
+      const field=s.fields[k];if(field)lines.push('- '+clean(field.value)+t(' [出处](<',' [Source](<')+s.sources[field.source].url+'>)');
     }
-    for(const r of s.results)lines.push('- 发现：'+clean(r.text)+' ['+clean(s.sources[r.source].label)+'](<'+s.sources[r.source].url+'>)');
-    lines.push('- 可借鉴点：'+clean(s.interpretation),'- 证据范围：'+clean(s.reading));
+    for(const r of s.results)lines.push(t('- 发现：','- Finding: ')+clean(r.text)+' ['+clean(s.sources[r.source].label)+'](<'+s.sources[r.source].url+'>)');
+    lines.push(t('- 可借鉴点：','- Design note: ')+clean(s.interpretation),t('- 证据范围：','- Reading scope: ')+clean(s.reading));
   }else{
     const summary=[...document.querySelectorAll('.record-abstract p')].map(p=>p.textContent).join(' ')||record.summary;
-    lines.push('- 摘要：'+clean(summary||'尚无已核对的摘要'),'- 可借鉴点：[待核对方法与对照]','- 局限：未关联参数卡，请核对全文。');
+    lines.push(t('- 摘要：','- Abstract: ')+clean(summary||t('尚无已核对的摘要','No verified abstract yet')),t('- 可借鉴点：[待核对方法与对照]','- Design note: Check methods and controls'),t('- 局限：未关联参数卡，请核对全文。','- No linked parameter card. Check the full text.'));
   }
   return lines.join('\n');
  });
@@ -83,7 +87,7 @@ export function dailyButton(card){
       for(const a of copy.querySelectorAll('a'))a.replaceWith('['+clean(a.textContent)+'](<'+a.href+'>)');
       lines.push(copy.textContent.trim(),'');
    }
-   lines.push('- 阅读范围：'+clean(card.querySelector('dd')?.textContent),'- 讨论：哪些对照可以借鉴？适用人群与时间窗有哪些限制？');
+   lines.push(t('- 阅读范围：','- Reading scope: ')+clean(card.querySelector('dd')?.textContent),t('- 讨论：哪些对照可以借鉴？适用人群与时间窗有哪些限制？','- Discussion: Which controls apply? Consider the population and time window.'));
    return lines.join('\n');
  });
 }

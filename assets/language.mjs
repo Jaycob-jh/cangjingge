@@ -1,3 +1,4 @@
+import {translations} from './parameter-labels.mjs';
 // Chinese UI text | English UI text
 const labels=new Map(`赵晨光|Chenguang Zhao
 李智林|Zhilin Li
@@ -100,6 +101,7 @@ tPBM、TMS 与 tES：跨模态选择与方法对比|Choosing between tPBM, TMS a
 使用说明|How to use
 请填入正数。平均功率已计入占空比，峰值模式需填写 0 到 100% 之间的占空比（不含 0）。|Use positive values. Peak power requires a duty cycle above zero and up to 100%. Average power already accounts for duty cycle.
 复制组会笔记 (MD)|Copy meeting notes (MD)
+复制组会笔记|Copy notes
 读取失败，点击重试|Could not load. Retry
 加载失败，点击重试|Could not load. Retry
 复制段落|Copy paragraph
@@ -141,7 +143,29 @@ fMRI 脑网络|fMRI and brain networks
 下方按日期列出单篇笔记。|Notes are listed by date.
 收录各天推送的论文解读。想把几篇论文放在一起读，可| collects daily write-ups. For related papers,
 
-在本页读取英文摘要|Load abstract from Europe PMC
+在本页读取英文摘要|Load abstract
+看主要结果|Key findings
+遮光对照|Light-blocked control
+皮温实测|Skin temperature measured
+另组 MR 测温|MR thermometry in a separate group
+低剂量对照|Low-dose control
+部分条件 MR 测温|MR thermometry in selected conditions
+设备发热|Device heating
+温升模拟|Simulated temperature rise
+关光对照|Light-off control
+颅骨与脑表测温|Skull and brain surface temperature
+离体测温|Ex vivo thermometry
+头皮测温|Scalp thermometry
+另剂量标定|Separate dose calibration
+另组测温|Temperature measured in a separate group
+左前额|Left prefrontal
+右前额|Right prefrontal
+左前额叶|Left prefrontal cortex
+右前额叶|Right prefrontal cortex
+次数标准差|SD of sessions completed
+完成者人数|Completers
+实际完成均值|Mean completed
+持续周期|Course length
 读取失败，请重试或前往 PubMed|Retry or visit PubMed
 如 1064 nm 右额|Try 1064 nm
 匹配的参数记录|Matching parameter records
@@ -803,7 +827,7 @@ Google 学术|Google Scholar
 查看可比较的全部论文|See all papers available to compare
 这里按论文比较设计和结果。要比较实验组或治疗阶段，请|Compare papers here. To compare study groups or treatment phases,
 整理论文草稿|Organize a paper draft
-核对文献并新建草稿|Check the library and start a draft
+核对文献并新建草稿|Check & start draft
 从 PDF 提取文字|Extract text from a PDF
 提取所选页面|Extract the selected pages
 此浏览器的草稿|Draft in this browser
@@ -1225,6 +1249,7 @@ EEG记录脑电，fNIRS测血氧，bbNIRS还可观察oxCCO代谢相关变化，f
 正在载入参数分布……|Loading the parameter chart…`.split("\n").map(line=>line.split("|")));
 
 // The source language stays in the document and data files. Localize only public UI.
+for(const [zh,en] of translations)if(!labels.has(zh))labels.set(zh,en);
 const key='cangjingge-ui-language';
 const home=document.querySelector('.atlas-home');
 const toolbar=document.querySelector('#quarto-header .quarto-navbar-tools');
@@ -1236,7 +1261,7 @@ const originalTitle=document.title;
 const originals=new WeakMap();
 const fields=['aria-label','placeholder','title','alt','label'];
 const excluded='.lang-switch,script,style,code,pre,kbd,textarea,[contenteditable],.saved-popover a,.aa-Item,.aa-InputWrapper,.listing-description,.listing-title,.topic-doi,.basket-list a,[translate=no]';
-const chrome='#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools,.topic-bibliography,#topic-updates,[data-topic-overview],.zk-reading-links,.record-citations';
+const chrome='.tp-study-actions,.meeting-copy,.study-flags,#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools,.topic-bibliography,#topic-updates,[data-topic-overview],.zk-reading-links,.record-citations';
 let lang='zh';
 try{if(localStorage.getItem(key)==='en')lang='en';}catch{}
 
@@ -1328,6 +1353,18 @@ function runtimeLabel(text, el) {
 
 
 function english(text,el){
+  if(text==='复制组会笔记 (MD)'&&el.matches('.meeting-copy'))return 'Copy meeting notes (Markdown)';
+  if(text==='经颅光刺激'&&el.closest('button,.btn'))return 'tPBM';
+  if(text==='背外侧前额叶'&&el.matches('[data-site]'))return 'DLPFC';
+  if(text==='波长、辐照度与时长齐全'&&el.matches('[data-method]'))return 'λ, irradiance & duration';
+  if(el.closest('.tool-tabs')){
+    const short={'证据检索':'Evidence','研究对比':'Compare','实验参数':'Parameters','参数图谱':'Parameters'}[text];
+    if(short)return short;
+  }
+  if(el.closest('.record-actions,.research-tools')){
+    const short={'加入对比 ＋':'Compare +','已加入对比':'Added','查看参数与图表':'Study details','复制组会笔记 (MD)':'Copy notes','保存当前检索':'Save search','清空条件':'Reset','清空筛选':'Reset','查看结果':'Results','加入参数对比':'Compare +','加入组间对比':'Compare +','加入研究对比':'Compare +'}[text];
+    if(short)return short;
+  }
   if(text==='经颅光刺激'&&el.closest('.home-samples'))return 'tPBM';
   if(text==='保存检索'&&el.closest('.home-saved'))return 'Saved';
   if(text==='文献库'&&el.closest('.home-modes'))return 'Papers';
@@ -1438,8 +1475,8 @@ function change(next){
   if(!landing){
     document.querySelector('main')?.setAttribute('lang',sourceLang);
   }
-  document.dispatchEvent(new CustomEvent('cangjingge:language',{detail:lang}));
   if(en)observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:fields,characterData:true});
+  document.dispatchEvent(new CustomEvent('cangjingge:language',{detail:lang}));
 }
 const switcher=document.createElement('div');
 switcher.className='lang-switch';switcher.setAttribute('role','group');switcher.setAttribute('aria-label','语言 / Language');

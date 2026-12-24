@@ -1,3 +1,4 @@
+import {groupLabel,fieldWithUnit,formattedValue,locationText,isEnglish} from './parameter-labels.mjs';
 import {saveControl} from './workspace.mjs';
 import {reason,matrixButtons} from './match-detail.mjs';
 import {heatLabels} from './search-intent.mjs';
@@ -281,7 +282,7 @@ function match(row, filters) {
   return (!site||targetSites(row).has(site)) && hasMethod(row,method) && rowMatches(row.paper,row.entries,other,row.group);
 }
 const origin = paper => paper.doi ? 'https://doi.org/' + encodeURI(paper.doi) : 'https://pubmed.ncbi.nlm.nih.gov/' + paper.id + '/';
-function rowTitle(row) { return (row.paper.group_labels?.[row.group] || row.group || '仅按论文记录 · 未区分实验组').replaceAll('主动光','真刺激'); }
+function rowTitle(row) { return row.group?groupLabel(row):isEnglish()?'Paper level · groups not specified':'仅按论文记录 · 未区分实验组'; }
 function evidence(row){return recordFields(row,data.fields);}
 function markdownText(value) {
  return String(value ?? '').replace(/\s+/g, ' ').trim()
@@ -290,21 +291,21 @@ function markdownText(value) {
 }
 
 function downloadEvidence(rows) {
- const lines = ['# 实验参数对比', ''];
+ const lines = [isEnglish()?'# Parameter comparison':'# 实验参数对比', ''];
  for (const row of rows) {
   lines.push('## ' + markdownText(row.paper.title), '',
    markdownText(row.paper.author) + ' · ' + markdownText(row.paper.year),
-   '', '**记录**　' + markdownText(rowTitle(row)));
+   '', (isEnglish()?'**Record** ':'**记录**　') + markdownText(rowTitle(row)));
   if (row.paper.doi) lines.push('', 'DOI　' + markdownText(row.paper.doi));
   if (row.paper.id && /^\d+$/.test(row.paper.id)) lines.push('', 'PMID　' + row.paper.id);
   lines.push('');
   for (const item of row.entries) {
    if (item.pending || item.source_review_required) continue;
-   const label = item.field === 'Duration_min' ? '照射时长' : data.fields[item.field] || item.field;
+   const label = isEnglish()?fieldWithUnit(item.field):item.field === 'Duration_min' ? '照射时长' : data.fields[item.field] || item.field;
    const note = [item.source_note, {Converted:'换算值', Calculated:'计算值'}[item.kind]].filter(Boolean).join(' · ');
-   const locator = markdownText(item.where || '原文');
+   const locator = markdownText(locationText(item.where || (isEnglish()?'Source':'原文')));
    const address = new URL(sourceURL(item, row.paper)).href.replace(/>/g, '%3E');
-   lines.push('- ' + markdownText(label) + '　' + markdownText(courseValue(item))
+   lines.push('- ' + markdownText(label) + '　' + markdownText(formattedValue(item,courseValue(item)))
     + (note ? '（' + markdownText(note) + '）' : '') + '　[' + locator + '](<' + address + '>)');
   }
   lines.push('');
@@ -404,7 +405,7 @@ function protocolCheck(query){
  const summary=node('div');summary.className='protocol-check-summary';summary.append(node('span',`条件 ${keys.length}`));if(exact.length){const x=node('span',`完全匹配 ${exact.length}`);x.className='exact';summary.append(x);}if(near.length){const x=node('span',`部分匹配 ${near.length}`);x.className='near';summary.append(x);}if(pending.length){const x=node('span',`含待核 ${pending.length}`);x.className='pending';summary.append(x);}result.append(summary);
  const ordered=[...exact,...near,...pending].slice(0,12);
  if(!ordered.length){const empty=node('p','没有找到可逐项核对的实验组。可以减少条件，或直接查看下面的手动筛选。');empty.className='protocol-check-empty';result.append(empty);return;}
- for(const row of ordered){const card=node('article');card.className='protocol-check-card';const title=row.paper.group_labels?.[row.group]||row.group||'仅按论文记录 · 未区分实验组';const h=node('h3',title);const badge=node('span',row.fullyMatched?'完全匹配':row.hasPending?'含待核':'部分匹配');badge.className='protocol-check-badge '+(row.fullyMatched?'exact':row.hasPending?'pending':'near');h.append(' ',badge);card.append(h,node('p',[row.paper.author,row.paper.year,row.paper.title].filter(Boolean).join(' · ')));
+ for(const row of ordered){const card=node('article');card.className='protocol-check-card';const title=rowTitle(row);const h=node('h3',title);const badge=node('span',row.fullyMatched?'完全匹配':row.hasPending?'含待核':'部分匹配');badge.className='protocol-check-badge '+(row.fullyMatched?'exact':row.hasPending?'pending':'near');h.append(' ',badge);card.append(h,node('p',[row.paper.author,row.paper.year,row.paper.title].filter(Boolean).join(' · ')));
   const list=node('ul');for(const c of row.checks){const li=node('li');li.className=c.state;const state={match:'相符',different:'不同',missing:'本组尚无记录',pending:'待核'}[c.state];const requested=`${protocolLabels[c.key]||c.key}：${protocolValue(c.key,c.value)}`;const stored=c.actual?`；文献记载：${c.actual}`:'';const note=c.note?`；${c.note}`:'';li.append(node('strong',state),node('span',requested+stored+note),link(c.sourceLabel||'原文出处',c.source));list.append(li);}card.append(list);
   if(!row.hasPending && !row.ungrouped){
    const verified=row.paper.groups[row.group].filter(e=>!e.pending && !e.source_review_required);
@@ -444,8 +445,8 @@ function renderList(target, rows, limit, more, allowCompare) {
       if(!entries.length){cell.textContent=field==='_course'?'见本组详情':'未记录';return cell;}
       for(const item of entries){
         const block=node('div');block.className='parameter-compact-value';
-        const value=courseValue(item)+(field==='Duration_min'?'':suffix);
-        const anchor=link(value,sourceURL(item,row.paper));anchor.className='record-source';anchor.target='_blank';anchor.rel='noopener';anchor.title=item.where||'原文定位';block.append(anchor);
+        const value=formattedValue(item,courseValue(item))+(field==='Duration_min'?'':suffix);
+        const anchor=link(value,sourceURL(item,row.paper));anchor.className='record-source';anchor.target='_blank';anchor.rel='noopener';anchor.title=locationText(item.where||(isEnglish()?'Source':'原文定位'));block.append(anchor);
         if(field==='_course'){
           const label={Sessions_Per_Week:'每周次数',Sessions_Per_Day:'每日次数',Course_Weeks:'持续周期',Total_Sessions:'总次数',Completed_Sessions_Mean:'实际完成均值'}[item.field];
           if(label)block.prepend(node('small',label));
@@ -701,4 +702,9 @@ try {
   pendingProtocolQuery = null;
 }
 
-document.addEventListener('cangjingge:language',()=>{if(data)render()});
+document.addEventListener('cangjingge:language',()=>{
+ if(!data)return;
+ const open=[...document.querySelectorAll('#parameter-results details,#parameter-picked details')].map(d=>d.open);
+ render();
+ document.querySelectorAll('#parameter-results details,#parameter-picked details').forEach((d,i)=>{if(i<open.length)d.open=open[i]});
+});

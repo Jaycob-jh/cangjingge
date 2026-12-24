@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - rss.xml
+    - assets/parameter-labels.mjs
     - assets/search-intent.mjs
     - assets/match-detail.mjs
     - assets/workspace.mjs

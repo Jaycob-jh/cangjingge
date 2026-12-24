@@ -951,3 +951,32 @@ body :is(#catalog-query,#publication-query,#intake-doi,#intake-title,#recommenda
 .saved-popover .scope-label{display:inline-block;padding:.2em .4em;font-size:.76rem}
 .tp-table thead,.tp-table thead th{background:#edf5fa!important;opacity:1}
 body.quarto-dark .tp-table thead,body.quarto-dark .tp-table thead th{background:#203248!important}
+
+
+/* Keep action labels intact, including when the interface language changes. */
+.research-tools .record-actions {flex-wrap:wrap}
+.research-tools .record-actions > :is(button,a) {
+  display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;
+  font-size:13px;line-height:1.25;min-height:42px;padding:7px 9px;
+}
+.research-tools .parameter-results-grid .record-actions {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,108px),1fr));gap:8px;
+}
+.research-tools .parameter-results-grid .record-actions>* {width:100%;min-width:0}
+.research-tools .parameter-compact-table .record-actions > :is(button,a) {font-size:12px;padding-inline:5px;white-space:nowrap}
+.research-tools .matrix-actions strong {flex-basis:100%;font-size:14px}
+.research-tools .matrix-actions button {white-space:nowrap;min-height:42px;padding-inline:10px}
+#tpbm-workbench .tp-mobile-jump[hidden] {display:none!important}
+@media(max-width:650px){
+  html[data-ui] .research-tools .tool-tabs {width:100%;display:flex;gap:2px}
+  html[data-ui] .research-tools .tool-tabs a {display:flex;align-items:center;justify-content:center;flex:1 0 auto;font-size:13px;min-height:42px;padding:5px 2px;white-space:nowrap}
+  .research-tools .parameter-actions {display:flex;flex-wrap:wrap}
+  .research-tools .parameter-actions button {flex:1 0 auto;white-space:nowrap;padding-inline:9px;min-height:44px;font-size:13px}
+  .research-tools .parameter-actions .save-filter {flex-basis:100%}
+  .research-tools .record-actions > :is(button,a) {min-height:44px}
+  .research-tools .matrix-actions button {flex:auto;min-height:44px;font-size:13px;padding-inline:7px}
+}
+@media(max-width:360px){
+  .research-tools .record-actions > :is(button,a) {font-size:12px;padding-inline:4px}
+  .research-tools .matrix-actions button {font-size:12px;padding-inline:4px}
+}

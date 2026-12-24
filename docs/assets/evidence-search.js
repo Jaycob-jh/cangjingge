@@ -1,3 +1,4 @@
+import {groupLabel} from './parameter-labels.mjs';
 import {preview} from './query-controls.mjs';
 import {saveControl} from './workspace.mjs';
 import {reason} from './match-detail.mjs';
@@ -13,9 +14,8 @@ const labels={population:'研究对象',design:'研究设计',wavelength:'波长
 let index,studies,currentResult,lastQuestion='',revision=0,modelBusy=false;const form=$('evidence-form'),input=$('evidence-question'),status=$('evidence-status'),results=$('evidence-results');
 const picked=new Map();
 const chips=node('div');status.before(chips,saveControl('ask',()=>lastQuestion));
-function groupName({paper,group}){
- return paper.group_labels?.[group]||({Thermo:'实测温度',ExVivo:'离体实测',Cell:'细胞实验实测',ThermalSample:'测温样本'})[group]||group;
-}
+function groupName(row){return row.group?groupLabel(row):'';}
+
 function paperHeading(tag,study){
  const title=node(tag,study.title_zh||study.title);
  if(study.title)title.dataset.uiEn=study.title;

@@ -21,6 +21,7 @@ function element(tag, text) {
   if (text !== undefined) node.textContent = text;
   return node;
 }
+import {fieldWithUnit,groupLabel,formattedValue,locationText,isEnglish} from './parameter-labels.mjs';
 const evidenceType = {Direct:'直接报告', Converted:'单位换算', Calculated:'计算值'};
 function status(item) {
   return item.pending || item.source_review_required ? '待核' : evidenceType[item.kind];
@@ -43,7 +44,7 @@ export async function showArms(container, record, pmid, fieldNames) {
   function render() {
     const arm = arms.find(item => item.id === select.value);
     const paper = {doi: record.doi, id: pmid};
-    const lines = [record.title, ['PMID ' + pmid, record.doi && 'DOI ' + record.doi].filter(Boolean).join(' · '), arm.label];
+    const lines = [record.title, ['PMID ' + pmid, record.doi && 'DOI ' + record.doi].filter(Boolean).join(' · '), ()=>groupLabel({paper,group:arm.label})];
     const entries = arm.entries;
     function list(items) {
       const dl = element('dl');
@@ -56,10 +57,13 @@ export async function showArms(container, record, pmid, fieldNames) {
         a.target = '_blank';
         a.rel = 'noopener';
         const kind = element('small', status(item));
-        dd.append(element('strong', value), kind, a);
+        const shown=element('strong', value);
+        shown.dataset.uiEn=formattedValue(item,value,true);
+        dd.append(shown, kind, a);
         if (item.source_note) dd.append(element('p', item.source_note));
-        dl.append(element('dt', label), dd);
-        lines.push(label + '：' + value + '（' + kind.textContent + '）', a.textContent + ' ' + a.href);
+        const name=element('dt',label);name.dataset.uiEn=fieldWithUnit(item.field,true);
+        dl.append(name, dd);
+        lines.push(()=>isEnglish()?name.dataset.uiEn+': '+shown.dataset.uiEn+' ('+kind.textContent+')':label + '：' + value + '（' + kind.textContent + '）',()=>locationText(a.textContent) + ' ' + a.href);
         if (item.source_note) lines.push(item.source_note);
       }
       return dl;
@@ -86,7 +90,7 @@ export async function showArms(container, record, pmid, fieldNames) {
     const feedback = element('span');
     feedback.setAttribute('role','status');
     copy.onclick = async () => {
-      const text = lines.join('\n');
+      const text = lines.map(line=>typeof line==='function'?line():line).join('\n');
       try {
         await navigator.clipboard.writeText(text);
         feedback.textContent = '已复制';

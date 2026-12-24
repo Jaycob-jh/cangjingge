@@ -1,3 +1,4 @@
+import {groupLabel,fieldWithUnit,formattedValue} from './parameter-labels.mjs';
 import {courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-wavelength';
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const values=(row,key)=>row.entries.filter(e=>e.field===key).map(e=>courseValue(e));
@@ -45,6 +46,9 @@ export function recordHighlights(row) {
       a.title = [label, typeLabel, a.textContent].filter(Boolean).join(' · ');
       a.setAttribute('aria-label', text + ' · ' + a.title);
       a.textContent = text;
+      const english=formattedValue(item,courseValue(item),true);
+      const suffix={Sessions_Per_Week:'/week',Sessions_Per_Day:'/day',Course_Weeks:/ days?$/.test(english)?'':+english===1?' week':' weeks',Total_Sessions:+english===1?' session':' sessions'}[item.field]??units[item.field];
+      a.dataset.uiEn=english+suffix;
       a.className = 'record-value-link';
       if (value.childNodes.length) value.append(' · ');
       value.append(a);
@@ -67,7 +71,10 @@ export function recordFields(row, labels) {
   for (const item of row.entries) {
     const li = el('li');
     const label = item.field === 'Duration_min' ? '照射时长' : labels[item.field] || item.field;
-    li.append(el('span', label, 'record-field-name'), el('span', courseValue(item), 'record-field-value'));
+    const name=el('span',label,'record-field-name'),value=el('span',courseValue(item),'record-field-value');
+    name.dataset.uiEn=fieldWithUnit(item.field,true);
+    value.dataset.uiEn=formattedValue(item,value.textContent,true);
+    li.append(name,value);
     const type = evidenceType(item);
     if (type) li.append(el('span', type, 'record-evidence-type'));
     li.append(citation(item, row.paper));
@@ -79,12 +86,12 @@ export function recordFields(row, labels) {
 export function recordComparison(rows,labels){
  const wrap=el('div',undefined,'group-compare-wrap');wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','所选记录的参数对比，可横向滚动');
  const table=el('table',undefined,'group-compare-table'),head=el('thead'),hr=el('tr');const corner=el('th','参数');corner.scope='col';hr.append(corner);
- for(const row of rows){const th=el('th',(row.paper.author||'')+' · '+(row.paper.group_labels?.[row.group]||row.group||'文献记录'));th.scope='col';hr.append(th);}head.append(hr);table.append(head);
+ for(const row of rows){const th=el('th',(row.paper.author||'')+' · '+groupLabel(row));th.scope='col';hr.append(th);}head.append(hr);table.append(head);
  const order=['Subject_Type','Health_Status','Target','Wavelength_nm','Light_Mode','Duration_min','Fluence_J_cm2','Irradiance_mW_cm2','Sessions_Per_Week','Sessions_Per_Day','Course_Weeks','Total_Sessions','Session_Count_Basis'];
  const present=new Set(rows.flatMap(row=>row.entries.map(e=>e.field)));const keys=[...order.filter(k=>present.has(k)),...[...present].filter(k=>!order.includes(k))];const body=el('tbody');
- for(const key of keys){const tr=el('tr'),th=el('th',key==='Duration_min'?'照射时长':labels[key]||key);th.scope='row';tr.append(th);
+ for(const key of keys){const tr=el('tr'),th=el('th',key==='Duration_min'?'照射时长':labels[key]||key);th.dataset.uiEn=fieldWithUnit(key,true);th.scope='row';tr.append(th);
   for(const row of rows){const td=el('td'),items=row.entries.filter(e=>e.field===key);if(!items.length)td.textContent='未记录';
-   for(const item of items){const d=el('div',courseValue(item));const a=el('a',item.where||'原文定位','record-source');a.href=sourceURL(item,row.paper);d.append(a);const note=[item.source_note,{Converted:'换算值',Calculated:'计算值'}[item.kind]].filter(Boolean).join(' · ');if(note)d.append(el('span',note,'record-source-note'));td.append(d);}tr.append(td);
+   for(const item of items){const d=el('div',formattedValue(item,courseValue(item)));const a=el('a',item.where||'原文定位','record-source');a.href=sourceURL(item,row.paper);d.append(a);const note=[item.source_note,{Converted:'换算值',Calculated:'计算值'}[item.kind]].filter(Boolean).join(' · ');if(note)d.append(el('span',note,'record-source-note'));td.append(d);}tr.append(td);
   }body.append(tr);
  }table.append(body);wrap.append(table);return wrap;
 }

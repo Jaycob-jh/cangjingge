@@ -1,3 +1,4 @@
+import {isEnglish} from './parameter-labels.mjs';
 import {bibtex,loadCatalog} from './citations.mjs?v=20261222-copy';
 
 const normalizeDoi = value => String(value ?? '').trim().toLowerCase().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/)/,'');
@@ -23,11 +24,12 @@ export function ris(records) {
   ].filter(([,value]) => value).map(([tag,value])=>line(tag,value)).join('\r\n')+'\r\nER  - \r\n').join('\r\n');
 }
 
+const comparisonLabels={population:'Population',design:'Study design',wavelength:'Wavelength',mode:'Continuous or pulsed',target:'Illumination site',irradiance:'Irradiance and power',spot:'Spot size',duration:'Timing and schedule',dose:'Dose',control:'Control conditions',readout:'Outcomes',timing:'Measurement timing',results:'Key findings',interpretation:'Interpretation'};
 export function comparisonData(studies, labels) {
   return [
-    ['比较项目', ...studies.map(study => study.title)],
+    [isEnglish()?'Comparison item':'比较项目', ...studies.map(study => study.title)],
     ['DOI', ...studies.map(study => study.doi || '')],
-    ...Object.entries(labels).map(([key, label]) => [label, ...studies.map(study => {
+    ...Object.entries(labels).map(([key, label]) => [isEnglish()?(comparisonLabels[key]||label):label, ...studies.map(study => {
       if (key === 'interpretation') return study.interpretation || '';
       const items = study.fields[key]?.parts || (key === 'results' ? study.results : study.fields[key] ? [study.fields[key]] : []);
       return items.map(item => {
