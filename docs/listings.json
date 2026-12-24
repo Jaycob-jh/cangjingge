@@ -2,6 +2,7 @@
   {
     "listing": "/notes/questions.html",
     "items": [
+      "/notes/issues/2026-12-24-glial-function.html",
       "/notes/issues/2026-12-23-pi-lewylight.html",
       "/notes/issues/2026-12-23-pi-monteiro-sham.html",
       "/notes/issues/2026-12-23-spatial-memory-strategy.html",
@@ -63,6 +64,10 @@
   {
     "listing": "/notes/index.html",
     "items": [
+      "/notes/posts/khuman-2012-tbi-microglia.html",
+      "/notes/posts/lekander-2016-inflammation-insula-connectivity.html",
+      "/notes/posts/liu-2023-diabetic-microglial-response.html",
+      "/notes/posts/stevens-2025-tbi-glial-timepoints.html",
       "/notes/posts/gutierrez-menendez-2021-reversal.html",
       "/notes/posts/jara-2026-samp8-spatial-memory.html",
       "/notes/posts/rodriguez-fernandez-2026-aging-reversal.html",

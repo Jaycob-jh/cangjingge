@@ -7,6 +7,11 @@
     "pmid": "43196213",
     "title_en": "Wearable Transcranial Focused Ultrasound Neuromodulation of the Primary Motor Cortex Promotes Motor Recovery After Ischemic Stroke."
   },
+  "doi:10.1002/btm2.10727": {
+    "doi": "10.1002/btm2.10727",
+    "pmid": "40060762",
+    "title_en": "Photobiomodulation improves functional recovery after mild traumatic brain injury"
+  },
   "doi:10.1002/glia.23454": {
     "pmid": "29845643"
   },
@@ -40,6 +45,11 @@
   "doi:10.1007/s10548-026-01270-y": {
     "pmid": "42980731"
   },
+  "doi:10.1016/j.bbi.2015.12.018": {
+    "doi": "10.1016/j.bbi.2015.12.018",
+    "pmid": "26732827",
+    "title_en": "Intrinsic functional connectivity of insular cortex and symptoms of sickness during acute experimental inflammation"
+  },
   "doi:10.1016/j.biopsycho.2026.109454": {
     "pmid": "43217941",
     "title_en": "Transcranial static magnetic stimulation of the ventromedial prefrontal cortex modulates emotional scene processing."
@@ -56,6 +66,11 @@
   },
   "doi:10.1016/j.jad.2026.122515": {
     "pmid": "42749167"
+  },
+  "doi:10.1016/j.josat.2026.210181": {
+    "doi": "10.1016/j.josat.2026.210181",
+    "pmid": "43223461",
+    "title_en": "Effects of transcranial magnetic stimulation on craving in individuals with substance use disorder: A three-level meta-analysis and systematic review."
   },
   "doi:10.1016/j.neubiorev.2026.106981": {
     "pmid": "42749234"
@@ -190,6 +205,11 @@
   "doi:10.1038/s41746-026-03417-4": {
     "title_en": "Reinforcement learning for repetitive transcranial magnetic stimulation protocol selection in treatment-resistant depression"
   },
+  "doi:10.1038/s42003-023-05630-3": {
+    "doi": "10.1038/s42003-023-05630-3",
+    "pmid": "38066234",
+    "title_en": "Transcranial photobiomodulation improves insulin therapy in diabetic microglial reactivity and the brain drainage system"
+  },
   "doi:10.1038/s42003-026-10637-7": {
     "pmid": "42934247",
     "title_en": "Targeting central thalamus with transcranial ultrasound reduces arousal in healthy volunteers."
@@ -233,6 +253,11 @@
     "pmid": "43222740",
     "title_en": "Combining residual-aware and self-supervised learning to predict upper-limb recovery after tACS from EEG in stroke patients"
   },
+  "doi:10.1089/neu.2010.1745": {
+    "doi": "10.1089/neu.2010.1745",
+    "pmid": "21851183",
+    "title_en": "Low-Level Laser Light Therapy Improves Cognitive Deficits and Inhibits Microglial Activation after Controlled Cortical Impact in Mice"
+  },
   "doi:10.1093/braincomms/fcag451": {
     "pmid": "43135687",
     "title_en": "Tracking longitudinal postoperative changes in motor representations using navigated transcranial magnetic stimulation: a pilot study."
@@ -257,6 +282,11 @@
   "doi:10.1109/jbhi.2026.3761424": {
     "pmid": "43204557",
     "title_en": "Frequency-Specific Transcranial Temporal Interference Stimulation of Mesial Temporal Networks Produces Antiepileptic Effects in Drug-Resistant Epilepsy."
+  },
+  "doi:10.1109/tnsre.2026.3766682": {
+    "doi": "10.1109/tnsre.2026.3766682",
+    "pmid": "43227409",
+    "title_en": "Detection of cortical responses in conscious mice by low-intensity focused ultrasound stimulation combined with wide-field fluorescence imaging."
   },
   "doi:10.1111/ejn.70783": {
     "pmid": "43170514",
@@ -357,6 +387,9 @@
     "pmid": "42729325",
     "title_en": "Transcranial direct current stimulation combined with rehabilitation training for chronic spinal pain: a systematic review and Meta-analysis."
   },
+  "doi:10.3389/fneur.2026.1977043": {
+    "title_en": "Effects of theta-frequency transcranial alternating current stimulation combined with electroacupuncture on post-stroke cognitive impairment: a randomized controlled trial"
+  },
   "doi:10.3389/fneur.2026.1996796": {
     "pmid": "43151167",
     "title_en": "Termination and non-publication of transcranial magnetic stimulation interventional trials registered on ClinicalTrials.gov from 2000 to 2023: an observational study."
@@ -377,6 +410,10 @@
   "doi:10.3389/fnins.2026.1978224": {
     "pmid": "43195154",
     "title_en": "Individualized, state-dependent approaches to improving TMS efficacy."
+  },
+  "doi:10.3389/fnins.2026.2019384": {
+    "doi": "10.3389/fnins.2026.2019384",
+    "title_en": "Dose–response characteristics of low-intensity focused ultrasound neuromodulation of the motor cortex: mechanistic insights and evidence synthesis"
   },
   "doi:10.3389/fpsyg.2026.1870615": {
     "pmid": "42723975",

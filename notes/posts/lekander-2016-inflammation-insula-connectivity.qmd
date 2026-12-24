@@ -1,0 +1,25 @@
+---
+title: "炎症挑战后，哪一条静息态连接变了？"
+date: 2026-12-24
+doi: "10.1016/j.bbi.2015.12.018"
+categories: [fMRI 脑网络]
+subtitle: "原文发表于 2016 年"
+---
+
+**英文题名**　Intrinsic functional connectivity of insular cortex and symptoms of sickness during acute experimental inflammation
+
+**阅读范围**　正式刊版公开摘要、接收稿全文及作者公开统计图，2015 年 12 月 28 日上线，2016 年刊期。PMID 26732827。
+
+## 怎么做
+
+52 名健康成人双盲随机接受短时炎症挑战或安慰剂，48 人有可用静息态 fMRI，分为 28 人和 20 人。
+
+## 结果怎么读
+
+挑战组的左前岛与左中扣带连接更强（接收稿图 2，z = 4.27，FDR 校正后 p 低于 0.05）。连接与背痛变化相关（图 3，β = 0.05，p = 0.02），与所测炎症因子的关联未达显著。 [期刊页面](https://www.sciencedirect.com/science/article/abs/pii/S0889159115300805) · [接收稿图 2–3](https://www.academia.edu/102462489/Intrinsic_functional_connectivity_of_insular_cortex_and_symptoms_of_sickness_during_acute_experimental_inflammation) · [作者公开统计图](https://neurovault.org/collections/807/)
+
+## 对实验设计有什么用
+
+可以借鉴预先指定连接、对齐采样时间和分别检验症状及炎症读数的做法。该实验没有光刺激，也没有测胶质细胞。
+
+[所属导读](../issues/2026-12-24-glial-function.qmd) · [当天推荐](../../notes/daily.html?date=2026-12-24) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/lekander-2016-inflammation-insula-connectivity.qmd)

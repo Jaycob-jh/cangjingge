@@ -19968,8 +19968,31 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "insulin2023-ctr"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "Methods · tPBM treatment；补图 2、12",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "insulin2023-ctr"
+        },
+        {
+          "field": "Target",
+          "value": "剃毛头皮上矢状窦投影区",
+          "kind": "Direct",
+          "where": "Methods · tPBM treatment；补图 2、12",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "insulin2023-ctr"
         }
-      ]
+      ],
+      "study_id": "liu-2023-diabetic-microglial-response"
     },
     {
       "id": "insulin2023-dm",
@@ -20079,8 +20102,31 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "insulin2023-dm"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "Methods · tPBM treatment；补图 2、12",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "insulin2023-dm"
+        },
+        {
+          "field": "Target",
+          "value": "剃毛头皮上矢状窦投影区",
+          "kind": "Direct",
+          "where": "Methods · tPBM treatment；补图 2、12",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "insulin2023-dm"
         }
-      ]
+      ],
+      "study_id": "liu-2023-diabetic-microglial-response"
     },
     {
       "id": "insulin2023-dm-insulin",
@@ -20190,8 +20236,31 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "insulin2023-dm-insulin"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "Methods · tPBM treatment；补图 2、12",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "insulin2023-dm-insulin"
+        },
+        {
+          "field": "Target",
+          "value": "剃毛头皮上矢状窦投影区",
+          "kind": "Direct",
+          "where": "Methods · tPBM treatment；补图 2、12",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "insulin2023-dm-insulin"
         }
-      ]
+      ],
+      "study_id": "liu-2023-diabetic-microglial-response"
     },
     {
       "id": "atp2023-four-day",
@@ -47795,8 +47864,31 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "khuman2012-early"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "Methods · Low-level laser light therapy；表 1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=Low-level%20laser%20light%20therapy",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "khuman2012-early"
+        },
+        {
+          "field": "Target",
+          "value": "复位骨瓣并缝合后的顶部头皮",
+          "kind": "Direct",
+          "where": "Methods · Low-level laser light therapy；表 1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=Low-level%20laser%20light%20therapy",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "khuman2012-early"
         }
-      ]
+      ],
+      "study_id": "khuman-2012-tbi-microglia"
     },
     {
       "doi": "10.1089/neu.2010.1745",
@@ -47928,8 +48020,31 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "khuman2012-late"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "Methods · Low-level laser light therapy；表 1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=Low-level%20laser%20light%20therapy",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "khuman2012-late"
+        },
+        {
+          "field": "Target",
+          "value": "复位骨瓣并缝合后的顶部头皮",
+          "kind": "Direct",
+          "where": "Methods · Low-level laser light therapy；表 1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=Low-level%20laser%20light%20therapy",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "khuman2012-late"
         }
-      ]
+      ],
+      "study_id": "khuman-2012-tbi-microglia"
     },
     {
       "doi": "10.1089/neu.2010.1745",
@@ -48083,8 +48198,31 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "khuman2012-repeated"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "Methods · Low-level laser light therapy；表 1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=Low-level%20laser%20light%20therapy",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "khuman2012-repeated"
+        },
+        {
+          "field": "Target",
+          "value": "复位骨瓣并缝合后的顶部头皮",
+          "kind": "Direct",
+          "where": "Methods · Low-level laser light therapy；表 1",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=Low-level%20laser%20light%20therapy",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "khuman2012-repeated"
         }
-      ]
+      ],
+      "study_id": "khuman-2012-tbi-microglia"
     },
     {
       "doi": "10.1089/pho.2023.0178",

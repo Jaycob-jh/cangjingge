@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">123 篇论文</p>
+<p data-topic-count aria-live="polite">125 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -294,7 +294,7 @@
 <p>2025 · Stevens AR; Hadis M; Thareja A · Bioeng Transl Med</p>
 <p class="topic-doi">10.1002/btm2.10727</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-fcee789cba9c3145">查看文献详情</a> · <a href="../library/tpbm/stevens-2024-transmitted-dose.html">参数与图表</a> · <a href="tpbm-compare.html?selected=stevens-2024-transmitted-dose">加入对比</a>
+<a href="../library/record.html?id=paper-fcee789cba9c3145">查看文献详情</a> · <a href="../notes/posts/stevens-2025-tbi-glial-timepoints.html">论文笔记</a> · <a href="../library/tpbm/stevens-2024-transmitted-dose.html">参数与图表</a> · <a href="tpbm-compare.html?selected=stevens-2024-transmitted-dose">加入对比</a>
 </p>
 </article>
 <article id="paper-7382ff91fbbbe2219be6" class="topic-paper">
@@ -534,6 +534,14 @@
 <p class="topic-doi">10.1002/jbio.202200260</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-3a0ede792c08386a">查看文献详情</a> · <a href="../library/tpbm/paolillo-2023-stroke-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=paolillo-2023-stroke-course">加入对比</a>
+</p>
+</article>
+<article id="paper-a988cda467050424076d" class="topic-paper">
+<h3><a href="https://doi.org/10.1038/s42003-023-05630-3">Transcranial photobiomodulation improves insulin therapy in diabetic microglial reactivity and the brain drainage system</a></h3>
+<p>2023 · Liu S; Li D; Yu T · Communications biology</p>
+<p class="topic-doi">10.1038/s42003-023-05630-3</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-3687d15bb4a7219c">查看文献详情</a> · <a href="../notes/posts/liu-2023-diabetic-microglial-response.html">论文笔记</a> · <a href="../library/tpbm/liu-2023-diabetic-microglial-response.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2023-diabetic-microglial-response">加入对比</a>
 </p>
 </article>
 <article id="paper-7261c4164589d991a250" class="topic-paper">
@@ -957,6 +965,14 @@
 <p class="topic-doi">10.1016/j.neulet.2013.07.049</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-fbd701bbeeaf3bd0">查看文献详情</a> · <a href="../library/tpbm/chen-2013-rabbit-thermal-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chen-2013-rabbit-thermal-course">加入对比</a>
+</p>
+</article>
+<article id="paper-fa0d2295c0446d894963" class="topic-paper">
+<h3><a href="https://doi.org/10.1089/neu.2010.1745">Low-level laser light therapy improves cognitive deficits and inhibits microglial activation after controlled cortical impact in mice.</a></h3>
+<p>2012 · Khuman J; Zhang J; Park J · Journal of neurotrauma</p>
+<p class="topic-doi">10.1089/neu.2010.1745</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-acbff3714ebb0e18">查看文献详情</a> · <a href="../notes/posts/khuman-2012-tbi-microglia.html">论文笔记</a> · <a href="../library/tpbm/khuman-2012-tbi-microglia.html">参数与图表</a> · <a href="tpbm-compare.html?selected=khuman-2012-tbi-microglia">加入对比</a>
 </p>
 </article>
 <article id="paper-1d642cd830f65b5137ee" class="topic-paper">

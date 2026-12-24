@@ -1,0 +1,25 @@
+---
+title: "小鼠脑外伤后，胶质结果来自哪一组？"
+date: 2026-12-24
+doi: "10.1089/neu.2010.1745"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2012 年"
+---
+
+**英文题名**　Low-Level Laser Light Therapy Improves Cognitive Deficits and Inhibits Microglial Activation after Controlled Cortical Impact in Mice
+
+**阅读范围**　PMC 正式发表版全文，2011 年 8 月 18 日原刊上线，2012 年刊期。PMID 21851183。
+
+## 怎么做
+
+在雄性 C57BL/6 小鼠控制性皮层撞击后，研究分别设置复位骨瓣并缝合头皮后的 800 nm 经颅照射，以及开颅直照。两种条件下均有不照光的损伤对照。
+
+## 结果怎么读
+
+经颅单次照射组的水迷宫找台表现优于对照（图 2D，组效应 p = 0.018）。48 小时的 Iba-1 阳性细胞减少发生在开颅队列（图 3D，照光 21.8 ± 2.3、对照 39.2 ± 4.2 个/200 倍视野，图注 p = 0.03）。 [原文及图 2D–E、图 3D](https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/)
+
+## 对实验设计有什么用
+
+要解释经颅照射的行为变化，应在同一经颅实验组及相应对照中测组织指标，不能借用开颅直照的结果。
+
+[所属导读](../issues/2026-12-24-glial-function.qmd) · [当天推荐](../../notes/daily.html?date=2026-12-24) · [参数卡](../../library/tpbm/khuman-2012-tbi-microglia.qmd) · [对应研究问题](../../research/questions/glial-markers.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/khuman-2012-tbi-microglia.qmd)

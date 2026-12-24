@@ -8085,7 +8085,8 @@
         "tbi-wavelength-dose",
         "penetration",
         "wavelength-pulse",
-        "heat-control"
+        "heat-control",
+        "glial-markers"
       ],
       "measures": [
         "行为",
@@ -8118,6 +8119,14 @@
         "r": {
           "label": "结果 3.2 · 行为测量和组间比较",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-sec-0016"
+        },
+        "glial_f3": {
+          "label": "图 3、4 · 第 3 天及第 6 周 GFAP",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0003"
+        },
+        "glial_f5": {
+          "label": "图 5A–B · 第 3 天 CD11b 与 CD68",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0005"
         }
       },
       "fields": {
@@ -8182,6 +8191,14 @@
         {
           "source": "f2",
           "text": "走梁时两个单波长组均有改善。联合组的改善在文中报告为 42.3%，p = 0.08。"
+        },
+        {
+          "source": "glial_f3",
+          "text": "图 3 与图 4：810 nm 组伤后第 3 天多脑区 GFAP 免疫信号低于损伤组。第 6 周的图 4 未检出 GFAP 组间差异，其图注涉及 660 和/或 810 nm 方案。"
+        },
+        {
+          "source": "glial_f5",
+          "text": "图 5：810 nm 组在伤后第 3 天多脑区 CD11b 荧光低于损伤组，CD68 共染未显示增加。伤组及照光组每组 5 只，未损伤对照 4 只。"
         }
       ],
       "interpretation": "比较波长时，先写清匹配光强的位置，再分开看记忆和运动。联合组把两分钟分给两种波长；解释结果时要保留每种光各自的时间。"
@@ -14787,6 +14804,220 @@
         }
       ],
       "interpretation": "可参考补做流程和出勤日志。若要判断照射处热效应，测量位置与采样时点须单独设计。"
+    },
+    {
+      "id": "khuman-2012-tbi-microglia",
+      "short": "Khuman · 2012",
+      "year": 2012,
+      "title": "Low-Level Laser Light Therapy Improves Cognitive Deficits and Inhibits Microglial Activation after Controlled Cortical Impact in Mice",
+      "title_zh": "小鼠脑外伤后，胶质结果来自哪一组？",
+      "doi": "10.1089/neu.2010.1745",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/",
+      "journal": "Journal of Neurotrauma",
+      "kind": "动物研究",
+      "questions": [
+        "glial-markers"
+      ],
+      "measures": [
+        "水迷宫",
+        "Iba-1 免疫组化",
+        "脑内实测温度"
+      ],
+      "wavelengths": [
+        "800"
+      ],
+      "mode_filter": "未明确",
+      "reading": "PMC 正式发表版全文，2011 年 8 月 18 日原刊上线，2012 年刊期",
+      "sources": {
+        "method": {
+          "label": "Methods · Low-level laser light therapy；表 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=Low-level%20laser%20light%20therapy"
+        },
+        "water": {
+          "label": "图 2D–E · 经颅队列水迷宫",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=In%20the%20transcranial%20LLLT%20groups"
+        },
+        "iba": {
+          "label": "图 3D · 独立开颅组织队列",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=Quantitative%20analyses%20of%20microglial%20activation"
+        },
+        "heat": {
+          "label": "Results 首段 · 分条件脑温",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=All%20mice%20survived%20CCI"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "3 月龄雄性 C57BL/6 小鼠，控制性皮层撞击模型",
+          "source": "method"
+        },
+        "design": {
+          "value": "经颅队列复位骨瓣并缝合头皮；开颅直照另有独立对照",
+          "source": "method"
+        },
+        "wavelength": {
+          "value": "800 nm 激光",
+          "source": "method"
+        },
+        "mode": {
+          "value": "原文未注明连续或脉冲",
+          "source": "method"
+        },
+        "target": {
+          "value": "经颅方案照头顶部剃毛头皮；开颅直照覆盖暴露损伤及对侧骨面，分开读",
+          "source": "method"
+        },
+        "spot": {
+          "value": "表 1 报告 1.3 cm²，方法写束面积 1.32 cm²",
+          "source": "method"
+        },
+        "irradiance": {
+          "value": "经颅 500 mW/cm²，表 1 的平均功率 0.65 W",
+          "source": "method"
+        },
+        "duration": {
+          "value": "经颅每次 120 秒",
+          "source": "method"
+        },
+        "dose": {
+          "value": "经颅每次 60 J/cm²，按入射照射条件记录",
+          "source": "method"
+        },
+        "timing": {
+          "value": "单次：伤后 60–80 分或 4 小时。重复组：伤后 60–80 分开始，每日一次，连续 7 天",
+          "source": "method"
+        },
+        "control": {
+          "value": "同手术条件损伤后不照光，比较需保持骨瓣及头皮条件一致",
+          "source": "method"
+        },
+        "readout": {
+          "value": "经颅：水迷宫；开颅 60 J/cm² 组：48 小时 Iba-1 阳性细胞",
+          "source": "iba"
+        }
+      },
+      "results": [
+        {
+          "source": "water",
+          "text": "经颅 60–80 分钟单次照射组对同条件损伤无光组：找台时间组效应 p = 0.018，撤台回忆 p = 0.021。"
+        },
+        {
+          "source": "iba",
+          "text": "独立开颅队列 60 J/cm² 对损伤不照光：48 小时 Iba-1 阳性细胞 21.8 ± 2.3 对 39.2 ± 4.2 个/200 倍视野，每组 4 只，图注 p = 0.03。"
+        },
+        {
+          "source": "heat",
+          "text": "用插入左顶叶皮层下的探头测温，两分钟内经颅 60 J/cm² 升温 1.8 ± 0.1 °C，开颅同标称剂量升温 2.5 ± 0.4 °C。"
+        }
+      ],
+      "interpretation": "要解释经颅照射的行为变化，应在同一经颅实验组及相应对照中测组织指标，不能借用开颅直照的结果。"
+    },
+    {
+      "id": "liu-2023-diabetic-microglial-response",
+      "short": "Liu · 2023",
+      "year": 2023,
+      "title": "Transcranial photobiomodulation improves insulin therapy in diabetic microglial reactivity and the brain drainage system",
+      "title_zh": "用活体成像，看小胶质怎样响应损伤",
+      "doi": "10.1038/s42003-023-05630-3",
+      "fulltext": "https://www.nature.com/articles/s42003-023-05630-3",
+      "journal": "Communications Biology",
+      "kind": "动物研究",
+      "questions": [
+        "glial-markers"
+      ],
+      "measures": [
+        "细胞形态",
+        "双光子动态成像",
+        "皮层表面实测温度"
+      ],
+      "wavelengths": [
+        "1267"
+      ],
+      "mode_filter": "未明确",
+      "reading": "正式版全文及补图说明，2023 年 12 月 8 日上线",
+      "sources": {
+        "method": {
+          "label": "Methods · tPBM treatment；补图 2、12",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area"
+        },
+        "shape": {
+          "label": "图 3H · 突起占据面积",
+          "url": "https://www.nature.com/articles/s42003-023-05630-3/figures/3"
+        },
+        "react": {
+          "label": "图 4C–E · 突起延伸与聚集",
+          "url": "https://www.nature.com/articles/s42003-023-05630-3/figures/4"
+        },
+        "heat": {
+          "label": "补图 7；Methods · Measurement of cortical temperature changes during tPBM",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20results%20showed%20that%20the%20temperature%20on%20the%20cortex%20surface"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "实验性 1 型糖尿病小鼠；形态和反应性另设健康对照",
+          "source": "method"
+        },
+        "design": {
+          "value": "未处理、仅胰岛素、仅经颅照光、胰岛素加经颅照光；另有健康照光测试",
+          "source": "method"
+        },
+        "wavelength": {
+          "value": "1267 nm 激光二极管",
+          "source": "method"
+        },
+        "mode": {
+          "value": "分钟级间歇。单个点亮段的光学调制未明确",
+          "source": "method"
+        },
+        "target": {
+          "value": "剃毛头皮上矢状窦投影区",
+          "source": "method"
+        },
+        "spot": {
+          "value": "原报光束直径 5 mm",
+          "source": "method"
+        },
+        "irradiance": {
+          "value": "该方法段未直接给出辐照度数值或峰值、平均口径",
+          "source": "method"
+        },
+        "duration": {
+          "value": "一次总历时 61 分钟，照射区段 17 分钟，暂停 5 分钟",
+          "source": "method"
+        },
+        "dose": {
+          "value": "方法列出入射剂量 32 J/cm²，保留作者口径，不当作脑内剂量",
+          "source": "method"
+        },
+        "timing": {
+          "value": "发病第 2 周时开始干预并持续 7 天；第 3 周分析",
+          "source": "method"
+        },
+        "control": {
+          "value": "未处理糖尿病同期组和单用胰岛素组等；光照对照细节以方法与补图为准",
+          "source": "method"
+        },
+        "readout": {
+          "value": "小胶质突起覆盖面积、趋向受损血管的延伸与聚集",
+          "source": "react"
+        }
+      },
+      "results": [
+        {
+          "source": "shape",
+          "text": "图 3H：联合组的小胶质突起占据面积是单用胰岛素组的 1.36 倍，p 低于 0.001。"
+        },
+        {
+          "source": "react",
+          "text": "图 4C–E：联合组与单用胰岛素组间的延伸速度差异未达显著（p = 0.952），联合组损伤周围突起聚集更多。"
+        },
+        {
+          "source": "heat",
+          "text": "补图 7：健康对照测温子实验皮层表面约上升 0.4 °C，不能当作糖尿病联合组测温结果。"
+        }
+      ],
+      "interpretation": "同时预设形态、聚集量和反应速度，可检验哪些功能随形态改变。"
     }
   ]
 }

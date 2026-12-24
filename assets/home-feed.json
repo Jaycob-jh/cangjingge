@@ -1,17 +1,17 @@
 {
   "issues": [
     {
+      "title": "照光后胶质标记变了，怎么判断细胞功能真的变了？",
+      "date": "2026-12-24",
+      "slug": "2026-12-24-glial-function"
+    },
+    {
       "title": "照光后更快找到平台，是记住了位置，还是换了搜索策略？",
       "date": "2026-12-23",
       "slug": "2026-12-23-spatial-memory-strategy"
-    },
-    {
-      "title": "戴同样的头盔，怎么测出经颅光刺激对认知有没有帮助？",
-      "date": "2026-12-23",
-      "slug": "2026-12-23-pi-monteiro-sham"
     }
   ],
-  "papers": 2760,
-  "studies": 143,
+  "papers": 2761,
+  "studies": 145,
   "parameters": 330
 }

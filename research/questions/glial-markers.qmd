@@ -32,6 +32,42 @@ CA1 的 GFAP 阳性细胞面积估计为 80.55 ± 7.69 μm²（PTZ）与 38.64 �
 
 [研究参数与结果](../../library/tpbm/kazmi-2026-migraine.qmd) · [图 6A–C｜TNC miR-155、p-NF-κB 与 IL-1β](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675831/#fig-0006)
 
+### Khuman · 2012：小鼠脑外伤后，胶质结果来自哪一组？
+
+经颅 60–80 分钟单次照射组对同条件损伤无光组：找台时间组效应 p = 0.018，撤台回忆 p = 0.021。
+
+[研究参数与结果](../../library/tpbm/khuman-2012-tbi-microglia.qmd) · [图 2D–E · 经颅队列水迷宫](https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=In%20the%20transcranial%20LLLT%20groups)
+
+### Khuman · 2012：小鼠脑外伤后，胶质结果来自哪一组？
+
+独立开颅队列 60 J/cm² 对损伤不照光：48 小时 Iba-1 阳性细胞 21.8 ± 2.3 对 39.2 ± 4.2 个/200 倍视野，每组 4 只，图注 p = 0.03。
+
+[研究参数与结果](../../library/tpbm/khuman-2012-tbi-microglia.qmd) · [图 3D · 独立开颅组织队列](https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=Quantitative%20analyses%20of%20microglial%20activation)
+
+### Liu · 2023：用活体成像，看小胶质怎样响应损伤
+
+图 3H：联合组的小胶质突起占据面积是单用胰岛素组的 1.36 倍，p 低于 0.001。
+
+[研究参数与结果](../../library/tpbm/liu-2023-diabetic-microglial-response.qmd) · [图 3H · 突起占据面积](https://www.nature.com/articles/s42003-023-05630-3/figures/3)
+
+### Liu · 2023：用活体成像，看小胶质怎样响应损伤
+
+图 4C–E：联合组与单用胰岛素组间的延伸速度差异未达显著（p = 0.952），联合组损伤周围突起聚集更多。
+
+[研究参数与结果](../../library/tpbm/liu-2023-diabetic-microglial-response.qmd) · [图 4C–E · 突起延伸与聚集](https://www.nature.com/articles/s42003-023-05630-3/figures/4)
+
+### Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？
+
+图 3 与图 4：810 nm 组伤后第 3 天多脑区 GFAP 免疫信号低于损伤组。第 6 周的图 4 未检出 GFAP 组间差异，其图注涉及 660 和/或 810 nm 方案。
+
+[研究参数与结果](../../library/tpbm/stevens-2024-transmitted-dose.qmd) · [图 3、4 · 第 3 天及第 6 周 GFAP](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0003)
+
+### Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？
+
+图 5：810 nm 组在伤后第 3 天多脑区 CD11b 荧光低于损伤组，CD68 共染未显示增加。伤组及照光组每组 5 只，未损伤对照 4 只。
+
+[研究参数与结果](../../library/tpbm/stevens-2024-transmitted-dose.qmd) · [图 5A–B · 第 3 天 CD11b 与 CD68](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0005)
+
 ## 做实验时看什么
 
 - 组织量化以动物为单位，嵌套统计区分切片和细胞。
@@ -43,5 +79,8 @@ CA1 的 GFAP 阳性细胞面积估计为 80.55 ± 7.69 μm²（PTZ）与 38.64 �
 - [Yang · 2018：Yang 2018｜梗死周围染色变淡，怎样核对炎症？](../../library/tpbm/yang-2018-stroke-glia.qmd)
 - [Tsai · 2022：Tsai 2022｜从一只大鼠量了很多细胞，证据有多强？](../../library/tpbm/tsai-2022-seizure-glia.qmd)
 - [Kazmi · 2026：偏头痛小鼠照光或用药后，避光行为怎样变化？](../../library/tpbm/kazmi-2026-migraine.qmd)
+- [Khuman · 2012：小鼠脑外伤后，胶质结果来自哪一组？](../../library/tpbm/khuman-2012-tbi-microglia.qmd)
+- [Liu · 2023：用活体成像，看小胶质怎样响应损伤](../../library/tpbm/liu-2023-diabetic-microglial-response.qmd)
+- [Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？](../../library/tpbm/stevens-2024-transmitted-dose.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

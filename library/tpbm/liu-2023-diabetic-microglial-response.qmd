@@ -1,0 +1,58 @@
+---
+title: "用活体成像，看小胶质怎样响应损伤"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Liu · 2023 · 动物研究**
+
+Transcranial photobiomodulation improves insulin therapy in diabetic microglial reactivity and the brain drainage system
+
+*Communications Biology* · [DOI: 10.1038/s42003-023-05630-3](https://doi.org/10.1038/s42003-023-05630-3) · [阅读全文](https://www.nature.com/articles/s42003-023-05630-3)
+
+阅读范围：正式版全文及补图说明，2023 年 12 月 8 日上线。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=liu-2023-diabetic-microglial-response){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>实验性 1 型糖尿病小鼠；形态和反应性另设健康对照<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area" target="_blank" rel="noopener">Methods · tPBM treatment；补图 2、12</a></dd></div>
+<div><dt>研究设计</dt><dd>未处理、仅胰岛素、仅经颅照光、胰岛素加经颅照光；另有健康照光测试<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area" target="_blank" rel="noopener">Methods · tPBM treatment；补图 2、12</a></dd></div>
+<div><dt>波长</dt><dd>1267 nm 激光二极管<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area" target="_blank" rel="noopener">Methods · tPBM treatment；补图 2、12</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>分钟级间歇。单个点亮段的光学调制未明确<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area" target="_blank" rel="noopener">Methods · tPBM treatment；补图 2、12</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛头皮上矢状窦投影区<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area" target="_blank" rel="noopener">Methods · tPBM treatment；补图 2、12</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>该方法段未直接给出辐照度数值或峰值、平均口径<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area" target="_blank" rel="noopener">Methods · tPBM treatment；补图 2、12</a></dd></div>
+<div><dt>光斑</dt><dd>原报光束直径 5 mm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area" target="_blank" rel="noopener">Methods · tPBM treatment；补图 2、12</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>一次总历时 61 分钟，照射区段 17 分钟，暂停 5 分钟<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area" target="_blank" rel="noopener">Methods · tPBM treatment；补图 2、12</a></dd></div>
+<div><dt>剂量</dt><dd>方法列出入射剂量 32 J/cm²，保留作者口径，不当作脑内剂量<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area" target="_blank" rel="noopener">Methods · tPBM treatment；补图 2、12</a></dd></div>
+<div><dt>对照怎么做</dt><dd>未处理糖尿病同期组和单用胰岛素组等；光照对照细节以方法与补图为准<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area" target="_blank" rel="noopener">Methods · tPBM treatment；补图 2、12</a></dd></div>
+<div><dt>观察指标</dt><dd>小胶质突起覆盖面积、趋向受损血管的延伸与聚集<br><a href="https://www.nature.com/articles/s42003-023-05630-3/figures/4" target="_blank" rel="noopener">图 4C–E · 突起延伸与聚集</a></dd></div>
+<div><dt>测量时间</dt><dd>发病第 2 周时开始干预并持续 7 天；第 3 周分析<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20sagittal%20sinus%20area" target="_blank" rel="noopener">Methods · tPBM treatment；补图 2、12</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 3H：联合组的小胶质突起占据面积是单用胰岛素组的 1.36 倍，p 低于 0.001。（[图 3H · 突起占据面积](https://www.nature.com/articles/s42003-023-05630-3/figures/3)）
+- 图 4C–E：联合组与单用胰岛素组间的延伸速度差异未达显著（p = 0.952），联合组损伤周围突起聚集更多。（[图 4C–E · 突起延伸与聚集](https://www.nature.com/articles/s42003-023-05630-3/figures/4)）
+- 补图 7：健康对照测温子实验皮层表面约上升 0.4 °C，不能当作糖尿病联合组测温结果。（[补图 7；Methods · Measurement of cortical temperature changes during tPBM](https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=The%20results%20showed%20that%20the%20temperature%20on%20the%20cortex%20surface)）
+
+## 对实验设计有什么用
+
+同时预设形态、聚集量和反应速度，可检验哪些功能随形态改变。
+
+## 接着读
+
+- [照光后胶质标记变了，怎样验证神经炎症？](../../research/questions/glial-markers.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="liu-2023-diabetic-microglial-response"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

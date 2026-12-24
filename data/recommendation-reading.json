@@ -264,5 +264,98 @@
     ],
     "locator": "表 5、图 2 与脑电校正结果",
     "scope": "原推送未注明 · 本次核对公开正文结果"
+  },
+  "2026-12-24|doi:10.1002/btm2.10727": {
+    "evidence": [
+      {
+        "label": "图 3｜急性期 GFAP",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0003"
+      },
+      {
+        "label": "图 4｜第 6 周 GFAP",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0004"
+      },
+      {
+        "label": "图 5｜CD11b 与 CD68",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883100/#btm210727-fig-0005"
+      }
+    ],
+    "locator": "图 3｜急性期 GFAP、图 4｜第 6 周 GFAP、图 5｜CD11b 与 CD68",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-12-24|doi:10.1016/j.bbi.2015.12.018": {
+    "evidence": [
+      {
+        "label": "接收稿图 2–3、结果 §3.4–3.5",
+        "url": "https://www.academia.edu/102462489/Intrinsic_functional_connectivity_of_insular_cortex_and_symptoms_of_sickness_during_acute_experimental_inflammation"
+      },
+      {
+        "label": "作者公开统计图",
+        "url": "https://neurovault.org/collections/807/"
+      }
+    ],
+    "locator": "接收稿图 2–3、结果 §3.4–3.5、作者公开统计图",
+    "scope": "接收稿全文及作者公开统计图",
+    "section": "question"
+  },
+  "2026-12-24|doi:10.1016/j.josat.2026.210181": {
+    "scope": "原推送未注明 · 本次核对公开摘要",
+    "section": "digest"
+  },
+  "2026-12-24|doi:10.1038/s42003-023-05630-3": {
+    "evidence": [
+      {
+        "label": "图 3H｜细胞形态",
+        "url": "https://www.nature.com/articles/s42003-023-05630-3/figures/3"
+      },
+      {
+        "label": "图 4C–E｜突起动态",
+        "url": "https://www.nature.com/articles/s42003-023-05630-3/figures/4"
+      }
+    ],
+    "locator": "图 3H｜细胞形态、图 4C–E｜突起动态",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-12-24|doi:10.1089/neu.2010.1745": {
+    "evidence": [
+      {
+        "label": "图 2D｜经颅组水迷宫",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=In%20the%20transcranial%20LLLT%20groups"
+      },
+      {
+        "label": "图 3D｜开颅组 Iba-1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261787/#:~:text=Quantitative%20analyses%20of%20microglial%20activation"
+      }
+    ],
+    "locator": "图 2D｜经颅组水迷宫、图 3D｜开颅组 Iba-1",
+    "scope": "全文阅读",
+    "section": "question"
+  },
+  "2026-12-24|doi:10.1109/tnsre.2026.3766682": {
+    "scope": "摘要阅读"
+  },
+  "2026-12-24|doi:10.3389/fneur.2026.1977043": {
+    "evidence": [
+      {
+        "label": "表 2｜基线校正后的 MoCA 总分",
+        "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1977043/full#:~:text=Post-intervention%20between-group%20comparisons"
+      }
+    ],
+    "locator": "表 2｜基线校正后的 MoCA 总分",
+    "scope": "原推送未注明 · 本次核对公开正文",
+    "section": "digest"
+  },
+  "2026-12-24|doi:10.3389/fnins.2026.2019384": {
+    "evidence": [
+      {
+        "label": "表 6｜最低报告清单",
+        "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.2019384/full#:~:text=Practical%20minimum-reporting%20checklist"
+      }
+    ],
+    "locator": "表 6｜最低报告清单",
+    "scope": "原推送未注明 · 本次核对公开正文",
+    "section": "digest"
   }
 }

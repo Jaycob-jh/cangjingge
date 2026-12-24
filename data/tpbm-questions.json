@@ -2577,7 +2577,10 @@
     "studies": [
       "yang-2018-stroke-glia",
       "tsai-2022-seizure-glia",
-      "kazmi-2026-migraine"
+      "kazmi-2026-migraine",
+      "khuman-2012-tbi-microglia",
+      "liu-2023-diabetic-microglial-response",
+      "stevens-2024-transmitted-dose"
     ],
     "evidence": [
       {
@@ -2602,6 +2605,54 @@
         "text": "图 6：单光组较模型组的 miR-155 与 p-NF-κB 下降。IL-1β 的显著下降见于联合用药组；数据来自组织匀浆。",
         "sources": [
           "inflammation"
+        ]
+      },
+      {
+        "study": "khuman-2012-tbi-microglia",
+        "heading": "小鼠脑外伤后，胶质结果来自哪一组？",
+        "text": "经颅 60–80 分钟单次照射组对同条件损伤无光组：找台时间组效应 p = 0.018，撤台回忆 p = 0.021。",
+        "sources": [
+          "water"
+        ]
+      },
+      {
+        "study": "khuman-2012-tbi-microglia",
+        "heading": "小鼠脑外伤后，胶质结果来自哪一组？",
+        "text": "独立开颅队列 60 J/cm² 对损伤不照光：48 小时 Iba-1 阳性细胞 21.8 ± 2.3 对 39.2 ± 4.2 个/200 倍视野，每组 4 只，图注 p = 0.03。",
+        "sources": [
+          "iba"
+        ]
+      },
+      {
+        "study": "liu-2023-diabetic-microglial-response",
+        "heading": "用活体成像，看小胶质怎样响应损伤",
+        "text": "图 3H：联合组的小胶质突起占据面积是单用胰岛素组的 1.36 倍，p 低于 0.001。",
+        "sources": [
+          "shape"
+        ]
+      },
+      {
+        "study": "liu-2023-diabetic-microglial-response",
+        "heading": "用活体成像，看小胶质怎样响应损伤",
+        "text": "图 4C–E：联合组与单用胰岛素组间的延伸速度差异未达显著（p = 0.952），联合组损伤周围突起聚集更多。",
+        "sources": [
+          "react"
+        ]
+      },
+      {
+        "study": "stevens-2024-transmitted-dose",
+        "heading": "先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？",
+        "text": "图 3 与图 4：810 nm 组伤后第 3 天多脑区 GFAP 免疫信号低于损伤组。第 6 周的图 4 未检出 GFAP 组间差异，其图注涉及 660 和/或 810 nm 方案。",
+        "sources": [
+          "glial_f3"
+        ]
+      },
+      {
+        "study": "stevens-2024-transmitted-dose",
+        "heading": "先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？",
+        "text": "图 5：810 nm 组在伤后第 3 天多脑区 CD11b 荧光低于损伤组，CD68 共染未显示增加。伤组及照光组每组 5 只，未损伤对照 4 只。",
+        "sources": [
+          "glial_f5"
         ]
       }
     ],

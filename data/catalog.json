@@ -82401,6 +82401,38 @@
       ],
       "reading_status": "全文已读",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13541281/"
+    },
+    {
+      "id": "paper-6cb607b0b864a552",
+      "title": "Intrinsic functional connectivity of insular cortex and symptoms of sickness during acute experimental inflammation",
+      "authors": [
+        "Lekander M",
+        "Karshikoff B",
+        "Johansson E",
+        "Soop A",
+        "Fransson P",
+        "Lundström JN",
+        "Andreasson A",
+        "Ingvar M",
+        "Petrovic P",
+        "Axelsson J",
+        "Nilsonne G"
+      ],
+      "doi": "10.1016/j.bbi.2015.12.018",
+      "pmid": "26732827",
+      "year": 2016,
+      "journal": "Brain, Behavior, and Immunity",
+      "volume": "56",
+      "issue": "",
+      "pages": "34-41",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05",
+        "04.01"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0889159115300805"
     }
   ]
 }

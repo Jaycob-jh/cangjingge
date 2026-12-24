@@ -1,0 +1,25 @@
+---
+title: "用活体成像，看小胶质怎样响应损伤"
+date: 2026-12-24
+doi: "10.1038/s42003-023-05630-3"
+categories: [经颅光刺激]
+subtitle: "原文发表于 2023 年"
+---
+
+**英文题名**　Transcranial photobiomodulation improves insulin therapy in diabetic microglial reactivity and the brain drainage system
+
+**阅读范围**　正式版全文及补图说明，2023 年 12 月 8 日上线。PMID 38066234。
+
+## 怎么做
+
+在 1 型糖尿病小鼠中比较未处理、胰岛素、1267 nm 经颅照射及联合处理。用双光子成像跟踪小胶质突起对局部血管损伤的反应。
+
+## 结果怎么读
+
+相较单用胰岛素，联合组的小胶质突起面积为 1.36 倍（图 3H，p 低于 0.001）。损伤附近的突起聚集也增加，但突起向损伤处延伸的速度未检出组间差异（图 4C–E，速度 p = 0.952）。 [原文及图 3H、图 4C–E](https://www.nature.com/articles/s42003-023-05630-3)
+
+## 对实验设计有什么用
+
+同时预设形态、聚集量和反应速度，可检验哪些功能随形态改变。
+
+[所属导读](../issues/2026-12-24-glial-function.qmd) · [当天推荐](../../notes/daily.html?date=2026-12-24) · [参数卡](../../library/tpbm/liu-2023-diabetic-microglial-response.qmd) · [对应研究问题](../../research/questions/glial-markers.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [补充数据入口](https://pmc.ncbi.nlm.nih.gov/articles/PMC10709608/#:~:text=Supplementary%20Information) · [编辑源文件](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/liu-2023-diabetic-microglial-response.qmd)
