@@ -1,9 +1,10 @@
+import {intent,thermal,heatKeys} from './search-intent.mjs';
 import {scopeOptions,entryScopeMatches,parseScopeQuery,maskScopeLanguage,scopedCardHints} from './parameter-scope.mjs?v=20261202-wavelength';
 import {common,range,splitTimingConditions,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings,excludesThermometry} from './tpbm-query.mjs?v=20261212';
 import {parameterExclusion,parseCourseQuery,sourceURL,courseNumeric,courseSelectors,courseKeys} from './tpbm-course.mjs?v=20261202-wavelength';
-const fields={subject:'Subject_Type',health:'Health_Status',mode:'Light_Mode',control:'Control_Type',temperature:'Temperature_Measured',target:'Target',wave:'Wavelength_nm',power:'Power_mW',irradiance:'Irradiance_mW_cm2',dose:'Fluence_J_cm2',duration:'Duration_min',frequency:'Pulse_Frequency_Hz',duty:'Duty_Cycle_pct',spot:'Spot_Area_cm2',sessions:'Total_Sessions'};
+export const fields={meanSessions:'Completed_Sessions_Mean',completers:'Completers_N',excludeAnimal:'Subject_Type',sham:'Control_Type',subject:'Subject_Type',health:'Health_Status',mode:'Light_Mode',control:'Control_Type',temperature:'Temperature_Measured',target:'Target',wave:'Wavelength_nm',power:'Power_mW',irradiance:'Irradiance_mW_cm2',dose:'Fluence_J_cm2',duration:'Duration_min',frequency:'Pulse_Frequency_Hz',duty:'Duty_Cycle_pct',spot:'Spot_Area_cm2',sessions:'Total_Sessions'};
 Object.assign(fields,Object.fromEntries([...Object.entries(courseNumeric),...Object.entries(courseSelectors)].map(([k,v])=>[k,v[1]])));
-const numeric=new Set(['wave','power','irradiance','dose','duration','frequency','duty','spot','sessions',...Object.keys(courseNumeric)]);
+const numeric=new Set(['year','meanSessions','completers','wave','power','irradiance','dose','duration','frequency','duty','spot','sessions',...Object.keys(courseNumeric)]);
 const concepts=[
  [/步态|步速|步行|gait|walking/i,/步态|步速|步行|gait|walking/i],
  [/站立平衡|平衡|姿势稳定|postur|balance/i,/平衡|稳定极限|姿势稳定|postur|balance/i],
@@ -32,7 +33,7 @@ function remainder(question,filters){
  if(filters.target)rest=rest.replace(filters.target,'');
  for(const[q]of concepts)rest=rest.replace(new RegExp(q.source,'gi'),'');
  rest=rest.replace(/(?:至少|不低于|大于等于|不小于|超过|大于|不超过|至多|最多|不高于|小于等于|低于|小于|>=|<=|≥|≤|>|<)?\s*\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?\s*(?:mW|毫瓦|W|纳米|nm|cm[²2]|平方厘米|J|焦耳|分钟|min|秒|s|Hz|赫兹|%|次)(?:\s*\/\s*(?:cm[²2]|平方厘米))?/gi,'');
- rest=rest.replace(/健康人|被试|受试者|志愿者|照射|经颅光生物调节|经颅光刺激|光生物调节|光刺激|tPBM|PBM|人体|人脑|人类|健康|成人|患者|疾病|动物|小鼠|大鼠|离体(?:组织)?|ex[ ]+vivo|细胞|仿真|模拟|human|animal|mouse|rat|healthy|脉冲频率|占空比|辐照度|能量密度|照射时间|光斑|波长|剂量|功率|时间|累计|点亮|运行|表面|头皮|脑内|估算|估计|实测|到脑|每次|疗程|连续光|连续波|脉冲光|脉冲|假刺激|热对照|无处理|无对照|实测温度|测温|温升|CW|PW|sham|分别|各自|都要|都需|有没有做过|做过|做了|是否有|有无|客观|必须记录|必须|不要求有|不要求|为什么|怎么样|能不能|有没有|能否|有哪些|哪一种|哪种|哪个|多长时间|是否|可以|怎样|怎么|多少|什么|查找|看看|帮我|研究|文献|论文|参数|证据|结果|方面|比较|对比|差别|区别|相比|改善|影响|作用|改变|变化|有效|更好|请|的吗|吗|能|会|有|没有|查|看|做|照|的|与|和|或|后|在|对|中|了/gi,' ');
+ rest=rest.replace(/健康人|被试|受试者|志愿者|照射|经颅光生物调节|经颅光刺激|光生物调节|光刺激|tPBM|PBM|人体|人脑|人类|健康|成人|患者|疾病|动物|小鼠|大鼠|离体(?:组织)?|ex[ ]+vivo|细胞|仿真|模拟|human|animal|mouse|rat|healthy|脉冲频率|占空比|辐照度|能量密度|照射时间|光斑|波长|剂量|功率|时间|累计|点亮|运行|表面|头皮|脑内|估算|估计|实测温度|实测|到脑|每次|疗程|连续光|连续波|脉冲光|脉冲|假刺激|热对照|无处理|无对照|实测温度|测温|温升|CW|PW|sham|分别|各自|都要|都需|有没有做过|做过|做了|是否有|有无|客观|必须记录|必须|不要求有|不要求|为什么|怎么样|能不能|有没有|能否|有哪些|哪一种|哪种|哪个|多长时间|是否|可以|怎样|怎么|多少|什么|查找|看看|帮我|研究|文献|论文|参数|证据|结果|方面|比较|对比|差别|区别|相比|改善|影响|作用|改变|变化|有效|更好|请|的吗|吗|能|会|有|没有|查|看|做|照|的|与|和|或|后|在|对|中|了/gi,' ');
  return rest.replace(/[\p{P}\p{S}]+/gu,' ').trim();
 }
 function scientificText(study){return [study.title,study.title_zh,study.kind,study.reading,...Object.values(study.fields).map(f=>f.value),...study.results.map(r=>r.text),study.interpretation].join(' ');}
@@ -63,12 +64,13 @@ function explicitParameterPair(question){
 }
 
 export function parseEvidenceQuestion(question,corpus=''){
+ const semantics=intent(question);question=semantics.text;
  const {searchable,conditions} = splitTimingConditions(question);
  question=normalizeQueryText(searchable);
  const unsupportedExclusion=/不要(?!求)|排除|不含|除了|非连续|非脉冲/.test(question)||excludesThermometry(question);
  const course=parseCourseQuery(question),unsupportedSchedule=course.errors.length>0;
  const explicitPair=explicitParameterPair(course.masked);
- const filters=common(question.replace(/细胞机制/g,'机制')),warnings=queryWarnings(question),required=concepts.filter(([q])=>q.test(question));
+ const filters=Object.assign(common(question.replace(/细胞机制/g,'机制')),semantics.extra),warnings=queryWarnings(question),required=concepts.filter(([q])=>q.test(question));
  const scoped=parseScopeQuery(question);
  let variants=[{...filters}], ambiguous=scoped.errors.length>0, masked=course.masked;
  if(scoped.errors.length)warnings.push(...scoped.errors);
@@ -114,6 +116,7 @@ export function parseEvidenceQuestion(question,corpus=''){
  }
  variants=[...new Map(variants.map(v=>[JSON.stringify(v),v])).values()];
  if(variants.length>9)ambiguous=true;
+ if(filters.excludeAnimal&&filters.subject==='Animal'||filters.sham==='no'&&filters.control==='Sham')ambiguous=true;
  const tokens=words(remainder(masked,filters));const literals=[],unknown=[...conditions];
  const normalized=normalizeText(corpus);
  for(const token of tokens){if(!/^\d+$/.test(token)&&token!=='年'&&normalized.includes(normalizeText(token)))literals.push(token);else unknown.push(token);}
@@ -122,7 +125,7 @@ export function parseEvidenceQuestion(question,corpus=''){
  if(ambiguous)unknown.push('请逐套写清参数组合，如「1064 nm 8 分钟和 810 nm 20 分钟」');
  if(/哪个更有效|哪种更有效/.test(question))warnings.push('列出研究证据，不根据不同实验直接评选最优方案。');
  if(unknown.length)warnings.push('尚未识别这些限定：'+unknown.join('、')+'。请改写或使用参数筛选；本次不返回可能忽略限定的答案。');
- return {filters,variants,warnings,required,timingConditions:conditions,ambiguous,unsupportedExclusion,unsupportedSchedule,literals:[...new Set(literals)],unknown};
+ return {frequency_hz:filters.frequency?Number(filters.frequency):undefined,year:filters.year?Number(filters.year):undefined,excludeAnimal:filters.excludeAnimal==='yes',sham:filters.sham==='no'?false:filters.control==='Sham'?true:undefined,filters,variants,warnings,required,timingConditions:conditions,ambiguous,unsupportedExclusion,unsupportedSchedule,literals:[...new Set(literals)],unknown};
 }
 export function restoreParameterRows(index,keys){
  const wanted=new Set(keys.slice(0,50)),rows=[];
@@ -149,7 +152,7 @@ function documentEntryClue(paper,key,value){
  return null;
 }
 function documentParameterClues(study,indexPaper,variant){
- if(Object.keys(variant).some(k=>courseKeys.has(k)))return null;
+ if(Object.keys(variant).some(k=>courseKeys.has(k)||['excludeAnimal','sham','meanSessions','completers','year'].includes(k)))return null;
  const clues=[];
  const fieldNames={wave:'wavelength',frequency:'mode',mode:'mode',duty:'mode',power:'irradiance',irradiance:'irradiance',dose:'dose',duration:'duration',spot:'spot',sessions:'duration',target:'target',control:'control',subject:'population',health:'population'};
  const units={wave:['nm|纳米',1],frequency:['Hz|赫兹',1],duty:['%',1],power:['mW(?!\\s*/)',1],irradiance:['mW\\s*/\\s*cm[²2]',1],dose:['J\\s*/\\s*cm[²2]',1],duration:['分钟|min',1],spot:['cm[²2]',1],sessions:['次',1]};
@@ -172,11 +175,15 @@ function documentParameterClues(study,indexPaper,variant){
  }
  return clues.length?clues:null;
 }
-export function rowMatches(paper,entries,filters){
+export function rowMatches(paper,entries,filters,group=''){
  const requested=new Set(Object.keys(filters).filter(k=>!Object.hasOwn(scopeOptions,k)));
  for(const[key,spec]of Object.entries(scopeOptions))if(filters[key])requested.add(spec.quantity);
  return [...requested].every(key=>{
   const filter=filters[key];
+  if(key==='year')return String(paper.year)===String(filter);
+  if(key==='temperature')return !!thermal(entries,group)[heatKeys[filter]];
+  if(key==='excludeAnimal')return entries.some(e=>e.field==='Subject_Type'&&/^(Human|Cell|Cadaver|Simulation|Ex_Vivo)$/.test(e.value))&&!entries.some(e=>e.field==='Subject_Type'&&e.value==='Animal');
+  if(key==='sham')return entries.some(e=>e.field==='Control_Type'&&/^(None|No_Treatment|No_Sham)$/.test(e.value))&&!Object.values(paper.groups||{row:entries}).flat().some(e=>e.field==='Sham_Method'||e.value==='Sham');
   if(key==='paper'){
    if(/^\d{7,9}$/.test(filter))return String(paper.id)===filter;
    if(/^10\.\d{4,9}\//.test(filter))return doi(paper.doi)===doi(filter);
@@ -237,9 +244,9 @@ export function retrieveEvidence(index,studyIndex,question){
   if(!matchesConcept(text,study))continue;
   for(const[group,entries]of Object.entries(paper.groups)){
    const checked=entries.filter(e=>!e.pending&&!e.source_review_required);
-   const matching=variants.filter(v=>rowMatches(paper,checked,v));
+   const matching=variants.filter(v=>rowMatches(paper,checked,v,group));
    if(hasConditions&&matching.length&&checked.length)groups.push({paper,group,entries:checked,variants:matching});
-   const pendingMatches=variants.filter(v=>rowMatches(paper,entries,v));
+   const pendingMatches=variants.filter(v=>rowMatches(paper,entries,v,group));
    if(hasConditions&&entries.some(e=>e.pending||e.source_review_required)&&pendingMatches.length)pending.push({paper,group,entries:entries.filter(e=>e.pending||e.source_review_required),variants:pendingMatches});
   }
  }

@@ -1,5 +1,84 @@
 // Chinese UI text | English UI text
-const labels=new Map(`快速检索 · ⌘K|Quick search · ⌘K
+const labels=new Map(`赵晨光|Chenguang Zhao
+李智林|Zhilin Li
+贾海|Hai Jia
+照光后更快找到平台，是记住了位置，还是换了搜索策略？|Faster platform finding after light exposure: spatial memory or a different search strategy?
+表面肌电|Surface EMG
+持续注意|Sustained attention
+代谢|Metabolism
+动物生存|Animal survival
+动物行为|Animal behavior
+耳温|Ear temperature
+工作记忆|Working memory
+海马 ATP|Hippocampal ATP
+焦虑样行为|Anxiety-like behavior
+渴求量表|Craving scale
+空间行为|Spatial behavior
+离体透射率|Ex vivo transmittance
+淋巴示踪|Lymphatic tracing
+脑内实测温度|Measured brain temperature
+脑与垂体组织学|Brain and pituitary histology
+脑组织可溶性 Aβ|Soluble Aβ in brain tissue
+皮层表面实测温度|Measured cortical surface temperature
+皮层组织学|Cortical histology
+疲劳量表|Fatigue scale
+强迫游泳|Forced swimming
+情绪量表|Mood scale
+认知量表|Cognitive scale
+认知灵活性|Cognitive flexibility
+手部灵巧度|Manual dexterity
+双光子动态成像|Time-lapse two-photon imaging
+水迷宫|Water maze
+睡眠 EEG|Sleep EEG
+探测试次|Probe trial
+头皮测温|Scalp thermometry
+围手术期|Perioperative period
+细胞形态|Cell morphology
+心率变异性|Heart rate variability
+嗅觉|Olfaction
+血液学|Hematology
+游速|Swimming speed
+运动量表|Motor scale
+运动耐量|Exercise tolerance
+肢内协调|Intralimb coordination
+姿势稳定性|Postural stability
+卒中康复|Stroke rehabilitation
+组织测温|Tissue thermometry
+组织光传输|Light propagation in tissue
+Iba-1 免疫组化|Iba-1 immunohistochemistry
+连续与脉冲|Continuous and pulsed light
+快速检索 · Ctrl+K|Quick search · Ctrl+K
+提及测温|Temperature mentioned
+实际测温|Measured temperature
+报告温升数值|Temperature change reported
+组别、部位和时间明确|Group, location and time reported
+温度匹配热对照|Temperature-matched control
+排除动物|Exclude animals
+非动物（已明确对象）|Known non-animal population
+排除假刺激|Exclude sham
+明确无假刺激|Confirmed no sham
+平均完成次数|Mean completed sessions
+完成者人数|Number of completers
+发表年份|Publication year
+测温|Temperature
+实验阶段|Experiment stage
+计划实验方案|Planned experiment
+已实施实验|Completed experiment
+波形|Waveform
+未指定|Not specified
+连续光 CW|Continuous wave (CW)
+矩形脉冲|Rectangular pulses
+正弦或其他波形|Sinusoidal or other waveform
+峰值功率（仅矩形脉冲）|Peak power (rectangular pulses only)
+导入备份|Import backup
+导出工作台备份 (.json)|Export workspace (.json)
+已合并，原有收藏和检索已保留|Merged without replacing saved items
+导入失败，请检查格式或容量（60 篇、20 条检索）|Check file format and limits (60 papers, 20 searches)
+保存失败，请检查容量|Could not save. Check storage limits.
+已保存检索|Search saved
+仅参数记录（全文卡待补）|Parameters only · full card pending
+匹配依据|Match details
+快速检索 · ⌘K|Quick search · ⌘K
 前沿研究问题|Research frontiers
 个体化靶点与脑网络导航|Personalized targets and brain network navigation
 两个人都刺激 F3，覆盖的是同一个网络吗？|Does F3 stimulation reach the same network in two people?
@@ -1347,6 +1426,15 @@ function change(next){
   document.title=en?(home?'Neuromodulation Library · Cangjingge':(paperTitle||labels.get(title)||title)+' · Cangjingge'):(paperTitle?paperTitle+' – 藏经阁 Cangjingge':originalTitle);
   for(const button of switcher.children)button.setAttribute('aria-pressed',String(button.lang===lang));
   document.querySelectorAll(chrome+(landing?',main,.zk-team-page':'')).forEach(apply);
+  if(!landing && /^research\/(?:topic-|personalized-networks|history)/.test(page)){
+    const main=document.querySelector('main');
+    main?.querySelector('.guide-language')?.remove();
+    if(en&&main){
+      const note=document.createElement('p');note.className='guide-language';note.lang='en';note.translate=false;
+      note.textContent='This in-depth guide is currently in Chinese; interface and citations are bilingual.';
+      main.prepend(note);
+    }
+  }
   if(!landing){
     document.querySelector('main')?.setAttribute('lang',sourceLang);
   }

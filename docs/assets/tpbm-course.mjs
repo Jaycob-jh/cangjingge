@@ -20,7 +20,8 @@ export function courseValue(item){
   const plane={surface:'表面',brain:'脑内',brain_estimated:'估算脑内',brain_measured:'实测脑内',ex_vivo_skull:'离体颅骨内侧'}[item.dosePlane];
   if(plane)return plane+' '+item.value;
  }
- const labels={Temperature_Measured:{Measured:'实测',Simulated:'模拟温度'},Session_Count_Basis:{Planned:'方案规定',Completed:'实际完成'},Intervention_Arm:{Active:'真刺激',Sham:'假刺激',Comparator:'其他对照'},Subject_Type:{Human:'人体',Animal:'动物',Cell:'细胞'},Health_Status:{Healthy:'健康',Disease:'疾病',Mixed:'混合人群'},Light_Mode:{CW:'连续光',PW:'脉冲光'}};
+ if(item.field==='Course_Weeks'&&+item.value>0&&+item.value<1&&Math.abs(item.value*7-Math.round(item.value*7))<1e-8)return Math.round(item.value*7)+' 天';
+ const labels={Temperature_Measured:{Yes:'实测',Measured:'实测',Simulated:'模拟温度'},Session_Count_Basis:{Planned:'方案规定',Completed:'实际完成'},Intervention_Arm:{Active:'真刺激',Sham:'假刺激',Comparator:'其他对照'},Subject_Type:{Human:'人体',Animal:'动物',Cell:'细胞'},Health_Status:{Healthy:'健康',Disease:'疾病',Mixed:'混合人群'},Light_Mode:{CW:'连续光',PW:'脉冲光'}};
  return labels[item.field]?.[item.value]||item.value;
 }
 

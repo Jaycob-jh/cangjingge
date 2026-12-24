@@ -1,7 +1,8 @@
+import {intent,electrode} from './search-intent.mjs';
 import {parseScopeQuery,skullCalibration} from './parameter-scope.mjs?v=20261202-wavelength';
 import {parseCourseQuery} from './tpbm-course.mjs?v=20261202-wavelength';
 const targetNames = {'前额叶':'prefrontal','运动皮层':'motor cortex','顶叶':'parietal','枕叶':'occipital','海马':'hippocamp','头皮':'scalp'};
-const targetAliases = {...targetNames, '中央后回':'postcentral', '楔前叶':'precuneus', '背外侧前额叶':'dorsolateral prefrontal', '颅骨':'skull', '额部':'forehead', '前额':'forehead', '额':'forehead', 'M1':'motor cortex', ...Object.fromEntries(['Fp1','Fp2','Fpz','F3','F4','Fz','C3','C4','Cz'].map(k=>[k,k.toLowerCase()]))};
+const targetAliases = {...targetNames, '中央后回':'postcentral', '楔前叶':'precuneus', '背外侧前额叶':'dorsolateral prefrontal', '颅骨':'skull', '额部':'forehead', '前额':'forehead', '额':'forehead', 'M1':'motor cortex', ...Object.fromEntries(['Fp1','Fp2','Fpz','F3','F4','O1','O2','F7','F8','P3','P4','Pz','T3','T4','Fz','C3','C4','Cz'].map(k=>[k,k.toLowerCase()]))};
 const sideTerms = {
   right: /右(?:侧|半球)?|\b(?:right|rt\.?)\b/i,
   left: /左(?:侧|半球)?|\b(?:left|lt\.?)\b/i,
@@ -23,9 +24,9 @@ function targetMatches(value, query) {
   if (/^(?:运动皮层|motor cortex|m1)$/i.test(region)) synonyms.push('m1','primary motor cortex','运动皮层');
   if (/^(?:前额叶|prefrontal|前额|额部|额|forehead)$/i.test(region)) synonyms.push('forehead','prefrontal','前额','右额','左额');
   const text = value.toLowerCase();
-  const electrode=term=>/^(?:m1|fp[12z]|[fc][34z])$/i.test(term);
-  const includes=part=>synonyms.some(term=>term&&(electrode(term)?new RegExp('(?:^|[^a-z0-9])'+term+'(?=$|[^a-z0-9])','i').test(part):part.includes(term)));
-  if (!electrode(region)&&text.includes(query.toLowerCase()) && (!side || targetSide(text) === side)) return true;
+  const isPoint=term=>electrode.test(term);
+  const includes=part=>synonyms.some(term=>term&&(isPoint(term)?new RegExp('(?:^|[^a-z0-9])'+term+'(?=$|[^a-z0-9])','i').test(part):part.includes(term)));
+  if (!isPoint(region)&&text.includes(query.toLowerCase()) && (!side || targetSide(text) === side)) return true;
   if (!side) return includes(text);
   // Bind the side to the same target phrase and exclude combined or alternative laterality.
   if (targetSide(text) !== side) return false;
@@ -103,9 +104,10 @@ export function normalizeQueryText(text) {
   return text;
 }
 export function excludesThermometry(text) {
-  return /(?<!有)没有\s*(?:做过|做)?\s*测温|未(?:做|进行)?测温|无测温/.test(text);
+  return /(?<!有)没有\s*(?:做过|做)?\s*测温|未(?:做|进行)?测温|(?<!有)无测温/.test(text);
 }
 function common(text) {
+  const parsed=intent(text);text=parsed.text;
   text = normalizeQueryText(splitTimingConditions(text).searchable);
   // Convert an entire reported range, not only its upper endpoint.
   const convert = (value, scale) => value.split(/\s*[-–—~～至到]\s*/).map(n => String(Number((Number(n)*scale).toPrecision(12)))).join('–');
@@ -172,7 +174,8 @@ function common(text) {
   if(course.hasSchedule)delete out.sessions;Object.assign(out,course.filters);
   Object.assign(out,scoped.filters);
   if(out.target==='头皮'&&(scoped.filters.dosePlane||scoped.filters.irradiancePlane)&&/头皮(?:表面)?(?:的)?\s*(?:剂量|能量密度|辐照度|\d)/.test(text))delete out.target;
-  return Object.fromEntries(Object.entries(out).filter(([,v]) => v));
+  if(!excludesThermometry(text)&&!/(?:不要求|不限).*测温/.test(text)&&/测温/.test(text))out.temperature='Yes';
+  return Object.assign(Object.fromEntries(Object.entries(out).filter(([,v]) => v)),parsed.extra);
 }
 
 export {common, range, targetMatches};
@@ -200,7 +203,7 @@ export function numericMatches(actualValue, requested) {
 export function queryWarnings(text) {
   const {conditions} = splitTimingConditions(text);
   const warnings = conditions.length ? ['请回原文核对「' + conditions.join('」「') + '」，当前筛选尚未覆盖这些时间条件。'] : [];
-  if (/不要(?!求)|排除|非连续|非脉冲|不含|除了/.test(text)) warnings.push('排除条件尚未自动应用，请核对筛选；当前结果不保证满足排除要求。');
+  if (/不要(?!求)|排除|非连续|非脉冲|不含|除了/.test(intent(text).text)) warnings.push('排除条件尚未自动应用，请核对筛选；当前结果不保证满足排除要求。');
   if (/最佳|最优|哪个更好|哪种更好|推荐.*参数|应该.*(?:剂量|波长)/.test(text)) warnings.push('检索可列出研究用过的参数；研究条件不同，不能据此自动判定最佳方案。');
   if (/显著|疗效|改善|提升|有效|机制|结果/.test(text)) warnings.push('结果见各研究卡，请结合对象、剂量和对照阅读。');
   return warnings;

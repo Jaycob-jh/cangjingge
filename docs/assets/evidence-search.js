@@ -1,3 +1,6 @@
+import {preview} from './query-controls.mjs';
+import {saveControl} from './workspace.mjs';
+import {reason} from './match-detail.mjs';
 import {recordBadges,recordHighlights,recordFields} from './research-ui.mjs?v=20261212';
 import {composeCourseIndex,courseValue,courseSelectors} from './tpbm-course.mjs?v=20261202-field-links';
 import {scopeOptions} from './parameter-scope.mjs?v=20261202-wavelength';
@@ -9,6 +12,7 @@ const link=(text,url)=>{const e=node('a',text);e.href=url;return e;};
 const labels={population:'研究对象',design:'研究设计',wavelength:'波长',mode:'照射模式',target:'靶点',irradiance:'辐照度',spot:'光斑',duration:'时间',dose:'剂量',control:'对照',readout:'测量',timing:'测量时间',perWeek:'每周次数',perDay:'每日次数',courseWeeks:'持续周数',countBasis:'总次数类型',armType:'照射组别',sessions:'总次数',power:'功率',wave:'波长',frequency:'脉冲频率',duty:'占空比',subject:'对象',health:'健康状态',temperature:'测温'};
 let index,studies,currentResult,lastQuestion='',revision=0,modelBusy=false;const form=$('evidence-form'),input=$('evidence-question'),status=$('evidence-status'),results=$('evidence-results');
 const picked=new Map();
+const chips=node('div');status.before(chips,saveControl('ask',()=>lastQuestion));
 function groupName({paper,group}){
  return paper.group_labels?.[group]||({Thermo:'实测温度',ExVivo:'离体实测',Cell:'细胞实验实测',ThermalSample:'测温样本'})[group]||group;
 }
@@ -65,7 +69,7 @@ function groupCard(row){
    const count=row.entries.find(e=>e.field==='Total_Sessions');const heading=groupName(row)||'仅按论文记录 · 未区分实验组';
    const showCount=row.group&&count&&!/[\d一二三四五六七八九十百]+\s*次/.test(heading);
    card.append(node('h3',heading+(showCount?' · '+count.value+' 次':'')),node('p',[row.paper.author,row.paper.year].filter(Boolean).join(' · ')));
-   card.prepend(recordBadges(row));const identity=link(row.paper.title,row.paper.doi?'https://doi.org/'+encodeURI(row.paper.doi):'https://pubmed.ncbi.nlm.nih.gov/'+row.paper.id+'/');identity.className='record-paper-title';identity.title=row.paper.title;card.append(identity,recordHighlights(row));
+   card.prepend(recordBadges(row));const identity=link(row.paper.title,row.paper.doi?'https://doi.org/'+encodeURI(row.paper.doi):'https://pubmed.ncbi.nlm.nih.gov/'+row.paper.id+'/');identity.className='record-paper-title';identity.title=row.paper.title;card.append(identity,recordHighlights(row),reason(row,row.variants[0]));
    if(row.variants.some(v=>v.temperature)){
     const temperature=row.entries.filter(e=>e.field==='Temperature_Measured');
     if(temperature.length)card.append(recordFields({...row,entries:temperature},index.fields));
@@ -142,7 +146,7 @@ function parameterResults(result,question){
 }
 function run(){
  if(!index)return;
- const question=exampleQuery(input.value.trim());lastQuestion=input.value.trim();revision++;results.replaceChildren();$('evidence-selected').replaceChildren();$('evidence-ai-status').textContent='';if(!question){
+ const question=exampleQuery(input.value.trim());preview(chips,input,run,question);lastQuestion=input.value.trim();revision++;results.replaceChildren();$('evidence-selected').replaceChildren();$('evidence-ai-status').textContent='';if(!question){
   currentResult=undefined;
   $('evidence-ai').disabled=true;
   const url=new URL(location.href);url.searchParams.delete('query');history.replaceState(null,'',url);
@@ -226,7 +230,10 @@ const examples=new Map([
 ]);
 function exampleQuery(text){return [...examples].find(([,en])=>en===text)?.[0]||text;}
 function localExample(text){return document.documentElement.dataset.ui==='en'?examples.get(text)||text:text;}
-document.addEventListener('cangjingge:language',()=>{input.value=localExample(exampleQuery(input.value));});
+document.addEventListener('cangjingge:language',()=>{const same=input.value.trim()===lastQuestion;
+ input.value=localExample(exampleQuery(input.value));
+ if(same&&lastQuestion&&currentResult)run();
+});
 for(const button of document.querySelectorAll('[data-question]'))button.onclick=()=>{input.value=localExample(button.dataset.question);run();};
 input.value=localExample(input.value||new URL(location.href).searchParams.get('query')||'');
 try{const responses=await Promise.all(['tpbm-parameters.json','tpbm-studies.json','tpbm-course-arms.json'].map(p=>fetch('../assets/'+p+'?v=20261202-field-links')));if(responses.some(r=>!r.ok))throw Error('index');const [base,studyIndex,courses]=await Promise.all(responses.map(r=>r.json()));index=composeCourseIndex(base,courses);studies=studyIndex;for(const row of restoreParameterRows(index,new URL(location.href).searchParams.getAll('picked')))picked.set(row.key,row);run();}catch{status.textContent='证据索引加载失败，请刷新后重试。';}

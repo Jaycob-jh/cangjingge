@@ -1,3 +1,5 @@
+import {parseEvidenceQuestion} from './tpbm-evidence.mjs?v=20261212';
+import {structured,publicationYear} from './search-intent.mjs';
 import {loadCatalog} from './citations.mjs?v=20261222-copy';
 import {buildSearchIndex,parseQuery,matchesQuery,fold} from './catalog-search.mjs';
 
@@ -62,7 +64,8 @@ function brain(stage){
 const stage=document.querySelector('.brain-stage');
 if(stage)brain(stage);
 
-const openButton=el('button','⌘K','command-toggle');
+const shortcut=/Mac|iPhone|iPad/.test(navigator.platform)?'⌘K':'Ctrl+K';
+const openButton=el('button',shortcut,'command-toggle');
 openButton.type='button';openButton.setAttribute('aria-keyshortcuts','Meta+k Control+k');
 openButton.title='快速检索 / Quick search (Ctrl+K)';
 document.querySelector('#quarto-header .quarto-navbar-tools')?.append(openButton);
@@ -104,7 +107,10 @@ function render(){
   options=[];list.replaceChildren();input.removeAttribute('aria-activedescendant');
   const add=(kind,title,action)=>options.push([kind,title,action]);
   const wave=q.match(/^(\d{3,4})(?:\s*(?:nm|纳米))?$/);
-  if(wave)add(tr('参数','Parameters'),wave[1]+' nm',tools+'?filters=1&f_wave='+wave[1]);
+  const parsedIntent=parseEvidenceQuestion(q);
+  if(publicationYear(q))add(tr('发表年份','Year'),q,'library/?query='+q);
+  else if(structured(q)&&!parsedIntent.filters.paper)add(tr('实验参数','Parameters'),input.value.trim(),tools+'?'+new URLSearchParams({query:q}));
+  else if(wave)add(tr('参数','Parameters'),wave[1]+' nm',tools+'?filters=1&f_wave='+wave[1]);
   if(q)for(const [key,short,zh,eng] of targets)if(match([key,short,zh,eng].join(' ')))add(tr('靶区','Target'),short+' · '+tr(zh,eng),siteLink(key));
   for(const [zh,eng,action] of [
     ['打开收藏文献','Saved papers',()=>document.querySelector('.basket-toggle')?.click()],
@@ -141,7 +147,7 @@ function open(){
 }
 openButton.onclick=open;
 const touchButton=openButton.cloneNode();
-touchButton.textContent='快速检索 · ⌘K';
+touchButton.textContent='快速检索 · '+shortcut;
 touchButton.className='command-mobile';
 touchButton.onclick=open;
 document.querySelector('#navbarCollapse')?.prepend(touchButton);

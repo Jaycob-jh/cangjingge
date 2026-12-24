@@ -1,13 +1,17 @@
+import {preview} from './query-controls.mjs';
+import {saveSearch,scopeName} from './workspace.mjs';
+import {structured,publicationYear} from './search-intent.mjs';
 import {parseEvidenceQuestion} from './tpbm-evidence.mjs?v=20261212';
 const routes={library:'library/index.html',params:'research/tpbm-parameters.html',ask:'research/ask.html'};
 
 export function destination(raw) {
   const q=raw.trim();
   if (/10\.\d{4,9}\/|PMID|pubmed\.ncbi|^\d{7,9}$|磁刺激|电刺激|\b(?:r?TMS|tES|tDCS|tACS|TBS)\b/i.test(q)) return 'library';
+  if(publicationYear(q))return 'library';
   const parsed=parseEvidenceQuestion(q);
   const conditions=Object.keys(parsed.filters).length;
   const light=/光刺激|光生物调节|t-?PBM|照射|激光|连续光|脉冲光|纳米|\d\s*nm|占空比|辐照度|[能光]量密度/i.test(q);
-  const parameters=light||/每周|每[日天]|测温|假刺激/.test(q)||parsed.filters.target;
+  const parameters=structured(q)||light||parsed.filters.frequency||parsed.filters.wave||parsed.filters.year||parsed.filters.completers||parsed.filters.meanSessions||/每周|每[日天]|测温|假刺激/.test(q)||parsed.filters.target;
   if(!parameters) return 'library';
   if(parsed.variants.length>1 || parsed.ambiguous || parsed.unsupportedExclusion || parsed.unsupportedSchedule ||
     (light && parsed.required.length) || (conditions && /哪些|什么|相比|如何|有没有|[？?]/.test(q))) return 'ask';
@@ -25,6 +29,10 @@ if(typeof document!=='undefined'){
   bySite.textContent='按头皮点位查';
   form.querySelector('.home-samples')?.append(bySite);
   let scope='auto';
+  const chips=document.createElement('div');form.after(chips);
+  const inspect=()=>preview(chips,input,inspect);
+  input.addEventListener('input',inspect);
+  document.addEventListener('cangjingge:language',inspect);
   for(const tab of tabs)tab.onclick=()=>{
     scope=tab.dataset.route;
     for(const other of tabs)other.setAttribute('aria-pressed',String(other===tab));
@@ -56,10 +64,14 @@ if(typeof document!=='undefined'){
       for(const entry of entries){
         const row=document.createElement('div'),run=document.createElement('a'),remove=document.createElement('button');
         run.href=routes[entry.scope==='auto'?destination(entry.q):entry.scope]+'?'+new URLSearchParams({query:entry.q});
-        run.textContent=entry.q;
+        const url=new URL(run.href);
+        for(const [k,v] of Object.entries(entry.filters||{}))url.searchParams.set(k,v);
+        run.href=url.href;run.textContent=entry.name||entry.q;run.title=entry.q;
+        const badge=document.createElement('small');badge.className='scope-label';
+        badge.textContent=scopeName(entry.scope==='auto'?destination(entry.q):entry.scope);
         remove.type='button';remove.textContent='移除';remove.setAttribute('aria-label','移除检索 '+entry.q);
-        remove.onclick=()=>update(items=>items.filter(v=>v.q!==entry.q||v.scope!==entry.scope));
-        row.append(run,remove);list.append(row);
+        remove.onclick=()=>update(items=>items.filter(v=>JSON.stringify(v)!==JSON.stringify(entry)));
+        row.append(badge,run,remove);list.append(row);
       }
     }catch{hint.textContent='此浏览器暂时无法保存检索。';}
   }
@@ -73,7 +85,9 @@ if(typeof document!=='undefined'){
   save.onclick=()=>{
     const q=input.value.trim();
     if(!q){saved.open=false;input.focus();return;}
-    update(items=>[{q,scope},...items.filter(v=>v.q!==q||v.scope!==scope)]);
+    const name=prompt(document.documentElement.dataset.ui==='en'?'Search name':'检索名称',q.slice(0,80));
+    if(name===null)return;
+    try{saveSearch({q,scope:scope==='auto'?destination(q):scope,name});update()}catch{hint.textContent='保存失败，请检查容量'}
   };
   function add(id,href,label){
     const link=document.createElement('a');

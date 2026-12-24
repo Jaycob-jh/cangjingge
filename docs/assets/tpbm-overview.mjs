@@ -121,6 +121,9 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
         activeKey=p.row.key;overlap=[];choices.value=activeKey;showPoint(p);detail.scrollIntoView({block:'center'});
       });
       const facts=[p.subject,p.wave.value+' nm',p.amount.value+' '+unit,temperatures[p.temperature],clear?'表面 · 平均或连续光':p.plane+' · 需核对口径'];
+      const rise=p.row.entries.filter(e=>checked(e)&&/^(Mean|Max)_Delta_T_C$/.test(e.field));
+      facts.push(rise.length?'温升记录 '+rise.map(e=>e.value+' °C').join(' / '):'本组未核实温升数值');
+      for(const entry of rise)line.append(anchor(entry,p,sourceURL,'温升出处'));
       line.append(title,element('p',facts.join(' · ')),anchor(p.amount.item,p,sourceURL,label));
       const result=p.row.entries.find(e=>e.field==='Behavioral_Outcome'&&checked(e)&&e.where&&!e.summary_only);
       if(result)line.append(element('p',String(result.value)),anchor(result,p,sourceURL,'结果'));

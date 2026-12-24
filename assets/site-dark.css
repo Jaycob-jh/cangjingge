@@ -104,3 +104,6 @@ body.quarto-dark .command-menu{background:var(--night-panel);color:var(--night-i
 body.quarto-dark .command-menu small{color:var(--night-muted)}
 body.quarto-dark #command-items button{color:var(--night-ink)!important}
 body.quarto-dark .meeting-copy{color:var(--night-ink)!important}
+
+body.quarto-dark .recommendation-controls,body.quarto-dark .recommendation-meta span{background-color:#162639!important;color:#e3edf9!important}
+body.quarto-dark #quarto-header .navbar-toggler-icon{opacity:1;filter:none!important}

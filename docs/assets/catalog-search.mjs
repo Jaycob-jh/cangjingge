@@ -1,3 +1,4 @@
+import {publicationYear,electrode} from './search-intent.mjs';
 // Search helpers for the public bibliography. Identifiers are matched exactly;
 // title, author and journal terms remain substring-searchable.
 
@@ -55,8 +56,7 @@ export const identityText = record => fold([
   record.doi || "",
   record.journal || "",
   record.year || "",
-  record.id,
-  ...(record.aliases || []),
+  ...(record.aliases || []).filter(t=>!/^paper-/i.test(t)),
   normalizeDoi(record.doi || ""),
   record.url || "",
   ...extractPubmedIds(record.url),
@@ -103,6 +103,7 @@ export const parseQuery = value => {
 export const buildSearchIndex = records => new Map(records.map(record => [
   record.id,
   {
+    id:fold(record.id),year:String(record.year),title:fold(record.title),
     text: identityText(record) + ' ' + (record.topics||[]).map(t=>({'02.04':'tpbm','02.02':'经颅磁刺激','02.03':'经颅电刺激'})[t]||'').join(' '),
     dois: new Set(record.doi ? [normalizeDoi(record.doi)] : []),
     pmids: new Set([
@@ -117,5 +118,7 @@ export const matchesQuery = (entry, parsedQuery) => {
   const query = typeof parsedQuery === "string" ? parseQuery(parsedQuery) : parsedQuery;
   return query.dois.every(doi => entry.dois.has(doi)) &&
     query.pmids.every(pmid => entry.pmids.has(pmid)) &&
-    query.textTerms.every(term => entry.text.includes(term));
+    query.textTerms.every(term => term.startsWith('paper-')?entry.id===term:publicationYear(term)?entry.year===term:electrode.test(term)?new RegExp('(?:^|[^a-z0-9])'+term+'(?![a-z0-9])','i').test(entry.title):entry.text.includes(term));
 };
+
+export {structured} from './search-intent.mjs';

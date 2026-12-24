@@ -51,7 +51,13 @@ for(const c of researchCases){
  for(const row of r.groups)assert(row.entries.every(e=>!e.pending&&!e.source_review_required&&e.where));
  for(const x of r.documentCandidates)for(const m of x.matches)assert(m.clues.every(c=>c.source?.label&&c.source?.url?.startsWith('https://')));
 }
-for(const q of ['只看人体，不要动物','平均300和峰值900mW/cm²','1mW/mm²脑内光刺激','每周2次和每周3次','随访3周']){
+const humanOnly=retrieveEvidence(index,studies,'只看人体，不要动物');
+assert(humanOnly.recognized&&humanOnly.groups.length>0);
+for(const row of humanOnly.groups){
+ assert(row.entries.some(e=>e.field==='Subject_Type'&&e.value==='Human'));
+ assert(!row.entries.some(e=>e.field==='Subject_Type'&&e.value==='Animal'));
+}
+for(const q of ['不要红光','平均300和峰值900mW/cm²','1mW/mm²脑内光刺激','每周2次和每周3次','随访3周']){
  const r=retrieveEvidence(index,studies,q);assert(!r.recognized,q);assert.equal(r.groups.length+r.cards.length,0,q);
 }
 const byGroup=composeCourseIndex(index,read('data/tpbm-course-arms.json'));

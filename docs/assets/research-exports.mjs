@@ -29,7 +29,7 @@ export function comparisonData(studies, labels) {
     ['DOI', ...studies.map(study => study.doi || '')],
     ...Object.entries(labels).map(([key, label]) => [label, ...studies.map(study => {
       if (key === 'interpretation') return study.interpretation || '';
-      const items = key === 'results' ? study.results : study.fields[key] ? [study.fields[key]] : [];
+      const items = study.fields[key]?.parts || (key === 'results' ? study.results : study.fields[key] ? [study.fields[key]] : []);
       return items.map(item => {
         const source = study.sources[item.source];
         return [item.text || item.value, source && '['+source.label+'] '+source.url].filter(Boolean).join(' · ');
@@ -67,7 +67,7 @@ export function comparisonHtml([head,...rows]) {
   return '<table style="border-collapse:collapse"><thead>'+row(head,'th')+'</thead><tbody>'+rows.map(cells=>row(cells,'td')).join('')+'</tbody></table>';
 }
 
-async function copyTable(rows) {
+export async function copyTable(rows) {
   const html=comparisonHtml(rows), plain=comparisonTsv(rows);
   if (navigator.clipboard?.write && globalThis.ClipboardItem) {
     try {

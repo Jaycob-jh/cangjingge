@@ -1,3 +1,4 @@
+import {backupControls} from './workspace.mjs';
 import {bibtex,loadCatalog} from './citations.mjs?v=20261222-copy';
 import {extractPubmedIds} from './catalog-search.mjs';
 import {downloadFile,normalizeDoi,ris} from './research-exports.mjs';
@@ -215,7 +216,9 @@ export function mountBasket() {
   const title=node('h2','收藏文献');title.id='basket-title';
   header.append(title,control('关闭',()=>dialog.close()));
   content=node('div');
-  dialog.append(header,content,message);
+  dialog.append(header,content,backupControls(saved,ids=>{
+    localStorage.setItem(storageKey,JSON.stringify(ids));storageIssue=false;refresh();
+  },()=>{void openBasket()}),message);
   document.body.append(dialog);navbar.prepend(trayButton);
   dialog.addEventListener('close',()=>document.body.append(message));
   const toggleCount=ids=>{trayButton.dataset.count=ids.length;trayButton.textContent='收藏文献（'+ids.length+'）';};

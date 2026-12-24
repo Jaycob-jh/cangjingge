@@ -1,4 +1,8 @@
 // Incident, spatially averaged optical quantities for one spot and one exposure.
+export function waveConflict(basis,wave){
+  if(!wave)return basis==='peak';
+  return basis==='peak'?wave!=='rect':basis==='average'?wave!=='cw':wave==='cw';
+}
 export function incidentPlan({wave,power,basis,duty,geometry,size,minutes}) {
   const positive=n=>Number.isFinite(n)&&n>0;
   const area=geometry==='diameter'?Math.PI*(size/2)**2:size;
@@ -34,7 +38,7 @@ export function bindPlan(root,update) {
     controls.duty.parentElement.hidden=controls.duty.disabled;
     controls.size.parentElement.querySelector('span').textContent=geometry==='area'?'面积（cm²）':'圆形直径（cm）';
     const read=name=>controls[name].valueAsNumber;
-    const plan=incidentPlan({basis,geometry,wave:read('wave'),power:read('power'),minutes:read('minutes'),size:read('size'),duty:read('duty')});
+    const plan=waveConflict(basis,controls.waveform?.value)?null:incidentPlan({basis,geometry,wave:read('wave'),power:read('power'),minutes:read('minutes'),size:read('size'),duty:read('duty')});
     const fmt=n=>Number(n.toPrecision(5));
     output.textContent=plan?'★ 我的方案　平均辐照度 '+fmt(plan.irradiance)+' mW/cm² · 单次能量密度 '+fmt(plan.dose)+' J/cm² · 面积 '+fmt(plan.area)+' cm²':
       '请填入正数。平均功率已计入占空比，峰值模式需填写 0 到 100% 之间的占空比（不含 0）。';

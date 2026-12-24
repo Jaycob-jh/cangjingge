@@ -40,7 +40,7 @@ export function recordHighlights(row) {
     const matches = row.entries.filter(item => Object.hasOwn(units, item.field));
     for (const item of matches) {
       const a = citation(item, row.paper);
-      const text = courseValue(item) + units[item.field];
+      const text = courseValue(item) + (item.field==='Course_Weeks'&&courseValue(item).endsWith('天')?'':units[item.field]);
       const typeLabel = evidenceType(item);
       a.title = [label, typeLabel, a.textContent].filter(Boolean).join(' · ');
       a.setAttribute('aria-label', text + ' · ' + a.title);

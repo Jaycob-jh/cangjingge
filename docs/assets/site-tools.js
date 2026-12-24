@@ -38,9 +38,13 @@
             const footer=anchor.querySelector('.card-attribution');
             if(!footer)continue;
             const button=basketButton({id,title});
-            // Keep the action outside the anchor in DOM and inside the card visually.
-            card.append(button);
-            card.classList.add('basket-note-card');
+            // Keep the footer action out of the link's interactive subtree.
+            const body=anchor.querySelector('.card');
+            if(body&&anchor.parentElement===card){
+              const hit=anchor.cloneNode(false);
+              hit.replaceChildren(...body.childNodes);body.append(hit,button);
+              anchor.replaceWith(body);body.classList.add('basket-note-card');
+            }else {card.append(button);card.classList.add('basket-note-card');}
           }
         }
       }).catch(error=>console.warn('笔记的收藏按钮未能加载',error));

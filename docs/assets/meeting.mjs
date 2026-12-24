@@ -1,5 +1,6 @@
 import {loadCatalog} from './citations.mjs?v=20261222-copy';
 import {courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-field-links';
+import {dailyMetadata} from './daily-metadata.mjs';
 const base='https://jaycob-jh.github.io/cangjingge/';
 const en=()=>document.documentElement.dataset.ui==='en';
 const clean=s=>String(s||'').trim().replace(/\s+/g,' ').replace(/[\\*_\[\]<>]/g,'\\$&');
@@ -11,7 +12,7 @@ async function lookup(record){
   return all.find(s=>record.card===s.id||doi(record.doi)&&doi(record.doi)===doi(s.doi));
 }
 function citation(record,back){
-  const lines=['## '+clean(record.title),'',clean([record.authors?.join(', ')||record.author,record.year].filter(Boolean).join(' · '))||'作者及年份待核'];
+  const lines=['## '+clean(record.title),'',clean(record.author||record.authors?.length||record.year?[(record.authors?.join(', ')||record.author||'作者待核'),record.year||'年份待核'].join(' · '):'作者及年份待核')];
   if(record.doi)lines.push('- DOI: '+record.doi);
   if(record.pmid)lines.push('- PMID: '+record.pmid);
   const original=record.doi?'https://doi.org/'+doi(record.doi):record.pmid?'https://pubmed.ncbi.nlm.nih.gov/'+record.pmid+'/':record.url;
@@ -71,9 +72,12 @@ export function dailyButton(card){
  return copyControl(async()=>{
    const field=k=>[...card.querySelectorAll('dt')].find(n=>n.textContent===k)?.nextElementSibling?.textContent;
    const item={doi:field('DOI'),pmid:field('PMID'),title:card.querySelector('.recommendation-original-title, .daily-en-title')?.textContent||card.querySelector('summary span').textContent};
-   const record=(await loadCatalog()).records.find(r=>item.doi?doi(r.doi)===doi(item.doi):item.pmid&&item.pmid===r.pmid);
-   const authorLine=card.querySelector('.recommendation-text div[translate=no]')?.textContent.match(/来源与日期[\s　]+(.+?)(?:等|，|,)/)?.[1];
-   const lines=citation({author:authorLine,...record,...item,doi:item.doi||record?.doi,pmid:item.pmid||record?.pmid},'notes/daily.html?date='+card.dataset.date+'#'+card.querySelector('details').id);
+   const records=(await loadCatalog()).records;
+   const record=(item.doi&&records.find(r=>doi(r.doi)===doi(item.doi)))||
+    (item.pmid&&records.find(r=>String(r.pmid)===item.pmid&&(!item.doi||!r.doi||doi(r.doi)===doi(item.doi))))||{};
+   const body=[...card.querySelectorAll('.recommendation-text>div[translate=no] p')].map(p=>p.textContent).join('\n');
+   const meta=dailyMetadata(record,{doi:item.doi,author:card.dataset.author||field('作者')||field('Authors'),year:card.dataset.year||field('发表年份')||field('Year')},body);
+   const lines=citation({...record,...item,...meta,doi:item.doi||record?.doi,pmid:item.pmid||record?.pmid},'notes/daily.html?date='+card.dataset.date+'#'+card.querySelector('details').id);
    for(const p of card.querySelectorAll('.recommendation-text>div[translate=no] p')){
       const copy=p.cloneNode(true);copy.querySelectorAll('br').forEach(br=>br.replaceWith('\n'));
       for(const a of copy.querySelectorAll('a'))a.replaceWith('['+clean(a.textContent)+'](<'+a.href+'>)');

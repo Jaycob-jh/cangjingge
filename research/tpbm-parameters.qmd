@@ -53,9 +53,11 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
           <summary>计算并标出我的剂量</summary>
           <p>输入光斑处的入射功率和单次总时长。按均匀光斑计算，峰值模式按矩形脉冲计算。</p>
           <form class="plan-form">
+            <label>实验阶段<select name="stage"><option value="planned">计划实验方案</option><option value="performed">已实施实验</option></select></label>
+            <label>波形<select name="waveform"><option value="">未指定</option><option value="cw">连续光 CW</option><option value="rect">矩形脉冲</option><option value="other">正弦或其他波形</option></select></label>
             <label>波长（nm）<input required min="0" type="number" step="any" name="wave" placeholder="1064"></label>
             <label>功率（mW）<input required min="0" type="number" step="any" name="power" placeholder="250"></label>
-            <label>功率类型<select name="basis"><option value="average">平均功率 / 连续光</option><option value="pulsed-average">脉冲平均功率</option><option value="peak">矩形脉冲峰值</option></select></label>
+            <label>功率类型<select name="basis"><option value="average">平均功率 / 连续光</option><option value="pulsed-average">脉冲平均功率</option><option value="peak">峰值功率（仅矩形脉冲）</option></select></label>
             <label hidden>占空比（%）<input type="number" step="any" name="duty" min="0" max="100" disabled placeholder="50"></label>
             <label>光斑尺寸<select name="geometry"><option value="area">面积（cm²）</option><option value="diameter">圆形直径（cm）</option></select></label>
             <label><span>面积（cm²）</span><input required min="0" type="number" step="any" name="size" placeholder="1"></label>

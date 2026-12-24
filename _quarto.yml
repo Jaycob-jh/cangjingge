@@ -3,6 +3,11 @@ project:
   output-dir: docs
   resources:
     - rss.xml
+    - assets/search-intent.mjs
+    - assets/match-detail.mjs
+    - assets/workspace.mjs
+    - assets/daily-metadata.mjs
+    - assets/query-controls.mjs
     - assets/discovery.mjs
     - assets/discovery.json
     - assets/meeting.mjs

@@ -16,7 +16,7 @@
     const basketModule = import(new URL('reading-basket.mjs', scriptURL));
     const searchModule = import(new URL('catalog-search.mjs', scriptURL));
     const [catalog, reading, {citationTools, recordStage, recordStageLabel}, {renderReadingLinks},
-      {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery}, {basketButton}] = await Promise.all([
+      {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery, structured}, {basketButton}] = await Promise.all([
       catalogModule.then(module => module.loadCatalog()), readingModule.then(module => module.readingIndex),
       catalogModule, readingModule, searchModule, basketModule
     ]);
@@ -120,7 +120,8 @@
       const abstract=node('section',undefined,'record-abstract');
       detail.append(abstract);
       function renderAbstract(text,credit){
-        const paragraphs=text.trim().split(/\n\n+/).map(t=>node('p',t));
+        const original=t=>{const p=node('p',t);p.translate=false;return p};
+        const paragraphs=text.trim().split(/\n\n+/).map(original);
         abstract.replaceChildren(node('h2','论文摘要（Abstract）'));
         if(text.length>850){
           const fold=node('details');
@@ -128,7 +129,7 @@
           if(first.textContent.length>650){
             const stop=first.textContent.slice(300).search(/[.。] /);
             const cut=stop<0?-1:stop+300;
-            if(cut>0){paragraphs.unshift(node('p',first.textContent.slice(cut+2)));first.textContent=first.textContent.slice(0,cut+1);}
+            if(cut>0){paragraphs.unshift(original(first.textContent.slice(cut+2)));first.textContent=first.textContent.slice(0,cut+1);}
           }
           fold.append(node('summary','展开完整摘要'),...paragraphs);
           abstract.append(first,fold);
@@ -145,6 +146,16 @@
         const digit=record.id.match(/^paper-([0-9a-f])/i)?.[1];
         const sources=node('div',undefined,'record-public-index');
         detail.append(sources);
+        // An editorial summary must not depend on availability of the
+        // PubMed info shard. A licensed or explicitly loaded original wins.
+        if(pmid)directory('summaries.json').then(rows=>{
+          const entry=rows[record.id];
+          if(!entry?.zh||!entry.en||abstract.childElementCount||
+              String(entry.pmid)!==String(pmid)||entry.doi!==(record.doi||'').trim().toLowerCase())return;
+          const summary=node('p',entry.zh);
+          summary.dataset.uiEn=entry.en;
+          abstract.append(node('h2','论文摘要（Abstract）'),summary,node('small','本站整理 · 据原文摘要'));
+        }).catch(()=>{ /* Preserve the original publication link. */ });
         if(digit && pmid)directory('info-'+digit+'.json').then(shard=>{
           const item=shard[record.id];
           if(!item || String(pmid)!==item.pmid || (record.doi||'').trim().toLowerCase()!==item.doi)return;
@@ -158,13 +169,6 @@
           if(/^PMC[0-9]+$/.test(item.pmcid||''))sources.append(link('PMC 原文 · '+item.pmcid,'https://pmc.ncbi.nlm.nih.gov/articles/'+item.pmcid+'/'));
           if(item.hasAbstract){
             // A PubMed availability flag is not permission to redistribute the abstract.
-            directory('summaries.json').then(rows=>{
-              const entry=rows[record.id];
-              if(!entry||abstract.childElementCount||entry.pmid!==item.pmid||entry.doi!==item.doi)return;
-              const summary=node('p',entry.zh);
-              summary.dataset.uiEn=entry.en;
-              abstract.append(node('h2','论文摘要（Abstract）'),summary,node('small','本站整理 · 据原文摘要'));
-            }).catch(()=>{});
             const lookup=node('button','在本页读取英文摘要','btn btn-outline-secondary');
             lookup.type='button';
             lookup.onclick=async()=>{
@@ -180,7 +184,7 @@
                 lookup.remove();
               }catch{lookup.disabled=false;lookup.textContent='读取失败，请重试或前往 PubMed';}
             };
-            if(!abstract.childElementCount)sources.append(lookup);
+            if(!abstract.querySelector('p[translate=no]'))sources.append(lookup);
             if(sources.querySelector('a'))sources.append(' · ');
             sources.append(link('在 PubMed 读摘要','https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/#abstract'));
           }
@@ -266,13 +270,22 @@
     const pageNumbers = [...document.querySelectorAll("[data-catalog-page-number]")];
     const topPagination = document.querySelector('[data-catalog-pagination="top"]');
     const viewTitle = document.querySelector("#catalog-view-title > h2");
+    const {saveControl}=await import(new URL('workspace.mjs',scriptURL));
+    get('count').after(saveControl('library',()=>get('query').value));
+    const {parameterMatches}=await import(new URL('query-controls.mjs',scriptURL));
+    const parameterIds=new Map();
+    for(const [id,items] of Object.entries(reading.records)){
+      const item=items.find(it=>it.kind==='parameters');
+      if(item)parameterIds.set(id,new URL(item.href,scriptURL).searchParams.get('f_paper'));
+    }
+    let requestNo=0;
     const searchable = buildSearchIndex(catalog.records);
     for (const r of catalog.records) {
       const entry = searchable.get(r.id);
       const labels = [...r.topics.map(topicName), ...(reading.cardCategories?.[r.id] || [])];
       entry.text += ' ' + labels.join(' ').normalize('NFKC').toLowerCase();
     }
-    const render = ({focusResult = false, focusFilter = false, focusQuery = false} = {}) => {
+    const render = async ({focusResult = false, focusFilter = false, focusQuery = false} = {}) => {
       updatePublicSearch(get('query').value);
       const selectedTopic = get("subtopic").value || get("topic").value;
       if (viewTitle) {
@@ -284,11 +297,28 @@
       const bridge=document.getElementById('catalog-parameter-search');
       if(bridge){
         const query=get('query').value.trim();
-        bridge.hidden=!/前额|背外侧|运动皮层|枕叶|波长|纳米|\d\s*nm|照射|占空比|测温/i.test(query);
+        bridge.hidden=!structured(get('query').value)&&!/前额|背外侧|运动皮层|枕叶|波长|纳米|\d\s*nm|照射|占空比|测温/i.test(query);
         bridge.href='../research/tpbm-parameters.html?'+new URLSearchParams({query});
       }
+      const current=++requestNo;
+      const raw=get('query').value.trim();
+      const parameterQuery=structured(raw)&&parameterMatches(raw);
+      let matched;
+      if(parameterQuery){
+        const english=document.documentElement.dataset.ui==='en';
+        get('count').textContent=english?'Filtering experimental groups…':'正在筛选实验组…';
+        try{matched=await parameterQuery}
+        catch{
+          if(current===requestNo){
+            get('results').replaceChildren();
+            get('count').textContent=english?'Parameter data unavailable. Retry.':'参数数据未载入，请重试。';
+          }
+          return;
+        }
+        if(current!==requestNo)return;
+      }
       let rows = catalog.records.filter(r =>
-        matchesQuery(searchable.get(r.id), parsedQuery) &&
+        (matched ? matched.has(parameterIds.get(r.id)||String(r.pmid)) : matchesQuery(searchable.get(r.id), parsedQuery)) &&
         hasTopic(r, get("topic").value) && hasTopic(r, get("subtopic").value) && hasTopic(r, get("collection").value) &&
         (!get("stage").value || stage(r) === get("stage").value) && matchUsage(r, get("usage").value));
       if (get("sort").value === "title") {

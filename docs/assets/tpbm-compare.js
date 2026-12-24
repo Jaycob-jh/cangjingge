@@ -9,7 +9,7 @@
   const node = (tag, text, cls) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text; if(cls)n.className=cls; return n; };
   const button = (label, action, cls='') => {const b=node('button',label,cls);b.type='button';b.addEventListener('click',action);return b;};
   const link = (label,url) => {const a=node('a',label);a.href=url;return a;};
-  const urlFor = s => new URL(`library/tpbm/${s.id}.html`,base).href;
+  const urlFor = s => s.parameterRows?new URL('research/tpbm-parameters.html?filters=1&f_paper='+encodeURIComponent(s.parameterRows[0].paper.id),base).href:new URL(`library/tpbm/${s.id}.html`,base).href;
   fetch(new URL('tpbm-studies.json',scriptURL)).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(async data=>{
     const {comparisonExports}=await import(new URL('research-exports.mjs',scriptURL));
     const {basketButton}=await import(new URL('reading-basket.mjs',scriptURL));
@@ -28,11 +28,17 @@
       return wrap;
     }
     const studies=data.studies, byid=new Map(studies.map(s=>[s.id,s]));
+    const armKeys=new URLSearchParams(location.search).getAll('arm');
+    if(armKeys.length){
+      const {fallbackStudies}=await import(new URL('match-detail.mjs',scriptURL));
+      for(const s of await fallbackStudies(armKeys)){byid.set(s.id,s);flagMap.set(s,[]);}
+    }
     const questionOptions = Object.entries(data.question_titles || shortTitles)
       .map(([id, title]) => [id, shortTitles[id] || title]);
     let selected=[], state={}, shown=[];
     const arrival=new URL(performance.getEntriesByType('navigation')[0]?.name || location.href);
-    const readURL=(initial=false)=>{const p=new URLSearchParams(location.search);selected=[...new Set((p.get('selected')||'').split(','))].filter(x=>byid.has(x)).slice(0,5);state={};for(const k of ['q','kind','wave','measure','mode','question','method'])state[k]=k==='q'?(p.get('query')||p.get('q')||(initial?arrival.searchParams.get('q'):'')||''):(p.get(k)||'');};
+    const readURL=(initial=false)=>{const p=new URLSearchParams(location.search);const wanted=[...new Set((p.get('selected')||'').split(',').filter(Boolean))];selected=wanted.filter(x=>byid.has(x)).slice(0,5);
+      root.dataset.unavailable=String(wanted.length-selected.length);state={};for(const k of ['q','kind','wave','measure','mode','question','method'])state[k]=k==='q'?(p.get('query')||p.get('q')||(initial?arrival.searchParams.get('q'):'')||''):(p.get(k)||'');};
     readURL(true);syncURL();root.replaceChildren();root.setAttribute('aria-busy','false');
     const filters=node('form',undefined,'tp-filters');filters.setAttribute('role','search');filters.addEventListener('submit',e=>e.preventDefault());
     const inputs={};
@@ -88,8 +94,14 @@
     function toggle(id){notice.textContent='';if(selected.includes(id))selected=selected.filter(x=>x!==id);else if(selected.length<5)selected.push(id);else{notice.textContent='最多同时比较 5 篇，请先移除一篇。';return;}syncURL();renderCards();renderCompare();const b=[...cards.querySelectorAll('button[data-study-id]')].find(b=>b.dataset.studyId===id);if(b)b.focus({preventScroll:true});}
     function renderTray(){tray.replaceChildren();tray.append(node('strong',`已选 ${selected.length} / 5 篇`));for(const id of selected){const s=byid.get(id);tray.append(button(`${s.short} ×`,()=>toggle(id),'tp-chip'));}const jump=button('查看对比',()=>{compare.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});compare.querySelector('h2').focus();},'tp-primary');jump.disabled=!selected.length;tray.append(jump);if(selected.length){tray.append(button('清空已选',()=>{selected=[];syncURL();renderCards();renderCompare();}));tray.append(button('复制对比链接',async()=>{try{await navigator.clipboard.writeText(location.href);notice.textContent='已复制，可以分享当前筛选和已选研究。';}catch{notice.replaceChildren(node('span','复制此链接： '));const input=node('input');input.value=location.href;input.setAttribute('aria-label','对比链接');notice.append(input);input.select();}}));}}
     function renderCards(){const q=state.q.toLowerCase().trim();shown=studies.filter(s=>(!state.method||flagMap.get(s).some(f=>f.kind===state.method))&&(!q||JSON.stringify(s).toLowerCase().includes(q))&&(!state.kind||s.kind===state.kind)&&(!state.wave||s.wavelengths.includes(state.wave))&&(!state.measure||s.measures.includes(state.measure))&&(!state.mode||s.mode_filter===state.mode)&&(!state.question||s.questions.includes(state.question))).sort((a,b)=>b.year-a.year);status.textContent=`${shown.length} / ${studies.length} 篇研究 · 全文整理 · 可选 1–5 篇对比`;if(matrix.open)updateMatrix();cards.replaceChildren();if(!shown.length)cards.append(node('p','没有符合条件的研究。试试减少筛选条件。'));for(const s of shown){const card=node('article',undefined,'tp-card');const meta=node('p',`${s.short} · ${s.kind}`,'tp-meta');card.append(meta,methodBadges(s));const h=node('h3');const paper=link(s.title_zh||s.title,urlFor(s));if(s.title)paper.dataset.uiEn=s.title;h.append(paper);card.append(h,node('p',`${s.fields.wavelength.value} · ${s.mode_filter}`,'tp-spec'),node('p',s.fields.population.value),node('p',s.results[0].text,'tp-finding'));const actions=node('div',undefined,'tp-actions');const b=button(selected.includes(s.id)?'已加入 ✓':'加入对比',()=>toggle(s.id));b.dataset.studyId=s.id;if(s.title)b.dataset.uiEnLabel=(selected.includes(s.id)?'Remove from comparison: ':'Add to comparison: ')+s.title;b.setAttribute('aria-pressed',String(selected.includes(s.id)));b.setAttribute('aria-label',`${selected.includes(s.id)?'移除':'加入'} ${s.short}`);actions.append(b,link('查看参数与图表',urlFor(s)),basketButton({doi:s.doi,title:s.title}));card.append(actions);cards.append(card);}renderTray();}
-    function cell(s,key){const box=node('div');if(key==='control')box.append(methodBadges(s));if(key==='results'){for(const r of s.results){const p=node('p',r.text);p.append(document.createTextNode(' '),source(s,r.source));box.append(p);}}else if(key==='interpretation')box.append(node('p',s.interpretation));else{box.append(node('span',s.fields[key].value),document.createTextNode(' '),source(s,s.fields[key].source));}return box;}
-    function renderCompare(){compare.replaceChildren();const h=node('h2','已选研究');h.tabIndex=-1;compare.append(h);if(!selected.length){compare.append(node('p','在下方选择研究，选中后即可比较参数、对照和结果。'));return;}compare.append(node('p','点击方法标签查看原文。测温可能来自独立实验，假刺激不代表盲法成功。单点、单次与整个疗程的剂量分开比较。','tp-note'));const picked=selected.map(id=>byid.get(id));compare.append(comparisonExports(picked,labels));const wrap=node('div',undefined,'tp-table-wrap');wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','研究对比表，可横向滚动');const table=node('table',undefined,'tp-table');const cap=node('caption','经颅光刺激：参数、设计与结果');table.append(cap);const head=node('thead'),hr=node('tr');const label=node('th','比较项目');label.scope='col';hr.append(label);for(const s of picked){const th=node('th');th.scope='col';th.append(link(s.short,urlFor(s)),node('small',s.kind));hr.append(th);}head.append(hr);
+    function cell(s,key){const box=node('div');
+      if(s.parameterRows&&key!=='interpretation'){
+        const parts=key==='results'?s.results:s.fields[key]?.parts;
+        if(!parts?.length)box.textContent='—';
+        for(const part of parts||[]){const a=source(s,part.source);a.textContent=part.text;box.append(a,node('br'));}
+        return box;
+      }if(key==='control')box.append(methodBadges(s));if(key==='results'){for(const r of s.results){const p=node('p',r.text);p.append(document.createTextNode(' '),source(s,r.source));box.append(p);}}else if(key==='interpretation')box.append(node('p',s.interpretation));else{box.append(node('span',s.fields[key].value),document.createTextNode(' '),source(s,s.fields[key].source));}return box;}
+    function renderCompare(){compare.replaceChildren();const h=node('h2','已选研究');h.tabIndex=-1;compare.append(h);if(+root.dataset.unavailable)compare.append(node('p','部分研究未能载入，请回到实验参数核对。'));if(!selected.length){compare.append(node('p','在下方选择研究，选中后即可比较参数、对照和结果。'));return;}compare.append(node('p','点击方法标签查看原文。测温可能来自独立实验，假刺激不代表盲法成功。单点、单次与整个疗程的剂量分开比较。','tp-note'));const picked=selected.map(id=>byid.get(id));compare.append(comparisonExports(picked,labels));const wrap=node('div',undefined,'tp-table-wrap');wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','研究对比表，可横向滚动');const table=node('table',undefined,'tp-table');const cap=node('caption','经颅光刺激：参数、设计与结果');table.append(cap);const head=node('thead'),hr=node('tr');const label=node('th','比较项目');label.scope='col';hr.append(label);for(const s of picked){const th=node('th');th.scope='col';th.append(link(s.short,urlFor(s)),node('small',s.kind));hr.append(th);}head.append(hr);
       const sticky=node('div',undefined,'tp-sticky-header');
       const headerTable=node('table',undefined,'tp-table');
       headerTable.setAttribute('role','presentation');

@@ -1,3 +1,6 @@
+import {saveControl} from './workspace.mjs';
+import {reason,matrixButtons} from './match-detail.mjs';
+import {heatLabels} from './search-intent.mjs';
 import {armButton} from './meeting.mjs';
 import {siteLabels,methodLabels,hasMethod,targetSites,mountMap,methodLinks} from './research-map.mjs';
 import {basketButton} from './reading-basket.mjs';
@@ -29,10 +32,13 @@ const selectors = {
   health: ['健康状态', 'Health_Status', {'Healthy':'健康','Disease':'疾病','Mixed':'混合'}],
   mode: ['光模式', 'Light_Mode', {'CW':'连续光','PW':'脉冲光'}],
   control: ['对照', 'Control_Type', {'Sham':'假刺激','Active_Control':'主动对照','Heat_Control':'热对照','No_Treatment':'无处理','None':'无对照','Other':'其他对照'}],
-  temperature: ['测温记录', 'Temperature_Measured', {'Yes':'记录测温'}],
+  temperature:['测温记录','Temperature_Measured',Object.fromEntries(Object.entries(heatLabels).map(([k,v])=>[k,v[0]]))],
+  excludeAnimal:['排除动物','Subject_Type',{yes:'非动物（已明确对象）'}],
+  sham:['排除假刺激','Control_Type',{no:'明确无假刺激'}],
 };
 for(const[key,spec]of Object.entries(scopeOptions))selectors[key]=[spec.label,'__scope',spec.choices];
 const numeric = {
+  year:['发表年份','Year'],meanSessions:['平均完成次数','Completed_Sessions_Mean'],completers:['完成者人数','Completers_N'],
   wave:['波长 · nm','Wavelength_nm'], power:['功率 · mW','Power_mW'], irradiance:['辐照度 · mW/cm²','Irradiance_mW_cm2'],
   dose:['能量密度 · J/cm²','Fluence_J_cm2'], duration:['时间 · 分钟','Duration_min'], frequency:['脉冲频率 · Hz','Pulse_Frequency_Hz'],
   duty:['占空比 · %','Duty_Cycle_pct'], spot:['光斑 · cm²','Spot_Area_cm2'], sessions:['总次数','Total_Sessions'], ...courseNumeric,
@@ -107,7 +113,7 @@ for(const[key,label]of [['wave','波长'],['dose','剂量'],['perWeek','每周�
   const button=node('button','＋ '+label);button.type='button';button.dataset.addCondition=key;button.onclick=()=>addCondition(key);quick.append(button);
 }
 const reset=node('button','清空条件');reset.type='reset';
-const filterActions=node('div');filterActions.className='parameter-actions';
+const filterActions=node('div');filterActions.append(saveControl('params',()=>new URL(location.href).searchParams.get('query')||''));filterActions.className='parameter-actions';
 const showResults=node('button','查看结果');showResults.type='button';
 function jumpToResults(){
   const dest=$('parameter-results');
@@ -272,10 +278,10 @@ function entriesFor(paper, group, entries, pending) {
 }
 function match(row, filters) {
   const {site,method,...other}=filters;
-  return (!site||targetSites(row).has(site)) && hasMethod(row,method) && rowMatches(row.paper,row.entries,other);
+  return (!site||targetSites(row).has(site)) && hasMethod(row,method) && rowMatches(row.paper,row.entries,other,row.group);
 }
 const origin = paper => paper.doi ? 'https://doi.org/' + encodeURI(paper.doi) : 'https://pubmed.ncbi.nlm.nih.gov/' + paper.id + '/';
-function rowTitle(row) { return row.paper.group_labels?.[row.group] || row.group || '仅按论文记录 · 未区分实验组'; }
+function rowTitle(row) { return (row.paper.group_labels?.[row.group] || row.group || '仅按论文记录 · 未区分实验组').replaceAll('主动光','真刺激'); }
 function evidence(row){return recordFields(row,data.fields);}
 function markdownText(value) {
  return String(value ?? '').replace(/\s+/g, ' ').trim()
@@ -334,7 +340,17 @@ function renderPicked(){
  download.type='button';
  download.onclick=()=>downloadEvidence([...selected.values()]);
  const clear=node('button','清空');clear.type='button';clear.onclick=()=>{selected.clear();saveSelection();syncPicked();};actions.append(download,share,clear);
- const ids=[...new Set([...selected.values()].map(row=>row.paper.card).filter(Boolean))];if(ids.length)actions.append(link('对比这些论文的设计与结果','tpbm-compare.html?selected='+encodeURIComponent(ids.join(','))));body.append(actions);
+ const ids=new Set(),missing=new Set(),params=new URLSearchParams();
+ for(const r of selected.values()){
+   const id=r.paper.card;
+   if(id&&studyData.studies.some(s=>s.id===id))ids.add(id);
+   else {missing.add('param-'+r.paper.id);params.append('arm',r.key);}
+ }
+ const n=ids.size+missing.size;
+ params.set('selected',[...ids,...missing].join(','));
+ const counts=node('p','已选择 '+n+' 篇研究（'+ids.size+' 篇含完整研究卡，'+missing.size+' 篇按实验参数对比）');
+ counts.dataset.uiEn=n+' studies · '+ids.size+' full cards · '+missing.size+' parameters only';
+ actions.append(link('对比这些论文的设计与结果','tpbm-compare.html?'+params+'#comparison'));body.append(counts,actions);
 }
 function syncPicked(){renderPicked();for(const b of document.querySelectorAll('[data-parameter-pick]')){const added=selected.has(b.dataset.parameterPick);b.textContent=added?'已加入对比':'加入对比 ＋';b.disabled=added||selected.size>=5;}}
 let lastProtocolReport=null;
@@ -405,8 +421,10 @@ protocolForm.addEventListener('submit', event => {
 });
 protocolForm.querySelector('[type="submit"]').disabled = false;
 function renderList(target, rows, limit, more, allowCompare) {
+  const active=normalize(Object.fromEntries(Object.entries(inputs).map(([k,i])=>[k,i.value])));
   target.replaceChildren();
   if(resultView==='table'){
+    if(allowCompare&&rows.length)target.append(matrixButtons(rows,studyData.studies));
     const region=node('div');region.className='parameter-compact-table-wrap';region.tabIndex=0;region.setAttribute('role','region');region.setAttribute('aria-label','参数结果表，可横向滚动');
     const table=node('table');table.className='parameter-compact-table';
     const columns=[
@@ -446,7 +464,7 @@ function renderList(target, rows, limit, more, allowCompare) {
       const evidenceStatus=row.pending?'待核':row.hasPending?'含待复核字段':'已核参数';
       first.append(document.createTextNode(' '),node('span',evidenceStatus,'parameter-compact-status '+(row.pending?'pending':row.hasPending?'partial':'verified')));
       const allFields=node('details');allFields.className='parameter-compact-evidence';
-      allFields.append(node('summary','组别详情、疗程与出处'),evidence(row));first.append(allFields);
+      allFields.append(node('summary','组别详情、疗程与出处'),evidence(row));first.append(allFields,reason(row,active));
       tr.append(first);
       for(const[field,,suffix]of columns)tr.append(displayValue(row,field,suffix));
       if(allowCompare){const actions=node('td');if(row.pending)actions.textContent='先核对来源';else{actions.append(comparisonActions(row));}tr.append(actions);}
@@ -460,7 +478,7 @@ function renderList(target, rows, limit, more, allowCompare) {
     const article = node('article');
     article.append(recordBadges(row),methodLinks(row));if(row.hasPending)article.append(node('span','本组还有参数待核对','record-badge pending'));article.append(node('h3',rowTitle(row)));
     const title=link(row.paper.title,origin(row.paper));title.className='record-paper-title';title.title=row.paper.title;
-    const meta=node('p',[row.paper.author,'PMID '+row.paper.id].filter(Boolean).join(' · '));meta.className='record-meta';article.append(title,meta,recordHighlights(row));
+    const meta=node('p',[row.paper.author,'PMID '+row.paper.id].filter(Boolean).join(' · '));meta.className='record-meta';article.append(title,meta,recordHighlights(row),reason(row,active));
     if(!row.pending&&inputs.site.value){
       const study=studyData.studies.find(s=>s.id===row.paper.card&&s.doi?.toLowerCase()===row.paper.doi?.toLowerCase());
       const result=study?.results[0];
@@ -500,6 +518,11 @@ function render() {
   const filters = normalize(raw);
   const invalid = Object.keys(numeric).filter(key => raw[key] && !filters[key]);
   activeFilters.replaceChildren();
+  const term=new URL(location.href).searchParams.get('query');
+  if(term){
+    const missing=parseEvidenceQuestion(term).unknown;
+    if(missing.length)activeFilters.append(node('small','未筛选：'+missing.join('、')));
+  }
   advancedSummary.textContent='测温与参数类型';
   $('parameter-filter-count').textContent=Object.values(raw).filter(Boolean).length?'已选 '+Object.values(raw).filter(Boolean).length+' 项':'可选';
   for (const [key,value] of Object.entries(raw).filter(([,v]) => v)) {
@@ -509,7 +532,8 @@ function render() {
     chip.type = 'button';
     chip.setAttribute('aria-label', '移除' + label + '：' + display);
     chip.onclick = () => { inputs[key].value = ''; visibleConditions.delete(key); refresh(); (activeFilters.querySelector('button') || showResults).focus(); };
-    activeFilters.append(chip);
+    const change=node('button',label+'：'+display);change.type='button';change.onclick=()=>addCondition(key);
+    chip.textContent='×';const pair=node('span');pair.className='intent-pair';pair.append(change,chip);activeFilters.append(pair);
   }
   if (invalid.length) advanced.open = true;
   const rows = [], pending = [], candidates = [];
@@ -676,3 +700,5 @@ try {
   $('protocol-check-status').textContent = indexError;
   pendingProtocolQuery = null;
 }
+
+document.addEventListener('cangjingge:language',()=>{if(data)render()});
