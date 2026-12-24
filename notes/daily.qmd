@@ -3,10 +3,36 @@ title: "每日推荐"
 subtitle: "按北京时间查看文献日报和按问题读。"
 toc: false
 page-layout: full
+listing:
+  - id: pi-mail-guides
+    contents: "issues/????-??-??-pi-*.qmd"
+    exclude:
+      title: "经颅光刺激往期导读：从剂量、读数到对照"
+    type: default
+    fields: [title, date]
+    sort: "date desc"
+    filter-ui: false
+    sort-ui: false
 ---
 
 ```{=html}
 <a class="feed-link" href="../rss.xml">订阅 RSS</a>
+```
+
+:::: {#pi-guide-panel role="region" aria-labelledby="pi-guide-heading"}
+
+```{=html}
+<h2 id="pi-guide-heading">PI 邮报导读</h2>
+```
+
+[经颅光刺激往期导读](issues/2026-12-20-pi-reading-archive.qmd)
+
+::: {#pi-mail-guides}
+:::
+
+::::
+
+```{=html}
 <section class="recommendation-controls" aria-label="筛选每日推荐" hidden>
   <div class="recommendation-fields">
     <label><span>关键词</span><input type="search" id="recommendation-query" placeholder="题名、作者、DOI、PMID 或研究问题"></label>

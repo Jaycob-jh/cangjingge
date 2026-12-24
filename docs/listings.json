@@ -244,5 +244,12 @@
       "/notes/posts/personalized-neuromodulation.html",
       "/notes/posts/reading-guide.html"
     ]
+  },
+  {
+    "listing": "/notes/daily.html",
+    "items": [
+      "/notes/issues/2026-12-23-pi-lewylight.html",
+      "/notes/issues/2026-12-23-pi-monteiro-sham.html"
+    ]
   }
 ]
