@@ -14,7 +14,9 @@ const more = document.querySelector('#recommendation-more');
 const pageSize = 12;
 const groups = [...document.querySelectorAll('.recommendation-day')];
 const grouped = document.querySelector('#recommendation-results').dataset.grouped === 'true';
-const normalize = value => value.normalize('NFKC').toLowerCase().trim();
+import {normalize,readingQuery} from './reading-query.mjs';
+// A missing supplement must never disable the original archive.
+const translation=grouped?import('./digest-english.mjs').catch(()=>null):null;
 const cards = [...document.querySelectorAll('.recommendation-card')].map(element => {
   const body = element.querySelector('.recommendation-text');
   const title=element.querySelector('summary span');
@@ -49,14 +51,14 @@ source.value = params.get('source') || '';
 
 let limit = pageSize;
 function render() {
-  const words = normalize(query.value).split(/\s+/).filter(Boolean);
+  const matchesQuery=readingQuery(query.value);
   let matches = 0;
   const matchedDays = new Set();
   for (const card of cards) {
     const match = (!topic.value || card.topics.includes(topic.value)) &&
       (!date.value || card.date === date.value) &&
       (!source.value || card.source === source.value) &&
-      words.every(word => card.search.includes(word));
+      matchesQuery(card.search);
     if (match) {
       matches += 1;
       matchedDays.add(card.date);
@@ -80,7 +82,7 @@ function filter(event) {
     if (value) url.searchParams.set(name, value);
     else url.searchParams.delete(name);
   }
-  if (oldCategory) url.hash = '';
+  url.hash = '';
   history.replaceState(null, '', url);
   limit = pageSize;
   render();
@@ -102,12 +104,24 @@ more.addEventListener('click', () => {
   render();
   const shown = grouped ? groups.filter(group => !group.hidden) :
     cards.filter(card => !card.element.hidden).map(card => card.element);
-  shown[start]?.querySelector('h2 a').focus();
+  shown[start]?.querySelector('h2 a, summary, a')?.focus();
 });
 form.hidden = count.hidden = false;
 render();
-const linked = document.getElementById(location.hash.slice(1));
-if (linked instanceof HTMLDetailsElement && linked.closest('.recommendation-day')) linked.open = true;
+function reveal(){
+ const linked=document.getElementById(location.hash.slice(1));
+ if(!linked?.matches('.recommendation-entry > details'))return;
+ const card=linked.closest('article');
+ if(card.hidden){
+   query.value=topic.value=source.value='';
+   date.value=card.dataset.date;
+   filter();
+   history.replaceState(null,'',location.search+'#'+linked.id);
+ }
+ linked.open=true;
+ requestAnimationFrame(()=>linked.scrollIntoView({block:'start'}));
+}
+window.addEventListener('hashchange',reveal);
 
 
 // Reuse the linked public note on demand. Keep the original dispatch untouched for copying.
@@ -140,7 +154,8 @@ for(const {element} of cards){
    peek.textContent=preview;details.querySelector('summary').append(peek);
  }
  const note=nav.querySelector('a[href*="posts/"]');
- const heading=caption('strong','推荐原文','Original digest');
+ const heading=document.createElement('strong');
+ heading.append(caption('span','推荐原文','Original in Chinese'));
  heading.className='digest-heading';dispatch.before(heading);
  const meta=body.querySelector('.recommendation-meta');
  if(meta){
@@ -183,3 +198,47 @@ for(const {element} of cards){
  }
  details.addEventListener('toggle',expand);expand();
 }
+
+
+if(translation)translation.then(bundle=>{
+ for(const card of cards){
+   const details=card.element.querySelector('details');
+   const body=details?.querySelector('.recommendation-text');
+   const original=body?.querySelector(':scope > div[translate=no]');
+   const entry=bundle?.digests.get(details?.id);
+   if(!entry||!original||bundle.digestHash(original.textContent)!==entry[0])continue;
+   const text=entry[1];
+   card.search+=' '+normalize(text);
+   const peek=document.createElement('span');
+   peek.className='digest-peek digest-preview-en';
+   peek.lang='en';peek.translate=false;peek.textContent=text;
+   details.querySelector('summary').append(peek);
+   const heading=body.querySelector('.digest-heading span');
+   const label=document.createElement('span');
+   label.textContent='推荐原文';label.dataset.uiEn='English summary';
+   heading.replaceWith(label);
+   const section=document.createElement('section');section.className='digest-en';
+   section.lang='en';section.translate=false;
+   const p=document.createElement('p');p.textContent=text;section.append(p);
+   const urls=new Set([...body.querySelectorAll('nav a')].map(a=>a.href));
+   let num=0;
+   for(const link of original.querySelectorAll('a[href^="https://"]')){
+     if(urls.has(link.href))continue;
+     urls.add(link.href);
+     const a=document.createElement('a');a.href=link.href;a.rel='noopener noreferrer';a.target='_blank';
+     a.textContent='Source '+(++num);section.append(a,' ');
+   }
+   const toggle=document.createElement('button');
+   toggle.type='button';toggle.className='btn btn-sm btn-outline-primary';
+   const set=shown=>{
+     toggle.setAttribute('aria-expanded',String(shown));
+     toggle.textContent=shown?'Hide Chinese original':'Read original in Chinese';
+     body.toggleAttribute('data-show-original',shown);
+   };
+   toggle.onclick=()=>set(!body.hasAttribute('data-show-original'));
+   set(false);section.append(toggle);
+   original.lang='zh';original.before(section);
+ }
+ render();reveal();
+});
+else reveal();

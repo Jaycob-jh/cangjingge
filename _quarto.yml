@@ -6,6 +6,9 @@ project:
     - assets/parameter-labels.mjs
     - assets/parameter-english.mjs
     - assets/study-english.mjs
+    - assets/topic-english.mjs
+    - assets/digest-english.mjs
+    - assets/reading-query.mjs
     - assets/search-intent.mjs
     - assets/match-detail.mjs
     - assets/workspace.mjs

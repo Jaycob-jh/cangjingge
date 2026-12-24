@@ -71,7 +71,7 @@ async function suite(browser,root,width,lang,dark){
    if(mobile&&dark)check(metrics.menuVisible&&metrics.menu?.includes('e3efff'),label+' menu');
    if(i===9&&!mobile)check(/^rgb\(/.test(metrics.sticky),label+' sticky');
    if(lang==='en')check(!metrics.english.some(t=>t!=='中文'),label+' untranslated controls '+metrics.english.join(', '));
-   if(i===10&&lang==='en')check(await page.locator('.guide-language').count(),label+' notice');
+   if(i===10&&lang==='en')check((await page.locator('main').innerText()).includes('Nine design choices') && (await page.locator('#TOC').textContent()).includes('Nine design choices'),label+' translated article and contents');
    if(i===4&&lang==='en')check(new Set(metrics.topics).size===metrics.topics.length&&!metrics.topics.some(t=>t.includes('超声')),label+' topics');
    if(i===8&&lang==='en')check(metrics.status.includes('reviewed full text')&&!/[\u4e00-\u9fa5]/.test(metrics.status),label+' evidence summary');
    if(i===3)check(await page.locator('.card .basket-add').count()>0,label+' note action');

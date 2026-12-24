@@ -83,7 +83,8 @@ export function dailyButton(card){
    const body=[...card.querySelectorAll('.recommendation-text>div[translate=no] p')].map(p=>p.textContent).join('\n');
    const meta=dailyMetadata(record,{doi:item.doi,author:card.dataset.author||field('作者')||field('Authors'),year:card.dataset.year||field('发表年份')||field('Year')},body);
    const lines=citation({...record,...item,...meta,doi:item.doi||record?.doi,pmid:item.pmid||record?.pmid},'notes/daily.html?date='+card.dataset.date+'#'+card.querySelector('details').id);
-   for(const p of card.querySelectorAll('.recommendation-text>div[translate=no] p')){
+   const summary=en()&&card.querySelector('.digest-en');
+   for(const p of (summary||card).querySelectorAll(summary?'p':'.recommendation-text>div[translate=no] p')){
       const copy=p.cloneNode(true);copy.querySelectorAll('br').forEach(br=>br.replaceWith('\n'));
       for(const a of copy.querySelectorAll('a'))a.replaceWith('['+clean(a.textContent)+'](<'+a.href+'>)');
       lines.push(copy.textContent.trim(),'');

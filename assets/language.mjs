@@ -1259,12 +1259,15 @@ const home=document.querySelector('.atlas-home');
 const toolbar=document.querySelector('#quarto-header .quarto-navbar-tools');
 const root=new URL('../',import.meta.url);
 const page=location.pathname.slice(root.pathname.length).replace(/index\.html$/,'');
-const landing=['','library/','library/record.html','notes/','notes/questions.html','notes/daily.html','research/','research/tpbm.html','research/ask.html','research/tpbm-parameters.html','research/tpbm-compare.html','research/reading-intake.html','people/','publications/','join/'].includes(page);
+const questionList=page==='notes/questions.html';
+const guide=questionList||/^research\/(?:$|(?:topic-[^/]+|history[^/]*|personalized-networks|tpbm|eeg-cognition|tpbm-questions)\.html$)/.test(page);
+let guideLabels,evidenceLabels;
+const landing=guide||['','library/','library/record.html','notes/','notes/questions.html','notes/daily.html','research/','research/tpbm.html','research/ask.html','research/tpbm-parameters.html','research/tpbm-compare.html','research/reading-intake.html','people/','publications/','join/'].includes(page);
 const sourceLang=document.documentElement.lang||'zh';
 const originalTitle=document.title;
 const originals=new WeakMap();
 const fields=['aria-label','placeholder','title','alt','label'];
-const excluded='.lang-switch,script,style,code,pre,kbd,textarea,[contenteditable],.saved-popover a,.aa-Item,.aa-InputWrapper,.listing-description,.listing-title,.topic-doi,.basket-list a,[translate=no]';
+const excluded=(questionList||page==='notes/daily.html'?'':'.listing-description,.listing-title,')+'.lang-switch,script,style,code:not(pre.text>code),pre:not(.text),kbd,textarea,[contenteditable],.saved-popover a,.aa-Item,.aa-InputWrapper,.topic-doi,.basket-list a,[translate=no]';
 const studyId=document.querySelector('#study-reading-links')?.dataset.study;
 const sections='.tp-study-fields,#结果怎么看,#对实验设计有什么用';
 const chrome=(studyId?'#怎么做,#结果怎么看,#对实验设计有什么用,':'')+'.tp-study-fields,.tp-study-actions,.meeting-copy,.study-flags,#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools,.topic-bibliography,#topic-updates,[data-topic-overview],.zk-reading-links,.record-citations';
@@ -1359,6 +1362,20 @@ function runtimeLabel(text, el) {
 
 
 function english(text,el){
+  if(text==='在家照光半年，怎么测认知变化？')return 'How should cognition be measured after six months of home illumination?';
+  if(text==='戴同样的头盔，怎么测出经颅光刺激对认知有没有帮助？')return 'How can identical helmets reveal a cognitive benefit from light?';
+  if(text==='PI 邮报导读')return 'PI reading guides';
+  if(text==='经颅光刺激往期导读')return 'Earlier tPBM guides';
+  if(guide&&text==='、')return ', ';
+  if(/^\d+(?: \/ \d+)? 篇论文$/.test(text))return text.replace('篇论文','papers');
+  if(text==='公开正文｜表 3–4 已复核')return 'Public full text · Tables 3–4 checked';
+  if(text==='公开正文｜结果段已复核')return 'Public full text · Results checked';
+  if(text==='公开正文｜综述')return 'Public full text · Review';
+  if(text==='全文与图注')return 'Full text and figure legends';
+  if(text==='仅核对书目信息')return 'Citation only';
+  if(text==='作者接收稿')return 'Accepted manuscript';
+  if(evidenceLabels?.has(text))return evidenceLabels.get(text);
+  if(guideLabels?.has(text))return guideLabels.get(text);
  if(text==='含相关参数，具体组别见原文研究设计。')return 'Relevant parameters are reported. Check the original design for arm details.';
   const id=el.closest('[data-review-id]')?.dataset.reviewId||studyId;
   if(id){
@@ -1449,7 +1466,16 @@ function localize(node,field=''){
   const alternate=field==='aria-label'?el.getAttribute('data-ui-en-label'):field==='title'?el.getAttribute('data-ui-en-title'):field?'':el.getAttribute('data-ui-en');
   const translated=lang==='en'&&!el.closest('[data-original-zh]')?
     (alternate&&alternate!==trimmed?alternate:english(trimmed,el)):trimmed;
-  const next=source.replace(trimmed,()=>translated);
+  let next=source.replace(trimmed,()=>translated);
+  if(guide&&lang==='en'&&!field&&el.closest('main p, main li, main td, main blockquote')){
+    if(next==='、'||next==='，')next=', ';
+    if(next==='。')next='.';
+    if(next==='：')next=' ';
+    if(trimmed.startsWith('。')&&/^[A-Z]/.test(next))next='. '+next;
+    // Chinese prose often has no space between a bold phrase and its neighbors.
+    if(node.previousSibling?.nodeType===1&&/^[\w“—(]/.test(next))next=' '+next;
+    if(node.nextSibling?.nodeType===1&&/[\w.,?”)—]$/.test(next))next+=' ';
+  }
   if(next===value)return;
   const memory=record||{};
   memory[field]={source,written:next};originals.set(node,memory);
@@ -1492,7 +1518,17 @@ function original(on){
 originalButton.onclick=()=>original(originalButton.getAttribute('aria-pressed')!=='true');
 async function change(next){
   const request=++revision;
-  if(next==='en'&&/^(library\/(tpbm\/|record)|research\/)/.test(page)){
+  if(next==='en'&&page==='notes/daily.html'){
+    try{evidenceLabels=(await import('./digest-english.mjs')).evidenceLabels}
+    catch(error){console.warn('English digest unavailable',error)}
+    if(request!==revision)return;
+  }
+  if(next==='en'&&guide){
+    try{guideLabels=(await import('./topic-english.mjs')).topicEnglish}
+    catch(error){console.warn('Topic translation unavailable',error)}
+    if(request!==revision)return;
+  }
+  if(next==='en'&&!guide&&/^(library\/(tpbm\/|record)|research\/)/.test(page)){
     try{await loadEnglish()}catch(error){console.warn('English study text unavailable',error)}
     if(request!==revision)return;
   }
@@ -1506,18 +1542,9 @@ async function change(next){
   document.documentElement.dataset.ui=lang;
   const title=originalTitle.split(' – ')[0];
   const paperTitle=page==='library/record.html'?document.querySelector('#catalog-record')?.dataset.paperTitle:'';
-  document.title=en?(home?'Neuromodulation Library · Cangjingge':(paperTitle||labels.get(title)||title)+' · Cangjingge'):(paperTitle?paperTitle+' – 藏经阁 Cangjingge':originalTitle);
+  document.title=en?(home?'Neuromodulation Library · Cangjingge':(paperTitle||guideLabels?.get(title)||labels.get(title)||title)+' · Cangjingge'):(paperTitle?paperTitle+' – 藏经阁 Cangjingge':originalTitle);
   for(const button of switcher.children)button.setAttribute('aria-pressed',String(button.lang===lang));
   document.querySelectorAll(chrome+(landing?',main,.zk-team-page':'')).forEach(apply);
-  if(!landing && /^research\/(?:topic-|personalized-networks|history)/.test(page)){
-    const main=document.querySelector('main');
-    main?.querySelector('.guide-language')?.remove();
-    if(en&&main){
-      const note=document.createElement('p');note.className='guide-language';note.lang='en';note.translate=false;
-      note.textContent='This in-depth guide is currently in Chinese; interface and citations are bilingual.';
-      main.prepend(note);
-    }
-  }
   if(!landing){
     document.querySelector('main')?.setAttribute('lang',sourceLang);
   }
@@ -1542,4 +1569,63 @@ if(toolbar){
   window.addEventListener('pageshow',e=>{
     if(e.persisted)try{change(localStorage.getItem(key)==='en'?'en':'zh');}catch{}
   });
+}
+
+
+// Load section text only on a search, not on ordinary visits to the topic list.
+if(page==='research/'){
+ const panel=document.createElement('search');
+ panel.className='guide-finder';panel.translate=false;
+ const input=document.createElement('input');
+ input.type='search';input.className='form-control';input.id='guide-keyword';
+ const label=document.createElement('label');label.htmlFor=input.id;
+ const status=document.createElement('small');status.setAttribute('role','status');
+ const list=document.createElement('ol');
+ panel.append(label,input,status,list);
+ document.querySelector('#title-block-header')?.after(panel);
+ let pending,sequence=0;
+ async function search(){
+   const seq=++sequence, en=lang==='en';
+   label.textContent=en?'Search within guides':'检索专题正文';
+   input.placeholder=en?'e.g. duty cycle, 假刺激, 810 nm':'例如 占空比、sham、810 nm';
+   const value=input.value.trim();
+   list.replaceChildren();list.hidden=true;status.textContent='';
+   if(!value)return;
+   try{
+     pending??=Promise.all([import('./reading-query.mjs'),import('./topic-english.mjs'),
+       fetch(new URL('./guide-sections.json',import.meta.url)).then(r=>r.json())]);
+     const [{normalize,readingQuery},{topicEnglish},docs]=await pending;
+     if(seq!==sequence)return;
+     const match=readingQuery(value),tr=s=>topicEnglish.get(s)||labels.get(s)||s;
+     const hits=[];
+     for(const [file,sections] of Object.entries(docs)){
+       const title=sections[0][1][0];
+       for(const [id,parts] of sections){
+         if(!id&&sections.slice(1).some(([_,other])=>other[0]===title))continue;
+         const keys=[...parts,...parts.map(tr)];
+         if(!match(normalize(keys.join(' '))))continue;
+         const item=document.createElement('li'),a=document.createElement('a');
+         a.href=file+(id?'#'+encodeURIComponent(id):'');
+         const show=s=>en?tr(s):s;
+         a.textContent=show(title)+(id&&parts[0]!==title?' · '+show(parts[0]):'');
+         item.append(a);
+         const snippet=parts.slice(1).find(s=>s.length>6&&match(normalize(s+' '+tr(s))));
+         if(snippet){
+           const line=document.createElement('span');line.textContent=show(snippet);item.append(line);
+         }
+         hits.push({item,heading:match(normalize(parts[0]+' '+tr(parts[0])))});
+       }
+     }
+     status.textContent=hits.length?(en?hits.length+' matching sections':'找到 '+hits.length+' 个相关章节'):
+       (en?'No matching section. Try fewer keywords.':'没有匹配的章节，试试更短的词。');
+     list.hidden=!hits.length;
+     list.append(...hits.sort((a,b)=>b.heading-a.heading).map(h=>h.item));
+   }catch{
+     pending=null;
+     if(seq===sequence)status.textContent=en?'Please retry or browse below.':'请重试，或直接浏览下方专题。';
+   }
+ }
+ input.addEventListener('input',search);
+ document.addEventListener('cangjingge:language',search);
+ search();
 }

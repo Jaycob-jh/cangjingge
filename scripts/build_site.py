@@ -49,6 +49,7 @@ def main():
             link=f'<link rel="alternate" type="application/rss+xml" title="藏经阁 · RSS" href="{feed}">'
             page.write_text(text.replace('</head>',link+'\n</head>',1),encoding='utf8')
     (docs/'.nojekyll').touch()
+    run(sys.executable,'scripts/build_guide_search.py')
     run(sys.executable,'scripts/verify_pages.py')
     print('成功：docs/ 可以提交到 GitHub；Pages 源选择 main /docs。')
 if __name__ == '__main__':

@@ -1002,3 +1002,23 @@ html[data-ui=en] .recommendation-entry summary .digest-peek{display:none}
 .digest-meta dt,.digest-meta dd{margin:0;overflow-wrap:anywhere}
 
 @media(max-width:48rem){html[data-ui=en] .tp-study-fields>div{grid-template-columns:minmax(0,1fr);gap:.1rem}}
+
+
+.digest-en,.recommendation-entry summary .digest-preview-en {display:none}
+html[data-ui=en] .recommendation-entry details:not([open])>summary .digest-preview-en{display:-webkit-box}
+html[data-ui=en] .digest-en{display:block;margin:0 0 .8rem;line-height:1.7;overflow-wrap:anywhere}
+.digest-en a{margin-inline-end:.75rem}
+html[data-ui=en] .recommendation-text:not([data-show-original])>.digest-en~:is(div[translate=no],.digest-note,details:has(.digest-note)){display:none}
+.recommendation-entry>details {scroll-margin-top:6rem}
+
+
+
+.guide-finder{display:block;margin:1rem 0 1.25rem}
+.guide-finder label{font-weight:600;margin-bottom:.4rem}
+.guide-finder small{display:block;margin-top:.4rem}
+.guide-finder ol{max-height:46vh;overflow:auto;margin:.6rem 0;padding-left:1.7rem}
+.guide-finder li{padding:.4rem 0;overflow-wrap:anywhere}
+.guide-finder li span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.91rem;margin-top:.15rem}
+
+
+pre.text:has(>code){white-space:pre-wrap;overflow-wrap:anywhere}
