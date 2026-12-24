@@ -17,7 +17,7 @@ const positives=[
  ['小鼠810纳米每天1次持续3天8J/cm2','salehpour2018-sd-laser'],
  ['人体850纳米每天1次持续5天共5次','papi2022-active'],
  ['小鼠810纳米每周3次持续4周8J/cm2','meynagh2019-pbm-mb'],
- ['小鼠808纳米每天1次持续8天','li2021-repeated-trauma'],
+ ['大鼠808纳米每天1次持续8天','li2021-repeated-trauma'],
  ['人体635纳米每周6次持续12周共72次','herkes2023-stage1-635'],
  ['人体810纳米每周6次持续12周共72次','herkes2023-stage2-switch-810'],
  ['小鼠660纳米每周3次持续6周4J/cm2','salehpour2017-660-4'],
@@ -37,6 +37,8 @@ const positives=[
 ];
 for(const[q,id]of positives){const r=retrieveEvidence(index,studies,q);assert(r.recognized,q+JSON.stringify(r.warnings));assert(r.groups.some(g=>g.group==='course:'+id),q);}
 const negatives=[
+ // Li et al., doi:10.1038/s41380-021-01088-z, Fig. 4. The repeated-trauma model used rats.
+ ['小鼠808纳米每天1次持续8天','li2021-repeated-trauma'],
  ['人体810纳米每周3次持续12周45J/cm2','chao2019-posterior'],
  ['人体810纳米每周3次持续12周60J/cm2','chao2019-intranasal'],
  ['人体810纳米持续8周40Hz','chao2020-anterior'],

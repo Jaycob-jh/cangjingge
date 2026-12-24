@@ -16,7 +16,7 @@ function targetSide(text) {
 }
 function targetMatches(value, query) {
   const side = targetSide(query);
-  const region = query.toLowerCase().replace(/^(?:右侧?|左侧?|双侧|两侧|right\b|left\b|bilateral\b)\s*/u, '');
+  const region = query.toLowerCase().replace(/^((?:(?:right|left|bilateral) )?)prefrontal cortex$/,'$1prefrontal').replace(/^(?:右侧?|左侧?|双侧|两侧|right\b|left\b|bilateral\b)\s*/u, '');
   const synonyms = [region, targetAliases[region]];
   if (/^(?:dlpfc|dorsolateral prefrontal(?: cortex)?|背外侧前额叶)$/i.test(region)) synonyms.push('dlpfc', 'dorsolateral prefrontal', 'dorsolateral pfc');
   if (region === '前额叶' || region === 'prefrontal') synonyms.push('dlpfc');

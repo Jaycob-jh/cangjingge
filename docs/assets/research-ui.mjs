@@ -90,6 +90,11 @@ export function recordFields(row, labels) {
     }
     list.append(li);
   }
+  const original=el('details',undefined,'parameter-original');
+  original.translate=false;
+  original.append(el('summary','View original Chinese'));
+  for(const item of row.entries)original.append(el('p',[labels[item.field]||item.field,courseValue(item),item.source_note].filter(Boolean).join(' · ')));
+  const tail=el('li');tail.className='original-row';tail.append(original);list.append(tail);
   return list;
 }
 export function recordComparison(rows,labels){

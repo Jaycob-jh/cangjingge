@@ -1,7 +1,9 @@
 // Shared by catalog, command palette, evidence and parameter search.
 export const electrode=/^(?:fp[12z]|[fcp][3478z]|m1|o[12]|t[34])$/i;
 export const publicationYear=q=>/^(?:19[5-9]\d|20[0-2]\d|203[0-5])$/.test(String(q).trim())?String(q).trim():'';
+const temperatureSites={Scalp:'头皮',Skin:'皮肤',Cortex:'皮层',Skull:'颅骨'};
 export const heatLabels={
+ ...Object.fromEntries(Object.entries(temperatureSites).map(([site,cn])=>[site,[cn+'实测温度',site+' temperature measured']])),
  mentioned:['提及测温','Temperature mentioned'],Yes:['实际测温','Measured temperature'],
  delta:['报告温升数值','Temperature change reported'],anchored:['组别、部位和时间明确','Group, location and time reported'],
  matched:['温度匹配热对照','Temperature-matched control']
@@ -10,13 +12,21 @@ export function thermal(entries,group){
  const has=(field,re)=>entries.some(e=>e.field===field&&re.test(String(e.value).trim()));
  const temp_measured=has('Temperature_Measured',/^(Measured|Yes)$/i);
  const temp_delta_reported=temp_measured&&entries.some(e=>/^(Max|Mean)_Delta_T_C$/.test(e.field)&&/[-+]?\d/.test(e.value));
- return {temp_mentioned:entries.some(e=>/^(Temperature_Measured|Temperature_Location|Max_Delta_T_C|Mean_Delta_T_C)$/.test(e.field)),
+ const sites=Object.keys(temperatureSites).map(site=>[site,temp_measured&&has('Temperature_Location',new RegExp('^'+site+'$','i'))]);
+ return {...Object.fromEntries(sites),temp_mentioned:entries.some(e=>/^(Temperature_Measured|Temperature_Location|Max_Delta_T_C|Mean_Delta_T_C)$/.test(e.field)),
  temp_measured,temp_delta_reported,temp_anchored:Boolean(group&&temp_measured&&has('Temperature_Location',/^(?!unknown|unclear|NR|未).+/i)&&has('Temperature_Timepoint',/^(?!unknown|unclear|NR|未).+/i)),
  thermal_matched_sham:has('Thermal_Matched_Sham',/^(yes|true)$/i)};
 }
-export const heatKeys={mentioned:'temp_mentioned',Yes:'temp_measured',delta:'temp_delta_reported',anchored:'temp_anchored',matched:'thermal_matched_sham'};
+export const heatKeys={...Object.fromEntries(Object.keys(temperatureSites).map(site=>[site,site])),mentioned:'temp_mentioned',Yes:'temp_measured',delta:'temp_delta_reported',anchored:'temp_anchored',matched:'thermal_matched_sham'};
 export function intent(raw){
  let text=String(raw).normalize('NFKC').trim(),extra={};
+ if(!/10\.\d{4,9}\/|^PMID/i.test(text))text=englishConditions(text);
+ text=text.replace(/\b(?:(?:monitored|recorded|measured|monitor|measure|record)\s+(?:the )?(scalp|skin|cortex|cortical|skull)\s+temperature|(scalp|skin|cortex|cortical|skull)\s+temperature (?:measurement[s]?|was measured|was monitored))\b/gi,(_,a,b)=>{
+   const name=(a||b).toLowerCase().replace('cortical','cortex');
+   const site=name[0].toUpperCase()+name.slice(1);
+   if(extra.temperature&&extra.temperature!==site)return ' distinctMeasurementSites ';
+   extra.temperature=site;return ' ';
+ });
  if(publicationYear(text))return {text:'',extra:{year:text}};
  if(/^\d{3,4}$/.test(text))text+=' nm';
  text=text.replace(/^(\d{3,4})\s*波长$/,'$1 nm').replace(/^波长\s*(\d{3,4})$/,'$1 nm')
@@ -42,4 +52,33 @@ export function intent(raw){
 }
 export function structured(q){
  return /(?:\d\s*(?:nm|纳米|赫兹|hz\b)|排除动物|非动物|不要动物|测温|温升|温度匹配|假刺激|\b(?:sham|temperature|thermometry)\b|\d\s*(?:次|周|sessions?\b)|占空比|辐照度)/i.test(q)||electrode.test(q.trim());
+}
+
+
+function englishConditions(text){
+ const nums='zero one two three four five six seven eight nine ten eleven twelve'.split(' ');
+ return text.replace(/[‐‑–-](?=(?:nm|Hz|week|day|minute|second|mW|J)\b)/gi,' ')
+ .replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)(?=[ -]+(?:times?|sessions?|weeks?|days?|minutes?)\b)/gi,n=>nums.indexOf(n.toLowerCase()))
+ .replace(/\b(completed|planned)\s+(at least|at most|more than|less than)\s+(\d+)\s+sessions?\b/gi,(_,b,c,n)=>(b.toLowerCase()==='completed'?'实际完成':'计划')+({'at least':'>=','at most':'<=','more than':'>','less than':'<'})[c.toLowerCase()] +n+'次')
+ .replace(/\b(once|twice|thrice)\b/gi,n=>({once:1,twice:2,thrice:3})[n.toLowerCase()]+' times')
+ .replace(/\b(\d+)\s*(?:times?|sessions?|treatments?)\s*(?:per\s+|a\s+|each\s+|\/\s*)?(week(?:ly)?|day|daily)\b/gi,(_,n,u)=>/^week/i.test(u)?'每周'+n+'次':'每天'+n+'次')
+ .replace(/\b(?:follow[- ]up|washout)\s+(?:of\s+)?(\d+)\s*weeks?\b|\b(\d+)\s*weeks?[\s-]+(?:follow[- ]up|washout)\b/gi,(_,a,b)=>'随访'+(a||b)+'周')
+ .replace(/\b(\d+)\s*weeks?\b/gi,'持续$1周')
+ .replace(/\b(\d+)\s+(?:treatment )?sessions?\s+(completed|planned)\b/gi,'$2 $1 sessions')
+ .replace(/\b(?:total of|total)\s+(\d+)\s+sessions?\b/gi,'共$1次')
+ .replace(/\b(healthy (?:human )?(?:volunteers?|participants?|subjects?|individuals?)|healthy humans?)\b/gi,'健康人')
+ .replace(/\b(?:thermal effects?|heat effects?)\b/gi,'热效应')
+ .replace(/\b(?:light penetration|penetration depth|light transmission)\b/gi,'光穿透')
+ .replace(/\b(?:functional connectivity|brain networks?)\b/gi,'功能连接')
+ .replace(/\b(?:microstates)\b/gi,'microstate')
+ .replace(/\b(?:cognitive outcomes?|cognitive performance)\b/gi,'认知')
+ .replace(/\bpatients?\b/gi,'患者').replace(/\b(?:rats?|rodents?|murine)\b/gi,'动物')
+ .replace(/\b(?:right|left|bilateral)[- ](?=PFC|DLPFC|prefrontal)/gi,v=>v.slice(0,-1)+' ')
+ .replace(/\bPFC\b/gi,'prefrontal').replace(/\bcontinuous (?:light|illumination|stimulation)\b/gi,'连续光')
+ .replace(/\b(?:temperature (?:rise|change|increase) (?:was )?reported|rise in temperature reported)\b/gi,'报告温升数值')
+ .replace(/\b(?:monitored|recorded|measured|monitor|measure|record)\s+(?:the )?temperature\b|\btemperature (?:measurement[s]?|was measured|was monitored)\b/gi,'实测温度')
+ .replace(/\b(?:reported|report|quantified)\s+(?:a |the )?(?:temperature (?:rise|increase|change)|rise in temperature)\b/gi,'报告温升数值')
+ .replace(/\b(?:at least|no less than)\s+(?=\d)/gi,'>=').replace(/\b(?:at most|no more than)\s+(?=\d)/gi,'<=')
+ .replace(/\b(?:less than|below)\s+(?=\d)/gi,'<').replace(/\b(?:above|more than)\s+(?=\d)/gi,'>')
+ .replace(/\b(nanometers?|nanometres?)\b/gi,'nm').replace(/cm\^2/gi,'cm2');
 }

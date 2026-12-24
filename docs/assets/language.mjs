@@ -1,4 +1,4 @@
-import {translations,description} from './parameter-labels.mjs';
+import {translations,description,studyText,loadEnglish} from './parameter-labels.mjs';
 // Chinese UI text | English UI text
 const labels=new Map(`赵晨光|Chenguang Zhao
 李智林|Zhilin Li
@@ -50,6 +50,10 @@ Iba-1 免疫组化|Iba-1 immunohistochemistry
 连续与脉冲|Continuous and pulsed light
 快速检索 · Ctrl+K|Quick search · Ctrl+K
 提及测温|Temperature mentioned
+头皮实测温度|Scalp temperature measured
+皮肤实测温度|Skin temperature measured
+皮层实测温度|Cortex temperature measured
+颅骨实测温度|Skull temperature measured
 实际测温|Measured temperature
 报告温升数值|Temperature change reported
 组别、部位和时间明确|Group, location and time reported
@@ -1261,7 +1265,9 @@ const originalTitle=document.title;
 const originals=new WeakMap();
 const fields=['aria-label','placeholder','title','alt','label'];
 const excluded='.lang-switch,script,style,code,pre,kbd,textarea,[contenteditable],.saved-popover a,.aa-Item,.aa-InputWrapper,.listing-description,.listing-title,.topic-doi,.basket-list a,[translate=no]';
-const chrome='.tp-study-fields,.tp-study-actions,.meeting-copy,.study-flags,#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools,.topic-bibliography,#topic-updates,[data-topic-overview],.zk-reading-links,.record-citations';
+const studyId=document.querySelector('#study-reading-links')?.dataset.study;
+const sections='.tp-study-fields,#结果怎么看,#对实验设计有什么用';
+const chrome=(studyId?'#怎么做,#结果怎么看,#对实验设计有什么用,':'')+'.tp-study-fields,.tp-study-actions,.meeting-copy,.study-flags,#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools,.topic-bibliography,#topic-updates,[data-topic-overview],.zk-reading-links,.record-citations';
 let lang='zh';
 try{if(localStorage.getItem(key)==='en')lang='en';}catch{}
 
@@ -1353,6 +1359,21 @@ function runtimeLabel(text, el) {
 
 
 function english(text,el){
+ if(text==='含相关参数，具体组别见原文研究设计。')return 'Relevant parameters are reported. Check the original design for arm details.';
+  const id=el.closest('[data-review-id]')?.dataset.reviewId||studyId;
+  if(id){
+    const v=text.replace(/（$/,'');
+    const t=studyText(id,v,true);
+    if(t!==v)return t+(v!==text?' (':'');
+    if(studyId){
+      const title={'怎么做':'Methods','结果怎么看':'Findings','对实验设计有什么用':'Implications and limitations','接着读':'Further reading','）':')'}[text];
+      if(title)return title;
+    }
+  }
+  if(el.closest('.digest-heading')){
+    if(text==='摘要阅读')return 'Abstract only';
+    if(text==='全文阅读')return 'Full text';
+  }
   if(text==='复制组会笔记 (MD)'&&el.matches('.meeting-copy'))return 'Copy meeting notes (Markdown)';
   if(text==='经颅光刺激'&&el.closest('button,.btn'))return 'tPBM';
   if(text==='背外侧前额叶'&&el.matches('[data-site]'))return 'DLPFC';
@@ -1426,7 +1447,8 @@ function localize(node,field=''){
   const source=prev?.written===value?prev.source:value;
   const trimmed=source.trim();
   const alternate=field==='aria-label'?el.getAttribute('data-ui-en-label'):field==='title'?el.getAttribute('data-ui-en-title'):field?'':el.getAttribute('data-ui-en');
-  const translated=lang==='en'?(alternate||english(trimmed,el)):trimmed;
+  const translated=lang==='en'&&!el.closest('[data-original-zh]')?
+    (alternate&&alternate!==trimmed?alternate:english(trimmed,el)):trimmed;
   const next=source.replace(trimmed,()=>translated);
   if(next===value)return;
   const memory=record||{};
@@ -1454,10 +1476,31 @@ const observer=new MutationObserver(records=>{
     }else if(eligible(record.target))localize(record.target,record.attributeName||'');
   }
 });
-function change(next){
+let revision=0;
+const originalButton=document.createElement('button');
+originalButton.type='button';originalButton.translate=false;originalButton.className='btn btn-outline-primary';
+if(studyId)document.querySelector('.tp-study-actions p')?.append(' ',originalButton);
+function original(on){
+  originalButton.setAttribute('aria-pressed',String(on));
+  originalButton.textContent=on?'Back to English':'View original Chinese';
+  if(studyId)for(const el of document.querySelectorAll(sections)){
+    el.toggleAttribute('data-original-zh',on);
+    el.lang=on||lang==='zh'?'zh':'en';
+    apply(el);
+  }
+}
+originalButton.onclick=()=>original(originalButton.getAttribute('aria-pressed')!=='true');
+async function change(next){
+  const request=++revision;
+  if(next==='en'&&/^(library\/(tpbm\/|record)|research\/)/.test(page)){
+    try{await loadEnglish()}catch(error){console.warn('English study text unavailable',error)}
+    if(request!==revision)return;
+  }
   observer.disconnect();
   lang=next;
   const en=lang==='en';
+  originalButton.hidden=!en;
+  if(studyId)original(false);
   document.documentElement.lang=en?'en':sourceLang;
   document.documentElement.setAttribute('xml:lang',document.documentElement.lang);
   document.documentElement.dataset.ui=lang;
@@ -1487,7 +1530,7 @@ for(const [code,name,label] of [['zh','中','中文'],['en','EN','English']]){
   const btn=document.createElement('button');
   btn.type='button';btn.lang=code;btn.textContent=name;btn.title=label;btn.setAttribute('aria-label',label);
   btn.onclick=()=>{
-    if(lang===code)return;
+    if(lang===code&&document.documentElement.dataset.ui===code){revision++;return;}
     try{localStorage.setItem(key,code);}catch{}
     change(code);
   };

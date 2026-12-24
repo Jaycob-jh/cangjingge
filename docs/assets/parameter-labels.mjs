@@ -1,4 +1,21 @@
-import {descriptions} from './parameter-english.mjs';
+let descriptions=new Map(), studies={}, loading;
+export function loadEnglish(){
+ return loading??=Promise.all([import('./parameter-english.mjs'),import('./study-english.mjs')])
+   .then(([params,cards])=>{descriptions=new Map([...params.descriptions,...cards.sourceEnglish]);studies=cards.studyEnglish})
+   .catch(error=>{loading=null;throw error});
+}
+export function studyText(id,value,en=isEnglish()){
+ if(!en)return value;
+ const pair=studies[id], index=pair?.[0].indexOf(value);
+ return pair?.[1][index]||description(value,true);
+}
+export function studyMatches(id,q){
+ return isEnglish()&&!!studies[id]?.[1].some(s=>s.toLowerCase().includes(q));
+}
+if(typeof window==='undefined')await loadEnglish();
+else if(/\/(?:library\/(?:tpbm\/|record)|research\/)/.test(location.pathname)){
+ try{if(localStorage.getItem('cangjingge-ui-language')==='en')await loadEnglish()}catch{}
+}
 // Presentation only. Keep original values, group keys and citations in the index.
 export const isEnglish=()=>globalThis.document?.documentElement?.dataset?.ui==='en';
 export const names={
@@ -39,7 +56,7 @@ const values={
  Completed:['实际完成','Completed'],Active:['真刺激','Active stimulation'],Comparator:['其他对照','Other control']
 };
 export function description(text,en=isEnglish()){
- return en?descriptions.get(text)??text:text;
+ return en?descriptions.get(text)??descriptions.get(String(text).replace(/[\u00a0\u202f]/g,' '))??text:text;
 }
 const armLabels={InVitro:['体外','In vitro'],Model:['模型','Model'],Imaging:['成像','Imaging'],
  Nasal:['鼻内','Intranasal'],HeadRed:['头部红光','Head · red light'],HeadNIR:['头部近红外光','Head · near infrared'],

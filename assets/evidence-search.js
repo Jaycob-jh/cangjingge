@@ -1,3 +1,4 @@
+import {heatLabels} from './search-intent.mjs';
 import {groupLabel} from './parameter-labels.mjs';
 import {preview} from './query-controls.mjs';
 import {saveControl} from './workspace.mjs';
@@ -24,7 +25,7 @@ function paperHeading(tag,study){
 const units={wave:' nm',duration:' 分钟',frequency:' Hz',duty:'%',power:' mW',irradiance:' mW/cm²',dose:' J/cm²',spot:' cm²',sessions:' 次',perWeek:' 次/周',perDay:' 次/日',courseWeeks:' 周'};
 const options={CW:'连续光',PW:'脉冲光',Human:'人体',Animal:'动物',Sham:'假刺激',Healthy:'健康',Disease:'疾病'};
 function conditionText(entries){
- return entries.map(([key,value])=>units[key] ? value+units[key] : (key==='temperature'&&value==='Yes'?'实测温度':scopeOptions[key]?.choices[value]||courseSelectors[key]?.[2][value]||options[value]||(labels[key]?labels[key]+' '+value:value))).join(' · ');
+ return entries.map(([key,value])=>units[key] ? value+units[key] : (key==='temperature'&&heatLabels[value]?heatLabels[value][Number(document.documentElement.dataset.ui==='en')]:scopeOptions[key]?.choices[value]||courseSelectors[key]?.[2][value]||options[value]||(labels[key]?labels[key]+' '+value:value))).join(' · ');
 }
 function parameterLink(text,question,filters){
  const target=new URL('tpbm-parameters.html',location.href);
@@ -171,6 +172,11 @@ function run(){
  }
  const refinements=node('div');refinements.className='evidence-refinements';results.append(refinements);
  if(result.recognized||result.canCarryFilters){
+  if(/\b(?:rats?|mice|mouse|murine|rodents?)\b|大鼠|小鼠/i.test(question)){
+   const info=node('span','物种按论文题名或已核实的研究对象筛选。转到参数页后，仅保留动物这一大类。');
+   info.dataset.uiEn='Species are matched in titles or study populations. The parameter page retains only the broader animal category.';
+   refinements.append(info);
+  }
   if(variants.length>1 && /睡眠|失眠|sleep/i.test(question))refinements.append(node('span','打开参数页后，只会按光照条件筛选。'));
   for(const filters of variants){
    const label=result.canCarryFilters?'只按已识别的实验参数查找':variants.length===1?'修改参数筛选条件':'筛选 '+conditionText(variantEntries(filters,variants));
@@ -183,7 +189,7 @@ function run(){
  if(result.recognized&&variants.length===1&&!result.cards.length&&!result.groups.length&&!result.documentCandidates?.length)results.append(node('p','没找到符合条件的证据。请调整问题，或查看下方待核对的记录。'));
  const studiesSection=node('section');studiesSection.id='evidence-studies';
  for(const study of result.cards.slice(0,12)){
-  const card=node('article');card.className='evidence-study-card';card.append(node('p',study.short+' · '+study.journal),paperHeading('h2',study));
+  const card=node('article');card.dataset.reviewId=study.id;card.className='evidence-study-card';card.append(node('p',study.short+' · '+study.journal),paperHeading('h2',study));
   if(study.fields.population){const population=node('p',study.fields.population.value);population.className='record-meta';card.append(population);}
   for(const hint of result.scopeHints||[]){if(hint.study.id!==study.id)continue;sourceParagraph(card,'参数说明：'+hint.text,hint.source);}
   if(result.conditionalCards?.includes(study.id))card.append(node('p','含相关参数，具体组别见原文研究设计。'));
@@ -203,7 +209,7 @@ function run(){
  if(result.documentCandidates?.length){
   const section=node('section');section.id='evidence-document-clues';section.append(node('h2','原文中有这些条件'),node('p','以下条件在同一篇文献中有记录，尚未对应到同一实验组。方法与结果按原有原文位置列出。'));
   for(const {study,matches}of result.documentCandidates.slice(0,6)){
-   const article=node('article');article.append(paperHeading('h3',study),node('p',study.short+' · '+study.reading));
+   const article=node('article');article.dataset.reviewId=study.id;article.append(paperHeading('h3',study),node('p',study.short+' · '+study.reading));
    const fields=new Map();for(const key of ['population','design'])if(study.fields[key])fields.set(key,{text:study.fields[key].value,source:study.sources[study.fields[key].source]});
    for(const match of matches)for(const c of match.clues)fields.set(c.field,c);
    for(const[key,c]of fields)sourceParagraph(article,(labels[key]||key)+'：'+c.text,c.source);
@@ -232,7 +238,13 @@ function exampleQuery(text){return [...examples].find(([,en])=>en===text)?.[0]||
 function localExample(text){return document.documentElement.dataset.ui==='en'?examples.get(text)||text:text;}
 document.addEventListener('cangjingge:language',()=>{const same=input.value.trim()===lastQuestion;
  input.value=localExample(exampleQuery(input.value));
- if(same&&lastQuestion&&currentResult)run();
+ if(same&&lastQuestion&&currentResult){
+   const opened=new Set([...results.querySelectorAll('.evidence-study-card:has(details[open])')].map(card=>card.dataset.reviewId));
+   run();
+   for(const card of results.querySelectorAll('.evidence-study-card')){
+     if(opened.has(card.dataset.reviewId))card.querySelector('details').open=true;
+   }
+ }
 });
 for(const button of document.querySelectorAll('[data-question]'))button.onclick=()=>{input.value=localExample(button.dataset.question);run();};
 input.value=localExample(input.value||new URL(location.href).searchParams.get('query')||'');

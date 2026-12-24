@@ -19,6 +19,7 @@ def main():
     run(sys.executable, 'scripts/build_catalog.py')
     run(sys.executable, 'scripts/build_publications.py')
     run(sys.executable, 'scripts/build_tpbm.py')
+    run('node', 'scripts/audit_study_english.mjs')
     run(sys.executable, 'scripts/build_tpbm_courses.py')
     run(sys.executable, 'scripts/build_topic_literature.py')
     run(sys.executable, 'scripts/build_reading_links.py')

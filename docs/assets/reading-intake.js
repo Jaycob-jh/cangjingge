@@ -106,6 +106,11 @@ function renderMentions(){
 }
 function render(){
  $('intake-editor').hidden=false;const box=$('intake-duplicates');box.replaceChildren();
+ if(draft.domain==='tpbm'){
+   const warning=n('p','新增或修改研究卡后，请核对英文组别、研究设计、对照、结果和局限。没有对应译文的字段保留中文。');
+   warning.dataset.uiEn='Check English arm names, design, controls, results and limitations after adding or changing a study. Untranslated fields retain the Chinese source.';
+   box.append(warning);
+ }
  const ids=draft.duplicates.catalog_ids||[];box.append(n('p',ids.length?'文献库已收录，沿用原分类。':'文献库中还没找到这篇论文。草稿可下载后提交。'));
  for(const id of ids){const r=catalog.records.find(r=>r.id===id);if(r)box.append(safeLink(r.title,'library/record.html?id='+id),n('br'));for(const l of links.records[id]||[])box.append(safeLink(l.title,l.href),document.createTextNode(' · '));}
  const metadata=$('intake-metadata');metadata.replaceChildren();for(const[k,title]of [['title','题名'],['authors','作者（分号分隔）'],['journal','期刊'],['year','年份'],['volume','卷'],['issue','期'],['pages','页码 / 文章号']])control(metadata,title,k==='authors'?(Array.isArray(draft.bibliography[k])?draft.bibliography[k].join('; '):draft.bibliography[k]):draft.bibliography[k],v=>draft.bibliography[k]=k==='authors'?v.split(/[;；]/).map(a=>a.trim()).filter(Boolean):v);

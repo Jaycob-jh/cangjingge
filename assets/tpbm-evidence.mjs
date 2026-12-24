@@ -31,8 +31,10 @@ function remainder(question,filters){
  // Remove conversational scaffolding before segmentation. Keep unknown constraints visible.
  rest=rest.replace(/睡眠质量|失眠严重度|入睡潜伏期|sleep quality/gi,' ').replace(/哪些|请问|想知道|帮忙|检索|调控|更(?=能|好|有效)|更(?=\s*改善)|\b(?:versus|vs)\b/gi,' ');
  if(filters.target)rest=rest.replace(filters.target,'');
+ // Drop question framing only for structured searches. Keep unrecognized scientific terms.
+ if(Object.keys(filters).length||concepts.some(([q])=>q.test(question)))rest=rest.replace(/\b(?:which|what|were|was|are|is|any|do|did|who|show|find|list|me|there|have|has|had|use[ds]?|using|received?|compared|tested|assessed|examined|measured|evaluated|reported|changes?|effects?|applied|delivered|given|included|with|on|over|in|among|to|at|the|of|per|an?|for|and|trials?|studies|study|papers?|protocols?|participants?|human[s]?|light|controlled|controls?|treatment|stimulation|irradiance|fluence|wavelength|dose|frequency|sessions?|duty cycle)\b/gi,' ');
  for(const[q]of concepts)rest=rest.replace(new RegExp(q.source,'gi'),'');
- rest=rest.replace(/(?:至少|不低于|大于等于|不小于|超过|大于|不超过|至多|最多|不高于|小于等于|低于|小于|>=|<=|≥|≤|>|<)?\s*\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?\s*(?:mW|毫瓦|W|纳米|nm|cm[²2]|平方厘米|J|焦耳|分钟|min|秒|s|Hz|赫兹|%|次)(?:\s*\/\s*(?:cm[²2]|平方厘米))?/gi,'');
+ rest=rest.replace(/(?:至少|不低于|大于等于|不小于|超过|大于|不超过|至多|最多|不高于|小于等于|低于|小于|>=|<=|≥|≤|>|<)?\s*\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?\s*(?:mW|毫瓦|W|纳米|nm|cm[²2]|平方厘米|J|焦耳|分钟|minutes?|min|秒|s|Hz|赫兹|%|次)(?:\s*\/\s*(?:cm[²2]|平方厘米))?/gi,'');
  rest=rest.replace(/健康人|被试|受试者|志愿者|照射|经颅光生物调节|经颅光刺激|光生物调节|光刺激|tPBM|PBM|人体|人脑|人类|健康|成人|患者|疾病|动物|小鼠|大鼠|离体(?:组织)?|ex[ ]+vivo|细胞|仿真|模拟|human|animal|mouse|rat|healthy|脉冲频率|占空比|辐照度|能量密度|照射时间|光斑|波长|剂量|功率|时间|累计|点亮|运行|表面|头皮|脑内|估算|估计|实测温度|实测|到脑|每次|疗程|连续光|连续波|脉冲光|脉冲|假刺激|热对照|无处理|无对照|实测温度|测温|温升|CW|PW|sham|分别|各自|都要|都需|有没有做过|做过|做了|是否有|有无|客观|必须记录|必须|不要求有|不要求|为什么|怎么样|能不能|有没有|能否|有哪些|哪一种|哪种|哪个|多长时间|是否|可以|怎样|怎么|多少|什么|查找|看看|帮我|研究|文献|论文|参数|证据|结果|方面|比较|对比|差别|区别|相比|改善|影响|作用|改变|变化|有效|更好|请|的吗|吗|能|会|有|没有|查|看|做|照|的|与|和|或|后|在|对|中|了/gi,' ');
  return rest.replace(/[\p{P}\p{S}]+/gu,' ').trim();
 }
@@ -64,13 +66,18 @@ function explicitParameterPair(question){
 }
 
 export function parseEvidenceQuestion(question,corpus=''){
+ const species=[
+  [/\brats?\b|大鼠/i,/\brats?\b|大鼠/i,'population'],
+  [/\b(?:mouse|mice)\b|小鼠/i,/\b(?:mouse|mice)\b|小鼠/i,'population'],
+  [/\b(?:rodents?|murine)\b/i,/\b(?:rodents?|murine|mouse|mice|rats?|hamsters?|gerbils?)\b|啮齿|小鼠|大鼠|仓鼠|沙鼠/i,'population']
+ ].filter(([q])=>q.test(question)&&!/10\.\d{4,9}\//.test(question));
  const semantics=intent(question);question=semantics.text;
  const {searchable,conditions} = splitTimingConditions(question);
  question=normalizeQueryText(searchable);
  const unsupportedExclusion=/不要(?!求)|排除|不含|除了|非连续|非脉冲/.test(question)||excludesThermometry(question);
  const course=parseCourseQuery(question),unsupportedSchedule=course.errors.length>0;
  const explicitPair=explicitParameterPair(course.masked);
- const filters=Object.assign(common(question.replace(/细胞机制/g,'机制')),semantics.extra),warnings=queryWarnings(question),required=concepts.filter(([q])=>q.test(question));
+ const filters=Object.assign(common(question.replace(/细胞机制/g,'机制')),semantics.extra),warnings=queryWarnings(question),required=concepts.filter(([q])=>q.test(question)).concat(species);
  const scoped=parseScopeQuery(question);
  let variants=[{...filters}], ambiguous=scoped.errors.length>0, masked=course.masked;
  if(scoped.errors.length)warnings.push(...scoped.errors);
@@ -164,7 +171,7 @@ function documentParameterClues(study,indexPaper,variant){
   if(key==='subject')matches=({Human:['健康人','临床','人体研究'],Animal:['动物研究'],Simulation:['计算模型'],Ex_Vivo:['离体组织']}[value]||[]).includes(study.kind);
   else if(key==='health')matches=value==='Healthy'?/健康|healthy/i.test(text):value==='Disease'&&study.kind==='临床';
   else if(key==='target')matches=targetMatches(text,value)||(/左或右|右或左|left\s+or\s+right|right\s+or\s+left/i.test(text)&&targetMatches(text,value.replace(/^(?:左侧?|右侧?|left\b|right\b)\s*/i,'')));
-  else if(key==='mode')matches=value==='CW'?/连续光|连续波|\bCW\b/i.test(text):/脉冲|\bPW\b/i.test(text);
+  else if(key==='mode')matches=value==='CW'?/连续光|连续波|\bCW\b/i.test(text):/脉冲|\bPW\b/i.test(text)||(/脉冲/.test(study.mode_filter)&&/方波/.test(text));
   else if(key==='control')matches=common(text).control===value&&!/(?:未设|没有|不含|无)(?:置|有)?假刺激/.test(text);
   else if(units[key]){
    const[unit]=units[key],re=new RegExp('(\\d+(?:\\.\\d+)?(?:\\s*[-–—~～至到]\\s*\\d+(?:\\.\\d+)?)?)\\s*(?:'+unit+')','gi');
@@ -225,6 +232,9 @@ function reportsSleepOutcome(study){
  const reported=text=>text.split(/[。；;\n]/).some(s=>endpoint.test(s)&&!/(?:未记录|未测量|没有测|未报告|未评估|没有记录|不涉及)/.test(s));
  return reported(measures)||reported(result);
 }
+// Supplement species only when verified in Methods and absent from the title.
+// https://onlinelibrary.wiley.com/doi/10.1111/acel.70261 (animals: C57BL/6 and Cx3cr1-GFP mice).
+const verifiedSpecies=new Map([['10.1111/acel.70261','mice']]);
 export function retrieveEvidence(index,studyIndex,question){
  const studies=studyIndex.studies||[];const texts=new Map(studies.map(s=>[s.id,scientificText(s)]));
  const parsed=parseEvidenceQuestion(question,[...texts.values(),...index.papers.map(p=>p.title)].join(' '));const{filters,variants,warnings,required,literals,unknown}=parsed;
@@ -237,11 +247,11 @@ export function retrieveEvidence(index,studyIndex,question){
    return {filters,variants,warnings,groups:[],cards:[],pending:[],recognized:false,canCarryFilters};
  }
  const needsSleepOutcome=asksSleepOutcome(question);
- const matchesConcept=(text,study)=>(!needsSleepOutcome||reportsSleepOutcome(study))&&required.every(([,re,scope])=>re.test(scope==='measure'&&study?[...study.measures,study.fields.readout?.value||''].join(' '):text)) && literals.every(term=>normalizeText(text).includes(normalizeText(term)));
+ const matchesConcept=(text,study,paper=study)=>(!needsSleepOutcome||reportsSleepOutcome(study))&&required.every(([,re,scope])=>re.test(scope==='population'?[paper?.title,study?.title_zh,study?.fields.population?.value,verifiedSpecies.get(doi(paper?.doi))].join(' '):scope==='measure'&&study?[...study.measures,study.fields.readout?.value||''].join(' '):text)) && literals.every(term=>normalizeText(text).includes(normalizeText(term)));
  const byDOI=new Map(studies.map(s=>[doi(s.doi),s]));const groups=[],pending=[];
  for(const paper of index.papers){
   const study=byDOI.get(doi(paper.doi));const text=paper.title+' '+(study?texts.get(study.id):'');
-  if(!matchesConcept(text,study))continue;
+  if(!matchesConcept(text,study,paper))continue;
   for(const[group,entries]of Object.entries(paper.groups)){
    const checked=entries.filter(e=>!e.pending&&!e.source_review_required);
    const matching=variants.filter(v=>rowMatches(paper,checked,v,group));

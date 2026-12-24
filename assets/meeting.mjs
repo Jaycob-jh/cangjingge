@@ -1,5 +1,5 @@
 import {loadCatalog} from './citations.mjs?v=20261222-copy';
-import {groupLabel,fieldLabel,fieldWithUnit,formattedValue,locationText,description} from './parameter-labels.mjs';
+import {groupLabel,fieldLabel,fieldWithUnit,formattedValue,locationText,description,studyText,loadEnglish} from './parameter-labels.mjs';
 import {courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-field-links';
 import {dailyMetadata} from './daily-metadata.mjs';
 const base='https://jaycob-jh.github.io/cangjingge/';
@@ -57,14 +57,15 @@ export function armButton(row,labels){
 }
 export function paperButton(record){
  return copyControl(async()=>{
+  if(en())await loadEnglish();
   const s=await lookup(record);
   const lines=citation(record,record.card?'library/tpbm/'+record.card+'.html':'library/record.html?id='+record.id);
   if(s){
     for(const k of ['population','design','target','wavelength','mode','irradiance','duration','dose','control']){
-      const field=s.fields[k];if(field)lines.push('- '+clean(description(field.value))+t(' [出处](<',' [Source](<')+s.sources[field.source].url+'>)');
+      const field=s.fields[k];if(field)lines.push('- '+clean(studyText(s.id,field.value))+t(' [出处](<',' [Source](<')+s.sources[field.source].url+'>)');
     }
-    for(const r of s.results)lines.push(t('- 发现：','- Finding: ')+clean(r.text)+' ['+clean(s.sources[r.source].label)+'](<'+s.sources[r.source].url+'>)');
-    lines.push(t('- 可借鉴点：','- Design note: ')+clean(s.interpretation),t('- 证据范围：','- Reading scope: ')+clean(s.reading));
+    for(const r of s.results)lines.push(t('- 发现：','- Finding: ')+clean(studyText(s.id,r.text))+' ['+clean(description(s.sources[r.source].label))+'](<'+s.sources[r.source].url+'>)');
+    lines.push(t('- 可借鉴点：','- Design note: ')+clean(studyText(s.id,s.interpretation)),t('- 证据范围：','- Reading scope: ')+clean(s.reading));
   }else{
     const summary=[...document.querySelectorAll('.record-abstract p')].map(p=>p.textContent).join(' ')||record.summary;
     lines.push(t('- 摘要：','- Abstract: ')+clean(summary||t('尚无已核对的摘要','No verified abstract yet')),t('- 可借鉴点：[待核对方法与对照]','- Design note: Check methods and controls'),t('- 局限：未关联参数卡，请核对全文。','- No linked parameter card. Check the full text.'));

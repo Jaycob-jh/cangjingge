@@ -1,4 +1,4 @@
-import {isEnglish,description} from './parameter-labels.mjs';
+import {isEnglish,description,studyText} from './parameter-labels.mjs';
 import {bibtex,loadCatalog} from './citations.mjs?v=20261222-copy';
 
 const normalizeDoi = value => String(value ?? '').trim().toLowerCase().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/)/,'');
@@ -30,11 +30,11 @@ export function comparisonData(studies, labels) {
     [isEnglish()?'Comparison item':'比较项目', ...studies.map(study => study.title)],
     ['DOI', ...studies.map(study => study.doi || '')],
     ...Object.entries(labels).map(([key, label]) => [isEnglish()?(comparisonLabels[key]||label):label, ...studies.map(study => {
-      if (key === 'interpretation') return study.interpretation || '';
+      if (key === 'interpretation') return studyText(study.id,study.interpretation) || '';
       const items = study.fields[key]?.parts || (key === 'results' ? study.results : study.fields[key] ? [study.fields[key]] : []);
       return items.map(item => {
         const source = study.sources[item.source];
-        return [description(item.text || item.value), source && '['+description(source.label)+'] '+source.url].filter(Boolean).join(' · ');
+        return [studyText(study.id,item.text || item.value), source && '['+description(source.label)+'] '+source.url].filter(Boolean).join(' · ');
       }).join('\n');
     })]),
   ];

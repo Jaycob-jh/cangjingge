@@ -1,3 +1,4 @@
+import {studyText} from './parameter-labels.mjs';
 import {siteLabels,methodLabels} from './research-map.mjs';
 import {groupLabel,fieldLabel,enumLabel,locationText,names,formattedValue} from './parameter-labels.mjs';
 import {fields,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261212';
@@ -70,7 +71,7 @@ export function matrix(rows,studies=[]){
    const links=new Set(),read=(k,keys=groups[k])=>facts(r,keys).map(f=>{links.add(f.text+' '+f.url);return f.text}).join(' / ');
    const study=studies.find(s=>s.id===r.paper.card);
    const finding=read('results')||study?.results.map(result=>{
-    const src=study.sources[result.source];links.add(src.label+' '+src.url);return t('论文层面','Paper level')+' · '+result.text;
+    const src=study.sources[result.source];links.add(src.label+' '+src.url);return t('论文层面','Paper level')+' · '+studyText(study.id,result.text);
    }).join(' / ')||t('未提取','Not extracted');
    return [r.paper.title,arm(r),read('wavelength'),read('irradiance'),read('dose'),read('duration'),[heatText(r),read('readout',groups.readout.filter(k=>k!=='Measurement_Type'))].join(' '),read('control'),finding,[...links].join('\n')||sourceURL({},r.paper)];
  })];

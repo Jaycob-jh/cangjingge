@@ -486,6 +486,7 @@ function renderList(target, rows, limit, more, allowCompare) {
       const ref=study?.sources[result?.source];
       if(result&&ref?.url){
         const findings=node('details',undefined,'record-details');
+        findings.dataset.reviewId=study.id;
         findings.append(node('summary','论文主要结果（整篇）'),node('p',result.text),link(ref.label,ref.url));
         article.append(findings);
       }

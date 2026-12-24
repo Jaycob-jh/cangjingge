@@ -860,7 +860,7 @@ body.quarto-dark .recommendation-fields input[type="date"] { color-scheme: dark;
 
 .basket-note-card{position:relative}
 .basket-note-card>.basket-add{position:absolute;right:.85rem;bottom:.8rem;z-index:2}
-.basket-note-card .card-attribution{padding-right:5rem;min-height:38px;align-items:center;flex-wrap:wrap}
+#listing-notes .card-attribution,.basket-note-card .card-attribution{padding-right:5rem;min-height:38px;align-items:center;flex-wrap:wrap}
 .basket-note-card>.quarto-grid-link{display:flex}
 .basket-note-card .card{width:100%}
 
@@ -980,3 +980,25 @@ body.quarto-dark .tp-table thead,body.quarto-dark .tp-table thead th{background:
   .research-tools .record-actions > :is(button,a) {font-size:12px;padding-inline:4px}
   .research-tools .matrix-actions button {font-size:12px;padding-inline:4px}
 }
+
+html:not([data-ui=en]) .record-fields .original-row {display:none!important}
+.record-fields .original-row {grid-column:1/-1}
+.parameter-original summary {cursor:pointer;color:var(--bs-link-color)}
+.parameter-original p {margin:.5rem 0;overflow-wrap:anywhere}
+
+.digest-peek {font-weight:400;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:.45rem 0;color:var(--bs-body-color);line-height:1.65}
+.recommendation-entry details[open]>summary .digest-peek{display:none}
+.digest-note,.digest-meta{margin:1rem 0;border-top:1px solid var(--bs-border-color);padding-top:.75rem}
+.digest-note div{margin-top:.65rem}
+.digest-heading,.digest-note>strong{display:block;color:var(--bs-link-color);margin-bottom:.55rem}
+
+
+html[data-ui=en] .recommendation-entry summary .digest-peek{display:none}
+.recommendation-entry summary .digest-peek{font-size:.92rem;letter-spacing:normal}
+.digest-note,.digest-heading{line-height:1.8;overflow-wrap:anywhere}
+
+.recommendation-text .digest-meta dl.recommendation-meta{display:grid;gap:.3rem}
+.digest-meta .recommendation-meta>div{display:grid;grid-template-columns:minmax(4.5rem,max-content) minmax(0,1fr);column-gap:.75rem}
+.digest-meta dt,.digest-meta dd{margin:0;overflow-wrap:anywhere}
+
+@media(max-width:48rem){html[data-ui=en] .tp-study-fields>div{grid-template-columns:minmax(0,1fr);gap:.1rem}}
