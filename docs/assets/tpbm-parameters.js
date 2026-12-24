@@ -1,3 +1,4 @@
+import {armButton} from './meeting.mjs';
 import {siteLabels,methodLabels,hasMethod,targetSites,mountMap,methodLinks} from './research-map.mjs';
 import {basketButton} from './reading-basket.mjs';
 import {mountParameterOverview} from "./tpbm-overview.mjs?v=20261212";
@@ -115,7 +116,7 @@ function jumpToResults(){
 }
 showResults.onclick=jumpToResults;
 const mobile=matchMedia('(max-width: 899px)');
-$('plot-panel').open=!mobile.matches;
+$('plot-panel').open=!mobile.matches||location.hash==='#experiment-plan';
 if(mobile.matches)$('parameter-filter-panel').open=false;
 filterActions.append(showResults,reset);form.append(filterActions);syncConditionEditor();
 function normalize(filters) {
@@ -364,6 +365,7 @@ function comparisonActions(row){
       const actions=node('div');actions.className='record-actions';
       const button=node('button',selected.has(row.key)?'已加入对比':'加入对比 ＋');button.type='button';button.dataset.parameterPick=row.key;button.disabled=selected.has(row.key)||selected.size>=5;
       button.onclick=()=>{selected.set(row.key,row);saveSelection();syncPicked();};actions.append(button,basketButton({doi:row.paper.doi,pmid:row.paper.id,title:row.paper.title}));
+      actions.append(armButton(row,data.fields));
       if(row.paper.card)actions.append(link('查看参数与图表','../library/tpbm/'+row.paper.card+'.html'));return actions;
 }
 function protocolCheck(query){

@@ -68,3 +68,6 @@
 .study-flags a[data-flag=model],.study-flags a[data-flag=calibration]{color:#80441b;background:#fff0d7}
 .quarto-dark .study-flags a.tp-source{color:#c5f6ee;background:#174841}
 .quarto-dark .study-flags a:is([data-flag=model],[data-flag=calibration]){color:#ffdda6;background:#54351e}
+
+body .tp-sticky-header,body .tp-sticky-header .tp-table thead th {background:#edf5fa!important;opacity:1}
+body.quarto-dark .tp-sticky-header,body.quarto-dark .tp-sticky-header .tp-table thead th {background:#203248!important}

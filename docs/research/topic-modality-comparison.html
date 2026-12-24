@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="从要测的效应出发，比较光、磁、电刺激的物理量、对照与同步记录。">
+
+<title>tPBM、TMS 与 tES：跨模态选择与方法对比 – 藏经阁 Cangjingge</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-e450a569252bbbf2281781a51a0a7505.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-756296ac877d0ecaedad8a78ea5ecc5d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e450a569252bbbf2281781a51a0a7505.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 20,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "没有结果",
+    "search-matching-documents-text": "匹配的文档",
+    "search-copy-link-title": "复制搜索链接",
+    "search-hide-matches-text": "隐藏其它匹配结果",
+    "search-more-match-text": "更多匹配结果",
+    "search-more-matches-text": "更多匹配结果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "搜索题名、作者或 DOI",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "提交",
+    "search-label": "搜索"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="../assets/styles.css">
+<meta property="og:title" content="tPBM、TMS 与 tES：跨模态选择与方法对比 – 藏经阁 Cangjingge">
+<meta property="og:description" content="从要测的效应出发，比较光、磁、电刺激的物理量、对照与同步记录。">
+<meta property="og:site_name" content="藏经阁 Cangjingge">
+<link rel="alternate" type="application/rss+xml" title="藏经阁 · RSS" href="../rss.xml">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">藏经阁 Cangjingge</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="搜索"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="展开或折叠导航栏" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">首页</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../library/index.html"> 
+<span class="menu-text">文献库</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../research/ask.html"> 
+<span class="menu-text">光刺激证据</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../notes/daily.html"> 
+<span class="menu-text">每日推荐</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../notes/index.html"> 
+<span class="menu-text">论文笔记</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../research/index.html"> 
+<span class="menu-text">研究专题</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">团队与贡献</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-">    
+        <li>
+    <a class="dropdown-item" href="../people/index.html">
+ <span class="dropdown-text">团队成员</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../publications/index.html">
+ <span class="dropdown-text">学术成果</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../join/index.html">
+ <span class="dropdown-text">推荐论文或纠错</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/Jaycob-jh/cangjingge"> <i class="bi bi-github" role="img" aria-label="GitHub 仓库">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="切换深色模式"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">该页面内容</h2>
+   
+  <ul class="collapse">
+  <li><a href="#先看进入组织的物理量" id="toc-先看进入组织的物理量" class="nav-link active" data-scroll-target="#先看进入组织的物理量">先看进入组织的物理量</a></li>
+  <li><a href="#九个维度逐项决定能不能回答问题" id="toc-九个维度逐项决定能不能回答问题" class="nav-link" data-scroll-target="#九个维度逐项决定能不能回答问题">九个维度，逐项决定能不能回答问题</a></li>
+  <li><a href="#场景选型流程图" id="toc-场景选型流程图" class="nav-link" data-scroll-target="#场景选型流程图">场景选型流程图</a></li>
+  <li><a href="#四个常见误区" id="toc-四个常见误区" class="nav-link" data-scroll-target="#四个常见误区">四个常见误区</a></li>
+  <li><a href="#联用与闭环怎样检验新增价值" id="toc-联用与闭环怎样检验新增价值" class="nav-link" data-scroll-target="#联用与闭环怎样检验新增价值">联用与闭环，怎样检验新增价值？</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">tPBM、TMS 与 tES：跨模态选择与方法对比</h1>
+</div>
+
+<div>
+  <div class="description">
+    从要测的效应出发，比较光、磁、电刺激的物理量、对照与同步记录。
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>同样研究右前额叶，想追踪近红外光照后的血氧变化、在某个时刻打断任务加工、还是检验节律相位对行为的影响？这三个实验的关键读数不同，适用的刺激设备与假刺激也不同。</p>
+<section id="先看进入组织的物理量" class="level2">
+<h2 class="anchored" data-anchor-id="先看进入组织的物理量">先看进入组织的物理量</h2>
+<figure class="science-wrap figure">
+<svg class="science" viewbox="0 0 520 435" role="img" aria-labelledby="field-title field-desc">
+<title id="field-title">tPBM、TMS 与 tES 颅内物理场传播剖面对比简图</title>
+<desc id="field-desc">每行从上至下为头皮、颅骨和脑组织。光束散开并衰减，线圈磁场在脑内感应电场，电极间电流有浅表和深部路径。三幅图无共同强度尺度。</desc>
+<defs>
+ <g id="head-layers" stroke="currentColor" stroke-opacity=".4">
+ <path d="M161 50Q325 14 496 50V125H161Z" fill="var(--tissue)"></path>
+ <path d="M161 50Q325 14 496 50V76Q325 40 161 76Z" fill="var(--bone)"></path>
+ <path d="M161 50Q325 14 496 50V59Q325 23 161 59Z" fill="var(--skin)"></path>
+ </g>
+ <lineargradient id="fluence" x2="0" y2="1">
+ <stop offset="0" stop-color="var(--light-ray)"></stop><stop offset="1" stop-color="var(--light-ray)" stop-opacity=".02"></stop>
+ </lineargradient>
+</defs>
+<g fill="currentColor" font-size="20">
+<g transform="translate(0 4)">
+ <use href="#head-layers"></use>
+ <text x="12" y="49" font-weight="bold">tPBM</text><text x="12" y="80">光散射、衰减</text>
+ <path d="M304 17H350L358 42Q393 89 430 120H226Q274 86 296 42Z" fill="url(#fluence)"></path>
+ <rect x="297" y="1" width="60" height="16" rx="3"></rect>
+ <text x="405" y="28">光源</text>
+</g>
+<g transform="translate(0 145)">
+ <use href="#head-layers"></use>
+ <text x="12" y="48" font-weight="bold">TMS</text><text x="12" y="79">感应电场</text>
+ <g fill="none" stroke="currentColor" stroke-width="5">
+ <ellipse cx="288" cy="14" rx="39" ry="10"></ellipse><ellipse cx="366" cy="14" rx="39" ry="10"></ellipse>
+ </g>
+ <path d="M278 14C187 93 318 117 327 20C336 117 467 93 376 14" stroke="currentColor" stroke-width="2" stroke-dasharray="5 5" fill="none"></path>
+ <path d="M264 88Q320 74 381 88L369 77M381 88L364 94" fill="none" stroke="var(--mag)" stroke-width="5"></path>
+ <text x="418" y="24">线圈</text>
+</g>
+<g transform="translate(0 285)">
+ <use href="#head-layers"></use>
+ <text x="12" y="47" font-weight="bold">tES</text><text x="12" y="78">电流路径</text>
+ <path d="M189 40L241 33M413 33L465 40" stroke="currentColor" stroke-width="12"></path>
+ <path d="M215 41Q327 19 439 41M215 41Q327 157 439 41M215 41C218 142 425 142 439 41" stroke="var(--electric)" stroke-width="3" fill="none"></path>
+ <text x="308" y="21">电极</text>
+</g></g>
+</svg>
+<figcaption>图 1　每幅图的上沿依次为头皮、颅骨和脑组织。上图用颜色淡化表示光衰减，中图虚线示意磁场、箭头示意局部感应电场，下图曲线示意分流。图形没有共用的深度或强度标尺，不能据此比较哪种刺激更深。</figcaption>
+</figure>
+<p>三种方法的证据来源也不同。<a href="https://pubmed.ncbi.nlm.nih.gov/25772014/">Tedford 等</a>在人尸头部测量光衰减。<a href="https://pubmed.ncbi.nlm.nih.gov/22483681/">Deng 等</a>在球形头模型中比较 50 种 TMS 线圈，发现半值深度增加伴随更宽的场分布。<a href="https://elifesciences.org/articles/18834">Huang 等</a>用人体颅内电极记录来检验电刺激模型。离体透射、仿真半值深度和在体电场没有可直接互换的单位。</p>
+</section>
+<section id="九个维度逐项决定能不能回答问题" class="level2">
+<h2 class="anchored" data-anchor-id="九个维度逐项决定能不能回答问题">九个维度，逐项决定能不能回答问题</h2>
+<p>以下比较常见经颅光生物调节（tPBM）、经颅磁刺激（TMS）和经颅电刺激（tES，包括直流 tDCS 与交流 tACS）。监管行仅列美国公开文件示例，具体使用范围取决于地区、型号与人群。</p>
+<div class="science-table" tabindex="0" role="region" aria-label="方法对比表，可左右滚动">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">决策维度</th>
+<th style="text-align: left;">tPBM</th>
+<th style="text-align: left;">TMS</th>
+<th style="text-align: left;">tES</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">作用机制</td>
+<td style="text-align: left;">红光或近红外光被组织吸收，代谢与血流是可检验的中间环节</td>
+<td style="text-align: left;">变化的磁场在组织中感应电场，可诱发神经反应</td>
+<td style="text-align: left;">电极施加电流，电场方向和波形共同影响神经调制</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">聚焦度</td>
+<td style="text-align: left;">入射光斑受散射影响，脑内范围需另估</td>
+<td style="text-align: left;">线圈形状、朝向与脑回共同决定</td>
+<td style="text-align: left;">取决于电极组合、回流位置与解剖</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">深度</td>
+<td style="text-align: left;">报告特定组织和波长下的衰减</td>
+<td style="text-align: left;">报告所用场强阈值及覆盖体积</td>
+<td style="text-align: left;">对目标和非目标区分别估计电场</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">时间精度</td>
+<td style="text-align: left;">光脉冲定时与代谢响应分开测</td>
+<td style="text-align: left;">单脉冲可按毫秒级事件触发</td>
+<td style="text-align: left;">直流看持续时间，交流还看相位误差</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">假刺激与盲法</td>
+<td style="text-align: left;">匹配光提示、温热感和设备声</td>
+<td style="text-align: left;">匹配线圈声音、头皮感觉和肌肉抽动</td>
+<td style="text-align: left;">匹配刺痒、起止感觉与可能的闪光感</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">EEG 与 fMRI</td>
+<td style="text-align: left;">记录光源开关伪迹，检查测温与磁共振条件</td>
+<td style="text-align: left;">处理 EEG 饱和、肌电与听觉成分，同步成像需专用线圈和时序</td>
+<td style="text-align: left;">tACS 同频伪迹可淹没 EEG，同步成像另核导线与发热</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">便携性</td>
+<td style="text-align: left;">可穿戴光源仍需核对接触和散热</td>
+<td style="text-align: left;">线圈、主机与冷却通常限制移动</td>
+<td style="text-align: left;">电池设备便携，电极接触和摆位仍要复核</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">监管证据</td>
+<td style="text-align: left;">下列脑外伤研究仅提供试验证据</td>
+<td style="text-align: left;"><a href="https://www.accessdata.fda.gov/cdrh_docs/pdf22/K220127.pdf">FDA K220127</a> 列明特定系统与适用人群</td>
+<td style="text-align: left;"><a href="https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230024B.pdf">FDA P230024</a> 仅适用于文件规定的设备和人群</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">适应症与研究优势</td>
+<td style="text-align: left;"><a href="https://pubmed.ncbi.nlm.nih.gov/40925680/">脑外伤代谢研究</a>可研究影像变化，尚不能据此断定功能获益</td>
+<td style="text-align: left;"><a href="https://pubmed.ncbi.nlm.nih.gov/34711062/">抑郁症随机试验</a>可比较方案与假刺激</td>
+<td style="text-align: left;">关注抑郁研究的入组条件与盲法，难治人群不可直接套用上述设备结论</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>同步记录需要整套设备及采集环境符合相应条件。可沿原文核对<a href="https://pubmed.ncbi.nlm.nih.gov/34296085/">光刺激和 fMRI 的同步设计</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/35760007/">TMS–EEG 感觉对照</a>和<a href="https://pubmed.ncbi.nlm.nih.gov/26862814/">tACS–EEG 伪迹</a>。</p>
+</section>
+<section id="场景选型流程图" class="level2">
+<h2 class="anchored" data-anchor-id="场景选型流程图">场景选型流程图</h2>
+<div class="choice-flow">
+<p><strong>起点　先写下要改变的量和唯一主要终点</strong></p>
+<ul>
+<li><strong>任务的哪个时刻需要某段皮层参与？</strong> → 比较不同时间窗的 TMS，加入感觉匹配对照。</li>
+<li><strong>行为差异是否随电流相位变化？</strong> → 比较 tACS 的相位条件，先证明读数能与设备伪迹分离。</li>
+<li><strong>血氧变化能否用升温解释？</strong> → 比较 tPBM、假刺激与匹配加热，分别记录温度与血氧。</li>
+</ul>
+<p><strong>共同检查　若无法匹配感觉或排除仪器伪迹，先验证测量，再比较生理终点。</strong></p>
+</div>
+</section>
+<section id="四个常见误区" class="level2">
+<h2 class="anchored" data-anchor-id="四个常见误区">四个常见误区</h2>
+<ol type="1">
+<li><strong>把相同的 Hz 当成相同干预。</strong> 40 Hz 可以指光的明灭、电流周期或磁脉冲重复率。逐项核对波形、峰值、平均值与间歇。</li>
+<li><strong>只对齐头皮中心。</strong> 相同 F4 下的受影响体积可能不同。按同一皮层分区比较目标与邻区的暴露。</li>
+<li><strong>把测不到温升解释成完全排除热效应。</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/34296085/">近红外光成像研究</a>的连接与脑温来自不同队列。不能把另一队列的温度当成每位参与者的温度。</li>
+<li><strong>用两篇论文各自的显著性判断优劣。</strong> 先对齐人群、对照、时点和终点，优先寻找直接比较与组间效应区间。</li>
+</ol>
+</section>
+<section id="联用与闭环怎样检验新增价值" class="level2">
+<h2 class="anchored" data-anchor-id="联用与闭环怎样检验新增价值">联用与闭环，怎样检验新增价值？</h2>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/29191438/">Zrenner 等</a>用实时 EEG 区分感觉运动 μ 节律相位，再触发 TMS，并用运动诱发电位读出兴奋性。迁移到光刺激前，先实测从识别脑状态到设备出光的延迟，记录抖动和遗漏触发。设置重放同一刺激序列但与当前脑状态无关的对照，才能检验实时匹配的贡献。</p>
+<p>若问题改成光、电联用是否有额外收益，可预先设计两因素比较，包含双假刺激、单光、单电和联用条件。固定测量时间，报告交互效应及不确定性。仅比较联用与双假刺激，无法分开两种方法各自的贡献。</p>
+<p><a href="../research/personalized-networks.html">个体化靶点与脑网络导航</a> · <a href="../research/topic-heat-sham.html">热效应与假刺激</a> · <a href="../research/history.html">研究发展史</a> · <a href="../research/index.html">全部研究专题</a></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> 回到顶部</a></main> <!-- /main -->
+<script>
+
+{
+
+  const offset = document.querySelector('meta[name="quarto:offset"]')?.content || './';
+
+  const script = document.createElement('script');
+
+  script.src = new URL(offset + 'assets/site-tools.js?v=20261224-discovery', document.baseURI);
+
+  document.head.append(script);
+
+}
+
+</script>
+
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/jaycob-jh\.github\.io\/cangjingge\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 藏经阁 Cangjingge</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://jaycob-jh.github.io/cangjingge/join/">推荐论文或纠错</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

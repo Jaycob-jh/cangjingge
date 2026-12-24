@@ -8,13 +8,13 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
 ```{=html}
 <div class="research-tools">
 <nav class="tool-breadcrumb" aria-label="当前位置"><a href="index.html">研究专题</a><span>/</span><a href="tpbm.html">经颅光刺激</a></nav>
-<header class="tool-header"><div><p class="tool-eyebrow">经颅光刺激 · 研究工具</p><h1>实验参数</h1><ol class="tool-steps" aria-label="使用步骤"><li>输入研究条件，或按需添加筛选项；</li><li>查看匹配实验组，核对参数与原文图表；</li><li>将实验组加入对比，逐项比较参数与出处。</li></ol></div><nav class="tool-tabs" aria-label="研究工具"><a href="tpbm-parameters.html" aria-current="page">实验参数</a><a href="ask.html">证据检索</a><a href="tpbm-compare.html">研究对比</a></nav></header>
+<header class="tool-header"><div><p class="tool-eyebrow">经颅光刺激 · 研究工具</p><h1>实验参数</h1><details class="step-guide"><summary>使用说明</summary><ol class="tool-steps" aria-label="使用步骤"><li>输入研究条件，或按需添加筛选项；</li><li>查看匹配实验组，核对参数与原文图表；</li><li>将实验组加入对比，逐项比较参数与出处。</li></ol></details></div><nav class="tool-tabs" aria-label="研究工具"><a href="tpbm-parameters.html" aria-current="page">实验参数</a><a href="ask.html">证据检索</a><a href="tpbm-compare.html">研究对比</a></nav></header>
 
 <section id="parameter-search" aria-label="参数查证">
   <section class="tool-query-panel" aria-label="查找研究">
     <form id="parameter-query">
       <label for="parameter-prompt">按实验条件、PMID 或 DOI 查找</label>
-      <div class="tool-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="parameter-prompt" maxlength="400" placeholder="例如：健康成人，右额，1064 nm，8分钟，有假刺激"><button type="submit" class="tool-primary">查找研究</button></div>
+      <div class="tool-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="parameter-prompt" maxlength="400" placeholder="如 1064 nm 右额"><button type="submit" class="tool-primary">查找研究</button></div>
       <p id="parameter-model-status" class="tool-feedback" role="status"></p>
     </form>
     <div id="quick-results" aria-live="polite"></div>
@@ -31,7 +31,7 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
     </div>
     <form id="protocol-check-form">
       <label for="protocol-check-input">输入实验方案</label>
-      <div class="tool-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="protocol-check-input" maxlength="400" placeholder="例如：健康成人，右额，810 nm，脉冲光，每周 3 次，持续 8 周"><button type="submit" class="tool-primary" disabled>开始核对</button></div>
+      <div class="tool-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="protocol-check-input" maxlength="400" placeholder="如 1064 nm 右额"><button type="submit" class="tool-primary" disabled>开始核对</button></div>
       <p id="protocol-check-status" class="tool-feedback" role="status"></p>
     </form>
     <div id="protocol-check-results" aria-live="polite"></div>
@@ -49,20 +49,33 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
       <details id="plot-panel" open><summary>参数分布图与实验计算器</summary>
       <section id="parameter-overview" class="parameter-overview" aria-labelledby="parameter-overview-title">
         <h2 id="parameter-overview-title" class="visually-hidden">参数分布图</h2>
-        <details class="plan-box">
+        <details id="experiment-plan" class="plan-box">
           <summary>计算并标出我的剂量</summary>
           <p>输入光斑处的入射功率和单次总时长。按均匀光斑计算，峰值模式按矩形脉冲计算。</p>
           <form class="plan-form">
             <label>波长（nm）<input required min="0" type="number" step="any" name="wave" placeholder="1064"></label>
             <label>功率（mW）<input required min="0" type="number" step="any" name="power" placeholder="250"></label>
-            <label>功率类型<select name="basis"><option value="average">平均功率 / 连续光</option><option value="peak">矩形脉冲峰值</option></select></label>
+            <label>功率类型<select name="basis"><option value="average">平均功率 / 连续光</option><option value="pulsed-average">脉冲平均功率</option><option value="peak">矩形脉冲峰值</option></select></label>
             <label hidden>占空比（%）<input type="number" step="any" name="duty" min="0" max="100" disabled placeholder="50"></label>
             <label>光斑尺寸<select name="geometry"><option value="area">面积（cm²）</option><option value="diameter">圆形直径（cm）</option></select></label>
             <label><span>面积（cm²）</span><input required min="0" type="number" step="any" name="size" placeholder="1"></label>
             <label>总时长（分钟）<input required min="0" type="number" step="any" name="minutes" placeholder="8"></label>
+            <label hidden>脉冲频率（Hz）<input name="hz" type="number" min="0" step="any"></label>
+            <label hidden>占空比（%）<input name="dutyAverage" type="number" min="0" max="100" step="any"></label>
+            <label>头皮靶区与定位<input name="scalp" placeholder="F4 / 10–20"></label>
+            <label class="plan-control"><span><input type="checkbox" name="sham"> 假刺激与盲法</span><input name="shamText" disabled placeholder="假刺激方法及盲法"></label>
+            <label class="plan-control"><span><input type="checkbox" name="temperature"> 温度监测</span><input name="temperatureText" disabled placeholder="仪器、位置与时间"></label>
             <button type="reset">清空方案</button>
           </form>
           <output class="plan-output" aria-live="polite"></output>
+          <div class="methods-editor">
+            <strong>生成论文 Methods 段落</strong>
+            <p>按单点入射量生成草稿。请用实际记录替换 TODO，并核对设备与校准信息。</p>
+            <button type="button" data-methods="en">English</button>
+            <button type="button" data-methods="zh">中文</button>
+            <button type="button" data-copy hidden>复制段落</button>
+            <output translate="no" hidden aria-live="polite"></output>
+          </div>
         </details>
         <div class="overview-controls"></div>
         <p class="overview-count" aria-live="polite">正在载入参数分布……</p>
@@ -82,5 +95,6 @@ css: [../assets/research-workspace.css, ../assets/tpbm-parameters.css]
   </div>
   <details id="parameter-help" class="tool-help"><summary>怎么查参数、疗程和出处？</summary><ol class="zk-steps" aria-label="使用步骤"><li>展开实验组，查看参数、治疗阶段和出处；</li><li>按每周次数、周数或总次数筛选，区分方案与实际完成；</li><li>按需选择峰值或平均值、头皮或脑内剂量，以及点亮时间或总运行时间。</li></ol></details>
 </section></div>
+<script type="module" src="../assets/methods.mjs"></script>
 <script type="module" src="../assets/tpbm-parameters.js?v=20261223-bilingual"></script>
 ```

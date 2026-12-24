@@ -101,7 +101,8 @@
       }
       if(paths.childElementCount)detail.append(paths);
       const citations=citationTools(record);
-      citations.append(basketButton(record));
+      const {paperButton}=await import(new URL('meeting.mjs',scriptURL));
+      citations.append(basketButton(record),paperButton(record));
       detail.append(citations);
       if (record.doi) detail.append(link("DOI: " + record.doi, doiUrl(record.doi)));
       const pmid = record.pmid || extractPubmedIds(record.url)[0];
@@ -116,7 +117,25 @@
       const intake = new URLSearchParams({id:record.id});
       if (record.doi) intake.set('doi',record.doi);
       detail.append(link('整理这篇论文 · 补充实验参数', '../research/reading-intake.html?' + intake));
-      if (record.abstract) detail.append(node('h2','原文摘要'),node('p',record.abstract));
+      const abstract=node('section',undefined,'record-abstract');
+      detail.append(abstract);
+      function renderAbstract(text,credit){
+        const paragraphs=text.trim().split(/\n\n+/).map(t=>node('p',t));
+        abstract.replaceChildren(node('h2','论文摘要（Abstract）'));
+        if(text.length>850){
+          const fold=node('details');
+          const first=paragraphs.shift();
+          if(first.textContent.length>650){
+            const stop=first.textContent.slice(300).search(/[.。] /);
+            const cut=stop<0?-1:stop+300;
+            if(cut>0){paragraphs.unshift(node('p',first.textContent.slice(cut+2)));first.textContent=first.textContent.slice(0,cut+1);}
+          }
+          fold.append(node('summary','展开完整摘要'),...paragraphs);
+          abstract.append(first,fold);
+        }else abstract.append(...paragraphs);
+        if(credit)abstract.append(credit);
+      }
+      if(record.abstract)renderAbstract(record.abstract);
       else {
         const directory=async path=>{
           const response=await fetch(new URL('catalog-abstracts/'+path,scriptURL));
@@ -138,6 +157,30 @@
           if(item.types?.length)sources.append(node('p','PubMed 类型 · '+item.types.map(k=>Object.hasOwn(labels,k)?labels[k]:k).join(' / ')));
           if(/^PMC[0-9]+$/.test(item.pmcid||''))sources.append(link('PMC 原文 · '+item.pmcid,'https://pmc.ncbi.nlm.nih.gov/articles/'+item.pmcid+'/'));
           if(item.hasAbstract){
+            // A PubMed availability flag is not permission to redistribute the abstract.
+            directory('summaries.json').then(rows=>{
+              const entry=rows[record.id];
+              if(!entry||abstract.childElementCount||entry.pmid!==item.pmid||entry.doi!==item.doi)return;
+              const summary=node('p',entry.zh);
+              summary.dataset.uiEn=entry.en;
+              abstract.append(node('h2','论文摘要（Abstract）'),summary,node('small','本站整理 · 据原文摘要'));
+            }).catch(()=>{});
+            const lookup=node('button','在本页读取英文摘要','btn btn-outline-secondary');
+            lookup.type='button';
+            lookup.onclick=async()=>{
+              lookup.disabled=true;
+              try{
+                const url=new URL('https://www.ebi.ac.uk/europepmc/webservices/rest/search');
+                url.search=new URLSearchParams({query:'EXT_ID:'+pmid+' AND SRC:MED',format:'json',resultType:'core'});
+                const response=await fetch(url,{signal:AbortSignal.timeout(12000),referrerPolicy:'no-referrer'});
+                const row=(await response.json()).resultList.result[0];
+                if(String(row?.pmid)!==item.pmid||!row.abstractText||item.doi&&row.doi?.toLowerCase()!==item.doi)throw Error();
+                const text=row.abstractText.replace(/<\/h[1-6]>/gi,'\n').replace(/<h[1-6]>/gi,'\n\n').replace(/<[^>]+>/g,'');
+                renderAbstract(text,link('Europe PMC','https://europepmc.org/article/MED/'+pmid));
+                lookup.remove();
+              }catch{lookup.disabled=false;lookup.textContent='读取失败，请重试或前往 PubMed';}
+            };
+            if(!abstract.childElementCount)sources.append(lookup);
             if(sources.querySelector('a'))sources.append(' · ');
             sources.append(link('在 PubMed 读摘要','https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/#abstract'));
           }
@@ -145,25 +188,13 @@
         directory('index.json').then(index=>{
           const shard=index[record.id];
           if(!/^[0-9a-f]$/.test(shard||''))return;
-          const panel=node('details'),toggle=node('summary','查看原文摘要'),body=node('div');
-          panel.append(toggle,body);detail.append(panel);
-          let loading=false;
-          panel.addEventListener('toggle',async ()=>{
-            if(!panel.open||loading)return;
-            loading=true;
-            body.textContent='正在载入摘要……';
-            try {
-              const item=(await directory(shard+'.json'))[record.id];
-              if(item?.doi!==(record.doi||'').trim().toLowerCase())throw Error('摘要身份不符');
-              const paragraphs=item.text.split('\n\n').map(text=>node('p',text));
-              const attribution=node('p','作者：'+item.authors.join('、')+' · ');
-              attribution.append(link('开放全文','https://pmc.ncbi.nlm.nih.gov/articles/'+item.pmcid+'/'),
-                ' · ',link('转载许可',item.license));
-              body.replaceChildren(...paragraphs,attribution);
-            } catch {
-              body.textContent='摘要暂未载入，可稍后重试或打开 PubMed。';
-              loading=false;
-            }
+          return directory(shard+'.json').then(rows=>{
+            const item=rows[record.id];
+            if(!item?.text||item.doi!==(record.doi||'').trim().toLowerCase())return;
+            sources.querySelector('button')?.remove();
+            const by=node('small',item.authors.join(', ')+' · ');
+            by.append(link('开放全文','https://pmc.ncbi.nlm.nih.gov/articles/'+item.pmcid+'/'),' · ',link('转载许可',item.license));
+            renderAbstract(item.text,by);
           });
         }).catch(()=>{});
       }

@@ -8,7 +8,7 @@ anchor-sections: false
 ---
 
 ```{=html}
-<div class="zk-team-page zk-wide">
+<main class="zk-team-page zk-wide">
 <header class="zk-team-heading">
   <h1>团队成员</h1>
   <p>查看藏经阁成员的个人简介、研究兴趣与公开论文。</p>
@@ -23,6 +23,7 @@ anchor-sections: false
   <span class="zk-pi-link">查看个人主页</span></div>
 </a>
 </section>
+<div class="zk-team-pair">
 <section class="zk-team-group" aria-label="博士后">
 <div class="zk-group-heading"><h2>博士后</h2></div>
 <div class="zk-team-portrait-grid">
@@ -39,9 +40,10 @@ anchor-sections: false
   <div class="zk-member-meta"><h3>贾海</h3><p>博士研究生</p><span class="zk-pi-link">查看个人主页</span></div>
 </a>
 </div></section>
+</div>
 <div class="zk-team-bottom">
   <div><h2>参与贡献</h2><p>通过 GitHub 提交文献、笔记和专题，参与内容维护与修订。</p></div>
   <a class="zk-outline-link" href="../join/">补充文献与纠错</a>
 </div>
-</div>
+</main>
 ```

@@ -5,7 +5,7 @@ toc: false
 page-layout: full
 ---
 
-<ol class="zk-steps" aria-label="使用步骤"><li>按成员、发表状态或关键词筛选；</li><li>打开原文，或查看文献卡片与笔记；</li><li>在同一条记录中切换预印本和正式版。</li></ol>
+<details class="step-guide"><summary>使用说明</summary><ol class="zk-steps" aria-label="使用步骤"><li>按成员、发表状态或关键词筛选；</li><li>打开原文，或查看文献卡片与笔记；</li><li>在同一条记录中切换预印本和正式版。</li></ol></details>
 
 ```{=html}
 <div class="publication-controls" role="search" aria-label="筛选学术成果">

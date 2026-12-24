@@ -5,7 +5,7 @@ toc: false
 css: ../assets/reading-intake.css
 ---
 
-<ol class="zk-steps" aria-label="使用步骤"><li>输入 DOI 或读取本机 PDF；</li><li>核对文献信息，按实验组整理参数和结果；</li><li>下载草稿，稍后继续编辑。</li></ol>
+<details class="step-guide"><summary>使用说明</summary><ol class="zk-steps" aria-label="使用步骤"><li>输入 DOI 或读取本机 PDF；</li><li>核对文献信息，按实验组整理参数和结果；</li><li>下载草稿，稍后继续编辑。</li></ol></details>
 
 [证据检索](ask.qmd) · [实验参数](tpbm-parameters.qmd) · [研究对比](tpbm-compare.qmd)
 

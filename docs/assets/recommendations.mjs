@@ -1,3 +1,6 @@
+import {dailyButton} from './meeting.mjs';
+const topicKey = name => ({'fMRI 脑网络':'fMRI 与脑网络','fMRI and brain networks':'fMRI 与脑网络','经颅聚焦超声':'经颅超声','Transcranial ultrasound':'经颅超声'})[name] || name;
+// Source titles remain intact when switching back to Chinese.
 const form = document.querySelector('.recommendation-controls');
 const query = document.querySelector('#recommendation-query');
 const topic = document.querySelector('#recommendation-topic');
@@ -14,12 +17,21 @@ const grouped = document.querySelector('#recommendation-results').dataset.groupe
 const normalize = value => value.normalize('NFKC').toLowerCase().trim();
 const cards = [...document.querySelectorAll('.recommendation-card')].map(element => {
   const body = element.querySelector('.recommendation-text');
+  const title=element.querySelector('summary span');
+  const original=body?.querySelector('.recommendation-original-title')?.textContent;
+  if(title && original){
+    const english=document.createElement('span');
+    english.lang='en';english.translate=false;english.textContent=original;
+    english.className='daily-en-title';title.className='daily-zh-title';
+    title.after(english);
+  }
+  element.querySelector('.recommendation-text nav')?.append(dailyButton(element));
   const articleIds = [...(body?.querySelectorAll('a[href^="https://"]') || [])]
     .map(link => link.getAttribute('href')).join(' ');
   return {
     element,
     date: element.dataset.date,
-    topics: JSON.parse(element.dataset.topics),
+    topics: JSON.parse(element.dataset.topics).map(topicKey),
     source: element.dataset.source,
     search: normalize([element.dataset.search, body?.textContent || '', articleIds].join(' ')),
   };
@@ -31,7 +43,7 @@ for (const name of new Set(cards.flatMap(card => card.topics))) {
 const params = new URLSearchParams(location.search);
 const oldCategory = new URLSearchParams(location.hash.slice(1)).get('category');
 query.value = params.get('keyword') || '';
-topic.value = params.get('topic') || oldCategory || '';
+topic.value = topicKey(params.get('topic') || oldCategory || '');
 date.value = params.get('date') || '';
 source.value = params.get('source') || '';
 

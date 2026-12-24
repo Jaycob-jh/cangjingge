@@ -1,3 +1,4 @@
+import {loadCatalog} from './citations.mjs?v=20261222-copy';
 import {createDraftStore,draftStorageKey} from './reading-draft-store.mjs';
 import {templates,normalizeDOI,validDOI,findDOIs,createDraft,importDraft,pdfMentions,applyCrossref,draftQMD} from './reading-intake.mjs';
 const $=id=>document.getElementById(id);const n=(tag,text)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;return el;};
@@ -162,7 +163,7 @@ $('intake-read').onclick=async()=>{
 };
 function download(format){if(!draft)return;const json=format==='json',blob=new Blob([json?JSON.stringify(draft,null,2):draftQMD(draft)],{type:json?'application/json':'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=n('a');a.href=url;a.download=draft.draft_id.replace(/[^A-Za-z0-9_-]/g,'_')+'.'+(json?'json':'qmd');a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);if(json)setDirty(false);status('已生成下载文件；请确认浏览器保存成功。');}
 $('intake-json').onclick=()=>download('json');$('intake-qmd').onclick=()=>download('qmd');
-try{[catalog,studies,links]=await Promise.all(['catalog.json','tpbm-studies.json','reading-links.json'].map(async file=>{const r=await fetch(new URL(file,import.meta.url));if(!r.ok)throw Error('文献库未能加载，请刷新重试。');return r.json();}));const params=new URLSearchParams(location.search);
+try{[catalog,studies,links]=await Promise.all(['catalog.json','tpbm-studies.json','reading-links.json'].map(async file=>{if(file==='catalog.json')return loadCatalog();const r=await fetch(new URL(file,import.meta.url));if(!r.ok)throw Error('文献库未能加载，请刷新重试。');return r.json();}));const params=new URLSearchParams(location.search);
  const record=catalog.records.find(r=>r.id===params.get('id')||r.aliases?.includes(params.get('id')));
  $('intake-doi').value ||= record?.doi||params.get('doi')||'';
  $('intake-title').value ||= record?.title||'';

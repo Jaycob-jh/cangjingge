@@ -2,6 +2,12 @@ project:
   type: website
   output-dir: docs
   resources:
+    - rss.xml
+    - assets/discovery.mjs
+    - assets/discovery.json
+    - assets/meeting.mjs
+    - assets/methods.mjs
+    - assets/target-counts.json
     - "my-research/**"
     - "assets/site-dark.css"
     - "assets/site-tools.js"

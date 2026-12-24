@@ -8,7 +8,7 @@ toc: true
 
 [实验参数](tpbm-parameters.qmd){.btn .btn-primary} [研究对比](tpbm-compare.qmd){.btn .btn-outline-secondary} [按问题读论文](tpbm-questions.qmd)
 
-<ol class="zk-steps" aria-label="使用步骤"><li>选一个专题或实验问题；</li><li>查相关文献、笔记与参数；</li><li>加入对比，核对原文方法和图表。</li></ol>
+<details class="step-guide"><summary>使用说明</summary><ol class="zk-steps" aria-label="使用步骤"><li>选一个专题或实验问题；</li><li>查相关文献、笔记与参数；</li><li>加入对比，核对原文方法和图表。</li></ol></details>
 
 ## 经颅光刺激专题
 

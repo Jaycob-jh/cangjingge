@@ -4,6 +4,37 @@ toc: false
 page-layout: full
 ---
 
+<details class="step-guide"><summary>使用说明</summary><ol id="怎样找专题" class="zk-steps" aria-label="使用步骤"><li>选择感兴趣的研究问题；</li><li>读相关文献和论文笔记；</li><li>查实验参数，或把研究加入对比。</li></ol></details>
+
+<div data-topic-following></div>
+<script defer src="../assets/topic-updates.js"></script>
+
+## 前沿研究问题
+
+::: {.frontier-pair}
+::: {.frontier-item}
+### [个体化靶点与脑网络导航](personalized-networks.qmd)
+
+两个人都刺激 F3，覆盖的是同一个网络吗？
+:::
+
+::: {.frontier-item}
+### [tPBM、TMS 与 tES：跨模态选择与方法对比](topic-modality-comparison.qmd)
+
+从主要终点出发，比较光、磁、电刺激与对照设计。
+:::
+:::
+
+- [作用机制](history-tpbm-cell.qmd) · 光照后先改变了什么？
+- [闭环调控](history-sleep-closed-loop.qmd) · 什么时候触发刺激？
+- [临床证据](history-tpbm-clinical.qmd) · 怎样区分生理变化与临床获益？
+
+[按问题读](../notes/questions.qmd) · 围绕一个问题读一组论文和解读。
+
+[按问题查参数](tpbm-questions.qmd) · 查找对应实验组、参数和原文出处。
+
+## 光刺激参数、剂量与研究发展史
+
 ::: {.zk-feature-topic}
 ## 经颅光刺激
 
@@ -13,12 +44,7 @@ page-layout: full
 [浏览光刺激文献](../library/index.html?topic=02&subtopic=02.04){.btn .btn-outline-secondary}
 :::
 
-<ol id="怎样找专题" class="zk-steps" aria-label="使用步骤"><li>选择感兴趣的研究问题；</li><li>读相关文献和论文笔记；</li><li>查实验参数，或把研究加入对比。</li></ol>
-
-<div data-topic-following></div>
-<script defer src="../assets/topic-updates.js"></script>
-
-## 经颅光刺激专题
+### 光刺激专题
 
 ::: {.zk-grid}
 
@@ -54,20 +80,19 @@ page-layout: full
 
 :::
 
-## 其他专题
+### 相关研究方向
 
 - [经颅磁刺激](history-tms.qmd) · 单脉冲、重复刺激与脑网络靶点。[查论文](../library/index.html?topic=02&subtopic=02.02)
 - [经颅电刺激](history-tes.qmd) · 从皮层兴奋性到电场靶向。[查论文](../library/index.html?topic=02&subtopic=02.03)
 
-- [个体化脑网络与神经调控](personalized-networks.qmd) · 怎么为不同的人选刺激靶点和频率？
 - [脑电与认知](eeg-cognition.qmd) · 怎样用脑电研究注意和运动想象？
 
 [按主题查找更多文献](../library/index.qmd)
 
-## 比较经颅光刺激研究
+### 比较经颅光刺激研究
 
-[按靶点、波长或剂量查证据](tpbm-parameters.qmd) · [研究对比](tpbm-compare.qmd) · [按问题读论文](tpbm-questions.qmd)
+[按靶点、波长或剂量查证据](tpbm-parameters.qmd) · [研究对比](tpbm-compare.qmd)
 
-## 研究发展史
+### 研究发展史
 
 [读研究发展史](history.qmd) · 经颅光刺激、电刺激、磁刺激、睡眠脑电与脑功能网络

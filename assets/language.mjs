@@ -1,5 +1,85 @@
 // Chinese UI text | English UI text
-const labels=new Map(`首页|Home
+const labels=new Map(`快速检索 · ⌘K|Quick search · ⌘K
+前沿研究问题|Research frontiers
+个体化靶点与脑网络导航|Personalized targets and brain network navigation
+两个人都刺激 F3，覆盖的是同一个网络吗？|Does F3 stimulation reach the same network in two people?
+tPBM、TMS 与 tES：跨模态选择与方法对比|Choosing between tPBM, TMS and tES
+从主要终点出发，比较光、磁、电刺激与对照设计。|Compare methods and controls by primary outcome.
+作用机制|Mechanisms
+· 光照后先改变了什么？|· What changes first after illumination?
+闭环调控|Closed-loop stimulation
+· 什么时候触发刺激？|· When should stimulation be triggered?
+临床证据|Clinical evidence
+· 怎样区分生理变化与临床获益？|· How do physiological changes differ from clinical benefits?
+· 围绕一个问题读一组论文和解读。|· Read a group of papers on one question.
+按问题查参数|Parameters by question
+· 查找对应实验组、参数和原文出处。|· Find study arms, parameters and sources.
+光刺激参数、剂量与研究发展史|Optical parameters, dose and research history
+光刺激专题|tPBM topics
+相关研究方向|Related fields
+设备与校准|Device and calibration
+使用说明|How to use
+请填入正数。平均功率已计入占空比，峰值模式需填写 0 到 100% 之间的占空比（不含 0）。|Use positive values. Peak power requires a duty cycle above zero and up to 100%. Average power already accounts for duty cycle.
+复制组会笔记 (MD)|Copy meeting notes (MD)
+读取失败，点击重试|Could not load. Retry
+加载失败，点击重试|Could not load. Retry
+复制段落|Copy paragraph
+订阅 RSS|Subscribe via RSS
+脉冲平均功率|Time-averaged pulsed power
+脉冲频率（Hz）|Pulse frequency (Hz)
+头皮靶区与定位|Scalp target and placement
+温度监测|Temperature monitoring
+假刺激与盲法|Sham and blinding
+仪器、位置与时间|Device, site and timing
+假刺激方法及盲法|Sham and blinding details
+生成论文 Methods 段落|Draft a Methods paragraph
+按单点入射量生成草稿。请用实际记录替换 TODO，并核对设备与校准信息。|Based on incident exposure at one site. Replace TODOs with recorded details and check device calibration.
+接收稿全文及作者公开统计图|Accepted manuscript and public statistical maps
+研究设计、全部结果与出处|Design, outcomes and sources
+
+光源|Light source
+混合人群|Mixed population
+测量类别|Measurement type
+假刺激方法|Sham procedure
+对象类型|Study population
+测温位置|Measurement site
+原文结果|Reported outcomes
+原文中有这些条件|Papers mentioning these conditions
+以下条件在同一篇文献中有记录，尚未对应到同一实验组。方法与结果按原有原文位置列出。|Conditions occur in the same paper but may belong to different arms. Check the linked methods and results.
+原文报告的结果|Reported outcomes
+论文图表（按原文核对组别）：|Figures and tables (check group assignment)
+能量 · J|Energy · J
+次数|Sessions
+方案说明|Protocol notes
+照射间隔|Interval
+照射模式|Exposure mode
+时间|Time
+测量|Measurement
+经颅聚焦超声|Transcranial focused ultrasound
+fMRI 脑网络|fMRI and brain networks
+本次核对公开摘要|Public abstract checked
+本次核对公开正文|Public full text checked
+下方按日期列出单篇笔记。|Notes are listed by date.
+收录各天推送的论文解读。想把几篇论文放在一起读，可| collects daily write-ups. For related papers,
+
+在本页读取英文摘要|Load abstract from Europe PMC
+读取失败，请重试或前往 PubMed|Retry or visit PubMed
+如 1064 nm 右额|Try 1064 nm
+匹配的参数记录|Matching parameter records
+疗程 / 次数|Course / sessions
+测温|Temperature
+实测|Measured
+离体实测|Measured (ex vivo)
+细胞实验实测|Measured (in vitro)
+测温样本|Temperature sample
+模拟温度|Simulated temperature
+精准神经调控|Precision neuromodulation
+经颅静磁刺激|Transcranial static magnetic stimulation
+新生鼠缺氧缺血｜7天真刺激|Neonatal hypoxia–ischemia · 7 days of active stimulation
+论文摘要（Abstract）|Abstract
+展开完整摘要|Read full abstract
+本站整理 · 据原文摘要|Editorial summary of the published abstract
+首页|Home
 文献库|Library
 光刺激证据|Evidence search
 论文笔记|Paper notes
@@ -7,7 +87,7 @@ const labels=new Map(`首页|Home
 按推送日期读论文|Browse by send date
 筛选每日推荐|Filter daily recommendations
 题名、作者、DOI 或研究问题|Title, author, DOI or research question
-推荐日期|Recommendation date
+推荐日期|Date
 本次解读链接|Link to this recommendation
 按实际推送日期浏览（北京时间）。|Browse by the original recommendation date (Beijing time).
 返回问题导读|Browse reading guides
@@ -504,7 +584,7 @@ Google 学术|Google Scholar
 输入光斑处的入射功率和单次总时长。按均匀光斑计算，峰值模式按矩形脉冲计算。|Enter incident power and session length. Calculations assume a uniform spot and rectangular pulses for peak power.
 功率（mW）|Power (mW)
 功率类型|Power type
-平均功率 / 连续光|Average power / continuous
+平均功率 / 连续光|Mean power / CW
 矩形脉冲峰值|Rectangular pulse peak
 占空比（%）|Duty cycle (%)
 光斑尺寸|Spot size
@@ -672,7 +752,7 @@ PDF 摘录（待核对）|PDF excerpts to verify
 查看参数与图表|View parameters and figures
 
 文献日报|Literature digest
-推荐类型|Recommendation type
+推荐类型|Type
 全部类型|All types
 分享这条推荐|Share this recommendation
 结果出处|Result location
@@ -689,7 +769,7 @@ PDF 摘录（待核对）|PDF excerpts to verify
 全文与图注|Full text and figure captions
 公开全文|Public full text
 预印本 DOI|Preprint DOI
-题名、作者、DOI、PMID 或研究问题|Title, author, DOI, PMID or research question
+题名、作者、DOI、PMID 或研究问题|Title, author, DOI or PMID
 英文题名待核|English title pending verification
 DOI／PMID 待核|DOI / PMID pending verification
 查看导读|View reading guide
@@ -1095,7 +1175,7 @@ const countLabels = [
   [/^(\d+) 条已核参数记录 · (\d+) 条待核记录$/, '$1 verified records · $2 to verify'],
   [/^(\d+) 条参数记录还需核对$/, '$1 parameter records to verify'],
   [/^(\d+) 条论文参数说明待核对$/, '$1 paper-level notes to verify'],
-  [/^找到 (\d+) 篇已整理全文的论文、(\d+) 条附原文出处的参数记录。(?:另有 (\d+) 篇文献可核对。)?$/, (_, papers, records, extra) => papers + ' papers with reviewed full text · ' + records + ' source-linked records' + (extra ? ' · ' + extra + ' additional papers to check' : '')],
+  [/^找到 (\d+) 篇已整理全文的论文、(\d+) 条附原文出处的参数记录。(?:另有 (\d+) 篇文献可核对。)?$/, (_, papers, records, extra) => papers + (+papers===1?' paper':' papers')+' with reviewed full text · '+records+(+records===1?' source-linked record':' source-linked records') + (extra ? ' · ' + extra + (+extra===1?' additional paper to check':' additional papers to check') : '')],
   [/^文献中的参数说明 · (\d+) 条$/, 'Parameters reported in the paper · $1 records'],
   [/^已在同一实验组逐项核对 (\d+) 个条件。/, 'Checked $1 conditions within each study group.'],
   [/^找到 (\d+) 条完全匹配。$/, 'Found $1 exact matches.'],
@@ -1130,6 +1210,12 @@ function enParts(text) {
 }
 const filterNames={检索:'Search',方向:'Area',主题:'Topic',进度:'Reading status',合集:'Collection'};
 function runtimeLabel(text, el) {
+  if(text.startsWith('★ 我的方案'))return text.replace('我的方案','My plan').replace('平均辐照度','Mean irradiance').replace('单次能量密度','Radiant exposure').replace('面积','Area');
+
+  if(/^先查看 \d+ 条。/.test(text))return 'Showing the first '+text.match(/\d+/)[0]+' records. Open the parameter filters for more.';
+  if(el.matches('.listing-date')&&text==='笔记于')return 'Note dated';
+  if(/^[\d.]+ (秒|分钟)$/.test(text))return text.replace('秒','s').replace('分钟','min');
+  if(el.matches('.recommendation-meta dd')&&text.includes(' · '))return enParts(text);
   for(const [pattern, replacement] of countLabels) {
     if(pattern.test(text))return text.replace(pattern,replacement);
   }
@@ -1155,7 +1241,7 @@ function runtimeLabel(text, el) {
   if(el.matches('#catalog-view-title h2')&&suffix&&labels.has(suffix[1]))return labels.get(suffix[1])+' papers';
   if(text.startsWith('＋ '))return '+ '+enParts(text.slice(2));
   if(text.startsWith('论文解读：'))return 'Paper notes: '+text.slice('论文解读：'.length);
-  if(text.startsWith('打开论文 · '))return 'Open the paper · '+text.slice('打开论文 · '.length).replace(/^PDF 第 ([\d–-]+) 页/, 'PDF p. $1');
+  if(text.startsWith('打开论文 · '))return 'Open the paper · '+text.slice('打开论文 · '.length).replace(/^正文/,'Full text').replace(/^摘要/,'Abstract').replace(/^方法/,'Methods').replace(/^PDF 第 ([\d–-]+) 页/, 'PDF p. $1');
   if(text.startsWith('PubMed 类型 · '))return 'Publication type · '+text.slice(12).split(' / ').map(enParts).join(' / ');
   if(text.includes(' · ')||text.includes('：'))return enParts(text);
   return text;
@@ -1175,6 +1261,7 @@ function english(text,el){
   if(text==='。'&&page==='notes/'&&el.querySelector('a[href*="questions"]'))return '.';
   if(text==='经颅光刺激'&&el.closest('.tool-breadcrumb'))return 'tPBM';
   if(text==='经颅光刺激'&&el.closest('.quarto-category,.category'))return 'tPBM';
+  if(el.matches('#recommendation-topic option'))return ({'经颅光刺激':'tPBM','经颅磁刺激':'TMS','经颅电刺激':'tES','经颅静磁刺激':'Static magnetic stimulation','经颅超声':'Transcranial ultrasound'})[text]||labels.get(text)||text;
   if(el.tagName==='OPTION'){
     const match=text.match(/^(\d+\.\d+ )?(.+?) ([(][\d,]+[)])$/);
     if(match&&labels.has(match[2]))return (match[1]||'')+labels.get(match[2])+' '+match[3];
@@ -1182,6 +1269,7 @@ function english(text,el){
   if(labels.has(text))return labels.get(text);
   if(!/[\u3400-\u9fff]/.test(text))return text;
   if(el.matches('[role=status],.tool-feedback')){
+    if(/^找到 \d+ 篇已整理全文/.test(text))return runtimeLabel(text,el);
     const messages=text.split(/(?<=。)(?=\s*\S)/);
     if(messages.length>1)return messages.map(message=>english(message.trim(),el)).join(' ');
   }
@@ -1262,6 +1350,7 @@ function change(next){
   if(!landing){
     document.querySelector('main')?.setAttribute('lang',sourceLang);
   }
+  document.dispatchEvent(new CustomEvent('cangjingge:language',{detail:lang}));
   if(en)observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:fields,characterData:true});
 }
 const switcher=document.createElement('div');

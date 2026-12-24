@@ -135,7 +135,7 @@ def main() -> None:
     if not pi:
         raise ValueError('至少需要一名 PI')
     html_parts = [
-        '<div class="zk-team-page zk-wide">',
+        '<main class="zk-team-page zk-wide">',
         '<header class="zk-team-heading">',
         '  <h1>团队成员</h1>',
         '  <p>查看藏经阁成员的个人简介、研究兴趣与公开论文。</p>',
@@ -154,6 +154,7 @@ def main() -> None:
             '</a>',
         ])
     html_parts.append('</section>')
+    html_parts.append('<div class="zk-team-pair">')
     for group_id, group in groups.items():
         if group_id == 'pi':
             continue
@@ -168,11 +169,12 @@ def main() -> None:
             '</div></section>',
         ])
     html_parts.extend([
+        '</div>',
         '<div class="zk-team-bottom">',
         '  <div><h2>参与贡献</h2><p>通过 GitHub 提交文献、笔记和专题，参与内容维护与修订。</p></div>',
         '  <a class="zk-outline-link" href="../join/">补充文献与纠错</a>',
         '</div>',
-        '</div>',
+        '</main>',
     ])
     OUT.mkdir(exist_ok=True)
     (OUT / 'index.qmd').write_text(frontmatter('团队成员', '')+'```{=html}\n'+'\n'.join(html_parts)+'\n```\n',encoding='utf-8')

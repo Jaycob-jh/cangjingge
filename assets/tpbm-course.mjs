@@ -20,7 +20,7 @@ export function courseValue(item){
   const plane={surface:'表面',brain:'脑内',brain_estimated:'估算脑内',brain_measured:'实测脑内',ex_vivo_skull:'离体颅骨内侧'}[item.dosePlane];
   if(plane)return plane+' '+item.value;
  }
- const labels={Session_Count_Basis:{Planned:'方案规定',Completed:'实际完成'},Intervention_Arm:{Active:'真刺激',Sham:'假刺激',Comparator:'其他对照'},Subject_Type:{Human:'人体',Animal:'动物',Cell:'细胞'},Health_Status:{Healthy:'健康',Disease:'疾病',Mixed:'混合人群'},Light_Mode:{CW:'连续光',PW:'脉冲光'}};
+ const labels={Temperature_Measured:{Measured:'实测',Simulated:'模拟温度'},Session_Count_Basis:{Planned:'方案规定',Completed:'实际完成'},Intervention_Arm:{Active:'真刺激',Sham:'假刺激',Comparator:'其他对照'},Subject_Type:{Human:'人体',Animal:'动物',Cell:'细胞'},Health_Status:{Healthy:'健康',Disease:'疾病',Mixed:'混合人群'},Light_Mode:{CW:'连续光',PW:'脉冲光'}};
  return labels[item.field]?.[item.value]||item.value;
 }
 
@@ -95,7 +95,7 @@ export function composeCourseIndex(base,course){
   if(paper&&paper.id!==arm.paper_id)throw Error('疗程论文身份冲突');
   if(!paper){if(copy.papers.some(p=>p.id===arm.paper_id))throw Error('疗程论文身份冲突');paper={id:arm.paper_id,doi:arm.doi,title:arm.title,author:arm.author,year:arm.year,card:arm.study_id,groups:{}};copy.papers.push(paper);}
   const key='course:'+arm.id;if(Object.hasOwn(paper.groups,key))throw Error('疗程组已有人工记录，未替换');
-  paper.groups[key]=structuredClone(arm.entries);paper.group_labels={...paper.group_labels,[key]:arm.label};
+  paper.groups[key]=structuredClone(arm.entries);paper.group_labels={...paper.group_labels,[key]:arm.label.replaceAll('主动光','真刺激')};
  }
  const excluded = new Set((base.exclusions || []).map(review=>review.pmid));
  if(course.arms.some(arm=>excluded.has(arm.paper_id)))throw Error('已核实验组与文献范围记录冲突');

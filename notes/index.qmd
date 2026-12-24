@@ -19,7 +19,7 @@ listing:
 
 下方按日期列出单篇笔记。[每日推荐](daily.qmd)收录各天推送的论文解读。想把几篇论文放在一起读，可[按研究问题浏览](questions.qmd)。
 
-<ol class="zk-steps" aria-label="使用步骤"><li>选主题，或搜索题名与关键词；</li><li>打开笔记，读方法和结果；</li><li>沿出处查看原文图表。</li></ol>
+<details class="step-guide"><summary>使用说明</summary><ol class="zk-steps" aria-label="使用步骤"><li>选主题，或搜索题名与关键词；</li><li>打开笔记，读方法和结果；</li><li>沿出处查看原文图表。</li></ol></details>
 
 ```{=html}
 <div id="notes-topics" class="d-flex flex-wrap gap-2 mb-3" role="group" aria-label="按主题筛选笔记">

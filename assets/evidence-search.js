@@ -9,6 +9,14 @@ const link=(text,url)=>{const e=node('a',text);e.href=url;return e;};
 const labels={population:'研究对象',design:'研究设计',wavelength:'波长',mode:'照射模式',target:'靶点',irradiance:'辐照度',spot:'光斑',duration:'时间',dose:'剂量',control:'对照',readout:'测量',timing:'测量时间',perWeek:'每周次数',perDay:'每日次数',courseWeeks:'持续周数',countBasis:'总次数类型',armType:'照射组别',sessions:'总次数',power:'功率',wave:'波长',frequency:'脉冲频率',duty:'占空比',subject:'对象',health:'健康状态',temperature:'测温'};
 let index,studies,currentResult,lastQuestion='',revision=0,modelBusy=false;const form=$('evidence-form'),input=$('evidence-question'),status=$('evidence-status'),results=$('evidence-results');
 const picked=new Map();
+function groupName({paper,group}){
+ return paper.group_labels?.[group]||({Thermo:'实测温度',ExVivo:'离体实测',Cell:'细胞实验实测',ThermalSample:'测温样本'})[group]||group;
+}
+function paperHeading(tag,study){
+ const title=node(tag,study.title_zh||study.title);
+ if(study.title)title.dataset.uiEn=study.title;
+ return title;
+}
 const units={wave:' nm',duration:' 分钟',frequency:' Hz',duty:'%',power:' mW',irradiance:' mW/cm²',dose:' J/cm²',spot:' cm²',sessions:' 次',perWeek:' 次/周',perDay:' 次/日',courseWeeks:' 周'};
 const options={CW:'连续光',PW:'脉冲光',Human:'人体',Animal:'动物',Sham:'假刺激',Healthy:'健康',Disease:'疾病'};
 function conditionText(entries){
@@ -34,7 +42,7 @@ function renderPicked(){
  const url=new URL(location.href);url.searchParams.delete('picked');for(const key of picked.keys())url.searchParams.append('picked',key);history.replaceState(null,'',url);
  if(picked.size){box.append(node('h2','已选 '+picked.size+' / 5 条参数记录'));
   for(const row of picked.values()){
-   const p=node('p',(row.paper.author||row.paper.title)+' · '+(row.paper.group_labels?.[row.group]||row.group||'仅按论文记录'));
+   const p=node('p',(row.paper.author||row.paper.title)+' · '+(groupName(row)||'仅按论文记录'));
    const remove=node('button','移除');remove.type='button';remove.onclick=()=>{picked.delete(row.key);renderPicked();};p.append(' ',remove);box.append(p);
   }
   const target=new URL('tpbm-parameters.html',location.href);target.searchParams.set('filters','1');for(const key of picked.keys())target.searchParams.append('picked',key);target.hash='parameter-picked';
@@ -54,7 +62,7 @@ function addGroupButton(row,card){
 function sourceParagraph(parent,text,source){const p=node('p',text+' ');if(source)p.append(link(source.label,source.url));parent.append(p);}
 function groupCard(row){
  const card=node('article');card.dataset.groupKey=row.paper.id+':'+row.group;
-   const count=row.entries.find(e=>e.field==='Total_Sessions');const heading=row.paper.group_labels?.[row.group]||row.group||'仅按论文记录 · 未区分实验组';
+   const count=row.entries.find(e=>e.field==='Total_Sessions');const heading=groupName(row)||'仅按论文记录 · 未区分实验组';
    const showCount=row.group&&count&&!/[\d一二三四五六七八九十百]+\s*次/.test(heading);
    card.append(node('h3',heading+(showCount?' · '+count.value+' 次':'')),node('p',[row.paper.author,row.paper.year].filter(Boolean).join(' · ')));
    card.prepend(recordBadges(row));const identity=link(row.paper.title,row.paper.doi?'https://doi.org/'+encodeURI(row.paper.doi):'https://pubmed.ncbi.nlm.nih.gov/'+row.paper.id+'/');identity.className='record-paper-title';identity.title=row.paper.title;card.append(identity,recordHighlights(row));
@@ -108,7 +116,7 @@ function parameterResults(result,question){
    pending.append(node('summary',clues.length+' 条参数记录还需核对'));
    for(const row of clues.slice(0,5)){
     const article=node('article');
-    article.append(node('h3',row.paper.title),node('p',row.paper.group_labels?.[row.group]||row.group||'文献记录'),recordFields(row,index.fields));
+    article.append(node('h3',row.paper.title),node('p',groupName(row)||'文献记录'),recordFields(row,index.fields));
     pending.append(article);
    }
    if(clues.length>5)pending.append(node('p','先查看 5 条。可到参数筛选展开完整清单。'));
@@ -134,7 +142,7 @@ function parameterResults(result,question){
 }
 function run(){
  if(!index)return;
- const question=input.value.trim();lastQuestion=question;revision++;results.replaceChildren();$('evidence-selected').replaceChildren();$('evidence-ai-status').textContent='';if(!question){
+ const question=exampleQuery(input.value.trim());lastQuestion=input.value.trim();revision++;results.replaceChildren();$('evidence-selected').replaceChildren();$('evidence-ai-status').textContent='';if(!question){
   currentResult=undefined;
   $('evidence-ai').disabled=true;
   const url=new URL(location.href);url.searchParams.delete('query');history.replaceState(null,'',url);
@@ -171,7 +179,7 @@ function run(){
  if(result.recognized&&variants.length===1&&!result.cards.length&&!result.groups.length&&!result.documentCandidates?.length)results.append(node('p','没找到符合条件的证据。请调整问题，或查看下方待核对的记录。'));
  const studiesSection=node('section');studiesSection.id='evidence-studies';
  for(const study of result.cards.slice(0,12)){
-  const card=node('article');card.className='evidence-study-card';card.append(node('p',study.short+' · '+study.journal),node('h2',study.title_zh||study.title));
+  const card=node('article');card.className='evidence-study-card';card.append(node('p',study.short+' · '+study.journal),paperHeading('h2',study));
   if(study.fields.population){const population=node('p',study.fields.population.value);population.className='record-meta';card.append(population);}
   for(const hint of result.scopeHints||[]){if(hint.study.id!==study.id)continue;sourceParagraph(card,'参数说明：'+hint.text,hint.source);}
   if(result.conditionalCards?.includes(study.id))card.append(node('p','含相关参数，具体组别见原文研究设计。'));
@@ -191,7 +199,7 @@ function run(){
  if(result.documentCandidates?.length){
   const section=node('section');section.id='evidence-document-clues';section.append(node('h2','原文中有这些条件'),node('p','以下条件在同一篇文献中有记录，尚未对应到同一实验组。方法与结果按原有原文位置列出。'));
   for(const {study,matches}of result.documentCandidates.slice(0,6)){
-   const article=node('article');article.append(node('h3',study.title_zh||study.title),node('p',study.short+' · '+study.reading));
+   const article=node('article');article.append(paperHeading('h3',study),node('p',study.short+' · '+study.reading));
    const fields=new Map();for(const key of ['population','design'])if(study.fields[key])fields.set(key,{text:study.fields[key].value,source:study.sources[study.fields[key].source]});
    for(const match of matches)for(const c of match.clues)fields.set(c.field,c);
    for(const[key,c]of fields)sourceParagraph(article,(labels[key]||key)+'：'+c.text,c.source);
@@ -209,8 +217,18 @@ function run(){
  }
 }
 form.addEventListener('submit',e=>{e.preventDefault();run();});
-for(const button of document.querySelectorAll('[data-question]'))button.onclick=()=>{input.value=button.dataset.question;run();};
-input.value=input.value||new URL(location.href).searchParams.get('query')||'';
+const examples=new Map([
+ ['人体670纳米每周两次持续九周共十八次','Humans, 670 nm, twice weekly, 9 weeks, 18 sessions'],
+ ['健康成人810纳米，占空比百分之五十','Healthy adults, 810 nm, 50% duty cycle'],
+ ['808 nm 有没有测温','808 nm temperature'],
+ ['3次和14次照射的脑损伤研究','Brain injury, 3 vs 14 sessions'],
+ ['1064 nm 8 分钟和 810 nm 20 分钟分别有哪些研究','1064 nm for 8 min vs 810 nm for 20 min']
+]);
+function exampleQuery(text){return [...examples].find(([,en])=>en===text)?.[0]||text;}
+function localExample(text){return document.documentElement.dataset.ui==='en'?examples.get(text)||text:text;}
+document.addEventListener('cangjingge:language',()=>{input.value=localExample(exampleQuery(input.value));});
+for(const button of document.querySelectorAll('[data-question]'))button.onclick=()=>{input.value=localExample(button.dataset.question);run();};
+input.value=localExample(input.value||new URL(location.href).searchParams.get('query')||'');
 try{const responses=await Promise.all(['tpbm-parameters.json','tpbm-studies.json','tpbm-course-arms.json'].map(p=>fetch('../assets/'+p+'?v=20261202-field-links')));if(responses.some(r=>!r.ok))throw Error('index');const [base,studyIndex,courses]=await Promise.all(responses.map(r=>r.json()));index=composeCourseIndex(base,courses);studies=studyIndex;for(const row of restoreParameterRows(index,new URL(location.href).searchParams.getAll('picked')))picked.set(row.key,row);run();}catch{status.textContent='证据索引加载失败，请刷新后重试。';}
 
 $('evidence-ai').onclick=async()=>{

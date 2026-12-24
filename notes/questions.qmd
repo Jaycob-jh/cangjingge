@@ -15,7 +15,7 @@ listing:
 
 [每日推荐](daily.qmd) · [返回论文笔记](index.qmd)
 
-<ol class="zk-steps" aria-label="使用步骤"><li>选择研究问题，打开导读；</li><li>按问题比较几篇论文；</li><li>查原文，或进入对应研究对比。</li></ol>
+<details class="step-guide"><summary>使用说明</summary><ol class="zk-steps" aria-label="使用步骤"><li>选择研究问题，打开导读；</li><li>按问题比较几篇论文；</li><li>查原文，或进入对应研究对比。</li></ol></details>
 
 ```{=html}
 <div id="question-topics" class="d-flex flex-wrap gap-2 mb-3" role="group" aria-label="按主题筛选导读">

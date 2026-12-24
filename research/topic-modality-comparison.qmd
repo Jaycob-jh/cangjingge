@@ -1,0 +1,104 @@
+---
+title: "tPBM、TMS 与 tES：跨模态选择与方法对比"
+description: "从要测的效应出发，比较光、磁、电刺激的物理量、对照与同步记录。"
+toc: true
+toc-depth: 2
+---
+
+同样研究右前额叶，想追踪近红外光照后的血氧变化、在某个时刻打断任务加工、还是检验节律相位对行为的影响？这三个实验的关键读数不同，适用的刺激设备与假刺激也不同。
+
+## 先看进入组织的物理量
+
+```{=html}
+<figure class="science-wrap">
+<svg class="science" viewBox="0 0 520 435" role="img" aria-labelledby="field-title field-desc">
+<title id="field-title">tPBM、TMS 与 tES 颅内物理场传播剖面对比简图</title>
+<desc id="field-desc">每行从上至下为头皮、颅骨和脑组织。光束散开并衰减，线圈磁场在脑内感应电场，电极间电流有浅表和深部路径。三幅图无共同强度尺度。</desc>
+<defs>
+ <g id="head-layers" stroke="currentColor" stroke-opacity=".4">
+ <path d="M161 50Q325 14 496 50V125H161Z" fill="var(--tissue)"/>
+ <path d="M161 50Q325 14 496 50V76Q325 40 161 76Z" fill="var(--bone)"/>
+ <path d="M161 50Q325 14 496 50V59Q325 23 161 59Z" fill="var(--skin)"/>
+ </g>
+ <linearGradient id="fluence" x2="0" y2="1">
+ <stop offset="0" stop-color="var(--light-ray)"/><stop offset="1" stop-color="var(--light-ray)" stop-opacity=".02"/>
+ </linearGradient>
+</defs>
+<g fill="currentColor" font-size="20">
+<g transform="translate(0 4)">
+ <use href="#head-layers"/>
+ <text x="12" y="49" font-weight="bold">tPBM</text><text x="12" y="80">光散射、衰减</text>
+ <path d="M304 17H350L358 42Q393 89 430 120H226Q274 86 296 42Z" fill="url(#fluence)"/>
+ <rect x="297" y="1" width="60" height="16" rx="3"/>
+ <text x="405" y="28">光源</text>
+</g>
+<g transform="translate(0 145)">
+ <use href="#head-layers"/>
+ <text x="12" y="48" font-weight="bold">TMS</text><text x="12" y="79">感应电场</text>
+ <g fill="none" stroke="currentColor" stroke-width="5">
+ <ellipse cx="288" cy="14" rx="39" ry="10"/><ellipse cx="366" cy="14" rx="39" ry="10"/>
+ </g>
+ <path d="M278 14C187 93 318 117 327 20C336 117 467 93 376 14" stroke="currentColor" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+ <path d="M264 88Q320 74 381 88L369 77M381 88L364 94" fill="none" stroke="var(--mag)" stroke-width="5"/>
+ <text x="418" y="24">线圈</text>
+</g>
+<g transform="translate(0 285)">
+ <use href="#head-layers"/>
+ <text x="12" y="47" font-weight="bold">tES</text><text x="12" y="78">电流路径</text>
+ <path d="M189 40L241 33M413 33L465 40" stroke="currentColor" stroke-width="12"/>
+ <path d="M215 41Q327 19 439 41M215 41Q327 157 439 41M215 41C218 142 425 142 439 41" stroke="var(--electric)" stroke-width="3" fill="none"/>
+ <text x="308" y="21">电极</text>
+</g></g>
+</svg>
+<figcaption>图 1　每幅图的上沿依次为头皮、颅骨和脑组织。上图用颜色淡化表示光衰减，中图虚线示意磁场、箭头示意局部感应电场，下图曲线示意分流。图形没有共用的深度或强度标尺，不能据此比较哪种刺激更深。</figcaption>
+</figure>
+```
+
+三种方法的证据来源也不同。[Tedford 等](https://pubmed.ncbi.nlm.nih.gov/25772014/)在人尸头部测量光衰减。[Deng 等](https://pubmed.ncbi.nlm.nih.gov/22483681/)在球形头模型中比较 50 种 TMS 线圈，发现半值深度增加伴随更宽的场分布。[Huang 等](https://elifesciences.org/articles/18834)用人体颅内电极记录来检验电刺激模型。离体透射、仿真半值深度和在体电场没有可直接互换的单位。
+
+## 九个维度，逐项决定能不能回答问题
+
+以下比较常见经颅光生物调节（tPBM）、经颅磁刺激（TMS）和经颅电刺激（tES，包括直流 tDCS 与交流 tACS）。监管行仅列美国公开文件示例，具体使用范围取决于地区、型号与人群。
+
+::: {.science-table tabindex="0" role="region" aria-label="方法对比表，可左右滚动"}
+| 决策维度 | tPBM | TMS | tES |
+|:---|:---|:---|:---|
+| 作用机制 | 红光或近红外光被组织吸收，代谢与血流是可检验的中间环节 | 变化的磁场在组织中感应电场，可诱发神经反应 | 电极施加电流，电场方向和波形共同影响神经调制 |
+| 聚焦度 | 入射光斑受散射影响，脑内范围需另估 | 线圈形状、朝向与脑回共同决定 | 取决于电极组合、回流位置与解剖 |
+| 深度 | 报告特定组织和波长下的衰减 | 报告所用场强阈值及覆盖体积 | 对目标和非目标区分别估计电场 |
+| 时间精度 | 光脉冲定时与代谢响应分开测 | 单脉冲可按毫秒级事件触发 | 直流看持续时间，交流还看相位误差 |
+| 假刺激与盲法 | 匹配光提示、温热感和设备声 | 匹配线圈声音、头皮感觉和肌肉抽动 | 匹配刺痒、起止感觉与可能的闪光感 |
+| EEG 与 fMRI | 记录光源开关伪迹，检查测温与磁共振条件 | 处理 EEG 饱和、肌电与听觉成分，同步成像需专用线圈和时序 | tACS 同频伪迹可淹没 EEG，同步成像另核导线与发热 |
+| 便携性 | 可穿戴光源仍需核对接触和散热 | 线圈、主机与冷却通常限制移动 | 电池设备便携，电极接触和摆位仍要复核 |
+| 监管证据 | 下列脑外伤研究仅提供试验证据 | [FDA K220127](https://www.accessdata.fda.gov/cdrh_docs/pdf22/K220127.pdf) 列明特定系统与适用人群 | [FDA P230024](https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230024B.pdf) 仅适用于文件规定的设备和人群 |
+| 适应症与研究优势 | [脑外伤代谢研究](https://pubmed.ncbi.nlm.nih.gov/40925680/)可研究影像变化，尚不能据此断定功能获益 | [抑郁症随机试验](https://pubmed.ncbi.nlm.nih.gov/34711062/)可比较方案与假刺激 | 关注抑郁研究的入组条件与盲法，难治人群不可直接套用上述设备结论 |
+:::
+
+同步记录需要整套设备及采集环境符合相应条件。可沿原文核对[光刺激和 fMRI 的同步设计](https://pubmed.ncbi.nlm.nih.gov/34296085/)、[TMS–EEG 感觉对照](https://pubmed.ncbi.nlm.nih.gov/35760007/)和[tACS–EEG 伪迹](https://pubmed.ncbi.nlm.nih.gov/26862814/)。
+
+## 场景选型流程图
+
+::: {.choice-flow}
+**起点　先写下要改变的量和唯一主要终点**
+
+- **任务的哪个时刻需要某段皮层参与？** → 比较不同时间窗的 TMS，加入感觉匹配对照。
+- **行为差异是否随电流相位变化？** → 比较 tACS 的相位条件，先证明读数能与设备伪迹分离。
+- **血氧变化能否用升温解释？** → 比较 tPBM、假刺激与匹配加热，分别记录温度与血氧。
+
+**共同检查　若无法匹配感觉或排除仪器伪迹，先验证测量，再比较生理终点。**
+:::
+
+## 四个常见误区
+
+1. **把相同的 Hz 当成相同干预。** 40 Hz 可以指光的明灭、电流周期或磁脉冲重复率。逐项核对波形、峰值、平均值与间歇。
+2. **只对齐头皮中心。** 相同 F4 下的受影响体积可能不同。按同一皮层分区比较目标与邻区的暴露。
+3. **把测不到温升解释成完全排除热效应。** [近红外光成像研究](https://pubmed.ncbi.nlm.nih.gov/34296085/)的连接与脑温来自不同队列。不能把另一队列的温度当成每位参与者的温度。
+4. **用两篇论文各自的显著性判断优劣。** 先对齐人群、对照、时点和终点，优先寻找直接比较与组间效应区间。
+
+## 联用与闭环，怎样检验新增价值？
+
+[Zrenner 等](https://pubmed.ncbi.nlm.nih.gov/29191438/)用实时 EEG 区分感觉运动 μ 节律相位，再触发 TMS，并用运动诱发电位读出兴奋性。迁移到光刺激前，先实测从识别脑状态到设备出光的延迟，记录抖动和遗漏触发。设置重放同一刺激序列但与当前脑状态无关的对照，才能检验实时匹配的贡献。
+
+若问题改成光、电联用是否有额外收益，可预先设计两因素比较，包含双假刺激、单光、单电和联用条件。固定测量时间，报告交互效应及不确定性。仅比较联用与双假刺激，无法分开两种方法各自的贡献。
+
+[个体化靶点与脑网络导航](personalized-networks.qmd) · [热效应与假刺激](topic-heat-sham.qmd) · [研究发展史](history.qmd) · [全部研究专题](index.qmd)

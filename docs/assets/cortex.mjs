@@ -115,6 +115,12 @@ function build(gl,data){
     const yaw=-.16+.19*Math.sin(time*.30)+tilt[0]*.23;
     const pitch=.29+.08*Math.sin(time*.41)+tilt[1]*.14;
     const [a,b,c,d]=[Math.cos(yaw),Math.sin(yaw),Math.cos(pitch),Math.sin(pitch)];
+    // Navigation markers follow the same view rotation, not calibrated cortical sites.
+    for(const pin of stage.querySelectorAll('.target-pin')){
+      const x=parseFloat(pin.style.left)/100-.5,y=parseFloat(pin.style.top)/100-.5;
+      const dx=x*(a-1)+.09*(b+.159),dy=y*(c-.958)+.12*(d-.286);
+      pin.style.translate=dx*stage.clientWidth+'px '+dy*stage.clientHeight+'px';
+    }
     gl.clear(gl.COLOR_BUFFER_BIT);gl.uniform4f(spin,a,b,c,d);
     gl.uniform1f(scale,Math.max(1.35,w/600));gl.uniform1f(t,time);
     gl.uniform1f(lines,1);gl.drawElements(gl.LINES,edges.length,gl.UNSIGNED_SHORT,0);

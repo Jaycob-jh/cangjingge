@@ -6,6 +6,7 @@ page-layout: full
 ---
 
 ```{=html}
+<a class="feed-link" href="../rss.xml">订阅 RSS</a>
 <section class="recommendation-controls" aria-label="筛选每日推荐" hidden>
   <div class="recommendation-fields">
     <label><span>关键词</span><input type="search" id="recommendation-query" placeholder="题名、作者、DOI、PMID 或研究问题"></label>

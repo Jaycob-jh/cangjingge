@@ -22,6 +22,8 @@ def main():
     run(sys.executable, 'scripts/build_tpbm_courses.py')
     run(sys.executable, 'scripts/build_topic_literature.py')
     run(sys.executable, 'scripts/build_reading_links.py')
+    run(sys.executable, 'scripts/build_discovery.py')
+    run('node', 'scripts/count_targets.mjs')
     run(sys.executable, 'scripts/build_people.py')
     run(sys.executable, 'scripts/validate.py')
     quarto = shutil.which('quarto')
@@ -37,6 +39,14 @@ def main():
     docs=ROOT/'docs'
     if not (docs/'index.html').is_file():
         sys.exit('错误：Quarto 未生成 docs/index.html，请检查 _quarto.yml。')
+    for page in docs.rglob('*.html'):
+        if 'my-research' in page.parts:
+            continue
+        text=page.read_text(encoding='utf8')
+        if 'application/rss+xml' not in text and '</head>' in text:
+            feed='../'*(len(page.relative_to(docs).parts)-1)+'rss.xml'
+            link=f'<link rel="alternate" type="application/rss+xml" title="藏经阁 · RSS" href="{feed}">'
+            page.write_text(text.replace('</head>',link+'\n</head>',1),encoding='utf8')
     (docs/'.nojekyll').touch()
     run(sys.executable,'scripts/verify_pages.py')
     print('成功：docs/ 可以提交到 GitHub；Pages 源选择 main /docs。')

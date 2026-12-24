@@ -84,6 +84,7 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:title" content="学术成果 – 藏经阁 Cangjingge">
 <meta property="og:description" content="成员的期刊论文与预印本">
 <meta property="og:site_name" content="藏经阁 Cangjingge">
+<link rel="alternate" type="application/rss+xml" title="藏经阁 · RSS" href="../rss.xml">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -352,6 +353,10 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<details class="step-guide">
+<summary>
+使用说明
+</summary>
 <ol class="zk-steps" aria-label="使用步骤">
 <li>
 按成员、发表状态或关键词筛选；
@@ -363,6 +368,7 @@ ul.task-list li input[type="checkbox"] {
 在同一条记录中切换预印本和正式版。
 </li>
 </ol>
+</details>
 <div class="publication-controls" role="search" aria-label="筛选学术成果">
 <label>检索成果<input id="publication-query" type="search" placeholder="题名、作者、期刊或 DOI"></label>
 <label>成员<select id="publication-member"><option value="">全部成员</option><option value="zhao-chenguang">赵晨光</option><option value="li-zhilin">李智林</option><option value="jia-hai">贾海</option></select></label>
@@ -661,7 +667,7 @@ ul.task-list li input[type="checkbox"] {
 
   const script = document.createElement('script');
 
-  script.src = new URL(offset + 'assets/site-tools.js?v=20261223-bilingual', document.baseURI);
+  script.src = new URL(offset + 'assets/site-tools.js?v=20261224-discovery', document.baseURI);
 
   document.head.append(script);
 

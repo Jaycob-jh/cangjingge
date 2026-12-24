@@ -1,5 +1,13 @@
 (() => {
   const root = new URL('../', document.currentScript.src);
+  // Our header stays visible even when Quarto unpins it during scrolling.
+  const header=document.getElementById('quarto-header');
+  const side=document.getElementById('quarto-margin-sidebar');
+  if(header&&side&&'ResizeObserver' in window){
+    new ResizeObserver(()=>side.style.setProperty('--visible-header',header.offsetHeight+'px')).observe(header);
+  }
+  import(new URL('assets/discovery.mjs',root));
+  if(location.pathname.includes('/library/tpbm/'))import(new URL('assets/meeting.mjs',root));
   import(new URL('assets/language.mjs?v=20261223-bilingual',root)).catch(()=>console.warn('Language switch unavailable'));
   import(new URL('assets/reading-basket.mjs',root)).then(({mountBasket,basketButton})=>{
     mountBasket();
@@ -27,7 +35,11 @@
           const id=new URL(match.href,root).searchParams.get('id');
           if(id){
             const title=anchor.querySelector('.listing-title')?.textContent.trim();
-            anchor.after(basketButton({id,title}));
+            const footer=anchor.querySelector('.card-attribution');
+            if(!footer)continue;
+            const button=basketButton({id,title});
+            // Keep the action outside the anchor in DOM and inside the card visually.
+            card.append(button);
             card.classList.add('basket-note-card');
           }
         }

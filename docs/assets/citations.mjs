@@ -1,12 +1,13 @@
-let catalogPromise;
+// Keep one in-flight request even if a cached page imports a prior module URL.
+const cache = Symbol.for('cangjingge.catalog.'+new URL('catalog.json',import.meta.url));
 export function loadCatalog() {
-  if (!catalogPromise) {
-    catalogPromise = fetch(new URL('catalog.json', import.meta.url)).then(response => {
+  if (!globalThis[cache]) {
+    globalThis[cache] = fetch(new URL('catalog.json', import.meta.url)).then(response => {
       if (!response.ok) throw Error('文献库暂时无法加载');
       return response.json();
-    }).catch(error => { catalogPromise = undefined; throw error; });
+    }).catch(error => { globalThis[cache] = undefined; throw error; });
   }
-  return catalogPromise;
+  return globalThis[cache];
 }
 
 export function recordStage(record, links = []) {
