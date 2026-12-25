@@ -48,3 +48,10 @@ export function bindPlan(root,update) {
   form.onsubmit=e=>{e.preventDefault();calculate();};
   form.onreset=()=>setTimeout(calculate);
 }
+
+export function exposureSentence(planned, irradiance, dose) {
+  const tense = planned ? 'will be' : 'was';
+  return 'Assuming a uniform beam, the estimated time-averaged incident irradiance ' +
+    tense + ' ' + irradiance + ' mW/cm² and the radiant exposure per site per session ' +
+    tense + ' ' + dose + ' J/cm².';
+}

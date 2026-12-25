@@ -37,7 +37,7 @@ export function preview(box,input,onChange,question=input.value,parsed=parseEvid
  }
  const unknown=parsed.unknown||[],words=parsed.literals||[];
  if(unknown.length||words.length){
-  box.append(make('small',(unknown.length?label('未识别，未作为筛选条件 · ','Not applied · '):label('正文关键词 · ','Text keywords · '))+[...unknown,...words].join(' · ')));
+  box.append(make('small',(unknown.length?label('未筛选：','Not applied: ')+unknown.join('、'):'')+(unknown.length&&words.length?' · ':'')+(words.length?label('正文关键词 · ','Text keywords · ')+words.join(' · '):'')));
  }
 }
 

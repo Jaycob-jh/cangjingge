@@ -80,7 +80,11 @@ Iba-1 免疫组化|Iba-1 immunohistochemistry
 已合并，原有收藏和检索已保留|Merged without replacing saved items
 导入失败，请检查格式或容量（60 篇、20 条检索）|Check file format and limits (60 papers, 20 searches)
 保存失败，请检查容量|Could not save. Check storage limits.
-已保存检索|Search saved
+已保存检索|Saved searches
+已保存|Saved
+实测温度|Measured temperature
+细胞实测|Cell measurement
+暂无已保存的检索|No saved searches yet
 仅参数记录（全文卡待补）|Parameters only · full card pending
 匹配依据|Match details
 快速检索 · ⌘K|Quick search · ⌘K
@@ -788,6 +792,7 @@ Google 学术|Google Scholar
 查论文、比实验参数、看原文图表。|Find papers, compare parameters and check the original figures.
 按推荐日期读论文|Read papers by recommendation date
 最近更新的研究问题|Recently added research questions
+照光后胶质标记变了，怎么判断细胞功能真的变了？|Do changes in glial markers reflect changes in cell function?
 查看全部研究问题|Browse all research questions
 用 DOI 或 PDF 整理论文草稿|Start a paper draft from a DOI or PDF
 查看提交示例|View contribution templates
@@ -1377,6 +1382,12 @@ function english(text,el){
   if(evidenceLabels?.has(text))return evidenceLabels.get(text);
   if(guideLabels?.has(text))return guideLabels.get(text);
  if(text==='含相关参数，具体组别见原文研究设计。')return 'Relevant parameters are reported. Check the original design for arm details.';
+  if(el.closest('#evidence-results')){
+    const comparison=text.match(/^对比这 (\d+) 篇论文$/);
+    if(comparison)return 'Compare '+comparison[1]+' studies';
+    const authors=text.replace(/([A-Za-zÀ-ž][\wÀ-ž.'-]*)\s*等(?=\s*(?:·|：|$))/g,'$1 et al.');
+    if(authors!==text)return authors.replace('：',': ');
+  }
   const id=el.closest('[data-review-id]')?.dataset.reviewId||studyId;
   if(id){
     const v=text.replace(/（$/,'');
@@ -1467,6 +1478,9 @@ function localize(node,field=''){
   const translated=lang==='en'&&!el.closest('[data-original-zh]')?
     (alternate&&alternate!==trimmed?alternate:english(trimmed,el)):trimmed;
   let next=source.replace(trimmed,()=>translated);
+  if(!field&&el.closest('#evidence-results [data-review-id]')&&el.matches('p,dd,span')&&/\p{Script=Han}/u.test(translated)&&trimmed.length>12){
+    if(lang==='en')next='Chinese original · '+next;
+  }
   if(guide&&lang==='en'&&!field&&el.closest('main p, main li, main td, main blockquote')){
     if(next==='、'||next==='，')next=', ';
     if(next==='。')next='.';

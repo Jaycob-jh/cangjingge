@@ -1,4 +1,4 @@
-import {groupLabel,fieldWithUnit,formattedValue,locationText,description,isEnglish} from './parameter-labels.mjs';
+import {temperatureLabel,groupLabel,fieldWithUnit,formattedValue,locationText,description,isEnglish} from './parameter-labels.mjs';
 import {courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-wavelength';
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const values=(row,key)=>row.entries.filter(e=>e.field===key).map(e=>courseValue(e));
@@ -79,6 +79,10 @@ export function recordFields(row, labels) {
     const name=el('span',label,'record-field-name'),value=el('span',courseValue(item),'record-field-value');
     name.dataset.uiEn=fieldWithUnit(item.field,true);
     value.dataset.uiEn=formattedValue(item,value.textContent,true);
+    if(item.field==='Temperature_Measured'&&item.value.startsWith('Measured')){
+      value.textContent=temperatureLabel(item.value,row.group,false);
+      value.dataset.uiEn=temperatureLabel(item.value,row.group,true);
+    }
     li.append(name,value);
     const type = evidenceType(item);
     if (type) li.append(el('span', type, 'record-evidence-type'));

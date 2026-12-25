@@ -7,6 +7,9 @@ const DOI_TOKEN_RE = /(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)?(10\.\d{4,9}\/[
 const PUBMED_URL_RE = /https?:\/\/(?:www\.)?pubmed\.ncbi\.nlm\.nih\.gov\/([1-9]\d{0,8})(?!\d)(?:[/?#][^\s"'<>]*)?/ig;
 const PMID_LABEL_RE = /\bpmid\s*[:#]?\s*([1-9]\d{0,8})\b/ig;
 
+export function stripHtml(text) {
+  return String(text ?? '').replace(/<\/?[a-z][^>]*>/gi, '').replace(/\s+/g, ' ').trim();
+}
 export const fold = value => String(value || "").normalize("NFKC").toLocaleLowerCase();
 
 const removeUnpairedClosing = value => {

@@ -1,4 +1,4 @@
-import {incidentPlan,waveConflict} from './experiment-plan.mjs';
+import {incidentPlan,waveConflict,exposureSentence} from './experiment-plan.mjs';
 const panel=document.querySelector('#experiment-plan');
 const form=panel.querySelector('.plan-form'), c=form.elements;
 const editor=panel.querySelector('.methods-editor'),result=editor.querySelector('output');
@@ -51,7 +51,7 @@ function compose(){
  const temp=control('temperature','测温方法、位置和时间','specify temperature monitoring');
  const device=deviceInput.value.trim()||missing('设备与校准','device and calibration');
  return tr((planned?'拟采用':'本研究采用')+'经颅光刺激（'+device+'）定位于'+target+'。波长 '+wave+' nm，采用'+mode+'，入射'+basis+'功率为 '+power+' mW。单点照射 '+duration+' min（'+geometry+'面积 '+area+' cm²）。按均匀光斑估算，入射面平均辐照度为 '+irradiance+' mW/cm²，单次单点能量密度为 '+dose+' J/cm²。假刺激与盲法为 '+sham+'。温度监测采用 '+temp+'。',
- 'Transcranial photobiomodulation ('+device+') '+(planned?'will be delivered':'was delivered')+' over '+target+' at '+wave+' nm using '+mode+' with a '+basis+' incident power of '+power+' mW. Exposure '+(planned?'will last':'lasted')+' '+duration+' min per site ('+geometry+'spot area '+area+' cm²). Assuming a uniform beam, the estimated time-averaged incident irradiance was '+irradiance+' mW/cm² and the radiant exposure per site per session was '+dose+' J/cm². Sham and blinding procedures: '+sham+'. Temperature monitoring: '+temp+'.');
+ 'Transcranial photobiomodulation ('+device+') '+(planned?'will be delivered':'was delivered')+' over '+target+' at '+wave+' nm using '+mode+' with a '+basis+' incident power of '+power+' mW. Exposure '+(planned?'will last':'lasted')+' '+duration+' min per site ('+geometry+'spot area '+area+' cm²). '+exposureSentence(planned,irradiance,dose)+' Sham and blinding procedures: '+sham+'. Temperature monitoring: '+temp+'.');
 }
 function render(){
  const pulsed=c.basis.value!=='average';

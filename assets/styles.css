@@ -566,12 +566,12 @@ main.content .btn-outline-primary {
 .record-citations button,.extra-topics summary {background:var(--zk-tint);color:var(--zk-ink);border:1px solid var(--zk-border);border-radius:.4rem;padding:.25rem .6rem;cursor:pointer}
 .extra-topics[open] {flex-basis:100%}
 .extra-topics[open] a {display:inline-block;margin:.25rem}
-body select:not([multiple]):not([size]) {
+html body select:not([multiple]):not([size]),html body select[size="1"]:not([multiple]) {
   appearance:none!important; -webkit-appearance:none!important;
   background-image:var(--select-icon,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M1 4l5 5 5-5' fill='none' stroke='%23375171' stroke-width='1.7'/%3E%3C/svg%3E"))!important;
   background-position:right .65rem center!important;background-size:12px 12px!important;background-repeat:no-repeat!important;
-  padding-block:.4rem!important;padding-inline:.7rem 2.2rem!important;white-space:nowrap!important;
-  box-sizing:border-box;block-size:44px!important;min-block-size:44px!important;min-inline-size:0;max-width:100%;text-overflow:clip!important;line-height:1.3!important;
+  padding-block:.4rem!important;padding-inline-start:.7rem!important;padding-inline-end:2.4rem!important;white-space:nowrap!important;
+  box-sizing:border-box;block-size:44px!important;min-block-size:44px!important;min-inline-size:0;max-width:100%;text-overflow:ellipsis!important;line-height:1.3!important;
 }
 #listing-notes-sort {min-width:7.5rem;width:auto;flex:1}
 body .zk-catalog-tags a,body .zk-catalog-tags a:hover{text-decoration:none!important}
@@ -777,7 +777,7 @@ html[data-ui=en] main:not(:has(.atlas-home)) :is(.title,h2,h3) {letter-spacing:-
   html[data-ui=en] .research-tools .tool-tabs a {padding:6px 2px;font-size:13px;white-space:normal;text-align:center;line-height:1.2}
   html[data-ui=en] .research-tools .tool-examples {flex-wrap:wrap;gap:5px;overflow:visible}
   html[data-ui=en] .research-tools .tool-examples button {padding:6px 9px;white-space:normal;flex-shrink:1;min-width:0}
-  html[data-ui=en] .zk-catalog-controls select {padding-inline:8px 22px;background-position:right 6px center;font-size:14px}
+  html[data-ui=en] .zk-catalog-controls select {font-size:14px}
 }
 @media(max-width:365px) {
   #quarto-header .navbar-container.container-fluid {padding-inline:6px}
@@ -1022,3 +1022,17 @@ html[data-ui=en] .recommendation-text:not([data-show-original])>.digest-en~:is(d
 
 
 pre.text:has(>code){white-space:pre-wrap;overflow-wrap:anywhere}
+
+.catalog-saved-actions {display:flex;flex-wrap:wrap;gap:.6rem;margin-block:.5rem 1rem}
+.catalog-saved-actions button {background:var(--bs-body-bg);color:var(--bs-body-color);border:1px solid var(--bs-border-color);border-radius:.45rem;padding:.45rem .75rem;font-size:.9rem}
+.saved-search-dialog {width:min(94vw,32rem);max-height:80vh;padding:1.2rem;border:1px solid var(--bs-border-color);border-radius:.7rem;background:var(--bs-body-bg);color:var(--bs-body-color)}
+.saved-search-dialog::backdrop {background:#081c3680}
+.saved-search-dialog h2 {font-size:1.2rem;margin:0 0 1rem}
+.saved-search-dialog > div > div {display:flex;align-items:center;gap:.6rem;margin-block:.7rem}
+.saved-search-dialog a {flex:1;overflow-wrap:anywhere}
+.saved-search-dialog .scope-label {background:var(--bs-tertiary-bg);border-radius:.3rem;padding:.25rem .5rem}
+
+@media (min-width:1200px) {
+  .zk-catalog-controls label:has(#catalog-subtopic) {grid-column:span 2}
+  .zk-catalog-controls label:has(#catalog-topic) {grid-column:span 2}
+}

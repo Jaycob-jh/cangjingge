@@ -1,5 +1,5 @@
 import {preview} from './query-controls.mjs';
-import {saveSearch,scopeName} from './workspace.mjs';
+import {saveSearch,bindSavedList} from './workspace.mjs';
 import {structured,publicationYear} from './search-intent.mjs';
 import {parseEvidenceQuestion} from './tpbm-evidence.mjs?v=20261212';
 const routes={library:'library/index.html',params:'research/tpbm-parameters.html',ask:'research/ask.html'};
@@ -53,28 +53,7 @@ if(typeof document!=='undefined'){
   const popover=document.createElement('div');popover.className='saved-popover';
   popover.append(save,hint,list);
   saved.className='home-saved';saved.append(heading,popover);form.querySelector('.home-modes').after(saved);
-  const key='cangjingge-searches-v1';
-  function update(change){
-    try{
-      const previous=JSON.parse(localStorage.getItem(key)||'[]');
-      const valid=Array.isArray(previous)?previous.filter(v=>typeof v?.q==='string'&&v.q.length<=400&&['auto',...Object.keys(routes)].includes(v.scope)):[];
-      const entries=change?change(valid).slice(0,20):valid;
-      if(change)localStorage.setItem(key,JSON.stringify(entries));
-      list.replaceChildren();
-      for(const entry of entries){
-        const row=document.createElement('div'),run=document.createElement('a'),remove=document.createElement('button');
-        run.href=routes[entry.scope==='auto'?destination(entry.q):entry.scope]+'?'+new URLSearchParams({query:entry.q});
-        const url=new URL(run.href);
-        for(const [k,v] of Object.entries(entry.filters||{}))url.searchParams.set(k,v);
-        run.href=url.href;run.textContent=entry.name||entry.q;run.title=entry.q;
-        const badge=document.createElement('small');badge.className='scope-label';
-        badge.textContent=scopeName(entry.scope==='auto'?destination(entry.q):entry.scope);
-        remove.type='button';remove.textContent='移除';remove.setAttribute('aria-label','移除检索 '+entry.q);
-        remove.onclick=()=>update(items=>items.filter(v=>JSON.stringify(v)!==JSON.stringify(entry)));
-        row.append(badge,run,remove);list.append(row);
-      }
-    }catch{hint.textContent='此浏览器暂时无法保存检索。';}
-  }
+  const update=bindSavedList(list,hint,routes,destination);
   document.addEventListener('pointerdown',event=>{
     if(saved.open&&!saved.contains(event.target))saved.open=false;
   });

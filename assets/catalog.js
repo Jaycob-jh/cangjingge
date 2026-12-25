@@ -270,8 +270,11 @@
     const pageNumbers = [...document.querySelectorAll("[data-catalog-page-number]")];
     const topPagination = document.querySelector('[data-catalog-pagination="top"]');
     const viewTitle = document.querySelector("#catalog-view-title > h2");
-    const {saveControl}=await import(new URL('workspace.mjs',scriptURL));
-    get('count').after(saveControl('library',()=>get('query').value));
+    const {saveControl,savedSearchList}=await import(new URL('workspace.mjs',scriptURL));
+    const actions=document.createElement('div');
+    actions.className='catalog-saved-actions';
+    actions.append(saveControl('library',()=>get('query').value),...savedSearchList());
+    get('count').after(actions);
     const {parameterMatches}=await import(new URL('query-controls.mjs',scriptURL));
     const parameterIds=new Map();
     for(const [id,items] of Object.entries(reading.records)){

@@ -1,6 +1,6 @@
 import {studyText} from './parameter-labels.mjs';
 import {siteLabels,methodLabels} from './research-map.mjs';
-import {groupLabel,fieldLabel,enumLabel,locationText,names,formattedValue} from './parameter-labels.mjs';
+import {temperatureLabel,groupLabel,fieldLabel,enumLabel,locationText,names,formattedValue} from './parameter-labels.mjs';
 import {fields,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261212';
 import {heatLabels,thermal,heatKeys} from './search-intent.mjs';
 import {courseValue,composeCourseIndex,sourceURL} from './tpbm-course.mjs?v=20261202-field-links';
@@ -49,7 +49,8 @@ export function reason(row,filters){
   const line=node('p','');
   line.append(node('span',label),' · ',node('span',value),' · ',node('span',t(...(states[c.status]||states.rule))));
   for(const item of c.items){
-   const a=node('a',(item.field!==c.field?fieldLabel(item.field)+' · ':'')+formattedValue(item,courseValue(item))+' · '+locationText(item.where||t('原文','Source')));
+   const display=item.field==='Temperature_Measured'&&item.value.startsWith('Measured')?temperatureLabel(item.value,row.group):formattedValue(item,courseValue(item));
+   const a=node('a',(item.field!==c.field?fieldLabel(item.field)+' · ':'')+display+' · '+locationText(item.where||t('原文','Source')));
    a.href=sourceURL(item,row.paper);a.target='_blank';a.rel='noopener';line.append(' ',a);
   }
   box.append(line);

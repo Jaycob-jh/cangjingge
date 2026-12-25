@@ -1,3 +1,4 @@
+import {temperatureLabel} from './parameter-labels.mjs';
 import {intent,thermal,heatKeys} from './search-intent.mjs';
 import {scopeOptions,entryScopeMatches,parseScopeQuery,maskScopeLanguage,scopedCardHints} from './parameter-scope.mjs?v=20261202-wavelength';
 import {common,range,splitTimingConditions,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings,excludesThermometry} from './tpbm-query.mjs?v=20261212';
@@ -124,14 +125,26 @@ export function parseEvidenceQuestion(question,corpus=''){
  variants=[...new Map(variants.map(v=>[JSON.stringify(v),v])).values()];
  if(variants.length>9)ambiguous=true;
  if(filters.excludeAnimal&&filters.subject==='Animal'||filters.sham==='no'&&filters.control==='Sham')ambiguous=true;
- const tokens=words(remainder(masked,filters));const literals=[],unknown=[...conditions];
+ const rest=remainder(masked,filters);const literals=[],unknown=[...conditions];
  const normalized=normalizeText(corpus);
- for(const token of tokens){if(!/^\d+$/.test(token)&&token!=='年'&&normalized.includes(normalizeText(token)))literals.push(token);else unknown.push(token);}
+ // Keep dictionary matches searchable. Join adjacent unknown Han tokens within a single phrase.
+ for(const part of rest.matchAll(/\p{Script=Han}+|[^\p{Script=Han}\s]+/gu)){
+  let pending='';
+  for(const token of words(part[0])){
+   if(!/^\d+$/.test(token)&&token!=='年'&&normalized.includes(normalizeText(token))){
+    if(pending)unknown.push(pending);
+    pending='';
+    literals.push(token);
+   }else if(/^\p{Script=Han}+$/u.test(token))pending+=token;
+   else unknown.push(token);
+  }
+  if(pending)unknown.push(pending);
+ }
  if(unsupportedExclusion)unknown.push('排除条件请改为需要的正向条件，或手动筛选');
  if(unsupportedSchedule)unknown.push(...course.errors);
  if(ambiguous)unknown.push('请逐套写清参数组合，如「1064 nm 8 分钟和 810 nm 20 分钟」');
  if(/哪个更有效|哪种更有效/.test(question))warnings.push('列出研究证据，不根据不同实验直接评选最优方案。');
- if(unknown.length)warnings.push('尚未识别这些限定：'+unknown.join('、')+'。请改写或使用参数筛选；本次不返回可能忽略限定的答案。');
+ if(unknown.length)warnings.push('未筛选：'+unknown.join('、')+'。请改写或使用参数筛选；本次不返回可能忽略限定的答案。');
  return {frequency_hz:filters.frequency?Number(filters.frequency):undefined,year:filters.year?Number(filters.year):undefined,excludeAnimal:filters.excludeAnimal==='yes',sham:filters.sham==='no'?false:filters.control==='Sham'?true:undefined,filters,variants,warnings,required,timingConditions:conditions,ambiguous,unsupportedExclusion,unsupportedSchedule,literals:[...new Set(literals)],unknown};
 }
 export function restoreParameterRows(index,keys){
@@ -154,7 +167,10 @@ function documentEntryClue(paper,key,value){
   if(item.pending||item.source_review_required||!item.where||!rowMatches(paper,[item],{[key]:value}))continue;
   const url=sourceURL(item,paper);
   const unit={wave:'nm',power:'mW',irradiance:'mW/cm²',dose:'J/cm²',duration:'分钟',frequency:'Hz',duty:'%',spot:'cm²',sessions:'次'}[key]||'';
-  return {field:key,text:item.value+' '+unit+' · '+(paper.group_labels?.[group]||group||'文献层记录')+(item.source_note?' · '+item.source_note:''),source:{label:item.where,url}};
+  const name=paper.group_labels?.[group]||group||'文献层记录';
+  const display=key==='temperature'&&item.value==='Measured'?temperatureLabel(item.value,group,false):item.value;
+  const detail=key==='temperature'&&['Thermo','Cell','ExVivo','ThermalSample'].includes(name)?display:[display+' '+unit,name].map(v=>v.trim()).join(' · ');
+  return {field:key,text:detail+(item.source_note?' · '+item.source_note:''),source:{label:item.where,url}};
  }
  return null;
 }

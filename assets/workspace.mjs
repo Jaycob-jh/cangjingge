@@ -21,6 +21,60 @@ export function saveSearch(row){
  if(next.length>20)throw Error('Limit');
  localStorage.setItem(key,JSON.stringify(next));
 }
+export function bindSavedList(list,hint,routes,destination,onCount=()=>{}){
+  function update(change){
+    try{
+      const previous=get();
+      const saved=Array.isArray(previous)?previous.filter(valid):[];
+      const entries=change?change(saved).slice(0,20):saved;
+      if(change)localStorage.setItem(key,JSON.stringify(entries));
+      list.replaceChildren();
+      if(!entries.length)list.textContent='暂无已保存的检索';
+      for(const entry of entries){
+        const row=document.createElement('div'),run=document.createElement('a'),remove=document.createElement('button');
+        run.href=routes[entry.scope==='auto'?destination(entry.q):entry.scope]+'?'+new URLSearchParams({query:entry.q});
+        const url=new URL(run.href);
+        for(const [k,v] of Object.entries(entry.filters||{}))url.searchParams.set(k,v);
+        run.href=url.href;run.textContent=entry.name||entry.q;run.title=entry.q;
+        const badge=document.createElement('small');badge.className='scope-label';
+        badge.textContent=scopeName(entry.scope==='auto'?destination(entry.q):entry.scope);
+        remove.type='button';remove.textContent='移除';remove.setAttribute('aria-label','移除检索 '+entry.q);
+        remove.onclick=()=>update(items=>items.filter(v=>JSON.stringify(v)!==JSON.stringify(entry)));
+        row.append(badge,run,remove);list.append(row);
+      }
+      onCount(entries.length);
+    }catch{hint.textContent='此浏览器暂时无法保存检索。';}
+  }
+  return update;
+}
+export function savedSearchList(){
+ const button=document.createElement('button');
+ button.type='button';
+ button.className='saved-searches';
+ const dialog=document.createElement('dialog');
+ dialog.className='saved-search-dialog';
+ dialog.setAttribute('aria-label','已保存检索');
+ const title=document.createElement('h2');
+ title.textContent='已保存检索';
+ const list=document.createElement('div');
+ const hint=document.createElement('small');
+ const close=document.createElement('button');
+ close.type='button';
+ close.textContent='关闭';
+ close.onclick=()=>dialog.close();
+ dialog.append(title,list,hint,close);
+ const routes={library:'index.html',params:'../research/tpbm-parameters.html',ask:'../research/ask.html'};
+ const update=bindSavedList(list,hint,routes,()=>'library',count=>{
+  button.textContent='已保存检索（'+count+'）';
+  button.dataset.uiEn='Saved searches ('+count+')';
+ });
+ button.onclick=()=>{update();dialog.showModal();};
+ document.addEventListener('saved-search-change',()=>update());
+ window.addEventListener('storage',event=>{if(event.key===key||event.key===null)update();});
+ window.addEventListener('pageshow',()=>update());
+ update();
+ return [button,dialog];
+}
 export function saveControl(scope,getQuery){
  const b=document.createElement('button');b.type='button';b.className='save-filter';b.textContent='保存当前检索';
  b.onclick=()=>{
@@ -28,7 +82,13 @@ export function saveControl(scope,getQuery){
   const filters=Object.fromEntries([...url.searchParams].filter(([k])=>/^f_|^(filters|sort|view|topic|stage|subtopic|usage|collection)$/.test(k)));
   const name=prompt(document.documentElement.dataset.ui==='en'?'Search name':'检索名称',q.slice(0,80)||Object.values(filters).join(' · ').slice(0,80));
   if(name===null)return;
-  try{saveSearch({q,scope,name,filters});b.textContent='已保存检索'}catch{b.textContent='保存失败，请检查容量'}
+  try{
+   saveSearch({q,scope,name,filters});
+   document.dispatchEvent(new Event('saved-search-change'));
+   b.textContent=scope==='library'?'保存当前检索':'已保存';
+   b.title='已保存';
+   b.dataset.uiEnTitle='Saved';
+  }catch{b.textContent='保存失败，请检查容量'}
  };return b;
 }
 export function backupControls(read,save,refresh){

@@ -1,7 +1,7 @@
 import {parseEvidenceQuestion} from './tpbm-evidence.mjs?v=20261212';
 import {structured,publicationYear} from './search-intent.mjs';
 import {loadCatalog} from './citations.mjs?v=20261222-copy';
-import {buildSearchIndex,parseQuery,matchesQuery,fold} from './catalog-search.mjs';
+import {buildSearchIndex,parseQuery,matchesQuery,fold,stripHtml} from './catalog-search.mjs';
 
 const root=new URL('../',import.meta.url);
 const en=()=>document.documentElement.dataset.ui==='en';
@@ -105,7 +105,7 @@ function execute(i){
 function render(){
   const q=fold(input.value.trim()),words=q.split(/\s+/),match=s=>words.every(w=>fold(s).includes(w));
   options=[];list.replaceChildren();input.removeAttribute('aria-activedescendant');
-  const add=(kind,title,action)=>options.push([kind,title,action]);
+  const add=(kind,title,action)=>options.push([kind,stripHtml(title),action]);
   const wave=q.match(/^(\d{3,4})(?:\s*(?:nm|纳米))?$/);
   const parsedIntent=parseEvidenceQuestion(q);
   if(publicationYear(q))add(tr('发表年份','Year'),q,'library/?query='+q);

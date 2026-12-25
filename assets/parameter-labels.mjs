@@ -76,9 +76,16 @@ export function enumLabel(field,v,en=isEnglish()){
  if(!Object.hasOwn(names,field)||/^(Target|Behavioral_Outcome|Protocol_Note|Completion_Summary|Treatment_Interval)$/.test(field))return v;
  return Object.hasOwn(values,v)?values[v][+en]:v;
 }
+export function temperatureLabel(value,group,en=isEnglish()){
+ if(!/^Measured(?:\s*·\s*(?:Thermo|ExVivo|Cell))?$/i.test(value))return value;
+ const key=value.split('·')[1]?.trim()||group;
+ const labels={ExVivo:['离体实测','Ex vivo measurement'],Cell:['细胞实测','Cell measurement']};
+ return (labels[key]||['实测温度','Measured temperature'])[+en];
+}
 export function groupLabel(row,en=isEnglish()){
  const key=row.paper.group_labels?.[row.group]||row.group;
  if(!key)return en?'Paper level':'文献记录';
+ if(['Thermo','ExVivo','Cell','ThermalSample'].includes(key)&&row.entries?.some(item=>item.field==='Temperature_Measured'&&item.value==='Measured'))return temperatureLabel('Measured',key,en);
  const label=key.replaceAll('主动光','真刺激');
  if(en&&descriptions.has(label))return descriptions.get(label);
  return armLabels[key]?.[+en]??label;

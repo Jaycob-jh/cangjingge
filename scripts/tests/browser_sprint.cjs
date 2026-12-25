@@ -8,6 +8,7 @@ const server=http.createServer((req,res)=>{
  const type={mjs:'text/javascript',js:'text/javascript',css:'text/css',svg:'image/svg+xml',html:'text/html',json:'application/json',woff2:'font/woff2',webp:'image/webp'}[name.split('.').pop()];
  res.setHeader('Content-Type',(type||'application/octet-stream')+';charset=utf-8');fs.createReadStream(name).pipe(res);
 });
+const network={responses:0,httpErrors:0,consoleErrors:0,pageErrors:0};
 const errors=[],check=(ok,msg)=>{if(!ok){errors.push(msg);console.error('FAIL',msg)}};
 const save=(name,obj)=>out&&fs.writeFileSync(path.join(out,name+'.json'),JSON.stringify(obj,null,2));
 const snap=async(page,name)=>{if(out)await page.screenshot({path:path.join(out,name+'.png')})};
@@ -21,10 +22,25 @@ async function suite(browser,root,width,lang,dark){
   localStorage.setItem('cangjingge-ui-language',lang);localStorage.setItem('quarto-color-scheme',dark?'alternate':'default');
   Object.defineProperty(navigator,'clipboard',{value:{writeText:async s=>window.tempCopy=s,write:async ([item])=>{window.richCopy=await (await item.getType('text/html')).text()}}});
  },[lang,dark]);
- const page=await context.newPage();page.setDefaultTimeout(9000);
+ const page=await context.newPage();page.setDefaultTimeout(24000);
+ page.on("response",r=>{
+  network.responses++;
+  if(r.status()>=400){
+   network.httpErrors++;
+   check(false,name+" HTTP "+r.status()+" "+r.url());
+  }
+ });
  let route,requests;
- page.on('console',m=>{if(m.type()==='error')check(false,name+' '+route+' '+m.text().slice(0,185))});
- page.on('pageerror',e=>check(false,name+' '+route+' '+e.message));
+ page.on('console',m=>{
+  if(m.type()==='error'){
+   network.consoleErrors++;
+   check(false,name+' '+route+' '+m.text().slice(0,185));
+  }
+ });
+ page.on('pageerror',e=>{
+  network.pageErrors++;
+  check(false,name+' '+route+' '+e.message);
+ });
  page.on('request',r=>requests?.push(new URL(r.url()).pathname));
  async function go(url){
   route=url;requests=[];
@@ -51,9 +67,11 @@ async function suite(browser,root,width,lang,dark){
    if(i===1||i===2)for(const suffix of ['catalog.json','catalog-search.mjs'])check(requests.filter(x=>x.endsWith('/'+suffix)).length===1,label+' '+suffix);
    const metrics=await page.evaluate(()=>{
     const $$=s=>[...document.querySelectorAll(s)],css=s=>document.querySelector(s)&&getComputedStyle(document.querySelector(s));
-    const boxes=$$('select:not([multiple]):not([size])').filter(e=>e.offsetWidth>0).map(e=>{
+    const boxes=$$('select').map(e=>{
       const s=getComputedStyle(e),r=e.getBoundingClientRect();
-      return [e.id||e.name,r.height,s.appearance,s.backgroundImage!=='none',e.scrollHeight-e.clientHeight,Math.round(r.right-innerWidth)];
+      return [e.id||e.name,r.height,s.appearance,s.backgroundImage!=='none',e.scrollHeight-e.clientHeight,Math.round(r.right-innerWidth),s.backgroundImage,s.webkitAppearance,
+       parseFloat(s.paddingInlineEnd)/parseFloat(css('html').fontSize),s.backgroundPosition,s.backgroundRepeat,
+       e.offsetWidth, e.selectedOptions[0]?.text, getComputedStyle(e,'::after').content];
     });
     const fieldHeights=$$('#catalog-query,#publication-query,#intake-doi,#intake-title,#recommendation-query,#listing-notes .quarto-listing-filter input,.tp-filters input,.parameter-condition input').filter(e=>e.offsetWidth).map(e=>[e.id,e.getBoundingClientRect().height]);
     const main=document.querySelector('main').getBoundingClientRect();
@@ -65,7 +83,19 @@ async function suite(browser,root,width,lang,dark){
    });
    stats.push({url,...metrics});check(metrics.language===lang,label+' language');
    check(metrics.overflow<=1,label+' overflow '+metrics.overflow);
-   for(const box of metrics.boxes)check(box[1]===44&&box[2]==='none'&&box[3]&&box[4]<=1&&box[5]<=1,label+' select '+box);
+   for(const box of metrics.boxes){
+    check(box[2]==='none'&&box[7]==='none'&&box[6].includes('image/svg+xml')&&box[6].split('url(').length===2&&box[8]>=2.39&&box[9].endsWith('50%')&&box[10]==='no-repeat'&&box[13]==='none',label+' select style '+box);
+    if(box[11])check(box[1]===44&&box[4]<=1&&box[5]<=1,label+' select bounds '+box[0]);
+   }
+   if([1,3,4,5,6,7,9].includes(i))check(metrics.boxes.length>0,label+' missing select');
+   if(i===3)check(metrics.boxes.some(b=>b[0]==='listing-notes-sort'),label+' sort select');
+   if(i===0&&lang==='en')check((await page.locator('#home-recent').innerText()).includes('Do changes in glial markers reflect changes in cell function?'),label+' latest question');
+   if(i===8){
+    const body=await page.locator('#evidence-results').textContent();
+    check(!/Measured · (Thermo|ExVivo|Cell)/.test(body),label+' raw temperature');
+    if(lang==='en')check(body.includes('Li et al.')&&!/[A-Za-z] *等\s*·/.test(body),label+' author');
+    if(lang==='zh')check(body.includes('实测温度'),label+' measurement');
+   }
    for(const f of metrics.fieldHeights)check(f[1]===44,label+' input '+f);
    if(dark&&i===4)check(metrics.daily&&!/255, 255, 255|rgba\(0, 0, 0, 0\)/.test(metrics.daily),label+' controls');
    if(mobile&&dark)check(metrics.menuVisible&&metrics.menu?.includes('e3efff'),label+' menu');
@@ -76,11 +106,36 @@ async function suite(browser,root,width,lang,dark){
    if(i===8&&lang==='en')check(metrics.status.includes('reviewed full text')&&!/[\u4e00-\u9fa5]/.test(metrics.status),label+' evidence summary');
    if(i===3)check(await page.locator('.card .basket-add').count()>0,label+' note action');
    if(width>1500)check(Math.abs(metrics.space[0]-metrics.space[1])<4,label+' centering '+metrics.space);
-   if([0,1,4,7,8,9].includes(i))await snap(page,name+'-'+i);
+   if([0,1,3,4,5,6,7,8,9].includes(i))await snap(page,name+'-'+i);
+   if(i===1&&width<=1280){
+    await page.locator('#catalog-topic').selectOption('02');
+    const sub=page.locator('#catalog-subtopic');
+    await sub.selectOption('02.04');
+    await wait(page);
+    if(out)await sub.screenshot({path:path.join(out,name+'-long.png')});
+    check(await sub.evaluate(e=>e.selectedOptions[0].text.includes('02.04')),label+' long choice');
+   }
   }catch(e){check(false,name+' '+url+' '+e.message.slice(0,160))}
  }
  save(name,stats);console.log('checked',name,stats.length);
 
+ if(width<=1280&&!process.env.FLOWS_ONLY){
+  try{
+   await go('research/ask.html?query=测温');
+   const results=page.locator('#evidence-results');
+   const text=await results.innerText();
+   const expected=lang==='zh'?['实测温度','离体实测','细胞实测']:['Measured temperature','Ex vivo measurement','Cell measurement','Li et al.'];
+   check(expected.every(t=>text.includes(t))&&!/Measured · (Thermo|Cell|ExVivo)/.test(text),name+' temperature labels');
+   const paragraph=page.locator('.evidence-study-card').first().locator('p').first();
+   await paragraph.evaluate(e=>e.textContent='这是一段仅用于检查英文模式语言标记的中文摘要。');
+   if(lang==='en'){
+     await page.waitForFunction(()=>document.querySelector('.evidence-study-card p')?.innerText.startsWith('Chinese original · '));
+     await page.locator('.lang-switch [lang=zh]').first().click();
+     await wait(page);
+     check(!(await paragraph.innerText()).includes('Chinese original'),'restore Chinese');
+   }
+  }catch(e){check(false,name+' temperature and language '+e.message.slice(0,140))}
+ }
  if(width===1280&&lang==='zh'&&!dark&&!process.env.SKIP_FLOWS){
   const action=async(label,fn)=>{try{await fn();console.log('done',label)}catch(e){check(false,label+' '+e.message.slice(0,220))}};
   await action('metadata',async()=>{
@@ -129,10 +184,17 @@ async function suite(browser,root,width,lang,dark){
   });
   await action('palette',async()=>{
    await go('');await page.keyboard.press('Control+k');
+   for(const q of ['F3','F4']){
+    await page.locator('.command-menu input').fill(q);
+    await page.locator('#command-items').getByText(/Are we really targeting/).waitFor();
+    check(!/<span|<\/span>/i.test(await page.locator('#command-items').innerText()),q+' clean title');
+   }
    await page.locator('.command-menu input').fill('2026');await page.waitForSelector('#cmd-0');
    check(!(await page.locator('#cmd-0').innerText()).includes('nm'),'2026 nm');await page.keyboard.press('Enter');await page.waitForURL('**/library/?query=2026');
   });
   await action('parameter transfer',async()=>{
+   await go('research/tpbm-parameters.html?query=1064+nm+未知自定义词');
+   check((await page.locator('main').innerText()).includes('未筛选：未知自定义词'),'unknown phrase');
    await go('research/tpbm-parameters.html?query=1064nm');
    for(const id of ['36317341','39950176'])await page.locator('#parameter-results [data-parameter-pick^="'+id+':"]').first().click();
    await page.locator('#parameter-picked-header button,#parameter-picked .parameter-picked-header button').first().click();
@@ -160,10 +222,39 @@ async function suite(browser,root,width,lang,dark){
    await field('basis').selectOption('pulsed-average');
    for(const [k,v] of Object.entries({wave:1064,size:2,power:250,dutyAverage:50,hz:40,minutes:8,scalp:'F4',apparatus:'Device A'}))await field(k).fill(String(v));
    await page.locator('[data-methods=en]').click();const out=page.locator('.methods-editor output');
-   const plan=await out.innerText();check(plan.includes('will be delivered')&&!plan.includes('rectangular')&&plan.includes('60 J/'),'stage and unspecified');
+   await field('power').fill('500');
+   const example=await out.innerText();
+   check(example.includes('will be 250 mW/cm²')&&example.includes('will be 120 J/cm²'),'planned 250 / 120');
+   await field('power').fill('250');
+   const plan=await out.innerText();
+   check(plan.includes('will be 125 mW/cm²')&&plan.includes('will be 60 J/cm²')&&!plan.includes(' was '),'future tense');
+   check(plan.includes('will be delivered')&&!plan.includes('rectangular'),'stage and unspecified');
    await field('stage').selectOption('performed');await field('waveform').selectOption('rect');await field('basis').selectOption('peak');await field('duty').fill('50');
    const past=await out.innerText();check(past.includes('was delivered')&&past.includes('30 J/'),'peak and stage');
    await field('waveform').selectOption('other');check((await page.locator('.method-check').innerText()).includes('conflict'),'conflict check');
+  });
+  await action('library saved searches',async()=>{
+   await go('library/?query=1064+nm&topic=02&subtopic=02.04');
+   const list=page.locator('.saved-searches'),dialog=page.locator('.saved-search-dialog');
+   await list.click();check(await dialog.isVisible()&&await dialog.innerText().then(v=>v.includes('暂无已保存')),'empty list');
+   await page.keyboard.press('Escape');
+   page.once('dialog',d=>d.accept('test library'));
+   await page.locator('.save-filter').click();
+   await wait(page);
+   check((await list.innerText()).includes('1')&&(await page.locator('.save-filter').innerText())==='保存当前检索','save count');
+   await list.click();await snap(page,'saved-list');
+   check((await dialog.locator('.scope-label').innerText())==='文献库','scope');
+   const href=new URL(await dialog.locator('a').evaluate(a=>a.href));
+   check(href.searchParams.get('query')==='1064 nm'&&href.searchParams.get('subtopic')==='02.04','saved query');
+   await dialog.locator('a').click();await page.waitForSelector('#catalog-results .zk-catalog-card');
+   await list.click();await dialog.getByText('移除',{exact:true}).click();
+   check((await list.innerText()).includes('0'),'removed');
+   await page.keyboard.press('Escape');
+   await page.locator('.lang-switch [lang=en]').first().click();
+   await wait(page);
+   check((await list.innerText())==='Saved searches (0)','English list count');
+   await page.locator('.lang-switch [lang=zh]').first().click();
+   await wait(page);
   });
   await action('save',async()=>{
    await go('research/tpbm-parameters.html?query=808+nm+测温');
@@ -185,6 +276,7 @@ server.listen(0,'127.0.0.1',async()=>{
   const cases=[[1280,'zh',false],[1280,'zh',true],[1280,'en',false],[375,'zh',true],[375,'en',false],[375,'zh',false],[2560,'zh',false],[3840,'en',true]];
   if(process.env.FLOWS_ONLY)cases.length=1;
   for(let i=0;i<cases.length;i+=3)await Promise.all(cases.slice(i,i+3).map(c=>suite(browser,root,...c)));
+  console.log('network',network);save('network',network);
   console.log('failures',errors.length);save('errors',errors);if(errors.length)process.exitCode=1;
  }finally{await browser.close();server.close()}
 });
