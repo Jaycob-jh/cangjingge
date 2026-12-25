@@ -1025,12 +1025,12 @@ pre.text:has(>code){white-space:pre-wrap;overflow-wrap:anywhere}
 
 .catalog-saved-actions {display:flex;flex-wrap:wrap;gap:.6rem;margin-block:.5rem 1rem}
 .catalog-saved-actions button {background:var(--bs-body-bg);color:var(--bs-body-color);border:1px solid var(--bs-border-color);border-radius:.45rem;padding:.45rem .75rem;font-size:.9rem}
-.saved-search-dialog {width:min(94vw,32rem);max-height:80vh;padding:1.2rem;border:1px solid var(--bs-border-color);border-radius:.7rem;background:var(--bs-body-bg);color:var(--bs-body-color)}
+.saved-search-dialog {width:min(94vw,32rem);max-height:80vh;padding:1.2rem;border:1px solid var(--bs-border-color);border-radius:.7rem;background:var(--night-panel,var(--bs-body-bg));color:var(--night-ink,var(--bs-body-color))}
 .saved-search-dialog::backdrop {background:#081c3680}
 .saved-search-dialog h2 {font-size:1.2rem;margin:0 0 1rem}
 .saved-search-dialog > div > div {display:flex;align-items:center;gap:.6rem;margin-block:.7rem}
 .saved-search-dialog a {flex:1;overflow-wrap:anywhere}
-.saved-search-dialog .scope-label {background:var(--bs-tertiary-bg);border-radius:.3rem;padding:.25rem .5rem}
+.saved-search-dialog .scope-label {background:var(--night-raised,var(--bs-tertiary-bg));color:var(--night-ink,var(--bs-body-color));border-radius:.3rem;padding:.25rem .5rem}
 
 @media (min-width:1200px) {
   .zk-catalog-controls label:has(#catalog-subtopic) {grid-column:span 2}

@@ -243,6 +243,15 @@ async function suite(browser,root,width,lang,dark){
    await wait(page);
    check((await list.innerText()).includes('1')&&(await page.locator('.save-filter').innerText())==='保存当前检索','save count');
    await list.click();await snap(page,'saved-list');
+   const contrast=await dialog.locator('.scope-label').evaluate(el=>{
+    const style=getComputedStyle(el);
+    const luminance=color=>color.match(/\d+/g).map(v=>v/255)
+      .map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4)
+      .reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);
+    const values=[style.color,style.backgroundColor].map(luminance);
+    return (Math.max(...values)+.05)/(Math.min(...values)+.05);
+   });
+   check(contrast>=4.5,'saved search badge contrast '+contrast);
    check((await dialog.locator('.scope-label').innerText())==='文献库','scope');
    const href=new URL(await dialog.locator('a').evaluate(a=>a.href));
    check(href.searchParams.get('query')==='1064 nm'&&href.searchParams.get('subtopic')==='02.04','saved query');
