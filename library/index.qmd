@@ -23,6 +23,8 @@ listing:
 
 ## 查找文献 {#catalog-view-title}
 
+[公众号文献](wechat.qmd) · 按主题查找神经调控和光刺激相关文章
+
 
 ```{=html}
 <div id="catalog-browser">
