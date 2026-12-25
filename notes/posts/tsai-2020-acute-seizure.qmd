@@ -1,0 +1,26 @@
+---
+title: "诱发后一小时的发作评分能说明什么？"
+date: 2026-12-25
+doi: "10.1002/jbio.202000095"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Transcranial photobiomodulation attenuates pentylenetetrazole-induced status epilepticus in peripubertal rats
+
+**阅读范围**　期刊全文，2020-05-18 首次在线发表，2020 年刊期。PMID 32362066。
+
+## 怎么做
+
+研究者给青春期前后的大鼠照射 808 nm 激光或做关机假刺激，再用戊四唑诱发发作，录像 1 小时。
+
+方法 2.2–2.4、图 1。头皮中线靠近前囟投影，单个连续光源，110 mW，光斑 0.0825 cm²，头皮约 1.333 W/cm²，100 秒，约 133.3 J/cm²，共 11 J。关机组放置时间相同。图 2 每组 10 只，按 5 分钟分段，评分综合发作强度和持续时间。表 1 的癫痫持续状态比例为假刺激 7/10、照光 6/10，不沿用图 2 的显著性。
+
+## 结果怎么读
+
+图 2 中，两组前 20 分钟的评分曲线几乎重合，随后照光组较低，整条曲线比较 p = 0.003568。
+
+## 对实验设计有什么用
+
+这回答的是当次发作有多重，长期复发要另设观察期。
+
+[图 2](https://onlinelibrary.wiley.com/doi/10.1002/jbio.202000095) · [DOI 10.1002/jbio.202000095](https://doi.org/10.1002/jbio.202000095) · [按问题读](../issues/2026-12-25-acute-versus-recurrent-seizures.qmd) · [参数卡](../../library/tpbm/tsai-2020-acute-seizure.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/tsai-2020-acute-seizure.qmd)

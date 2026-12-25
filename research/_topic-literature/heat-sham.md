@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">70 篇论文</p>
+<p data-topic-count aria-live="polite">72 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -126,6 +126,14 @@
 <a href="../library/record.html?id=paper-10ec67e3e5634294">查看文献详情</a> · <a href="../notes/posts/barrett-2025-icbt-add-on.html">论文笔记</a> · <a href="../library/tpbm/barrett-2025-icbt-add-on.html">参数与图表</a> · <a href="tpbm-compare.html?selected=barrett-2025-icbt-add-on">加入对比</a>
 </p>
 <p>右前额照射与短时出光假刺激。表 2 面剂量的计算口径待核。</p>
+</article>
+<article id="paper-c9edc5eb009c742f063b" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s12035-025-05175-y">Effects of Chronic Photobiomodulation with Transcranial Near-Infrared Laser on Seizure Frequency and Brain Metabolomics of Rats with Pilocarpine-Induced Seizures</a></h3>
+<p>2025 · Dos Santos Cardoso F; Arida RM; Alves da Silva E · Molecular neurobiology</p>
+<p class="topic-doi">10.1007/s12035-025-05175-y</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-b3f04102b3557214">查看文献详情</a> · <a href="../notes/posts/cardoso-2025-spontaneous-seizures.html">论文笔记</a> · <a href="../library/tpbm/cardoso-2025-spontaneous-seizures.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cardoso-2025-spontaneous-seizures">加入对比</a>
+</p>
 </article>
 <article id="paper-aa0cb07bf3bfcc2fe24b" class="topic-paper">
 <h3><a href="https://doi.org/10.1111/php.14060">Effects of transcranial photobiomodulation on fine motor skills in boccia para-athletes</a></h3>
@@ -388,6 +396,14 @@
 <p class="topic-doi">10.1007/s10103-020-02983-7</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-35ecbae755f3cf63">查看文献详情</a> · <a href="../library/tpbm/kerppers-2020-945nm-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kerppers-2020-945nm-course">加入对比</a>
+</p>
+</article>
+<article id="paper-1a1b008a52f865d559d1" class="topic-paper">
+<h3><a href="https://doi.org/10.1002/jbio.202000095">Transcranial photobiomodulation attenuates pentylenetetrazole-induced status epilepticus in peripubertal rats</a></h3>
+<p>2020 · C. M. Tsai; S. F. Chang; H. Chang · J Biophotonics</p>
+<p class="topic-doi">10.1002/jbio.202000095</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-b82d813cb9901233">查看文献详情</a> · <a href="../notes/posts/tsai-2020-acute-seizure.html">论文笔记</a> · <a href="../library/tpbm/tsai-2020-acute-seizure.html">参数与图表</a> · <a href="tpbm-compare.html?selected=tsai-2020-acute-seizure">加入对比</a>
 </p>
 </article>
 <article id="paper-120626f72cffd0c72b7e" class="topic-paper">

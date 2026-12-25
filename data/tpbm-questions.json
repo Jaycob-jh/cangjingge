@@ -2727,5 +2727,63 @@
       "同步记录速度、路径和可见平台表现，并直接检验照光组与对照组在各阶段的差值。",
       "加任务 fMRI 时，分开学习与提取，预先指定连接、行为指标和年龄交互。"
     ]
+  },
+  {
+    "id": "seizure-endpoints",
+    "title": "急性发作减轻，停光后也会少发作吗？",
+    "intro": "区分诱发后的评分、发作间期放电和自发发作次数。",
+    "answer": "三项大鼠研究分别覆盖急性发作、脑电放电和照射期行为。要检验效果能否维持，需要预先设定停光后的观察窗。",
+    "studies": [
+      "tsai-2020-acute-seizure",
+      "you-2024-epileptiform-discharges",
+      "cardoso-2025-spontaneous-seizures"
+    ],
+    "evidence": [
+      {
+        "study": "tsai-2020-acute-seizure",
+        "heading": "诱发后一小时的发作评分能说明什么？",
+        "text": "图 2 中，两组前 20 分钟的评分曲线几乎重合，随后照光组较低，整条曲线比较 p = 0.003568。",
+        "sources": [
+          "score"
+        ]
+      },
+      {
+        "study": "tsai-2020-acute-seizure",
+        "heading": "诱发后一小时的发作评分能说明什么？",
+        "text": "假刺激组 7/10、照光组 6/10 出现癫痫持续状态。图 2 的显著性只对应评分曲线。",
+        "sources": [
+          "rate"
+        ]
+      },
+      {
+        "study": "you-2024-epileptiform-discharges",
+        "heading": "放电减少，行为发作也会减少吗？",
+        "text": "图 1F 中两个波长组的发作间期放电率均低于模型阶段，均 p < 0.01。",
+        "sources": [
+          "eeg"
+        ]
+      },
+      {
+        "study": "you-2024-epileptiform-discharges",
+        "heading": "放电减少，行为发作也会减少吗？",
+        "text": "但图 1G 中，只有 808 nm 组的行为发作次数显著少于未照光的模型对照。 808 nm 组与模型对照比较 p < 0.05。",
+        "sources": [
+          "behavior"
+        ]
+      },
+      {
+        "study": "cardoso-2025-spontaneous-seizures",
+        "heading": "照光期间发作较少，停光后还会维持吗？",
+        "text": "图 1 显示，第二阶段照光组的明显惊厥发作次数低于关机组（p = 0.002），关机组较基线增加。 组别与时间交互 p < 0.001。图注 EL 对应正文 LE。",
+        "sources": [
+          "result"
+        ]
+      }
+    ],
+    "takeaways": [
+      "在同一时间窗分别报告发作频率和持续时间。",
+      "区分照射前对照与同期未照光对照。",
+      "预先指定停光后的视频脑电随访时段。"
+    ]
   }
 ]

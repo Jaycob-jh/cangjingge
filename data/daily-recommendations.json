@@ -1,5 +1,95 @@
 [
   {
+    "date": "2026-12-25",
+    "identity": "doi:10.1002/jbio.202000095",
+    "title": "Transcranial photobiomodulation attenuates pentylenetetrazole-induced status epilepticus in peripubertal rats",
+    "topic": "经颅光刺激",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/jbio.202000095",
+    "texts": [
+      "1. **奠基研究｜Tsai 等，2020**　研究者给青春期前后的大鼠照射 808 nm 激光或做关机假刺激，再用戊四唑诱发发作，录像 1 小时。图 2 中，两组前 20 分钟的评分曲线几乎重合，随后照光组较低，整条曲线比较 p = 0.003568。这回答的是当次发作有多重，长期复发要另设观察期。 [期刊全文 · 图 2](https://onlinelibrary.wiley.com/doi/10.1002/jbio.202000095)｜PMID 32362066"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "identity": "doi:10.1016/j.expneurol.2024.115005",
+    "title": "Preventive effects of transcranial photobiomodulation on epileptogenesis in a kainic acid-induced rat epilepsy model",
+    "topic": "经颅光刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#F1",
+    "texts": [
+      "2. **代表研究｜You 等，2024**　在海人酸诱导的癫痫大鼠中，808 和 940 nm 两组的发作间期放电率均低于照光前阶段（图 1F，均 p 值小于 0.01）。但图 1G 中，只有 808 nm 组的行为发作次数显著少于未照光的模型对照。两种终点要分开报告，也不能据此判定 808 nm 优于 940 nm。 [作者存档稿全文 · 图 1F–G](https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#F1)｜PMID 39419434"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "identity": "doi:10.1007/s12035-025-05175-y",
+    "title": "Effects of Chronic Photobiomodulation with Transcranial Near-Infrared Laser on Seizure Frequency and Brain Metabolomics of Rats with Pilocarpine-Induced Seizures",
+    "topic": "经颅光刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#Fig1",
+    "texts": [
+      "3. **近年补位｜dos Santos Cardoso 等，2025**　出现首次自发发作后，大鼠先录像观察 30 天，再分为 810 nm 照光组 9 只和关机组 8 只，继续观察 30 天。图 1 显示，第二阶段照光组的明显惊厥发作次数低于关机组（p = 0.002），关机组较基线增加。这支持照光期间抑制发作增多，研究没有再跟踪停光后的发作频率。 [期刊全文 · 图 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#Fig1)｜PMID 40658337"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "identity": "doi:10.1016/j.neuroimage.2019.116144",
+    "title": "Alterations in the functional brain network in a rat model of epileptogenesis: A longitudinal resting state fMRI study",
+    "topic": "fMRI 脑网络",
+    "url": "https://biblio.ugent.be/publication/8626811/file/8632262.pdf",
+    "texts": [
+      "4. **静息态 fMRI｜Christiaen 等，2019**　另一项大鼠研究没有照光。研究者多次扫描脑网络，包括癫痫持续状态后第 1 周，至少 19 周后连续记录 7 天脑电。图 13 和结果 3.6 显示，早期海马连接的数量与后来的日均发作次数正相关（r = 0.591，p = 0.013），网络指标与平均发作时长未见显著相关。可借鉴这种先扫描、后独立计数的设计，保留脑电作为验证。 [期刊全文 · 图 13](https://biblio.ugent.be/publication/8626811/file/8632262.pdf)｜PMID 31473355"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "identity": "doi:10.1016/j.nlm.2026.108240",
+    "title": "前额叶 tDCS 与运动学习：整体无显著优势，基线表现可能影响刺激后收益",
+    "topic": "经颅电刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234332/",
+    "texts": [
+      "**方法类别**　个体差异与经颅直流电刺激（tDCS）。  \n**来源与日期**　A. Watanabe 等，*Neurobiology of Learning and Memory*，2026-12-23 在线发表，12-24 入库。  \n**研究设计**　108 名健康右利手成人双盲随机接受左侧背外侧前额叶、前辅助运动区或假刺激。刺激前、中、后用非优势手画螺旋，综合评估速度与准确性。  \n**关键结果**　三组均随练习改善，整体未见刺激特异效应。仅在刺激后，前额叶组的初始表现越低，改善越大的趋势比另两组更明显。  \n**为什么值得关注**　同一项试验中，刺激期间与刺激结束后的结果不同。  \n**对 TLS/tPBM 的可迁移启示**　预先检验基线表现与刺激条件的交互，分别报告刺激中和刺激后的变化。  \n**证据边界**　本次核实摘要。基线交互来自探索性分析，尚不足以据此筛选受试者。  \n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43234332/)"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "identity": "doi:10.1016/j.neuroimage.2026.122415",
+    "title": "奖励增强视觉可塑性，取决于奖励是否与当前任务相关",
+    "topic": "经颅磁刺激",
+    "url": "https://europepmc.org/article/MED/43234079",
+    "texts": [
+      "**方法类别**　fMRI 定位与连续 θ 爆发刺激（cTBS）。  \n**来源与日期**　F. Song 等，*NeuroImage*，2026-12-23 在线发表，12-24 入库。  \n**研究设计**　成人单眼短时剥夺实验比较任务相关与无关奖励，用 fMRI 定位脑区，再分别对腹内侧前额叶和额叶眼区施加 cTBS。  \n**关键结果**　只有任务相关奖励增强了眼优势可塑性。刺激上述任一区域后，奖励带来的增益均消失。  \n**为什么值得关注**　研究将脑区激活与刺激干预结合，检验奖励和注意控制系统对可塑性的贡献。  \n**对 TLS/tPBM 的可迁移启示**　任务态光刺激实验可固定奖励规则，并记录注意表现，以便解释不同条件下的行为变化。  \n**证据边界**　摘要未列样本量和完整刺激对照。结果限于短时视觉可塑性。  \n原文：[Europe PMC 摘要](https://europepmc.org/article/MED/43234079)"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "identity": "doi:10.1093/brain/awag455",
+    "title": "《Brain》综述：时间干涉刺激如何从电场作用传递到脑网络",
+    "topic": "经颅电刺激",
+    "url": "https://doi.org/10.1093/brain/awag455",
+    "texts": [
+      "**方法类别**　时间干涉刺激（TIS）、电场建模与个体化靶向。  \n**来源与日期**　I. Demchenko 等，*Brain*，2026-12-23 接受稿上线，12-24 入库。  \n**研究设计**　综合细胞实验、计算模型、动物研究及早期人体证据，梳理从载波解调到网络和行为反应的机制。  \n**关键结果**　作者认为，现有证据支持离子通道介导的非线性解调和阈下极化。网络反应还受频率、任务状态和个体解剖差异影响。  \n**为什么值得关注**　综述指出，电极布局和电流比例会影响刺激深度与聚焦程度，需独立验证靶区是否响应。  \n**对 TLS/tPBM 的可迁移启示**　将头皮入射剂量、模型估计的靶区剂量和实测脑响应分别报告，再检验三者的关联。  \n**证据边界**　本次核实接受稿摘要。临床疗效及与深部脑刺激的等效性尚未确立。  \n原文：[期刊原文](https://doi.org/10.1093/brain/awag455)"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "identity": "doi:10.1007/978-3-032-42648-2_34",
+    "title": "轻型脑外伤患者接受阳极 tDCS 时，刺激侧脑氧饱和度短暂下降",
+    "topic": "经颅电刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226960/",
+    "texts": [
+      "**方法类别**　tDCS 与连续近红外光谱监测（NIRS）。  \n**来源与日期**　A. O. Trofimov 等，*Advances in Experimental Medicine and Biology*，2026-12-23 在线及入库，编入 2027 年卷。  \n**研究设计**　53 名轻型脑外伤合并多发伤患者在伤后第 4 天接受左侧运动皮层阳极刺激，连续监测双侧额颞区组织氧饱和度。  \n**关键结果**　刺激第 15 分钟，阳极侧氧饱和度显著下降，对侧稳定。刺激结束时，两侧差异已无统计学意义。  \n**为什么值得关注**　仅比较刺激前后两个时间点，可能漏掉刺激期间的短暂变化。  \n**对 TLS/tPBM 的可迁移启示**　连续记录刺激前、中、后脑氧变化，预先划分时间窗并保留对侧测量。  \n**证据边界**　摘要未报告假刺激对照。NIRS 用于测量脑氧，研究未检验光刺激疗效。  \n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43226960/)"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "identity": "doi:10.3389/fneur.2026.1865985",
+    "title": "卒中上肢康复：双侧 rTMS 尚未显示优于单侧刺激",
+    "topic": "经颅磁刺激",
+    "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1865985/full",
+    "texts": [
+      "**方法类别**　重复经颅磁刺激（rTMS）｜系统综述与荟萃分析。  \n**来源与日期**　S. Kannan 等，*Frontiers in Neurology*，2026-12-09 正式发表，12-25 入库｜延迟收录。  \n**研究设计**　合并 7 项随机试验，比较双侧高频与低频联合刺激、单侧主动刺激及假刺激，主要终点为上肢 Fugl–Meyer 评分变化。  \n**关键结果**　双侧刺激较假刺激多改善 **8.87 分**（95% CI 1.53–16.21），与单侧高频或低频刺激的差异均未达显著。  \n**为什么值得关注**　对照条件决定了研究能否回答“双侧刺激是否有额外收益”。  \n**对 TLS/tPBM 的可迁移启示**　比较单侧和双侧照射时，保留两种主动条件，并明确总能量与单侧剂量如何匹配。  \n**证据边界**　各比较的异质性均约 98%，合并估计对个别研究敏感。  \n原文：[期刊原文](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1865985/full)"
+    ]
+  },
+  {
     "date": "2026-12-24",
     "identity": "doi:10.1089/neu.2010.1745",
     "title": "小鼠脑外伤后，胶质结果来自哪一组？",

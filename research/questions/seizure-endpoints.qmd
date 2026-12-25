@@ -1,0 +1,59 @@
+---
+title: "急性发作减轻，停光后也会少发作吗？"
+toc: true
+---
+
+三项大鼠研究分别覆盖急性发作、脑电放电和照射期行为。要检验效果能否维持，需要预先设定停光后的观察窗。
+
+[对比本页研究](../tpbm-compare.html?question=seizure-endpoints) · [全部问题](../tpbm-questions.qmd)
+
+```{=html}
+<div id="topic-updates" data-topic-watch="question-seizure-endpoints"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
+## 把研究放在一起看
+
+### Tsai · 2020：诱发后一小时的发作评分能说明什么？
+
+图 2 中，两组前 20 分钟的评分曲线几乎重合，随后照光组较低，整条曲线比较 p = 0.003568。
+
+[研究参数与结果](../../library/tpbm/tsai-2020-acute-seizure.qmd) · [图 2、结果 3.1 · 每 5 分钟加权评分](https://onlinelibrary.wiley.com/doi/10.1002/jbio.202000095)
+
+### Tsai · 2020：诱发后一小时的发作评分能说明什么？
+
+假刺激组 7/10、照光组 6/10 出现癫痫持续状态。图 2 的显著性只对应评分曲线。
+
+[研究参数与结果](../../library/tpbm/tsai-2020-acute-seizure.qmd) · [表 1、结果 3.2 · 癫痫持续状态](https://onlinelibrary.wiley.com/doi/10.1002/jbio.202000095)
+
+### You · 2025：放电减少，行为发作也会减少吗？
+
+图 1F 中两个波长组的发作间期放电率均低于模型阶段，均 p < 0.01。
+
+[研究参数与结果](../../library/tpbm/you-2024-epileptiform-discharges.qmd) · [图 1F、结果 3.2 · 发作间期放电率](https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#F1)
+
+### You · 2025：放电减少，行为发作也会减少吗？
+
+但图 1G 中，只有 808 nm 组的行为发作次数显著少于未照光的模型对照。 808 nm 组与模型对照比较 p < 0.05。
+
+[研究参数与结果](../../library/tpbm/you-2024-epileptiform-discharges.qmd) · [图 1G、结果 3.2 · 行为发作](https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=Behavioral%20seizure%20counts%20were%20also%20affected)
+
+### Dos Santos Cardoso · 2025：照光期间发作较少，停光后还会维持吗？
+
+图 1 显示，第二阶段照光组的明显惊厥发作次数低于关机组（p = 0.002），关机组较基线增加。 组别与时间交互 p < 0.001。图注 EL 对应正文 LE。
+
+[研究参数与结果](../../library/tpbm/cardoso-2025-spontaneous-seizures.qmd) · [图 1、结果 · Seizure Frequency](https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#Fig1)
+
+## 做实验时看什么
+
+- 在同一时间窗分别报告发作频率和持续时间。
+- 区分照射前对照与同期未照光对照。
+- 预先指定停光后的视频脑电随访时段。
+
+## 相关研究
+
+- [Tsai · 2020：诱发后一小时的发作评分能说明什么？](../../library/tpbm/tsai-2020-acute-seizure.qmd)
+- [You · 2025：放电减少，行为发作也会减少吗？](../../library/tpbm/you-2024-epileptiform-discharges.qmd)
+- [Dos Santos Cardoso · 2025：照光期间发作较少，停光后还会维持吗？](../../library/tpbm/cardoso-2025-spontaneous-seizures.qmd)
+
+[修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

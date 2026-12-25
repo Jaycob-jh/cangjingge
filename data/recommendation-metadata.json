@@ -23,6 +23,16 @@
     "pmid": "42745231",
     "title_en": "Probable Seizure During High-Frequency Ipsilesional Motor Cortex Repetitive Transcranial Magnetic Stimulation for Poststroke Upper-Limb Weakness: A Case Report"
   },
+  "doi:10.1002/jbio.202000095": {
+    "title_en": "Transcranial photobiomodulation attenuates pentylenetetrazole-induced status epilepticus in peripubertal rats",
+    "pmid": "32362066",
+    "doi": "10.1002/jbio.202000095"
+  },
+  "doi:10.1007/978-3-032-42648-2_34": {
+    "title_en": "Anodal Transcranial Direct Current Stimulation Temporally Changes the Cerebral Oxygen Status in Mild Traumatic Brain Injury Patients.",
+    "doi": "10.1007/978-3-032-42648-2_34",
+    "pmid": "43226960"
+  },
   "doi:10.1007/s00415-026-14243-9": {
     "pmid": "43049901",
     "title_en": "Increased resting muscle activity in amyotrophic lateral sclerosis."
@@ -45,6 +55,11 @@
   "doi:10.1007/s10548-026-01270-y": {
     "pmid": "42980731"
   },
+  "doi:10.1007/s12035-025-05175-y": {
+    "title_en": "Effects of Chronic Photobiomodulation with Transcranial Near-Infrared Laser on Seizure Frequency and Brain Metabolomics of Rats with Pilocarpine-Induced Seizures",
+    "pmid": "40658337",
+    "doi": "10.1007/s12035-025-05175-y"
+  },
   "doi:10.1016/j.bbi.2015.12.018": {
     "doi": "10.1016/j.bbi.2015.12.018",
     "pmid": "26732827",
@@ -57,6 +72,11 @@
   "doi:10.1016/j.brs.2026.103289": {
     "pmid": "43223284",
     "title_en": "Anodal HD-tDCS over the left DLPFC mitigates acute stress response after sleep deprivation."
+  },
+  "doi:10.1016/j.expneurol.2024.115005": {
+    "title_en": "Preventive effects of transcranial photobiomodulation on epileptogenesis in a kainic acid-induced rat epilepsy model",
+    "pmid": "39419434",
+    "doi": "10.1016/j.expneurol.2024.115005"
   },
   "doi:10.1016/j.expneurol.2026.116165": {
     "pmid": "43166789"
@@ -79,14 +99,29 @@
     "pmid": "43211214",
     "title_en": "Cerebellar iTBS modulates cortical excitability in spinocerebellar ataxia type 3: A TMS-EMG study."
   },
+  "doi:10.1016/j.neuroimage.2019.116144": {
+    "title_en": "Alterations in the functional brain network in a rat model of epileptogenesis: A longitudinal resting state fMRI study",
+    "pmid": "31473355",
+    "doi": "10.1016/j.neuroimage.2019.116144"
+  },
   "doi:10.1016/j.neuroimage.2025.121305": {
     "pmid": "40482941"
   },
   "doi:10.1016/j.neuroimage.2026.122351": {
     "pmid": "43014490"
   },
+  "doi:10.1016/j.neuroimage.2026.122415": {
+    "title_en": "Attention gates reward modulation of short-term ocular dominance plasticity.",
+    "doi": "10.1016/j.neuroimage.2026.122415",
+    "pmid": "43234079"
+  },
   "doi:10.1016/j.neuroscience.2026.06.023": {
     "pmid": "42314795"
+  },
+  "doi:10.1016/j.nlm.2026.108240": {
+    "title_en": "Baseline-dependent facilitation of offline motor learning using anodal transcranial direct current stimulation over the left dorsolateral prefrontal cortex.",
+    "doi": "10.1016/j.nlm.2026.108240",
+    "pmid": "43234332"
   },
   "doi:10.1016/j.psychres.2026.117552": {
     "pmid": "42956654"
@@ -258,6 +293,11 @@
     "pmid": "21851183",
     "title_en": "Low-Level Laser Light Therapy Improves Cognitive Deficits and Inhibits Microglial Activation after Controlled Cortical Impact in Mice"
   },
+  "doi:10.1093/brain/awag455": {
+    "title_en": "Temporal interference stimulation: from mechanisms to circuit-based therapeutics.",
+    "doi": "10.1093/brain/awag455",
+    "pmid": "43231693"
+  },
   "doi:10.1093/braincomms/fcag451": {
     "pmid": "43135687",
     "title_en": "Tracking longitudinal postoperative changes in motor representations using navigated transcranial magnetic stimulation: a pilot study."
@@ -374,6 +414,11 @@
   },
   "doi:10.3389/fnbeh.2026.1978382": {
     "title_en": "Behavioral outcomes following prefrontal and ocular photobiomodulation protocols across sex and age in a mouse model of Alzheimer’s disease"
+  },
+  "doi:10.3389/fneur.2026.1865985": {
+    "title_en": "Combined bilateral vs. unilateral rTMS for post-stroke motor recovery: a systematic review and meta-analysis.",
+    "doi": "10.3389/fneur.2026.1865985",
+    "pmid": "43236593"
   },
   "doi:10.3389/fneur.2026.1887127": {
     "pmid": "42741217",

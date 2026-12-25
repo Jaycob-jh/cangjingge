@@ -81786,6 +81786,556 @@
           "course_plan_id": "lai-2025-nursing-home-light-course-completion"
         }
       ]
+    },
+    {
+      "id": "you-2024-epileptiform-discharges-ka-808",
+      "study_id": "you-2024-epileptiform-discharges",
+      "paper_id": "39419434",
+      "doi": "10.1016/j.expneurol.2024.115005",
+      "title": "Preventive effects of transcranial photobiomodulation on epileptogenesis in a kainic acid-induced rat epilepsy model",
+      "author": "You",
+      "year": "2025",
+      "label": "KA+808 · 额部颅骨 · 照射期",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 2.1–2.4、图 1A–B · 造模与脑电",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=Adult%20male%20Sprague-Dawley%20rats",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "807.6",
+          "kind": "Direct",
+          "where": "表 1 · 设备与颅骨处参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "kind": "Direct",
+          "where": "表 1 · 设备与颅骨处参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        },
+        {
+          "field": "Target",
+          "value": "额部颅骨",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        },
+        {
+          "field": "Power_mW",
+          "value": "50",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "1366",
+          "kind": "Direct",
+          "where": "表 1 · 设备与颅骨处参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "0.0366",
+          "kind": "Direct",
+          "where": "表 1 · 设备与颅骨处参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        },
+        {
+          "field": "Duration_min",
+          "value": "50",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808",
+          "durationBasis": "on"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "标称 808 nm。每个照射日开 10 分钟、关 10 分钟，共 5 轮。3 周内平均 4 个照射日，未报告逐只出勤。",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-808"
+        }
+      ]
+    },
+    {
+      "id": "you-2024-epileptiform-discharges-ka-940",
+      "study_id": "you-2024-epileptiform-discharges",
+      "paper_id": "39419434",
+      "doi": "10.1016/j.expneurol.2024.115005",
+      "title": "Preventive effects of transcranial photobiomodulation on epileptogenesis in a kainic acid-induced rat epilepsy model",
+      "author": "You",
+      "year": "2025",
+      "label": "KA+940 · 额部颅骨 · 照射期",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 2.1–2.4、图 1A–B · 造模与脑电",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=Adult%20male%20Sprague-Dawley%20rats",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "938.6",
+          "kind": "Direct",
+          "where": "表 1 · 设备与颅骨处参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "kind": "Direct",
+          "where": "表 1 · 设备与颅骨处参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        },
+        {
+          "field": "Target",
+          "value": "额部颅骨",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        },
+        {
+          "field": "Power_mW",
+          "value": "50",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "1366",
+          "kind": "Direct",
+          "where": "表 1 · 设备与颅骨处参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "0.0366",
+          "kind": "Direct",
+          "where": "表 1 · 设备与颅骨处参数",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        },
+        {
+          "field": "Duration_min",
+          "value": "50",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940",
+          "durationBasis": "on"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "标称 940 nm。每个照射日开 10 分钟、关 10 分钟，共 5 轮。3 周内平均 4 个照射日，未报告逐只出勤。",
+          "kind": "Direct",
+          "where": "方法 2.5 · 额部导管与照射日",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "you-2024-epileptiform-discharges-ka-940"
+        }
+      ]
+    },
+    {
+      "id": "cardoso-2025-spontaneous-seizures-le-skull",
+      "study_id": "cardoso-2025-spontaneous-seizures",
+      "paper_id": "40658337",
+      "doi": "10.1007/s12035-025-05175-y",
+      "title": "Effects of Chronic Photobiomodulation with Transcranial Near-Infrared Laser on Seizure Frequency and Brain Metabolomics of Rats with Pilocarpine-Induced Seizures",
+      "author": "Dos Santos Cardoso",
+      "year": "2025",
+      "label": "LE · 第二阶段 · 颅顶 5 点",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 · Animals 与行为分析",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Thirty-seven%20male%20Wistar%20rats",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "810",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser_Diode",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull"
+        },
+        {
+          "field": "Target",
+          "value": "颅顶 5 点",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull"
+        },
+        {
+          "field": "Power_mW",
+          "value": "100",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "535.7",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull"
+        },
+        {
+          "field": "Total_Energy_J",
+          "value": "15",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2.5",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull",
+          "durationBasis": "on_and_elapsed"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "第二阶段 30 天",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每点 30 秒，5 点合计 150 秒。未报告频次及实际完成次数。",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-le-skull"
+        }
+      ]
+    },
+    {
+      "id": "cardoso-2025-spontaneous-seizures-e-sham",
+      "study_id": "cardoso-2025-spontaneous-seizures",
+      "paper_id": "40658337",
+      "doi": "10.1007/s12035-025-05175-y",
+      "title": "Effects of Chronic Photobiomodulation with Transcranial Near-Infrared Laser on Seizure Frequency and Brain Metabolomics of Rats with Pilocarpine-Induced Seizures",
+      "author": "Dos Santos Cardoso",
+      "year": "2025",
+      "label": "E · 第二阶段 · 颅顶关机对照",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 · Animals 与行为分析",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Thirty-seven%20male%20Wistar%20rats",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-e-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol，关机组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20group%20E%20received%20the%20same%20procedure",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-e-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol，关机组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20group%20E%20received%20the%20same%20procedure",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-e-sham"
+        },
+        {
+          "field": "Target",
+          "value": "颅顶 5 点",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol，关机组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20group%20E%20received%20the%20same%20procedure",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-e-sham"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "Light_Off",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol，关机组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20group%20E%20received%20the%20same%20procedure",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-e-sham"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "第二阶段 30 天",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol，关机组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20group%20E%20received%20the%20same%20procedure",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-e-sham"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同样操作，激光关机。未报告逐只完成次数。",
+          "kind": "Direct",
+          "where": "方法 · Laser Therapy Protocol，关机组",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20group%20E%20received%20the%20same%20procedure",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "cardoso-2025-spontaneous-seizures-e-sham"
+        }
+      ]
     }
   ],
   "documents": {

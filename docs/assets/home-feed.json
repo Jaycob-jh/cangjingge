@@ -1,17 +1,17 @@
 {
   "issues": [
     {
+      "title": "经颅照光后，急性发作减轻，停光后也会少发作吗？",
+      "date": "2026-12-25",
+      "slug": "2026-12-25-acute-versus-recurrent-seizures"
+    },
+    {
       "title": "照光后胶质标记变了，怎么判断细胞功能真的变了？",
       "date": "2026-12-24",
       "slug": "2026-12-24-glial-function"
-    },
-    {
-      "title": "照光后更快找到平台，是记住了位置，还是换了搜索策略？",
-      "date": "2026-12-23",
-      "slug": "2026-12-23-spatial-memory-strategy"
     }
   ],
-  "papers": 2761,
-  "studies": 145,
+  "papers": 2762,
+  "studies": 148,
   "parameters": 330
 }

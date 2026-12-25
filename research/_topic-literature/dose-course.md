@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">125 篇论文</p>
+<p data-topic-count aria-live="polite">127 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -231,6 +231,14 @@
 </p>
 <p>第 3–6 周每周一次，停照后继续 iCBT；出勤和量表回复分开。</p>
 </article>
+<article id="paper-c9edc5eb009c742f063b" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s12035-025-05175-y">Effects of Chronic Photobiomodulation with Transcranial Near-Infrared Laser on Seizure Frequency and Brain Metabolomics of Rats with Pilocarpine-Induced Seizures</a></h3>
+<p>2025 · Dos Santos Cardoso F; Arida RM; Alves da Silva E · Molecular neurobiology</p>
+<p class="topic-doi">10.1007/s12035-025-05175-y</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-b3f04102b3557214">查看文献详情</a> · <a href="../notes/posts/cardoso-2025-spontaneous-seizures.html">论文笔记</a> · <a href="../library/tpbm/cardoso-2025-spontaneous-seizures.html">参数与图表</a> · <a href="tpbm-compare.html?selected=cardoso-2025-spontaneous-seizures">加入对比</a>
+</p>
+</article>
 <article id="paper-027212840376990d7490" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/jbio.70019">Effects of Combined Transcranial Magnetic Stimulation and Photobiomodulation in Mild Cognitive Impairment: A Randomized Controlled Trial</a></h3>
 <p>2025 · D. Han; Z. Li; J. Zhang · J Biophotonics</p>
@@ -313,6 +321,14 @@
 <a href="../library/record.html?id=paper-7a04da908cc453fc">查看文献详情</a> · <a href="../notes/posts/battesha-2025-parkinson-balance.html">论文笔记</a> · <a href="../library/tpbm/battesha-2025-parkinson-multisite-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=battesha-2025-parkinson-multisite-course">加入对比</a>
 </p>
 <p>评估窗口 12 周，实际阶段和剂量待全文。</p>
+</article>
+<article id="paper-cbad99dae9d6eda95481" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.expneurol.2024.115005">Preventive effects of transcranial photobiomodulation on epileptogenesis in a kainic acid-induced rat epilepsy model</a></h3>
+<p>2025 · J. You; J. Fuchs; M. Wang · Exp Neurol</p>
+<p class="topic-doi">10.1016/j.expneurol.2024.115005</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-00aac4a988de8f00">查看文献详情</a> · <a href="../notes/posts/you-2024-epileptiform-discharges.html">论文笔记</a> · <a href="../library/tpbm/you-2024-epileptiform-discharges.html">参数与图表</a> · <a href="tpbm-compare.html?selected=you-2024-epileptiform-discharges">加入对比</a>
+</p>
 </article>
 <article id="paper-71d8287553baac2efc52" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s10103-025-04684-5">Safety of 810 nm photobiomodulation in the developing brain: no evidence of glial reactivity or pro-inflammatory cytokine expression in rats.</a></h3>

@@ -15018,6 +15018,317 @@
         }
       ],
       "interpretation": "同时预设形态、聚集量和反应速度，可检验哪些功能随形态改变。"
+    },
+    {
+      "id": "tsai-2020-acute-seizure",
+      "short": "Tsai · 2020",
+      "year": 2020,
+      "title": "Transcranial photobiomodulation attenuates pentylenetetrazole-induced status epilepticus in peripubertal rats",
+      "title_zh": "诱发后一小时的发作评分能说明什么？",
+      "doi": "10.1002/jbio.202000095",
+      "fulltext": "https://onlinelibrary.wiley.com/doi/10.1002/jbio.202000095",
+      "journal": "Journal of biophotonics",
+      "kind": "动物研究",
+      "questions": [
+        "seizure-endpoints"
+      ],
+      "measures": [
+        "发作评分",
+        "癫痫持续状态"
+      ],
+      "wavelengths": [
+        808
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊全文",
+      "sources": {
+        "method": {
+          "label": "方法 2.2–2.4、图 1 · 激光和关机对照",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jbio.202000095"
+        },
+        "flow": {
+          "label": "方法 2.2、图 1A · 诱发前照射与录像",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jbio.202000095"
+        },
+        "score": {
+          "label": "图 2、结果 3.1 · 每 5 分钟加权评分",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jbio.202000095"
+        },
+        "rate": {
+          "label": "表 1、结果 3.2 · 癫痫持续状态",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jbio.202000095"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "青春期前后 Sprague–Dawley 大鼠，出生后第 30–36 天",
+          "source": "method"
+        },
+        "design": {
+          "value": "先照光或关机假刺激，再诱发急性发作，图 2 每组 10 只",
+          "source": "flow"
+        },
+        "wavelength": {
+          "value": "808 nm",
+          "source": "method"
+        },
+        "mode": {
+          "value": "连续激光，单个光源",
+          "source": "method"
+        },
+        "target": {
+          "value": "头皮中线，按颅骨标志定位，见图 1G–I",
+          "source": "method"
+        },
+        "irradiance": {
+          "value": "单个激光平均功率 110 mW，头皮约 1.333 W/cm²",
+          "source": "method"
+        },
+        "spot": {
+          "value": "椭圆光斑 0.0825 cm²，长短轴 3.5、3.0 mm",
+          "source": "method"
+        },
+        "duration": {
+          "value": "单次 100 秒",
+          "source": "method"
+        },
+        "dose": {
+          "value": "约 133.3 J/cm²，每只 11 J",
+          "source": "method"
+        },
+        "control": {
+          "value": "同装置关机 100 秒，之后同样诱发发作",
+          "source": "method"
+        },
+        "readout": {
+          "value": "发作程度按强度和持续时间加权",
+          "source": "score"
+        },
+        "timing": {
+          "value": "诱发后录像 1 小时",
+          "source": "flow"
+        }
+      },
+      "results": [
+        {
+          "source": "score",
+          "text": "图 2 中，两组前 20 分钟的评分曲线几乎重合，随后照光组较低，整条曲线比较 p = 0.003568。"
+        },
+        {
+          "source": "rate",
+          "text": "假刺激组 7/10、照光组 6/10 出现癫痫持续状态。图 2 的显著性只对应评分曲线。"
+        }
+      ],
+      "interpretation": "这回答的是当次发作有多重，长期复发要另设观察期。"
+    },
+    {
+      "id": "you-2024-epileptiform-discharges",
+      "short": "You · 2025",
+      "year": 2025,
+      "title": "Preventive effects of transcranial photobiomodulation on epileptogenesis in a kainic acid-induced rat epilepsy model",
+      "title_zh": "放电减少，行为发作也会减少吗？",
+      "doi": "10.1016/j.expneurol.2024.115005",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/",
+      "journal": "Experimental neurology",
+      "kind": "动物研究",
+      "questions": [
+        "seizure-endpoints"
+      ],
+      "measures": [
+        "脑电",
+        "行为发作"
+      ],
+      "wavelengths": [
+        808,
+        940
+      ],
+      "mode_filter": "连续光",
+      "reading": "作者存档稿全文",
+      "sources": {
+        "method": {
+          "label": "方法 2.5 · 额部导管与照射日",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=There%20were%204%20days%20of%20tPBM%20treatment"
+        },
+        "setup": {
+          "label": "方法 2.1–2.4、图 1A–B · 造模与脑电",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=Adult%20male%20Sprague-Dawley%20rats"
+        },
+        "table": {
+          "label": "表 1 · 设备与颅骨处参数",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#T1"
+        },
+        "groups": {
+          "label": "结果 3.1 · 分析样本与对照",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=For%20seizure%20and%20immunohistology%20data%20analysis"
+        },
+        "eeg": {
+          "label": "图 1F、结果 3.2 · 发作间期放电率",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#F1"
+        },
+        "behavior": {
+          "label": "图 1G、结果 3.2 · 行为发作",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#:~:text=Behavioral%20seizure%20counts%20were%20also%20affected"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "成年雄性 Sprague–Dawley 大鼠，海人酸模型",
+          "source": "setup"
+        },
+        "design": {
+          "value": "脑电分析模型阶段 12 只、808 组 5 只、940 组 4 只。行为分析分别为 6、6、5 只",
+          "source": "groups"
+        },
+        "wavelength": {
+          "value": "标称 808 nm、940 nm，表 1 中心波长分别为 807.6、938.6 nm",
+          "source": "table"
+        },
+        "mode": {
+          "value": "两组均为连续激光，按轮开关",
+          "source": "table"
+        },
+        "target": {
+          "value": "额部颅骨，单点，光纤末端距颅骨 4 mm",
+          "source": "table"
+        },
+        "irradiance": {
+          "value": "两组均为 50 mW，颅骨处 1366 mW/cm²",
+          "source": "table"
+        },
+        "spot": {
+          "value": "圆形光斑 3.66 mm²",
+          "source": "table"
+        },
+        "duration": {
+          "value": "3 周内平均 4 个照射日。每个照射日 5 轮，每轮开 10 分钟、关 10 分钟，合计点亮 50 分钟",
+          "source": "method"
+        },
+        "control": {
+          "value": "脑电参照为照射前模型阶段。行为比较使用未照光模型对照",
+          "source": "groups"
+        },
+        "readout": {
+          "value": "发作间期放电率和行为发作次数",
+          "source": "eeg"
+        },
+        "timing": {
+          "value": "白天间断记录，照射时同步视频脑电",
+          "source": "method"
+        },
+        "dose": {
+          "value": "表 1 报告颅骨辐照度。未单列每次能量密度，不以设备输出代替脑内剂量。",
+          "source": "table"
+        }
+      },
+      "results": [
+        {
+          "source": "eeg",
+          "text": "图 1F 中两个波长组的发作间期放电率均低于模型阶段，均 p < 0.01。"
+        },
+        {
+          "source": "behavior",
+          "text": "但图 1G 中，只有 808 nm 组的行为发作次数显著少于未照光的模型对照。 808 nm 组与模型对照比较 p < 0.05。"
+        }
+      ],
+      "interpretation": "两种终点要分开报告，也不能据此判定 808 nm 优于 940 nm。"
+    },
+    {
+      "id": "cardoso-2025-spontaneous-seizures",
+      "short": "Dos Santos Cardoso · 2025",
+      "year": 2025,
+      "title": "Effects of Chronic Photobiomodulation with Transcranial Near-Infrared Laser on Seizure Frequency and Brain Metabolomics of Rats with Pilocarpine-Induced Seizures",
+      "title_zh": "照光期间发作较少，停光后还会维持吗？",
+      "doi": "10.1007/s12035-025-05175-y",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/",
+      "journal": "Molecular neurobiology",
+      "kind": "动物研究",
+      "questions": [
+        "seizure-endpoints"
+      ],
+      "measures": [
+        "自发发作频率",
+        "代谢组学"
+      ],
+      "wavelengths": [
+        810
+      ],
+      "mode_filter": "未明确",
+      "reading": "期刊全文",
+      "sources": {
+        "animal": {
+          "label": "方法 · Animals 与行为分析",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Thirty-seven%20male%20Wistar%20rats"
+        },
+        "method": {
+          "label": "方法 · Laser Therapy Protocol",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20the%20laser%20group"
+        },
+        "sham": {
+          "label": "方法 · Laser Therapy Protocol，关机组",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#:~:text=Rats%20from%20group%20E%20received%20the%20same%20procedure"
+        },
+        "result": {
+          "label": "图 1、结果 · Seizure Frequency",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511249/#Fig1"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "雄性 Wistar 大鼠，毛果芸香碱模型，照光组 9 只、关机组 8 只",
+          "source": "animal"
+        },
+        "design": {
+          "value": "首次自发发作后先录像 30 天，再随机分组观察 30 天",
+          "source": "animal"
+        },
+        "wavelength": {
+          "value": "810 nm",
+          "source": "method"
+        },
+        "mode": {
+          "value": "激光二极管，原文未明确连续或脉冲",
+          "source": "method"
+        },
+        "target": {
+          "value": "颅顶 5 点，坐标见方法",
+          "source": "method"
+        },
+        "irradiance": {
+          "value": "功率 100 mW，未明确辐照度",
+          "source": "method"
+        },
+        "spot": {
+          "value": "原文未明确光斑面积",
+          "source": "method"
+        },
+        "duration": {
+          "value": "第二阶段 30 天，每点 30 秒，合计 150 秒。未明确每周频次与逐只完成次数",
+          "source": "method"
+        },
+        "dose": {
+          "value": "合计 15 J，作者报告 535.7 J/cm²，不能视为脑内剂量",
+          "source": "method"
+        },
+        "control": {
+          "value": "同样操作，关机假刺激",
+          "source": "sham"
+        },
+        "readout": {
+          "value": "视频记录明显惊厥发作，Racine 5 级",
+          "source": "animal"
+        },
+        "timing": {
+          "value": "两个 30 天观察期，未设停光后的发作随访",
+          "source": "result"
+        }
+      },
+      "results": [
+        {
+          "source": "result",
+          "text": "图 1 显示，第二阶段照光组的明显惊厥发作次数低于关机组（p = 0.002），关机组较基线增加。 组别与时间交互 p < 0.001。图注 EL 对应正文 LE。"
+        }
+      ],
+      "interpretation": "这支持照光期间抑制发作增多，研究没有再跟踪停光后的发作频率。"
     }
   ],
   "question_titles": {
@@ -15040,6 +15351,7 @@
     "amyloid-memory": "小鼠照光后，淀粉样斑块变少就意味着记忆或脑网络恢复吗？",
     "autism-social-outcomes": "孤独症量表总分下降，孩子和别人的互动也变多了吗？",
     "glial-markers": "照光后胶质标记变了，怎样验证神经炎症？",
-    "spatial-memory-strategy": "照光后更快找到平台，是记住了位置，还是换了搜索策略？"
+    "spatial-memory-strategy": "照光后更快找到平台，是记住了位置，还是换了搜索策略？",
+    "seizure-endpoints": "急性发作减轻，停光后也会少发作吗？"
   }
 }

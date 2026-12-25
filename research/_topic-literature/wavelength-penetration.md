@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="wavelength-penetration"></div>
 <section class="topic-bibliography" aria-label="波长与光穿透相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">58 篇论文</p>
+<p data-topic-count aria-live="polite">59 篇论文</p>
 <div class="topic-papers">
 <article id="paper-257d9a6e4bd5cecfdcd5" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurom.2026.04.008">Auditory Cortex Photobiomodulation Ameliorates Tinnitus-like Behavior by Reversing Synaptic Excitation/Inhibition Imbalance in Mice.</a></h3>
@@ -131,6 +131,14 @@
 <p class="topic-doi">10.1007/s10103-025-04628-z</p>
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-7a04da908cc453fc">查看文献详情</a> · <a href="../notes/posts/battesha-2025-parkinson-balance.html">论文笔记</a> · <a href="../library/tpbm/battesha-2025-parkinson-multisite-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=battesha-2025-parkinson-multisite-course">加入对比</a>
+</p>
+</article>
+<article id="paper-cbad99dae9d6eda95481" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.expneurol.2024.115005">Preventive effects of transcranial photobiomodulation on epileptogenesis in a kainic acid-induced rat epilepsy model</a></h3>
+<p>2025 · J. You; J. Fuchs; M. Wang · Exp Neurol</p>
+<p class="topic-doi">10.1016/j.expneurol.2024.115005</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-00aac4a988de8f00">查看文献详情</a> · <a href="../notes/posts/you-2024-epileptiform-discharges.html">论文笔记</a> · <a href="../library/tpbm/you-2024-epileptiform-discharges.html">参数与图表</a> · <a href="tpbm-compare.html?selected=you-2024-epileptiform-discharges">加入对比</a>
 </p>
 </article>
 <article id="paper-cb5100ecea134bbc710d" class="topic-paper">

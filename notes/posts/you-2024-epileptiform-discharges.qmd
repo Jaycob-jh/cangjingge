@@ -1,0 +1,26 @@
+---
+title: "放电减少，行为发作也会减少吗？"
+date: 2026-12-25
+doi: "10.1016/j.expneurol.2024.115005"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Preventive effects of transcranial photobiomodulation on epileptogenesis in a kainic acid-induced rat epilepsy model
+
+**阅读范围**　作者存档稿全文，2024-10-16 首次在线发表，2025 年刊期。PMID 39419434。
+
+## 怎么做
+
+在海人酸诱导的癫痫大鼠中，808 和 940 nm 两组的发作间期放电率均低于照光前阶段（图 1F，均 p 值小于 0.01）。
+
+方法 2.2–2.5、表 1、结果 3.1–3.2。额部颅骨固定导管，分组照射，均为连续光 50 mW、颅骨处 1366 mW/cm²。每个照射日 5 轮，每轮开 10 分钟、关 10 分钟，共点亮 50 分钟。3 周内作者报告平均 4 个治疗日，不能当成每周 4 天或逐只完成次数。白天间断记录。脑电分析海人酸阶段 12 只、808 组 5 只、940 组 4 只，行为分析分别为 6、6、5 只。前者并无全程同期未照光脑电对照，后者图 1G 按观察时段比较，808 组与海人酸组 p 值小于 0.05。
+
+## 结果怎么读
+
+但图 1G 中，只有 808 nm 组的行为发作次数显著少于未照光的模型对照。
+
+## 对实验设计有什么用
+
+两种终点要分开报告，也不能据此判定 808 nm 优于 940 nm。
+
+[图 1F–G](https://pmc.ncbi.nlm.nih.gov/articles/PMC12282527/#F1) · [DOI 10.1016/j.expneurol.2024.115005](https://doi.org/10.1016/j.expneurol.2024.115005) · [按问题读](../issues/2026-12-25-acute-versus-recurrent-seizures.qmd) · [参数卡](../../library/tpbm/you-2024-epileptiform-discharges.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/you-2024-epileptiform-discharges.qmd)

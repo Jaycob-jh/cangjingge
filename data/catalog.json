@@ -82433,6 +82433,36 @@
       ],
       "reading_status": "全文已读",
       "url": "https://www.sciencedirect.com/science/article/abs/pii/S0889159115300805"
+    },
+    {
+      "id": "paper-850ad4fcbeaec0f1",
+      "title": "Alterations in the functional brain network in a rat model of epileptogenesis: A longitudinal resting state fMRI study",
+      "authors": [
+        "Christiaen E",
+        "Goossens MG",
+        "Raedt R",
+        "Descamps B",
+        "Larsen LE",
+        "Craey E",
+        "Carrette E",
+        "Vonck K",
+        "Boon P",
+        "Vanhove C"
+      ],
+      "doi": "10.1016/j.neuroimage.2019.116144",
+      "pmid": "31473355",
+      "year": 2019,
+      "journal": "NeuroImage",
+      "volume": "202",
+      "issue": "",
+      "pages": "116144",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://biblio.ugent.be/publication/8626811/file/8632262.pdf"
     }
   ]
 }

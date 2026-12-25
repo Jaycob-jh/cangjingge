@@ -1,0 +1,26 @@
+---
+title: "早期脑网络变化与后来的哪项发作指标相关？"
+date: 2026-12-25
+doi: "10.1016/j.neuroimage.2019.116144"
+categories: [fMRI 脑网络]
+---
+
+**英文题名**　Alterations in the functional brain network in a rat model of epileptogenesis: A longitudinal resting state fMRI study
+
+**阅读范围**　期刊全文，2019-08-29 首次在线发表，2019 年刊期。PMID 31473355。
+
+## 怎么做
+
+另一项大鼠研究没有照光。研究者多次扫描脑网络，包括癫痫持续状态后第 1 周，至少 19 周后连续记录 7 天脑电。
+
+入组海人酸模型 20 只、健康对照 7 只。7 T 静息态 fMRI 取 38 个感兴趣区，基线及诱导后 1、3、6、10、16 周扫描。图 11–13 和结果 3.6 区分早期与第 16 周网络，海马节点度相关系数取自 3.6 正文。相关性没有验证跨样本预测能力，亦不证明光刺激的作用机制。
+
+## 结果怎么读
+
+图 13 和结果 3.6 显示，早期海马连接的数量与后来的日均发作次数正相关（r = 0.591，p = 0.013），网络指标与平均发作时长未见显著相关。
+
+## 对实验设计有什么用
+
+可借鉴这种先扫描、后独立计数的设计，保留脑电作为验证。
+
+[图 13](https://biblio.ugent.be/publication/8626811/file/8632262.pdf) · [DOI 10.1016/j.neuroimage.2019.116144](https://doi.org/10.1016/j.neuroimage.2019.116144) · [按问题读](../issues/2026-12-25-acute-versus-recurrent-seizures.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/christiaen-2019-epileptogenesis.qmd)

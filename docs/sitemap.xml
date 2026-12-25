@@ -458,11 +458,11 @@
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/notes/questions.html</loc>
-    <lastmod>2026-12-24T06:18:04.520Z</lastmod>
+    <lastmod>2026-12-25T04:03:17.631Z</lastmod>
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/notes/daily.html</loc>
-    <lastmod>2026-12-24T10:08:44.167Z</lastmod>
+    <lastmod>2026-12-25T04:03:17.507Z</lastmod>
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/research/questions/tbi-wavelength-dose.html</loc>
@@ -810,11 +810,11 @@
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/research/tpbm-questions.html</loc>
-    <lastmod>2026-12-24T08:09:56.728Z</lastmod>
+    <lastmod>2026-12-25T04:07:13.865Z</lastmod>
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/research/tpbm-compare.html</loc>
-    <lastmod>2026-12-24T06:18:04.521Z</lastmod>
+    <lastmod>2026-12-25T04:03:17.663Z</lastmod>
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/research/topic-sleep-light.html</loc>
@@ -826,7 +826,7 @@
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/research/topic-dose-course.html</loc>
-    <lastmod>2026-12-24T06:14:33.191Z</lastmod>
+    <lastmod>2026-12-25T04:03:17.661Z</lastmod>
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/research/personalized-networks.html</loc>
@@ -942,7 +942,7 @@
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/research/topic-heat-sham.html</loc>
-    <lastmod>2026-12-24T06:14:33.192Z</lastmod>
+    <lastmod>2026-12-25T04:03:17.661Z</lastmod>
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/research/topic-pulse-duty.html</loc>
@@ -950,7 +950,7 @@
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/research/topic-wavelength-penetration.html</loc>
-    <lastmod>2026-12-24T06:14:33.193Z</lastmod>
+    <lastmod>2026-12-25T04:03:17.663Z</lastmod>
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/research/tpbm-parameters.html</loc>
@@ -1306,7 +1306,7 @@
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/notes/index.html</loc>
-    <lastmod>2026-12-24T06:18:04.519Z</lastmod>
+    <lastmod>2026-12-25T04:03:17.507Z</lastmod>
   </url>
   <url>
     <loc>https://jaycob-jh.github.io/cangjingge/notes/posts/ando-2011-pulse-mouse-trauma.html</loc>
@@ -1767,5 +1767,41 @@
 <url>
     <loc>https://jaycob-jh.github.io/cangjingge/library/wechat.html</loc>
     <lastmod>2026-12-25T02:07:12.669Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaycob-jh.github.io/cangjingge/notes/issues/2026-12-25-acute-versus-recurrent-seizures.html</loc>
+    <lastmod>2026-12-25T04:06:50.938Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaycob-jh.github.io/cangjingge/notes/posts/christiaen-2019-epileptogenesis.html</loc>
+    <lastmod>2026-12-25T04:06:50.932Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaycob-jh.github.io/cangjingge/library/tpbm/you-2024-epileptiform-discharges.html</loc>
+    <lastmod>2026-12-25T04:07:13.859Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaycob-jh.github.io/cangjingge/library/tpbm/tsai-2020-acute-seizure.html</loc>
+    <lastmod>2026-12-25T04:09:26.574Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaycob-jh.github.io/cangjingge/library/tpbm/cardoso-2025-spontaneous-seizures.html</loc>
+    <lastmod>2026-12-25T04:07:13.859Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaycob-jh.github.io/cangjingge/research/questions/seizure-endpoints.html</loc>
+    <lastmod>2026-12-25T04:09:26.574Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaycob-jh.github.io/cangjingge/notes/posts/cardoso-2025-spontaneous-seizures.html</loc>
+    <lastmod>2026-12-25T04:06:50.932Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaycob-jh.github.io/cangjingge/notes/posts/tsai-2020-acute-seizure.html</loc>
+    <lastmod>2026-12-25T04:06:50.918Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaycob-jh.github.io/cangjingge/notes/posts/you-2024-epileptiform-discharges.html</loc>
+    <lastmod>2026-12-25T04:06:50.925Z</lastmod>
   </url>
 </urlset>
