@@ -11,458 +11,459 @@
 <button type="button" aria-pressed="false" data-topic="translation">精准环路与临床转化</button>
 </div>
 <div class="field-controls"><label>检索 <input id="field-query" type="search" placeholder="中英文题名、PI、DOI"></label>
-<label>动态日期 <input id="field-date" type="date"></label>
+<label>动态日期 <select id="field-date"></select></label>
+<label>动态类型 <select id="field-kind"></select></label>
 <button id="field-reset" type="button">清空筛选</button></div>
 <p id="field-status" role="status"></p></div>
 <div id="field-results">
 <section data-field-day="2026-12-26"><h2><time datetime="2026-12-26">2026-12-26</time></h2>
-<article class="field-card" id="field-acd8a35fa74396e1" data-topics="white-matter methods" data-identity="10.1038/s41598-026-85095-6">
+<article class="field-card" id="field-acd8a35fa74396e1" data-topics="white-matter methods" data-kind="PI 新作 · 同研究版本合并" data-identity="10.1038/s41598-026-85095-6">
 <p class="field-meta">PI 新作 · 同研究版本合并 · 白质功能 · 研究方法与可重复性</p>
 <h3>白质 BOLD 的 0.06 Hz 谱峰怎样产生？</h3>
 <p class="field-original">A realistic model of resting-state BOLD spectra in white matter</p>
 <p class="field-person">关联 PI：John Gore、丁兆华（Zhaohua Ding）</p>
-<p>模型说明白质血流动力学响应本身如何塑造谱峰，不必假定存在同频神经振荡。此处链接同一研究可访问的公开预印本。</p>
-<a href="https://www.researchsquare.com/article/rs-11473671/v1" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">模型说明白质血流动力学响应本身如何塑造谱峰，不必假定存在同频神经振荡。此处链接同一研究可访问的公开预印本。</p>
+<div class="field-links"><a data-en="Source" href="https://www.researchsquare.com/article/rs-11473671/v1" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-26-40623978d50ceed8" data-en="Daily reading · 2026-12-26">每日解读 · 2026-12-26</a></div>
 </article>
-<article class="field-card" id="field-3e46ebbd8ef0be69" data-topics="individualized development" data-identity="10.1038/s41467-026-80539-z">
+<article class="field-card" id="field-3e46ebbd8ef0be69" data-topics="individualized development" data-kind="方向相关 · 原始研究" data-identity="10.1038/s41467-026-80539-z">
 <p class="field-meta">方向相关 · 原始研究 · 个体化脑网络 · 脑发育与个体差异</p>
 <h3>看电影时，后扣带网络如何跟上共同的情绪评价？</h3>
 <p class="field-original">Posterior cingulate cortex-centered default mode network dynamics encode shared affective appraisal during narrative comprehension</p>
 
-<p>研究用青少年和成人的两套观影数据考察默认网络动态与共享情绪评价；不同年龄数据的观看情境不同，不能直接解释为年龄效应。</p>
-<a href="https://www.nature.com/articles/s41467-026-80539-z" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">研究用青少年和成人的两套观影数据考察默认网络动态与共享情绪评价；不同年龄数据的观看情境不同，不能直接解释为年龄效应。</p>
+<div class="field-links"><a data-en="Source" href="https://www.nature.com/articles/s41467-026-80539-z" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-26-83f71e80c7771bd5" data-en="Daily reading · 2026-12-26">每日解读 · 2026-12-26</a></div>
 </article>
-<article class="field-card" id="field-94816b57b0268377" data-topics="gradients translation" data-identity="10.1038/s41531-026-01687-z">
+<article class="field-card" id="field-94816b57b0268377" data-topics="gradients translation" data-kind="方向相关 · 原始研究" data-identity="10.1038/s41531-026-01687-z">
 <p class="field-meta">方向相关 · 原始研究 · 脑梯度与连接组学 · 精准环路与临床转化</p>
 <h3>帕金森症状与脑结构–功能耦合有什么关系？</h3>
 <p class="field-original">Associations between brain structure-function coupling and non-motor symptom burdens in Parkinson’s disease</p>
 
-<p>比较 196 名帕金森病患者和 60 名对照，未见全局组间差异；部分症状关联在考虑距离后减弱。横断面资料不能说明疾病如何随时间进展。</p>
-<a href="https://www.nature.com/articles/s41531-026-01687-z" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">比较 196 名帕金森病患者和 60 名对照，未见全局组间差异；部分症状关联在考虑距离后减弱。横断面资料不能说明疾病如何随时间进展。</p>
+<div class="field-links"><a data-en="Source" href="https://www.nature.com/articles/s41531-026-01687-z" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-26-51fe170932c6d496" data-en="Daily reading · 2026-12-26">每日解读 · 2026-12-26</a></div>
 </article>
 </section>
 <section data-field-day="2026-12-25"><h2><time datetime="2026-12-25">2026-12-25</time></h2>
-<article class="field-card" id="field-aa18dba4cae2def7" data-topics="translation individualized" data-identity="10.1038/s41467-026-80528-2">
+<article class="field-card" id="field-aa18dba4cae2def7" data-topics="translation individualized" data-kind="合作论文 · 原始研究" data-identity="10.1038/s41467-026-80528-2">
 <p class="field-meta">合作论文 · 原始研究 · 精准环路与临床转化 · 个体化脑网络</p>
 <h3>言语情景记忆：怎样用病灶与刺激证据定位环路？</h3>
 <p class="field-original">A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites</p>
 <p class="field-person">关联 PI：Andreas Horn、Michael D. Fox</p>
-<p>整合 12 个队列、1,247 人，另在外部队列检验。用的是规范连接组，不是每位参与者的个体静息图，也不证明照此选点能改善记忆。</p>
-<a href="https://www.nature.com/articles/s41467-026-80528-2" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">整合 12 个队列、1,247 人，另在外部队列检验。用的是规范连接组，不是每位参与者的个体静息图，也不证明照此选点能改善记忆。</p>
+<div class="field-links"><a data-en="Source" href="https://www.nature.com/articles/s41467-026-80528-2" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-22-e72dafa7a6714972" data-en="Daily reading · 2026-12-22">每日解读 · 2026-12-22</a></div>
 </article>
 </section>
 <section data-field-day="2026-12-24"><h2><time datetime="2026-12-24">2026-12-24</time></h2>
-<article class="field-card" id="field-5a3c6f63aeaeb252" data-topics="development methods" data-identity="10.1038/s41562-026-02581-7">
+<article class="field-card" id="field-5a3c6f63aeaeb252" data-topics="development methods" data-kind="合作论文 · 原始研究" data-identity="10.1038/s41562-026-02581-7">
 <p class="field-meta">合作论文 · 原始研究 · 脑发育与个体差异 · 研究方法与可重复性</p>
 <h3>中国人群脑结构参考图：参照人群为什么重要？</h3>
 <p class="field-original">Population-specific brain charts reveal differences between Chinese and predominantly white participants from Europe, North America and Oceania</p>
 <p class="field-person">关联 PI：崔再续（Zaixu Cui）</p>
-<p>中国样本 43,037 人，欧美大洋洲比较样本 56,339 人。独立样本验证支持匹配参照人群，不代表某套标尺对所有人都更好。</p>
-<a href="https://www.nature.com/articles/s41562-026-02581-7" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">中国样本 43,037 人，欧美大洋洲比较样本 56,339 人。独立样本验证支持匹配参照人群，不代表某套标尺对所有人都更好。</p>
+<div class="field-links"><a data-en="Source" href="https://www.nature.com/articles/s41562-026-02581-7" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-24-d9fba32060af8c6d" data-en="Daily reading · 2026-12-24">每日解读 · 2026-12-24</a></div>
 </article>
-<article class="field-card" id="field-3af19756b73fcd81" data-topics="tpbm" data-identity="society:neurosciences-137">
+<article class="field-card" id="field-3af19756b73fcd81" data-topics="tpbm" data-kind="合作述评 · 法文" data-identity="society:neurosciences-137">
 <p class="field-meta">合作述评 · 法文 · 经颅光刺激</p>
 <h3>红外光照脑：法国神经科学学会的机制述评</h3>
 <p class="field-original">La lumière infrarouge et le cerveau : où en est la photobiomodulation ?</p>
 <p class="field-person">关联 PI：John Mitrofanis</p>
-<p>讨论脑光生物调节与可能机制，属于背景解读，不当作新干预结果。</p>
-<a href="https://www.neurosciences.asso.fr/lalettre/index.php/revue/article/view/137/137" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">讨论脑光生物调节与可能机制，属于背景解读，不当作新干预结果。</p>
+<div class="field-links"><a data-en="Source" href="https://www.neurosciences.asso.fr/lalettre/index.php/revue/article/view/137/137" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-24-78158cc560942ffb" data-en="Daily reading · 2026-12-24">每日解读 · 2026-12-24</a></div>
 </article>
 </section>
 <section data-field-day="2026-12-23"><h2><time datetime="2026-12-23">2026-12-23</time></h2>
-<article class="field-card" id="field-ad73e1dc92ca1040" data-topics="tpbm translation" data-identity="10.1002/alz71968_008643">
+<article class="field-card" id="field-ad73e1dc92ca1040" data-topics="tpbm translation" data-kind="合作论文 · 试验方案" data-identity="10.1002/alz71968_008643">
 <p class="field-meta">合作论文 · 试验方案 · 经颅光刺激 · 精准环路与临床转化</p>
 <h3>LewyLIGHT：路易体痴呆试验怎么做假刺激对照？</h3>
 <p class="field-original">Transcranial Photobiomodulation in Dementia with Lewy Bodies: A Proof-of-concept Sham-controlled Trial</p>
 <p class="field-person">关联 PI：John Mitrofanis</p>
-<p>公开会议摘要和登记说明试验设计；不是干预结果。</p>
-<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13884021/" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">公开会议摘要和登记说明试验设计；不是干预结果。</p>
+<div class="field-links"><a data-en="Source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13884021/" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-20"><h2><time datetime="2026-12-20">2026-12-20</time></h2>
-<article class="field-card" id="field-471cf6b74fcc3a0d" data-topics="tpbm" data-identity="10.1002/lpor.72364">
+<article class="field-card" id="field-471cf6b74fcc3a0d" data-topics="tpbm" data-kind="新引用 · 综述" data-identity="10.1002/lpor.72364">
 <p class="field-meta">新引用 · 综述 · 经颅光刺激</p>
 <h3>单线态氧与脑膜淋巴：先验证机制链的哪一步？</h3>
 <p class="field-original">Direct Laser-Generated Singlet Oxygen Triggers Brain Waste Clearance and Opens New Avenues in Preventive Neurophotonics</p>
 <p class="field-person">关联 PI：周非凡、吴胜男</p>
-<p>综述引用两人参与的 808 nm 小鼠研究（参考文献 63）。1267 nm 机制线索不能直接解释 808 nm 效果；到靶、生成单线态氧和引流变化是三层证据。</p>
-<a href="https://onlinelibrary.wiley.com/doi/10.1002/lpor.72364" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">综述引用两人参与的 808 nm 小鼠研究（参考文献 63）。1267 nm 机制线索不能直接解释 808 nm 效果；到靶、生成单线态氧和引流变化是三层证据。</p>
+<div class="field-links"><a data-en="Source" href="https://onlinelibrary.wiley.com/doi/10.1002/lpor.72364" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-19"><h2><time datetime="2026-12-19">2026-12-19</time></h2>
-<article class="field-card" id="field-f8857355044e9333" data-topics="individualized translation methods" data-identity="10.1016/j.biopsych.2026.12.004">
+<article class="field-card" id="field-f8857355044e9333" data-topics="individualized translation methods" data-kind="合作论文 · 综述" data-identity="10.1016/j.biopsych.2026.12.004">
 <p class="field-meta">合作论文 · 综述 · 个体化脑网络 · 精准环路与临床转化 · 研究方法与可重复性</p>
 <h3>个体化靶点找到了，下一步验证什么？</h3>
 <p class="field-original">Define, Assess, Read Out, Treat (DART): A Staged Framework for Precision Circuit Therapeutics in Psychiatry</p>
 <p class="field-person">关联 PI：Charles Lynch、Evan Gordon、Deanna Greene、Nico Dosenbach、Joshua Siegel</p>
-<p>把找到环路、检验症状关联、确认干预命中及证明临床获益分成四步。期刊 12 月 13 日线上发布；19 日在学术快讯中出现。它不是新疗效试验。</p>
-<a href="https://pubmed.ncbi.nlm.nih.gov/43186718/" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">把找到环路、检验症状关联、确认干预命中及证明临床获益分成四步。期刊 12 月 13 日线上发布；19 日在学术快讯中出现。它不是新疗效试验。</p>
+<div class="field-links"><a data-en="Source" href="https://pubmed.ncbi.nlm.nih.gov/43186718/" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-c27627878699e041" data-topics="tpbm translation" data-identity="10.64898/2026.12.17.26370813">
+<article class="field-card" id="field-c27627878699e041" data-topics="tpbm translation" data-kind="方向相关 · 方案预印本" data-identity="10.64898/2026.12.17.26370813">
 <p class="field-meta">方向相关 · 方案预印本 · 经颅光刺激 · 精准环路与临床转化</p>
 <h3>HIV 相关认知障碍：810 nm 头盔试验怎样做假刺激？</h3>
 <p class="field-original">Transcranial photobiomodulation for HIV-associated neurocognitive disorder: Protocol for a randomized, double-blind, sham-controlled clinical trial</p>
 
-<p>计划纳入60名成人，主动和假刺激两组各治疗6周。设备登记与预印本的 LED 数不同，尚不能判断温感是否匹配；没有疗效结果。</p>
-<a href="https://www.medrxiv.org/content/10.64898/2026.12.17.26370813v1" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">计划纳入60名成人，主动和假刺激两组各治疗6周。设备登记与预印本的 LED 数不同，尚不能判断温感是否匹配；没有疗效结果。</p>
+<div class="field-links"><a data-en="Source" href="https://www.medrxiv.org/content/10.64898/2026.12.17.26370813v1" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-18"><h2><time datetime="2026-12-18">2026-12-18</time></h2>
-<article class="field-card" id="field-46a4f1cf796d7f23" data-topics="tpbm methods" data-identity="10.1186/s41983-026-01313-y">
+<article class="field-card" id="field-46a4f1cf796d7f23" data-topics="tpbm methods" data-kind="新引用 · 荟萃分析" data-identity="10.1186/s41983-026-01313-y">
 <p class="field-meta">新引用 · 荟萃分析 · 经颅光刺激 · 研究方法与可重复性</p>
 <h3>抑郁症光刺激：假刺激对照试验合并后有多大把握？</h3>
 <p class="field-original">Efficacy and safety of transcranial photobiomodulation in major depressive disorder: a systematic review and meta-analysis of randomized controlled trials</p>
 <p class="field-person">关联 PI：Paolo Cassano、Dan Iosifescu</p>
-<p>纳入两人参与的试验。4 项、158 人，合并 Hedges’ g = −0.28（95% CI −0.76 至 0.19）。尚不能确认优于假刺激，也不等于两者等效。</p>
-<a href="https://link.springer.com/article/10.1186/s41983-026-01313-y" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">纳入两人参与的试验。4 项、158 人，合并 Hedges’ g = −0.28（95% CI −0.76 至 0.19）。尚不能确认优于假刺激，也不等于两者等效。</p>
+<div class="field-links"><a data-en="Source" href="https://link.springer.com/article/10.1186/s41983-026-01313-y" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-18-e0d1b6d0d20a77ec" data-en="Daily reading · 2026-12-18">每日解读 · 2026-12-18</a></div>
 </article>
-<article class="field-card" id="field-0442a23bde060982" data-topics="tpbm" data-identity="10.1007/s10103-026-05129-3">
+<article class="field-card" id="field-0442a23bde060982" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1007/s10103-026-05129-3">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Tinos 等｜总光能相同，皮肤的升温也相同吗？</h3>
 <p class="field-original">Surface heating and cooling in ex vivo human skin under 660 nm, 808 nm, and combined irradiation: an exploratory study of associations with skin color</p>
 
-<p>5 位供体的离体腹部皮肤接受三种标称 6 J 的方案。双波长改变了功率和时长；颜色较深的样本往往更热。做假刺激时可借鉴连续测温，不能把腹部皮肤温度套到头皮。</p>
-<a href="https://doi.org/10.1007/s10103-026-05129-3" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">5 位供体的离体腹部皮肤接受三种标称 6 J 的方案。双波长改变了功率和时长；颜色较深的样本往往更热。做假刺激时可借鉴连续测温，不能把腹部皮肤温度套到头皮。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1007/s10103-026-05129-3" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-17"><h2><time datetime="2026-12-17">2026-12-17</time></h2>
-<article class="field-card" id="field-30598f34205febf2" data-topics="tpbm translation" data-identity="nct07997873">
+<article class="field-card" id="field-30598f34205febf2" data-topics="tpbm translation" data-kind="注册资料引用" data-identity="nct07997873">
 <p class="field-meta">注册资料引用 · 经颅光刺激 · 精准环路与临床转化</p>
 <h3>成都轻度认知障碍试验：哪些对照能回答 EEG 调参有没有用？</h3>
 <p class="field-original">A Multi-Arm Trial of Photobiomodulation and Brainwave Music for Mild Cognitive Impairment (MCI)</p>
 <p class="field-person">关联 PI：Agnes Chan</p>
-<p>注册引用她参与的先前 MCI 研究，没有证据表明 Chan 团队参加这次试验。计划 80 人；随机阶段没有单独的固定照光组，不能拆开调参和加音乐的作用。</p>
-<a href="https://clinicaltrials.gov/study/NCT07997873" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">注册引用她参与的先前 MCI 研究，没有证据表明 Chan 团队参加这次试验。计划 80 人；随机阶段没有单独的固定照光组，不能拆开调参和加音乐的作用。</p>
+<div class="field-links"><a data-en="Source" href="https://clinicaltrials.gov/study/NCT07997873" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-15"><h2><time datetime="2026-12-15">2026-12-15</time></h2>
-<article class="field-card" id="field-2578a4d84bc9cb80" data-topics="white-matter gradients" data-identity="10.1371/journal.pbio.3004157">
+<article class="field-card" id="field-2578a4d84bc9cb80" data-topics="white-matter gradients" data-kind="合作论文 · 原始研究" data-identity="10.1371/journal.pbio.3004157">
 <p class="field-meta">合作论文 · 原始研究 · 白质功能 · 脑梯度与连接组学</p>
 <h3>髓鞘微结构怎样影响宏观脑功能连接？</h3>
 <p class="field-original">White matter myelin shapes macroscale functional connectivity along the sensory-association axis</p>
 <p class="field-person">关联 PI：Bratislav Mišić</p>
-<p>用多模态 MRI 构建髓鞘和轴突口径加权的连接组；髓鞘敏感的通信指标与注意和联合网络的 α 频段功能连接关系最突出。群体层面的结构–功能证据，不是直接的白质 BOLD 测量。</p>
-<a href="https://pubmed.ncbi.nlm.nih.gov/43191784/" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">用多模态 MRI 构建髓鞘和轴突口径加权的连接组；髓鞘敏感的通信指标与注意和联合网络的 α 频段功能连接关系最突出。群体层面的结构–功能证据，不是直接的白质 BOLD 测量。</p>
+<div class="field-links"><a data-en="Source" href="https://pubmed.ncbi.nlm.nih.gov/43191784/" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-fec2d01e0bb259b5" data-topics="tpbm" data-identity="nct07992946">
+<article class="field-card" id="field-fec2d01e0bb259b5" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="nct07992946">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>慢性轻型脑外伤试验｜光刺激和认知训练怎样拆开看？</h3>
 <p class="field-original">Using Near-Infrared Light Therapy to Help Veterans and First Responders Heal From Brain Injuries</p>
 
-<p>登记拟纳入 300 人，分照光、照光加电脑训练和假照光；只有到现场接受评估的参与者做两次 MRI；远程参与者不做影像检查。设计可比较在照光基础上加训练的变化，但没有单独训练组来检验两者是否协同。</p>
-<a href="https://clinicaltrials.gov/study/NCT07992946" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">登记拟纳入 300 人，分照光、照光加电脑训练和假照光；只有到现场接受评估的参与者做两次 MRI；远程参与者不做影像检查。设计可比较在照光基础上加训练的变化，但没有单独训练组来检验两者是否协同。</p>
+<div class="field-links"><a data-en="Source" href="https://clinicaltrials.gov/study/NCT07992946" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-ace7be436fba0e38" data-topics="tpbm" data-identity="pmid:43185397">
+<article class="field-card" id="field-ace7be436fba0e38" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="pmid:43185397">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Lim 等｜EEG 网络控制能量是什么量？</h3>
 <p class="field-original">原刊题名待核</p>
 
-<p>会议摘要用脑电估算网络在状态之间转换的难度，报道联合照光和冥想时指标比假刺激低。这里的「能量」来自模型，不是测出来的耗氧或 ATP。</p>
-<a href="https://pubmed.ncbi.nlm.nih.gov/43185397/" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">会议摘要用脑电估算网络在状态之间转换的难度，报道联合照光和冥想时指标比假刺激低。这里的「能量」来自模型，不是测出来的耗氧或 ATP。</p>
+<div class="field-links"><a data-en="Source" href="https://pubmed.ncbi.nlm.nih.gov/43185397/" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-13"><h2><time datetime="2026-12-13">2026-12-13</time></h2>
-<article class="field-card" id="field-250cff853620304a" data-topics="tpbm" data-identity="10.21203/rs.3.rs-11539638/v1">
+<article class="field-card" id="field-250cff853620304a" data-topics="tpbm" data-kind="团队相关 · 预印本" data-identity="10.21203/rs.3.rs-11539638/v1">
 <p class="field-meta">团队相关 · 预印本 · 经颅光刺激</p>
 <h3>Chen、Li 等｜光通量和组织吸收，哪一个更贴近反应？</h3>
 <p class="field-original">原刊题名待核</p>
 <p class="field-person">关联 PI：Ting Li</p>
-<p>Ting Li 团队把脊髓损伤模型的四个波长条件与模拟量对应，组均值分析中吸收的相关高于光通量。独立比较只有四个波长，重复跑模拟不增加条件数；下一步应在同一靶区并列比较两种量。</p>
-<a href="https://doi.org/10.21203/rs.3.rs-11539638/v1" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">Ting Li 团队把脊髓损伤模型的四个波长条件与模拟量对应，组均值分析中吸收的相关高于光通量。独立比较只有四个波长，重复跑模拟不增加条件数；下一步应在同一靶区并列比较两种量。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.21203/rs.3.rs-11539638/v1" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-12"><h2><time datetime="2026-12-12">2026-12-12</time></h2>
-<article class="field-card" id="field-d1ae7e874559ab2b" data-topics="tpbm" data-identity="nct06956404">
+<article class="field-card" id="field-d1ae7e874559ab2b" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="nct06956404">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>老年脑外伤试验｜脑血流和执行功能要一起看</h3>
 <p class="field-original">tPBM in Older Adults With Traumatic Brain Injury</p>
 
-<p>注册拟在 70 人中比较前额 808 nm 连续照光和假照光，主要看 ASL 灌注及执行功能。把两项结果分开判读：ASL 测的是灌注，不是脑引流。</p>
-<a href="https://clinicaltrials.gov/study/NCT06956404" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">注册拟在 70 人中比较前额 808 nm 连续照光和假照光，主要看 ASL 灌注及执行功能。把两项结果分开判读：ASL 测的是灌注，不是脑引流。</p>
+<div class="field-links"><a data-en="Source" href="https://clinicaltrials.gov/study/NCT06956404" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-11"><h2><time datetime="2026-12-11">2026-12-11</time></h2>
-<article class="field-card" id="field-e2601165b7db63b4" data-topics="tpbm" data-identity="10.1007/s12264-026-01760-w">
+<article class="field-card" id="field-e2601165b7db63b4" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1007/s12264-026-01760-w">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>He 等｜学习加快，听皮层网络也变了吗？</h3>
 <p class="field-original">Mid-Infrared Modulation Accelerates Associative Learning via Improved Cortical Network Communication</p>
 
-<p>小鼠中红外实验的摘要同时报告学习加快、听皮层钙响应和网络效率变化。把行为和神经活动记录在同一实验是亮点，下一步才是检验网络变化能否解释学习差别。</p>
-<a href="https://doi.org/10.1007/s12264-026-01760-w" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">小鼠中红外实验的摘要同时报告学习加快、听皮层钙响应和网络效率变化。把行为和神经活动记录在同一实验是亮点，下一步才是检验网络变化能否解释学习差别。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1007/s12264-026-01760-w" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-10"><h2><time datetime="2026-12-10">2026-12-10</time></h2>
-<article class="field-card" id="field-a51125befc85c8b1" data-topics="tpbm" data-identity="https://www.researchsquare.com/article/rs-11671663/v1">
+<article class="field-card" id="field-a51125befc85c8b1" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="https://www.researchsquare.com/article/rs-11671663/v1">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Rashidian Vaziri 等｜标称 1050 nm，样品平面实际收到什么？</h3>
 <p class="field-original">A programmable 1050-nm LED platform for in vitro photobiomodulation: dosimetric characterization and preliminary HUVEC response</p>
 
-<p>孔板平台实测光谱峰 1045 nm。固定驱动电流时，改变距离让辐照度从约 130 降到 8.1 mW/cm²。复现实验应在样品平面测光和温度，不只测 LED 板。</p>
-<a href="https://www.researchsquare.com/article/rs-11671663/v1" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">孔板平台实测光谱峰 1045 nm。固定驱动电流时，改变距离让辐照度从约 130 降到 8.1 mW/cm²。复现实验应在样品平面测光和温度，不只测 LED 板。</p>
+<div class="field-links"><a data-en="Source" href="https://www.researchsquare.com/article/rs-11671663/v1" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-8bbd6afc309f72f3" data-topics="tpbm" data-identity="10.1515/revneuro-2026-0200">
+<article class="field-card" id="field-8bbd6afc309f72f3" data-topics="tpbm" data-kind="新引用 · 综述" data-identity="10.1515/revneuro-2026-0200">
 <p class="field-meta">新引用 · 综述 · 经颅光刺激</p>
 <h3>Semyachkina-Glushkovskaya 等｜脑外伤后的引流，哪些研究真的测过？</h3>
 <p class="field-original">Photobiomodulation of brain drainage for traumatic brain injury</p>
 <p class="field-person">关联 PI：Hanli Liu、Linda Chao、Agnes Chan</p>
-<p>综述把动物脑膜淋巴实验和人体脑外伤、脑电研究放在一起，也引用 Liu、Chao、Chan 相关工作。对照材料时要保留各自读数：睡眠脑电和示踪物引流不是同一指标。</p>
-<a href="https://doi.org/10.1515/revneuro-2026-0200" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">综述把动物脑膜淋巴实验和人体脑外伤、脑电研究放在一起，也引用 Liu、Chao、Chan 相关工作。对照材料时要保留各自读数：睡眠脑电和示踪物引流不是同一指标。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1515/revneuro-2026-0200" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-09"><h2><time datetime="2026-12-09">2026-12-09</time></h2>
-<article class="field-card" id="field-dbdc4eb027f98726" data-topics="tpbm" data-identity="https://www.cogneurosociety.org/poster/?id=430">
+<article class="field-card" id="field-dbdc4eb027f98726" data-topics="tpbm" data-kind="合作论文 · 学术海报" data-identity="https://www.cogneurosociety.org/poster/?id=430">
 <p class="field-meta">合作论文 · 学术海报 · 经颅光刺激</p>
 <h3>Wiedmer 等｜40 Hz 是输入，BOLD 频段比是另一件事</h3>
 <p class="field-original">原刊题名待核</p>
 <p class="field-person">关联 PI：Paolo Cassano</p>
-<p>Cassano 参与的单站点 15 人海报分析报告，高剂量相对假刺激的额中回 BOLD 频段比下降 9.6%（95% 可信区间 −17.3% 至 −0.9%）。下次分析宜同时列出分子、分母和呼吸信号，不把比值当作神经振荡速度。</p>
-<a href="https://www.cogneurosociety.org/poster/?id=430" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">Cassano 参与的单站点 15 人海报分析报告，高剂量相对假刺激的额中回 BOLD 频段比下降 9.6%（95% 可信区间 −17.3% 至 −0.9%）。下次分析宜同时列出分子、分母和呼吸信号，不把比值当作神经振荡速度。</p>
+<div class="field-links"><a data-en="Source" href="https://www.cogneurosociety.org/poster/?id=430" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-08"><h2><time datetime="2026-12-08">2026-12-08</time></h2>
-<article class="field-card" id="field-f726ff49f3f1c01a" data-topics="tpbm" data-identity="nct07978282">
+<article class="field-card" id="field-f726ff49f3f1c01a" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="nct07978282">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>McLean 试验｜按 EEG 选侧后，假刺激怎样跟上？</h3>
 <p class="field-original">A Pilot Trial of Transcranial Photobiomodulation (tPBM) for Bipolar Depression</p>
 
-<p>注册计划纳入 36 名双相 II 型抑郁女性，两组按同一 EEG 规则选侧，考虑疗程中换侧。计划记录分组猜测并计算 Bang 盲法指数；两臂设计检验的是整套策略。</p>
-<a href="https://clinicaltrials.gov/study/NCT07978282" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">注册计划纳入 36 名双相 II 型抑郁女性，两组按同一 EEG 规则选侧，考虑疗程中换侧。计划记录分组猜测并计算 Bang 盲法指数；两臂设计检验的是整套策略。</p>
+<div class="field-links"><a data-en="Source" href="https://clinicaltrials.gov/study/NCT07978282" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-a319c487656687df" data-topics="tpbm" data-identity="10.1117/12.3121892">
+<article class="field-card" id="field-a319c487656687df" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1117/12.3121892">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Zhang、Zhao｜先挑候选布点，再用完整模拟复核</h3>
 <p class="field-original">Toward precision transcranial light stimulation beyond the forehead: an integrated framework for individualized intracranial energy-delivery optimization</p>
 
-<p>20 个人头模型中，先用互易性缩小范围，再用正向蒙特卡洛核对靶区沉积。摘要报告局部搜索用时约从 11.7 分钟降到 3.5 分钟；这是布点计算，不是人体实测。</p>
-<a href="https://doi.org/10.1117/12.3121892" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">20 个人头模型中，先用互易性缩小范围，再用正向蒙特卡洛核对靶区沉积。摘要报告局部搜索用时约从 11.7 分钟降到 3.5 分钟；这是布点计算，不是人体实测。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1117/12.3121892" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-06"><h2><time datetime="2026-12-06">2026-12-06</time></h2>
-<article class="field-card" id="field-703c038cb5c61a16" data-topics="tpbm" data-identity="10.3390/jcm15239425">
+<article class="field-card" id="field-703c038cb5c61a16" data-topics="tpbm" data-kind="新引用 · 综述" data-identity="10.3390/jcm15239425">
 <p class="field-meta">新引用 · 综述 · 经颅光刺激</p>
 <h3>Godaert、Dramé｜帕金森病研究不能只数「显著」几篇</h3>
 <p class="field-original">Efficacy of Photobiomodulation Therapy in Parkinson’s Disease: A Systematic Review</p>
 <p class="field-person">关联 PI：Margaret Naeser、John Mitrofanis</p>
-<p>综述纳入 11 项研究。部位、疗程和对照不同，包含 Naeser、Mitrofanis 相关研究；还需核对有些所谓随机对照其实使用候补设计。比较头部和其他部位前先分开研究设计。</p>
-<a href="https://doi.org/10.3390/jcm15239425" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">综述纳入 11 项研究。部位、疗程和对照不同，包含 Naeser、Mitrofanis 相关研究；还需核对有些所谓随机对照其实使用候补设计。比较头部和其他部位前先分开研究设计。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.3390/jcm15239425" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-73851325c037f73f" data-topics="tpbm" data-identity="https://bcn.iums.ac.ir/article-1-3538-en.html">
+<article class="field-card" id="field-73851325c037f73f" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="https://bcn.iums.ac.ir/article-1-3538-en.html">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Sepahvand｜视网膜刺激、可见光闪烁和经颅近红外分开记</h3>
 <p class="field-original">原刊题名待核</p>
 
-<p>叙述性综述把几类刺激放在同一框架，也引用 Liu、Gonzalez-Lima、Naeser 的工作。实验记录最好分开眼位可见信号、头皮温度和脑电反应，不用相同输入频率来认定机制相同。</p>
-<a href="https://bcn.iums.ac.ir/article-1-3538-en.html" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">叙述性综述把几类刺激放在同一框架，也引用 Liu、Gonzalez-Lima、Naeser 的工作。实验记录最好分开眼位可见信号、头皮温度和脑电反应，不用相同输入频率来认定机制相同。</p>
+<div class="field-links"><a data-en="Source" href="https://bcn.iums.ac.ir/article-1-3538-en.html" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-22cdfd7123699cf4" data-topics="tpbm" data-identity="10.1134/s0012496626600673">
+<article class="field-card" id="field-22cdfd7123699cf4" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1134/s0012496626600673">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Korolev 等｜大鼠术后梳理行为与痛觉可分开变化</h3>
 <p class="field-original">原刊题名待核</p>
 
-<p>摘要报告额叶低强度激光后梳理行为恢复，但外鼻伤害感受没有相应改变。可用来提醒实验者分别设行为、感觉和组织指标。</p>
-<a href="https://doi.org/10.1134/S0012496626600673" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">摘要报告额叶低强度激光后梳理行为恢复，但外鼻伤害感受没有相应改变。可用来提醒实验者分别设行为、感觉和组织指标。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1134/S0012496626600673" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-05"><h2><time datetime="2026-12-05">2026-12-05</time></h2>
-<article class="field-card" id="field-b6196085a872e381" data-topics="tpbm" data-identity="10.1007/s10103-026-05107-9">
+<article class="field-card" id="field-b6196085a872e381" data-topics="tpbm" data-kind="新引用 · 综述" data-identity="10.1007/s10103-026-05107-9">
 <p class="field-meta">新引用 · 综述 · 经颅光刺激</p>
 <h3>Sapalo｜氧化型 CCO 的光谱变化，不是 ATP 的直接读数</h3>
 <p class="field-original">From local oxCCO signals to vascular function: what human photobiomodulation studies actually demonstrate</p>
 <p class="field-person">关联 PI：Hanli Liu、Francisco Gonzalez-Lima、Jean Chen</p>
-<p>综述讨论 Liu、Gonzalez-Lima、Chen 相关工作。若想知道供血或氧化还原哪一个先变，应该预先规定怎样比较起始时间，并加入独立测量。</p>
-<a href="https://doi.org/10.1007/s10103-026-05107-9" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">综述讨论 Liu、Gonzalez-Lima、Chen 相关工作。若想知道供血或氧化还原哪一个先变，应该预先规定怎样比较起始时间，并加入独立测量。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1007/s10103-026-05107-9" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-b7e4669adb5e446f" data-topics="tpbm" data-identity="10.1002/alz71965_002875">
+<article class="field-card" id="field-b7e4669adb5e446f" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1002/alz71965_002875">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Lim、Zomorrodi｜鼻内与经颅联合照光的多模态证据</h3>
 <p class="field-original">原刊题名待核</p>
 
-<p>会议摘要汇述认知、脑电和 fMRI 线索，未把鼻内和经颅给光拆成独立条件。读时先按原始队列分组，再解释不同终点之间的联系。</p>
-<a href="https://doi.org/10.1002/alz71965_002875" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">会议摘要汇述认知、脑电和 fMRI 线索，未把鼻内和经颅给光拆成独立条件。读时先按原始队列分组，再解释不同终点之间的联系。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1002/alz71965_002875" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-04"><h2><time datetime="2026-12-04">2026-12-04</time></h2>
-<article class="field-card" id="field-ae7a76c1b3a8683d" data-topics="tpbm" data-identity="10.1016/j.jneuroim.2026.579142">
+<article class="field-card" id="field-ae7a76c1b3a8683d" data-topics="tpbm" data-kind="新引用 · 综述" data-identity="10.1016/j.jneuroim.2026.579142">
 <p class="field-meta">新引用 · 综述 · 经颅光刺激</p>
 <h3>Maraqah｜MRI 扩散指标和示踪物引流读数不通用</h3>
 <p class="field-original">原刊题名待核</p>
 <p class="field-person">关联 PI：周非凡、吴胜男</p>
-<p>综述引用周非凡、吴胜男参加的 808 nm 小鼠研究。相较颈淋巴结的示踪物信号，人体 DTI-ALPS 是间接扩散指标，不能直接用作流速。</p>
-<a href="https://doi.org/10.1016/j.jneuroim.2026.579142" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">综述引用周非凡、吴胜男参加的 808 nm 小鼠研究。相较颈淋巴结的示踪物信号，人体 DTI-ALPS 是间接扩散指标，不能直接用作流速。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1016/j.jneuroim.2026.579142" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-12-01"><h2><time datetime="2026-12-01">2026-12-01</time></h2>
-<article class="field-card" id="field-715e32af1a007296" data-topics="tpbm" data-identity="10.3390/mi17111243">
+<article class="field-card" id="field-715e32af1a007296" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.3390/mi17111243">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Bastola 等｜体外 CCO 结合事件随波长和氧合改变</h3>
 <p class="field-original">Wavelength- and Oxygen-Dependent Single-Molecule Kinetics of Cytochrome c Interactions with Cytochrome c Oxidase Offer Insights into the Molecular Basis of Photobiomodulation</p>
 
-<p>常氧下 820、905、1064 nm 的短时结合事件占比为 48%、42%、28%，低氧下都约为 7–8%。实验测的是纳米孔中的结合事件，不是人体脑内电子转移或剂量。</p>
-<a href="https://doi.org/10.3390/mi17111243" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">常氧下 820、905、1064 nm 的短时结合事件占比为 48%、42%、28%，低氧下都约为 7–8%。实验测的是纳米孔中的结合事件，不是人体脑内电子转移或剂量。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.3390/mi17111243" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="../library/record.html?id=paper-b803fa5974e1b842" data-en="Library record">文献记录</a></div>
 </article>
-<article class="field-card" id="field-569d7fc45148493f" data-topics="tpbm" data-identity="10.1016/j.expneurol.2026.116088">
+<article class="field-card" id="field-569d7fc45148493f" data-topics="tpbm" data-kind="新引用 · 综述" data-identity="10.1016/j.expneurol.2026.116088">
 <p class="field-meta">新引用 · 综述 · 经颅光刺激</p>
 <h3>Shao 等｜帕金森病的动物机制怎样接到人体？</h3>
 <p class="field-original">Photobiomodulation in Parkinson&#x27;s disease: From pathogenesis to intervention</p>
 <p class="field-person">关联 PI：John Mitrofanis</p>
-<p>综述讨论线粒体、炎症和多巴胺神经元，引用 Mitrofanis 参与、多部位组合照射的人体研究。这样的组合不能单独估算经颅给光的效果。</p>
-<a href="https://doi.org/10.1016/j.expneurol.2026.116088" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">综述讨论线粒体、炎症和多巴胺神经元，引用 Mitrofanis 参与、多部位组合照射的人体研究。这样的组合不能单独估算经颅给光的效果。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1016/j.expneurol.2026.116088" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="../library/record.html?id=paper-3e52168acff8ea0f" data-en="Library record">文献记录</a></div>
 </article>
 </section>
 <section data-field-day="2026-11-30"><h2><time datetime="2026-11-30">2026-11-30</time></h2>
-<article class="field-card" id="field-c3e74a491528de35" data-topics="tpbm" data-identity="10.64898/2026.11.18.767490">
+<article class="field-card" id="field-c3e74a491528de35" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.64898/2026.11.18.767490">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Kang 等｜预测联合试验中的反应，不等于预测对照光的反应</h3>
 <p class="field-original">原刊题名待核</p>
 
-<p>开放标签试验的二次分析纳入 58 人；模型测试 AUC 平均 0.66。数据混合了光刺激、耳迷走神经刺激及联合组，没有假刺激，不能用模型选出最受益于照光的人。</p>
-<a href="https://doi.org/10.64898/2026.11.18.767490" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">开放标签试验的二次分析纳入 58 人；模型测试 AUC 平均 0.66。数据混合了光刺激、耳迷走神经刺激及联合组，没有假刺激，不能用模型选出最受益于照光的人。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.64898/2026.11.18.767490" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-11-29"><h2><time datetime="2026-11-29">2026-11-29</time></h2>
-<article class="field-card" id="field-be5c2eff9a36b474" data-topics="tpbm" data-identity="nct06698809">
+<article class="field-card" id="field-be5c2eff9a36b474" data-topics="tpbm" data-kind="团队相关 · 登记" data-identity="nct06698809">
 <p class="field-meta">团队相关 · 登记 · 经颅光刺激</p>
 <h3>残余嗜睡试点｜灌注变化有没有真、假刺激直接比较？</h3>
 <p class="field-original">Obstructive Sleep Apnea Therapeutic Intervention for REsiDual Sleepiness</p>
 <p class="field-person">关联 PI：Dan Iosifescu</p>
-<p>登记主要终点是主动照光前后 MRI 脑血流变化，机构项目列有 Iosifescu。结果出来后先核对是否报告同一批人真、假照光的直接对比。</p>
-<a href="https://clinicaltrials.gov/study/NCT06698809" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">登记主要终点是主动照光前后 MRI 脑血流变化，机构项目列有 Iosifescu。结果出来后先核对是否报告同一批人真、假照光的直接对比。</p>
+<div class="field-links"><a data-en="Source" href="https://clinicaltrials.gov/study/NCT06698809" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-11-27"><h2><time datetime="2026-11-27">2026-11-27</time></h2>
-<article class="field-card" id="field-ee29f62b8cb834fe" data-topics="tpbm" data-identity="nct07958769">
+<article class="field-card" id="field-ee29f62b8cb834fe" data-topics="tpbm" data-kind="团队相关 · 登记" data-identity="nct07958769">
 <p class="field-meta">团队相关 · 登记 · 经颅光刺激</p>
 <h3>Ting Li 团队试验｜脑电和认知是不是同一时间测？</h3>
 <p class="field-original">Photobiomodulation for Neurodegenerative Diseases</p>
 <p class="field-person">关联 PI：Ting Li</p>
-<p>注册拟纳入 100 人，比较连续 15 天前额照光和零输出假刺激。脑电有第 8 天中期记录，但主要认知量表没有对应的中期测量。</p>
-<a href="https://clinicaltrials.gov/study/NCT07958769" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">注册拟纳入 100 人，比较连续 15 天前额照光和零输出假刺激。脑电有第 8 天中期记录，但主要认知量表没有对应的中期测量。</p>
+<div class="field-links"><a data-en="Source" href="https://clinicaltrials.gov/study/NCT07958769" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-572d7e9a8bdd1c64" data-topics="tpbm" data-identity="10.3389/fphot.2026.2017917">
+<article class="field-card" id="field-572d7e9a8bdd1c64" data-topics="tpbm" data-kind="新引用 · 综述" data-identity="10.3389/fphot.2026.2017917">
 <p class="field-meta">新引用 · 综述 · 经颅光刺激</p>
 <h3>Lairedj 等｜联用优于双假刺激，就算协同吗？</h3>
 <p class="field-original">Integration of transcranial photobiomodulation into combined neuromodulation therapies in Alzheimer disease: the role of mitochondrial dysfunction and neuroinflammation</p>
 <p class="field-person">关联 PI：Linda Chao、Francisco Gonzalez-Lima</p>
-<p>综述讨论 Chao 和 Gonzalez-Lima 的研究。若要检验协同，要让两种干预各有单用组，再和联用、双假刺激一起比较。</p>
-<a href="https://doi.org/10.3389/fphot.2026.2017917" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">综述讨论 Chao 和 Gonzalez-Lima 的研究。若要检验协同，要让两种干预各有单用组，再和联用、双假刺激一起比较。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.3389/fphot.2026.2017917" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-11-17"><h2><time datetime="2026-11-17">2026-11-17</time></h2>
-<article class="field-card" id="field-7d1bea2e37fa6f96" data-topics="tpbm" data-identity="10.1134/s1607672926600338">
+<article class="field-card" id="field-7d1bea2e37fa6f96" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1134/s1607672926600338">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Kotov 等｜什么时候取海马样本更容易看到 GAP-43 差别？</h3>
 <p class="field-original">The Effect of Low-Intensity Laser Irradiation on GAP-43 Expression in the Hippocampus of Rats</p>
 
-<p>635 nm 动物研究的摘要报告第 6 天变化最大。这可当作选取组织时间点的线索，但不把蛋白变化当成记忆结果。</p>
-<a href="https://doi.org/10.1134/S1607672926600338" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">635 nm 动物研究的摘要报告第 6 天变化最大。这可当作选取组织时间点的线索，但不把蛋白变化当成记忆结果。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1134/S1607672926600338" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-11-16"><h2><time datetime="2026-11-16">2026-11-16</time></h2>
-<article class="field-card" id="field-a16f31c6f4c3d161" data-topics="tpbm" data-identity="10.1007/s44164-026-00122-0">
+<article class="field-card" id="field-a16f31c6f4c3d161" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1007/s44164-026-00122-0">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>de Andrade Giraldi 等｜三维细胞球怎样记录氧化损伤</h3>
 <p class="field-original">原刊题名待核</p>
 
-<p>660 nm 后，摘要报告细胞活力、活性氧和细胞形态有变化。三类指标分别记录，也不是验证红光经人颅到达靶组织的实验。</p>
-<a href="https://doi.org/10.1007/s44164-026-00122-0" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">660 nm 后，摘要报告细胞活力、活性氧和细胞形态有变化。三类指标分别记录，也不是验证红光经人颅到达靶组织的实验。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1007/s44164-026-00122-0" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-c5f0ce2f3c82f08a" data-topics="tpbm" data-identity="10.1007/s44164-026-00129-7">
+<article class="field-card" id="field-c5f0ce2f3c82f08a" data-topics="tpbm" data-kind="新引用 · 原始研究" data-identity="10.1007/s44164-026-00129-7">
 <p class="field-meta">新引用 · 原始研究 · 经颅光刺激</p>
 <h3>de Andrade 等｜二维细胞里，活性氧和凋亡要分开记</h3>
 <p class="field-original">原刊题名待核</p>
 <p class="field-person">关联 PI：魏勋斌</p>
-<p>摘要描述红光后氧化应激、凋亡和结构损伤减轻；文献引用魏勋斌参与的小鼠工作。二维培养与经颅动物模型并读时先区分组织层级。</p>
-<a href="https://doi.org/10.1007/s44164-026-00129-7" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">摘要描述红光后氧化应激、凋亡和结构损伤减轻；文献引用魏勋斌参与的小鼠工作。二维培养与经颅动物模型并读时先区分组织层级。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1007/s44164-026-00129-7" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-11-15"><h2><time datetime="2026-11-15">2026-11-15</time></h2>
-<article class="field-card" id="field-3e6e7432c391dcc2" data-topics="tpbm" data-identity="10.1038/s41598-026-79461-7">
+<article class="field-card" id="field-3e6e7432c391dcc2" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1038/s41598-026-79461-7">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Kawai、Kuriyama 等｜测到的组织透光和模拟的人头各占哪一段？</h3>
 <p class="field-original">Experimental characterization of light penetration in animals and human-head simulation for photocatalytic therapy in the brain</p>
 
-<p>作者以动物测量和人头模拟考察透光。模型中组织层的衰减排序依赖所用波长和参数；可以参考它的测量加建模设计，不直接套用透射率。</p>
-<a href="https://doi.org/10.1038/s41598-026-79461-7" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">作者以动物测量和人头模拟考察透光。模型中组织层的衰减排序依赖所用波长和参数；可以参考它的测量加建模设计，不直接套用透射率。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1038/s41598-026-79461-7" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-2b282d1bc1ec17f4" data-topics="tpbm" data-identity="pmid:43027299">
+<article class="field-card" id="field-2b282d1bc1ec17f4" data-topics="tpbm" data-kind="新引用 · 原始研究" data-identity="pmid:43027299">
 <p class="field-meta">新引用 · 原始研究 · 经颅光刺激</p>
 <h3>Sabbir、Hsiao｜CCO 亚基在死后组织和细胞实验里分别回答什么？</h3>
 <p class="field-original">原刊题名待核</p>
 <p class="field-person">关联 PI：魏勋斌、Francisco Gonzalez-Lima</p>
-<p>死后颞叶组织显示不同人群间 MT-CO2 丰度不同；细胞敲低后，808 nm 相关的复合体 IV 呼吸反应减弱。文章引用 Wei 和 Gonzalez-Lima 相关工作；这不是活人照光后的直接测量。</p>
-<a href="https://pubmed.ncbi.nlm.nih.gov/43027299/" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">死后颞叶组织显示不同人群间 MT-CO2 丰度不同；细胞敲低后，808 nm 相关的复合体 IV 呼吸反应减弱。文章引用 Wei 和 Gonzalez-Lima 相关工作；这不是活人照光后的直接测量。</p>
+<div class="field-links"><a data-en="Source" href="https://pubmed.ncbi.nlm.nih.gov/43027299/" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-11-14"><h2><time datetime="2026-11-14">2026-11-14</time></h2>
-<article class="field-card" id="field-7ec09c504821e71b" data-topics="tpbm" data-identity="10.1177/25785478261508034">
+<article class="field-card" id="field-7ec09c504821e71b" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1177/25785478261508034">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Gois 等｜帕金森病鼻内和经腭照光怎样比较？</h3>
 <p class="field-original">Intranasal Photobiomodulation as a Potential Treatment for Parkinson’s Disease: A Randomized Placebo-Controlled Pilot Study</p>
 
-<p>48 人随机、40 人完成四臂试点。摘要主要报告鼻内组量表变化；先看有无针对假刺激的组间效应和脱落处理，再读结论。</p>
-<a href="https://doi.org/10.1177/25785478261508034" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">48 人随机、40 人完成四臂试点。摘要主要报告鼻内组量表变化；先看有无针对假刺激的组间效应和脱落处理，再读结论。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1177/25785478261508034" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-62cb0ec542f8f609" data-topics="tpbm" data-identity="https://www.sciencedirect.com/science/article/pii/s1011134426002307">
+<article class="field-card" id="field-62cb0ec542f8f609" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="https://www.sciencedirect.com/science/article/pii/s1011134426002307">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Kazmi 等｜模拟微重力下，行为和线粒体读数同步变化吗？</h3>
 <p class="field-original">原刊题名待核</p>
 
-<p>后肢卸载小鼠研究中，照光组的行为和前额叶能量、炎症指标并行变化。摘要未列独立假照光臂，不能确定哪项生物变化解释行为。</p>
-<a href="https://www.sciencedirect.com/science/article/pii/S1011134426002307" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">后肢卸载小鼠研究中，照光组的行为和前额叶能量、炎症指标并行变化。摘要未列独立假照光臂，不能确定哪项生物变化解释行为。</p>
+<div class="field-links"><a data-en="Source" href="https://www.sciencedirect.com/science/article/pii/S1011134426002307" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-a31935a3a14f03ae" data-topics="tpbm" data-identity="10.2147/ndt.s639235">
+<article class="field-card" id="field-a31935a3a14f03ae" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.2147/ndt.s639235">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Hou 等｜抑郁症线粒体质量控制：从综述挑指标，不当作验证</h3>
 <p class="field-original">原刊题名待核</p>
 
-<p>文章综述细胞凋亡和线粒体质量控制，也讨论光刺激的可能作用。可据此选择候选读数，不能据综述确定人体治疗机制。</p>
-<a href="https://doi.org/10.2147/NDT.S639235" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">文章综述细胞凋亡和线粒体质量控制，也讨论光刺激的可能作用。可据此选择候选读数，不能据综述确定人体治疗机制。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.2147/NDT.S639235" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
-<article class="field-card" id="field-00afda45e1c34bcd" data-topics="tpbm" data-identity="10.3389/fimmu.2026.1952810">
+<article class="field-card" id="field-00afda45e1c34bcd" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.3389/fimmu.2026.1952810">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Tang 等｜小胶质细胞的代谢和吞噬是两项读数</h3>
 <p class="field-original">原刊题名待核</p>
 
-<p>综述讨论 APP/PS1 动物实验中的氧化磷酸化、糖酵解及 Aβ 吞噬。把代谢和免疫分别列为待检验环节，综述不增加新实验。</p>
-<a href="https://doi.org/10.3389/fimmu.2026.1952810" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">综述讨论 APP/PS1 动物实验中的氧化磷酸化、糖酵解及 Aβ 吞噬。把代谢和免疫分别列为待检验环节，综述不增加新实验。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.3389/fimmu.2026.1952810" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-11-12"><h2><time datetime="2026-11-12">2026-11-12</time></h2>
-<article class="field-card" id="field-f990d2b37f6c6519" data-topics="tpbm" data-identity="10.1021/acsnano.6c14220">
+<article class="field-card" id="field-f990d2b37f6c6519" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1021/acsnano.6c14220">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Yin 等｜近红外造成的光化学、光热和光电效应不能混算</h3>
 <p class="field-original">Near-Infrared Neuromodulation: Principles, Nanotechnology-Enabled Platforms, and Emerging Biomedical Frontiers</p>
 
-<p>综述介绍多类换能路线及反馈记录，可作为选择对照的地图。纳米材料介导的干预和常规无创经颅照光不是同一种给光方式。</p>
-<a href="https://doi.org/10.1021/acsnano.6c14220" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">综述介绍多类换能路线及反馈记录，可作为选择对照的地图。纳米材料介导的干预和常规无创经颅照光不是同一种给光方式。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1021/acsnano.6c14220" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-11-11"><h2><time datetime="2026-11-11">2026-11-11</time></h2>
-<article class="field-card" id="field-ea2775fbff02bc99" data-topics="tpbm" data-identity="10.1364/boe.612014">
+<article class="field-card" id="field-ea2775fbff02bc99" data-topics="tpbm" data-kind="合作论文 · 方法研究" data-identity="10.1364/boe.612014">
 <p class="field-meta">合作论文 · 方法研究 · 经颅光刺激</p>
 <h3>Tavakoli、Liu｜宽带近红外能把血红蛋白和 CCO 分开估吗？</h3>
 <p class="field-original">原刊题名待核</p>
 <p class="field-person">关联 PI：Hanli Liu</p>
-<p>方法论文把绝对定量用于模拟和健康人前额测量。读方法优先看参数是否能分别识别，以及散射假设和独立参照会怎样改变估值。</p>
-<a href="https://doi.org/10.1364/BOE.612014" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">方法论文把绝对定量用于模拟和健康人前额测量。读方法优先看参数是否能分别识别，以及散射假设和独立参照会怎样改变估值。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1364/BOE.612014" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 <section data-field-day="2026-11-07"><h2><time datetime="2026-11-07">2026-11-07</time></h2>
-<article class="field-card" id="field-7ea3d6ab081abc5e" data-topics="tpbm" data-identity="10.14336/ad.2026.11026">
+<article class="field-card" id="field-7ea3d6ab081abc5e" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.14336/ad.2026.11026">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Zhang 等｜闭环认知调控中，光刺激还是候选干预</h3>
 <p class="field-original">Toward Closed-Loop Cognitive Modulation in Alzheimer&#x27;s Disease: BCI-Relevant Evidence and a Translational Roadmap.</p>
 
-<p>路线综述提出把多模态状态监测与刺激接起来。阅读时分开问三个问题：能否稳定读出状态，能否按状态触发，改变状态是否改善认知。</p>
-<a href="https://doi.org/10.14336/AD.2026.11026" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">路线综述提出把多模态状态监测与刺激接起来。阅读时分开问三个问题：能否稳定读出状态，能否按状态触发，改变状态是否改善认知。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.14336/AD.2026.11026" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="../library/record.html?id=paper-7ea3d6ab081abc5e" data-en="Library record">文献记录</a></div>
 </article>
-<article class="field-card" id="field-8773326fe829a79e" data-topics="tpbm" data-identity="10.31083/jin50308">
+<article class="field-card" id="field-8773326fe829a79e" data-topics="tpbm" data-kind="新引用 · 综述" data-identity="10.31083/jin50308">
 <p class="field-meta">新引用 · 综述 · 经颅光刺激</p>
 <h3>Jiang 等｜类淋巴综述里的照光证据来自哪些模型？</h3>
 <p class="field-original">The Glymphatic System: From Basic Research Advances to Non-Invasive Brain Stimulation Applications-A Narrative Review</p>
 <p class="field-person">关联 PI：Hanli Liu、Margaret Naeser</p>
-<p>叙述综述引用 Liu 的人体氧合、代谢研究和 Naeser 的病例。动物清除、人体光谱和病例结局三个层级不能互相代用。</p>
-<a href="https://doi.org/10.31083/JIN50308" target="_blank" rel="noopener noreferrer">查看原始来源</a>
+<p class="field-summary" lang="zh">叙述综述引用 Liu 的人体氧合、代谢研究和 Naeser 的病例。动物清除、人体光谱和病例结局三个层级不能互相代用。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.31083/JIN50308" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
 </div>

@@ -4,7 +4,7 @@ subtitle: "查找关注的课题组新作、重要合作与引用进展"
 toc: false
 ---
 
-按动态日期（北京时间）倒序。发表日期与首次收录不同时，在条目里分别注明。同一研究可归入多个方向，但只保留一条；重点研读另见[每日推荐](daily.qmd)。
+按动态日期（北京时间）排列，论文发表时间见原始来源。精读请看[每日推荐](daily.qmd)。
 
 ```{=html}
 <style>
@@ -21,6 +21,25 @@ toc: false
 .field-meta, .field-person, .field-original { color: var(--bs-secondary-color); }
 .field-card a { display: inline-block; margin-top: .28rem; }
 .field-card[hidden], [data-field-day][hidden], .field-filters[hidden] { display: none !important; }
+
+.field-controls label:first-child { flex: 1 1 15rem; }
+.field-controls :is(input,select,button) { width:100%; min-width:0; height:2.8rem; }
+.field-controls button { width:auto; }
+.field-controls select { max-width:100%; }
+.field-chips button { font-size:.9rem; }
+.field-filters button[aria-pressed=true] { background:#155bbe; }
+.field-links { display:flex; gap:.4rem 1rem; flex-wrap:wrap; align-items:baseline; font-size:.9rem; }
+.field-links button { background:none; color:var(--bs-link-color); border:none; padding:.4rem 0; }
+.field-card { scroll-margin-top:7rem; }
+.field-card:target { border-color:var(--bs-link-color); }
+.field-card h3 { font-size:1.18rem; line-height:1.45; }
+.field-meta,.field-person,.field-original,#field-status {font-size:.9rem;}
+@media(max-width:600px){
+.field-controls label { width:100%; min-width:0; }
+.field-chips { gap:.35rem; }
+.field-chips button { padding:.4rem .52rem; }
+.field-card {padding:.85rem;}
+}
 </style>
 ```
 
@@ -29,5 +48,5 @@ toc: false
 [2026 年 11 月至 12 月：经颅光刺激往期导读](issues/2026-12-20-pi-reading-archive.qmd)
 
 ```{=html}
-<script type="module" src="../assets/pi-field-updates.mjs"></script>
+<script type="module" src="../assets/pi-field-updates.mjs?v=2"></script>
 ```
