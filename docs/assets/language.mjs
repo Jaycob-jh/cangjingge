@@ -195,6 +195,12 @@ fMRI 脑网络|fMRI and brain networks
 光刺激证据|Evidence search
 论文笔记|Paper notes
 每日推荐|Daily recommendations
+公众号文献|WeChat articles
+神经调控与光刺激|Neuromodulation and light stimulation
+在其他栏目检索|Search other sections
+用相同关键词查|Also search
+搜索题名或主题|Search by title or topic
+正在读取目录…|Loading articles…
 按推送日期读论文|Browse by send date
 筛选每日推荐|Filter daily recommendations
 题名、作者、DOI 或研究问题|Title, author, DOI or research question
@@ -1267,7 +1273,7 @@ const page=location.pathname.slice(root.pathname.length).replace(/index\.html$/,
 const questionList=page==='notes/questions.html';
 const guide=questionList||/^research\/(?:$|(?:topic-[^/]+|history[^/]*|personalized-networks|tpbm|eeg-cognition|tpbm-questions)\.html$)/.test(page);
 let guideLabels,evidenceLabels;
-const landing=guide||['','library/','library/record.html','notes/','notes/questions.html','notes/daily.html','research/','research/tpbm.html','research/ask.html','research/tpbm-parameters.html','research/tpbm-compare.html','research/reading-intake.html','people/','publications/','join/'].includes(page);
+const landing=guide||['','library/','library/wechat.html','library/record.html','notes/','notes/questions.html','notes/daily.html','research/','research/tpbm.html','research/ask.html','research/tpbm-parameters.html','research/tpbm-compare.html','research/reading-intake.html','people/','publications/','join/'].includes(page);
 const sourceLang=document.documentElement.lang||'zh';
 const originalTitle=document.title;
 const originals=new WeakMap();
@@ -1592,6 +1598,7 @@ if(page==='research/'){
  panel.className='guide-finder';panel.translate=false;
  const input=document.createElement('input');
  input.type='search';input.className='form-control';input.id='guide-keyword';
+ input.value=new URLSearchParams(location.search).get('keyword')||'';
  const label=document.createElement('label');label.htmlFor=input.id;
  const status=document.createElement('small');status.setAttribute('role','status');
  const list=document.createElement('ol');
@@ -1639,7 +1646,13 @@ if(page==='research/'){
      if(seq===sequence)status.textContent=en?'Please retry or browse below.':'请重试，或直接浏览下方专题。';
    }
  }
- input.addEventListener('input',search);
+ input.addEventListener('input',()=>{
+   const url=new URL(location.href);
+   if(input.value.trim())url.searchParams.set('keyword',input.value.trim());
+   else url.searchParams.delete('keyword');
+   history.replaceState(null,'',url);
+   search();
+ });
  document.addEventListener('cangjingge:language',search);
  search();
 }

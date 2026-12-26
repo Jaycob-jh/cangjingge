@@ -3,6 +3,8 @@ import {structured,publicationYear} from './search-intent.mjs';
 import {loadCatalog} from './citations.mjs?v=20261222-copy';
 import {buildSearchIndex,parseQuery,matchesQuery,fold,stripHtml} from './catalog-search.mjs';
 
+import {normalize,readingQuery} from './reading-query.mjs';
+
 const root=new URL('../',import.meta.url);
 const en=()=>document.documentElement.dataset.ui==='en';
 const tr=(zh,eng)=>en()?eng:zh;
@@ -118,12 +120,15 @@ function render(){
     ['打开论文录入助手','Paper intake','research/reading-intake.html'],
     ['切换深色/浅色模式','Toggle dark / light mode',()=>document.querySelector('.quarto-color-scheme-toggle')?.click()],
     ['切换中英文','Switch language',()=>document.querySelector('.lang-switch [lang='+(en()?'zh':'en')+']')?.click()],
+    ['公众号文献','WeChat articles','library/wechat.html'],
     ['每日推荐','Daily recommendations','notes/daily.html'],
     ['研究专题','Research topics','research/']
   ])if(match(zh+' '+eng))add(tr('操作','Action'),tr(zh,eng),action);
   if(q&&archive){
-    for(const [name,path] of archive.topics.filter(t=>match(t.join(' ').replaceAll('-',' ')+' '+(topicName(t[1])||''))).slice(0,4))add(tr('专题','Topic'),tr(name,topicName(path)||name),path);
-    for(const [title,eng,path] of archive.entries.filter(t=>match(t[3])).slice(0,4))add(tr('推荐','Daily')+' '+path.split('=')[1].slice(5,10),tr(title,eng),path);
+    const matchesText=readingQuery(q);
+    const topics=archive.topics.filter(([title,path])=>matchesText(normalize(title+' '+(topicName(path)||''))));
+    for(const [name,path] of topics.slice(0,4))add(tr('专题','Topic'),tr(name,topicName(path)||name),path);
+    for(const [title,eng,path] of archive.entries.filter(([title,eng,,keys])=>matchesText(normalize([title,eng,keys].join(' ')))).slice(0,4))add(tr('推荐','Daily')+' '+path.split('=')[1].slice(5,10),tr(title,eng),path);
   }
   if(q&&library){
     const parsed=parseQuery(q);
@@ -151,9 +156,11 @@ touchButton.textContent='快速检索 · '+shortcut;
 touchButton.className='command-mobile';
 touchButton.onclick=open;
 document.querySelector('#navbarCollapse')?.prepend(touchButton);
-input.oninput=render;
+input.oninput=event=>{if(!event.isComposing)render()};
+input.oncompositionend=render;
 dialog.onkeydown=e=>{
  if(e.isComposing)return;
+ if(e.key==='Escape'){e.preventDefault();dialog.close();return;}
  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();highlight(active+(e.key==='ArrowDown'?1:-1))}
  if(e.key==='Enter'&&e.target===input){e.preventDefault();execute(active)}
 };

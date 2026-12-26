@@ -43,3 +43,66 @@
 .catalog-external p{font-size:.9rem;margin:.65rem 0;color:#526477}
 .catalog-external nav{display:flex;gap:10px;flex-wrap:wrap}
 .catalog-external a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .85rem;border:1px solid #bdcfe5;border-radius:7px;background:#fff;text-decoration:none;color:#254878}
+
+.catalog-cross-search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  align-items: center;
+  font-size: .9rem;
+  margin-block: .6rem;
+}
+.catalog-cross-search a { padding-block: .3rem; }
+@media (max-width: 540px) {
+  .catalog-cross-search span { flex-basis: 100%; }
+}
+
+.catalog-filter-toggle {display:none}
+@media(max-width: 640px) {
+  #catalog-browser .catalog-filter-toggle {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:transparent;
+    color:inherit;
+    border:0;
+    grid-column:1/-1;
+    min-height:42px;
+    padding:0;
+    font-size:.92rem;
+    font-weight:600;
+  }
+  .catalog-filter-toggle::after {
+    content:'';
+    width:.52rem;
+    height:.52rem;
+    border:solid currentColor;
+    border-width:0 1.5px 1.5px 0;
+    transform:rotate(45deg);
+    margin-right:.4rem;
+  }
+  .catalog-filter-toggle[aria-expanded=true]::after {transform:rotate(225deg)}
+  #catalog-browser .catalog-filter-toggle[aria-expanded=false] ~ label {display:none}
+  #catalog-browser .zk-catalog-controls {gap:.35rem;margin-block:.6rem}
+  #catalog-browser .catalog-cross-search {gap:.1rem .8rem}
+}
+
+#catalog-browser .catalog-saved-actions {grid-column:1/-1; margin:0;}
+@media(max-width:640px) {
+  #catalog-browser .zk-catalog-controls {padding:.7rem .85rem 0}
+  #catalog-browser .catalog-filter-toggle[aria-expanded=true] ~ label:last-child {margin-bottom:.8rem}
+  #catalog-browser .catalog-cross-search {margin-block:.2rem}
+  #catalog-browser .catalog-cross-search span {display:none}
+  #catalog-browser .catalog-cross-search a {padding-block:.5rem}
+  #catalog-browser .catalog-external, #catalog-browser .catalog-help {
+    margin:0;
+    padding:.5rem 0;
+    border:none;
+    background:transparent;
+    font-size:.9rem;
+  }
+  #catalog-browser .catalog-saved-actions button {font-size:.82rem;padding:.4rem .55rem;min-height:40px}
+  #catalog-browser .zk-catalog-status {margin:.5rem 0}
+  #catalog-browser .zk-catalog-pagination-top {margin:.5rem 0}
+  body:has(#catalog-browser) #title-block-header .subtitle {display:none}
+}

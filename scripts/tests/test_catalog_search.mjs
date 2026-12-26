@@ -67,7 +67,8 @@ for (const item of catalog.records.filter((item) => /pubmed\.ncbi\.nlm\.nih\.gov
 }
 
 for (const item of catalog.records.filter(record => record.pmid)) {
-  const matches = [...catalogIndex].filter(([, entry]) => matchesQuery(entry, parseQuery('PMID: '+item.pmid)));
+  const query = parseQuery('PMID: '+item.pmid);
+  const matches = [...catalogIndex].filter(([, entry]) => matchesQuery(entry, query));
   assert.deepEqual(matches.map(([id]) => id), [item.id]);
 }
 console.log("catalog search identity tests passed");

@@ -292,3 +292,22 @@ html[data-ui=en] .atlas-home .atlas-kicker {letter-spacing:.18em}
 
 
 body:has(.atlas-home) .atlas-scene .brain-stage a.target-pin:is(:focus-visible,:hover){color:#061c35!important;background:#83f5e8!important}
+
+.atlas-home .home-samples[hidden] { display:none!important; }
+.atlas-home .home-alternatives:not([hidden]) {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:4px 16px;
+  font-size:14px;
+  color:var(--aqua);
+}
+.atlas-home .home-alternatives a {color:#d2e7ff!important; padding-block:5px;}
+.atlas-home .home-alternatives a:hover {text-decoration:underline;}
+.atlas-home .intent-bar small {color:#ffdaac; overflow-wrap:anywhere;}
+@media(max-width:540px) {
+  .atlas-home .home-alternatives span {flex-basis:100%;}
+}
+
+/* The search bar already has a focus ring around the input and submit button. */
+.atlas-home #home-search .home-entry:focus-within input:focus {outline:none!important;box-shadow:none!important}

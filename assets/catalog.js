@@ -282,14 +282,51 @@
       if(item)parameterIds.set(id,new URL(item.href,scriptURL).searchParams.get('f_paper'));
     }
     let requestNo=0;
+    const grid=browser.querySelector('.zk-catalog-controls');
+    const shortcuts=browser.querySelector('.zk-shortcuts');
+    const help=browser.querySelector('.catalog-help');
+    const narrow=matchMedia('(max-width:640px)');
+    const placeShortcuts=()=>{
+      if(narrow.matches)help.append(shortcuts);
+      else help.before(shortcuts);
+    };
+    narrow.addEventListener('change',placeShortcuts);
+    placeShortcuts();
+    if(location.hash===encodeURI('#经颅光刺激'))help.open=true;
+    const toggle=node('button',undefined,'catalog-filter-toggle');
+    toggle.type='button';
+    toggle.setAttribute('aria-expanded','false');
+    toggle.setAttribute('aria-controls',[...grid.querySelectorAll('select')].map(select=>select.id).join(' '));
+    grid.querySelector('label').after(toggle);
+    const updateToggle=()=>{
+      const open=toggle.getAttribute('aria-expanded')==='true';
+      const english=document.documentElement.dataset.ui==='en';
+      const count=[...grid.querySelectorAll('select')].filter(select=>select.value && select.value!=='year').length;
+      const label=open?(english?'Hide filters':'收起筛选'):(english?'Filters and sort':'筛选与排序');
+      toggle.textContent=count?label+' ('+count+')':label;
+    };
+    toggle.translate=false;
+    toggle.onclick=()=>{
+      toggle.setAttribute('aria-expanded',String(toggle.getAttribute('aria-expanded')!=='true'));
+      updateToggle();
+    };
+    document.addEventListener('cangjingge:language',updateToggle);
     const searchable = buildSearchIndex(catalog.records);
     for (const r of catalog.records) {
       const entry = searchable.get(r.id);
-      const labels = [...r.topics.map(topicName), ...(reading.cardCategories?.[r.id] || [])];
+      const labels = reading.cardCategories?.[r.id] || [];
       entry.text += ' ' + labels.join(' ').normalize('NFKC').toLowerCase();
     }
     const render = async ({focusResult = false, focusFilter = false, focusQuery = false} = {}) => {
+      updateToggle();
       updatePublicSearch(get('query').value);
+      const keywords=get('query').value.trim();
+      for(const link of browser.querySelectorAll('[data-search-in]')){
+        link.classList.add('no-external');
+        const path=link.getAttribute('href').split('?')[0];
+        const search=new URLSearchParams({[link.dataset.searchIn]:keywords});
+        link.setAttribute('href',keywords?path+'?'+search:path);
+      }
       const selectedTopic = get("subtopic").value || get("topic").value;
       if (viewTitle) {
         const collection = get("collection").value;

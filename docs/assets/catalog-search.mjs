@@ -1,4 +1,5 @@
 import {publicationYear,electrode} from './search-intent.mjs';
+import {normalize,readingQuery,splitKeywords} from './reading-query.mjs';
 // Search helpers for the public bibliography. Identifiers are matched exactly;
 // title, author and journal terms remain substring-searchable.
 
@@ -68,16 +69,17 @@ export const identityText = record => fold([
 
 // Match the vocabulary used by the public topic labels. Keep identifiers literal.
 export function catalogTerms(text) {
-  return fold(text)
+  return splitKeywords(normalize(text).replace(/脑电图/g,'脑电'))
     .replace(/经颅光(?:生物调节|生物调控|刺激)|\bt[- ]?pbm\b|\btranscranial photo[- ]?biomodulation\b/g,' tpbm ')
     .replace(/经颅磁刺激|\btms\b|\btranscranial magnetic stimulation\b/g,' 经颅磁刺激 ')
     .replace(/经颅电刺激|\btranscranial electrical stimulation\b|\btes\b/g,' 经颅电刺激 ')
     .replace(/经颅直流电刺激/g,' tdcs ').replace(/经颅交流电刺激/g,' tacs ')
-    .replace(/右侧?前额叶/g,' right prefrontal ').replace(/左侧?前额叶/g,' left prefrontal ')
-    .replace(/前额叶/g,' prefrontal ').replace(/脑电图/g,' eeg ')
+    .replace(/右侧?\s*前额叶/g,' right prefrontal ').replace(/左侧?\s*前额叶/g,' left prefrontal ')
+    .replace(/前额叶/g,' prefrontal ')
     .replace(/[，、,；;]+/g,' ').trim().split(/\s+/).filter(Boolean);
 }
 
+const exactTerm = term => term.startsWith('paper-') || publicationYear(term) || electrode.test(term);
 export const parseQuery = value => {
   const raw = fold(value).trim();
   const dois = [...raw.matchAll(DOI_TOKEN_RE)]
@@ -98,16 +100,20 @@ export const parseQuery = value => {
   }
   return {
     textTerms: [...new Set(textTerms)],
+    matchText: textTerms.length ? readingQuery(textTerms.filter(term=>!exactTerm(term)).join(' ')) : null,
     dois: [...new Set(dois)],
     pmids: [...new Set(pmids)]
   };
 };
 
+// A collection label can list several interventions or diagnoses. Only use a
+// single unambiguous modality as keyword evidence. Full labels stay in filters.
+const modalities = {'02.04':'tpbm', '02.02':'经颅磁刺激', '02.03':'经颅电刺激'};
 export const buildSearchIndex = records => new Map(records.map(record => [
   record.id,
   {
     id:fold(record.id),year:String(record.year),title:fold(record.title),
-    text: identityText(record) + ' ' + (record.topics||[]).map(t=>({'02.04':'tpbm','02.02':'经颅磁刺激','02.03':'经颅电刺激'})[t]||'').join(' '),
+    text: normalize([identityText(record), ...(record.topics||[]).map(id=>modalities[id])].join(' ')),
     dois: new Set(record.doi ? [normalizeDoi(record.doi)] : []),
     pmids: new Set([
       ...extractPubmedIds(record.url),
@@ -121,7 +127,12 @@ export const matchesQuery = (entry, parsedQuery) => {
   const query = typeof parsedQuery === "string" ? parseQuery(parsedQuery) : parsedQuery;
   return query.dois.every(doi => entry.dois.has(doi)) &&
     query.pmids.every(pmid => entry.pmids.has(pmid)) &&
-    query.textTerms.every(term => term.startsWith('paper-')?entry.id===term:publicationYear(term)?entry.year===term:electrode.test(term)?new RegExp('(?:^|[^a-z0-9])'+term+'(?![a-z0-9])','i').test(entry.title):entry.text.includes(term));
+    query.textTerms.every(term => {
+      if(term.startsWith('paper-'))return entry.id===term;
+      if(publicationYear(term))return entry.year===term;
+      if(electrode.test(term))return new RegExp('(?:^|[^a-z0-9])'+term+'(?![a-z0-9])','i').test(entry.title);
+      return true;
+    }) && (!query.matchText || query.matchText(entry.text));
 };
 
 export {structured} from './search-intent.mjs';
