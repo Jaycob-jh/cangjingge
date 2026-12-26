@@ -40,3 +40,40 @@ test('real phase and arm identifiers restore in the parameter comparison',()=>{
   assert.deepEqual(restored.map(r=>r.key),keys);
   assert(!restored[2].entries.some(e=>e.field==='Irradiance_mW_cm2'&&+e.value===50));
 });
+
+import {tasks,taskSource,taskMatches,regionGuides} from '../../assets/brain-tasks.mjs';
+test('task associations have real readouts, cards, public locators and reported stimulation rows',()=>{
+  const read=file=>JSON.parse(readFileSync(new URL('../../assets/tpbm-'+file+'.json',import.meta.url)));
+  const cards=new Map(read('studies').studies.map(s=>[s.id,s]));
+  const index=composeCourseIndex(read('parameters'),read('course-arms'));
+  const codes=[1,2,3,4,5,6,7,11,12,13,14,15,16,17];
+  const rows=codes.flatMap(code=>findRows(index,code));
+  for(const task of tasks){
+    const matched=taskMatches(cards,task,rows);
+    assert.deepEqual(new Set(matched.map(r=>r.paper.card)),new Set(Object.keys(task.refs)));
+    for(const row of matched){
+      assert(cards.get(row.paper.card).fields.readout?.value);
+      assert.match(taskSource(cards,task,row.paper).url,/^https:\/\//);
+    }
+  }
+  const nback=tasks.find(t=>t.id==='nback');
+  assert.equal(taskMatches(cards,nback,findRows(index,11)).length,0);
+  assert.equal(new Set(taskMatches(cards,nback,findRows(index,1)).map(r=>r.paper.id)).size,2);
+  const pvt=tasks.find(t=>t.id==='pvt');
+  const vigilance=taskMatches(cards,pvt,findRows(index,11));
+  assert(vigilance.length>0&&vigilance.every(r=>r.kind==='scalp'));
+  assert.equal(taskMatches(new Map(),pvt,rows).length,0);
+});
+test('anatomy links preserve laterality and split the precentral and postcentral gyri',()=>{
+  const urls=[];
+  for(let i=1;i<=7;i++)for(const side of [0,10]){
+    const guides=regionGuides(i+side);
+    assert.equal(guides.length,i===2?2:1);
+    for(const g of guides){
+      assert.equal(new URL(g.url).origin,'https://inneranatomy.com');
+      assert(g.url.endsWith(side?'/rh':'/lh'));urls.push(g.url);
+    }
+  }
+  assert.equal(new Set(urls).size,16);
+  assert.deepEqual(regionGuides(0),[]);
+});

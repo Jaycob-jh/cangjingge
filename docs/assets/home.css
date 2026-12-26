@@ -209,3 +209,26 @@ body:not(.quarto-dark) .brain-stage img {filter:invert(1) hue-rotate(180deg) sat
 .brain-actions {display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:flex-end}
 .brain-actions a {font-weight:600;padding:7px}
 @media(min-width:601px){.brain-actions {flex-flow:column nowrap;align-items:end}}
+
+/* Keep optional external anatomy tools out of the primary search route. */
+#brain-results .brain-related,.brain-learn-links {display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+#brain-results .brain-related {font-size:14px;padding:6px 0}
+#brain-results .brain-related button {border:none;padding:4px 6px;min-height:34px}
+#brain-results .brain-related button[aria-pressed=true] {text-decoration:underline;text-underline-offset:4px}
+#brain-results .brain-learn {padding:6px 0 13px;font-size:14px;color:var(--cj-muted)}
+#brain-results .brain-learn summary {cursor:pointer;width:fit-content;color:var(--cj-accent);padding:5px 0;font-weight:550}
+#brain-results .brain-learn-links {margin:6px 0 4px}
+#brain-results .brain-learn-links a {padding:6px 0}
+#brain-results .brain-learn small {font-size:13px}
+#brain-results .brain-readout {font-size:15px;line-height:1.7}
+#brain-results .brain-cue {color:var(--cj-ink);margin-bottom:3px}
+#brain-results .brain-cue+p {margin-top:4px}
+#brain-results .brain-cite .brain-locate {background:var(--cj-tint)}
+.atlas-scene #brain-region {min-width:0;max-width:15em}
+@media(max-width:650px){
+  .atlas-scene #brain-region {max-width:calc(100% - 55px)}
+  #brain-results .brain-related strong {flex-basis:100%}
+  #brain-results .brain-related button {min-height:40px}
+  #brain-results .brain-learn-links {align-items:flex-start;flex-direction:column}
+  #brain-results .brain-learn-links a {display:flex;align-items:center;min-height:40px}
+}

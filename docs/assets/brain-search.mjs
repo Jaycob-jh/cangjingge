@@ -1,3 +1,4 @@
+import {tasks,taskSource,taskMatches,regionGuides} from './brain-tasks.mjs';
 import {composeCourseIndex,sourceURL,courseValue} from './tpbm-course.mjs';
 import {loadEnglish,studyText,groupLabel,fieldLabel,formattedValue,locationText,isEnglish} from './parameter-labels.mjs';
 
@@ -112,6 +113,15 @@ export function connectSearch(onSelect){
   const hint=document.querySelector('#brain-hint'),stage=document.querySelector('.brain-stage');
   let current=0,hovered=0,tab='',limit=5,request=0,rows=[],cards;
   const picked=new Map();
+  let selectedTask=null,byRegion,regionRows=[];
+  const codes=regions.flatMap((r,i)=>[i+1,i+11]);
+  const taskName=t=>tr(...t.label);
+  function selectedValue(){
+    return selectedTask?'task:'+selectedTask.id:current?String(current):'';
+  }
+  function heading(){
+    return selectedTask?taskName(selectedTask):name(current);
+  }
   function hover(code){
     hovered=code;
     const text=code?name(code):stage.classList.contains('ready')?
@@ -119,14 +129,23 @@ export function connectSearch(onSelect){
     if(hint.textContent!==text)hint.textContent=text;
   }
   function options(){
-    const label=tr('选择脑区','Choose region');
+    const label=tr('选脑区或任务','Region or task');
     select.setAttribute('aria-label',label);
     select.replaceChildren(new Option(label,''));
-    for(const side of [10,0])regions.forEach((r,i)=>{
-      const code=side+i+1;
-      select.add(new Option(name(code),String(code)));
-    });
-    select.value=current?String(current):'';
+    const experiments=node('optgroup');
+    experiments.label=tr('按实验任务查','Find by task');
+    for(const t of tasks)experiments.append(new Option(taskName(t),'task:'+t.id));
+    select.append(experiments);
+    for(const side of [10,0]){
+      const group=node('optgroup');
+      group.label=side?tr('右半球','Right hemisphere'):tr('左半球','Left hemisphere');
+      regions.forEach((r,i)=>{
+        const code=side+i+1;
+        group.append(new Option(name(code),String(code)));
+      });
+      select.append(group);
+    }
+    select.value=selectedValue();
     hover(hovered);
   }
   function back(){
@@ -171,6 +190,13 @@ export function connectSearch(onSelect){
     if(paper.doi)header.append(link(tr('原文','Article'),'https://doi.org/'+paper.doi));
     else if(/^\d+$/.test(paper.id))header.append(link('PubMed','https://pubmed.ncbi.nlm.nih.gov/'+paper.id+'/'));
     article.append(header,node('h3',paper.title));
+    const source=taskSource(cards,selectedTask,paper);
+    if(source){
+      const line=node('div',null,'brain-readout');
+      line.append(node('strong',tr('任务指标','Task measures')+'　'),
+        studyText(study.id,study.fields.readout.value),' ',link(studyText(study.id,source.label),source.url));
+      article.append(line);
+    }
     const result=study?.results?.find(r=>r.text&&study.sources[r.source]?.url);
     if(result){
       const line=node('p'),src=study.sources[result.source];
@@ -207,12 +233,60 @@ export function connectSearch(onSelect){
     }
     return article;
   }
+  function explore(){
+    const extra=node('details',null,'brain-learn');
+    extra.append(node('summary',tr('解剖定位与自测','Anatomy and practice')));
+    const links=node('div',null,'brain-learn-links');
+    for(const guide of regionGuides(current)){
+      const area=guide.slug==='precentral-gyrus'?tr('中央前回','precentral gyrus'):
+        guide.slug==='postcentral-gyrus'?tr('中央后回','postcentral gyrus'):null;
+      const target=area?tr(current>10?'右侧':'左侧',current>10?'Right ':'Left ')+area:name(current);
+      links.append(link(tr('在三维图中定位','Locate in 3D')+' · '+target+' · Inner Anatomy',guide.url));
+    }
+    links.append(link(tr('查结构与功能','Structure and function')+' · BrainFacts','https://www.brainfacts.org/3d-brain'),
+      link(tr('练习辨认脑区','Practice locating regions')+' · Brain Quiz','https://brainquiz.study/quiz/label-the-brain'));
+    if(current%10>=6){
+      extra.open=true;
+      extra.append(node('p',tr('这个区域在外侧脑表面不易看清，可打开分层模型查看。','This area is difficult to see from the outer surface. Open the layered model to locate it.')));
+    }
+    extra.append(links,node('small',tr('在新标签页打开英文学习网站。解剖图用于识别结构，研究结果请看下方论文。','English learning sites open in a new tab. Use the atlas for anatomy and the papers below for study findings.')));
+    return extra;
+  }
+  function related(){
+    const box=node('div',null,'brain-related');
+    if(selectedTask){
+      box.append(node('strong',tr('研究涉及的位置','Sites in these studies')));
+      for(const code of codes){
+        if(!taskMatches(cards,selectedTask,byRegion.get(code)).length)continue;
+        const jump=button(name(code),()=>choose(code,false,selectedTask,true));
+        jump.setAttribute('aria-pressed',String(code===current));box.append(jump);
+      }
+      if(current){
+        box.append(button(tr('看该区全部研究','All studies here'),()=>choose(current)));
+      }
+    }else{
+      const relatedTasks=tasks.filter(t=>taskMatches(cards,t,regionRows).length);
+      if(relatedTasks.length){
+        box.append(node('strong',tr('按实验任务看','Studies by task')));
+        for(const t of relatedTasks)box.append(button(taskName(t),()=>choose(current,false,t)));
+      }
+    }
+    return box;
+  }
   function render(){
     const nav=node('div',null,'brain-tabs');
     const top=node('div',null,'brain-cite');
-    const url='library/index.html?query='+encodeURIComponent(name(current,true));
-    top.append(node('h2',name(current)),link(tr('在文献库检索','Search library'),url),
-      button(tr('换个脑区','Change region'),()=>{choose(0);back()}),button(tr('收起','Close'),()=>{choose(0);document.querySelector('#home-search input').focus()}));
+    const url='library/index.html?query='+encodeURIComponent(selectedTask?.query||name(current,true));
+    top.append(node('h2',heading()),link(tr('在文献库扩展检索','Search full library'),url),
+      button(tr('换脑区或任务','Change selection'),()=>{choose(0);back()}),button(tr('收起','Close'),()=>{choose(0);document.querySelector('#home-search input').focus()}));
+    if(current&&current%10<6&&stage.classList.contains('ready')){
+      const locate=button(tr('在脑图上看','Show on brain'),()=>{
+        onSelect(current,true);
+        document.querySelector('.atlas-toggle[aria-expanded=false]')?.click();
+        stage.scrollIntoView({block:'center'});stage.focus({preventScroll:true});
+      },'brain-locate');
+      top.append(locate);
+    }
     const types={direct:tr('明确报告脑区','Reported region'),scalp:tr('相关头皮位置','Related scalp sites'),mixed:tr('双侧或多部位','Mixed sites')};
     const grouped=new Map();
     for(const [kind,title] of Object.entries(types)){
@@ -230,32 +304,50 @@ export function connectSearch(onSelect){
     }
     const navFocus=()=>panel.querySelector('.brain-tabs [aria-pressed=true]')?.focus({preventScroll:true});
     const n=new Set(rows.map(r=>r.paper.id)).size;
-    const note=tr('共 '+n+' 篇经颅光刺激论文，分类可重叠。按报告的照射部位检索，头皮位置不能确定实际受照脑区。点击参数查看出处。',
+    const note=tr('共 '+n+' 篇光刺激论文，分类可重叠。头皮位置不能确定实际受照脑区。点击参数看出处。',
       n+' tPBM papers. Categories may overlap. Scalp sites do not establish cortical exposure. Select a value for its source.');
     panel.replaceChildren(top,node('p',rows.length?note:tr('暂无侧别和位置匹配的光刺激参数记录，可在文献库继续查找。','No indexed tPBM targets match this side and region. Try the library.')),nav,node('div',null,'brain-tray'));
+    const tools=related();
+    if(tools.childElementCount)nav.before(tools);
+    if(selectedTask){
+      top.after(node('p',tr(...selectedTask.cue)+' '+tr('任务按论文标注，不能据此认定某脑区负责这项任务。','Tasks are indexed by paper. Stimulation sites do not establish functional localization.'),'brain-cue'));
+    }
+    nav.before(explore());
     const papers=[...grouped.values()].sort((a,b)=>Number(cards.has(b[0].paper.card))-Number(cards.has(a[0].paper.card))||b[0].paper.year-a[0].paper.year);
     for(const list of papers.slice(0,limit))panel.append(renderPaper(list));
     if(papers.length>limit)panel.append(button(tr('查看更多论文','More papers'),()=>{limit+=5;render()}));
     updatePicked();
   }
-  async function choose(code,keep=false){
+  async function choose(code,keep=false,task=null,orient=false){
     const ticket=++request;
-    current=code;select.value=code?String(code):'';
-    onSelect(code);panel.hidden=!code;
-    if(!code){panel.replaceChildren();return}
+    current=code;selectedTask=task;select.value=selectedValue();
+    onSelect(code,orient);panel.hidden=!code&&!task;
+    if(panel.hidden){panel.replaceChildren();return}
     if(!keep){
       tab='';limit=5;
-      panel.replaceChildren(node('h2',name(code)),node('p',tr('正在查找相关研究…','Finding studies…')));
+      panel.replaceChildren(node('h2',heading()),node('p',tr('正在查找相关研究…','Finding studies…')));
     }
     try{
       const data=await (library??=getIndex());
       if(isEnglish())await loadEnglish();
       if(ticket!==request)return;
-      cards=data.cards;rows=findRows(data.index,code);render();
+      cards=data.cards;
+      byRegion??=new Map();
+      function at(n){
+        if(!byRegion.has(n))byRegion.set(n,findRows(data.index,n));
+        return byRegion.get(n);
+      }
+      if(task){
+        const matched=codes.filter(n=>taskMatches(cards,task,at(n)).length);
+        if(!current&&matched.length===1){current=matched[0];onSelect(current,true)}
+        regionRows=current?at(current):[...new Map(matched.flatMap(at).map(r=>[r.key,r])).values()];
+        rows=taskMatches(cards,task,regionRows);
+      }else rows=regionRows=at(current);
+      render();
     }catch(error){
       library=null;
       if(ticket!==request)return;
-      panel.replaceChildren(node('p',tr('研究数据暂时无法加载。','Research data unavailable.')),button(tr('重试','Retry'),()=>choose(code)));
+      panel.replaceChildren(node('p',tr('研究数据暂时无法加载。','Research data unavailable.')),button(tr('重试','Retry'),()=>choose(code,false,task)));
     }
     if(!keep){
       panel.focus({preventScroll:true});
@@ -263,8 +355,12 @@ export function connectSearch(onSelect){
     }
   }
   options();
-  select.onchange=()=>choose(Number(select.value));
+  select.onchange=()=>{
+    const id=select.value.split(':')[1];
+    if(id)choose(0,false,tasks.find(t=>t.id===id));
+    else choose(Number(select.value),false,null,true);
+  };
   stage.addEventListener('atlas:ready',()=>hover(0));
-  document.addEventListener('cangjingge:language',()=>{options();if(current)choose(current,true)});
+  document.addEventListener('cangjingge:language',()=>{options();if(current||selectedTask)choose(current,true,selectedTask)});
   return {choose,hover};
 }

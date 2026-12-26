@@ -1,4 +1,4 @@
-import {pickRegion,labelRegion,connectSearch} from './brain-search.mjs';
+import {pickRegion,labelRegion,connectSearch} from './brain-search.mjs?v=2';
 // fsaverage5 pial surfaces. Coordinates are centered and stored in quarter-mm units.
 // Colors, links and moving lights are artwork, not measurements.
 const canvas=document.getElementById('atlas-cortex');
@@ -13,7 +13,15 @@ const reset=document.querySelector('.atlas-reset');
 const initial=[Math.PI+.23,.31];
 let [yaw,pitch]=initial,drag=null,pending=0,manual=false;
 let active=0,hover=0,pick=()=>0,lastSpin=initial;
-const search=connectSearch(code=>{active=code;refresh()});
+const search=connectSearch((code,orient)=>{
+  active=code;
+  if(orient&&code){
+    const angle=code>10?Math.PI:0;
+    point(0);
+    rotate(angle+(code>10?1:-1)*(code%10===5?-.65:.23),code%10===3?.67:.31);
+  }
+  refresh();
+});
 function point(code){
   if(code===hover)return;
   hover=code;
