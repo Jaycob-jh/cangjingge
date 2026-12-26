@@ -232,3 +232,10 @@ body:not(.quarto-dark) .brain-stage img {filter:invert(1) hue-rotate(180deg) sat
   #brain-results .brain-learn-links {align-items:flex-start;flex-direction:column}
   #brain-results .brain-learn-links a {display:flex;align-items:center;min-height:40px}
 }
+
+#brain-results .brain-more,#brain-results .brain-protocol{margin:8px 0;font-size:14px}
+#brain-results :is(.brain-more,.brain-protocol)>summary{color:var(--cj-link, var(--bs-link-color));cursor:pointer;padding:5px 0;width:fit-content}
+#brain-results .brain-field{font-size:14px;line-height:1.7;margin:4px 0;overflow-wrap:anywhere}
+#brain-results .brain-field a{text-decoration-color:var(--cj-line)!important;text-underline-offset:3px}
+#brain-results .brain-related select{min-width:0;max-width:100%;width:min(22rem,100%)}
+#brain-results .brain-finding,#brain-results .brain-more p{overflow-wrap:anywhere}

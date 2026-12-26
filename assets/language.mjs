@@ -253,7 +253,7 @@ GitHub 仓库|GitHub repository
 808 nm 测温|808 nm & heat
 睡眠与脉冲光|Pulsed light & sleep
 按头皮点位查|Scalp map
-按脑区查研究|Explore by region
+按任务或脑区查研究|Browse tasks and regions
 篇文献|papers
 篇有参数|with parameters
 篇可对比|to compare

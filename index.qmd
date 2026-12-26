@@ -26,7 +26,7 @@ css: assets/home.css
 </form>
       <div id="home-counts" class="home-counts"></div>
     </section>
-    <button class="atlas-toggle" type="button" aria-controls="atlas-map" aria-expanded="false" hidden>按脑区查研究</button>
+    <button class="atlas-toggle" type="button" aria-controls="atlas-map" aria-expanded="false" hidden>按任务或脑区查研究</button>
     <div class="atlas-scene" id="atlas-map">
       <div class="brain-stage">
         <img src="assets/cortex.webp" width="1080" height="900" alt="大脑皮层三维示意，光点与连线为装饰" fetchpriority="high">
@@ -70,5 +70,5 @@ css: assets/home.css
 </div>
 </div>
 <script type="module" src="assets/home-search.mjs"></script>
-<script type="module" src="assets/cortex.mjs?v=regions2"></script>
+<script type="module" src="assets/cortex.mjs?v=regions3"></script>
 ```

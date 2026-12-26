@@ -37,6 +37,9 @@ const run=async(browser,width,lang,night)=>{
  const results=p.locator('#brain-results');
  await regionSelect.selectOption('task:nback');
  await results.locator('.brain-readout').first().waitFor();
+ assert.equal(await results.locator('article').count(),5,'all n-back');
+ await results.locator('.brain-related button').filter({hasText:/左侧前额叶|Left prefrontal/}).click();
+ await results.locator('.brain-learn summary').waitFor();
  assert.equal(await results.locator('article').count(),2,'left n-back');
  assert((await results.locator('h2').innerText()).includes('n-back'));
  await results.locator('.brain-learn summary').click();
@@ -50,11 +53,10 @@ const run=async(browser,width,lang,night)=>{
  await p.waitForTimeout(350);
  assert((await projection()).split(',')[0]>0,'with left hemisphere in view');
  await regionSelect.selectOption('11');
- await results.locator('.brain-related button').filter({hasText:'PVT'}).click();
+ await results.locator('.brain-related select').selectOption('pvt');
  await results.locator('.brain-readout').first().waitFor();
- assert.equal(await results.locator('article').count(),2);
- assert.equal(await results.locator('.brain-tabs button').count(),1);
- assert((await results.locator('.brain-tabs button').innerText()).match(/头皮|scalp/i));
+ assert.equal(await results.locator('article').count(),3);
+ assert((await results.locator('.brain-tabs').innerText()).match(/头皮|scalp/i));
  assert((await results.locator('.brain-learn-links a').first().getAttribute('href')).endsWith('/rh'));
  await results.locator('[data-brain-key]').first().click();
  await snap('task-pvt');

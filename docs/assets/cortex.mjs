@@ -1,4 +1,4 @@
-import {pickRegion,labelRegion,connectSearch} from './brain-search.mjs?v=2';
+import {pickRegion,labelRegion,connectSearch} from './brain-search.mjs?v=3';
 // fsaverage5 pial surfaces. Coordinates are centered and stored in quarter-mm units.
 // Colors, links and moving lights are artwork, not measurements.
 const canvas=document.getElementById('atlas-cortex');
@@ -311,7 +311,7 @@ async function init(){
     toggle.onclick=()=>{paused=!paused;display();};
     reduce.onchange=()=>{paused=reduce.matches;display();};
     document.addEventListener('visibilitychange',display);
-    new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;display();}).observe(stage);
+    new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;display();if(visible)refresh();}).observe(stage);
     display();
   }catch{
     paused=true;cancelAnimationFrame(frame);

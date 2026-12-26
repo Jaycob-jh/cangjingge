@@ -42,27 +42,52 @@ test('real phase and arm identifiers restore in the parameter comparison',()=>{
 });
 
 import {tasks,taskSource,taskMatches,regionGuides} from '../../assets/brain-tasks.mjs';
-test('task associations have real readouts, cards, public locators and reported stimulation rows',()=>{
-  const read=file=>JSON.parse(readFileSync(new URL('../../assets/tpbm-'+file+'.json',import.meta.url)));
-  const cards=new Map(read('studies').studies.map(s=>[s.id,s]));
-  const index=composeCourseIndex(read('parameters'),read('course-arms'));
-  const codes=[1,2,3,4,5,6,7,11,12,13,14,15,16,17];
-  const rows=codes.flatMap(code=>findRows(index,code));
-  for(const task of tasks){
-    const matched=taskMatches(cards,task,rows);
-    assert.deepEqual(new Set(matched.map(r=>r.paper.card)),new Set(Object.keys(task.refs)));
-    for(const row of matched){
-      assert(cards.get(row.paper.card).fields.readout?.value);
-      assert.match(taskSource(cards,task,row.paper).url,/^https:\/\//);
-    }
-  }
-  const nback=tasks.find(t=>t.id==='nback');
-  assert.equal(taskMatches(cards,nback,findRows(index,11)).length,0);
-  assert.equal(new Set(taskMatches(cards,nback,findRows(index,1)).map(r=>r.paper.id)).size,2);
-  const pvt=tasks.find(t=>t.id==='pvt');
-  const vigilance=taskMatches(cards,pvt,findRows(index,11));
-  assert(vigilance.length>0&&vigilance.every(r=>r.kind==='scalp'));
-  assert.equal(taskMatches(new Map(),pvt,rows).length,0);
+import {buildAtlas} from '../../assets/brain-search.mjs';
+import {taskFindings,notes,readingLinks,relatedTitles} from '../../assets/brain-tasks.mjs';
+test('reviewed studies retain source-specific findings, targets and exact comparison keys',()=>{
+ const read=file=>JSON.parse(readFileSync(new URL('../../assets/tpbm-'+file+'.json',import.meta.url)));
+ const cards=new Map(read('studies').studies.map(s=>[s.id,s]));
+ const index=composeCourseIndex(read('parameters'),read('course-arms'));
+ const {rows,byRegion}=buildAtlas(index,cards);
+ const all=new Set(),ids=new Set();
+ for(const t of tasks){
+   assert(!ids.has(t.id));ids.add(t.id);
+   const matched=taskMatches(cards,t,rows);
+   assert.deepEqual(new Set(matched.map(r=>r.paper.card)),new Set(Object.keys(t.refs)));
+   for(const id of Object.keys(t.refs)){
+     const study=cards.get(id);all.add(id);
+     assert.match(study.sources[t.refs[id]].url,/^https:\/\//);
+     assert(study.fields.readout.value&&study.fields.target.value);
+     const findings=taskFindings(study,t);
+     if(t.outcomes[id].length)assert(findings.length>0,t.id+'/'+id);
+     for(const key of t.outcomes[id])assert(study.results.some(r=>r.source===key&&r.text)&&study.sources[key].url.startsWith('https://'));
+   }
+   for(const r of matched){
+     if(r.summary){assert(!r.entries.length);continue}
+     assert.equal(restoreParameterRows(index,[r.key])[0].key,r.key);
+     for(const e of r.entries)assert(e.where&&!e.pending&&!e.source_review_required&&!e.summary_only);
+   }
+ }
+ assert(all.size>=151);
+ const of=id=>tasks.find(t=>t.id===id);
+ assert.equal(new Set(taskMatches(cards,of('nback'),byRegion.get(1)).map(r=>r.paper.id)).size,2);
+ assert(taskMatches(cards,of('nback'),byRegion.get(11)).every(r=>r.summary));
+ assert(taskMatches(cards,of('pvt'),byRegion.get(11)).every(r=>r.kind==='scalp'||r.summary));
+ assert.equal(taskMatches(new Map(),of('pvt'),rows).length,0);
+ assert(taskMatches(cards,of('stroop'),rows).filter(r=>r.paper.card==='naeser-2011-tbi-cases').every(r=>r.group.includes('p2-')));
+ assert(!taskMatches(cards,of('water'),rows).some(r=>/cell|untested/i.test(r.group)));
+ assert.equal(taskFindings(cards.get('zhao-2022-scd-sleep'),of('nback')).length,0);
+ assert(!taskFindings(cards.get('papi-2022-mci-attention'),of('gonogo')).some(r=>/MMSE/.test(r.text)));
+ assert(!taskFindings(cards.get('barrett-2013'),of('pvt')).some(r=>r.text.startsWith('DMS')));
+ assert.equal(taskMatches(cards,of('glia'),rows).find(r=>r.paper.card==='khuman-2012-tbi-microglia').summary,true);
+ const daily=readFileSync(new URL('../../docs/notes/daily.html',import.meta.url),'utf8');
+ for(const [id] of Object.values(readingLinks))assert(daily.includes('id="'+id+'"'));
+ for(const [keys,slug] of notes){
+   assert(keys.split(' ').every(k=>ids.has(k)));
+   assert(readFileSync(new URL('../../notes/posts/'+slug+'.qmd',import.meta.url)).length);
+ }
+ const related=relatedTitles(of('nback'),[{id:'n',title:'N-back',doi:'10.1/n'},{id:'r',title:'n-back',doi:'10.1/N'}],cards);
+ assert.equal(related.length,1);
 });
 test('anatomy links preserve laterality and split the precentral and postcentral gyri',()=>{
   const urls=[];
