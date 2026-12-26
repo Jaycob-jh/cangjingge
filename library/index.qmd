@@ -26,7 +26,7 @@ listing:
 
 ```{=html}
 <div id="catalog-browser">
-<a id="catalog-parameter-search" hidden>按实验条件查光刺激参数</a>
+<div class="catalog-sidebar">
 <div class="zk-catalog-controls">
 <label>检索文献<input id="catalog-query" class="form-control" type="search" placeholder="题名、作者、期刊、年份、DOI、PMID 或文献 ID"></label>
 <label>研究方向<select id="catalog-topic" class="form-select"><option value="">全部方向</option></select></label>
@@ -40,6 +40,9 @@ listing:
 <details class="catalog-external"><summary>去 PubMed 等数据库查找</summary><p>点击数据库名称，用同一关键词继续查找。</p><nav aria-label="公开数据库检索"><a data-public-search="pubmed" href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed</a><a data-public-search="scholar" href="https://scholar.google.com/" target="_blank" rel="noopener">Google 学术</a><a data-public-search="europepmc" href="https://europepmc.org/" target="_blank" rel="noopener">Europe PMC</a></nav></details>
 <div class="zk-shortcuts" id="经颅光刺激"><a href="../research/tpbm-parameters.html">按实验参数查</a><a href="index.html?topic=02&amp;subtopic=02.04">经颅光刺激文献</a><a href="index.html?topic=02&amp;subtopic=02.09">热安全文献</a><a href="../research/tpbm-questions.html">按问题读光刺激研究</a></div>
 <details class="catalog-help"><summary>怎么查找文献？</summary><ol class="zk-steps" aria-label="使用步骤"><li>输入题名、作者、期刊、年份、DOI、PMID 或文献 ID；</li><li>按研究方向、主题或阅读进度筛选；</li><li>打开文献，查看文献信息、原文和相关笔记。</li></ol></details>
+</div>
+<div class="catalog-list">
+<a id="catalog-parameter-search" hidden>按实验条件查光刺激参数</a>
 <div class="zk-catalog-status" aria-live="polite">
 <p id="catalog-count">正在载入文献目录……</p>
 <div id="catalog-active-filters" class="zk-catalog-active-filters" hidden></div>
@@ -53,6 +56,7 @@ listing:
 <div id="catalog-results"></div>
 <nav class="zk-catalog-pagination" data-catalog-pagination="bottom" aria-label="文献分页（结果后）"><button id="catalog-prev" data-catalog-page="prev" class="btn btn-outline-primary" type="button" aria-label="上一页">上一页</button><span id="catalog-page" data-catalog-page-number aria-live="polite"></span><button id="catalog-next" data-catalog-page="next" class="btn btn-outline-primary" type="button" aria-label="下一页">下一页</button></nav>
 <noscript>启用 JavaScript 后可搜索完整文献库。下方也可直接浏览已整理的论文。</noscript>
+</div>
 </div>
 ```
 

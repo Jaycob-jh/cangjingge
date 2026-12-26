@@ -40,6 +40,7 @@ const targets=[
 const siteLink=id=>tools+'?filters=1&f_site='+id+'#target-panel';
 
 function brain(stage){
+  const sites=stage.parentElement.querySelector('.atlas-sites')||stage;
   const hint=el('div',null,'target-tip');
   hint.id='target-tip';hint.role='status';
   stage.parentElement.append(hint);
@@ -47,7 +48,7 @@ function brain(stage){
   const describe=()=>{
     const t=selected;
     hint.textContent=t?tr(t[2],t[3])+' · tPBM'+(counts[t[0]]!=null?' · '+counts[t[0]]+tr(' 篇',' papers'):''):
-      tr('点选靶区查文献 · 位置仅作示意','Browse targets · schematic only');
+      (stage.classList.contains('ready')?tr('拖动旋转 · 光点仅作示意','Drag to rotate · Illustrative only'):tr('按靶区查文献','Browse by target'));
   };
   for(const t of targets){
     const a=el('a',t[1],'target-pin');
@@ -57,9 +58,10 @@ function brain(stage){
     a.setAttribute('aria-describedby',hint.id);
     a.onmouseenter=a.onfocus=()=>{selected=t;describe()};
     a.onmouseleave=a.onblur=()=>{selected=null;describe()};
-    stage.append(a);
+    sites.append(a);
   }
   describe();
+  stage.addEventListener('atlas:ready',describe);
   document.addEventListener('cangjingge:language',describe);
   fetch(url('assets/target-counts.json')).then(r=>r.json()).then(data=>{counts=data;describe()}).catch(()=>{});
 }

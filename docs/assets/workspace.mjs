@@ -5,7 +5,7 @@ export const scopeName=s=>scopes[s];
 const signature=r=>JSON.stringify([r.scope,r.q,Object.entries(r.filters||{}).sort()]);
 const valid=r=>r&&Object.hasOwn(scopes,r.scope)&&typeof r.scope==='string'&&typeof r.q==='string'&&r.q.length<=400&&
  (r.name==null||typeof r.name==='string'&&r.name.length<=80)&&
- (!r.filters||typeof r.filters==='object'&&!Array.isArray(r.filters)&&Object.entries(r.filters).every(([k,v])=>/^(?:filters|sort|view|topic|subtopic|stage|usage|collection|f_[a-zA-Z]+)$/.test(k)&&typeof v==='string'&&v.length<=400));
+ (!r.filters||typeof r.filters==='object'&&!Array.isArray(r.filters)&&Object.entries(r.filters).every(([k,v])=>/^(?:filters|sort|view|topic|subtopic|stage|usage|pubyear|collection|f_[a-zA-Z]+)$/.test(k)&&typeof v==='string'&&v.length<=400));
 export function restoreBackup(data,papers=[],searches=[]){
  if(data?.version!==1||!Array.isArray(data.papers)||!Array.isArray(data.searches)||
  data.papers.some(id=>typeof id!=='string'||!/^paper-[a-f0-9]{16}$/.test(id))||!data.searches.every(valid))throw Error('Invalid backup');
@@ -79,7 +79,7 @@ export function saveControl(scope,getQuery){
  const b=document.createElement('button');b.type='button';b.className='save-filter';b.textContent='保存当前检索';
  b.onclick=()=>{
   const url=new URL(location.href),q=getQuery();
-  const filters=Object.fromEntries([...url.searchParams].filter(([k])=>/^f_|^(filters|sort|view|topic|stage|subtopic|usage|collection)$/.test(k)));
+  const filters=Object.fromEntries([...url.searchParams].filter(([k])=>/^f_|^(filters|sort|view|topic|stage|subtopic|usage|pubyear|collection)$/.test(k)));
   const name=prompt(document.documentElement.dataset.ui==='en'?'Search name':'检索名称',q.slice(0,80)||Object.values(filters).join(' · ').slice(0,80));
   if(name===null)return;
   try{

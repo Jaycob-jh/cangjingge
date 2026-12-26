@@ -89,7 +89,16 @@ async function suite(browser,root,width,lang,dark){
    }
    if([1,3,4,5,6,7,9].includes(i))check(metrics.boxes.length>0,label+' missing select');
    if(i===3)check(metrics.boxes.some(b=>b[0]==='listing-notes-sort'),label+' sort select');
-   if(i===0&&lang==='en')check((await page.locator('#home-recent').innerText()).includes('Do changes in glial markers reflect changes in cell function?'),label+' latest question');
+   if(i===0){
+     const issues=JSON.parse(fs.readFileSync(path.join(base,'assets/home-feed.json'),'utf8')).issues;
+     const links=page.locator('#home-recent a');
+     check(issues.length>0 && await links.count()===issues.length,label+' latest question count');
+     for(const [j,issue] of issues.entries()){
+       const link=links.nth(j),text=(await link.innerText()).replace(issue.date,'').trim();
+       check((await link.getAttribute('href')).endsWith('/'+issue.slug+'.html') && await link.locator('time').innerText()===issue.date,label+' question and date');
+       check(lang==='en'?/[a-z]/i.test(text)&&!/[一-鿿]/.test(text):text===issue.title,label+' question title '+text);
+     }
+   }
    if(i===8){
     const body=await page.locator('#evidence-results').textContent();
     check(!/Measured · (Thermo|ExVivo|Cell)/.test(body),label+' raw temperature');
@@ -107,7 +116,33 @@ async function suite(browser,root,width,lang,dark){
    if(i===3)check(await page.locator('.card .basket-add').count()>0,label+' note action');
    if(width>1500)check(Math.abs(metrics.space[0]-metrics.space[1])<4,label+' centering '+metrics.space);
    if([0,1,3,4,5,6,7,8,9].includes(i))await snap(page,name+'-'+i);
+   if(mobile&&i===0){
+     const openMap=page.locator('.atlas-toggle');
+     check(!await page.locator('#atlas-map').isVisible(),label+' collapsed map');
+     await openMap.click();
+     await page.locator('#atlas-map .target-pin').first().waitFor({timeout:3500});
+     check(await openMap.getAttribute('aria-expanded')==='true',label+' expanded map');
+     await openMap.click();
+   }
+   if(mobile&&i===9){
+     const more=page.locator('.tp-filter-toggle'),wave=page.locator('.tp-filters select[name=wave]');
+     check(!await wave.isVisible(),label+' filters hidden');
+     await more.click();
+     await wave.selectOption({index:1});
+     await more.click();
+     check((await more.innerText()).includes('(1)'),label+' active filter count');
+   }
+   if(i===4 && lang==='zh'){
+     const preview=page.locator('[id="2026-12-26-d3ed2a78be1f86bb"] .digest-peek');
+     if(await preview.count())check((await preview.textContent()).includes('14.8%')&&(await preview.textContent()).includes('7.7%'),label+' emphasized results');
+   }
    if(i===1&&width<=1280){
+    if(mobile){
+      const toggle=page.locator('.catalog-filter-toggle');
+      check(await toggle.getAttribute('aria-expanded')==='false',label+' filters initially collapsed');
+      await toggle.click();
+      check(await page.locator('#catalog-topic').isVisible(),label+' filters opened');
+    }
     await page.locator('#catalog-topic').selectOption('02');
     const sub=page.locator('#catalog-subtopic');
     await sub.selectOption('02.04');

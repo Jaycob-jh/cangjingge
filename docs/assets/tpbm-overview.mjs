@@ -226,6 +226,13 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
         if(bucket.length>1) status.textContent='此处有 '+bucket.length+' 个实验组，可用下方列表查看各组。';
       });
       marker.className='overview-dot';
+      marker.style.setProperty('--arrival',Math.round(x.position(first.wave.value)*220)+'ms');
+      const locate=()=>{
+        plot.style.setProperty('--x-guide',marker.style.left);
+        plot.style.setProperty('--y-guide',marker.style.bottom);
+      };
+      marker.addEventListener('pointerenter',locate);
+      marker.addEventListener('focus',locate);
       marker.tabIndex=-1;
       marker.dataset.subject=first.subject;
       marker.dataset.thermal=first.temperature;

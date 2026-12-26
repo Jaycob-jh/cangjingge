@@ -31,6 +31,15 @@ if(typeof document!=='undefined'){
   bySite.href=routes.params+'#target-panel';
   bySite.textContent='按头皮点位查';
   form.querySelector('.home-samples')?.append(bySite);
+  const mapToggle=document.querySelector('.atlas-toggle');
+  if(mapToggle){
+    mapToggle.hidden=false;
+    mapToggle.addEventListener('click',()=>{
+      const show=mapToggle.getAttribute('aria-expanded')!=='true';
+      mapToggle.setAttribute('aria-expanded',String(show));
+      if(show)window.dispatchEvent(new Event('resize'));
+    });
+  }
   let scope='auto';
   const chips=document.createElement('div');form.after(chips);
   const samples=form.querySelector('.home-samples');

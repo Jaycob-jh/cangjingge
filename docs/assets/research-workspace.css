@@ -110,3 +110,61 @@ body:has(.selection-tray:not(:empty)){padding-bottom:140px}
 .record-evidence-type{display:inline-block;margin-inline-start:.5em;padding:.05em .45em;border-radius:4px;background:#edf2f7;color:#44556a;font-size:.72rem}
 .record-highlights .record-outcome{grid-column:1/-1;border-top:1px solid #dde5ee;padding-top:.6rem}
 .record-outcome dd{font-weight:400}
+
+/* Tool headings and filters use the same hierarchy as the library. */
+main .research-tools .tool-header {margin-bottom:16px;padding-bottom:14px;align-items:center}
+main .research-tools .tool-eyebrow {display:none}
+main .research-tools .tool-breadcrumb {margin-bottom:10px}
+main .research-tools .tool-context-note {margin:0 0 16px;padding:0;background:none;border:0;color:var(--cj-muted);font-size:14px}
+main .research-tools .tool-context-note>span {display:none}
+main .research-tools .tool-tabs {background:var(--cj-soft);border-color:var(--cj-line)}
+main .research-tools .tool-tabs [aria-current=page] {color:var(--cj-accent);background:var(--cj-paper);border-color:var(--cj-accent)}
+#tpbm-workbench .tp-filters {background:var(--cj-soft);border:1px solid var(--cj-line);padding:16px;gap:12px 16px}
+#tpbm-workbench .tp-filters label {font-size:14px;color:var(--cj-muted)}
+#tpbm-workbench .tp-filters :is(input,select,button) {min-height:44px;font-weight:400}
+#tpbm-workbench :is(.tp-tray,#comparison)[hidden] {display:none!important}
+#tpbm-workbench .tp-card {border-color:var(--cj-line);box-shadow:none}
+#tpbm-workbench .tp-card h3 {color:var(--cj-ink)}
+@media(min-width:961px) {
+  #tpbm-workbench .tp-filters {grid-template-columns:1.45fr 1fr 1fr .85fr}
+  #tpbm-workbench .tp-filters label:first-child {grid-column:auto}
+}
+@media(max-width:600px) {
+  #tpbm-workbench .tp-filters {padding:12px;gap:10px}
+  #tpbm-workbench .tp-filters label {font-size:13px}
+}
+
+#tpbm-workbench .tp-filters .tp-filter-toggle {display:none}
+#tpbm-workbench .tp-card :is(h2,h3) a {color:var(--cj-ink);font:650 17px/1.5 var(--cj-font);text-decoration:none}
+#tpbm-workbench .tp-card :is(h2,h3) a:hover {color:var(--cj-accent);text-decoration:underline}
+@media(max-width:760px) {
+  #tpbm-workbench .tp-filters {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #tpbm-workbench .tp-filters label:first-child {grid-column:1/-1}
+  #tpbm-workbench .tp-filters .tp-filter-toggle {display:block;color:var(--cj-accent);background:var(--cj-paper)}
+  #tpbm-workbench .tp-filters .tp-filter-toggle[aria-expanded=false]~label {display:none}
+  #tpbm-workbench .tp-filters .tp-filter-toggle[aria-expanded=true] {grid-column:1/-1}
+  #tpbm-workbench .tp-filter-toggle[aria-expanded=true]~button {grid-column:1/-1}
+  main .research-tools .tool-header {align-items:stretch;text-align:left}
+}
+
+/* Track a value back to its study and row label while reading long tables. */
+@media(min-width:601px) {
+  #comparison .tp-table tbody tr:is(:hover,:focus-within) td {background-color:var(--cj-soft)}
+  #comparison .tp-table tbody tr:is(:hover,:focus-within) th,
+  #comparison:has(td:nth-child(2):is(:hover,:focus-within)) .tp-sticky-header th:nth-child(2),
+  #comparison:has(td:nth-child(3):is(:hover,:focus-within)) .tp-sticky-header th:nth-child(3),
+  #comparison:has(td:nth-child(4):is(:hover,:focus-within)) .tp-sticky-header th:nth-child(4),
+  #comparison:has(td:nth-child(5):is(:hover,:focus-within)) .tp-sticky-header th:nth-child(5),
+  #comparison:has(td:nth-child(6):is(:hover,:focus-within)) .tp-sticky-header th:nth-child(6) {
+    background:var(--cj-tint)!important;
+    box-shadow:inset 0 -3px var(--cj-accent);
+  }
+  #comparison .tp-table tbody td:is(:hover,:focus-within) {
+    box-shadow:inset 0 0 0 2px var(--cj-accent);
+    background:var(--cj-tint);
+  }
+}
+@media(prefers-reduced-motion:no-preference) {
+  #comparison .tp-table :is(th,td) {transition:box-shadow .15s ease,background-color .15s ease}
+  .tp-mobile-compare details[open]>:not(summary) {animation:cj-read .2s ease-out}
+}

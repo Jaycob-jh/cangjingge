@@ -797,9 +797,22 @@ Google 学术|Google Scholar
 自动查找|Auto search
 查论文、比实验参数、看原文图表。|Find papers, compare parameters and check the original figures.
 按推荐日期读论文|Read papers by recommendation date
-最近更新的研究问题|Recently added research questions
+最近更新的研究问题|Recent research questions
+急性发作减轻，停光后也会少发作吗？|If acute seizures improve, do seizures also become less frequent after stimulation stops?
+照光后痛反应的变化能维持多久？|How long do changes in pain responses last after light stimulation?
+代谢组学|Metabolomics
+癫痫持续状态|Status epilepticus
+发作评分|Seizure score
+机械痛阈|Mechanical pain threshold
+抬爪时间|Paw lifting time
+舔爪时间|Paw licking time
+痛行为评分|Pain behavior score
+行为发作|Behavioral seizures
+自发发作频率|Spontaneous seizure frequency
+经颅照光后，痛反应减弱能维持多久？|How long does the reduction in pain responses last after transcranial light stimulation?
+经颅照光后，急性发作减轻，停光后也会少发作吗？|If light stimulation reduces acute seizures, do seizures also become less frequent after stimulation stops?
 照光后胶质标记变了，怎么判断细胞功能真的变了？|Do changes in glial markers reflect changes in cell function?
-查看全部研究问题|Browse all research questions
+查看全部研究问题|All questions
 用 DOI 或 PDF 整理论文草稿|Start a paper draft from a DOI or PDF
 查看提交示例|View contribution templates
 查找文献|Find papers
@@ -1426,7 +1439,11 @@ function english(text,el){
   if(text==='经颅光刺激'&&el.closest('.home-samples'))return 'tPBM';
   if(text==='保存检索'&&el.closest('.home-saved'))return 'Saved';
   if(text==='文献库'&&el.closest('.home-modes'))return 'Papers';
-  if(text==='研究专题'&&el.closest('.atlas-tools'))return 'Research topics';
+  if(el.closest('.atlas-tools')){
+    if(text==='研究专题')return 'Research topics';
+    if(text==='每日推荐')return 'Daily reading';
+    if(text==='按推荐日期读论文')return 'Browse papers by date';
+  }
   if(text==='NEUROMODULATION')return 'RESEARCH COLLECTION';
   if(text==='题名、DOI 或实验条件')return 'Title or DOI';
   if(text==='题名、作者、期刊、年份、DOI、PMID 或文献 ID')return 'Title, author or DOI';

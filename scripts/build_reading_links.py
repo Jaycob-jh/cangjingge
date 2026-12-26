@@ -199,6 +199,30 @@ def main():
     print(f'Reading links: {len(index["records"])} catalog records, {len(index["studies"])} study cards')
 
 
+def note_previews(listing, posts):
+    """Use a complete result paragraph only for Quarto's metadata fallback."""
+    def replace(match):
+        name = match['name']
+        source = ROOT / 'notes' / 'posts' / (name + '.qmd')
+        page = posts / (name + '.html')
+        if not source.is_file() or not page.is_file():
+            return match[0]
+        front = source.read_text('utf8').split('---', 2)
+        if len(front) < 3 or re.search(r'(?m)^description\s*:', front[1]):
+            return match[0]
+        para = re.search(r'<section id="(?:结果怎么读|关键结果|主要结果)"[^>]*>\s*<h2[^>]*>[^<]*</h2>\s*<p>([^<>]+?)(?:\s*(?:·\s*)?<a href="https?://[^"]+">[^<>]*</a>)*</p>',
+                         page.read_text('utf8'))
+        if not para or len(para[1]) > 240:
+            return match[0]
+        # Keep the title/reading scope for listing search and English display.
+        return (match['start'] + '<span class="note-result" lang="zh">' + para[1] +
+                '</span><span class="note-meta-preview">' + match['meta'] + '</span></div>')
+
+    return re.sub(r'(?P<start><a href="(?:\.\./notes/)?posts/(?P<name>[\w-]+)\.html" class="quarto-grid-link">'
+                  r'(?:(?!</a>).)*?<div class="card-text listing-description delink">\s*)'
+                  r'(?P<meta><strong>(?:英文题名|阅读范围)</strong>[^<]*)</div>', replace, listing, flags=re.S)
+
+
 def render_page_links():
     """Append generated navigation to rendered pages; never edit authored note text."""
     index = json.loads((ROOT/'assets/reading-links.json').read_text('utf-8'))
@@ -228,6 +252,8 @@ def render_page_links():
     for path in (ROOT / 'docs').rglob('*.html'):
         text = path.read_text('utf8')
         corrected = text.replace('class="quarto-title-meta-heading">Doi</div>', 'class="quarto-title-meta-heading">DOI</div>')
+        if path == ROOT / 'docs' / 'notes' / 'index.html':
+            corrected = note_previews(corrected, path.parent / 'posts')
         if corrected != text:
             path.write_text(corrected, encoding='utf8')
     print(f'Static related-reading navigation: {count} pages')

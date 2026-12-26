@@ -220,8 +220,9 @@
     };
     const get = id => document.getElementById("catalog-" + id);
     const params = new URLSearchParams(location.search);
-    const controls = ["query", "topic", "subtopic", "stage", "usage", "collection", "sort"];
+    const controls = ["query", "pubyear", "topic", "subtopic", "stage", "usage", "collection", "sort"];
     const filterLabels = {
+      pubyear: value => "发表年份：" + value,
       query: value => "检索：" + value.trim(),
       topic: value => "方向：" + topicName(value),
       subtopic: value => "主题：" + topicName(value),
@@ -285,23 +286,26 @@
     const grid=browser.querySelector('.zk-catalog-controls');
     const shortcuts=browser.querySelector('.zk-shortcuts');
     const help=browser.querySelector('.catalog-help');
-    const narrow=matchMedia('(max-width:640px)');
-    const placeShortcuts=()=>{
-      if(narrow.matches)help.append(shortcuts);
-      else help.before(shortcuts);
-    };
-    narrow.addEventListener('change',placeShortcuts);
-    placeShortcuts();
+    help.append(shortcuts);
     if(location.hash===encodeURI('#经颅光刺激'))help.open=true;
     const toggle=node('button',undefined,'catalog-filter-toggle');
     toggle.type='button';
     toggle.setAttribute('aria-expanded','false');
     toggle.setAttribute('aria-controls',[...grid.querySelectorAll('select')].map(select=>select.id).join(' '));
-    grid.querySelector('label').after(toggle);
+    const queryLabel=grid.querySelector('label');
+    queryLabel.after(toggle);
+    const list=browser.querySelector('.catalog-list');
+    const wide=matchMedia('(min-width: 961px)');
+    const placeSearch=()=>{
+      if(wide.matches && list) list.prepend(queryLabel);
+      else grid.prepend(queryLabel);
+    };
+    placeSearch();
+    wide.addEventListener('change',placeSearch);
     const updateToggle=()=>{
       const open=toggle.getAttribute('aria-expanded')==='true';
       const english=document.documentElement.dataset.ui==='en';
-      const count=[...grid.querySelectorAll('select')].filter(select=>select.value && select.value!=='year').length;
+      const count=Number(Boolean(get('pubyear')?.value))+[...grid.querySelectorAll('select')].filter(select=>select.value && select.value!=='year').length;
       const label=open?(english?'Hide filters':'收起筛选'):(english?'Filters and sort':'筛选与排序');
       toggle.textContent=count?label+' ('+count+')':label;
     };
@@ -311,6 +315,78 @@
       updateToggle();
     };
     document.addEventListener('cangjingge:language',updateToggle);
+    // Count matches before applying the year selection, across all result pages.
+    const yearField=node('input');
+    yearField.type='hidden';
+    yearField.id='catalog-pubyear';
+    const yearOf=r=>/^\d{4}$/.test(String(r.year))?Number(r.year):0;
+    const requestedYear=params.get('pubyear');
+    if(requestedYear&&catalog.records.some(r=>yearOf(r)&&String(r.year)===requestedYear))yearField.value=requestedYear;
+    const trend=node('div',undefined,'year-trend');
+    trend.translate=false;
+    const caption=node('div'),title=node('strong'),hint=node('span');
+    const bars=node('div',undefined,'year-bars');
+    const axis=node('div',undefined,'year-axis');
+    caption.append(title,hint);
+    trend.append(yearField,caption,bars,axis);
+    toggle.after(trend);
+    const en=()=>document.documentElement.dataset.ui==='en';
+    function describeBar(bar){
+      hint.textContent=bar?bar.title:(en()?'Pick a year':'点选年份');
+    }
+    function translateTrend(){
+      title.textContent=en()?'Publication year':'收录文献年份';
+      for(const bar of bars.children){
+        const {year,count}=bar.dataset;
+        bar.title=year+' · '+count+(en()?(count==='1'?' paper':' papers'):' 篇');
+        bar.setAttribute('aria-label',bar.title);
+      }
+      describeBar(bars.querySelector('[aria-pressed=true]'));
+      const chip=browser.querySelector('[data-filter=pubyear]');
+      if(chip){
+        chip.translate=false;
+        chip.textContent=(en()?'Year: ':'年份：')+yearField.value+' ×';
+        chip.setAttribute('aria-label',(en()?'Remove year ':'移除年份 ')+yearField.value);
+      }
+    }
+    document.addEventListener('cangjingge:language',translateTrend);
+    function drawYears(rows){
+      const counts=new Map();
+      let end=0;
+      for(const row of rows){
+        const year=yearOf(row);
+        if(!year)continue;
+        counts.set(year,(counts.get(year)||0)+1);
+        end=Math.max(year,end);
+      }
+      trend.hidden=!end;
+      if(!end)return;
+      const start=end-11;
+      const peak=Math.max(...Array.from({length:12},(_,i)=>counts.get(start+i)||0));
+      if(!bars.childElementCount){
+        for(let i=0;i<12;i++){
+          const bar=node('button');
+          bar.type='button';
+          bar.append(node('span'));
+          bar.onmouseenter=bar.onfocus=()=>describeBar(bar);
+          bar.onmouseleave=bar.onblur=()=>describeBar(bars.querySelector('[aria-pressed=true]'));
+          bar.onclick=()=>{
+            yearField.value=bar.dataset.year===yearField.value?'':bar.dataset.year;
+            yearField.dispatchEvent(new Event('change',{bubbles:true}));
+          };
+          bars.append(bar);
+        }
+      }
+      [...bars.children].forEach((bar,i)=>{
+        const year=String(start+i),count=counts.get(start+i)||0;
+        bar.dataset.year=year;
+        bar.dataset.count=String(count);
+        bar.disabled=!count&&yearField.value!==year;
+        bar.setAttribute('aria-pressed',String(year===yearField.value));
+        bar.firstChild.style.height=(100*count/peak)+'%';
+      });
+      axis.replaceChildren(node('span',String(start)),node('span',String(end)));
+    }
     const searchable = buildSearchIndex(catalog.records);
     for (const r of catalog.records) {
       const entry = searchable.get(r.id);
@@ -350,6 +426,7 @@
         try{matched=await parameterQuery}
         catch{
           if(current===requestNo){
+            trend.hidden=true;
             get('results').replaceChildren();
             get('count').textContent=english?'Parameter data unavailable. Retry.':'参数数据未载入，请重试。';
           }
@@ -361,6 +438,8 @@
         (matched ? matched.has(parameterIds.get(r.id)||String(r.pmid)) : matchesQuery(searchable.get(r.id), parsedQuery)) &&
         hasTopic(r, get("topic").value) && hasTopic(r, get("subtopic").value) && hasTopic(r, get("collection").value) &&
         (!get("stage").value || stage(r) === get("stage").value) && matchUsage(r, get("usage").value));
+      drawYears(rows);
+      if(yearField.value)rows=rows.filter(r=>String(r.year)===yearField.value);
       if (get("sort").value === "title") {
         rows.sort((a, b) => a.title.localeCompare(b.title));
       } else {
@@ -388,6 +467,7 @@
       }));
       active.hidden = activeFilters.length === 0;
       get("clear").hidden = activeFilters.length === 0;
+      translateTrend();
       const cards = rows.slice((page - 1) * pageSize, page * pageSize).map(r => {
         const card = node("article", undefined, "zk-catalog-card");
         const heading = node("h3");

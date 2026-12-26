@@ -138,7 +138,11 @@ for(const {element} of cards){
  let preview='';
  if(key){
    let text='';
-   for(let n=key.nextSibling;n&&n.nodeName!=='BR'&&n.nodeName!=='STRONG';n=n.nextSibling)text+=n.textContent;
+   // Inline emphasis often holds the effect size or p value, not a section heading.
+   for(let n=key.nextSibling;n&&n.nodeName!=='BR';n=n.nextSibling){
+     if(n.nodeName==='STRONG' && /^(为什么值得关注|对 TLS|对 tPBM|证据边界|研究局限|原文)/.test(n.textContent.trim()))break;
+     text+=n.textContent;
+   }
    preview=text.trim();
  }
  if(!preview){

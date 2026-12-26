@@ -7,6 +7,26 @@ from build_reading_links import primary_doi, compile_links, uncatalogued_public_
 
 
 class ReadingLinks(unittest.TestCase):
+    def test_result_previews_keep_manual_summaries_and_inline_numbers(self):
+        import tempfile
+        from unittest.mock import patch
+        import build_reading_links as reading
+        with tempfile.TemporaryDirectory() as d, patch.object(reading, 'ROOT', Path(d)):
+            posts = Path(d) / 'notes' / 'posts'
+            posts.mkdir(parents=True)
+            note = posts / 'demo.qmd'
+            source = '<a href="../notes/posts/demo.html" class="quarto-grid-link"><div class="card-text listing-description delink"><strong>英文题名</strong> Title</div></a>'
+            page = posts / 'demo.html'
+            page.write_text('<section id="结果怎么读"><h2>结果怎么读</h2><p>组间差异不显著（p = 0.18）。 <a href="https://example.org">原文</a></p>', encoding='utf8')
+            note.write_text('---\ntitle: demo\ndescription: chosen\n---', encoding='utf8')
+            self.assertEqual(reading.note_previews(source, posts), source)
+            note.write_text('---\ntitle: demo\n---', encoding='utf8')
+            result = reading.note_previews(source, posts)
+            self.assertIn('组间差异不显著（p = 0.18）。', result)
+            self.assertIn('英文题名', result)
+            self.assertEqual(result, reading.note_previews(result, posts))
+            self.assertNotIn('https://', result)
+
     def test_report_missing_papers_without_treating_citations_as_primary(self):
         catalog = [{'doi': '10.1234/known'}]
         studies = [{'id': 'card', 'doi': '10.1234/missing'}]

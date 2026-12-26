@@ -707,9 +707,9 @@ body:has(#quarto-back-to-top) footer.footer { padding-bottom: 3.7rem; }
 #quarto-header .lang-switch button[aria-pressed=true] {background:#174e89;color:#fff}
 #quarto-header .lang-switch button:focus-visible {outline:2px solid currentColor;outline-offset:1px}
 #quarto-header .lang-switch button:hover {text-decoration:underline;text-underline-offset:3px}
-:is(.quarto-dark,body:has(.atlas-home)) #quarto-header .lang-switch {background:#102848;border-color:#89bbda6b}
-:is(.quarto-dark,body:has(.atlas-home)) #quarto-header .lang-switch button {color:#d9e6fa!important;background:transparent!important}
-:is(.quarto-dark,body:has(.atlas-home)) #quarto-header .lang-switch button[aria-pressed=true] {color:#052a3a!important;background:#78ede3!important}
+body.quarto-dark #quarto-header .lang-switch {background:#102848;border-color:#89bbda6b}
+body.quarto-dark #quarto-header .lang-switch button {color:#d9e6fa!important;background:transparent!important}
+body.quarto-dark #quarto-header .lang-switch button[aria-pressed=true] {color:#052a3a!important;background:#78ede3!important}
 html[data-ui=en] #quarto-header .nav-link {letter-spacing:0;white-space:nowrap}
 html[data-ui=en] #quarto-header .navbar-title {font-family:Georgia,serif;letter-spacing:.02em;font-size:1.1em}
 html[data-ui=en] #quarto-header .navbar-title .brand-english {font-size:inherit;color:inherit;letter-spacing:inherit}
@@ -911,7 +911,7 @@ html[data-ui=en] main p a[href*="daily.html"]{margin-inline:.24em}
 @media(min-width:992px) and (max-width:1100px){#quarto-header .command-toggle{display:block}}
 
 #quarto-header .navbar-container .command-toggle{order:12;align-self:center;opacity:1;color:var(--night-link,#284e78)}
-body:has(.atlas-home) #quarto-header .navbar-container .command-toggle{color:#d7ecff}
+
 @media(min-width:992px) and (max-width:1320px){
  #quarto-header .navbar-container .navbar-nav .nav-link{padding-inline:5px;font-size:14px}
 }
@@ -1035,4 +1035,192 @@ pre.text:has(>code){white-space:pre-wrap;overflow-wrap:anywhere}
 @media (min-width:1200px) {
   .zk-catalog-controls label:has(#catalog-subtopic) {grid-column:span 2}
   .zk-catalog-controls label:has(#catalog-topic) {grid-column:span 2}
+}
+
+/* Shared reading scale and surface colors. Keep research data colors independent. */
+body {
+  --cj-font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --cj-ink:#102647; --cj-muted:#48607c; --cj-accent:#1958c5;
+  --cj-line:#dce6f1; --cj-paper:#fff; --cj-tint:#edf4ff; --cj-soft:#f6f9fd;
+}
+body.quarto-dark {
+  --cj-ink:#eaf3ff; --cj-muted:#b3c8e0; --cj-accent:#89c9ff;
+  --cj-line:#344861; --cj-paper:#16283e; --cj-tint:#203b5b; --cj-soft:#122237;
+}
+body #quarto-header .navbar {box-shadow:none;border-bottom:1px solid var(--cj-line);background:var(--cj-paper)!important;font-family:var(--cj-font)}
+body #quarto-header .navbar-brand {font-size:21px;letter-spacing:.015em;font-weight:700;color:var(--cj-ink)!important}
+body #quarto-header .brand-english {font-size:16px;font-weight:500;color:var(--cj-muted);letter-spacing:0}
+body #quarto-header .navbar-brand::before {
+  content:"";display:inline-block;vertical-align:-.13em;margin-right:.38em;width:1.1em;height:1.1em;
+  background:var(--cj-accent);clip-path:polygon(0 8%,15% 12%,15% 80%,43% 88%,43% 97%,0 86%,0 8%,24% 0,47% 7%,47% 80%,24% 73%,24% 0,0 8%,100% 8%,100% 86%,57% 97%,57% 88%,85% 80%,85% 12%,100% 8%,76% 0,76% 73%,53% 80%,53% 7%,76% 0,100% 8%);
+}
+body #quarto-header .navbar-nav .nav-link {color:var(--cj-ink)!important;font-weight:550}
+body #quarto-header .navbar-nav .nav-link:is(.active,:hover) {color:var(--cj-accent)!important;background:transparent!important;border-color:var(--cj-accent)}
+@media(min-width:1200px) {
+  body #quarto-header .navbar-nav .nav-link {padding-inline:clamp(6px,.75vw,14px);font-size:15px}
+}
+@media(max-width:1199px) {body #quarto-header .brand-english {display:none}}
+@media(max-width:540px) {body #quarto-header .navbar-brand {font-size:17px}}
+body main:not(:has(.atlas-home)) :is(#title-block-header h1.title,.quarto-title h1.title,.tool-header h1,h2,h3) {
+  font-family:var(--cj-font);letter-spacing:0;color:var(--cj-ink);text-wrap:pretty;
+}
+body main #title-block-header .subtitle {font-size:1rem;line-height:1.6;color:var(--cj-muted)}
+body main #title-block-header:has(.subtitle) {margin-bottom:1.2rem}
+body main #title-block-header .title {font-size:clamp(1.6rem,2.65vw,2.2rem);line-height:1.35}
+body main :is(.level2,.level3)>p {line-height:1.88;text-wrap:pretty}
+body main:not(:has(.atlas-home)) :is(h2,h3) {line-height:1.45}
+body main:not(:has(.atlas-home)) .level2:not(.recommendation-day)>h2 {margin-top:1.8em;font-size:1.36rem}
+body main .level2>h3 {font-size:1.15rem}
+body main .level2>ul>li+li {margin-top:.46rem}
+body main :is(.listing-title,.listing-title a) {font-family:var(--cj-font);line-height:1.5}
+body main :is(.tool-filter-panel,.tp-filters,.recommendation-fields,.zk-catalog-controls,.publication-controls) :is(input[type=search],select, input[type=date]) {
+  border-radius:8px!important;border-color:var(--cj-line);color:var(--cj-ink);background-color:var(--cj-paper);font-weight:400;
+}
+/* Library: keep search and results together. Filters retain their URL state. */
+main:has(#catalog-browser) #catalog-view-title>h2,
+main:has(#catalog-browser) h2#catalog-view-title {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0}
+#catalog-browser :is(.catalog-list,.catalog-sidebar) {min-width:0}
+#catalog-browser .zk-catalog-controls {
+  padding:16px;gap:14px;background:var(--cj-soft);border:1px solid var(--cj-line);border-radius:12px;
+}
+#catalog-browser .zk-catalog-controls label {font:600 14px/1.4 var(--cj-font);color:var(--cj-muted);min-width:0}
+#catalog-browser .zk-catalog-controls select {width:100%;min-width:0;font-size:14px;text-overflow:ellipsis}
+#catalog-browser #catalog-query {font-size:16px;border:1px solid #7f9dcc;border-radius:9px;color:var(--cj-ink);background-color:var(--cj-paper)}
+#catalog-browser .zk-catalog-status {display:flex;align-items:center;flex-wrap:wrap;margin:12px 0;gap:8px 12px}
+#catalog-browser #catalog-count {font-size:15px;color:var(--cj-muted);margin-right:auto}
+#catalog-browser #catalog-active-filters {order:4;flex-basis:100%}
+#catalog-browser .catalog-saved-actions button {color:var(--cj-accent);font-size:14px;padding:6px 10px}
+#catalog-browser .zk-catalog-pagination-top {padding:6px 0;margin:0;border-block:1px solid var(--cj-line);gap:14px}
+#catalog-browser .zk-catalog-pagination-top button {border:0;background:none;font-size:14px;min-height:34px;padding:4px 8px;color:var(--cj-accent)}
+#catalog-browser .zk-catalog-card {border-color:var(--cj-line);padding:20px 0}
+#catalog-browser .zk-catalog-card h3 {font:700 clamp(17px,1.48vw,21px)/1.42 var(--cj-font);margin:0 0 8px;letter-spacing:-.01em}
+#catalog-browser .zk-catalog-card h3 a {color:var(--cj-ink)!important}
+#catalog-browser .zk-catalog-card h3 a:hover {color:var(--cj-accent)!important}
+#catalog-browser .zk-catalog-card :is(.zk-catalog-authors,p.zk-catalog-meta) {color:var(--cj-muted);font-size:14px;line-height:1.6}
+#catalog-browser :is(.catalog-external,.catalog-help) {padding:10px 0;margin:0;background:none;border:0;border-top:1px solid var(--cj-line);border-radius:0;font-size:14px}
+#catalog-browser .catalog-cross-search {display:flex;flex-wrap:wrap;gap:6px 12px;margin:14px 0;font-size:14px}
+#catalog-browser .catalog-cross-search span {flex-basis:100%;color:var(--cj-muted)}
+#catalog-browser .catalog-cross-search a {text-decoration:none}
+@media(min-width:961px) {
+  #catalog-browser {display:grid;grid-template-columns:minmax(264px,25%) minmax(0,1fr);align-items:start;gap:clamp(24px,3vw,50px)}
+  #catalog-browser .zk-catalog-controls {grid-template-columns:minmax(0,1fr);margin:0}
+  #catalog-browser .zk-catalog-controls>label {grid-column:1/-1}
+  #catalog-browser .catalog-list>label:has(#catalog-query) {display:block;width:100%;font-size:0}
+  #catalog-browser .catalog-list #catalog-query {width:100%;block-size:44px!important;padding:0 16px;margin:0}
+}
+@media(max-width:960px) {
+  #catalog-browser .zk-catalog-controls {padding:10px;gap:10px;margin:0}
+  #catalog-browser .catalog-sidebar {display:flex;flex-wrap:wrap;gap:0 16px}
+  #catalog-browser .catalog-sidebar :is(.catalog-cross-search,.zk-catalog-controls) {flex-basis:100%}
+  #catalog-browser .catalog-cross-search {margin:10px 0;gap:6px 10px}
+  #catalog-browser .catalog-cross-search span {flex-basis:auto}
+  #catalog-browser :is(.catalog-external,.catalog-help) {padding:4px 0;border:0;min-width:0}
+  #catalog-browser .zk-catalog-card {padding:14px 0}
+  #catalog-browser .zk-catalog-pagination-top {font-size:14px}
+}
+/* Keep the latest dated material ahead of the archive. */
+main .daily-links {display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 20px;font-size:15px;margin-bottom:16px}
+main .daily-links .feed-link {margin:0}
+.daily-links .pi-archive {flex:1;min-width:180px}
+.daily-links .pi-archive summary {color:var(--cj-accent);cursor:pointer}
+.daily-links #pi-guide-heading {display:none}
+.daily-links #pi-guide-panel {max-width:46rem}
+main .recommendation-controls:not([hidden]) {padding:14px 16px;background:var(--cj-soft);border:1px solid var(--cj-line);border-radius:12px}
+main .recommendation-fields label {font-size:14px;color:var(--cj-muted)}
+main .recommendation-day>h2 {font:650 17px/1.5 var(--cj-font);color:var(--cj-accent);padding-bottom:10px}
+main .recommendation-entry summary {color:var(--cj-ink);padding:15px 0;line-height:1.55}
+main .recommendation-entry summary::marker {color:var(--cj-accent);font-size:.78em}
+main .recommendation-entry summary small {font-size:13px;color:var(--cj-muted)}
+main .recommendation-entry details[open] {max-width:52rem}
+main .recommendation-entry details[open]>summary {color:var(--cj-accent)}
+@media(min-width:360px) and (max-width:640px) {
+  main .recommendation-controls .recommendation-fields {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  main .recommendation-controls .recommendation-fields label:not(:first-child) {grid-column:auto}
+  main .recommendation-fields :is(input,select,button) {width:100%;min-width:0;font-size:14px}
+}
+
+
+body.quarto-dark #catalog-browser .catalog-sidebar :is(.catalog-external,.catalog-help,.catalog-filter-toggle,summary) {background:transparent!important}
+body #catalog-browser .zk-catalog-card h3 a {font-weight:650}
+@media(max-width:640px) {
+  #catalog-browser #catalog-query::placeholder {text-overflow:ellipsis}
+  #catalog-browser .catalog-sidebar {margin-bottom:8px}
+  #catalog-browser .catalog-sidebar :is(.catalog-help,.catalog-external) summary {font-size:14px}
+}
+
+/* The title and reading scope stay in the note and in listing search. */
+html:not([data-ui=en]) #listing-notes .note-meta-preview,
+html[data-ui=en] #listing-notes .note-result {display:none}
+#listing-notes .card .listing-title {font:700 18px/1.5 var(--cj-font);color:var(--cj-ink)}
+#listing-notes .card .listing-description {font-size:15px;line-height:1.75;color:var(--cj-muted)}
+#listing-notes .card {border:1px solid var(--cj-line);border-radius:12px;box-shadow:none}
+#listing-notes .card:hover {border-color:var(--cj-accent)}
+#listing-notes .listing-actions-group {margin-bottom:16px}
+@media(max-width:600px){
+  main:has(#listing-notes) #title-block-header .subtitle {display:none}
+  main:has(#listing-notes) #notes-topics button {font-size:14px;padding:8px}
+  main:has(#listing-notes) .level2>h2 {margin-top:16px;font-size:18px}
+  main:has(#listing-notes) .level2>p {font-size:14px;line-height:1.65}
+}
+#tpbm-workbench:has(.tp-table) .tp-mobile-jump[hidden] {display:none!important}
+
+/* Keep the search button reachable around the Bootstrap menu breakpoint. */
+@media(max-width:359px), (min-width:992px) and (max-width:1140px) {
+  body #quarto-header .navbar-brand::before {display:none}
+}
+@media(max-width:359px) {
+  html[data-ui=en] body #quarto-header .navbar-brand .brand-english {font-size:13px!important}
+  body #quarto-header .navbar-container {column-gap:1px!important}
+}
+@media(min-width:992px) and (max-width:1140px) {
+  body #quarto-header .navbar-container.container-fluid {margin-inline:0!important;width:100%!important;max-width:100%!important;padding-inline:12px!important}
+  body #quarto-header .quarto-navbar-tools .command-toggle {display:none!important}
+  body #quarto-header .navbar-nav .nav-link {padding-inline:4px!important;font-size:14px!important}
+}
+@media(min-width:1141px) and (max-width:1240px) {
+  body #quarto-header .navbar-nav .nav-link {padding-inline:5px!important}
+}
+
+@media(min-width:992px) and (max-width:1030px) {
+  html[data-ui=en] #quarto-header .navbar-brand .brand-english {font-size:14px!important}
+  html[data-ui=en] body #quarto-header .navbar-brand-container {margin-left:0!important}
+}
+#home-search .home-entry input[type=search] {text-overflow:ellipsis}
+
+/* Year counts always use the same baseline within a set of matches. */
+#catalog-browser .year-trend {grid-column:1/-1;min-width:0;color:var(--cj-muted);font-size:12px;font-variant-numeric:tabular-nums}
+.year-trend>div:not(.year-bars) {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 8px}
+.year-trend strong {font:600 14px var(--cj-font)}
+.year-bars {display:grid;grid-template-columns:repeat(12,1fr);height:64px;margin:8px 0 3px;border-bottom:1px solid var(--cj-line)}
+#catalog-browser .year-bars button {
+  position:relative;display:flex;align-items:end;justify-content:center;min-width:0;min-height:0;
+  border:none!important;padding:0 2px;background:transparent!important;cursor:pointer;
+}
+.year-bars button>span {width:100%;border-radius:4px 4px 0 0;background:linear-gradient(#468fff,#2652c8)}
+.quarto-dark .year-bars button>span {background:linear-gradient(#76dbee,#4381ef)}
+.year-bars button:is(:hover,:focus-visible,[aria-pressed=true])>span {background:linear-gradient(#17c7c0,#008978)}
+.year-bars button[aria-pressed=true] {box-shadow:inset 0 0 0 1px var(--cj-accent);border-radius:4px}
+#catalog-browser .year-bars button:disabled {cursor:default}
+@media(max-width:640px){
+  #catalog-browser .catalog-filter-toggle[aria-expanded=false]~.year-trend {display:none}
+}
+.research-tools .overview-plot:has(.overview-dot:is(:hover,:focus-visible))::before {
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(var(--cj-muted),var(--cj-muted)) var(--x-guide) 0 / 1px 100% no-repeat,
+    linear-gradient(var(--cj-muted),var(--cj-muted)) 0 calc(100% - var(--y-guide)) / 100% 1px no-repeat;
+  opacity:.68;
+}
+@media(prefers-reduced-motion:no-preference){
+  @keyframes cj-read {from{opacity:.25;transform:translateY(6px)}to{opacity:1;transform:none}}
+  @keyframes cj-draw {from{opacity:.35;scale:.55}to{opacity:1;scale:1}}
+  .year-bars button>span {transition:height .32s cubic-bezier(.22,.68,.22,1)}
+  .research-tools .overview-dot {animation:cj-draw .22s var(--arrival,0s) backwards}
+  #catalog-results .zk-catalog-card:nth-child(-n+4),.recommendation-entry details[open] .recommendation-text,
+  #tpbm-workbench .tp-tray .tp-chip {animation:cj-read .22s ease-out}
+  #catalog-results .zk-catalog-card:nth-child(2){animation-delay:.04s}
+  #catalog-results .zk-catalog-card:nth-child(3){animation-delay:.08s}
+  .atlas-tools a .atlas-ico,.atlas-sites a,.atlas-view button,.tp-card {transition:transform .18s ease,background-color .18s,border-color .18s}
+  .atlas-tools a:is(:hover,:focus-visible) .atlas-ico {background:#235ece;color:white;transform:translateY(-3px)}
+  .atlas-sites a:is(:hover,:focus-visible) {transform:translateY(-2px)}
+  #tpbm-workbench .tp-card:is(:focus-within,:hover) {border-color:var(--cj-accent)}
 }
