@@ -464,13 +464,13 @@
       "id": "https://bcn.iums.ac.ir/article-1-3538-en.html",
       "date": "2026-12-06",
       "title": "Sepahvand｜视网膜刺激、可见光闪烁和经颅近红外分开记",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "Three Routes from Light to Cognition: Melanopsin, Entrainment, and Mitochondria",
       "topics": [
         "tpbm"
       ],
       "kind": "方向相关 · 往期",
       "pis": [],
-      "summary": "叙述性综述把几类刺激放在同一框架，也引用 Liu、Gonzalez-Lima、Naeser 的工作。实验记录最好分开眼位可见信号、头皮温度和脑电反应，不用相同输入频率来认定机制相同。",
+      "summary": "叙述性综述把几类刺激放在同一框架，也引用 Liu、Gonzalez-Lima、Naeser 的工作。实验记录最好分开眼位可见信号、头皮温度和脑电反应，不用相同输入频率来认定机制相同。 英文题名来自 Google Scholar 收录的接受稿；正式发表日期未核实。",
       "url": "https://bcn.iums.ac.ir/article-1-3538-en.html"
     },
     {
@@ -743,6 +743,23 @@
       "pis": [],
       "summary": "计划纳入60名成人，主动和假刺激两组各治疗6周。设备登记与预印本的 LED 数不同，尚不能判断温感是否匹配；没有疗效结果。",
       "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370813v1"
+    },
+    {
+      "id": "10.1109/tbme.2026.3761602",
+      "date": "2026-12-15",
+      "title": "用白质功能连接区分临床前阿尔茨海默病",
+      "titleOriginal": "Classification of Preclinical Alzheimer's Disease Based on White Matter Functional Connectivity",
+      "topics": [
+        "white-matter",
+        "methods"
+      ],
+      "kind": "合作论文 · 原始研究",
+      "pis": [
+        "丁兆华（Zhaohua Ding）",
+        "John Gore"
+      ],
+      "summary": "12 月 15 日学术快讯收录。IEEE 书目确认丁兆华、John C. Gore 共同署名。较早的 BrainVAE 预印本与这项工作高度相关，但两版结果未逐项核对，不把预印本指标当作正式发表结果或独立复现。",
+      "url": "https://ieeexplore.ieee.org/document/11840069/"
     }
   ]
 }

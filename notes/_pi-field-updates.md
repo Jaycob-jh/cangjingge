@@ -161,6 +161,14 @@
 <p class="field-summary" lang="zh">会议摘要用脑电估算网络在状态之间转换的难度，报道联合照光和冥想时指标比假刺激低。这里的「能量」来自模型，不是测出来的耗氧或 ATP。</p>
 <div class="field-links"><a data-en="Source" href="https://pubmed.ncbi.nlm.nih.gov/43185397/" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
+<article class="field-card" id="field-d293615167871caf" data-topics="white-matter methods" data-kind="合作论文 · 原始研究" data-identity="10.1109/tbme.2026.3761602">
+<p class="field-meta">合作论文 · 原始研究 · 白质功能 · 研究方法与可重复性</p>
+<h3>用白质功能连接区分临床前阿尔茨海默病</h3>
+<p class="field-original">Classification of Preclinical Alzheimer&#x27;s Disease Based on White Matter Functional Connectivity</p>
+<p class="field-person">关联 PI：丁兆华（Zhaohua Ding）、John Gore</p>
+<p class="field-summary" lang="zh">12 月 15 日学术快讯收录。IEEE 书目确认丁兆华、John C. Gore 共同署名。较早的 BrainVAE 预印本与这项工作高度相关，但两版结果未逐项核对，不把预印本指标当作正式发表结果或独立复现。</p>
+<div class="field-links"><a data-en="Source" href="https://ieeexplore.ieee.org/document/11840069/" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
+</article>
 </section>
 <section data-field-day="2026-12-13"><h2><time datetime="2026-12-13">2026-12-13</time></h2>
 <article class="field-card" id="field-250cff853620304a" data-topics="tpbm" data-kind="团队相关 · 预印本" data-identity="10.21203/rs.3.rs-11539638/v1">
@@ -250,9 +258,9 @@
 <article class="field-card" id="field-73851325c037f73f" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="https://bcn.iums.ac.ir/article-1-3538-en.html">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Sepahvand｜视网膜刺激、可见光闪烁和经颅近红外分开记</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">Three Routes from Light to Cognition: Melanopsin, Entrainment, and Mitochondria</p>
 
-<p class="field-summary" lang="zh">叙述性综述把几类刺激放在同一框架，也引用 Liu、Gonzalez-Lima、Naeser 的工作。实验记录最好分开眼位可见信号、头皮温度和脑电反应，不用相同输入频率来认定机制相同。</p>
+<p class="field-summary" lang="zh">叙述性综述把几类刺激放在同一框架，也引用 Liu、Gonzalez-Lima、Naeser 的工作。实验记录最好分开眼位可见信号、头皮温度和脑电反应，不用相同输入频率来认定机制相同。 英文题名来自 Google Scholar 收录的接受稿；正式发表日期未核实。</p>
 <div class="field-links"><a data-en="Source" href="https://bcn.iums.ac.ir/article-1-3538-en.html" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 <article class="field-card" id="field-22cdfd7123699cf4" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1134/s0012496626600673">
