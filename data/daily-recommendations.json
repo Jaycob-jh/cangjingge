@@ -310,6 +310,26 @@
     ]
   },
   {
+    "date": "2026-12-24",
+    "identity": "doi:10.1186/s12984-026-02257-3",
+    "title": "同一份 MRI，换种组织分割，电场差异会变吗？",
+    "topic": "经颅电刺激",
+    "url": "https://doi.org/10.1186/s12984-026-02257-3",
+    "texts": [
+      "英文标题：Segmentation-driven variability in individualized tDCS electric-field simulations in multiple sclerosis: a comparative computational modelling study\n\nGhaempanah 等用 93 名多发性硬化患者和 46 名对照的 MRI 做个体仿真。颅外组织和刺激设置相同，只换灰质、白质和脑脊液的分割：有的组间电场差异随之变化，甚至反向。\n\n实用做法是用同一个头模成对比较，报告换分割后靶区电场和候选点位的排序是否稳定。这篇量化的是模拟电场，不是实际入脑的光剂量。阅读范围：期刊正文方法与结果。"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "identity": "doi:10.1186/s12984-026-02258-2",
+    "title": "时间干涉与 tACS 对比，哪个认知指标真的不同？",
+    "topic": "经颅电刺激",
+    "url": "https://doi.org/10.1186/s12984-026-02258-2",
+    "texts": [
+      "英文标题：Comparison of clinical outcomes, safety, and fNIRS-derived functional network changes between temporal interference stimulation and conventional tACS for cognitive recovery after stroke: a randomized controlled trial\n\nMaimaitiali 等随机分配 34 名卒中后认知障碍患者，32 人完成试验，比较时间干涉与经颅交流电刺激。主要结局 MoCA 未检出组间差异（p=.312）；次要结局 1-back 准确率改善幅度有组间差异（p=.035）。\n\n读结果先看预设的主要指标，再看有哪些次要信号值得验证。头表的近红外功能成像读出来自可测皮层，不能据此说海马已被直接刺激。阅读范围：期刊方法与结果。"
+    ]
+  },
+  {
     "date": "2026-12-23",
     "identity": "doi:10.1186/s12888-026-08996-w",
     "title": "EEG 引导的个体化颅电刺激改善强迫症量表评分",
