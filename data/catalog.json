@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "topics": [
     {
       "id": "01",
@@ -17940,7 +17940,8 @@
         "06",
         "06.03",
         "07",
-        "07.01"
+        "07.01",
+        "01.05"
       ],
       "reading_status": "已编目",
       "id": "paper-efe65150e59e75c2",
@@ -30829,7 +30830,8 @@
         "04.01",
         "04.02",
         "04.04",
-        "04.05"
+        "04.05",
+        "01.07"
       ],
       "reading_status": "已编目",
       "id": "paper-03ab93b648bbf9c3",
@@ -35154,7 +35156,8 @@
         "01",
         "01.02",
         "07",
-        "07.06"
+        "07.06",
+        "01.04"
       ],
       "reading_status": "已编目",
       "id": "paper-0f134d0affe81e0d",
@@ -58551,7 +58554,11 @@
       "issue": "11",
       "pages": "1569-1581",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.03",
+        "01.05"
+      ],
       "reading_status": "已编目",
       "pmid": "36303070"
     },
@@ -65623,7 +65630,13 @@
       "issue": "7",
       "pages": "E1598-E1607",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.07",
+        "01.08",
+        "04",
+        "04.02"
+      ],
       "reading_status": "已编目",
       "pmid": "29382744"
     },
@@ -69754,7 +69767,12 @@
       "issue": "9",
       "pages": "1348-1355",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.07",
+        "04",
+        "04.02"
+      ],
       "reading_status": "已编目",
       "pmid": "23892552"
     },
@@ -82512,6 +82530,149 @@
       ],
       "reading_status": "全文已读",
       "url": "https://public.magnet.fsu.edu/AToth/NSF%20publication%20access/2024/01%20Newly%20Entered%20Pubs%20January%202024/2023%20cited/2023_Task-dependent%20functional%20connectivity.pdf"
+    },
+    {
+      "id": "paper-dc1d55c18343bfd8",
+      "title": "Variable E-field properties of dual-site tACS with phase lags",
+      "authors": [
+        "Silvana Huertas-Penen",
+        "Maria Carla Piastra",
+        "Oula Puonti",
+        "Bettina C. Schwab"
+      ],
+      "year": 2026,
+      "doi": "10.1162/imag.a.1068",
+      "journal": "Imaging Neuroscience",
+      "volume": "4",
+      "pages": "IMAG.a.1068",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "02.01",
+        "02.06"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://doi.org/10.1162/imag.a.1068"
+    },
+    {
+      "id": "paper-796d648ed6d61945",
+      "title": "Dual-site beta transcranial alternating current stimulation during a bimanual coordination task modulates functional connectivity between motor areas",
+      "authors": [
+        "Mareike A. Gann",
+        "Ilenia Paparella",
+        "Catharina Zich",
+        "Ioana-Florentina Grigoras",
+        "Silvana Huertas-Penen",
+        "Sebastian W. Rieger",
+        "Axel Thielscher",
+        "Andrew Sharott",
+        "Charlotte J. Stagg",
+        "Bettina C. Schwab"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.brs.2025.08.011",
+      "journal": "Brain Stimulation",
+      "volume": "18",
+      "pages": "1566-1578",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "02.07",
+        "04",
+        "04.05"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://doi.org/10.1016/j.brs.2025.08.011"
+    },
+    {
+      "id": "paper-3f42fd4c31fb8ea0",
+      "title": "Measurements and models of electric fields in the in vivo human brain during transcranial electric stimulation",
+      "authors": [
+        "Yu Huang",
+        "Anli A Liu",
+        "Belen Lafon",
+        "Daniel Friedman",
+        "Michael Dayan",
+        "Xiuyuan Wang",
+        "Marom Bikson",
+        "Werner K Doyle",
+        "Orrin Devinsky",
+        "Lucas C Parra"
+      ],
+      "year": 2017,
+      "doi": "10.7554/elife.18834",
+      "journal": "eLife",
+      "volume": "6",
+      "pages": "e18834",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "02.01",
+        "02.06"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://doi.org/10.7554/elife.18834"
+    },
+    {
+      "id": "paper-4a2de536eac40c02",
+      "title": "Causal interactions between fronto-parietal central executive and default-mode networks in humans",
+      "authors": [
+        "Ashley C. Chen",
+        "Desmond J. Oathes",
+        "Catie Chang",
+        "Travis Bradley",
+        "Zheng-Wei Zhou",
+        "Leanne M. Williams",
+        "Gary H. Glover",
+        "Karl Deisseroth",
+        "Amit Etkin"
+      ],
+      "year": 2013,
+      "doi": "10.1073/pnas.1311772110",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "110",
+      "pages": "19944-19949",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "01",
+        "01.07",
+        "01.08",
+        "01.09"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://doi.org/10.1073/pnas.1311772110"
+    },
+    {
+      "id": "paper-cffbbb2ba7643804",
+      "title": "Neurophysiological signatures of cortical micro-architecture",
+      "authors": [
+        "Golia Shafiei",
+        "Ben D. Fulcher",
+        "Bradley Voytek",
+        "Theodore D. Satterthwaite",
+        "Sylvain Baillet",
+        "Bratislav Misic"
+      ],
+      "year": 2023,
+      "doi": "10.1038/s41467-023-41689-6",
+      "journal": "Nature Communications",
+      "volume": "14",
+      "pages": "6000",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.03",
+        "03",
+        "03.03",
+        "01.02"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://doi.org/10.1038/s41467-023-41689-6"
     }
   ]
 }
