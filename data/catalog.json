@@ -15676,6 +15676,7 @@
         "06.04"
       ],
       "reading_status": "已编目",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9159610/",
       "id": "paper-8f354cdc19db2302"
     },
     {
@@ -19336,6 +19337,7 @@
         "07.03"
       ],
       "reading_status": "已编目",
+      "url": "https://elifesciences.org/articles/70092",
       "id": "paper-da5500cc7fe0de6f"
     },
     {
@@ -25062,6 +25064,7 @@
         "04.03"
       ],
       "reading_status": "已编目",
+      "url": "https://www.hse.ru/data/2022/02/17/1747851579/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F%20%E2%84%963%20A%20battery%20of%20Cognitive%20Tasks.pdf#page=1",
       "id": "paper-9a3c3d5444fe4146"
     },
     {
@@ -42475,6 +42478,7 @@
         "07.02"
       ],
       "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9748426/",
       "id": "paper-3896f5e750114090"
     },
     {
@@ -42775,7 +42779,7 @@
       "id": "paper-328fc92d505ee6a2"
     },
     {
-      "title": "<1962-the-beer-lambert-law.pdf>",
+      "title": "The Beer-Lambert Law",
       "authors": [],
       "year": null,
       "doi": "10.1021/ed039p333",

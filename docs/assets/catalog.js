@@ -112,6 +112,14 @@
         detail.append(pubmed);
       }
       if (!record.doi && !pmid && record.url) detail.append(link("查看原始资料", record.url));
+      if (record.title?.trim()) {
+        const exactTitle = new URL('https://scholar.google.com/scholar');
+        exactTitle.searchParams.set('q', '"' + record.title.trim().replaceAll('"', '') + '"');
+        const byTitle = link(document.documentElement.dataset.ui === 'en' ? 'Search by original title' : '按原题搜索', exactTitle.href);
+        byTitle.target = '_blank';
+        byTitle.rel = 'noopener noreferrer';
+        detail.append(' · ', byTitle);
+      }
       detail.append(node("p", [typeName(record.type), "阅读进度：" + progress(record)].filter(Boolean).join(" · ")), topicLinks(record));
       appendEvidence(detail, record);
       const intake = new URLSearchParams({id:record.id});
