@@ -90,6 +90,36 @@
     ]
   },
   {
+    "date": "2026-12-26",
+    "identity": "doi:10.1038/s41598-026-85095-6",
+    "title": "白质 BOLD 的 0.06 Hz 峰，是从哪里来的？",
+    "topic": "白质功能",
+    "url": "https://doi.org/10.1038/s41598-026-85095-6",
+    "texts": [
+      "英文标题：A realistic model of resting-state BOLD spectra in white matter\n\nGore、Ding 等用既有 120 人的 HCP 数据检验一个解释：白质血流动力学响应像滤波器，即使输入没有固定节律，也能让约 0.06 Hz 的频段显得突出。模型对组均频谱的拟合 R²=0.987，但峰尖仍有残差。同批心率和呼吸信号没有显示稳定的同频峰，也还不能排除其他生理来源。\n\n做白质分析时，先分清是输入本身有节律，还是测量过程放大了某个频段。阅读范围：期刊接收稿摘要与公开图表（图 3–4）。[11 月预印本（同一工作）](https://doi.org/10.21203/rs.3.rs-11473671/v1)"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "identity": "doi:10.1038/s41467-026-80539-z",
+    "title": "看电影时，什么会让不同观众的脑活动更同步？",
+    "topic": "fMRI 脑网络",
+    "url": "https://doi.org/10.1038/s41467-026-80539-z",
+    "texts": [
+      "英文标题：Posterior cingulate cortex-centered default mode network dynamics encode shared affective appraisal during narrative comprehension\n\nPark 等比较两套观影 fMRI 数据，最终纳入 32 名儿童青少年和 312 名成人，两套数据使用不同影片。观众对剧情的情绪评价更一致时，默认网络（包括后扣带区域）也更同步。\n\n用电影测试个体连接的稳定性时，把同一片段复测和换片后的表现分开报告；否则，共同剧情驱动的相似性可能看起来像稳定的个人特征。这项研究没有直接测量个人连接的跨日稳定性。阅读范围：期刊接收稿摘要与样本筛选方法。"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "identity": "doi:10.1038/s41531-026-01687-z",
+    "title": "结构–功能耦合与症状相关，距离能解释多少？",
+    "topic": "脑梯度与连接组学",
+    "url": "https://doi.org/10.1038/s41531-026-01687-z",
+    "texts": [
+      "英文标题：Associations between brain structure-function coupling and non-motor symptom burdens in Parkinson’s disease\n\nLin 等比较了 196 名帕金森病患者和 60 名对照的扩散及静息态 MRI。用两套图谱都没检出全脑耦合的组间差异；患者内部，一些症状与耦合有关，但校正连边距离后关联减弱。\n\n分析时可以把距离校正前后的结果并列。这样能看出结论是否依赖连边远近。研究是横断面的，不能说明病程变化。阅读范围：期刊接收稿公开摘要。"
+    ]
+  },
+  {
     "date": "2026-12-25",
     "identity": "doi:10.1002/jbio.202000095",
     "title": "Transcranial photobiomodulation attenuates pentylenetetrazole-induced status epilepticus in peripubertal rats",
@@ -257,6 +287,26 @@
     "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1977043/full",
     "texts": [
       "**方法类别**　θ 频段经颅交流电刺激（tACS）联合电针。  \n**来源与日期**　Xiayan Xue 等，*Frontiers in Neurology*，2026-12-23 正式发表。  \n**研究设计**　单中心试验随机分配 60 人，58 人纳入分析。两组接受相同 tACS，分别加用真电针或假电针，主要终点为两周后的 MoCA 总分。  \n**关键结果**　基线校正后，真电针组 MoCA 高 **2.71 分**（95% CI 2.06–3.36）。  \n**为什么值得关注**　固定共同治疗后，组间比较可以回答加用电针的增量效应。  \n**对 TLS/tPBM 的可迁移启示**　若要区分光刺激与联合干预各自的贡献，可同时设置光刺激和联合干预的独立对照。  \n**证据边界**　两组均接受 tACS，研究无法估计 tACS 的独立效果或两种干预的交互作用。  \n原文：[期刊原文](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1977043/full)"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "identity": "doi:10.1038/s41562-026-02581-7",
+    "title": "脑结构偏离多少，取决于拿谁作参照吗？",
+    "topic": "脑发育与个体差异",
+    "url": "https://doi.org/10.1038/s41562-026-02581-7",
+    "texts": [
+      "英文标题：Population-specific brain charts reveal differences between Chinese and predominantly White participants from Europe, North America and Oceania\n\nSun 等（崔再续参与）用 43,037 名中国参与者的结构 MRI 建参考曲线，并与 56,339 名以白人为主的参与者比较。在另取的 26 个站点、1,271 名中国健康参与者中，用中国人群模型，296 项脑结构指标里有 44 项的预测准确性至少提高 10%；换到独立的、以白人为主的样本，人群匹配的另一套模型更准。\n\n拿身高曲线作类比：先选合适的参照，再解释一个人离常见范围有多远。曲线描述不同年龄人群的分布，不是同一个人一生的脑变化。阅读范围：期刊摘要与公开图表。[北师大团队解读 · 图 5](https://brain.bnu.edu.cn/kyjz/5d3eaad13c1d4a40b52bc9210c6b8b48.htm)"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "identity": "url:https://www.neurosciences.asso.fr/lalettre/index.php/revue/article/view/137/137",
+    "title": "红外光与大脑：穿得深，就一定更有效吗？",
+    "topic": "经颅光刺激",
+    "url": "https://www.neurosciences.asso.fr/lalettre/index.php/revue/article/view/137/137",
+    "texts": [
+      "英文标题：Infrared light and the brain: where does photobiomodulation stand?\n\nCalì、Mitrofanis 等在法国神经科学学会通讯中梳理了线粒体、动物神经保护与早期临床研究。这是一篇述评，不是新的疗效试验。\n\n图 1 把两个问题摆在一起：不同波长到达组织的能力不同，组织对光的生物反应也不同。因此，报告光源输出还不够；比较效果前，要说明到达靶区的剂量是实测、模型估计，还是尚不明确。原题：La lumière infrarouge et le cerveau : où en est la photobiomodulation ? 阅读范围：学会通讯全文，图 1。"
     ]
   },
   {

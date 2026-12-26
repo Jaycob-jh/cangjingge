@@ -206,8 +206,17 @@
     "pmid": "43223975",
     "title_en": "A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites."
   },
+  "doi:10.1038/s41467-026-80539-z": {
+    "title_en": "Posterior cingulate cortex-centered default mode network dynamics encode shared affective appraisal during narrative comprehension"
+  },
   "doi:10.1038/s41467-026-80657-8": {
     "title_en": "Ultrasonic amygdala modulation promotes calmer responses and adaptive decisions under threat"
+  },
+  "doi:10.1038/s41562-026-02581-7": {
+    "doi": "10.1038/s41562-026-02581-7",
+    "pmid": "43224076",
+    "title_en": "Population-specific brain charts reveal differences between Chinese and predominantly White participants from Europe, North America and Oceania",
+    "version_doi": "10.1101/2025.06.17.659820"
   },
   "doi:10.1038/s41562-026-02627-w": {
     "pmid": "43040044",
@@ -256,6 +265,9 @@
   },
   "doi:10.1038/s41598-026-76156-x": {
     "title_en": "Characterizing the mechanisms that determine the strength of the subjectively perceived discomfort during transcranial magnetic stimulation"
+  },
+  "doi:10.1038/s41598-026-85095-6": {
+    "version_doi": "10.21203/rs.3.rs-11473671/v1"
   },
   "doi:10.1038/s41746-026-03417-4": {
     "title_en": "Reinforcement learning for repetitive transcranial magnetic stimulation protocol selection in treatment-resistant depression"
