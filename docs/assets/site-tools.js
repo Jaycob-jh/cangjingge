@@ -1,5 +1,26 @@
 (() => {
   const root = new URL('../', document.currentScript.src);
+  // Older generated pages keep their existing HTML and share this navigation upgrade.
+  const dailyUrl = new URL('notes/daily.html', root);
+  const fieldUrl = new URL('notes/field-updates.html', root);
+  const nav = document.querySelector('#quarto-header .navbar-nav.me-auto');
+  if (nav && !Array.from(nav.querySelectorAll('a[href]')).some(a => new URL(a.href).pathname === fieldUrl.pathname)) {
+    const daily = Array.from(nav.querySelectorAll('a[href]')).find(a => new URL(a.href).pathname === dailyUrl.pathname);
+    const sibling = daily?.closest('li.nav-item');
+    if (sibling) {
+      const li = document.createElement('li');
+      li.className = 'nav-item';
+      const a = document.createElement('a');
+      a.className = 'nav-link';
+      a.href = fieldUrl.href;
+      const label = document.createElement('span');
+      label.className = 'menu-text';
+      label.textContent = '领域动态';
+      a.append(label);
+      li.append(a);
+      sibling.after(li);
+    }
+  }
   // Our header stays visible even when Quarto unpins it during scrolling.
   const header=document.getElementById('quarto-header');
   const side=document.getElementById('quarto-margin-sidebar');

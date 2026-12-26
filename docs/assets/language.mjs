@@ -195,6 +195,7 @@ fMRI 脑网络|fMRI and brain networks
 光刺激证据|Evidence search
 论文笔记|Paper notes
 每日推荐|Daily recommendations
+领域动态|Field updates
 公众号文献|WeChat articles
 神经调控与光刺激|Neuromodulation and light stimulation
 在其他栏目检索|Search other sections
@@ -1443,6 +1444,7 @@ function english(text,el){
   if(el.closest('.atlas-tools')){
     if(text==='研究专题')return 'Research topics';
     if(text==='每日推荐')return 'Daily reading';
+    if(text==='领域动态')return 'Field updates';
     if(text==='按推荐日期读论文')return 'Browse papers by date';
   }
   if(text==='NEUROMODULATION')return 'RESEARCH COLLECTION';

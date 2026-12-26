@@ -25,6 +25,7 @@ project:
     - "assets/site-tools.js"
     - "assets/language.mjs"
     - "assets/recommendations.mjs"
+    - "assets/pi-field-updates.mjs"
     - "assets/home-search.mjs"
     - "assets/cortex.bin"
     - "assets/cortex-regions.bin"
@@ -104,6 +105,8 @@ website:
         href: research/ask.qmd
       - text: "每日推荐"
         href: notes/daily.qmd
+      - text: "领域动态"
+        href: notes/field-updates.qmd
       - text: "论文笔记"
         href: notes/index.qmd
       - text: "研究专题"

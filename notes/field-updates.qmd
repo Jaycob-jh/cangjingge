@@ -1,0 +1,33 @@
+---
+title: "领域动态"
+subtitle: "查找关注的课题组新作、重要合作与引用进展"
+toc: false
+---
+
+按动态日期（北京时间）倒序。发表日期与首次收录不同时，在条目里分别注明。同一研究可归入多个方向，但只保留一条；重点研读另见[每日推荐](daily.qmd)。
+
+```{=html}
+<style>
+.field-filters { margin: 1.25rem 0; }
+.field-chips, .field-controls { display: flex; align-items: end; flex-wrap: wrap; gap: .45rem; margin-bottom: .55rem; }
+.field-filters button, .field-controls input { border: 1px solid var(--bs-border-color); background: var(--bs-body-bg); color: var(--bs-body-color); border-radius: .55rem; padding: .45rem .72rem; font: inherit; }
+.field-filters button[aria-pressed="true"] { background: var(--bs-primary); color: #fff; border-color: var(--bs-primary); }
+.field-controls label { display: grid; gap: .15rem; max-width: 100%; }
+.field-controls input { max-width: 100%; }
+.field-filters button:focus-visible, .field-controls input:focus-visible { outline: .2rem solid var(--bs-primary); outline-offset: .12rem; }
+.field-card { border: 1px solid var(--bs-border-color); border-radius: .7rem; padding: 1rem; margin: .8rem 0; overflow-wrap: anywhere; }
+.field-card h3 { margin: .35rem 0; }
+.field-card p { margin: .38rem 0; }
+.field-meta, .field-person, .field-original { color: var(--bs-secondary-color); }
+.field-card a { display: inline-block; margin-top: .28rem; }
+.field-card[hidden], [data-field-day][hidden], .field-filters[hidden] { display: none !important; }
+</style>
+```
+
+{{< include _pi-field-updates.md >}}
+
+[2026 年 11 月至 12 月：经颅光刺激往期导读](issues/2026-12-20-pi-reading-archive.qmd)
+
+```{=html}
+<script type="module" src="../assets/pi-field-updates.mjs"></script>
+```

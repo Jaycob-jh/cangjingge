@@ -24,6 +24,7 @@ def main():
     run(sys.executable, 'scripts/build_topic_literature.py')
     run(sys.executable, 'scripts/build_reading_links.py')
     run(sys.executable, 'scripts/build_discovery.py')
+    run(sys.executable, 'scripts/build_pi_field_updates.py')
     run('node', 'scripts/count_targets.mjs')
     run(sys.executable, 'scripts/build_people.py')
     run(sys.executable, 'scripts/validate.py')

@@ -17,6 +17,7 @@ listing:
 
 ```{=html}
 <div class="daily-links">
+<a class="feed-link" href="field-updates.html">按研究方向浏览领域动态</a>
 <a class="feed-link" href="../rss.xml">订阅 RSS</a>
 <details class="pi-archive"><summary>PI 邮报导读</summary>
 ```
