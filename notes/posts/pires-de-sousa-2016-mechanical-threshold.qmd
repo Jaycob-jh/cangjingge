@@ -1,0 +1,26 @@
+---
+title: "照光后 6 小时的机械痛阈还有变化吗？"
+date: 2026-12-26
+doi: "10.1117/1.nph.3.1.015003"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Transcranial low-level laser therapy (810 nm) temporarily inhibits peripheral nociception: photoneuromodulation of glutamate receptors, prostatic acid phophatase, and adenosine triphosphate
+
+**阅读范围**　期刊更正后全文，2016-01-25 首次在线发表，3 月 16 日更正，另见[勘误](https://doi.org/10.1117/1.nph.3.1.019801)。PMID 26835486。
+
+## 怎么做
+
+研究者给小鼠连续照光 24 秒或 120 秒，另设关机对照，每组 5 只测机械痛阈。
+
+## 结果怎么读
+
+图 2 中，120 秒组在照光后 2 小时达到 65.2 克力，6 小时仍高于对照组（p < 0.05）。24 秒组与对照组在各时间点均无显著差异。
+
+方法 2.2 与表 1（PDF 第 3 页）。雄性 BALB/c 小鼠每组 15 只，机械阈值子样本每组 5 只。光纤接触前囟投影处头皮，连续光，面积 1 cm²，功率 300 mW，辐照度 300 mW/cm²。GL24 为 24 秒、7.2 J/cm²，GL120 为 120 秒、36 J/cm²。GC 接触 120 秒，激光关闭。标题、摘要及方法标为 810 nm，结果 3.1 与讨论另写 808 nm，波长需保留这一差异。图 2 与结果 3.1（第 6 页）列出基线及照光后 1、2、3、6、24 小时的测量。GL24 的最高均值为 3 小时的 38.3 克力。两组峰值出现在不同时间。24 小时各组均回到基线。
+
+## 对实验设计有什么用
+
+延长照射也增加了能量，实验中应同时报告时长和能量密度。
+
+[全文 · 图 2](https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=6) · [DOI 10.1117/1.nph.3.1.015003](https://doi.org/10.1117/1.nph.3.1.015003) · [按问题读](../issues/2026-12-26-analgesic-time-course.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/pires-de-sousa-2016-mechanical-threshold.qmd)

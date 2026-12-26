@@ -1,5 +1,95 @@
 [
   {
+    "date": "2026-12-26",
+    "identity": "doi:10.1016/0031-9384(95)02080-2",
+    "title": "Analgesic effects of cranial laser treatment in two rat nociception models",
+    "topic": "经颅光刺激",
+    "url": "https://europepmc.org/article/MED/8700944",
+    "texts": [
+      "1. **奠基研究｜Wedlock 等，1996**　研究者在大鼠中脑上方的头皮照射 820 nm 脉冲激光，分别测热板上的舔后爪潜伏期和甩尾潜伏期。与零剂量对照相比，两种反应总体都延迟。热板试验测到照光后 24 小时，甩尾只测到 1 小时。设计随访时，要给每个终点单独列出测量时间。 [公开摘要](https://europepmc.org/article/MED/8700944)｜PMID 8700944"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "identity": "doi:10.1117/1.nph.3.1.015003",
+    "title": "Transcranial low-level laser therapy (810 nm) temporarily inhibits peripheral nociception: photoneuromodulation of glutamate receptors, prostatic acid phophatase, and adenosine triphosphate",
+    "topic": "经颅光刺激",
+    "url": "https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=6",
+    "texts": [
+      "2. **剂量与时间｜Pires de Sousa 等，2016**　研究者给小鼠连续照光 24 秒或 120 秒，另设关机对照，每组 5 只测机械痛阈。图 2 中，120 秒组在照光后 2 小时达到 65.2 克力，6 小时仍高于对照组（p < 0.05）。24 秒组与对照组在各时间点均无显著差异。延长照射也增加了能量，实验中应同时报告时长和能量密度。 [全文 · 图 2](https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=6)｜PMID 26835486"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "identity": "doi:10.1113/jp289109",
+    "title": "Transcranial photobiomodulation with near-infrared laser induces analgesia in rats",
+    "topic": "经颅光刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-fig-0002",
+    "texts": [
+      "3. **近期研究｜Wang 等，2026**　大鼠先接受 8 分钟连续照光或假刺激，再向后爪注射甲醛溶液，每组 6 只。图 2E 显示，1064 nm 组在注射后 25 至 60 分钟的痛行为评分低于假刺激组，60 分钟时 p = 0.023。三种波长的辐照度不同。比较波长时要控制辐照度，并明确标出注射时点。 [全文 · 图 2E–G](https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-fig-0002)｜PMID 41491608"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "identity": "doi:10.1002/ejp.2145",
+    "title": "Task-dependent functional connectivity of pain is associated with the magnitude of placebo analgesia in pain-free individuals",
+    "topic": "fMRI 脑网络",
+    "url": "https://public.magnet.fsu.edu/AToth/NSF%20publication%20access/2024/01%20Newly%20Entered%20Pubs%20January%202024/2023%20cited/2023_Task-dependent%20functional%20connectivity.pdf#page=9",
+    "texts": [
+      "4. **任务 fMRI｜Bush 等，2023**　55 名健康成人先接受手掌热痛测试，再涂无活性乳膏并接受减痛暗示，重复测试。平均痛评分从 43.9 降至 37.7。图 4–5 显示，左侧额中回与顶上小叶之间的任务态连接增强越明显，痛评分降幅越大（R² = 0.34）。光刺激试验可在每次测试前记录疼痛预期，结合假刺激对照解读脑网络变化。 [全文 · 图 4–5](https://public.magnet.fsu.edu/AToth/NSF%20publication%20access/2024/01%20Newly%20Entered%20Pubs%20January%202024/2023%20cited/2023_Task-dependent%20functional%20connectivity.pdf#page=9)｜PMID 37344957"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "identity": "doi:10.1016/j.nicl.2026.104105",
+    "title": "强迫症 rTMS 的疗效关联随靶点而变",
+    "topic": "精准神经调控",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240427/",
+    "texts": [
+      "**方法类别**　静息态功能连接与个体化 rTMS 靶点。  \n**来源与日期**　A. C. Coomans 等，*NeuroImage: Clinical*，2026-12-22 在线发表，12-25 入库。  \n**研究设计**　用 391 人的参考数据构建靶点网络，再分析随机试验中 60 名强迫症患者的治疗前连接。三组分别刺激左侧背外侧前额叶、左侧前辅助运动区或头顶对照区，均联合暴露与反应预防治疗。  \n**关键结果**　前额叶组中，靶点与额顶网络的正连接越强，症状改善越大。前辅助运动区组中，靶点与内侧顶叶的负连接越强，改善越大。  \n**为什么值得关注**　两个靶点对应的连接方向不同，合并分析可能掩盖这种差异。  \n**对 TLS/tPBM 的可迁移启示**　预先定义各照射靶点的正、负连接网络，再检验基线连接与刺激条件的交互。  \n**证据边界**　摘要报告的是小样本组内关联，尚无独立预测验证。联合治疗也限制了对 rTMS 独立贡献的判断。  \n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43240427/)"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "identity": "doi:10.21203/rs.3.rs-11164315/v1",
+    "title": "任务态 fMRI 引导右额下回 iTBS，强迫症试验未达到主要终点",
+    "topic": "精准神经调控",
+    "url": "https://doi.org/10.21203/rs.3.rs-11164315/v1",
+    "texts": [
+      "**方法类别**　个体化靶向、机器人辅助间歇性 θ 爆发刺激（iTBS）。  \n**来源与日期**　M. Polosan 等，*Research Square*，2026-12-24 上线｜**预印本，未经同行评审**。  \n**研究设计**　55 名患者参加Ⅲ期双盲随机试验，接受真刺激或模拟假刺激。主要终点为第 21 天耶鲁–布朗强迫量表评分下降至少 35% 的患者比例。  \n**关键结果**　真刺激组达标率为 **14.8%**，假刺激组为 **7.7%**，组间差异未达显著（p＝0.18）。两组症状均随时间改善。  \n**为什么值得关注**　研究直接检验了个体化定位能否带来额外临床收益。  \n**对 TLS/tPBM 的可迁移启示**　即使采用个体化影像定位，也应设置可信的假刺激，并预先确定临床应答阈值。  \n**证据边界**　本次核实 Europe PMC 摘要。神经生理分层结果属于探索性发现，仍需独立验证。  \n原文：[Research Square 预印本](https://doi.org/10.21203/rs.3.rs-11164315/v1)"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "identity": "doi:10.1016/j.neuroscience.2026.12.039",
+    "title": "运动网络靶向综述：手功能、步态与运动学习如何选靶点",
+    "topic": "精准神经调控",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240787/",
+    "texts": [
+      "**方法类别**　网络引导 rTMS、个体电场建模与 EEG 定时。  \n**来源与日期**　S. H. Jin 等，*Neuroscience*，2026-12-24 在线发表，12-25 入库。  \n**研究设计**　小型综述，覆盖卒中、帕金森病等运动障碍，以及健康人的精细运动和运动学习研究。  \n**关键结果**　作者梳理了卒中后手功能、帕金森病步态改善与运动网络连接变化的关系，并讨论了影像、白质连接和个体电场模型在靶点选择中的作用。  \n**为什么值得关注**　综述把靶点选择、刺激时机和运动中的脑活动监测放在同一实验框架下。  \n**对 TLS/tPBM 的可迁移启示**　先根据任务确定目标网络，再用个体光传播模型估计覆盖范围，用 EEG 或 fNIRS 检验响应。  \n**证据边界**　摘要未提供合并效应量。个体连接和脑状态能否可靠预测运动收益，仍待前瞻验证。  \n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43240787/)"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "identity": "doi:10.36425/rehab720776",
+    "title": "卒中后上肢康复：增加 tDCS 与调整训练顺序均有独立比较",
+    "topic": "经颅电刺激",
+    "url": "https://doi.org/10.36425/rehab720776",
+    "texts": [
+      "**方法类别**　低频 rTMS 联合阴极 tDCS。  \n**来源与日期**　Yakov Yu. Zakharov 等，*Physical and Rehabilitation Medicine, Medical Rehabilitation*，2026-12-25 在线发表。  \n**研究设计**　199 名缺血性卒中后偏瘫患者随机分三组，均接受 rTMS。前两组采用相同康复顺序，分别加真或假 tDCS。第三组加假 tDCS，康复顺序不固定。  \n**关键结果**　联合刺激组短期上肢肌力改善优于另两组。12 周时，该组的上肢综合结局仍优于同顺序假刺激组。两组假 tDCS 之间也有差异，固定顺序组表现更好。下肢未见组间差异。  \n**为什么值得关注**　三组设计能分别估计增加 tDCS 和调整康复顺序的效果。  \n**对 TLS/tPBM 的可迁移启示**　联合认知训练或康复时，固定并记录照射与任务的先后顺序，避免把顺序差异归因于光刺激。  \n**证据边界**　仅核实出版社提交至 Crossref 的摘要。研究缺少联合刺激加非固定顺序组，无法检验两因素的交互作用。  \n原文：[期刊原文](https://doi.org/10.36425/rehab720776)"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "identity": "doi:10.1109/tuson.2026.3768081",
+    "title": "微型经颅超声装置穿过离体鼠颅骨后仍能聚焦",
+    "topic": "经颅聚焦超声",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239779/",
+    "texts": [
+      "**方法类别**　经颅聚焦超声｜**离体鼠颅骨与水听器测量**。  \n**来源与日期**　Y. Wu 等，*IEEE Transactions on Ultrasonics*，2026-12-24 在线发表，12-25 入库。  \n**研究设计**　研究以相位反转菲涅耳波带片控制声波传播，并用黏附水凝胶改善耦合。比较水中、穿过鼠颅骨及无透镜条件下的声场。  \n**关键结果**　穿过鼠颅骨后，与无透镜条件相比，峰值声压从 28.2 升至 148 kPa，横向焦斑由 2.14 × 3.57 mm 缩至 0.48 × 0.50 mm。  \n**为什么值得关注**　研究同时报告了穿颅后的峰值和空间分布，可据此判断聚焦是否保留。  \n**对 TLS/tPBM 的可迁移启示**　光传播验证可同时比较入射面与穿颅后的峰值、光斑宽度和位置偏移，并单独检验耦合条件。  \n**证据边界**　摘要未报告人体或活体脑响应。鼠颅骨实验的声学数值不能直接用于人体光剂量估计。  \n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43239779/)"
+    ]
+  },
+  {
     "date": "2026-12-25",
     "identity": "doi:10.1002/jbio.202000095",
     "title": "Transcranial photobiomodulation attenuates pentylenetetrazole-induced status epilepticus in peripubertal rats",

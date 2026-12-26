@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="pulse-duty"></div>
 <section class="topic-bibliography" aria-label="脉冲频率与占空比相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">44 篇论文</p>
+<p data-topic-count aria-live="polite">45 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -371,6 +371,15 @@
 <a href="../library/record.html?id=paper-6873432ae5479f4e">查看文献详情</a> · <a href="../notes/posts/oron-2006-stroke-function.html">论文笔记</a> · <a href="../library/tpbm/oron-2006-stroke-function.html">参数与图表</a> · <a href="tpbm-compare.html?selected=oron-2006-stroke-function">加入对比</a>
 </p>
 <p>连续光与70Hz脉冲；占空比未报告，不从频率补出。</p>
+</article>
+<article id="paper-b30499cbedde4c26158c" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/0031-9384(95)02080-2">Analgesic effects of cranial laser treatment in two rat nociception models</a></h3>
+<p>1996 · Wedlock P; Shephard RA; Little C · Physiology &amp; behavior</p>
+<p class="topic-doi">10.1016/0031-9384(95)02080-2</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-4a71a0ec79991739">查看文献详情</a> · <a href="../notes/posts/wedlock-1996-cranial-laser.html">论文笔记</a>
+</p>
+<p>摘要列出 820 nm、5 kHz。各组改变剂量，未比较不同脉冲频率。</p>
 </article>
 </div>
 <p data-topic-empty hidden>没有匹配论文，试试更短的词或 DOI。</p>

@@ -1,7 +1,82 @@
 [
   {
+    "listing": "/notes/questions.html",
+    "items": [
+      "/notes/issues/2026-12-26-analgesic-time-course.html",
+      "/notes/issues/2026-12-25-acute-versus-recurrent-seizures.html",
+      "/notes/issues/2026-12-24-glial-function.html",
+      "/notes/issues/2026-12-23-pi-lewylight.html",
+      "/notes/issues/2026-12-23-pi-monteiro-sham.html",
+      "/notes/issues/2026-12-23-spatial-memory-strategy.html",
+      "/notes/issues/2026-12-22-glial-markers-and-bold.html",
+      "/notes/issues/2026-12-21-head-abdomen-controls.html",
+      "/notes/issues/2026-12-20-pi-reading-archive.html",
+      "/notes/issues/2026-12-20-stroke-functional-endpoints.html",
+      "/notes/issues/2026-12-19-amyloid-memory-connectivity.html",
+      "/notes/issues/2026-12-18-sleepiness-versus-night-sleep.html",
+      "/notes/issues/2026-12-17-aging-memory-measures.html",
+      "/notes/issues/2026-12-16-model-target-dose.html",
+      "/notes/issues/2026-12-15-autism-social-outcomes.html",
+      "/notes/issues/2026-12-14-fear-recall.html",
+      "/notes/issues/2026-12-13-memory-practice.html",
+      "/notes/issues/2026-12-12-optical-measurement-plane.html",
+      "/notes/issues/2026-12-11-perfusion-neural-behavior.html",
+      "/notes/issues/2026-12-10-parkinson-walking-balance.html",
+      "/notes/issues/2026-12-09-depression-add-on.html",
+      "/notes/issues/2026-12-08-dementia-cognitive-endpoints.html",
+      "/notes/issues/2026-12-07-ischemia-protection-function.html",
+      "/notes/issues/2026-12-06-neural-change-executive-control.html",
+      "/notes/issues/2026-12-04-head-or-body.html",
+      "/notes/issues/2026-12-02-injury-behavior-memory.html",
+      "/notes/issues/2026-12-01-stroke-functional-recovery.html",
+      "/notes/issues/2026-11-30-alertness-resting-drift.html",
+      "/notes/issues/2026-11-29-retest-practice-order.html",
+      "/notes/issues/2026-11-26-sleep-memory-pathways.html",
+      "/notes/issues/2026-11-24-repeat-dose-followup.html",
+      "/notes/issues/2026-11-23-light-delivery-targets.html",
+      "/notes/issues/2026-11-22-depression-sham-expectancy.html",
+      "/notes/issues/2026-11-21-early-response-prediction.html",
+      "/notes/issues/2026-11-20-parkinson-motor-controls.html",
+      "/notes/issues/2026-11-19-injury-recovery.html",
+      "/notes/issues/2026-11-18-stress-hormones-behavior.html",
+      "/notes/issues/2026-11-17-individual-optical-dose.html",
+      "/notes/issues/2026-11-16-compare-pulse-frequency.html",
+      "/notes/issues/2026-11-15-light-vs-skin-warming.html",
+      "/notes/issues/2026-11-14-memory-default-network.html",
+      "/notes/issues/2026-11-13-bold-vascular-response.html",
+      "/notes/issues/2026-11-12-memory-vs-response.html",
+      "/notes/issues/2026-11-11-unilateral-bilateral.html",
+      "/notes/issues/2026-11-10-sleep-endpoints.html",
+      "/notes/issues/2026-11-09-mood-mechanism.html",
+      "/notes/issues/2026-11-08-motor-performance-learning.html",
+      "/notes/issues/2026-11-07-dose-and-fmri.html",
+      "/notes/issues/2026-11-06-stimulation-measures.html"
+    ]
+  },
+  {
+    "listing": "/notes/daily.html",
+    "items": [
+      "/notes/issues/2026-12-23-pi-lewylight.html",
+      "/notes/issues/2026-12-23-pi-monteiro-sham.html"
+    ]
+  },
+  {
+    "listing": "/library/index.html",
+    "items": [
+      "/library/papers/openscholar.html",
+      "/library/papers/khan-2026-personalized-neuromodulation.html",
+      "/library/papers/li-2024-tpbm-safety.html",
+      "/library/papers/jia-2023-mi-bci.html",
+      "/library/papers/zhao-2023-alpha-attention.html"
+    ]
+  },
+  {
     "listing": "/notes/index.html",
     "items": [
+      "/notes/posts/bush-2023-placebo-pain-connectivity.html",
+      "/notes/posts/pires-de-sousa-2016-mechanical-threshold.html",
+      "/notes/posts/wang-2026-formalin-pain.html",
+      "/notes/posts/wedlock-1996-cranial-laser.html",
       "/notes/posts/cardoso-2025-spontaneous-seizures.html",
       "/notes/posts/christiaen-2019-epileptogenesis.html",
       "/notes/posts/tsai-2020-acute-seizure.html",
@@ -185,76 +260,6 @@
       "/notes/posts/nawrocik-madrid-2026-light-asl.html",
       "/notes/posts/personalized-neuromodulation.html",
       "/notes/posts/reading-guide.html"
-    ]
-  },
-  {
-    "listing": "/library/index.html",
-    "items": [
-      "/library/papers/openscholar.html",
-      "/library/papers/khan-2026-personalized-neuromodulation.html",
-      "/library/papers/li-2024-tpbm-safety.html",
-      "/library/papers/jia-2023-mi-bci.html",
-      "/library/papers/zhao-2023-alpha-attention.html"
-    ]
-  },
-  {
-    "listing": "/notes/daily.html",
-    "items": [
-      "/notes/issues/2026-12-23-pi-lewylight.html",
-      "/notes/issues/2026-12-23-pi-monteiro-sham.html"
-    ]
-  },
-  {
-    "listing": "/notes/questions.html",
-    "items": [
-      "/notes/issues/2026-12-25-acute-versus-recurrent-seizures.html",
-      "/notes/issues/2026-12-24-glial-function.html",
-      "/notes/issues/2026-12-23-pi-lewylight.html",
-      "/notes/issues/2026-12-23-pi-monteiro-sham.html",
-      "/notes/issues/2026-12-23-spatial-memory-strategy.html",
-      "/notes/issues/2026-12-22-glial-markers-and-bold.html",
-      "/notes/issues/2026-12-21-head-abdomen-controls.html",
-      "/notes/issues/2026-12-20-pi-reading-archive.html",
-      "/notes/issues/2026-12-20-stroke-functional-endpoints.html",
-      "/notes/issues/2026-12-19-amyloid-memory-connectivity.html",
-      "/notes/issues/2026-12-18-sleepiness-versus-night-sleep.html",
-      "/notes/issues/2026-12-17-aging-memory-measures.html",
-      "/notes/issues/2026-12-16-model-target-dose.html",
-      "/notes/issues/2026-12-15-autism-social-outcomes.html",
-      "/notes/issues/2026-12-14-fear-recall.html",
-      "/notes/issues/2026-12-13-memory-practice.html",
-      "/notes/issues/2026-12-12-optical-measurement-plane.html",
-      "/notes/issues/2026-12-11-perfusion-neural-behavior.html",
-      "/notes/issues/2026-12-10-parkinson-walking-balance.html",
-      "/notes/issues/2026-12-09-depression-add-on.html",
-      "/notes/issues/2026-12-08-dementia-cognitive-endpoints.html",
-      "/notes/issues/2026-12-07-ischemia-protection-function.html",
-      "/notes/issues/2026-12-06-neural-change-executive-control.html",
-      "/notes/issues/2026-12-04-head-or-body.html",
-      "/notes/issues/2026-12-02-injury-behavior-memory.html",
-      "/notes/issues/2026-12-01-stroke-functional-recovery.html",
-      "/notes/issues/2026-11-30-alertness-resting-drift.html",
-      "/notes/issues/2026-11-29-retest-practice-order.html",
-      "/notes/issues/2026-11-26-sleep-memory-pathways.html",
-      "/notes/issues/2026-11-24-repeat-dose-followup.html",
-      "/notes/issues/2026-11-23-light-delivery-targets.html",
-      "/notes/issues/2026-11-22-depression-sham-expectancy.html",
-      "/notes/issues/2026-11-21-early-response-prediction.html",
-      "/notes/issues/2026-11-20-parkinson-motor-controls.html",
-      "/notes/issues/2026-11-19-injury-recovery.html",
-      "/notes/issues/2026-11-18-stress-hormones-behavior.html",
-      "/notes/issues/2026-11-17-individual-optical-dose.html",
-      "/notes/issues/2026-11-16-compare-pulse-frequency.html",
-      "/notes/issues/2026-11-15-light-vs-skin-warming.html",
-      "/notes/issues/2026-11-14-memory-default-network.html",
-      "/notes/issues/2026-11-13-bold-vascular-response.html",
-      "/notes/issues/2026-11-12-memory-vs-response.html",
-      "/notes/issues/2026-11-11-unilateral-bilateral.html",
-      "/notes/issues/2026-11-10-sleep-endpoints.html",
-      "/notes/issues/2026-11-09-mood-mechanism.html",
-      "/notes/issues/2026-11-08-motor-performance-learning.html",
-      "/notes/issues/2026-11-07-dose-and-fmri.html",
-      "/notes/issues/2026-11-06-stimulation-measures.html"
     ]
   }
 ]

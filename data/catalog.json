@@ -82463,6 +82463,55 @@
       ],
       "reading_status": "全文已读",
       "url": "https://biblio.ugent.be/publication/8626811/file/8632262.pdf"
+    },
+    {
+      "id": "paper-4a71a0ec79991739",
+      "title": "Analgesic effects of cranial laser treatment in two rat nociception models",
+      "authors": [
+        "Wedlock P",
+        "Shephard RA",
+        "Little C",
+        "McBurney F"
+      ],
+      "doi": "10.1016/0031-9384(95)02080-2",
+      "pmid": "8700944",
+      "year": 1996,
+      "journal": "Physiology & behavior",
+      "volume": "59",
+      "issue": "3",
+      "pages": "445-448",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://europepmc.org/article/MED/8700944"
+    },
+    {
+      "id": "paper-c1a0f60ee7220fe2",
+      "title": "Task-dependent functional connectivity of pain is associated with the magnitude of placebo analgesia in pain-free individuals",
+      "authors": [
+        "Bush NJ",
+        "Boissoneault J",
+        "Letzen J",
+        "Staud R",
+        "Robinson ME"
+      ],
+      "doi": "10.1002/ejp.2145",
+      "pmid": "37344957",
+      "year": 2023,
+      "journal": "European journal of pain (London, England)",
+      "volume": "27",
+      "issue": "8",
+      "pages": "1023-1035",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://public.magnet.fsu.edu/AToth/NSF%20publication%20access/2024/01%20Newly%20Entered%20Pubs%20January%202024/2023%20cited/2023_Task-dependent%20functional%20connectivity.pdf"
     }
   ]
 }

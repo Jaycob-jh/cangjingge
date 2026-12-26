@@ -2785,5 +2785,39 @@
       "区分照射前对照与同期未照光对照。",
       "预先指定停光后的视频脑电随访时段。"
     ]
+  },
+  {
+    "id": "pain-response-timing",
+    "title": "照光后痛反应的变化能维持多久？",
+    "intro": "区分照光后的机械痛阈和诱发疼痛后的行为评分。",
+    "answer": "小鼠的机械痛阈在照光后 6 小时仍较对照高，24 小时已恢复。大鼠实验只观察注射后的第一个小时，无法据此比较两种照射方案的持续时间。",
+    "studies": [
+      "pires-de-sousa-2016-mechanical-threshold",
+      "wang-2026-formalin-pain"
+    ],
+    "evidence": [
+      {
+        "study": "pires-de-sousa-2016-mechanical-threshold",
+        "heading": "照光后 6 小时的机械痛阈还有变化吗？",
+        "text": "GL120 在 2 小时达到 65.2 克力，1、2、3、6 小时均高于 GC（p < 0.05）。24 小时各组回到基线。",
+        "sources": [
+          "result",
+          "setup"
+        ]
+      },
+      {
+        "study": "wang-2026-formalin-pain",
+        "heading": "照光后再诱发疼痛，观察窗从何时算起？",
+        "text": "图 2E 中，1064 nm 组在注射后 25 至 60 分钟的评分低于假刺激组，60 分钟时 p = 0.023。",
+        "sources": [
+          "group",
+          "setup"
+        ]
+      }
+    ],
+    "takeaways": [
+      "分别标出照光结束、诱发疼痛和观察终点。",
+      "固定一个主要指标，在相邻测量之间补设时间点，以缩小恢复时间范围。"
+    ]
   }
 ]

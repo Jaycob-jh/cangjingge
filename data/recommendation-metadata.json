@@ -12,6 +12,11 @@
     "pmid": "40060762",
     "title_en": "Photobiomodulation improves functional recovery after mild traumatic brain injury"
   },
+  "doi:10.1002/ejp.2145": {
+    "title_en": "Task-dependent functional connectivity of pain is associated with the magnitude of placebo analgesia in pain-free individuals",
+    "pmid": "37344957",
+    "doi": "10.1002/ejp.2145"
+  },
   "doi:10.1002/glia.23454": {
     "pmid": "29845643"
   },
@@ -59,6 +64,11 @@
     "title_en": "Effects of Chronic Photobiomodulation with Transcranial Near-Infrared Laser on Seizure Frequency and Brain Metabolomics of Rats with Pilocarpine-Induced Seizures",
     "pmid": "40658337",
     "doi": "10.1007/s12035-025-05175-y"
+  },
+  "doi:10.1016/0031-9384(95)02080-2": {
+    "title_en": "Analgesic effects of cranial laser treatment in two rat nociception models",
+    "pmid": "8700944",
+    "doi": "10.1016/0031-9384(95)02080-2"
   },
   "doi:10.1016/j.bbi.2015.12.018": {
     "doi": "10.1016/j.bbi.2015.12.018",
@@ -117,6 +127,16 @@
   },
   "doi:10.1016/j.neuroscience.2026.06.023": {
     "pmid": "42314795"
+  },
+  "doi:10.1016/j.neuroscience.2026.12.039": {
+    "title_en": "Function-specific targeting of repetitive transcranial magnetic stimulation for action, motor control, and cognitive-motor integration.",
+    "doi": "10.1016/j.neuroscience.2026.12.039",
+    "pmid": "43240787"
+  },
+  "doi:10.1016/j.nicl.2026.104105": {
+    "title_en": "Connectivity between transcranial magnetic stimulation targets and normative functional brain networks as a potential marker of treatment response in obsessive-compulsive disorder.",
+    "doi": "10.1016/j.nicl.2026.104105",
+    "pmid": "43240427"
   },
   "doi:10.1016/j.nlm.2026.108240": {
     "title_en": "Baseline-dependent facilitation of offline motor learning using anodal transcranial direct current stimulation over the left dorsolateral prefrontal cortex.",
@@ -328,9 +348,24 @@
     "pmid": "43227409",
     "title_en": "Detection of cortical responses in conscious mice by low-intensity focused ultrasound stimulation combined with wide-field fluorescence imaging."
   },
+  "doi:10.1109/tuson.2026.3768081": {
+    "title_en": "Bioadhesive Meta-Transcranial Ultrasound for High-Fidelity Deep-Brain Focusing.",
+    "doi": "10.1109/tuson.2026.3768081",
+    "pmid": "43239779"
+  },
   "doi:10.1111/ejn.70783": {
     "pmid": "43170514",
     "title_en": "No Evidence of Frontoparietal Network Modulation Using Dual-Site Synchronized Repetitive Transcranial Magnetic Stimulation."
+  },
+  "doi:10.1113/jp289109": {
+    "title_en": "Transcranial photobiomodulation with near-infrared laser induces analgesia in rats",
+    "pmid": "41491608",
+    "doi": "10.1113/jp289109"
+  },
+  "doi:10.1117/1.nph.3.1.015003": {
+    "title_en": "Transcranial low-level laser therapy (810 nm) temporarily inhibits peripheral nociception: photoneuromodulation of glutamate receptors, prostatic acid phophatase, and adenosine triphosphate",
+    "pmid": "26835486",
+    "doi": "10.1117/1.nph.3.1.015003"
   },
   "doi:10.1126/sciadv.aef7843": {
     "pmid": "42950029"
@@ -396,6 +431,10 @@
   },
   "doi:10.1213/ane.0000000000008253": {
     "pmid": "42644812"
+  },
+  "doi:10.21203/rs.3.rs-11164315/v1": {
+    "title_en": "Personalized neuromodulation targeting inhibitory control circuits in obsessive-compulsive disorder",
+    "doi": "10.21203/rs.3.rs-11164315/v1"
   },
   "doi:10.2139/ssrn.7560350": {
     "doi": "10.1016/j.brs.2026.103282",
@@ -476,6 +515,10 @@
   },
   "doi:10.3390/brainsci16121390": {
     "title_en": "Deep Transcranial Magnetic Stimulation with the H7 Coil for Negative Symptoms of Schizophrenia: A Randomized, Sham-Controlled Trial"
+  },
+  "doi:10.36425/rehab720776": {
+    "title_en": "Multimodal transcranial stimulation and structured sequencing of rehabilitation procedures in post-stroke hemiparesis: a prospective randomized controlled trial with participant-and outcome-assessor blinding",
+    "doi": "10.36425/rehab720776"
   },
   "doi:10.4102/sajpsychiatry.v32i0.2650": {
     "pmid": "43156976",

@@ -242,6 +242,14 @@
         },
         {
           "catalog_id": "paper-b3f04102b3557214"
+        },
+        {
+          "catalog_id": "paper-039b634856c250b2",
+          "context": "GC 接触头皮 120 秒但激光关闭，表 1 中照射时长为零。"
+        },
+        {
+          "catalog_id": "paper-2a177868af476abf",
+          "context": "方法与结果对假刺激的描述不同，结果仅定性报告未见明显升温。"
         }
       ]
     },
@@ -447,6 +455,10 @@
         },
         {
           "catalog_id": "paper-00aac4a988de8f00"
+        },
+        {
+          "catalog_id": "paper-2a177868af476abf",
+          "context": "图 1 离体透射和图 2 在体行为采用不同出光口。三种波长的辐照度也不同。"
         }
       ]
     },
@@ -595,6 +607,10 @@
         },
         {
           "catalog_id": "paper-ad00a234490dc2d4"
+        },
+        {
+          "catalog_id": "paper-4a71a0ec79991739",
+          "context": "摘要列出 820 nm、5 kHz。各组改变剂量，未比较不同脉冲频率。"
         }
       ]
     },
@@ -1024,6 +1040,14 @@
         },
         {
           "catalog_id": "paper-b3f04102b3557214"
+        },
+        {
+          "catalog_id": "paper-4a71a0ec79991739",
+          "context": "热板和甩尾试验比较的剂量与观察时点不同，仅核对摘要。"
+        },
+        {
+          "catalog_id": "paper-039b634856c250b2",
+          "context": "图 2 比较两种照射时长。表 1 中时长和能量密度同时改变。"
         }
       ]
     },

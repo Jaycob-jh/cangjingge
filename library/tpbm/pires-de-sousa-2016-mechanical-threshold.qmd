@@ -1,0 +1,57 @@
+---
+title: "照光后 6 小时的机械痛阈还有变化吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Pires de Sousa · 2016 · 动物研究**
+
+Transcranial low-level laser therapy (810 nm) temporarily inhibits peripheral nociception: photoneuromodulation of glutamate receptors, prostatic acid phophatase, and adenosine triphosphate
+
+*Neurophotonics* · [DOI: 10.1117/1.nph.3.1.015003](https://doi.org/10.1117/1.nph.3.1.015003) · [阅读全文](https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf)
+
+阅读范围：期刊更正后全文。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=pires-de-sousa-2016-mechanical-threshold){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>雄性 BALB/c 小鼠，每组 15 只，机械痛阈每组 5 只<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3" target="_blank" rel="noopener">方法 2.2、表 1（PDF 第 3 页）</a></dd></div>
+<div><dt>研究设计</dt><dd>单次照光，两个时长组与关机对照组<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3" target="_blank" rel="noopener">方法 2.2、表 1（PDF 第 3 页）</a></dd></div>
+<div><dt>波长</dt><dd>方法与题名为 810 nm。结果 3.1（第 6 页）另写 808 nm，不另计一组<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3" target="_blank" rel="noopener">方法 2.2、表 1（PDF 第 3 页）</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续激光<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3" target="_blank" rel="noopener">方法 2.2、表 1（PDF 第 3 页）</a></dd></div>
+<div><dt>照射位置</dt><dd>光纤垂直接触前囟投影处头皮<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3" target="_blank" rel="noopener">方法 2.2、表 1（PDF 第 3 页）</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>GL24、GL120 均为 300 mW/cm²，功率均为 300 mW<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3" target="_blank" rel="noopener">方法 2.2、表 1（PDF 第 3 页）</a></dd></div>
+<div><dt>光斑</dt><dd>两照光组各 1 cm²<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3" target="_blank" rel="noopener">方法 2.2、表 1（PDF 第 3 页）</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>GL24 照 24 秒，GL120 照 120 秒。GC 接触 120 秒，出光 0 秒<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3" target="_blank" rel="noopener">方法 2.2、表 1（PDF 第 3 页）</a></dd></div>
+<div><dt>剂量</dt><dd>GL24 为 7.2 J/cm²（7.2 J），GL120 为 36 J/cm²（36 J），GC 为 0 J/cm²<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3" target="_blank" rel="noopener">方法 2.2、表 1（PDF 第 3 页）</a></dd></div>
+<div><dt>对照怎么做</dt><dd>GC 固定并接触头皮，激光关闭<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3" target="_blank" rel="noopener">方法 2.2、表 1（PDF 第 3 页）</a></dd></div>
+<div><dt>观察指标</dt><dd>von Frey 纤维测后爪机械痛阈，单位为克力<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3" target="_blank" rel="noopener">方法 2.2、表 1（PDF 第 3 页）</a></dd></div>
+<div><dt>测量时间</dt><dd>基线及照射后 1、2、3、6、24 小时<br><a href="https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=6" target="_blank" rel="noopener">结果 3.1、图 2（PDF 第 6 页）</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- GL120 在 2 小时达到 65.2 克力，1、2、3、6 小时均高于 GC（p < 0.05）。24 小时各组回到基线。（[结果 3.1、图 2（PDF 第 6 页）](https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=6)）
+- GL24 在 3 小时达到 38.3 克力，与 GC 在各时点均无显著差异。（[结果 3.1、图 2（PDF 第 6 页）](https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=6)）
+
+## 对实验设计有什么用
+
+延长照射同时增加了能量。6 小时和 24 小时之间没有测量，无法确定恢复的确切时刻。
+
+## 接着读
+
+- [照光后痛反应的变化能维持多久？](../../research/questions/pain-response-timing.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="pires-de-sousa-2016-mechanical-threshold"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

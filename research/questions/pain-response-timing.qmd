@@ -1,0 +1,39 @@
+---
+title: "照光后痛反应的变化能维持多久？"
+toc: true
+---
+
+小鼠的机械痛阈在照光后 6 小时仍较对照高，24 小时已恢复。大鼠实验只观察注射后的第一个小时，无法据此比较两种照射方案的持续时间。
+
+[对比本页研究](../tpbm-compare.html?question=pain-response-timing) · [全部问题](../tpbm-questions.qmd)
+
+```{=html}
+<div id="topic-updates" data-topic-watch="question-pain-response-timing"></div>
+<script defer src="../../assets/topic-updates.js"></script>
+```
+
+## 把研究放在一起看
+
+### Pires de Sousa · 2016：照光后 6 小时的机械痛阈还有变化吗？
+
+GL120 在 2 小时达到 65.2 克力，1、2、3、6 小时均高于 GC（p < 0.05）。24 小时各组回到基线。
+
+[研究参数与结果](../../library/tpbm/pires-de-sousa-2016-mechanical-threshold.qmd) · [结果 3.1、图 2（PDF 第 6 页）](https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=6) · [方法 2.2、表 1（PDF 第 3 页）](https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3)
+
+### Wang · 2026：照光后再诱发疼痛，观察窗从何时算起？
+
+图 2E 中，1064 nm 组在注射后 25 至 60 分钟的评分低于假刺激组，60 分钟时 p = 0.023。
+
+[研究参数与结果](../../library/tpbm/wang-2026-formalin-pain.qmd) · [图 2A–G · 行为实验分组和比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-fig-0002) · [方法 · Behavioural experiments](https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0070)
+
+## 做实验时看什么
+
+- 分别标出照光结束、诱发疼痛和观察终点。
+- 固定一个主要指标，在相邻测量之间补设时间点，以缩小恢复时间范围。
+
+## 相关研究
+
+- [Pires de Sousa · 2016：照光后 6 小时的机械痛阈还有变化吗？](../../library/tpbm/pires-de-sousa-2016-mechanical-threshold.qmd)
+- [Wang · 2026：照光后再诱发疼痛，观察窗从何时算起？](../../library/tpbm/wang-2026-formalin-pain.qmd)
+
+[修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

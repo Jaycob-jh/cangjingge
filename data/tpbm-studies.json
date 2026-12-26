@@ -15329,6 +15329,216 @@
         }
       ],
       "interpretation": "这支持照光期间抑制发作增多，研究没有再跟踪停光后的发作频率。"
+    },
+    {
+      "id": "pires-de-sousa-2016-mechanical-threshold",
+      "short": "Pires de Sousa · 2016",
+      "year": 2016,
+      "title": "Transcranial low-level laser therapy (810 nm) temporarily inhibits peripheral nociception: photoneuromodulation of glutamate receptors, prostatic acid phophatase, and adenosine triphosphate",
+      "title_zh": "照光后 6 小时的机械痛阈还有变化吗？",
+      "doi": "10.1117/1.nph.3.1.015003",
+      "fulltext": "https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf",
+      "journal": "Neurophotonics",
+      "kind": "动物研究",
+      "questions": [
+        "pain-response-timing"
+      ],
+      "measures": [
+        "机械痛阈"
+      ],
+      "wavelengths": [
+        810
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊更正后全文",
+      "sources": {
+        "setup": {
+          "label": "方法 2.2、表 1（PDF 第 3 页）",
+          "url": "https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=3"
+        },
+        "result": {
+          "label": "结果 3.1、图 2（PDF 第 6 页）",
+          "url": "https://repositorio.usp.br/directbitstream/5bf26104-8fc7-46fb-987f-d7a73121c58f/015003_1.pdf#page=6"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "雄性 BALB/c 小鼠，每组 15 只，机械痛阈每组 5 只",
+          "source": "setup"
+        },
+        "design": {
+          "value": "单次照光，两个时长组与关机对照组",
+          "source": "setup"
+        },
+        "wavelength": {
+          "value": "方法与题名为 810 nm。结果 3.1（第 6 页）另写 808 nm，不另计一组",
+          "source": "setup"
+        },
+        "mode": {
+          "value": "连续激光",
+          "source": "setup"
+        },
+        "target": {
+          "value": "光纤垂直接触前囟投影处头皮",
+          "source": "setup"
+        },
+        "irradiance": {
+          "value": "GL24、GL120 均为 300 mW/cm²，功率均为 300 mW",
+          "source": "setup"
+        },
+        "spot": {
+          "value": "两照光组各 1 cm²",
+          "source": "setup"
+        },
+        "duration": {
+          "value": "GL24 照 24 秒，GL120 照 120 秒。GC 接触 120 秒，出光 0 秒",
+          "source": "setup"
+        },
+        "dose": {
+          "value": "GL24 为 7.2 J/cm²（7.2 J），GL120 为 36 J/cm²（36 J），GC 为 0 J/cm²",
+          "source": "setup"
+        },
+        "control": {
+          "value": "GC 固定并接触头皮，激光关闭",
+          "source": "setup"
+        },
+        "readout": {
+          "value": "von Frey 纤维测后爪机械痛阈，单位为克力",
+          "source": "setup"
+        },
+        "timing": {
+          "value": "基线及照射后 1、2、3、6、24 小时",
+          "source": "result"
+        }
+      },
+      "results": [
+        {
+          "source": "result",
+          "text": "GL120 在 2 小时达到 65.2 克力，1、2、3、6 小时均高于 GC（p < 0.05）。24 小时各组回到基线。"
+        },
+        {
+          "source": "result",
+          "text": "GL24 在 3 小时达到 38.3 克力，与 GC 在各时点均无显著差异。"
+        }
+      ],
+      "interpretation": "延长照射同时增加了能量。6 小时和 24 小时之间没有测量，无法确定恢复的确切时刻。"
+    },
+    {
+      "id": "wang-2026-formalin-pain",
+      "short": "Wang · 2026",
+      "year": 2026,
+      "title": "Transcranial photobiomodulation with near-infrared laser induces analgesia in rats",
+      "title_zh": "照光后再诱发疼痛，观察窗从何时算起？",
+      "doi": "10.1113/jp289109",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/",
+      "journal": "The Journal of physiology",
+      "kind": "动物研究",
+      "questions": [
+        "pain-response-timing"
+      ],
+      "measures": [
+        "痛行为评分",
+        "抬爪时间",
+        "舔爪时间"
+      ],
+      "wavelengths": [
+        808,
+        852,
+        1064
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊全文",
+      "sources": {
+        "setup": {
+          "label": "方法 · Behavioural experiments",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0070"
+        },
+        "power": {
+          "label": "方法 · Laser set-up 与 Behavioural experiments 的辐照度对应关系",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0060"
+        },
+        "group": {
+          "label": "图 2A–G · 行为实验分组和比较",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-fig-0002"
+        },
+        "thermal": {
+          "label": "结果 · 1064 nm tPBM induced analgesia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0150"
+        },
+        "penetration": {
+          "label": "图 1A–B · 离体透射实验",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-fig-0001"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "大鼠行为实验，808、852、1064 nm 和假刺激各 6 只",
+          "source": "group"
+        },
+        "design": {
+          "value": "单次照光或假刺激后诱发疼痛，分别与假刺激比较",
+          "source": "group"
+        },
+        "wavelength": {
+          "value": "808、852、1064 nm 各设一组",
+          "source": "setup"
+        },
+        "mode": {
+          "value": "连续激光",
+          "source": "setup"
+        },
+        "target": {
+          "value": "头部剃毛后经颅照射",
+          "source": "setup"
+        },
+        "irradiance": {
+          "value": "808 nm 约 0.19 W/cm²，852 nm 约 0.21 W/cm²，1064 nm 为 0.25 W/cm²。行为实验沿用这些辐照度",
+          "source": "power"
+        },
+        "spot": {
+          "value": "行为实验用直径 4 cm 出光口，未单报照射面积。离体透射使用 2 cm 孔径",
+          "source": "setup"
+        },
+        "duration": {
+          "value": "各照光组单次连续 8 分钟",
+          "source": "setup"
+        },
+        "dose": {
+          "value": "行为实验方法未逐组列出能量密度，未推算",
+          "source": "setup"
+        },
+        "control": {
+          "value": "方法写用黑胶带遮挡出光口，结果段另写关闭激光，未确认具体实施方式",
+          "source": "setup"
+        },
+        "readout": {
+          "value": "后爪痛行为评分、抬爪及舔爪累计时间",
+          "source": "group"
+        },
+        "timing": {
+          "value": "后爪注射后每 5 分钟评分，持续 60 分钟",
+          "source": "setup"
+        }
+      },
+      "results": [
+        {
+          "source": "group",
+          "text": "图 2E 中，1064 nm 组在注射后 25 至 60 分钟的评分低于假刺激组，60 分钟时 p = 0.023。"
+        },
+        {
+          "source": "group",
+          "text": "图 2F–G 中，1064 nm 组抬爪与舔爪时间均较假刺激短（p = 0.00662 和 p < 0.001）。808、852 nm 组这两项与假刺激的比较均未达显著。"
+        },
+        {
+          "source": "thermal",
+          "text": "作者报告照射期间监测温度，未见明显升温。该段未提供温升数值或测温位置。"
+        },
+        {
+          "source": "penetration",
+          "text": "离体实验另用 6 只大鼠，图 1B 中三种波长的透射率未见明显差异。"
+        }
+      ],
+      "interpretation": "波长与辐照度同时变化，各组分别对假刺激的结果不能证明波长间的优劣。行为随访仅一小时。"
     }
   ]
 }

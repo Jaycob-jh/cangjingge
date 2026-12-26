@@ -114,4 +114,9 @@ page-layout: full
 区分诱发后的评分、发作间期放电和自发发作次数。
 :::
 
+::: {.zk-card}
+### [照光后痛反应的变化能维持多久？](questions/pain-response-timing.qmd)
+区分照光后的机械痛阈和诱发疼痛后的行为评分。
+:::
+
 :::

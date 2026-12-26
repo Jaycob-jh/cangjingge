@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">127 篇论文</p>
+<p data-topic-count aria-live="polite">129 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -934,6 +934,15 @@
 </p>
 <p>利血平大鼠实验比较红外激光功率，再用选定条件观察抑郁样行为。</p>
 </article>
+<article id="paper-10c30241b18ac955daaf" class="topic-paper">
+<h3><a href="https://doi.org/10.1117/1.nph.3.1.015003">Transcranial low-level laser therapy (810 nm) temporarily inhibits peripheral nociception: photoneuromodulation of glutamate receptors, prostatic acid phophatase, and adenosine triphosphate</a></h3>
+<p>2016 · Pires de Sousa MV; Ferraresi C; Kawakubo M · Neurophotonics</p>
+<p class="topic-doi">10.1117/1.nph.3.1.015003</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-039b634856c250b2">查看文献详情</a> · <a href="../notes/posts/pires-de-sousa-2016-mechanical-threshold.html">论文笔记</a> · <a href="../library/tpbm/pires-de-sousa-2016-mechanical-threshold.html">参数与图表</a> · <a href="tpbm-compare.html?selected=pires-de-sousa-2016-mechanical-threshold">加入对比</a>
+</p>
+<p>图 2 比较两种照射时长。表 1 中时长和能量密度同时改变。</p>
+</article>
 <article id="paper-83c7b13e154c9cf7b4b8" class="topic-paper">
 <h3><a href="https://doi.org/10.1155/2015/352979">Near-Infrared Transcranial Radiation for Major Depressive Disorder: Proof of Concept Study</a></h3>
 <p>2015 · Cassano P; Cusin C; Mischoulon D · Psychiatry journal</p>
@@ -1067,6 +1076,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-8d93e61e588075da">查看文献详情</a> · <a href="../notes/posts/lapchak-2004-stroke-window.html">论文笔记</a> · <a href="../library/tpbm/lapchak-2004-stroke-window.html">参数与图表</a> · <a href="tpbm-compare.html?selected=lapchak-2004-stroke-window">加入对比</a>
 </p>
+</article>
+<article id="paper-b30499cbedde4c26158c" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/0031-9384(95)02080-2">Analgesic effects of cranial laser treatment in two rat nociception models</a></h3>
+<p>1996 · Wedlock P; Shephard RA; Little C · Physiology &amp; behavior</p>
+<p class="topic-doi">10.1016/0031-9384(95)02080-2</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-4a71a0ec79991739">查看文献详情</a> · <a href="../notes/posts/wedlock-1996-cranial-laser.html">论文笔记</a>
+</p>
+<p>热板和甩尾试验比较的剂量与观察时点不同，仅核对摘要。</p>
 </article>
 </div>
 <p data-topic-empty hidden>没有匹配论文，试试更短的词或 DOI。</p>

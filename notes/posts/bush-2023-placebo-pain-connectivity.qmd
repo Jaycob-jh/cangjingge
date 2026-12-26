@@ -1,0 +1,26 @@
+---
+title: "疼痛预期会怎样影响任务态功能连接？"
+date: 2026-12-26
+doi: "10.1002/ejp.2145"
+categories: [fMRI 脑网络]
+---
+
+**英文题名**　Task-dependent functional connectivity of pain is associated with the magnitude of placebo analgesia in pain-free individuals
+
+**阅读范围**　期刊全文，2023-06-21 首次在线发表。PMID 37344957。
+
+## 怎么做
+
+55 名健康成人先接受手掌热痛测试，再涂无活性乳膏并接受减痛暗示，重复测试。
+
+## 结果怎么读
+
+平均痛评分从 43.9 降至 37.7。图 4–5 显示，左侧额中回与顶上小叶之间的任务态连接增强越明显，痛评分降幅越大（R² = 0.34）。
+
+方法及结果 3.1–3.3（PDF 第 5 页）。刺激个体化校准至约 40/100，条件顺序固定，评分的配对比较 p = 0.002。研究使用广义心理生理交互分析（gPPI）。图 4、5 及表 4（第 9–10 页）定位到以左顶上小叶为主的簇，与左额中回的连接变化关联疼痛评分下降百分比（b = 0.58，p < 0.001）。固定顺序下也要考虑重复测试效应。此研究检验预期与热痛的关系，未施加光刺激。
+
+## 对实验设计有什么用
+
+光刺激试验可在每次测试前记录疼痛预期，结合假刺激对照解读脑网络变化。
+
+[全文 · 图 4–5](https://public.magnet.fsu.edu/AToth/NSF%20publication%20access/2024/01%20Newly%20Entered%20Pubs%20January%202024/2023%20cited/2023_Task-dependent%20functional%20connectivity.pdf#page=9) · [DOI 10.1002/ejp.2145](https://doi.org/10.1002/ejp.2145) · [按问题读](../issues/2026-12-26-analgesic-time-course.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/bush-2023-placebo-pain-connectivity.qmd)

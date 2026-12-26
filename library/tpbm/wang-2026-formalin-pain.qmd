@@ -1,0 +1,59 @@
+---
+title: "照光后再诱发疼痛，观察窗从何时算起？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Wang · 2026 · 动物研究**
+
+Transcranial photobiomodulation with near-infrared laser induces analgesia in rats
+
+*The Journal of physiology* · [DOI: 10.1113/jp289109](https://doi.org/10.1113/jp289109) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/)
+
+阅读范围：期刊全文。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=wang-2026-formalin-pain){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>大鼠行为实验，808、852、1064 nm 和假刺激各 6 只<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-fig-0002" target="_blank" rel="noopener">图 2A–G · 行为实验分组和比较</a></dd></div>
+<div><dt>研究设计</dt><dd>单次照光或假刺激后诱发疼痛，分别与假刺激比较<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-fig-0002" target="_blank" rel="noopener">图 2A–G · 行为实验分组和比较</a></dd></div>
+<div><dt>波长</dt><dd>808、852、1064 nm 各设一组<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0070" target="_blank" rel="noopener">方法 · Behavioural experiments</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续激光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0070" target="_blank" rel="noopener">方法 · Behavioural experiments</a></dd></div>
+<div><dt>照射位置</dt><dd>头部剃毛后经颅照射<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0070" target="_blank" rel="noopener">方法 · Behavioural experiments</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>808 nm 约 0.19 W/cm²，852 nm 约 0.21 W/cm²，1064 nm 为 0.25 W/cm²。行为实验沿用这些辐照度<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0060" target="_blank" rel="noopener">方法 · Laser set-up 与 Behavioural experiments 的辐照度对应关系</a></dd></div>
+<div><dt>光斑</dt><dd>行为实验用直径 4 cm 出光口，未单报照射面积。离体透射使用 2 cm 孔径<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0070" target="_blank" rel="noopener">方法 · Behavioural experiments</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>各照光组单次连续 8 分钟<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0070" target="_blank" rel="noopener">方法 · Behavioural experiments</a></dd></div>
+<div><dt>剂量</dt><dd>行为实验方法未逐组列出能量密度，未推算<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0070" target="_blank" rel="noopener">方法 · Behavioural experiments</a></dd></div>
+<div><dt>对照怎么做</dt><dd>方法写用黑胶带遮挡出光口，结果段另写关闭激光，未确认具体实施方式<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0070" target="_blank" rel="noopener">方法 · Behavioural experiments</a></dd></div>
+<div><dt>观察指标</dt><dd>后爪痛行为评分、抬爪及舔爪累计时间<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-fig-0002" target="_blank" rel="noopener">图 2A–G · 行为实验分组和比较</a></dd></div>
+<div><dt>测量时间</dt><dd>后爪注射后每 5 分钟评分，持续 60 分钟<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0070" target="_blank" rel="noopener">方法 · Behavioural experiments</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 图 2E 中，1064 nm 组在注射后 25 至 60 分钟的评分低于假刺激组，60 分钟时 p = 0.023。（[图 2A–G · 行为实验分组和比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-fig-0002)）
+- 图 2F–G 中，1064 nm 组抬爪与舔爪时间均较假刺激短（p = 0.00662 和 p < 0.001）。808、852 nm 组这两项与假刺激的比较均未达显著。（[图 2A–G · 行为实验分组和比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-fig-0002)）
+- 作者报告照射期间监测温度，未见明显升温。该段未提供温升数值或测温位置。（[结果 · 1064 nm tPBM induced analgesia](https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-sec-0150)）
+- 离体实验另用 6 只大鼠，图 1B 中三种波长的透射率未见明显差异。（[图 1A–B · 离体透射实验](https://pmc.ncbi.nlm.nih.gov/articles/PMC12871932/#tjp70309-fig-0001)）
+
+## 对实验设计有什么用
+
+波长与辐照度同时变化，各组分别对假刺激的结果不能证明波长间的优劣。行为随访仅一小时。
+
+## 接着读
+
+- [照光后痛反应的变化能维持多久？](../../research/questions/pain-response-timing.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="wang-2026-formalin-pain"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)
