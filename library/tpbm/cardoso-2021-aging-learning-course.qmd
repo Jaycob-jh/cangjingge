@@ -40,6 +40,9 @@ Improved Spatial Memory And Neuroinflammatory Profile Changes in Aged Rats Submi
 
 - 图5：四组都随训练缩短潜伏期。真光对同龄对照：青年第8天p=0.002；老年第9天p=0.001、第10天p=0.045。不是把各组不同显著日直接相减。（[图5·Barnes迷宫学习曲线](https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Fig5)）
 - 图2：第29天开始行为测试，全部激光/安慰操作延续至第58天。第50–58天是行为任务洗脱，不能写成停止光照。（[图2·58天治疗与测试日历](https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Fig2)）
+- 连续三天的旷场测试中，中央、外围及总活动量均未见显著组间差异。（[图 4·旷场习惯化](https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Fig4)）
+- 青年与老龄大鼠的照射和对照组之间，开放臂和闭合臂的停留时间与进入次数均未见显著差异。（[图 6B、C·高架十字迷宫](https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Fig6)）
+- 跳台潜伏期的短时和长时记忆测验均未见显著组间差异。（[图 7A、B·抑制性回避](https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Fig7)）
 
 ## 对实验设计有什么用
 

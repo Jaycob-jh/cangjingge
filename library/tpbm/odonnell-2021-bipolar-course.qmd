@@ -39,6 +39,9 @@ Transcranial Infrared Laser Stimulation Improves Cognition in Older Bipolar Pati
 ## 结果怎么看
 
 - 表 4A–B 中 5 人里有 4 人在连线任务 B 用时、4 人在持续注意任务诱饵正确率上改善。5 人先导研究，个体结果和顺序效应需要一并看。（[期刊正文表 4A–B｜同一参与者的任务结果](https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS)）
+- 5 人的延迟匹配正确率均值为假刺激 65%、照光 64%。照光后正确率提高者为 3 人。（[表 4A·延迟样本匹配](https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS)）
+- 以连线测验 B 评估认知灵活性，5 人中有 4 人照光后用时缩短。（[表 4A·连线测验 B](https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS)）
+- 假刺激与照光条件下，类别流畅性平均词数为 20 和 12，字母流畅性为 16 和 15。（[表 4B·语言流畅性](https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS)）
 
 ## 对实验设计有什么用
 

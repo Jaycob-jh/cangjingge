@@ -39,6 +39,7 @@ Brain Photobiomodulation Improves Sleep Quality in Subjective Cognitive Decline:
 ## 结果怎么看
 
 - 图 1 与相邻正文，重复测量的睡眠效率组间检验 p = 0.279。第 5 晚单晚比较，真组 81.24%、假组 66.54%（p < 0.001）。（[图 1、睡眠结果和表 2，印刷页 1584–1585](https://doi.org/10.3233/jad-215715)）
+- 摘要报告 2-back 正确率真刺激组 88.6%、假刺激组 79.6%，p=0.001。（[期刊摘要·结果](https://journals.sagepub.com/doi/10.3233/JAD-215715#:~:text=88.6)）
 
 ## 对实验设计有什么用
 

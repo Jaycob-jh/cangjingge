@@ -41,6 +41,7 @@ Near-infrared transcranial photobiomodulation reduces cognitive deficits in rat 
 - 图 2：估算皮层 8 J/cm² 对模型组，T-maze 交替 p=0.0029、Barnes 第五天潜伏期 p=0.0376、目标象限时间 p=0.0432。16/32 J/cm² 多数比较不显著；不能只据显著性差别宣称 8 直接优于其他剂量。（[图 2｜正式 PDF 第 6 页，行为与三种剂量](https://link.springer.com/content/pdf/10.1007/s10103-026-05108-8.pdf#page=6)）
 - 图 5B：8 J/cm² 组平均 HFS 后 fEPSP 斜率高于模型组，p<0.0001；纵轴为相对基线的百分比，n=6/组，不是相对于假刺激的改善百分比。 正文此平均值检验 F(5,354) 与图注动物 n=6/组的统计单位关系待澄清；不将图中重复测量点计作独立动物。（[图 5｜正式 PDF 第 9 页，fEPSP/LTP](https://link.springer.com/content/pdf/10.1007/s10103-026-05108-8.pdf#page=9)）
 - 单单位只选假手术、模型和 8 J/cm²；一次急性挑战后的放电比较 p=0.0341，不等于已验证十四天疗程的基础放电恢复。（[单单位方法 / 图 6｜正式 PDF 第 5、10 页，急性挑战](https://link.springer.com/content/pdf/10.1007/s10103-026-05108-8.pdf#page=5)）
+- 旷场总移动距离未见显著组间差异。（[PDF 第 6 页·图 2A](https://link.springer.com/article/10.1007/s10103-026-05108-8#Fig2)）
 
 ## 对实验设计有什么用
 

@@ -30,6 +30,7 @@ project:
     - "assets/cortex-regions.bin"
     - "assets/brain-search.mjs"
     - "assets/brain-tasks.mjs"
+    - "assets/parameter-reading.mjs"
     - "assets/cortex-source.txt"
     - "assets/cortex.mjs"
     - "assets/home.css"

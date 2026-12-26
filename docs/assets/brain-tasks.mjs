@@ -1,3 +1,4 @@
+import {observationsFor,observations} from './parameter-reading.mjs';
 // Reviewed bindings to stable card IDs and source keys, never to a paper's rank.
 // An empty result list means that only the measure was indexed for this task.
 export const categories=new Map();
@@ -16,7 +17,7 @@ route("human","nback","工作记忆 · n-back","Working memory · n-back","n-bac
   ["li-2024-executive-safety","r","r"],
   ["salehpour-2026-adhd","t","r"],
   ["hu-2023-nback","r2","r2","r"],
-  ["zhao-2022-scd-sleep","m"],
+  ["zhao-2022-scd-sleep","task_nback","task_nback"],
 ]);
 route("human","visual","视觉工作记忆","Visual working memory","visual working memory",[
   ["zhao-2022","r","r","r2"],
@@ -31,7 +32,7 @@ route("human","pvt","持续警觉 · PVT","Vigilance · PVT","psychomotor vigila
   ["chaudhari-2023-pvt-repeated","r","r"],
 ]);
 route("human","cpt","持续表现 · CPT","Continuous performance · CPT","continuous performance",[
-  ["salehpour-2026-adhd","t"],
+  ["salehpour-2026-adhd","task_cpt","task_cpt"],
 ]);
 route("human","sustained","持续注意","Sustained attention","sustained attention",[
   ["odonnell-2021-bipolar-course","r","r"],
@@ -39,14 +40,14 @@ route("human","sustained","持续注意","Sustained attention","sustained attent
 route("human","dms","延迟样本匹配 · DMS","Delayed matching · DMS","delayed match",[
   ["holmes-2019","r","r"],
   ["barrett-2013","r","r"],
-  ["odonnell-2021-bipolar-course","r"],
+  ["odonnell-2021-bipolar-course","task_dms","task_dms"],
 ]);
 route("human","wcst","规则切换 · 卡片分类","Set shifting · Card sorting","card sorting",[
   ["blanco-2017-executive-wcst","result","r","result"],
 ]);
 route("human","switch","任务切换","Task switching","task switching",[
   ["li-2024-executive-safety","r","r"],
-  ["odonnell-2021-bipolar-course","r"],
+  ["odonnell-2021-bipolar-course","task_switch","task_switch"],
 ]);
 route("human","stroop","干扰抑制 · Stroop","Interference · Stroop","Stroop",[
   ["li-2024-executive-safety","r","r"],
@@ -57,9 +58,10 @@ route("human","gonogo","反应抑制 · Go/No-Go","Response inhibition · Go/No-
   ["papi-2022-mci-attention","t","r","a"],
 ]);
 route("human","tmt","连线测验 · TMT","Trail Making Test · TMT","trail making",[
-  ["chermann-2026-recovery","o"],
+  ["chermann-2026-recovery","task_tmt","task_tmt"],
   ["odonnell-2021-bipolar-course","r","r"],
 ]);
+route("human","flanker","侧抑制任务 · Flanker","Flanker task","flanker",[]);
 route("human","attention","注意偏向训练","Attention bias training","attention bias",[
   ["disner-2016-attention-training","r","r"],
 ]);
@@ -73,10 +75,10 @@ route("human","memory","记忆与延迟回忆","Memory and delayed recall","memo
   ["lee-2025-tbi-crossover","f","f"],
 ]);
 route("human","fluency","语言流畅性","Verbal fluency","verbal fluency",[
-  ["odonnell-2021-bipolar-course","r"],
+  ["odonnell-2021-bipolar-course","task_fluency","task_fluency"],
 ]);
 route("human","faces","面孔与图案任务","Face and pattern tasks","face recognition",[
-  ["kerppers-2020-945nm-course","r"],
+  ["kerppers-2020-945nm-course","task_faces","task_faces"],
 ]);
 route("human","fear","恐惧情境下的行为接近","Behavioral approach to fear","fear",[
   ["zaizar-2023-fear","r","r"],
@@ -95,11 +97,11 @@ route("human","opposition","手指对指","Finger opposition","finger opposition
   ["ma-2026","r2","r2"],
 ]);
 route("human","grip","握力测试","Grip strength","grip strength",[
-  ["johnson-2024-rhae-neuromuscular","r"],
-  ["kerppers-2020-945nm-course","r"],
+  ["johnson-2024-rhae-neuromuscular","task_grip","task_grip"],
+  ["kerppers-2020-945nm-course","task_grip","task_grip"],
 ]);
 route("human","peg","插板测试","Pegboard test","pegboard",[
-  ["johnson-2024-rhae-neuromuscular","r"],
+  ["johnson-2024-rhae-neuromuscular","task_peg","task_peg"],
 ]);
 route("human","blocks","手部灵巧度 · 移动物块","Manual dexterity · Block transfer","box and block",[
   ["paolillo-2023-stroke-course","r","r"],
@@ -108,15 +110,15 @@ route("human","boccia","移球与触碰测试","Ball transfer and reaching","boc
   ["garcez-2025-boccia-fixed-order","r","r"],
 ]);
 route("human","balance","平衡与姿势稳定","Balance and postural stability","balance",[
-  ["chermann-2026-recovery","o"],
-  ["johnson-2024-rhae-neuromuscular","r"],
+  ["chermann-2026-recovery","task_balance","task_balance"],
+  ["johnson-2024-rhae-neuromuscular","task_balance","task_balance"],
   ["battesha-2025-parkinson-multisite-course","r","r"],
 ]);
 route("human","tug","计时起立行走 · TUG","Timed Up and Go · TUG","timed up and go",[
   ["saltmarche-2025-parkinson-exercise","r","r","g"],
 ]);
 route("human","walk","步速与步行耐力","Walking speed and endurance","walking",[
-  ["saltmarche-2025-parkinson-exercise","r"],
+  ["saltmarche-2025-parkinson-exercise","task_walk","task_walk"],
   ["santos-2019-parkinson-walking","r","r"],
   ["pinto-2023-spasticity-rehab-course","vr","vr"],
 ]);
@@ -133,7 +135,7 @@ route("human","impact","脑震荡认知测验 · ImPACT","Concussion testing · 
 categories.set("animal",["动物行为任务","Animal behavior"]);
 route("animal","water","水迷宫","Water maze","water maze",[
   ["arias-2026-theta-gamma-rats","l","l"],
-  ["xuan-2016-repeated-tbi","r"],
+  ["xuan-2016-repeated-tbi","task_water","task_water"],
   ["liu-2026-neonatal-hypoxia","f6","f6"],
   ["cao-2025-head-abdomen","r","r"],
   ["ma-2025-bbb","b","b"],
@@ -148,7 +150,7 @@ route("animal","reversal","空间反转学习","Spatial reversal learning","reve
   ["rodriguez-fernandez-2026-aging-reversal","f","f","s"],
 ]);
 route("animal","barnes","Barnes 迷宫","Barnes maze","Barnes maze",[
-  ["meynaghizadeh-2019-stress-mb","t"],
+  ["meynaghizadeh-2019-stress-mb","task_barnes","task_barnes"],
   ["salehpour-2018-sleep-deprivation","bm","bm"],
   ["athari-2026-dose-synaptic-memory","r","r"],
   ["cardoso-2021-aging-learning-course","r","r"],
@@ -165,7 +167,7 @@ route("animal","tmaze","T 迷宫","T maze","T maze",[
   ["athari-2026-dose-synaptic-memory","r","r"],
 ]);
 route("animal","object","物体识别","Object recognition","object recognition",[
-  ["meynaghizadeh-2019-stress-mb","t"],
+  ["meynaghizadeh-2019-stress-mb","task_object","task_object"],
   ["stevens-2024-transmitted-dose","r","r"],
   ["ma-2025-bbb","r"],
 ]);
@@ -175,21 +177,21 @@ route("animal","www","情景样记忆 · What–Where–Which","What–Where–W
 ]);
 route("animal","open","旷场活动","Open field","open field",[
   ["moro-2013-mptp-strains","b","b"],
-  ["athari-2026-dose-synaptic-memory","r"],
-  ["cardoso-2021-aging-learning-course","r"],
+  ["athari-2026-dose-synaptic-memory","task_open","task_open"],
+  ["cardoso-2021-aging-learning-course","task_open","task_open"],
   ["liu-2026-neonatal-hypoxia","f6","f6"],
   ["chen-2024-rchi-course","r","r"],
 ]);
 route("animal","plus","高架十字迷宫与开放臂","Plus maze and open arms","elevated plus maze",[
-  ["meynaghizadeh-2019-stress-mb","t"],
+  ["meynaghizadeh-2019-stress-mb","task_plus","task_plus"],
   ["mazaheri-2026-stress-melatonin","r","r","e"],
-  ["cardoso-2021-aging-learning-course","r"],
+  ["cardoso-2021-aging-learning-course","task_plus","task_plus"],
   ["li-2021-underwater","r","r"],
   ["chen-2024-rchi-course","r","r"],
-  ["salehpour-2016-red-nir-stress-course","r"],
+  ["salehpour-2016-red-nir-stress-course","task_plus","task_plus"],
 ]);
 route("animal","swim","强迫游泳","Forced swim","forced swim",[
-  ["li-2021-underwater","r"],
+  ["li-2021-underwater","task_swim","task_swim"],
   ["salehpour-2016-red-nir-stress-course","r","r"],
 ]);
 route("animal","lightdark","明暗箱","Light–dark box","light dark box",[
@@ -204,16 +206,16 @@ route("animal","learn","条件学习与训练达标","Conditioned learning","lea
   ["sleep-aging-2025","f4","f4"],
 ]);
 route("animal","avoid","跳台抑制性回避","Step-down inhibitory avoidance","inhibitory avoidance",[
-  ["cardoso-2021-aging-learning-course","r"],
+  ["cardoso-2021-aging-learning-course","task_avoid","task_avoid"],
 ]);
 route("animal","beam","走梁","Beam walking","beam walk",[
   ["stevens-2024-transmitted-dose","f2","f2"],
 ]);
 route("animal","rod","转棒","Rotarod","rotarod",[
-  ["chen-2025-tbi-led","f1"],
+  ["chen-2025-tbi-led","task_rod","task_rod"],
 ]);
 route("animal","paw","前肢使用与贴纸移除","Forelimb use and adhesive removal","forelimb",[
-  ["oron-2006-stroke-function","r"],
+  ["oron-2006-stroke-function","task_paw","task_paw"],
   ["argibay-2019-stroke-led-recovery","b","b"],
 ]);
 route("animal","pole","竖杆测试","Pole test","pole test",[
@@ -236,8 +238,8 @@ route("clinical","cognitive","总体认知与神经心理测评","Global cogniti
   ["nizamutdinov-2021","r","r"],
   ["chao-2019-dementia-dmn","v","v"],
   ["papi-2022-mci-attention","t","c"],
-  ["chun-2026-early-response","r"],
-  ["hassan-2026-chronic-stroke","r"],
+  ["chun-2026-early-response","task_cognitive","task_cognitive"],
+  ["hassan-2026-chronic-stroke","task_cognitive","task_cognitive"],
   ["blivet-2022-head-abdomen","r","r"],
   ["berman-2017-dementia-helmet","a","a"],
   ["salehpour-2019-multimodal-course","r","r"],
@@ -257,12 +259,12 @@ route("clinical","sleep","睡眠与困倦评估","Sleep and sleepiness","sleep",
 route("clinical","mood","抑郁与焦虑量表","Depression and anxiety scales","depression",[
   ["cassano-2015","r","r"],
   ["schiffer-2009","r","r"],
-  ["coelho-2025","mrs"],
+  ["coelho-2025","task_mood","task_mood"],
   ["cassano-2018-elated2","r","r"],
   ["disner-2016-attention-training","r","r"],
   ["barrett-2025-icbt-add-on","r","r"],
   ["hao-2024-mdd-course","r","r"],
-  ["flora-2024-opioid-course","r"],
+  ["flora-2024-opioid-course","task_mood","task_mood"],
   ["kerppers-2020-945nm-course","r","r"],
   ["wang-2023-gad-820-course","r","r"],
   ["lai-2025-nursing-home-light-course","r"],
@@ -284,8 +286,8 @@ route("clinical","concussion","脑损伤症状评估","Brain injury symptoms","t
 route("clinical","motor","帕金森病运动评估","Parkinson’s motor assessments","Parkinson",[
   ["herkes-2023-parkinson-helmet","r","r"],
   ["saltmarche-2025-parkinson-exercise","r","r"],
-  ["santos-2019-parkinson-walking","r"],
-  ["battesha-2025-parkinson-multisite-course","r"],
+  ["santos-2019-parkinson-walking","task_motor","task_motor"],
+  ["battesha-2025-parkinson-multisite-course","r","r"],
 ]);
 route("clinical","asd","孤独症行为评估","Autism assessments","autism",[
   ["leisman-2018-autism","r","r"],
@@ -309,16 +311,16 @@ route("humanlab","eeg","脑电节律与微状态","EEG rhythms and microstates",
   ["wang-2019-eeg-rhythms","r","r"],
   ["chaudhari-2023-pvt-repeated","e","e"],
   ["li-2026-resting-dose-drift","r","r","e","s"],
-  ["berman-2017-dementia-helmet","r"],
+  ["berman-2017-dementia-helmet","task_eeg","task_eeg"],
   ["fradkin-2024-asd","a","a"],
   ["fradkin-2025-asd","e","e"],
-  ["zhang-2025-acute-sleepiness","r"],
+  ["zhang-2025-acute-sleepiness","task_eeg","task_eeg"],
 ]);
 route("humanlab","eegnetwork","脑电与脑磁连接","EEG and MEG connectivity","connectivity",[
   ["zomorrodi-2019","r2","r2"],
   ["shahdadian-2022","r2","r2"],
   ["bastola-2026","r","r"],
-  ["he-2026-pulse-eeg-microstates","d"],
+  ["he-2026-pulse-eeg-microstates","task_eegnetwork","task_eegnetwork"],
   ["shahdadian-2024-physiology-direction","r","r"],
 ]);
 route("humanlab","bold","功能磁共振与脑灌注","Functional MRI and perfusion","fMRI",[
@@ -333,7 +335,7 @@ route("humanlab","bold","功能磁共振与脑灌注","Functional MRI and perfus
 ]);
 route("humanlab","diffusion","扩散 MRI","Diffusion MRI","diffusion",[
   ["longo-2020","r2","r2"],
-  ["bibb-2025","task"],
+  ["bibb-2025","task_diffusion","task_diffusion"],
 ]);
 route("humanlab","nir","脑血氧与代谢光谱","Optical hemodynamics and metabolism","NIRS",[
   ["tian-2016","r","r"],
@@ -359,16 +361,16 @@ route("humanlab","mep","运动诱发电位 · MEP","Motor evoked potentials","mo
   ["ma-2026","r","r"],
 ]);
 route("humanlab","tmseeg","TMS 与 EEG 联合测量","TMS–EEG","TMS EEG",[
-  ["hao-2024-mdd-course","r"],
-  ["wang-2023-gad-820-course","e"],
+  ["hao-2024-mdd-course","task_tmseeg","task_tmseeg"],
+  ["wang-2023-gad-820-course","task_tmseeg","task_tmseeg"],
 ]);
 route("humanlab","thermal","人体测温与热对照","Human thermometry and heat controls","temperature",[
   ["wang-2017-heat","r","r"],
   ["wang-2021-eeg-heat","r","r"],
   ["dmochowski-2020","r2","r2"],
-  ["van-lankveld-2026","mri"],
+  ["van-lankveld-2026","task_thermal","task_thermal"],
   ["paolillo-2023-stroke-course","r","t","r"],
-  ["lai-2025-nursing-home-light-course","r"],
+  ["lai-2025-nursing-home-light-course","task_thermal","task_thermal"],
 ]);
 route("humanlab","gut","微生物组成","Microbiome composition","microbiome",[
   ["guimaraes-2026-head-abdomen-microbiome","f","f"],
@@ -393,7 +395,7 @@ route("lab","drain","脑脊液引流与屏障","Drainage and barrier function","
   ["sleep-aging-2025","f3","f3"],
   ["ma-2025-bbb","r","r"],
   ["shirokov-2025-gbm-course","r","r"],
-  ["blokina-2024-eeg-sleep-course","r"],
+  ["blokina-2024-eeg-sleep-course","task_drain","task_drain"],
 ]);
 route("lab","amyloid","淀粉样蛋白与斑块","Amyloid and plaques","amyloid",[
   ["sleep-aging-2025","f3","f3"],
@@ -423,7 +425,7 @@ route("lab","tissue","组织损伤与神经元标记","Tissue injury and neurona
   ["wider-2023-cardiac-arrest","r","r"],
   ["argibay-2019-stroke-led-recovery","r","r"],
   ["gordon-2023-head-abdomen-leg","f","f"],
-  ["chen-2013-rabbit-thermal-course","r"],
+  ["chen-2013-rabbit-thermal-course","task_tissue","task_tissue"],
   ["mccarthy-2010-parietal-course","r","r"],
   ["ilic-2006-rat-safety-course","r","r"],
 ]);
@@ -572,7 +574,13 @@ export function taskSource(cards,task,paper){
 function relevant(task,{group:g,paper:{card:id}}){
   switch(id){
     case 'semyachkina-2023-sleep-drainage': return task.id!=='learn';
+    case 'battesha-2025-parkinson-multisite-course': return !g.includes('followup');
+    case 'blokina-2024-eeg-sleep-course': return task.id!=='drain';
+    case 'chen-2013-rabbit-thermal-course': return task.id!=='tissue';
     case 'naeser-2011-tbi-cases': return !!g?.startsWith('course:naeser2011-p2-');
+    case 'zhang-2025-acute-sleepiness': return task.id!=='eeg'||g==='PW';
+    case 'saltmarche-2025-parkinson-exercise': return task.id!=='walk'||g.includes('stage1-');
+    case 'meynaghizadeh-2019-stress-mb': return !['plus','object','barnes'].includes(task.id)||/^(?:course:.*-)?(?:pbm|sham)-ns$/.test(g);
     case 'ma-2025-bbb': return !/cell/i.test(g);
     case 'chen-2025-tbi-led': return !/BV2|Astro/i.test(g);
     case 'argibay-2019-stroke-led-recovery': return g!=='Cell';
@@ -593,6 +601,11 @@ function relevant(task,{group:g,paper:{card:id}}){
 }
 
 export function taskMatches(cards,task,rows){
+ const extras=rows.filter(row=>observationsFor(row.paper,task).some(([, ,groups])=>
+   row.summary ? !groups.length : groups.includes(row.group)));
+ return [...matchCards(cards,task,rows),...extras];
+}
+function matchCards(cards,task,rows){
  const candidates=rows.filter(r=>taskSource(cards,task,r.paper));
  // Do not reassign a different participant's site to the case with a task.
  const participantRows=candidates.filter(r=>r.paper.card!=='naeser-2011-tbi-cases'||relevant(task,r));
@@ -624,6 +637,10 @@ export function relatedTitles(task,catalog,cards){
  if(!pattern)return [];
  const key=r=>r.doi?.trim().toLowerCase()||r.id;
  const seen=new Set([...cards.values()].map(key));
+ for(const [id,route] of observations)if(route===task.id){
+   const record=catalog.find(r=>r.pmid===id);
+   if(record)seen.add(key(record));
+ }
  return catalog.filter(r=>{
    if(!pattern.test(r.title)||seen.has(key(r)))return false;
    seen.add(key(r));return true;

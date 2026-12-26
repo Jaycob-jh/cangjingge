@@ -1,3 +1,4 @@
+import {recordLink} from './parameter-reading.mjs';
 import {groupLabel,fieldWithUnit,formattedValue,locationText,isEnglish,description} from './parameter-labels.mjs';
 import {saveControl} from './workspace.mjs';
 import {reason,matrixButtons} from './match-detail.mjs';
@@ -383,7 +384,9 @@ function comparisonActions(row){
       const button=node('button',selected.has(row.key)?'已加入对比':'加入对比 ＋');button.type='button';button.dataset.parameterPick=row.key;button.disabled=selected.has(row.key)||selected.size>=5;
       button.onclick=()=>{selected.set(row.key,row);saveSelection();syncPicked();};actions.append(button,basketButton({doi:row.paper.doi,pmid:row.paper.id,title:row.paper.title}));
       actions.append(armButton(row,data.fields));
-      if(row.paper.card)actions.append(link('查看参数与图表','../library/tpbm/'+row.paper.card+'.html'));return actions;
+      if(row.paper.card)actions.append(link('查看参数与图表','../library/tpbm/'+row.paper.card+'.html'));
+      else if(recordLink(row.paper))actions.append(link(isEnglish()?'Library record':'文献记录','../'+recordLink(row.paper)));
+      return actions;
 }
 function protocolCheck(query){
  const result=$('protocol-check-results'),status=$('protocol-check-status');result.replaceChildren();lastProtocolReport=null;if(protocolExportButton)protocolExportButton.disabled=true;if(protocolExportStatus)protocolExportStatus.textContent='';

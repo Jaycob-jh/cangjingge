@@ -40,6 +40,9 @@ The Effect of Intranasal Plus Transcranial Photobiomodulation on Neuromuscular C
 
 - 反应时平均缩短19.39ms，95%CI12.24–26.54，p<0.001；无同期对照，不能排除复测/生活方式影响。（[结果·延长用光与依从性](https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s013)）
 - 原文报告依从性92%，有间断及部分延长使用；未报逐人实际完成次数，不能据此计算26次等出勤数。（[结果·延长用光与依从性](https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s013)）
+- 单组前后比较，优势手握力增加 2.70 kg，p=0.003。非优势手增加 3.73 kg，p<0.001。（[表 4·握力](https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb4)）
+- 优势手和非优势手的插板用时前后分别变化 −2.02 秒和 −3.27 秒，p=0.215 和 0.068。（[表 4·插板](https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb4)）
+- 单组前后比较，MiniBEST 总分平均增加 1.32 分，95% CI 0.767–1.88，p<0.001。（[表 4·MiniBEST](https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb4)）
 
 ## 对实验设计有什么用
 

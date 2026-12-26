@@ -41,6 +41,7 @@ Low-level laser therapy applied transcranially to rats after induction of stroke
 - 图3A：连续光组第28天mNSS为2.0±0.2，对照3.8±0.7，p<0.05；脉冲组该评分未达显著。（[图3A–C·第28天行为；PDF第3–4页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3)）
 - 实验1梗死体积：对照10.8±2.5%，照光8.8±3.7%，无显著组间差异；不能与实验2拼作同一组。（[实验1梗死体积、图2·治疗起点；PDF第3页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3)）
 - 方法中约1°C硬膜下温升对应3.6 J/cm²的四倍剂量标定，不是治疗剂量0.9 J/cm²的实测温升。（[Laser Treatment·标定参数与温升；PDF第2页](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=2)）
+- 卒中后第 28 天，作者报告连续光组相对对照的贴纸移除表现改善 58%。脉冲组移除整片和半片贴纸的用时分别改善 40% 和 46%。（[PDF 第 4 页·图 3B、C](https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=4)）
 
 ## 对实验设计有什么用
 

@@ -39,6 +39,7 @@ Transcranial Photobiomodulation Therapy as an Intervention for Opioid Cravings a
 ## 结果怎么看
 
 - 表 4 中渴求强度（p = 0.005）、渴求频率（p = 0.002）和 PHQ-9 总分（p = 0.001）的组间比较有差异。（[正式版 PDF 第 4 页表 4｜两组的渴求和抑郁量表比较](https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=4)）
+- PHQ-9 总分的组间比较，Mann–Whitney U=74.50，p=0.001。（[PDF 第 4 页·表 4](https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=4)）
 
 ## 对实验设计有什么用
 

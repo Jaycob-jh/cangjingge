@@ -53,7 +53,7 @@ test('reviewed studies retain source-specific findings, targets and exact compar
  for(const t of tasks){
    assert(!ids.has(t.id));ids.add(t.id);
    const matched=taskMatches(cards,t,rows);
-   assert.deepEqual(new Set(matched.map(r=>r.paper.card)),new Set(Object.keys(t.refs)));
+   assert.deepEqual(new Set(matched.filter(r=>r.paper.card).map(r=>r.paper.card)),new Set(Object.keys(t.refs)));
    for(const id of Object.keys(t.refs)){
      const study=cards.get(id);all.add(id);
      assert.match(study.sources[t.refs[id]].url,/^https:\/\//);
@@ -70,13 +70,13 @@ test('reviewed studies retain source-specific findings, targets and exact compar
  }
  assert(all.size>=151);
  const of=id=>tasks.find(t=>t.id===id);
- assert.equal(new Set(taskMatches(cards,of('nback'),byRegion.get(1)).map(r=>r.paper.id)).size,2);
- assert(taskMatches(cards,of('nback'),byRegion.get(11)).every(r=>r.summary));
+ assert.equal(new Set(taskMatches(cards,of('nback'),byRegion.get(1)).map(r=>r.paper.id)).size,3);
+ assert(taskMatches(cards,of('nback'),byRegion.get(11)).filter(r=>r.paper.card).every(r=>r.summary));
  assert(taskMatches(cards,of('pvt'),byRegion.get(11)).every(r=>r.kind==='scalp'||r.summary));
  assert.equal(taskMatches(new Map(),of('pvt'),rows).length,0);
  assert(taskMatches(cards,of('stroop'),rows).filter(r=>r.paper.card==='naeser-2011-tbi-cases').every(r=>r.group.includes('p2-')));
  assert(!taskMatches(cards,of('water'),rows).some(r=>/cell|untested/i.test(r.group)));
- assert.equal(taskFindings(cards.get('zhao-2022-scd-sleep'),of('nback')).length,0);
+ assert.match(taskFindings(cards.get('zhao-2022-scd-sleep'),of('nback'))[0].text,/摘要/);
  assert(!taskFindings(cards.get('papi-2022-mci-attention'),of('gonogo')).some(r=>/MMSE/.test(r.text)));
  assert(!taskFindings(cards.get('barrett-2013'),of('pvt')).some(r=>r.text.startsWith('DMS')));
  assert.equal(taskMatches(cards,of('glia'),rows).find(r=>r.paper.card==='khuman-2012-tbi-microglia').summary,true);
@@ -101,4 +101,31 @@ test('anatomy links preserve laterality and split the precentral and postcentral
   }
   assert.equal(new Set(urls).size,16);
   assert.deepEqual(regionGuides(0),[]);
+});
+
+import {recordLink,observations,protocols} from '../../assets/parameter-reading.mjs';
+test('catalog and original evidence resolve by identifier without transferring results across cohorts',()=>{
+ const read=file=>JSON.parse(readFileSync(new URL('../../assets/'+file+'.json',import.meta.url)));
+ const index=composeCourseIndex(read('tpbm-parameters'),read('tpbm-course-arms'));
+ const catalog=new Map(read('catalog').records.map(r=>[r.id,r]));
+ const cards=new Map(read('tpbm-studies').studies.map(s=>[s.id,s]));
+ const {rows}=buildAtlas(index,cards);
+ for(const p of index.papers){
+   const url=recordLink(p);
+   if(!url)continue;
+   const record=catalog.get(url.split('=')[1]);
+   assert.equal(record.pmid,p.id);
+   assert.equal((record.doi||'').toLowerCase(),p.doi.toLowerCase());
+ }
+ for(const [id,key,groups,url] of observations){
+   const task=tasks.find(t=>t.id===key);
+   const found=taskMatches(cards,task,rows).filter(r=>r.paper.id===id);
+   assert.deepEqual(found.filter(r=>!r.summary).map(r=>r.group).sort(),groups.slice().sort());
+   assert.equal(found.some(r=>r.summary),groups.length===0);
+   assert.equal(new URL(url).origin,'https://pmc.ncbi.nlm.nih.gov');
+   assert(protocols.has(id));
+ }
+ const maze=taskMatches(cards,tasks.find(t=>t.id==='ymaze'),rows);
+ assert(maze.find(r=>r.paper.id==='41291851').summary);
+ assert(!maze.some(r=>r.group?.includes('safety')));
 });

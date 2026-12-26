@@ -39,6 +39,7 @@ css: ../../assets/tpbm-study.css
 ## 结果怎么看
 
 - 图 3A 的 HAMA 在治疗结束时真刺激组较关灯组低 7.42 分。分层模型报告组间疗效差异 p = 0.021。（[正式版 §3.2、图 3A｜HAMA 的组间变化](https://www.sciencedirect.com/science/article/pii/S0361923023001077#:~:text=The%20HLM%20showed%20that%20the%20HAMA%20scores)）
+- 真刺激后，时变 EEG 网络显示左侧背外侧前额叶和左后颞区有信息流出。此处为真刺激组的网络描述。（[结果 §3.6·时变网络](https://www.sciencedirect.com/science/article/pii/S0361923023001077#:~:text=Time-varying%20EEG%20network%20patterns)）
 
 ## 对实验设计有什么用
 

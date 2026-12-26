@@ -2334,6 +2334,10 @@
         "r2": {
           "label": "图 4·BOLD 与脑血流关系",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13646193/#fig4-0271678X261479524"
+        },
+        "task_thermal": {
+          "label": "结果·MR测温，补表 S2 与补图 S3",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13646193/#section13-0271678X261479524"
         }
       },
       "fields": {
@@ -2394,6 +2398,10 @@
         {
           "text": "不同时间窗的 BOLD–CBF 斜率变化，模型估计的耗氧相关读数也随时间变化。",
           "source": "r2"
+        },
+        {
+          "text": "10 Hz 条件下平均温度变化从基线 −0.02±0.18 ℃ 到照射中 0.05±0.17 ℃，p=0.13。40 Hz 从 −0.01±0.16 ℃ 到 0.01±0.15 ℃，p=0.76。",
+          "source": "task_thermal"
         }
       ],
       "interpretation": "比较两种波长前，先写清主脑区、主时段和主读数。这里每次扫描以自身关光期作基线。若要估计相对假刺激的效果，需要另设匹配对照。把 BOLD 和 CBF 分开报告，也别用一处 BOLD 的幅度估算入脑剂量。"
@@ -2679,6 +2687,10 @@
         "r2": {
           "label": "图 3·静息态及扩散连接",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11966418/#F3"
+        },
+        "task_diffusion": {
+          "label": "图 3A·扩散成像",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11966418/#F3"
         }
       },
       "fields": {
@@ -2739,6 +2751,10 @@
         {
           "text": "左侧 M1–丘脑静息连接相对假光的变化 p = 0.0432；光与磁的直接比较 p = 0.11。",
           "source": "r2"
+        },
+        {
+          "text": "光刺激后左侧丘脑相关通路的各向异性分数呈上升趋势，全脑簇校正 p<0.07。",
+          "source": "task_diffusion"
         }
       ],
       "interpretation": "按固定节奏做扫描任务，可以比较相似动作下的脑信号；另设自定速度的行为测试，才能检验刺激是否提高运动表现。小样本探索结果适合用来预设靶区和验证指标。"
@@ -2887,6 +2903,10 @@
         "r": {
           "label": "PDF 第 9 页｜单次 NAA 分析",
           "url": "https://mdpi-res.com/d_attachment/jcm/jcm-14-03402/article_deploy/jcm-14-03402.pdf#page=9"
+        },
+        "task_mood": {
+          "label": "PDF 第 9 页·两次访视分析",
+          "url": "https://mdpi-res.com/d_attachment/jcm/jcm-14-03402/article_deploy/jcm-14-03402.pdf#page=9"
         }
       },
       "fields": {
@@ -2943,6 +2963,10 @@
         {
           "source": "r",
           "text": "单次分析 NAA 从 7.52 到 8.12 mmol/L，但变化未显示条件间显著差异。"
+        },
+        {
+          "text": "两次访视分析中，胆碱变化与 MADRS 评分变化正相关，r=0.59，p=0.02。",
+          "source": "task_mood"
         }
       ],
       "interpretation": "先检验主动对假刺激的变化差，再判断脑指标能否解释症状变化。不同档位同时改变了时间、辐照度或脉冲方式。"
@@ -3411,6 +3435,10 @@
         "s": {
           "label": "图 10｜照前照后前额血红蛋白变化",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13651166/#Fig10"
+        },
+        "task_cpt": {
+          "label": "图 7·CPT 正确拒绝",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13651166/#Fig7"
         }
       },
       "fields": {
@@ -3471,6 +3499,10 @@
         {
           "text": "整个记录时段的前额平均氧合血红蛋白变化在两组间存在差异（p = 0.011，d = 0.73）。",
           "source": "s"
+        },
+        {
+          "text": "正确拒绝次数的时间 × 刺激条件 × 用药状态交互 F(1,45)=4.057，p=0.049。",
+          "source": "task_cpt"
         }
       ],
       "interpretation": "在 2-back 中分别报告命中、虚报、正确拒绝和反应时，检验改善是否集中于抑制误按。若要解释任务阶段的血氧变化，可把静息与任务分开建模。"
@@ -4721,6 +4753,18 @@
         "f": {
           "label": "PDF 第 3 页｜图 1，28 天同期应激和干预",
           "url": "https://d-nb.info/1202108199/34#page=3"
+        },
+        "task_plus": {
+          "label": "PDF 第 5 页·图 2",
+          "url": "https://d-nb.info/1202108199/34#page=5"
+        },
+        "task_object": {
+          "label": "PDF 第 5 页·图 3",
+          "url": "https://d-nb.info/1202108199/34#page=5"
+        },
+        "task_barnes": {
+          "label": "PDF 第 6 页·图 5B",
+          "url": "https://d-nb.info/1202108199/34#page=6"
         }
       },
       "fields": {
@@ -4781,6 +4825,18 @@
         {
           "source": "l",
           "text": "作者总结多数行为终点没有发现联合优于单独干预的差异。额外差异主要见皮质醇与 ROS。"
+        },
+        {
+          "text": "与应激假刺激加生理盐水组相比，单独照光组的开放臂停留及进入比例均增加。各组总入臂次数差异未达显著。",
+          "source": "task_plus"
+        },
+        {
+          "text": "单独照光组的新物体辨别指数高于应激假刺激加生理盐水组，p<0.001。",
+          "source": "task_object"
+        },
+        {
+          "text": "探测试次中，单独照光组正确与错误区域的相对时间比高于应激假刺激加生理盐水组，p<0.05。",
+          "source": "task_barnes"
         }
       ],
       "interpretation": "给联合干预保留两个单独组，分别检验行为和激素的组间差异。选择检测指标时确认试剂测的是皮质醇还是皮质酮，并统一采样时刻。"
@@ -5187,6 +5243,14 @@
         "s": {
           "label": "表 7｜SCAT5 症状轨迹",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13640603/#tab7"
+        },
+        "task_balance": {
+          "label": "表 5·平衡",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13640603/#tab5"
+        },
+        "task_tmt": {
+          "label": "表 6·连线测验",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13640603/#tab6"
         }
       },
       "fields": {
@@ -5251,6 +5315,14 @@
         {
           "source": "s",
           "text": "表 7：SCAT5 严重度均值 D0 9.1、D7 2.8、D52 1.2；次要指标未检出两频率组差异，探索性分析未校正多重比较。"
+        },
+        {
+          "text": "两组汇总的 Romberg 比值均值在第 0 天治疗前为 2.1，治疗后为 1.7。",
+          "source": "task_balance"
+        },
+        {
+          "text": "两组汇总的 TMT-A 平均用时从第 0 天的 20.1 秒降至第 7 天的 17.1 秒。第 7 天有 45 人在治疗前测、4 人在治疗后测。",
+          "source": "task_tmt"
         }
       ],
       "interpretation": "它提供急性期招募、眼动测量和变异度资料。需要假刺激和盲法评估来判断同次改善是否超过重复测验及期待作用；两频率差异未显著不等于两者等效。光和静磁场共同使用，也无法据此分出光的独立贡献。"
@@ -5626,6 +5698,10 @@
         "g": {
           "label": "PDF 第 11 页｜图 4a，各阶段 TUG 分布",
           "url": "https://gaitwayneurophysio.com/wp-content/uploads/2025/11/jcm-14-07463-v4.pdf#page=11"
+        },
+        "task_walk": {
+          "label": "PDF 第 10 页·表 2",
+          "url": "https://gaitwayneurophysio.com/wp-content/uploads/2025/11/jcm-14-07463-v4.pdf#page=10"
         }
       },
       "fields": {
@@ -5690,6 +5766,10 @@
         {
           "source": "r",
           "text": "第三阶段 MDS-UPDRS 总分差异 p=.062；个别疑似相关退出包含自述房颤/头痛、梦境和脱发，保留与获益一起报告。"
+        },
+        {
+          "text": "第 1 阶段 10 米步行测试用时，真刺激组 8.4±3.4 秒，假刺激组 7.4±2.0 秒。",
+          "source": "task_walk"
         }
       ],
       "interpretation": "随机阶段检验的是整套头部加颈腹光照在既有运动训练之外的额外作用。第三阶段是否继续由本人选择，要用再次随机的延长试验验证；若要隔离经颅照射贡献，还需分开头部和身体照射。"
@@ -5740,6 +5820,10 @@
         "cv": {
           "label": "PDF 第 10 页｜图 5–6、表 3",
           "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=10"
+        },
+        "task_cognitive": {
+          "label": "PDF 第 3 页·结果与补表 1",
+          "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=3"
         }
       },
       "fields": {
@@ -5804,6 +5888,10 @@
         {
           "source": "cv",
           "text": "图 6：第四、第五期 HbO 聚类系数在 29 折中分别入选 28 和 29 次；这是特征入选频次，不是逐人预测正确数。"
+        },
+        {
+          "text": "完成 12 周照射的 43 人中，按全局认知评分变化分为 22 名响应者和 21 名非响应者。",
+          "source": "task_cognitive"
         }
       ],
       "interpretation": "这里已有交叉验证，不应只读摘要或全样本拟合值。下一步应独立验证，并与基线认知和临床变量比较。43 人中有 14 人因 fNIRS 质量被剔除，需要记录这种缺失是否偏向特定人群。对照未接受干预，这套预测仍不能单独识别“光照相对假刺激的特异获益”。 与 Lee 2024 来自同一 43 人干预、19 人对照的认知分析队列，不能作为独立复现相加。"
@@ -5956,6 +6044,10 @@
         "v": {
           "label": "正式版｜2026-03-03 上线，图 1、表 1–3",
           "url": "https://doi.org/10.1117/1.apn.5.2.026010"
+        },
+        "task_eegnetwork": {
+          "label": "预印本 PDF 第 13 页·图 5",
+          "url": "https://arxiv.org/pdf/2510.21265#page=13"
         }
       },
       "fields": {
@@ -6016,6 +6108,10 @@
         {
           "source": "c",
           "text": "图 7、表 III：RBF SVM 区分假刺激、连续光和脉冲光三个条件，AUC 0.956、准确率 85.595%。这是刺激条件分类表现，未测量注意任务改善。"
+        },
+        {
+          "text": "预印本图 5 展示 29 人的微状态连接图。作者描述脉冲与假刺激的模式相反，连续光介于两者之间。",
+          "source": "task_eegnetwork"
         }
       ],
       "interpretation": "在同波长、同平均辐照度和同总时长下比较连续光与脉冲光，同时记录脉冲峰值。把脑电持续时间、行为表现和刺激条件分类列为不同终点。复现时固定照后开始记录的等待时间；交叉设计的统计与机器学习验证应处理同一人的重复测量。"
@@ -6158,6 +6254,10 @@
         "g": {
           "label": "图 5 / 结果 §3.4｜GFAP在28与56天的变化",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5025344/#F5"
+        },
+        "task_water": {
+          "label": "图 2C、D·隐藏平台",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5025344/#F2"
         }
       },
       "fields": {
@@ -6218,6 +6318,10 @@
         {
           "source": "g",
           "text": "正文与图5图注：14次组在28天部分区域 GFAP/DAPI 比值更高，56天时回落。这是与行为轨迹并行的组织标记，不直接确立机制因果。"
+        },
+        {
+          "text": "第 27 天，3 次照射组找到隐藏平台比 14 次组快。第 55 天，三个脑外伤组的潜伏期差异未达显著。",
+          "source": "task_water"
         }
       ],
       "interpretation": "比较疗程时固定每次参数，同时安排结束后随访。早期与晚期结果可能不同，不只用一个时点选次数；开颅CCI和小鼠条件不能直接换算人体疗程。"
@@ -6492,6 +6596,10 @@
         "a": {
           "label": "单单位方法 / 图 6｜正式 PDF 第 5、10 页，急性挑战",
           "url": "https://link.springer.com/content/pdf/10.1007/s10103-026-05108-8.pdf#page=5"
+        },
+        "task_open": {
+          "label": "PDF 第 6 页·图 2A",
+          "url": "https://link.springer.com/article/10.1007/s10103-026-05108-8#Fig2"
         }
       },
       "fields": {
@@ -6556,6 +6664,10 @@
         {
           "text": "单单位只选假手术、模型和 8 J/cm²；一次急性挑战后的放电比较 p=0.0341，不等于已验证十四天疗程的基础放电恢复。",
           "source": "a"
+        },
+        {
+          "text": "旷场总移动距离未见显著组间差异。",
+          "source": "task_open"
         }
       ],
       "interpretation": "本研究没有睡眠测量，因此记忆和突触指标变化不能证明睡眠介导。实验比较需区分表面与估算皮层剂量、急性挑战与长期疗程，并按各终点实际 n 分别报告。"
@@ -6710,6 +6822,18 @@
         "d": {
           "label": "方法·研究对象",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Sec3"
+        },
+        "task_open": {
+          "label": "图 4·旷场习惯化",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Fig4"
+        },
+        "task_plus": {
+          "label": "图 6B、C·高架十字迷宫",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Fig6"
+        },
+        "task_avoid": {
+          "label": "图 7A、B·抑制性回避",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421705/#Fig7"
         }
       },
       "fields": {
@@ -6770,6 +6894,18 @@
         {
           "text": "图2：第29天开始行为测试，全部激光/安慰操作延续至第58天。第50–58天是行为任务洗脱，不能写成停止光照。",
           "source": "p"
+        },
+        {
+          "text": "连续三天的旷场测试中，中央、外围及总活动量均未见显著组间差异。",
+          "source": "task_open"
+        },
+        {
+          "text": "青年与老龄大鼠的照射和对照组之间，开放臂和闭合臂的停留时间与进入次数均未见显著差异。",
+          "source": "task_plus"
+        },
+        {
+          "text": "跳台潜伏期的短时和长时记忆测验均未见显著组间差异。",
+          "source": "task_avoid"
         }
       ],
       "interpretation": "用同龄、同样练习的关闭激光组作参照，评估组别与测试日的差异。它不能回答停治后保持多久；其他任务的结果不应由Barnes曲线代替。"
@@ -6930,6 +7066,18 @@
         "d": {
           "label": "方法·研究对象",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#s004"
+        },
+        "task_grip": {
+          "label": "表 4·握力",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb4"
+        },
+        "task_peg": {
+          "label": "表 4·插板",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb4"
+        },
+        "task_balance": {
+          "label": "表 4·MiniBEST",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587703/#tb4"
         }
       },
       "fields": {
@@ -6990,6 +7138,18 @@
         {
           "text": "原文报告依从性92%，有间断及部分延长使用；未报逐人实际完成次数，不能据此计算26次等出勤数。",
           "source": "r"
+        },
+        {
+          "text": "单组前后比较，优势手握力增加 2.70 kg，p=0.003。非优势手增加 3.73 kg，p<0.001。",
+          "source": "task_grip"
+        },
+        {
+          "text": "优势手和非优势手的插板用时前后分别变化 −2.02 秒和 −3.27 秒，p=0.215 和 0.068。",
+          "source": "task_peg"
+        },
+        {
+          "text": "单组前后比较，MiniBEST 总分平均增加 1.32 分，95% CI 0.767–1.88，p<0.001。",
+          "source": "task_balance"
         }
       ],
       "interpretation": "疗程和实际使用分别保留，额部、后部、鼻内组件分开。43名完成者不是43次照射，也不把92%乘计划次数当个体出勤。"
@@ -7585,6 +7745,10 @@
         "blind": {
           "label": "方法 2.3 · 随机与盲法",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=2.3.%20Randomization%20and%20blinding"
+        },
+        "task_cognitive": {
+          "label": "结果 3.3·次要结局",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#sec22"
         }
       },
       "fields": {
@@ -7645,6 +7809,10 @@
         {
           "text": "文中报告总体完成率超过 95%，未逐人或逐组报告实际照射次数。",
           "source": "att"
+        },
+        {
+          "text": "MMSE 真刺激组 24.6±3.8 分，假刺激组 25.1±4.2 分，校正均值差 −0.5 分，95% CI −2.8 至 1.8，p=0.670。",
+          "source": "task_cognitive"
         }
       ],
       "interpretation": "记录两组共同康复内容，再看校正基线后的组间差和区间。方案规定的次数和报到随访的人数是不同数据。"
@@ -8246,6 +8414,10 @@
         "f2": {
           "label": "图 2 · 组织损伤与凋亡指标",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig2"
+        },
+        "task_rod": {
+          "label": "图 1C·转棒",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig1"
         }
       },
       "fields": {
@@ -8306,6 +8478,10 @@
         {
           "source": "f2",
           "text": "组织切片中，照光组与受伤关灯组的神经元凋亡标志物读数有差异。图 2 给出取材和组别。"
+        },
+        {
+          "text": "脑外伤加照射组比单纯脑外伤组的平均跌落潜伏期更长。图中使用平均时间的对数。",
+          "source": "task_rod"
         }
       ],
       "interpretation": "这项研究直接回答特定 1064 nm 方案相对关灯的效果。与 810 nm 比较需要同一模型下的另一照光组，同时交代开颅条件和到达组织的剂量。"
@@ -8980,6 +9156,10 @@
         "r1": {
           "label": "实验1梗死体积、图2·治疗起点；PDF第3页",
           "url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=3"
+        },
+        "task_paw": {
+          "label": "PDF 第 4 页·图 3B、C",
+          "url": "https://www.cybermedlife.eu/attachments/article/3396/Low-level%20laser%20therapy%20applied%20transcranially%20to%20rats%20after%20induction%20of%20stroke%20significantly%20reduces%20long-term%20neurological%20deficits..pdf#page=4"
         }
       },
       "fields": {
@@ -9044,6 +9224,10 @@
         {
           "text": "方法中约1°C硬膜下温升对应3.6 J/cm²的四倍剂量标定，不是治疗剂量0.9 J/cm²的实测温升。",
           "source": "p"
+        },
+        {
+          "text": "卒中后第 28 天，作者报告连续光组相对对照的贴纸移除表现改善 58%。脉冲组移除整片和半片贴纸的用时分别改善 40% 和 46%。",
+          "source": "task_paw"
         }
       ],
       "interpretation": "组织体积与功能终点分开。两个模型、连续与脉冲组分别保留；4h与24h是不同组的开始时间，不能当作同一只动物的多次照射。"
@@ -9198,6 +9382,10 @@
         "a": {
           "label": "结果 · 样本与探索性统计",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459322/#:~:text=Any%20statistical%20analysis%20of%20a%20small%20pilot%20study"
+        },
+        "task_eeg": {
+          "label": "图 2·定量 EEG",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459322/#F2"
         }
       },
       "fields": {
@@ -9262,6 +9450,10 @@
         {
           "text": "部分指标按接近显著的结果选取，应将结果视为探索，后续试验预先指定主要终点。",
           "source": "a"
+        },
+        {
+          "text": "图 2 展示头盔照射前后的脑电功率分布和相干性图，图注按标准差分级。",
+          "source": "task_eeg"
         }
       ],
       "interpretation": "保留计划疗程与样本完成信息的区别。LED 阵列数存在矛盾，设备规模和剂量待核。"
@@ -9498,6 +9690,10 @@
         "r": {
           "label": "原刊 PDF 第 2 页 · 表 1",
           "url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=2"
+        },
+        "task_motor": {
+          "label": "PDF 第 2 页·表 1",
+          "url": "https://fundacionaindace.org/wp-content/uploads/2019/11/Brain-Stimulation-Santos-et-al.-2019_PBM-PD.pdf#page=2"
         }
       },
       "fields": {
@@ -9554,6 +9750,10 @@
         {
           "text": "表 1：最快 10 米用时主动组 4.9 → 4.3 秒，假刺激 5.0 → 5.0 秒，组间变化 p = 0.001。主要运动终点 p = 0.470，自选步速 p = 0.215。",
           "source": "r"
+        },
+        {
+          "text": "MDS-UPDRS 运动分项，照光组均值由 11 降至 10，假刺激组由 9 到 9，组间比较 p=0.470。",
+          "source": "task_motor"
         }
       ],
       "interpretation": "预先分层主要终点和多个次要终点。计划 18 次与每位患者实际出勤保持分开。"
@@ -10448,6 +10648,10 @@
         "a": {
           "label": "图 5A–C 与结果",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig5"
+        },
+        "task_swim": {
+          "label": "图 2J、L·强迫游泳",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8099909/#Fig2"
         }
       },
       "fields": {
@@ -10508,6 +10712,10 @@
         {
           "text": "图 5B、C 中，3 小时海马 ATP 高于创伤对照（p = 0.040），杏仁核未见对应差异。",
           "source": "a"
+        },
+        {
+          "text": "长期照光组不动时间 56.86±6.66 秒，创伤对照组 86.58±6.89 秒，p=0.011。短期实验未见同样改善。",
+          "source": "task_swim"
         }
       ],
       "interpretation": "时点和照射次数同时改变。探索行为不能直接当作安全记忆。"
@@ -11444,6 +11652,10 @@
         "r": {
           "label": "图 1、睡眠结果和表 2，印刷页 1584–1585",
           "url": "https://doi.org/10.3233/jad-215715"
+        },
+        "task_nback": {
+          "label": "期刊摘要·结果",
+          "url": "https://journals.sagepub.com/doi/10.3233/JAD-215715#:~:text=88.6"
         }
       },
       "fields": {
@@ -11500,6 +11712,10 @@
         {
           "source": "r",
           "text": "图 1 与相邻正文，重复测量的睡眠效率组间检验 p = 0.279。第 5 晚单晚比较，真组 81.24%、假组 66.54%（p < 0.001）。"
+        },
+        {
+          "text": "摘要报告 2-back 正确率真刺激组 88.6%、假刺激组 79.6%，p=0.001。",
+          "source": "task_nback"
         }
       ],
       "interpretation": "多晚总体检验和某一晚的组间读数检验不同问题。应预先规定主比较，给探索性单晚比较标明范围。"
@@ -11534,6 +11750,10 @@
         "r": {
           "label": "图 6A 与 §3.1，PDF 第 6 页附近",
           "url": "https://doi.org/10.1002/jbio.70004"
+        },
+        "task_eeg": {
+          "label": "图 8C·脉冲组前后",
+          "url": "https://doi.org/10.1002/jbio.70004#:~:text=Figure%208"
         }
       },
       "fields": {
@@ -11590,6 +11810,10 @@
         {
           "source": "r",
           "text": "图 6A 的正文报告脉冲组 KSS 降幅大于连续光组（p < 0.01）。KSS 降低表示当时更清醒。"
+        },
+        {
+          "text": "500 Hz 脉冲组的 α 功率在照射阶段较基线增加，p<0.0001。图 8C 为组内阶段比较。",
+          "source": "task_eeg"
         }
       ],
       "interpretation": "夜间入睡后清醒时间与清醒时自评困倦应分别设指标。一次试验不能提供多晚睡眠结果。"
@@ -12776,6 +13000,10 @@
         "r": {
           "label": "正式版 PDF 第 5 页图 3–4｜治疗前后及随访量表",
           "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=5"
+        },
+        "task_tmseeg": {
+          "label": "摘要·时变网络",
+          "url": "https://doi.org/10.1111/phpp.12957"
         }
       },
       "fields": {
@@ -12832,6 +13060,10 @@
         {
           "text": "图 3 报告 11 人治疗后 HAMD-17、HAMA 和 PSQI 下降。图 4 仅纳入 5 名完成随访者，PSQI 的各次成对比较未达到校正阈值。",
           "source": "r"
+        },
+        {
+          "text": "摘要报告，治疗后信息流出增强的脑区分布逐渐接近健康对照。",
+          "source": "task_tmseeg"
         }
       ],
       "interpretation": "设计重复照射研究时，可分别定义疗程结束与随访评估，并独立记录光照出勤。"
@@ -12870,6 +13102,10 @@
         },
         "r": {
           "label": "正式版 PDF 第 4 页表 4｜两组的渴求和抑郁量表比较",
+          "url": "https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=4"
+        },
+        "task_mood": {
+          "label": "PDF 第 4 页·表 4",
           "url": "https://sunpowerled.com/wp-content/uploads/2024/08/flora-watson-huffer-2024-transcranial-photobiomodulation-therapy-as-an-intervention-for-opioid-cravings-and-depression.pdf#page=4"
         }
       },
@@ -12927,6 +13163,10 @@
         {
           "text": "表 4 中渴求强度（p = 0.005）、渴求频率（p = 0.002）和 PHQ-9 总分（p = 0.001）的组间比较有差异。",
           "source": "r"
+        },
+        {
+          "text": "PHQ-9 总分的组间比较，Mann–Whitney U=74.50，p=0.001。",
+          "source": "task_mood"
         }
       ],
       "interpretation": "相似设计可给照射条件配同等访视和假头盔，并分开记录照射出勤和量表完成。"
@@ -13168,6 +13408,18 @@
         "r": {
           "label": "期刊正文表 4A–B｜同一参与者的任务结果",
           "url": "https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS"
+        },
+        "task_dms": {
+          "label": "表 4A·延迟样本匹配",
+          "url": "https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS"
+        },
+        "task_switch": {
+          "label": "表 4A·连线测验 B",
+          "url": "https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS"
+        },
+        "task_fluency": {
+          "label": "表 4B·语言流畅性",
+          "url": "https://www.researchgate.net/publication/348985864_Transcranial_Infrared_Laser_Stimulation_Improves_Cognition_in_Older_Bipolar_Patients_Proof_of_Concept_Study#:~:text=Individual%20performance%20on%20DMS"
         }
       },
       "fields": {
@@ -13224,6 +13476,18 @@
         {
           "text": "表 4A–B 中 5 人里有 4 人在连线任务 B 用时、4 人在持续注意任务诱饵正确率上改善。5 人先导研究，个体结果和顺序效应需要一并看。",
           "source": "r"
+        },
+        {
+          "text": "5 人的延迟匹配正确率均值为假刺激 65%、照光 64%。照光后正确率提高者为 3 人。",
+          "source": "task_dms"
+        },
+        {
+          "text": "以连线测验 B 评估认知灵活性，5 人中有 4 人照光后用时缩短。",
+          "source": "task_switch"
+        },
+        {
+          "text": "假刺激与照光条件下，类别流畅性平均词数为 20 和 12，字母流畅性为 16 和 15。",
+          "source": "task_fluency"
         }
       ],
       "interpretation": "交叉试验宜分开记录次序、基线访视、真刺激和假刺激次数。左右交替属于同一次访视。"
@@ -13565,6 +13829,10 @@
         "r": {
           "label": "刊载页 101–102，图 2–3、§3.1–3.2｜温升与组织学",
           "url": "https://www.academia.edu/99997394/Thermal_effects_of_transcranial_near_infrared_laser_irradiation_on_rabbit_cortex#:~:text=Brain%20temperature%20measurement"
+        },
+        "task_tissue": {
+          "label": "摘要·组织学",
+          "url": "https://doi.org/10.1016/j.neulet.2013.07.049"
         }
       },
       "fields": {
@@ -13621,6 +13889,10 @@
         {
           "text": "图 2 的连续光测温中，估算皮层 55.6 mW/cm² 未观察到升温，111.1 mW/cm² 平均升约 0.5 °C。作者认为脉冲测温可能受探头干扰。图 3 对两个三次照射组的代表性切片未见明显坏死或神经细胞损伤。",
           "source": "r"
+        },
+        {
+          "text": "摘要报告，连续光 22.2 mW/cm² 和脉冲光 111.1 mW/cm² 各照射 3 次后，神经细胞形态正常。",
+          "source": "task_tissue"
         }
       ],
       "interpretation": "温升读数对应独立的急性测温队列。重复照射组的结局为组织染色。"
@@ -13745,6 +14017,14 @@
         "r": {
           "label": "正式版 Results、图 1–2｜HADS 焦虑与抑郁分量表",
           "url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Figure%201%20shows%20the%20mean%20values"
+        },
+        "task_faces": {
+          "label": "图 3–4·面孔与图案",
+          "url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Fig.%203"
+        },
+        "task_grip": {
+          "label": "图 5·握力",
+          "url": "https://www.researchgate.net/publication/339773432_Study_of_transcranial_photobiomodulation_at_945-nm_wavelength_anxiety_and_depression#:~:text=Fig.%205"
         }
       },
       "fields": {
@@ -13801,6 +14081,14 @@
         {
           "text": "图 1 和结果段报告，照射组 HADS 焦虑分量表由 10.75 ± 2.49 降至 6.66 ± 2.50（组内 p = 0.015）。文中抑郁分量表复用了相同的数值，保留为待核。",
           "source": "r"
+        },
+        {
+          "text": "面孔记忆测验中，照光组照后平均命中数高于基线和安慰剂组。图案测试的命中数也高于基线。",
+          "source": "task_faces"
+        },
+        {
+          "text": "照光组握力下降，作者报告 Kruskal–Wallis 检验 p=0.9609，Dunn 检验 p=0.9999。",
+          "source": "task_grip"
         }
       ],
       "interpretation": "可用等时关灯对照比较两组，但应单列主要组间检验、出勤及照射剂量实测。"
@@ -13947,6 +14235,10 @@
         "r": {
           "label": "期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）",
           "url": "https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A"
+        },
+        "task_drain": {
+          "label": "图 8A–E·成年清醒小鼠",
+          "url": "https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%208%3A"
         }
       },
       "fields": {
@@ -14003,6 +14295,10 @@
         {
           "text": "图 10 报告老龄动物 NREM 照射后脑组织可溶性 Aβ 下降至接近成年参照水平，清醒照射未见同样下降。图 8–9 的颈深淋巴结荧光来自另外的单次实验。",
           "source": "r"
+        },
+        {
+          "text": "成年清醒小鼠单次照射实验比较 1050 nm 下 10、20、30 J/cm²，颈深淋巴结中荧光 Aβ 的累积量随剂量而异。",
+          "source": "task_drain"
         }
       ],
       "interpretation": "按 EEG 判定的状态定义启动与暂停条件。用光剂量和光照日志分开比较状态效应与实际给光时程。"
@@ -14045,6 +14341,10 @@
         },
         "e": {
           "label": "正式版 §2.4、§3.6 和表 2｜TMS–EEG 子样本与读数",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0361923023001077#:~:text=Time-varying%20EEG%20network%20patterns"
+        },
+        "task_tmseeg": {
+          "label": "结果 §3.6·时变网络",
           "url": "https://www.sciencedirect.com/science/article/pii/S0361923023001077#:~:text=Time-varying%20EEG%20network%20patterns"
         }
       },
@@ -14102,6 +14402,10 @@
         {
           "text": "图 3A 的 HAMA 在治疗结束时真刺激组较关灯组低 7.42 分。分层模型报告组间疗效差异 p = 0.021。",
           "source": "r"
+        },
+        {
+          "text": "真刺激后，时变 EEG 网络显示左侧背外侧前额叶和左后颞区有信息流出。此处为真刺激组的网络描述。",
+          "source": "task_tmseeg"
         }
       ],
       "interpretation": "研究给出每日分段时序、各组完成疗程与完成随访人数，可用于设计出勤记录和明确主要量表终点。"
@@ -14648,6 +14952,10 @@
         "r": {
           "label": "正式版 pp. 698–699，Forced Swimming Test、图 3",
           "url": "https://doi.org/10.1002/lsm.22542"
+        },
+        "task_plus": {
+          "label": "摘要·高架十字迷宫",
+          "url": "https://doi.org/10.1002/lsm.22542"
         }
       },
       "fields": {
@@ -14704,6 +15012,10 @@
         {
           "text": "图 3a 的不动时间较应激无治疗组，810 nm 与西酞普兰均下降（p < 0.05），630 nm 比较未达显著（p = 0.169）。",
           "source": "r"
+        },
+        {
+          "text": "摘要报告各治疗组的焦虑样行为下降，差异未达显著。",
+          "source": "task_plus"
         }
       ],
       "interpretation": "剂量比较应明确探头端与估算皮层表面。论文同时报告透射率和行为结果，可分别核对波长、能量和读数。"
@@ -14745,6 +15057,10 @@
         "r": {
           "label": "正式版 PDF 第 4–5 页，Results、表 2",
           "url": "https://doi.org/10.1016/j.gerinurse.2025.103498"
+        },
+        "task_thermal": {
+          "label": "表 2·耳温",
+          "url": "https://doi.org/10.1016/j.gerinurse.2025.103498#:~:text=Table%202"
         }
       },
       "fields": {
@@ -14801,6 +15117,10 @@
         {
           "text": "表 2 的 PSQI 平均分从 13.13 降到 7.58（p < 0.001），耳温从 36.40 ℃ 升至 36.49 ℃（p = 0.003）。来自同一组前后比较。耳温读数无法代替照射处头皮温度。",
           "source": "r"
+        },
+        {
+          "text": "同组耳温均值由 36.40 ℃ 升至 36.49 ℃，p=0.003。",
+          "source": "task_thermal"
         }
       ],
       "interpretation": "可参考补做流程和出勤日志。若要判断照射处热效应，测量位置与采样时点须单独设计。"

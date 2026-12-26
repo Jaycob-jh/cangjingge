@@ -23,6 +23,10 @@ async function run(browser,width,en){
  await panel.locator('.brain-more').last().locator('summary')[act]();
  await panel.locator('a[href*="record.html?id="]').first().waitFor();
  await panel.locator('[data-brain-key]').first()[act]();
+ await go('flanker');
+ assert.equal(await panel.locator('article').count(),1);
+ assert(await panel.locator('article a[href*="record.html?id="]').count());
+ assert(await panel.locator('article .brain-finding').innerText().then(t=>t.includes('0.038')));
  await go('pvt');
  assert.equal(await panel.locator('article').count(),3);
  await panel.locator('[data-brain-key]').first()[act]();
@@ -49,11 +53,11 @@ async function run(browser,width,en){
   }
   return [opts.length,errors];
  });
- assert.equal(errors[0],85);assert.deepEqual(errors[1],[]);
+ assert.equal(errors[0],86);assert.deepEqual(errors[1],[]);
  await p.goto(cmp,{waitUntil:'domcontentloaded',timeout:45000});
  await p.locator('#parameter-picked .selection-comparison[open] .group-compare-table').waitFor();
  assert.equal(await p.locator('#parameter-picked .group-compare-table thead th').count(),3);
- console.log(tag,'85 routes, title lookup, n-back/PVT, cases, water maze, right PFC, comparison OK');
+ console.log(tag,'86 routes, title lookup, n-back/PVT, cases, water maze, right PFC, comparison OK');
  }finally{await ctx.close()}
 }
 (async()=>{const b=await chromium.launch({channel:'chrome'});try{for(const [w,en] of [[1280,false],[375,true],[375,false],[1280,true],[2560,false],[3840,true]])await run(b,w,en);console.log(fail);assert.equal(fail.length,0)}finally{await b.close()}})().catch(e=>{console.log(String(e).slice(0,800),e.stack?.slice(-350),fail.slice(0,3));process.exitCode=1})

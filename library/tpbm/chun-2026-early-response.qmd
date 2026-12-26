@@ -41,6 +41,7 @@ Prediction of treatment responsiveness to home-based transcranial photobiomodula
 - 表 2 / 图 4：第四期 HbO、HbR 聚类系数变化与十二周 ΔGCS 负相关；正文 max-t 多重校正后两项仍 p<.05，其他列出的候选未通过这一校正。不能读成连接越强越好。（[PDF 第 7–9 页｜表 1–2、图 4 和多重校正](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=7)）
 - 图 5：全样本 AUC 0.810，留一受试者交叉验证 AUC 0.767；正文交叉验证准确率 75.86%、非响应者敏感度 73.33%、特异度 78.57%。这是队列内部验证，尚无独立外部测试。（[PDF 第 10 页｜图 5–6、表 3](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=10)）
 - 图 6：第四、第五期 HbO 聚类系数在 29 折中分别入选 28 和 29 次；这是特征入选频次，不是逐人预测正确数。（[PDF 第 10 页｜图 5–6、表 3](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=10)）
+- 完成 12 周照射的 43 人中，按全局认知评分变化分为 22 名响应者和 21 名非响应者。（[PDF 第 3 页·结果与补表 1](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1716502/pdf#page=3)）
 
 ## 对实验设计有什么用
 

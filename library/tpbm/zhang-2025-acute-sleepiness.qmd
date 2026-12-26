@@ -39,6 +39,7 @@ Advanced Intervention Effects of Pulsed and Steady Transcranial Photobiomodulati
 ## 结果怎么看
 
 - 图 6A 的正文报告脉冲组 KSS 降幅大于连续光组（p < 0.01）。KSS 降低表示当时更清醒。（[图 6A 与 §3.1，PDF 第 6 页附近](https://doi.org/10.1002/jbio.70004)）
+- 500 Hz 脉冲组的 α 功率在照射阶段较基线增加，p<0.0001。图 8C 为组内阶段比较。（[图 8C·脉冲组前后](https://doi.org/10.1002/jbio.70004#:~:text=Figure%208)）
 
 ## 对实验设计有什么用
 

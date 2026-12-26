@@ -40,6 +40,7 @@ The Effect of Transcranial Near-infrared Laser Therapy on Chronic Ischemic Strok
 
 - 第 9 周 NIHSS 真光 11.8±4.1、假刺激 11.2±3.8；基线校正差 0.6 分，95% CI −1.8 至 3.0。两组平均变化均为 −0.6 分。（[表 2 · NIHSS 及次要终点](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#t2-sha9)）
 - 文中报告总体完成率超过 95%，未逐人或逐组报告实际照射次数。（[结果 3.4 · 出勤说明](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#:~:text=Treatment%20compliance)）
+- MMSE 真刺激组 24.6±3.8 分，假刺激组 25.1±4.2 分，校正均值差 −0.5 分，95% CI −2.8 至 1.8，p=0.670。（[结果 3.3·次要结局](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155446/#sec22)）
 
 ## 对实验设计有什么用
 

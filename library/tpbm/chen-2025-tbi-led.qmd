@@ -40,6 +40,7 @@ Transcranial photobiomodulation promotes traumatic brain injury recovery via mod
 
 - 第 17 天，照光组的 Y 迷宫交替率高于受伤关灯组。总入臂数和平均速度的三组差异均未达显著。（[图 1A–M · 时间线、运动和 Y 迷宫](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig1)）
 - 组织切片中，照光组与受伤关灯组的神经元凋亡标志物读数有差异。图 2 给出取材和组别。（[图 2 · 组织损伤与凋亡指标](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig2)）
+- 脑外伤加照射组比单纯脑外伤组的平均跌落潜伏期更长。图中使用平均时间的对数。（[图 1C·转棒](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig1)）
 
 ## 对实验设计有什么用
 

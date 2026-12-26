@@ -40,6 +40,7 @@ Dose dependence and neurovascular mechanisms of the fMRI response to pulsed phot
 
 - 照射区 CBF 对 808 nm 的响应高于 1064 nm（FDR 校正 p = 0.048）。膝下区/伏隔核刺激中 BOLD 的波长对比方向相反（1064 nm 更高，p = 0.006）。（[表 2·脑血流与 BOLD 对照](https://pmc.ncbi.nlm.nih.gov/articles/PMC13646193/#table2-0271678X261479524)）
 - 不同时间窗的 BOLD–CBF 斜率变化，模型估计的耗氧相关读数也随时间变化。（[图 4·BOLD 与脑血流关系](https://pmc.ncbi.nlm.nih.gov/articles/PMC13646193/#fig4-0271678X261479524)）
+- 10 Hz 条件下平均温度变化从基线 −0.02±0.18 ℃ 到照射中 0.05±0.17 ℃，p=0.13。40 Hz 从 −0.01±0.16 ℃ 到 0.01±0.15 ℃，p=0.76。（[结果·MR测温，补表 S2 与补图 S3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13646193/#section13-0271678X261479524)）
 
 ## 对实验设计有什么用
 

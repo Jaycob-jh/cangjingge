@@ -1,4 +1,5 @@
-import {tasks,categories,titlePatterns,relatedTitles,taskFindings,cardSites,notes,readingLinks,taskSource,taskMatches,regionGuides} from './brain-tasks.mjs?v=3';
+import {recordLink,protocols,observations,observationsFor} from './parameter-reading.mjs';
+import {tasks,categories,titlePatterns,relatedTitles,taskFindings,cardSites,notes,readingLinks,taskSource,taskMatches,regionGuides} from './brain-tasks.mjs?v=4';
 import {composeCourseIndex,sourceURL,courseValue} from './tpbm-course.mjs';
 import {loadEnglish,studyText,groupLabel,fieldLabel,formattedValue,locationText,isEnglish} from './parameter-labels.mjs';
 
@@ -60,9 +61,27 @@ const doiKey=d=>String(d||'').trim().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?do
 const protocol=/^(Target|Wavelength_nm|Total_Sessions|Course_Weeks|Duration_min|Irradiance_mW_cm2|Fluence_J_cm2|Power_mW|Protocol_Note|Light_Mode|Pulse_Frequency_Hz|Duty_Cycle_pct|Sessions_Per_Week|Sessions_Per_Day)$/;
 export function buildAtlas(index,cards){
   const codes=regions.flatMap((_,i)=>[i+1,i+11]);
+  const summaries=new Map();
   const rows=[],byRegion=new Map(),byKey=new Map(),byCard=new Map();
   for(const paper of index.papers){
     const study=cards.get(paper.card);
+    if(!study&&observationsFor(paper).length){
+      const evidence=observationsFor(paper);
+      const groups=new Set(evidence.flatMap(item=>item[2]));
+      for(const group of groups){
+        const entries=paper.groups[group].filter(usable);
+        if(!entries.length)continue;
+        const row={paper,group,entries,key:paper.id+':'+group,kind:'other'};
+        rows.push(row);
+        byKey.set(row.key,row);
+      }
+      if(evidence.some(item=>!item[2].length)){
+        const row={paper,summary:true,entries:[],key:'summary/'+paper.id,kind:'summary'};
+        summaries.set(paper.id,row);
+        rows.push(row);
+      }
+      continue;
+    }
     if(!study||!doiKey(study.doi)||doiKey(study.doi)!==doiKey(paper.doi))continue;
     byCard.set(study.id,paper);
     for(const [group,records] of Object.entries(paper.groups)){
@@ -72,7 +91,6 @@ export function buildAtlas(index,cards){
       byKey.set(row.key,row);rows.push(row);
     }
   }
-  const summaries=new Map();
   for(const study of cards.values()){
     const paper=byCard.get(study.id)||{id:'study/'+study.id,card:study.id,title:study.title,year:study.year,doi:study.doi};
     const row={paper,summary:true,entries:[],key:'summary/'+study.id,kind:'summary'};
@@ -83,11 +101,15 @@ export function buildAtlas(index,cards){
     const matches=findRows(index,code);
     for(const row of matches){
       const kind=cards.get(row.paper.card)?.kind;
-      if(kind&&/动物|离体|计算/.test(kind))row.kind='model';
+      if((kind&&/动物|离体|计算/.test(kind))||row.paper.id==="40330544")row.kind='model';
     }
     for(const r of matches){
       const row=byKey.get(r.key);
       if(row)row.kind=r.kind;
+    }
+    for(const [id,sites] of [['41458461',[11]],['38817913',[11]],['30474306',[1,11]],['31647775',[1,11]]]){
+      const row=summaries.get(id);
+      if(row&&sites.includes(code)&&!matches.some(m=>m.paper.id===id))matches.push(row);
     }
     for(const [id,sites] of cardSites){
       const s=cards.get(id);
@@ -182,7 +204,7 @@ export function connectSearch(onSelect){
     select.replaceChildren(new Option(label,''));
     for(const [key,title] of categories){
       const group=node('optgroup');group.label=tr(...title);
-      for(const t of tasks.filter(t=>t.category===key))group.append(new Option(taskName(t)+' · '+Object.keys(t.refs).length,'task:'+t.id));
+      for(const t of tasks.filter(t=>t.category===key))group.append(new Option(taskName(t)+' · '+(Object.keys(t.refs).length+observations.filter(row=>row[1]===t.id).length),'task:'+t.id));
       select.append(group);
     }
     for(const side of [10,0]){
@@ -238,6 +260,7 @@ export function connectSearch(onSelect){
     header.append(node('strong',paper.author?titleOf(paper):study.short));
     article.dataset.study=paper.card||paper.id;
     if(study)header.append(link(tr('参数卡','Study details'),'library/tpbm/'+study.id+'.html'));
+    if(!study&&recordLink(paper))header.append(link(tr('文献记录','Library record'),recordLink(paper)));
     if(paper.doi)header.append(link(tr('原文','Article'),'https://doi.org/'+paper.doi));
     else if(/^\d+$/.test(paper.id))header.append(link('PubMed','https://pubmed.ncbi.nlm.nih.gov/'+paper.id+'/'));
     article.append(header,node('h3',paper.title));
@@ -280,7 +303,23 @@ export function connectSearch(onSelect){
           link(tr('在研究对比中查看论文','View in study comparison'),'research/tpbm-compare.html?selected='+encodeURIComponent(study.id)));
         return article;
       }
-    }else article.append(node('p',tr('暂未整理研究结果，请查原文。','Findings not yet indexed. See the article.')));
+    }else{
+      const evidence=observationsFor(paper,selectedTask);
+      const protocol=protocols.get(paper.id);
+      if(evidence.length&&protocol){
+        const [method,zh,en]=protocol;
+        const line=node('div',null,'brain-readout');
+        line.append(node('strong',tr('照射方案　','Exposure　')),link(tr(zh,en),method));
+        article.append(line);
+        for(const [,key,,url,result,translation] of evidence){
+          const task=tasks.find(t=>t.id===key);
+          const finding=node('p',null,'brain-finding');
+          finding.append(node('strong',taskName(task)+'　'),tr(result,translation),' ',link(tr('图 ','Fig. ')+url.split('#').pop().replace(/^fig|^f/i,''),url));
+          article.append(finding);
+        }
+        if(list[0].summary)return article;
+      }else article.append(node('p',tr('暂未整理研究结果，请查原文。','Findings not yet indexed. See the article.')));
+    }
     let rest;
     if(list.length>4){
       rest=node('details',null,'brain-more');

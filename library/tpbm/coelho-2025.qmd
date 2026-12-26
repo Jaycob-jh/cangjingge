@@ -39,6 +39,7 @@ Neurometabolite Changes After Transcranial Photobiomodulation in Major Depressiv
 ## 结果怎么看
 
 - 单次分析 NAA 从 7.52 到 8.12 mmol/L，但变化未显示条件间显著差异。（[PDF 第 9 页｜单次 NAA 分析](https://mdpi-res.com/d_attachment/jcm/jcm-14-03402/article_deploy/jcm-14-03402.pdf#page=9)）
+- 两次访视分析中，胆碱变化与 MADRS 评分变化正相关，r=0.59，p=0.02。（[PDF 第 9 页·两次访视分析](https://mdpi-res.com/d_attachment/jcm/jcm-14-03402/article_deploy/jcm-14-03402.pdf#page=9)）
 
 ## 对实验设计有什么用
 

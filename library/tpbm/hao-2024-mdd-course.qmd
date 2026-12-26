@@ -39,6 +39,7 @@ Efficacy of transcranial photobiomodulation in the treatment for major depressiv
 ## 结果怎么看
 
 - 图 3 报告 11 人治疗后 HAMD-17、HAMA 和 PSQI 下降。图 4 仅纳入 5 名完成随访者，PSQI 的各次成对比较未达到校正阈值。（[正式版 PDF 第 5 页图 3–4｜治疗前后及随访量表](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpp.12957#page=5)）
+- 摘要报告，治疗后信息流出增强的脑区分布逐渐接近健康对照。（[摘要·时变网络](https://doi.org/10.1111/phpp.12957)）
 
 ## 对实验设计有什么用
 

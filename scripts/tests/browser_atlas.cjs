@@ -40,7 +40,7 @@ const run=async(browser,width,lang,night)=>{
  assert.equal(await results.locator('article').count(),5,'all n-back');
  await results.locator('.brain-related button').filter({hasText:/左侧前额叶|Left prefrontal/}).click();
  await results.locator('.brain-learn summary').waitFor();
- assert.equal(await results.locator('article').count(),2,'left n-back');
+ assert.equal(await results.locator('article').count(),3,'left n-back');
  assert((await results.locator('h2').innerText()).includes('n-back'));
  await results.locator('.brain-learn summary').click();
  const guide=results.locator('.brain-learn-links a');

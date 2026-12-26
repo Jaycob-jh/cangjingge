@@ -40,6 +40,7 @@ Transcranial photobiomodulation improves prefrontal oxygenation and impulse cont
 
 - 2-back 正确拒绝次数照后减照前，主动 +3.58、假刺激 +1.73（p = 0.040）；虚报次数分别 −0.792 和 +1.38（p = 0.028）。（[图 9｜2-back 正确拒绝与虚报的变化](https://pmc.ncbi.nlm.nih.gov/articles/PMC13651166/#Fig9)）
 - 整个记录时段的前额平均氧合血红蛋白变化在两组间存在差异（p = 0.011，d = 0.73）。（[图 10｜照前照后前额血红蛋白变化](https://pmc.ncbi.nlm.nih.gov/articles/PMC13651166/#Fig10)）
+- 正确拒绝次数的时间 × 刺激条件 × 用药状态交互 F(1,45)=4.057，p=0.049。（[图 7·CPT 正确拒绝](https://pmc.ncbi.nlm.nih.gov/articles/PMC13651166/#Fig7)）
 
 ## 对实验设计有什么用
 
