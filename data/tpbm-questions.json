@@ -226,7 +226,8 @@
       "chen-2013-rabbit-thermal-course",
       "shirokov-2025-gbm-course",
       "mccarthy-2010-parietal-course",
-      "ilic-2006-rat-safety-course"
+      "ilic-2006-rat-safety-course",
+      "taylor-2024-concussion"
     ],
     "evidence": [
       {
@@ -410,6 +411,15 @@
         "text": "图 6 并列未照射对照与 7.5、75 mW/cm² 的连续或脉冲重复照射组。作者未观察到组间明显组织学改变，神经功能结果正文报告、未展示读数。图 5 的高剂量连续光皮层损伤来自另外的实验。",
         "sources": [
           "r"
+        ]
+      },
+      {
+        "study": "taylor-2024-concussion",
+        "heading": "用无光发热探头模拟温感",
+        "text": "假探头无 LED，接触头皮时发热，位置和顺序与真刺激相同。未报告两组实测温差。表 4 中，基线减第 6 周的 PCSS 总分均值为真刺激组 7.86 分、假刺激组 14.63 分，组间 p = 0.251。",
+        "sources": [
+          "control",
+          "result"
         ]
       }
     ],
@@ -1051,7 +1061,8 @@
       "wang-2023-gad-820-course",
       "pinto-2023-spasticity-rehab-course",
       "battesha-2025-parkinson-multisite-course",
-      "lai-2025-nursing-home-light-course"
+      "lai-2025-nursing-home-light-course",
+      "taylor-2024-concussion"
     ],
     "evidence": [
       {
@@ -1394,6 +1405,15 @@
         "text": "表 2 的 PSQI 平均分从 13.13 降到 7.58（p < 0.001），耳温从 36.40 ℃ 升至 36.49 ℃（p = 0.003）。来自同一组前后比较。耳温读数无法代替照射处头皮温度。",
         "sources": [
           "r"
+        ]
+      },
+      {
+        "study": "taylor-2024-concussion",
+        "heading": "六周方案允许症状消退者提前结束",
+        "text": "基线、第 3 周及疗程结束时评估。症状提前消退者可在第 6 周前结束。表 4 中，基线减第 6 周的 PCSS 总分均值为真刺激组 7.86 分、假刺激组 14.63 分，组间 p = 0.251。",
+        "sources": [
+          "timing",
+          "result"
         ]
       }
     ],

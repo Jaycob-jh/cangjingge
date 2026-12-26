@@ -242,6 +242,12 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 
 [研究参数与结果](../../library/tpbm/lai-2025-nursing-home-light-course.qmd) · [正式版 PDF 第 4–5 页，Results、表 2](https://doi.org/10.1016/j.gerinurse.2025.103498)
 
+### Taylor · 2024：六周方案允许症状消退者提前结束
+
+基线、第 3 周及疗程结束时评估。症状提前消退者可在第 6 周前结束。表 4 中，基线减第 6 周的 PCSS 总分均值为真刺激组 7.86 分、假刺激组 14.63 分，组间 p = 0.251。
+
+[研究参数与结果](../../library/tpbm/taylor-2024-concussion.qmd) · [方法 · 评估时点](https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Assessment%20tools) · [表 4 及表后段落 · 组间比较与多重校正](https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T4)
+
 ## 做实验时看什么
 
 - 把即时反应、疗程末结果和停用后保持分别设定测量时间。
@@ -290,5 +296,6 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 - [Pinto · 2023：痉挛患者经颅照射联合心肺康复的分组与疗程](../../library/tpbm/pinto-2023-spasticity-rehab-course.qmd)
 - [Battesha · 2025：帕金森病 940 nm 多部位照射与常规康复比较](../../library/tpbm/battesha-2025-parkinson-multisite-course.qmd)
 - [Lai · 2025：养老院 660/850 nm 头帽照射六周的单组可行性研究](../../library/tpbm/lai-2025-nursing-home-light-course.qmd)
+- [Taylor · 2024：脑震荡症状持续超过四周，六周照光比模拟发热更有效吗？](../../library/tpbm/taylor-2024-concussion.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

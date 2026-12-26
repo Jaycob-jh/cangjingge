@@ -82336,6 +82336,1150 @@
           "course_plan_id": "cardoso-2025-spontaneous-seizures-e-sham"
         }
       ]
+    },
+    {
+      "id": "taylor-2024-concussion-active-first-head",
+      "study_id": "taylor-2024-concussion",
+      "paper_id": "38109202",
+      "doi": "10.1249/mss.0000000000003364",
+      "title": "A Randomized, Double-Blind, Placebo-Controlled Clinical Trial Evaluating Transcranial Photobiomodulation as Treatment for Concussion",
+      "author": "Taylor",
+      "year": "2024",
+      "label": "真刺激 · 第一段 · 头面部",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Target",
+          "value": "前发际正中、左右前额、枕部和头顶正中。枕部上下位置隔日交替",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "6",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "18",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "访视间隔 48 小时",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "18 次指全程计划访视。每次分两段，第一段的头面部与足部同时处理，各部位记录不相加。",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "633",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "870",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-head"
+        }
+      ]
+    },
+    {
+      "id": "taylor-2024-concussion-active-first-foot",
+      "study_id": "taylor-2024-concussion",
+      "paper_id": "38109202",
+      "doi": "10.1249/mss.0000000000003364",
+      "title": "A Randomized, Double-Blind, Placebo-Controlled Clinical Trial Evaluating Transcranial Photobiomodulation as Treatment for Concussion",
+      "author": "Taylor",
+      "year": "2024",
+      "label": "真刺激 · 第一段 · 足部",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Target",
+          "value": "足趾近端，按治疗日交替左右足及足底、足背",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "6",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "18",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "访视间隔 48 小时",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "18 次指全程计划访视。每次分两段，第一段的头面部与足部同时处理，各部位记录不相加。",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "633",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "870",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-first-foot"
+        }
+      ]
+    },
+    {
+      "id": "taylor-2024-concussion-active-second-head",
+      "study_id": "taylor-2024-concussion",
+      "paper_id": "38109202",
+      "doi": "10.1249/mss.0000000000003364",
+      "title": "A Randomized, Double-Blind, Placebo-Controlled Clinical Trial Evaluating Transcranial Photobiomodulation as Treatment for Concussion",
+      "author": "Taylor",
+      "year": "2024",
+      "label": "真刺激 · 第二段 · 头部",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Target",
+          "value": "双侧瞳孔线上发际后、双侧颞部、双侧耳后上方",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "6",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "18",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "访视间隔 48 小时",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "18 次指全程计划访视。每次分两段，第一段的头面部与足部同时处理，各部位记录不相加。",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Light_Source",
+          "value": "LED",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "633",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "870",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-second-head"
+        }
+      ]
+    },
+    {
+      "id": "taylor-2024-concussion-active-attendance",
+      "study_id": "taylor-2024-concussion",
+      "paper_id": "38109202",
+      "doi": "10.1249/mss.0000000000003364",
+      "title": "A Randomized, Double-Blind, Placebo-Controlled Clinical Trial Evaluating Transcranial Photobiomodulation as Treatment for Concussion",
+      "author": "Taylor",
+      "year": "2024",
+      "label": "真刺激 · 退出与分析人数",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-attendance"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-attendance"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-attendance"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "kind": "Direct",
+          "where": "结果首段与表 2 · 退出与分析人数",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-attendance"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "真刺激组 2 人退出，21 人纳入分析。未报告个人实际访视次数。",
+          "kind": "Direct",
+          "where": "结果首段与表 2 · 退出与分析人数",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-active-attendance"
+        }
+      ]
+    },
+    {
+      "id": "taylor-2024-concussion-sham-first-head",
+      "study_id": "taylor-2024-concussion",
+      "paper_id": "38109202",
+      "doi": "10.1249/mss.0000000000003364",
+      "title": "A Randomized, Double-Blind, Placebo-Controlled Clinical Trial Evaluating Transcranial Photobiomodulation as Treatment for Concussion",
+      "author": "Taylor",
+      "year": "2024",
+      "label": "假刺激 · 第一段 · 头面部",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        },
+        {
+          "field": "Target",
+          "value": "前发际正中、左右前额、枕部和头顶正中。枕部上下位置隔日交替",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "6",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "18",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "访视间隔 48 小时",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "18 次指全程计划访视。每次分两段，第一段的头面部与足部同时处理，各部位记录不相加。",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "无 LED 的同形探头，接触头皮时发热",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-head"
+        }
+      ]
+    },
+    {
+      "id": "taylor-2024-concussion-sham-first-foot",
+      "study_id": "taylor-2024-concussion",
+      "paper_id": "38109202",
+      "doi": "10.1249/mss.0000000000003364",
+      "title": "A Randomized, Double-Blind, Placebo-Controlled Clinical Trial Evaluating Transcranial Photobiomodulation as Treatment for Concussion",
+      "author": "Taylor",
+      "year": "2024",
+      "label": "假刺激 · 第一段 · 足部",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        },
+        {
+          "field": "Target",
+          "value": "足趾近端，按治疗日交替左右足及足底、足背",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "6",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "18",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "访视间隔 48 小时",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "18 次指全程计划访视。每次分两段，第一段的头面部与足部同时处理，各部位记录不相加。",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "无 LED 的同形探头，接触头皮时发热",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-first-foot"
+        }
+      ]
+    },
+    {
+      "id": "taylor-2024-concussion-sham-second-head",
+      "study_id": "taylor-2024-concussion",
+      "paper_id": "38109202",
+      "doi": "10.1249/mss.0000000000003364",
+      "title": "A Randomized, Double-Blind, Placebo-Controlled Clinical Trial Evaluating Transcranial Photobiomodulation as Treatment for Concussion",
+      "author": "Taylor",
+      "year": "2024",
+      "label": "假刺激 · 第二段 · 头部",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        },
+        {
+          "field": "Control_Type",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        },
+        {
+          "field": "Target",
+          "value": "双侧瞳孔线上发际后、双侧颞部、双侧耳后上方",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "6",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "18",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "访视间隔 48 小时",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        },
+        {
+          "field": "Duration_min",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · 设备与干预",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "18 次指全程计划访视。每次分两段，第一段的头面部与足部同时处理，各部位记录不相加。",
+          "kind": "Direct",
+          "where": "表 1 · 两段照射的探头位置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "无 LED 的同形探头，接触头皮时发热",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-second-head"
+        }
+      ]
+    },
+    {
+      "id": "taylor-2024-concussion-sham-attendance",
+      "study_id": "taylor-2024-concussion",
+      "paper_id": "38109202",
+      "doi": "10.1249/mss.0000000000003364",
+      "title": "A Randomized, Double-Blind, Placebo-Controlled Clinical Trial Evaluating Transcranial Photobiomodulation as Treatment for Concussion",
+      "author": "Taylor",
+      "year": "2024",
+      "label": "假刺激 · 退出与分析人数",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-attendance"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 · 研究设计与入选标准",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-attendance"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "表 1 下方 · 假刺激装置",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-attendance"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "kind": "Direct",
+          "where": "结果首段与表 2 · 退出与分析人数",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-attendance"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "假刺激组 3 人退出，27 人纳入分析。未报告个人实际访视次数。",
+          "kind": "Direct",
+          "where": "结果首段与表 2 · 退出与分析人数",
+          "source_url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T2",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "taylor-2024-concussion-sham-attendance"
+        }
+      ]
     }
   ],
   "documents": {
@@ -82937,6 +84081,9 @@
     ],
     "10.1016/j.gerinurse.2025.103498": [
       "https://doi.org/10.1016/j.gerinurse.2025.103498"
+    ],
+    "10.1249/mss.0000000000003364": [
+      "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial"
     ]
   }
 }

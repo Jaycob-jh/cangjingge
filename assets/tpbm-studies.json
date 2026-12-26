@@ -15539,6 +15539,122 @@
         }
       ],
       "interpretation": "波长与辐照度同时变化，各组分别对假刺激的结果不能证明波长间的优劣。行为随访仅一小时。"
+    },
+    {
+      "id": "taylor-2024-concussion",
+      "short": "Taylor · 2024",
+      "year": 2024,
+      "title": "A Randomized, Double-Blind, Placebo-Controlled Clinical Trial Evaluating Transcranial Photobiomodulation as Treatment for Concussion",
+      "title_zh": "脑震荡症状持续超过四周，六周照光比模拟发热更有效吗？",
+      "doi": "10.1249/mss.0000000000003364",
+      "fulltext": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial",
+      "journal": "Medicine & Science in Sports & Exercise",
+      "kind": "患者",
+      "questions": [
+        "repeated-clinical",
+        "heat-control"
+      ],
+      "measures": [
+        "PCSS",
+        "ImPACT"
+      ],
+      "wavelengths": [
+        633,
+        870
+      ],
+      "mode_filter": "未明确",
+      "reading": "期刊全文",
+      "sources": {
+        "trial": {
+          "label": "方法 · 研究设计与入选标准",
+          "url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting"
+        },
+        "schedule": {
+          "label": "方法 · 设备与干预",
+          "url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention"
+        },
+        "positions": {
+          "label": "表 1 · 两段照射的探头位置",
+          "url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1"
+        },
+        "control": {
+          "label": "表 1 下方 · 假刺激装置",
+          "url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units"
+        },
+        "timing": {
+          "label": "方法 · 评估时点",
+          "url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Assessment%20tools"
+        },
+        "count": {
+          "label": "结果首段与表 2 · 退出与分析人数",
+          "url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T2"
+        },
+        "result": {
+          "label": "表 4 及表后段落 · 组间比较与多重校正",
+          "url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T4"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "53 人入组，5 人退出。真刺激组 21 人、假刺激组 27 人纳入分析",
+          "source": "count"
+        },
+        "design": {
+          "value": "随机双盲安慰剂对照试验。入组年龄至少 11 岁，脑震荡症状持续超过 4 周",
+          "source": "trial"
+        },
+        "wavelength": {
+          "value": "每个真刺激探头含 9 枚 633 nm 和 52 枚 870 nm LED",
+          "source": "schedule"
+        },
+        "mode": {
+          "value": "LED，未明确连续或脉冲模式",
+          "source": "schedule"
+        },
+        "target": {
+          "value": "第一段为头面部五处及足部一处，第二段为双侧发际后、颞部和耳后上方",
+          "source": "positions"
+        },
+        "irradiance": {
+          "value": "未报告辐照度",
+          "source": "schedule"
+        },
+        "spot": {
+          "value": "探头直径 2 英寸，未单列有效光斑面积",
+          "source": "schedule"
+        },
+        "duration": {
+          "value": "每周计划 3 次访视，持续 6 周，共 18 次。每次访视含两段，每段 10 分钟",
+          "source": "schedule"
+        },
+        "dose": {
+          "value": "未报告单点能量密度",
+          "source": "schedule"
+        },
+        "control": {
+          "value": "假探头无 LED，接触头皮时发热，位置和顺序与真刺激相同。未报告两组实测温差",
+          "source": "control"
+        },
+        "readout": {
+          "value": "脑震荡后症状量表（PCSS）与 ImPACT 认知测验",
+          "source": "result"
+        },
+        "timing": {
+          "value": "基线、第 3 周及疗程结束时评估。症状提前消退者可在第 6 周前结束",
+          "source": "timing"
+        }
+      },
+      "results": [
+        {
+          "source": "result",
+          "text": "表 4 中，基线减第 6 周的 PCSS 总分均值为真刺激组 7.86 分、假刺激组 14.63 分，组间 p = 0.251。"
+        },
+        {
+          "source": "result",
+          "text": "作者在表 4 后报告，多重比较校正后各结局均未检出显著组间差异。"
+        }
+      ],
+      "interpretation": "发热探头模拟了头皮温感，无法据此确认两组温度一致。18 次是计划访视数，论文未列逐人出勤。"
     }
   ],
   "question_titles": {

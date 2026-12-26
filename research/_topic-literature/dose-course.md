@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">129 篇论文</p>
+<p data-topic-count aria-live="polite">130 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -387,6 +387,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-577cf7c3da355a65">查看文献详情</a> · <a href="../notes/posts/guu-2025-home-mdd-sleep.html">论文笔记</a>
 </p>
+</article>
+<article id="paper-368cb9a6474a31ad9295" class="topic-paper">
+<h3><a href="https://doi.org/10.1249/mss.0000000000003364">A Randomized, Double-Blind, Placebo-Controlled Clinical Trial Evaluating Transcranial Photobiomodulation as Treatment for Concussion</a></h3>
+<p>2024 · Taylor AM; Mannix R; Zafonte RD · Medicine and science in sports and exercise</p>
+<p class="topic-doi">10.1249/mss.0000000000003364</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-434345bcda3fa851">查看文献详情</a> · <a href="../library/tpbm/taylor-2024-concussion.html">参数与图表</a> · <a href="tpbm-compare.html?selected=taylor-2024-concussion">加入对比</a>
+</p>
+<p>每周计划 3 次访视，持续 6 周，共 18 次。每次访视含两段，每段 10 分钟。</p>
 </article>
 <article id="paper-e2b9fdab8ecd913bbfe5" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.jad.2024.03.075">Brain-gut photobiomodulation restores cognitive alterations in chronically stressed mice through the regulation of Sirt1 and neuroinflammation.</a></h3>

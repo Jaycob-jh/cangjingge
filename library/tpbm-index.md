@@ -62,6 +62,7 @@
 - [Flora · 2024：阿片使用障碍康复中加入 8 周头盔照射](../library/tpbm/flora-2024-opioid-course.qmd)
 - [Chen · 2024：重复闭合性头伤大鼠的 20 天照射](../library/tpbm/chen-2024-rchi-course.qmd)
 - [Blokina · 2024：老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激](../library/tpbm/blokina-2024-eeg-sleep-course.qmd)
+- [Taylor · 2024：脑震荡症状持续超过四周，六周照光比模拟发热更有效吗？](../library/tpbm/taylor-2024-concussion.qmd)
 - [Herkes 等 · 2023：戴头盔照十二周，运动改善有没有超过假刺激？](../library/tpbm/herkes-2023-parkinson-helmet.qmd)
 - [Feng · 2022/2023：卒中后七天光照，组织标记与恢复能说明到哪一步？](../library/tpbm/feng-2023-stroke-astrocyte.qmd)
 - [Chaudhari · 2023：照光四周后反应更快，斜率怎样比较？](../library/tpbm/chaudhari-2023-pvt-repeated.qmd)

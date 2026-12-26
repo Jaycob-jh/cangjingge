@@ -1,0 +1,58 @@
+---
+title: "脑震荡症状持续超过四周，六周照光比模拟发热更有效吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Taylor · 2024 · 患者**
+
+A Randomized, Double-Blind, Placebo-Controlled Clinical Trial Evaluating Transcranial Photobiomodulation as Treatment for Concussion
+
+*Medicine & Science in Sports & Exercise* · [DOI: 10.1249/mss.0000000000003364](https://doi.org/10.1249/mss.0000000000003364) · [阅读全文](https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial)
+
+阅读范围：期刊全文。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=taylor-2024-concussion){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>53 人入组，5 人退出。真刺激组 21 人、假刺激组 27 人纳入分析<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T2" target="_blank" rel="noopener">结果首段与表 2 · 退出与分析人数</a></dd></div>
+<div><dt>研究设计</dt><dd>随机双盲安慰剂对照试验。入组年龄至少 11 岁，脑震荡症状持续超过 4 周<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Study%20design%20and%20setting" target="_blank" rel="noopener">方法 · 研究设计与入选标准</a></dd></div>
+<div><dt>波长</dt><dd>每个真刺激探头含 9 枚 633 nm 和 52 枚 870 nm LED<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention" target="_blank" rel="noopener">方法 · 设备与干预</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>LED，未明确连续或脉冲模式<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention" target="_blank" rel="noopener">方法 · 设备与干预</a></dd></div>
+<div><dt>照射位置</dt><dd>第一段为头面部五处及足部一处，第二段为双侧发际后、颞部和耳后上方<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T1" target="_blank" rel="noopener">表 1 · 两段照射的探头位置</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>未报告辐照度<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention" target="_blank" rel="noopener">方法 · 设备与干预</a></dd></div>
+<div><dt>光斑</dt><dd>探头直径 2 英寸，未单列有效光斑面积<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention" target="_blank" rel="noopener">方法 · 设备与干预</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每周计划 3 次访视，持续 6 周，共 18 次。每次访视含两段，每段 10 分钟<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention" target="_blank" rel="noopener">方法 · 设备与干预</a></dd></div>
+<div><dt>剂量</dt><dd>未报告单点能量密度<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Devices%20and%20intervention" target="_blank" rel="noopener">方法 · 设备与干预</a></dd></div>
+<div><dt>对照怎么做</dt><dd>假探头无 LED，接触头皮时发热，位置和顺序与真刺激相同。未报告两组实测温差<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units" target="_blank" rel="noopener">表 1 下方 · 假刺激装置</a></dd></div>
+<div><dt>观察指标</dt><dd>脑震荡后症状量表（PCSS）与 ImPACT 认知测验<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T4" target="_blank" rel="noopener">表 4 及表后段落 · 组间比较与多重校正</a></dd></div>
+<div><dt>测量时间</dt><dd>基线、第 3 周及疗程结束时评估。症状提前消退者可在第 6 周前结束<br><a href="https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Assessment%20tools" target="_blank" rel="noopener">方法 · 评估时点</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 表 4 中，基线减第 6 周的 PCSS 总分均值为真刺激组 7.86 分、假刺激组 14.63 分，组间 p = 0.251。（[表 4 及表后段落 · 组间比较与多重校正](https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T4)）
+- 作者在表 4 后报告，多重比较校正后各结局均未检出显著组间差异。（[表 4 及表后段落 · 组间比较与多重校正](https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T4)）
+
+## 对实验设计有什么用
+
+发热探头模拟了头皮温感，无法据此确认两组温度一致。18 次是计划访视数，论文未列逐人出勤。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="taylor-2024-concussion"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)
