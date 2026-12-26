@@ -314,6 +314,9 @@ def render_archive(records, notes, studies, primary_doi, catalog_pmid, *, public
             pmid = supplied.get('pmid') or (catalog_pmid(record) if record else '') or (identity[5:] if identity.startswith('pmid:') else '')
             sent_title = plain_title(text_metadata(text,'英文标题'))
             title_en = plain_title(supplied.get('title_en') or (record.get('title') if record else '') or sent_title or study.get('title'))
+            source_lang = (supplied.get('title_language') or 'en')
+            if source_lang not in {'en', 'fr', 'de', 'zh', 'ja', 'es', 'it', 'pt'}:
+                source_lang = 'en'
             title = html.escape(row['title'])
             topic = html.escape(row['topic'])
             topics = html.escape(json.dumps([row['topic']], ensure_ascii=False))
@@ -339,7 +342,7 @@ def render_archive(records, notes, studies, primary_doi, catalog_pmid, *, public
                     evidence = [public_link(item['url'],item['label']) for item in review['evidence'] if public_url(item['url'])]
                 loc = review.get('locator') or loc
             target = f'{day}-{sha256(identity.encode()).hexdigest()[:16]}'
-            english = (f'<p class="recommendation-original-title" lang="en" translate="no">{html.escape(title_en)}</p>'
+            english = (f'<p class="recommendation-original-title" lang="{source_lang}" translate="no">{html.escape(title_en)}</p>'
                        if title_en else '<p class="recommendation-original-title">英文题名待核</p>')
             fields = '<div><dt>阅读范围</dt><dd>'+html.escape(label)+'</dd></div>'
             if doi:

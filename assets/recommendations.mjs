@@ -20,11 +20,14 @@ const translation=grouped?import('./digest-english.mjs').catch(()=>null):null;
 const cards = [...document.querySelectorAll('.recommendation-card')].map(element => {
   const body = element.querySelector('.recommendation-text');
   const title=element.querySelector('summary span');
-  const original=body?.querySelector('.recommendation-original-title')?.textContent;
-  if(title && original){
+  const originalElement=body?.querySelector('.recommendation-original-title');
+  const original=originalElement?.textContent?.trim();
+  if(title && original && !/题名待核|原题待核/.test(original)){
     const english=document.createElement('span');
-    english.lang='en';english.translate=false;english.textContent=original;
-    english.className='daily-en-title';title.className='daily-zh-title';
+    english.lang=originalElement.lang||'en';english.translate=false;english.textContent=original;
+    english.className='daily-en-title';
+    if(title.textContent.trim()===original)english.classList.add('same-as-display');
+    title.className='daily-zh-title';
     title.after(english);
   }
   element.querySelector('.recommendation-text nav')?.append(dailyButton(element));

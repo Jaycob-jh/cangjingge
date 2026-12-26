@@ -882,6 +882,7 @@ body .record-fields .record-field-value+.record-evidence-type{margin-inline-star
 
 .daily-en-title,html[data-ui=en] .daily-zh-title,html[data-ui=en] .recommendation-original-title:has(+dl){display:none}
 html[data-ui=en] .daily-en-title{display:inline}
+html:not([data-ui=en]) .recommendation-entry summary .daily-en-title:not(.same-as-display){display:block;margin:.25rem 0 0;font-size:.88rem;line-height:1.42;font-weight:400;color:var(--bs-secondary-color);overflow-wrap:anywhere;user-select:text}
 
 html[data-ui=en] main p a[href*="daily.html"]{margin-inline:.24em}
 

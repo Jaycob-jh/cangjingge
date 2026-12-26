@@ -94,9 +94,9 @@
     "identity": "doi:10.1038/s41598-026-85095-6",
     "title": "白质 BOLD 的 0.06 Hz 峰，是从哪里来的？",
     "topic": "白质功能",
-    "url": "https://doi.org/10.1038/s41598-026-85095-6",
+    "url": "https://www.researchsquare.com/article/rs-11473671/v1",
     "texts": [
-      "英文标题：A realistic model of resting-state BOLD spectra in white matter\n\nGore、Ding 等用既有 120 人的 HCP 数据检验一个解释：白质血流动力学响应像滤波器，即使输入没有固定节律，也能让约 0.06 Hz 的频段显得突出。模型对组均频谱的拟合 R²=0.987，但峰尖仍有残差。同批心率和呼吸信号没有显示稳定的同频峰，也还不能排除其他生理来源。\n\n做白质分析时，先分清是输入本身有节律，还是测量过程放大了某个频段。阅读范围：期刊接收稿摘要与公开图表（图 3–4）。[11 月预印本（同一工作）](https://doi.org/10.21203/rs.3.rs-11473671/v1)"
+      "英文标题：A realistic model of resting-state BOLD spectra in white matter\n\nGore、Ding 等用既有 120 人的 HCP 数据检验一个解释：白质血流动力学响应像滤波器，即使输入没有固定节律，也能让约 0.06 Hz 的频段显得突出。模型对组均频谱的拟合 R²=0.987，但峰尖仍有残差。同批心率和呼吸信号没有显示稳定的同频峰，也还不能排除其他生理来源。\n\n做白质分析时，先分清是输入本身有节律，还是测量过程放大了某个频段。阅读范围：期刊接收稿摘要与公开图表（图 3–4）。[期刊页面](https://www.nature.com/articles/s41598-026-85095-6) · 期刊 DOI 目前不能跳转；「原文」入口为同一研究的可读预印本。"
     ]
   },
   {
@@ -306,7 +306,7 @@
     "topic": "经颅光刺激",
     "url": "https://www.neurosciences.asso.fr/lalettre/index.php/revue/article/view/137/137",
     "texts": [
-      "英文标题：Infrared light and the brain: where does photobiomodulation stand?\n\nCalì、Mitrofanis 等在法国神经科学学会通讯中梳理了线粒体、动物神经保护与早期临床研究。这是一篇述评，不是新的疗效试验。\n\n图 1 把两个问题摆在一起：不同波长到达组织的能力不同，组织对光的生物反应也不同。因此，报告光源输出还不够；比较效果前，要说明到达靶区的剂量是实测、模型估计，还是尚不明确。原题：La lumière infrarouge et le cerveau : où en est la photobiomodulation ? 阅读范围：学会通讯全文，图 1。"
+      "法文原题：La lumière infrarouge et le cerveau : où en est la photobiomodulation ?\n\nCalì、Mitrofanis 等在法国神经科学学会通讯中梳理了线粒体、动物神经保护与早期临床研究。这是一篇述评，不是新的疗效试验。\n\n图 1 把两个问题摆在一起：不同波长到达组织的能力不同，组织对光的生物反应也不同。因此，报告光源输出还不够；比较效果前，要说明到达靶区的剂量是实测、模型估计，还是尚不明确。原题：La lumière infrarouge et le cerveau : où en est la photobiomodulation ? 阅读范围：学会通讯全文，图 1。"
     ]
   },
   {

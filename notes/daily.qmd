@@ -54,7 +54,7 @@ listing:
 
 ```{=html}
 <button class="btn btn-outline-primary" type="button" id="recommendation-more" aria-controls="recommendation-results" hidden>显示更多推荐</button>
-<script type="module" src="../assets/recommendations.mjs?v=3"></script>
+<script type="module" src="../assets/recommendations.mjs?v=4"></script>
 ```
 
 [按研究问题读论文](questions.qmd) · [浏览全部论文笔记](index.qmd) · [按问题查光刺激证据](../research/tpbm-questions.qmd)
