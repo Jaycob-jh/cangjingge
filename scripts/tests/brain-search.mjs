@@ -120,8 +120,10 @@ test('catalog and original evidence resolve by identifier without transferring r
  for(const [id,key,groups,url] of observations){
    const task=tasks.find(t=>t.id===key);
    const found=taskMatches(cards,task,rows).filter(r=>r.paper.id===id);
-   assert.deepEqual(found.filter(r=>!r.summary).map(r=>r.group).sort(),groups.slice().sort());
-   assert.equal(found.some(r=>r.summary),groups.length===0);
+   const same=observations.filter(r=>r[0]===id&&r[1]===key);
+   const expected=new Set(same.flatMap(r=>r[2]));
+   assert.deepEqual(found.filter(r=>!r.summary).map(r=>r.group).sort(),[...expected].sort());
+   assert.equal(found.some(r=>r.summary),same.some(r=>!r[2].length));
    assert.match(url,/^https:\/\/(?:pmc\.ncbi\.nlm\.nih\.gov|www\.mdpi\.com|journals\.plos\.org|www\.frontiersin\.org|sure\.sunderland\.ac\.uk|doi\.org)\//);
    assert(protocols.has(id));
  }
@@ -138,6 +140,17 @@ test('catalog and original evidence resolve by identifier without transferring r
  assert.deepEqual(groups('38095816','object'),['course:lymph2023-32']);
  assert.deepEqual(groups('37018063','eeg'),['course:covid2023-head']);
  assert.deepEqual(groups('31621498','naming'),['course:naeser2019-a']);
+ assert.deepEqual(groups('30826952','suspension'),['course:stroke2019-21']);
+ assert.deepEqual(groups('38490587','location'),['course:sanchobalsells2024-cums-both-head','course:sanchobalsells2024-cums-both-abdomen']);
+ assert.deepEqual(groups('36777329','memory'),['P1Office']);
+ assert.deepEqual(groups('34291201','tissue'),['course:epc2019-delayed']);
+ assert.deepEqual(groups('25292167','water'),['course:xuan2014-1','course:xuan2014-3']);
+ const lai=taskMatches(cards,task('mood'),rows).filter(r=>r.paper.card==='lai-2025-nursing-home-light-course');
+ assert.deepEqual(lai.map(r=>r.group),['course:lai-2025-nursing-home-light-course-head-plan']);
+ assert.match(taskFindings(cards.get('lai-2025-nursing-home-light-course'),task('mood'))[0].text,/8.82.*5.04/);
+ const sentence=task('sentence');
+ assert(taskMatches(cards,sentence,atlas.byRegion.get(1)).some(r=>r.paper.id==='39197357'));
+ assert(!taskMatches(cards,sentence,atlas.byRegion.get(11)).some(r=>r.paper.id==='39197357'));
  const maze=taskMatches(cards,tasks.find(t=>t.id==='ymaze'),rows);
  assert(maze.find(r=>r.paper.id==='41291851').summary);
  assert(!maze.some(r=>r.group?.includes('safety')));

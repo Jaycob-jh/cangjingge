@@ -1,5 +1,5 @@
-import {recordLink,protocols,observations,observationsFor} from './parameter-reading.mjs?v=2';
-import {tasks,categories,titlePatterns,relatedTitles,taskFindings,cardSites,notes,readingLinks,taskSource,taskMatches,regionGuides} from './brain-tasks.mjs?v=5';
+import {recordLink,protocols,observations,observationsFor} from './parameter-reading.mjs?v=3';
+import {tasks,categories,titlePatterns,relatedTitles,taskFindings,cardSites,notes,readingLinks,taskSource,taskMatches,regionGuides} from './brain-tasks.mjs?v=6';
 import {composeCourseIndex,sourceURL,courseValue} from './tpbm-course.mjs';
 import {loadEnglish,studyText,groupLabel,fieldLabel,formattedValue,locationText,isEnglish} from './parameter-labels.mjs';
 

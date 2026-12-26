@@ -1,4 +1,4 @@
-import {observationsFor,observations} from './parameter-reading.mjs?v=2';
+import {observationsFor,observations} from './parameter-reading.mjs?v=3';
 // Reviewed bindings to stable card IDs and source keys, never to a paper's rank.
 // An empty result list means that only the measure was indexed for this task.
 export const categories=new Map();
@@ -267,7 +267,7 @@ route("clinical","mood","抑郁与焦虑量表","Depression and anxiety scales",
   ["flora-2024-opioid-course","task_mood","task_mood"],
   ["kerppers-2020-945nm-course","r","r"],
   ["wang-2023-gad-820-course","r","r"],
-  ["lai-2025-nursing-home-light-course","r"],
+  ["lai-2025-nursing-home-light-course","task_mood","task_mood"],
 ]);
 route("clinical","crave","物质渴求","Substance craving","craving",[
   ["kwon-2026-craving","r","r"],
@@ -581,6 +581,8 @@ function relevant(task,{group:g,paper:{card:id}}){
     case 'zhang-2025-acute-sleepiness': return task.id!=='eeg'||g==='PW';
     case 'saltmarche-2025-parkinson-exercise': return task.id!=='walk'||g.includes('stage1-');
     case 'meynaghizadeh-2019-stress-mb': return !['plus','object','barnes'].includes(task.id)||/^(?:course:.*-)?(?:pbm|sham)-ns$/.test(g);
+    case 'lai-2025-nursing-home-light-course':
+      return !g.includes('completion');
     case 'salehpour-2017-aging-laser':
       return task.id!=='www'||/^course:salehpour2017-(?:660-8|810-8|sham)$/.test(g);
     case 'ma-2025-bbb': return !/cell/i.test(g);
@@ -626,6 +628,10 @@ function matchCards(cards,task,rows){
  return matched;
 }
 
+route("human","sentence","复杂句加工","Complex sentence processing","sentence processing",[]);
+route("human","verbalwm","言语工作记忆","Verbal working memory","verbal working memory",[]);
+route("animal","suspension","悬吊测试","Suspension test","suspension test",[]);
+route("animal","location","物体位置记忆","Object location memory","object location",[]);
 route("human","category","分类学习","Category learning","category learning",[]);
 route("human","math","数学能力 · KeyMath","Mathematics · KeyMath","KeyMath",[]);
 route("human","naming","图片命名","Picture naming","picture naming",[]);
