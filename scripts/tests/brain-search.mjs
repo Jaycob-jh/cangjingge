@@ -73,7 +73,7 @@ test('reviewed studies retain source-specific findings, targets and exact compar
  assert.equal(new Set(taskMatches(cards,of('nback'),byRegion.get(1)).map(r=>r.paper.id)).size,3);
  assert(taskMatches(cards,of('nback'),byRegion.get(11)).filter(r=>r.paper.card).every(r=>r.summary));
  assert(taskMatches(cards,of('pvt'),byRegion.get(11)).every(r=>r.kind==='scalp'||r.summary));
- assert.equal(taskMatches(new Map(),of('pvt'),rows).length,0);
+ assert(taskMatches(new Map(),of('pvt'),rows).every(r=>!r.paper.card));
  assert(taskMatches(cards,of('stroop'),rows).filter(r=>r.paper.card==='naeser-2011-tbi-cases').every(r=>r.group.includes('p2-')));
  assert(!taskMatches(cards,of('water'),rows).some(r=>/cell|untested/i.test(r.group)));
  assert.match(taskFindings(cards.get('zhao-2022-scd-sleep'),of('nback'))[0].text,/摘要/);
@@ -103,7 +103,7 @@ test('anatomy links preserve laterality and split the precentral and postcentral
   assert.deepEqual(regionGuides(0),[]);
 });
 
-import {recordLink,observations,protocols} from '../../assets/parameter-reading.mjs';
+import {recordLink,observations,protocols,observationsFor} from '../../assets/parameter-reading.mjs';
 test('catalog and original evidence resolve by identifier without transferring results across cohorts',()=>{
  const read=file=>JSON.parse(readFileSync(new URL('../../assets/'+file+'.json',import.meta.url)));
  const index=composeCourseIndex(read('tpbm-parameters'),read('tpbm-course-arms'));
@@ -122,9 +122,22 @@ test('catalog and original evidence resolve by identifier without transferring r
    const found=taskMatches(cards,task,rows).filter(r=>r.paper.id===id);
    assert.deepEqual(found.filter(r=>!r.summary).map(r=>r.group).sort(),groups.slice().sort());
    assert.equal(found.some(r=>r.summary),groups.length===0);
-   assert.equal(new URL(url).origin,'https://pmc.ncbi.nlm.nih.gov');
+   assert.match(url,/^https:\/\/(?:pmc\.ncbi\.nlm\.nih\.gov|www\.mdpi\.com|journals\.plos\.org|www\.frontiersin\.org|sure\.sunderland\.ac\.uk|doi\.org)\//);
    assert(protocols.has(id));
  }
+ const atlas=buildAtlas(index,cards);
+ const sides=tasks.find(t=>t.id==='eegnetwork');
+ for(const [code,figure] of [[1,'#f4'],[11,'#f5']]){
+   const side=taskMatches(cards,sides,atlas.byRegion.get(code)).find(r=>r.paper.id==='40018415');
+   assert(side?.summary);
+   assert.deepEqual(observationsFor(side.paper,sides,side.region).map(r=>new URL(r[3]).hash),[figure]);
+ }
+ const task=id=>tasks.find(t=>t.id===id);
+ const groups=(id,key)=>taskMatches(cards,task(key),rows).filter(r=>r.paper.id===id).map(r=>r.group);
+ assert.deepEqual(groups('40551353','object'),['course:dl2025-80hz']);
+ assert.deepEqual(groups('38095816','object'),['course:lymph2023-32']);
+ assert.deepEqual(groups('37018063','eeg'),['course:covid2023-head']);
+ assert.deepEqual(groups('31621498','naming'),['course:naeser2019-a']);
  const maze=taskMatches(cards,tasks.find(t=>t.id==='ymaze'),rows);
  assert(maze.find(r=>r.paper.id==='41291851').summary);
  assert(!maze.some(r=>r.group?.includes('safety')));

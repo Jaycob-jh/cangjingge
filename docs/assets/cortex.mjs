@@ -1,4 +1,4 @@
-import {pickRegion,labelRegion,connectSearch} from './brain-search.mjs?v=4';
+import {pickRegion,labelRegion,connectSearch} from './brain-search.mjs?v=5';
 // fsaverage5 pial surfaces. Coordinates are centered and stored in quarter-mm units.
 // Colors, links and moving lights are artwork, not measurements.
 const canvas=document.getElementById('atlas-cortex');

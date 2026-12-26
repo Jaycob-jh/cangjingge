@@ -1,5 +1,5 @@
-import {recordLink,protocols,observations,observationsFor} from './parameter-reading.mjs';
-import {tasks,categories,titlePatterns,relatedTitles,taskFindings,cardSites,notes,readingLinks,taskSource,taskMatches,regionGuides} from './brain-tasks.mjs?v=4';
+import {recordLink,protocols,observations,observationsFor} from './parameter-reading.mjs?v=2';
+import {tasks,categories,titlePatterns,relatedTitles,taskFindings,cardSites,notes,readingLinks,taskSource,taskMatches,regionGuides} from './brain-tasks.mjs?v=5';
 import {composeCourseIndex,sourceURL,courseValue} from './tpbm-course.mjs';
 import {loadEnglish,studyText,groupLabel,fieldLabel,formattedValue,locationText,isEnglish} from './parameter-labels.mjs';
 
@@ -98,10 +98,16 @@ export function buildAtlas(index,cards){
     if(!rows.some(r=>r.paper===paper))rows.push(row);
   }
   for(const code of codes){
-    const matches=findRows(index,code);
+    const matches=findRows(index,code).filter(row=>!observationsFor(row.paper).length||byKey.has(row.key));
+    for(const row of summaries.values()){
+      if(observationsFor(row.paper,null,code).some(item=>item[6]?.sites.includes(code))){
+        matches.push({...row,region:code});
+      }
+    }
     for(const row of matches){
       const kind=cards.get(row.paper.card)?.kind;
-      if((kind&&/动物|离体|计算/.test(kind))||row.paper.id==="40330544")row.kind='model';
+      if((kind&&/动物|离体|计算/.test(kind))||row.paper.id==="40330544"||
+        row.entries.some(e=>e.field==='Subject_Type'&&/animal|model|exvivo/i.test(e.value)))row.kind='model';
     }
     for(const r of matches){
       const row=byKey.get(r.key);
@@ -204,7 +210,7 @@ export function connectSearch(onSelect){
     select.replaceChildren(new Option(label,''));
     for(const [key,title] of categories){
       const group=node('optgroup');group.label=tr(...title);
-      for(const t of tasks.filter(t=>t.category===key))group.append(new Option(taskName(t)+' · '+(Object.keys(t.refs).length+observations.filter(row=>row[1]===t.id).length),'task:'+t.id));
+      for(const t of tasks.filter(t=>t.category===key))group.append(new Option(taskName(t)+' · '+(Object.keys(t.refs).length+new Set(observations.filter(row=>row[1]===t.id).map(row=>row[0])).size),'task:'+t.id));
       select.append(group);
     }
     for(const side of [10,0]){
@@ -304,17 +310,22 @@ export function connectSearch(onSelect){
         return article;
       }
     }else{
-      const evidence=observationsFor(paper,selectedTask);
+      const evidence=observationsFor(paper,selectedTask,list[0].region).filter(([, ,groups])=>
+        list.some(row=>row.summary?!groups.length:groups.includes(row.group)));
       const protocol=protocols.get(paper.id);
       if(evidence.length&&protocol){
-        const [method,zh,en]=protocol;
-        const line=node('div',null,'brain-readout');
-        line.append(node('strong',tr('照射方案　','Exposure　')),link(tr(zh,en),method));
-        article.append(line);
-        for(const [,key,,url,result,translation] of evidence){
+        const shown=new Set();
+        for(const [,key,,url,result,translation,detail] of evidence){
+          const [method,zh,en]=detail?.protocol||protocol;
+          if(!shown.has(zh)){
+            const line=node('div',null,'brain-readout');
+            line.append(node('strong',tr('照射方案　','Exposure　')),link(tr(zh,en),method));
+            article.append(line);
+            shown.add(zh);
+          }
           const task=tasks.find(t=>t.id===key);
           const finding=node('p',null,'brain-finding');
-          finding.append(node('strong',taskName(task)+'　'),tr(result,translation),' ',link(tr('图 ','Fig. ')+url.split('#').pop().replace(/^fig|^f/i,''),url));
+          finding.append(node('strong',taskName(task)+'　'),tr(result,translation),' ',link(detail?tr(...detail.label):tr('图 ','Fig. ')+url.split('#').pop().replace(/^fig|^f/i,''),url));
           article.append(finding);
         }
         if(list[0].summary)return article;

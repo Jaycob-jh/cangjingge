@@ -1,4 +1,4 @@
-import {observationsFor,observations} from './parameter-reading.mjs';
+import {observationsFor,observations} from './parameter-reading.mjs?v=2';
 // Reviewed bindings to stable card IDs and source keys, never to a paper's rank.
 // An empty result list means that only the measure was indexed for this task.
 export const categories=new Map();
@@ -169,11 +169,11 @@ route("animal","tmaze","T 迷宫","T maze","T maze",[
 route("animal","object","物体识别","Object recognition","object recognition",[
   ["meynaghizadeh-2019-stress-mb","task_object","task_object"],
   ["stevens-2024-transmitted-dose","r","r"],
-  ["ma-2025-bbb","r"],
+  ["ma-2025-bbb","task_object","task_object"],
 ]);
 route("animal","www","情景样记忆 · What–Where–Which","What–Where–Which","episodic memory",[
   ["salehpour-2018-sleep-deprivation","m","m"],
-  ["salehpour-2017-aging-laser","r"],
+  ["salehpour-2017-aging-laser","task_www","task_www"],
 ]);
 route("animal","open","旷场活动","Open field","open field",[
   ["moro-2013-mptp-strains","b","b"],
@@ -581,6 +581,8 @@ function relevant(task,{group:g,paper:{card:id}}){
     case 'zhang-2025-acute-sleepiness': return task.id!=='eeg'||g==='PW';
     case 'saltmarche-2025-parkinson-exercise': return task.id!=='walk'||g.includes('stage1-');
     case 'meynaghizadeh-2019-stress-mb': return !['plus','object','barnes'].includes(task.id)||/^(?:course:.*-)?(?:pbm|sham)-ns$/.test(g);
+    case 'salehpour-2017-aging-laser':
+      return task.id!=='www'||/^course:salehpour2017-(?:660-8|810-8|sham)$/.test(g);
     case 'ma-2025-bbb': return !/cell/i.test(g);
     case 'chen-2025-tbi-led': return !/BV2|Astro/i.test(g);
     case 'argibay-2019-stroke-led-recovery': return g!=='Cell';
@@ -601,7 +603,7 @@ function relevant(task,{group:g,paper:{card:id}}){
 }
 
 export function taskMatches(cards,task,rows){
- const extras=rows.filter(row=>observationsFor(row.paper,task).some(([, ,groups])=>
+ const extras=rows.filter(row=>observationsFor(row.paper,task,row.region).some(([, ,groups])=>
    row.summary ? !groups.length : groups.includes(row.group)));
  return [...matchCards(cards,task,rows),...extras];
 }
@@ -623,6 +625,15 @@ function matchCards(cards,task,rows){
  }
  return matched;
 }
+
+route("human","category","分类学习","Category learning","category learning",[]);
+route("human","math","数学能力 · KeyMath","Mathematics · KeyMath","KeyMath",[]);
+route("human","naming","图片命名","Picture naming","picture naming",[]);
+route("clinical","speech","言语与口腔运动","Speech and oral motor function","speech",[]);
+route("clinical","sexual","性功能症状","Sexual symptoms","sexual function",[]);
+route("lab","ecog","动物皮层电活动","Animal cortical electrophysiology","electrocorticography",[]);
+route("lab","lfp","局部场电位","Local field potentials","local field potential",[]);
+route("lab","barrier","血脑屏障通透性","Blood–brain barrier permeability","blood-brain barrier",[]);
 
 // Title-only references stay separate from tPBM task evidence.
 export const titlePatterns={

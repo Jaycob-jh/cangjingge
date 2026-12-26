@@ -70,5 +70,5 @@ css: assets/home.css
 </div>
 </div>
 <script type="module" src="assets/home-search.mjs"></script>
-<script type="module" src="assets/cortex.mjs?v=regions4"></script>
+<script type="module" src="assets/cortex.mjs?v=regions5"></script>
 ```

@@ -28,13 +28,18 @@ async function run(browser,width,en){
  assert(await panel.locator('article a[href*="record.html?id="]').count());
  assert(await panel.locator('article .brain-finding').innerText().then(t=>t.includes('0.038')));
  await go('pvt');
- assert.equal(await panel.locator('article').count(),3);
+ assert.equal(await panel.locator('article').count(),4);
  await panel.locator('[data-brain-key]').first()[act]();
  const cmp=await panel.locator('.brain-tray a').getAttribute('href');
  assert.equal(new Set(new URL(cmp).searchParams.getAll('picked')).size,2);
  await go('stroop');
  assert.equal(await panel.locator('[data-brain-key*="naeser2011-p1"]').count(),0);
  assert.equal(await panel.locator('[data-brain-key*="naeser2011-p2"]').count(),4);
+ await go('www');
+ const memory=panel.locator('article[data-study="salehpour-2017-aging-laser"]');
+ assert.equal(await memory.locator('[data-brain-key*="-4"]').count(),0);
+ assert.equal(await memory.locator('[data-brain-key*="-8"]').count(),2);
+ assert.match(await memory.locator('.brain-finding').first().innerText(),/5C/);
  await go('water');await panel.locator(':scope > button').last()[act]();
  assert.equal(await panel.locator('article').count(),10);
  const extra=panel.locator('article[data-study="cao-2026-target-dose"] .brain-more').last();
@@ -53,11 +58,11 @@ async function run(browser,width,en){
   }
   return [opts.length,errors];
  });
- assert.equal(errors[0],86);assert.deepEqual(errors[1],[]);
+ assert.equal(errors[0],94);assert.deepEqual(errors[1],[]);
  await p.goto(cmp,{waitUntil:'domcontentloaded',timeout:45000});
  await p.locator('#parameter-picked .selection-comparison[open] .group-compare-table').waitFor();
  assert.equal(await p.locator('#parameter-picked .group-compare-table thead th').count(),3);
- console.log(tag,'86 routes, title lookup, n-back/PVT, cases, water maze, right PFC, comparison OK');
+ console.log(tag,'94 routes, title lookup, n-back/PVT, cases, water maze, right PFC, comparison OK');
  }finally{await ctx.close()}
 }
 (async()=>{const b=await chromium.launch({channel:'chrome'});try{for(const [w,en] of [[1280,false],[375,true],[375,false],[1280,true],[2560,false],[3840,true]])await run(b,w,en);console.log(fail);assert.equal(fail.length,0)}finally{await b.close()}})().catch(e=>{console.log(String(e).slice(0,800),e.stack?.slice(-350),fail.slice(0,3));process.exitCode=1})

@@ -40,6 +40,7 @@ Photobiomodulation mitigates blood-brain barrier disruption in APP/PS1 mouse mod
 
 - 图 2D 伊文思蓝柱高约为模型组 2.4、照光组 1.8 μg/mL。近似值读自柱图，用于比较组织染料渗出。 图注每组 n = 3。（[图 2D，PDF 第 10 页；图注第 9 页](https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=10)）
 - 图 1 水迷宫到平台时间缩短，探测期的平台穿越次数与目标象限时长则主要呈趋势。（[图 1（第 5 页）与水迷宫结果（第 8 页）](https://link.springer.com/content/pdf/10.1186/s13195-025-01787-7.pdf#page=5)）
+- 照光后，APP/PS1 小鼠的辨别指数及探索轨迹显示，它们比未照光模型组更偏好新物体。（[图 1K、L · 新物体识别](https://pmc.ncbi.nlm.nih.gov/articles/PMC12183848/#Fig1)）
 
 ## 对实验设计有什么用
 

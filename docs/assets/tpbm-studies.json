@@ -11254,6 +11254,10 @@
         "err": {
           "label": "2026 勘误，替换图 9E–G",
           "url": "https://doi.org/10.1186/s13195-025-01906-4"
+        },
+        "task_object": {
+          "label": "图 1K、L · 新物体识别",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12183848/#Fig1"
         }
       },
       "fields": {
@@ -11314,6 +11318,10 @@
         {
           "text": "图 1 水迷宫到平台时间缩短，探测期的平台穿越次数与目标象限时长则主要呈趋势。",
           "source": "b"
+        },
+        {
+          "text": "照光后，APP/PS1 小鼠的辨别指数及探索轨迹显示，它们比未照光模型组更偏好新物体。",
+          "source": "task_object"
         }
       ],
       "interpretation": "染料渗出测血脑屏障，结构 MRI 测体积。体外 AMPK 的图 9 部分面板已勘误，以新版为准。"
@@ -11469,6 +11477,10 @@
         "r": {
           "label": "图 7，第 147 页；结果 §3.4–3.7",
           "url": "https://doi.org/10.1016/j.neurobiolaging.2017.06.025"
+        },
+        "task_www": {
+          "label": "图 5C、D · 第 145 页，结果 §3.2",
+          "url": "https://doi.org/10.1016/j.neurobiolaging.2017.06.025"
         }
       },
       "fields": {
@@ -11529,6 +11541,10 @@
         {
           "source": "r",
           "text": "图 7C 两种波长的 8 J/cm² 组 ATP 高于模型组（p < 0.05）。图 7D 的 ROS 在 4 与 8 J/cm² 都下降（p < 0.01）。"
+        },
+        {
+          "text": "D-半乳糖模型小鼠接受 660 或 810 nm、8 J/cm² 照射后，情景样记忆任务的位移指数均高于模型假刺激组，p<0.01。各组总探索时间和活动量差异未达显著。",
+          "source": "task_www"
         }
       ],
       "interpretation": "4 J/cm² 可影响 ROS，ATP 和探测期行为的清楚差异主要见于 8 J/cm²。需要同批动物和剂量间直接比较来验证联系。"
