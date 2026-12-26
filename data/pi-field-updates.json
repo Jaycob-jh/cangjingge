@@ -449,7 +449,7 @@
       "id": "10.21203/rs.3.rs-11539638/v1",
       "date": "2026-12-13",
       "title": "Chen、Li 等｜光通量和组织吸收，哪一个更贴近反应？",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "Target-tissue photon absorption enables precision optical-dose planning for photobiomodulation",
       "topics": [
         "tpbm"
       ],
@@ -494,7 +494,7 @@
       "id": "10.1134/S0012496626600673",
       "date": "2026-12-06",
       "title": "Korolev 等｜大鼠术后梳理行为与痛觉可分开变化",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "Effects of Antioxidant and Transcranial Laser Therapy on Grooming and Hyponeophagia in Rats During a Surgical Operation in the Nasal Cavity",
       "topics": [
         "tpbm"
       ],
@@ -520,7 +520,7 @@
       "id": "10.1007/s44164-026-00122-0",
       "date": "2026-11-16",
       "title": "de Andrade Giraldi 等｜三维细胞球怎样记录氧化损伤",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "Neurotherapeutic potential of photobiomodulation in a 3D Model of Alzheimer's disease induced by oxidative stress",
       "topics": [
         "tpbm"
       ],
@@ -533,7 +533,7 @@
       "id": "10.1007/s44164-026-00129-7",
       "date": "2026-11-16",
       "title": "de Andrade 等｜二维细胞里，活性氧和凋亡要分开记",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "From neurotoxicity to neuroprotection: photobiomodulation against the effects of the SARS-CoV-2 spike protein in a 2D neurodegenerative model using differentiated SH-SY5Y cells",
       "topics": [
         "tpbm"
       ],
@@ -548,7 +548,7 @@
       "id": "pmid:43027299",
       "date": "2026-11-15",
       "title": "Sabbir、Hsiao｜CCO 亚基在死后组织和细胞实验里分别回答什么？",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "MT-CO2 Dysregulation in Alzheimer’s Disease and Its Modulation by Photobiomodulation: Implications for Mitochondrial Function",
       "topics": [
         "tpbm"
       ],
@@ -557,14 +557,14 @@
         "魏勋斌",
         "Francisco Gonzalez-Lima"
       ],
-      "summary": "死后颞叶组织显示不同人群间 MT-CO2 丰度不同；细胞敲低后，808 nm 相关的复合体 IV 呼吸反应减弱。文章引用 Wei 和 Gonzalez-Lima 相关工作；这不是活人照光后的直接测量。",
+      "summary": "死后颞叶组织显示不同人群间 MT-CO2 丰度不同；细胞敲低后，808 nm 相关的复合体 IV 呼吸反应减弱。文章引用 Wei 和 Gonzalez-Lima 相关工作；这不是活人照光后的直接测量。 参考文献 34 为 Chen 等（2025，PMID 40188044，魏勋斌共同署名），参考文献 35 为 Frankowski 等（2025，PMID 39826026，Francisco Gonzalez-Lima 共同署名）；两位都不是这篇论文的作者。",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43027299/"
     },
     {
       "id": "https://www.sciencedirect.com/science/article/pii/S1011134426002307",
       "date": "2026-11-14",
       "title": "Kazmi 等｜模拟微重力下，行为和线粒体读数同步变化吗？",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "Transcranial photobiomodulation mitigates anxiety and depression-like behavior by modulation of mitochondrial and neuroinflammatory pathways in a mouse model of simulated microgravity",
       "topics": [
         "tpbm"
       ],
@@ -577,7 +577,7 @@
       "id": "10.2147/NDT.S639235",
       "date": "2026-11-14",
       "title": "Hou 等｜抑郁症线粒体质量控制：从综述挑指标，不当作验证",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "Mitochondrial Quality Control and Apoptotic Thresholds in Major Depressive Disorder: A Structured Narrative Review",
       "topics": [
         "tpbm"
       ],
@@ -590,7 +590,7 @@
       "id": "10.3389/fimmu.2026.1952810",
       "date": "2026-11-14",
       "title": "Tang 等｜小胶质细胞的代谢和吞噬是两项读数",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "Microglia in Alzheimer’s disease: from pathogenic mechanisms to therapeutic targeting",
       "topics": [
         "tpbm"
       ],
@@ -619,7 +619,7 @@
       "id": "pmid:43185397",
       "date": "2026-12-15",
       "title": "Lim 等｜EEG 网络控制能量是什么量？",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "Bidirectional Control Energy (BiCE): An EEG Biomarker of Neural Efficiency Relevant to Alzheimer’s Disease in A Photobiomodulation Study",
       "topics": [
         "tpbm"
       ],
@@ -645,7 +645,7 @@
       "id": "https://www.cogneurosociety.org/poster/?id=430",
       "date": "2026-12-09",
       "title": "Wiedmer 等｜40 Hz 是输入，BOLD 频段比是另一件事",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "High-dose pulsed transcranial photobiomodulation shifts prefrontal BOLD fluctuations toward slower frequencies in major depressive disorder",
       "topics": [
         "tpbm"
       ],
@@ -677,7 +677,7 @@
       "id": "10.1002/alz71965_002875",
       "date": "2026-12-05",
       "title": "Lim、Zomorrodi｜鼻内与经颅联合照光的多模态证据",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "Photobiomodulation Influences Alzheimer’s Disease-Relevant Neurophysiology Beyond Amyloid",
       "topics": [
         "tpbm"
       ],
@@ -690,7 +690,7 @@
       "id": "10.1016/j.jneuroim.2026.579142",
       "date": "2026-12-04",
       "title": "Maraqah｜MRI 扩散指标和示踪物引流读数不通用",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "The glymphatic-meningeal lymphatic axis: A new frontier in brain immune surveillance and disease",
       "topics": [
         "tpbm"
       ],
@@ -706,7 +706,7 @@
       "id": "10.64898/2026.11.18.767490",
       "date": "2026-11-30",
       "title": "Kang 等｜预测联合试验中的反应，不等于预测对照光的反应",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "Baseline Predictors of Craving Reduction Following Non-Invasive Neuromodulation: A Computational Modeling Approach",
       "topics": [
         "tpbm"
       ],
@@ -719,7 +719,7 @@
       "id": "10.1364/BOE.612014",
       "date": "2026-11-11",
       "title": "Tavakoli、Liu｜宽带近红外能把血红蛋白和 CCO 分开估吗？",
-      "titleOriginal": "原刊题名待核",
+      "titleOriginal": "From relative to absolute quantification of cytochrome c oxidase and hemoglobin in human tissue: a standalone broadband near-infrared spectroscopy (bbNIRS) framework",
       "topics": [
         "tpbm"
       ],

@@ -156,7 +156,7 @@
 <article class="field-card" id="field-ace7be436fba0e38" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="pmid:43185397">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Lim 等｜EEG 网络控制能量是什么量？</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">Bidirectional Control Energy (BiCE): An EEG Biomarker of Neural Efficiency Relevant to Alzheimer’s Disease in A Photobiomodulation Study</p>
 
 <p class="field-summary" lang="zh">会议摘要用脑电估算网络在状态之间转换的难度，报道联合照光和冥想时指标比假刺激低。这里的「能量」来自模型，不是测出来的耗氧或 ATP。</p>
 <div class="field-links"><a data-en="Source" href="https://pubmed.ncbi.nlm.nih.gov/43185397/" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -166,7 +166,7 @@
 <article class="field-card" id="field-250cff853620304a" data-topics="tpbm" data-kind="团队相关 · 预印本" data-identity="10.21203/rs.3.rs-11539638/v1">
 <p class="field-meta">团队相关 · 预印本 · 经颅光刺激</p>
 <h3>Chen、Li 等｜光通量和组织吸收，哪一个更贴近反应？</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">Target-tissue photon absorption enables precision optical-dose planning for photobiomodulation</p>
 <p class="field-person">关联 PI：Ting Li</p>
 <p class="field-summary" lang="zh">Ting Li 团队把脊髓损伤模型的四个波长条件与模拟量对应，组均值分析中吸收的相关高于光通量。独立比较只有四个波长，重复跑模拟不增加条件数；下一步应在同一靶区并列比较两种量。</p>
 <div class="field-links"><a data-en="Source" href="https://doi.org/10.21203/rs.3.rs-11539638/v1" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -214,7 +214,7 @@
 <article class="field-card" id="field-dbdc4eb027f98726" data-topics="tpbm" data-kind="合作论文 · 学术海报" data-identity="https://www.cogneurosociety.org/poster/?id=430">
 <p class="field-meta">合作论文 · 学术海报 · 经颅光刺激</p>
 <h3>Wiedmer 等｜40 Hz 是输入，BOLD 频段比是另一件事</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">High-dose pulsed transcranial photobiomodulation shifts prefrontal BOLD fluctuations toward slower frequencies in major depressive disorder</p>
 <p class="field-person">关联 PI：Paolo Cassano</p>
 <p class="field-summary" lang="zh">Cassano 参与的单站点 15 人海报分析报告，高剂量相对假刺激的额中回 BOLD 频段比下降 9.6%（95% 可信区间 −17.3% 至 −0.9%）。下次分析宜同时列出分子、分母和呼吸信号，不把比值当作神经振荡速度。</p>
 <div class="field-links"><a data-en="Source" href="https://www.cogneurosociety.org/poster/?id=430" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -258,7 +258,7 @@
 <article class="field-card" id="field-22cdfd7123699cf4" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1134/s0012496626600673">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Korolev 等｜大鼠术后梳理行为与痛觉可分开变化</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">Effects of Antioxidant and Transcranial Laser Therapy on Grooming and Hyponeophagia in Rats During a Surgical Operation in the Nasal Cavity</p>
 
 <p class="field-summary" lang="zh">摘要报告额叶低强度激光后梳理行为恢复，但外鼻伤害感受没有相应改变。可用来提醒实验者分别设行为、感觉和组织指标。</p>
 <div class="field-links"><a data-en="Source" href="https://doi.org/10.1134/S0012496626600673" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -276,7 +276,7 @@
 <article class="field-card" id="field-b7e4669adb5e446f" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1002/alz71965_002875">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Lim、Zomorrodi｜鼻内与经颅联合照光的多模态证据</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">Photobiomodulation Influences Alzheimer’s Disease-Relevant Neurophysiology Beyond Amyloid</p>
 
 <p class="field-summary" lang="zh">会议摘要汇述认知、脑电和 fMRI 线索，未把鼻内和经颅给光拆成独立条件。读时先按原始队列分组，再解释不同终点之间的联系。</p>
 <div class="field-links"><a data-en="Source" href="https://doi.org/10.1002/alz71965_002875" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -286,7 +286,7 @@
 <article class="field-card" id="field-ae7a76c1b3a8683d" data-topics="tpbm" data-kind="新引用 · 综述" data-identity="10.1016/j.jneuroim.2026.579142">
 <p class="field-meta">新引用 · 综述 · 经颅光刺激</p>
 <h3>Maraqah｜MRI 扩散指标和示踪物引流读数不通用</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">The glymphatic-meningeal lymphatic axis: A new frontier in brain immune surveillance and disease</p>
 <p class="field-person">关联 PI：周非凡、吴胜男</p>
 <p class="field-summary" lang="zh">综述引用周非凡、吴胜男参加的 808 nm 小鼠研究。相较颈淋巴结的示踪物信号，人体 DTI-ALPS 是间接扩散指标，不能直接用作流速。</p>
 <div class="field-links"><a data-en="Source" href="https://doi.org/10.1016/j.jneuroim.2026.579142" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -314,7 +314,7 @@
 <article class="field-card" id="field-c3e74a491528de35" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.64898/2026.11.18.767490">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Kang 等｜预测联合试验中的反应，不等于预测对照光的反应</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">Baseline Predictors of Craving Reduction Following Non-Invasive Neuromodulation: A Computational Modeling Approach</p>
 
 <p class="field-summary" lang="zh">开放标签试验的二次分析纳入 58 人；模型测试 AUC 平均 0.66。数据混合了光刺激、耳迷走神经刺激及联合组，没有假刺激，不能用模型选出最受益于照光的人。</p>
 <div class="field-links"><a data-en="Source" href="https://doi.org/10.64898/2026.11.18.767490" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -362,7 +362,7 @@
 <article class="field-card" id="field-a16f31c6f4c3d161" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.1007/s44164-026-00122-0">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>de Andrade Giraldi 等｜三维细胞球怎样记录氧化损伤</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">Neurotherapeutic potential of photobiomodulation in a 3D Model of Alzheimer&#x27;s disease induced by oxidative stress</p>
 
 <p class="field-summary" lang="zh">660 nm 后，摘要报告细胞活力、活性氧和细胞形态有变化。三类指标分别记录，也不是验证红光经人颅到达靶组织的实验。</p>
 <div class="field-links"><a data-en="Source" href="https://doi.org/10.1007/s44164-026-00122-0" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -370,7 +370,7 @@
 <article class="field-card" id="field-c5f0ce2f3c82f08a" data-topics="tpbm" data-kind="新引用 · 原始研究" data-identity="10.1007/s44164-026-00129-7">
 <p class="field-meta">新引用 · 原始研究 · 经颅光刺激</p>
 <h3>de Andrade 等｜二维细胞里，活性氧和凋亡要分开记</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">From neurotoxicity to neuroprotection: photobiomodulation against the effects of the SARS-CoV-2 spike protein in a 2D neurodegenerative model using differentiated SH-SY5Y cells</p>
 <p class="field-person">关联 PI：魏勋斌</p>
 <p class="field-summary" lang="zh">摘要描述红光后氧化应激、凋亡和结构损伤减轻；文献引用魏勋斌参与的小鼠工作。二维培养与经颅动物模型并读时先区分组织层级。</p>
 <div class="field-links"><a data-en="Source" href="https://doi.org/10.1007/s44164-026-00129-7" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -388,9 +388,9 @@
 <article class="field-card" id="field-2b282d1bc1ec17f4" data-topics="tpbm" data-kind="新引用 · 原始研究" data-identity="pmid:43027299">
 <p class="field-meta">新引用 · 原始研究 · 经颅光刺激</p>
 <h3>Sabbir、Hsiao｜CCO 亚基在死后组织和细胞实验里分别回答什么？</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">MT-CO2 Dysregulation in Alzheimer’s Disease and Its Modulation by Photobiomodulation: Implications for Mitochondrial Function</p>
 <p class="field-person">关联 PI：魏勋斌、Francisco Gonzalez-Lima</p>
-<p class="field-summary" lang="zh">死后颞叶组织显示不同人群间 MT-CO2 丰度不同；细胞敲低后，808 nm 相关的复合体 IV 呼吸反应减弱。文章引用 Wei 和 Gonzalez-Lima 相关工作；这不是活人照光后的直接测量。</p>
+<p class="field-summary" lang="zh">死后颞叶组织显示不同人群间 MT-CO2 丰度不同；细胞敲低后，808 nm 相关的复合体 IV 呼吸反应减弱。文章引用 Wei 和 Gonzalez-Lima 相关工作；这不是活人照光后的直接测量。 参考文献 34 为 Chen 等（2025，PMID 40188044，魏勋斌共同署名），参考文献 35 为 Frankowski 等（2025，PMID 39826026，Francisco Gonzalez-Lima 共同署名）；两位都不是这篇论文的作者。</p>
 <div class="field-links"><a data-en="Source" href="https://pubmed.ncbi.nlm.nih.gov/43027299/" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
 </article>
 </section>
@@ -406,7 +406,7 @@
 <article class="field-card" id="field-62cb0ec542f8f609" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="https://www.sciencedirect.com/science/article/pii/s1011134426002307">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Kazmi 等｜模拟微重力下，行为和线粒体读数同步变化吗？</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">Transcranial photobiomodulation mitigates anxiety and depression-like behavior by modulation of mitochondrial and neuroinflammatory pathways in a mouse model of simulated microgravity</p>
 
 <p class="field-summary" lang="zh">后肢卸载小鼠研究中，照光组的行为和前额叶能量、炎症指标并行变化。摘要未列独立假照光臂，不能确定哪项生物变化解释行为。</p>
 <div class="field-links"><a data-en="Source" href="https://www.sciencedirect.com/science/article/pii/S1011134426002307" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -414,7 +414,7 @@
 <article class="field-card" id="field-a31935a3a14f03ae" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.2147/ndt.s639235">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Hou 等｜抑郁症线粒体质量控制：从综述挑指标，不当作验证</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">Mitochondrial Quality Control and Apoptotic Thresholds in Major Depressive Disorder: A Structured Narrative Review</p>
 
 <p class="field-summary" lang="zh">文章综述细胞凋亡和线粒体质量控制，也讨论光刺激的可能作用。可据此选择候选读数，不能据综述确定人体治疗机制。</p>
 <div class="field-links"><a data-en="Source" href="https://doi.org/10.2147/NDT.S639235" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -422,7 +422,7 @@
 <article class="field-card" id="field-00afda45e1c34bcd" data-topics="tpbm" data-kind="方向相关 · 往期" data-identity="10.3389/fimmu.2026.1952810">
 <p class="field-meta">方向相关 · 往期 · 经颅光刺激</p>
 <h3>Tang 等｜小胶质细胞的代谢和吞噬是两项读数</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">Microglia in Alzheimer’s disease: from pathogenic mechanisms to therapeutic targeting</p>
 
 <p class="field-summary" lang="zh">综述讨论 APP/PS1 动物实验中的氧化磷酸化、糖酵解及 Aβ 吞噬。把代谢和免疫分别列为待检验环节，综述不增加新实验。</p>
 <div class="field-links"><a data-en="Source" href="https://doi.org/10.3389/fimmu.2026.1952810" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
@@ -442,7 +442,7 @@
 <article class="field-card" id="field-ea2775fbff02bc99" data-topics="tpbm" data-kind="合作论文 · 方法研究" data-identity="10.1364/boe.612014">
 <p class="field-meta">合作论文 · 方法研究 · 经颅光刺激</p>
 <h3>Tavakoli、Liu｜宽带近红外能把血红蛋白和 CCO 分开估吗？</h3>
-<p class="field-original">原刊题名待核</p>
+<p class="field-original">From relative to absolute quantification of cytochrome c oxidase and hemoglobin in human tissue: a standalone broadband near-infrared spectroscopy (bbNIRS) framework</p>
 <p class="field-person">关联 PI：Hanli Liu</p>
 <p class="field-summary" lang="zh">方法论文把绝对定量用于模拟和健康人前额测量。读方法优先看参数是否能分别识别，以及散射假设和独立参照会怎样改变估值。</p>
 <div class="field-links"><a data-en="Source" href="https://doi.org/10.1364/BOE.612014" target="_blank" rel="noopener noreferrer">查看原始来源</a> </div>
