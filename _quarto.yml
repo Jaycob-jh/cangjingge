@@ -27,6 +27,8 @@ project:
     - "assets/recommendations.mjs"
     - "assets/home-search.mjs"
     - "assets/cortex.bin"
+    - "assets/cortex-regions.bin"
+    - "assets/brain-search.mjs"
     - "assets/cortex-source.txt"
     - "assets/cortex.mjs"
     - "assets/home.css"

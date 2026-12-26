@@ -39,35 +39,6 @@ const targets=[
 ];
 const siteLink=id=>tools+'?filters=1&f_site='+id+'#target-panel';
 
-function brain(stage){
-  const sites=stage.parentElement.querySelector('.atlas-sites')||stage;
-  const hint=el('div',null,'target-tip');
-  hint.id='target-tip';hint.role='status';
-  stage.parentElement.append(hint);
-  let counts={},selected;
-  const describe=()=>{
-    const t=selected;
-    hint.textContent=t?tr(t[2],t[3])+' · tPBM'+(counts[t[0]]!=null?' · '+counts[t[0]]+tr(' 篇',' papers'):''):
-      (stage.classList.contains('ready')?tr('拖动旋转 · 光点仅作示意','Drag to rotate · Illustrative only'):tr('按靶区查文献','Browse by target'));
-  };
-  for(const t of targets){
-    const a=el('a',t[1],'target-pin');
-    a.href=url(siteLink(t[0]));a.classList.add('no-external');
-    a.dataset.site=t[0];
-    a.style.left=t[4]*100+'%';a.style.top=t[5]*100+'%';
-    a.setAttribute('aria-describedby',hint.id);
-    a.onmouseenter=a.onfocus=()=>{selected=t;describe()};
-    a.onmouseleave=a.onblur=()=>{selected=null;describe()};
-    sites.append(a);
-  }
-  describe();
-  stage.addEventListener('atlas:ready',describe);
-  document.addEventListener('cangjingge:language',describe);
-  fetch(url('assets/target-counts.json')).then(r=>r.json()).then(data=>{counts=data;describe()}).catch(()=>{});
-}
-const stage=document.querySelector('.brain-stage');
-if(stage)brain(stage);
-
 const shortcut=/Mac|iPhone|iPad/.test(navigator.platform)?'⌘K':'Ctrl+K';
 const openButton=el('button',shortcut,'command-toggle');
 openButton.type='button';openButton.setAttribute('aria-keyshortcuts','Meta+k Control+k');

@@ -25,7 +25,7 @@ const run=async(browser,width,lang,night)=>{
  const model=p.locator('.brain-stage.ready');
  await model.waitFor();await model.scrollIntoViewIfNeeded();
  await p.waitForTimeout(300);
- assert.equal(await p.locator('.atlas-sites a').count(),5);
+ assert.equal(await p.locator('.atlas-sites,[data-layer],.target-pin').count(),0);
  assert.equal(await p.locator('html').getAttribute('data-ui'),lang);
  const box=await model.boundingBox();
  const x=box.x+box.width/2,y=box.y+box.height/2;
@@ -55,15 +55,52 @@ const run=async(browser,width,lang,night)=>{
  await model.press('ArrowRight');await p.waitForTimeout(180);
  assert(initial!==await projection(),'keyboard');
  await model.press('Home');
- await p.locator('[data-layer=network]').click();await p.waitForTimeout(250);
- assert(!baseline.equals(await model.screenshot())&&await model.evaluate(e=>e.classList.contains('particles')),'layer');
- await snap('particles');
- await p.locator('[data-layer=surface]').click();
- await p.locator('#atlas-motion').click();await p.waitForTimeout(500);
- await p.locator('#atlas-motion').click();
- const f4=await p.locator('.target-pin[data-site=F4]').getAttribute('href');
- assert(f4.includes('f_site=F4'));
- console.log(tag,'rotation, reset, layers, keyboard, motion, targets OK');
+ await p.waitForTimeout(250);
+ const panel=p.locator('#brain-results');
+ assert(await panel.isHidden(),'drag selected a region');
+ const tap=async (fx,fy)=>{
+   const rect=await model.boundingBox();
+   const x=rect.x+fx*rect.width,y=rect.y+fy*rect.height;
+   if(phone)await p.touchscreen.tap(x,y);else await p.mouse.click(x,y);
+ };
+ // Rotate from the default right view and hit the other hemisphere.
+ for(let i=0;i<16;i++)await model.press('ArrowRight');
+ await p.waitForTimeout(150);
+ await tap(.2,.45);
+ await panel.locator('article').first().waitFor();
+ assert.equal(await p.locator('#brain-region').inputValue(),'1','left after rotation');
+ await panel.locator('.brain-cite button').first().click();
+ await p.locator('.atlas-reset').click();
+ await model.scrollIntoViewIfNeeded();await p.waitForTimeout(200);
+ if(!phone){const r=await model.boundingBox();await p.mouse.move(r.x+r.width*.8,r.y+r.height*.45);await p.waitForTimeout(160);await snap('hover')}
+ await tap(.8,.45);
+ await panel.locator('article').first().waitFor();
+ assert.equal(await p.locator('#brain-region').inputValue(),'11');
+ assert.equal(await panel.locator('h2').innerText(),lang==='zh'?'右侧前额叶':'Right prefrontal cortex');
+ assert.equal(await panel.locator('.brain-tabs button').first().getAttribute('aria-pressed'),'true','tap switched result tab');
+ const first=panel.locator('[data-brain-key]').first();
+ const key=await first.getAttribute('data-brain-key');
+ assert(await panel.locator('[data-brain-key^="33525934:course:"]').count()>0,'expected phase records');
+ await snap('direct');
+ await first.click();
+ await panel.locator('.brain-tabs button').nth(1).click();
+ const other=panel.locator('[data-brain-key]').first();
+ const key2=await other.getAttribute('data-brain-key');
+ await other.click();
+ await snap('results');
+ assert(await panel.locator('article p a').count()>0);
+ assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'overflow');
+ const compare=await panel.locator('.brain-tray a').getAttribute('href');
+ assert.equal(await panel.locator('.brain-actions a').first().getAttribute('href'),compare);
+ assert.deepEqual(new URL(compare).searchParams.getAll('picked'),[key,key2]);
+ await p.locator('#brain-region').selectOption('1');
+ await p.waitForFunction(()=>document.querySelector('#brain-results h2')?.textContent.match(/左侧|Left/));
+ assert.equal(await panel.locator('[data-brain-key="'+key+'"]').count(),0);
+ await p.goto(compare);
+ await p.locator('#parameter-picked .selection-comparison[open] .group-compare-table').waitFor();
+ await snap('groups');
+ assert.deepEqual(new URL(p.url()).searchParams.getAll('picked'),[key,key2]);
+ console.log(tag,'rotation, reset, region selection, lateralization, sources and compare OK');
  await go('library/?query=1064+nm');
  if(phone)await p.locator('.catalog-filter-toggle').click();
  const years=p.locator('.year-bars button:enabled');
@@ -100,7 +137,7 @@ const run=async(browser,width,lang,night)=>{
 (async()=>{
  const browser=await chromium.launch({channel:'chrome'});
  try{
- for(const args of [[1280,'zh',false],[375,'en',true]]) {
+ for(const args of [[1280,'zh',false],[375,'en',true],[375,'zh',false],[1280,'en',true]]) {
   try{await run(browser,...args)} catch(e){failures.push([args,e.message,e.stack.slice(0,550)])}
  }
  console.log('Failures',JSON.stringify(failures));if(failures.length)process.exitCode=1;

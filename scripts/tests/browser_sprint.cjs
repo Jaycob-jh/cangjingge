@@ -120,7 +120,7 @@ async function suite(browser,root,width,lang,dark){
      const openMap=page.locator('.atlas-toggle');
      check(!await page.locator('#atlas-map').isVisible(),label+' collapsed map');
      await openMap.click();
-     await page.locator('#atlas-map .target-pin').first().waitFor({timeout:3500});
+     await page.locator('#atlas-map #brain-region').first().waitFor({timeout:3500});
      check(await openMap.getAttribute('aria-expanded')==='true',label+' expanded map');
      await openMap.click();
    }

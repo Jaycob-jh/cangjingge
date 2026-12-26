@@ -649,6 +649,13 @@ function saveSelection() {
 function restoreSelection(url) {
   selected.clear();
   for(const row of restoreParameterRows(data,url.searchParams.getAll('picked')))selected.set(row.key,row);
+  if(selected.size && url.searchParams.get('compare')==='groups'){
+    selectionExpanded=true;
+    requestAnimationFrame(()=>{
+      const tray=$('parameter-picked'),detail=tray.querySelector('.selection-comparison');
+      if(detail){detail.open=true;tray.scrollIntoView({block:'nearest'})}
+    });
+  }
 }
 function restorePage(url, restorePrompt=true) {
   filterRevision++;offset=20;pendingOffset=15;
