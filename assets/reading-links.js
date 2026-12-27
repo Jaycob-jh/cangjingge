@@ -1,5 +1,6 @@
 const siteRoot = new URL('../', import.meta.url);
-export const readingIndex = fetch(new URL('reading-links.json', import.meta.url)).then(response => {
+export const readingIndex = globalThis[Symbol.for('cangjingge.indexes')]?.get(new URL('reading-links.json', import.meta.url).href) ??
+  fetch(new URL('reading-links.json', import.meta.url)).then(response => {
   if (!response.ok) throw Error('阅读入口暂未载入');
   return response.json();
 });

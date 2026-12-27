@@ -168,8 +168,22 @@ $('intake-read').onclick=async()=>{
 };
 function download(format){if(!draft)return;const json=format==='json',blob=new Blob([json?JSON.stringify(draft,null,2):draftQMD(draft)],{type:json?'application/json':'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=n('a');a.href=url;a.download=draft.draft_id.replace(/[^A-Za-z0-9_-]/g,'_')+'.'+(json?'json':'qmd');a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);if(json)setDirty(false);status('已生成下载文件；请确认浏览器保存成功。');}
 $('intake-json').onclick=()=>download('json');$('intake-qmd').onclick=()=>download('qmd');
-try{[catalog,studies,links]=await Promise.all(['catalog.json','tpbm-studies.json','reading-links.json'].map(async file=>{if(file==='catalog.json')return loadCatalog();const r=await fetch(new URL(file,import.meta.url));if(!r.ok)throw Error('文献库未能加载，请刷新重试。');return r.json();}));const params=new URLSearchParams(location.search);
- const record=catalog.records.find(r=>r.id===params.get('id')||r.aliases?.includes(params.get('id')));
+async function intakeData(file) {
+ const url=new URL(file,import.meta.url);
+ const early=globalThis[Symbol.for('cangjingge.indexes')]?.get(url.href);
+ if(early)return early;
+ const response=await fetch(url);
+ if(!response.ok)throw Error('文献库未能加载，请刷新重试。');
+ return response.json();
+}
+try{
+ const params=new URLSearchParams(location.search);
+ const matches=r=>r.id===params.get('id')||r.aliases?.includes(params.get('id'));
+ const archive=loadCatalog({archiveFirst:true});
+ // Prefill a known paper immediately, but always check the complete feed before creating a draft.
+ const complete=Promise.all([loadCatalog(),intakeData('tpbm-studies.json'),intakeData('reading-links.json')]);
+ complete.catch(()=>{});
+ const record=(await archive).records.find(matches) || (params.has('id') && (await complete)[0].records.find(matches));
  $('intake-doi').value ||= record?.doi||params.get('doi')||'';
  $('intake-title').value ||= record?.title||'';
  if(record&&!directionChanged){
@@ -180,4 +194,5 @@ try{[catalog,studies,links]=await Promise.all(['catalog.json','tpbm-studies.json
   $('intake-domain').value=indicated.length===1?stimulation[indicated[0]]
     :indicated.length>1?'other':isFmri?'fmri':isEeg?'sleep-eeg':'other';
  }
+ [catalog,studies,links]=await complete;
  $('intake-create').disabled=false;try{store=createDraftStore(window.localStorage,importDraft);showCopy(store.load());}catch(e){savingFailed(e);if(store){try{localToken=store.token();$('intake-forget').disabled=localToken===null;}catch{}}}status('输入 DOI 或题名新建草稿，也可以打开之前保存的草稿。');}catch(e){error(e);}

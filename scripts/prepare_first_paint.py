@@ -1,6 +1,7 @@
 """Progressive enhancement of the public entry points after Quarto rendering."""
 from html.parser import HTMLParser
 import hashlib
+import gzip
 import json
 import re
 import subprocess
@@ -172,7 +173,43 @@ def normalize_anchors(docs):
             path.write_bytes(raw.replace(marker, b'const icon = "#";'))
 
 
+def prepare_indexes(docs):
+    """One deterministic rescue copy per public index, shared by all readers."""
+    versions = {}
+    for name in ('catalog', 'reading-links'):
+        raw = (docs/'assets'/f'{name}.json').read_bytes()
+        packed = gzip.compress(raw, compresslevel=6, mtime=0)
+        (docs/'assets'/f'{name}.bin').write_bytes(packed)
+        versions[name+'.json'] = hashlib.sha256(raw).hexdigest()[:16]
+    return json.dumps(versions, separators=(',', ':'))
+
+
+def archive_start(text, docs, versions, route):
+    # Start data before any blocking CSS or JS. Don't also preload those URLs:
+    # a stalled preload can hold the page load event even after a successful retry.
+    text = re.sub(r'<link rel="preload" href="\.\./assets/(catalog|reading-links)\.json" as="fetch" crossorigin="">\n?', '', text)
+    text = re.sub(r'<!-- archive-start -->.*?<!-- archive-end -->\n?', '', text, flags=re.S)
+    def inline(name):
+        return (ROOT/'assets'/name).read_text(encoding='utf8').replace('</script', r'<\/script')
+    boot = ['<!-- archive-start -->', f"<script data-indexes='{versions}'>", inline('archive-start.js'), '</script>']
+    if route.startswith('library/'):
+        deps = ['catalog-search.mjs', 'reading-query.mjs', 'search-intent.mjs', 'reading-links.js',
+                'citations.mjs?v=20261222-copy', 'reading-basket.mjs', 'workspace.mjs', 'research-exports.mjs']
+        boot.extend(f'<link rel="modulepreload" href="../assets/{name}">' for name in deps)
+        # Keep the original asset URL as the base for imports and generated links.
+        pattern = r'<script (?:data-)?src="(\.\./assets/catalog\.js[^"]*)">.*?</script>'
+        text, count = re.subn(pattern, lambda m: f'<script data-src="{m[1]}">\n'+inline('catalog.js')+'</script>', text, flags=re.S)
+        if count != 1:
+            raise ValueError('Missing catalog script on '+route)
+    boot.append('<!-- archive-end -->')
+    marker = '<meta charset="utf-8">\n'
+    if marker not in text:
+        raise ValueError('Missing charset on '+route)
+    return text.replace(marker, marker+'\n'.join(boot)+'\n', 1)
+
+
 def prepare(docs):
+    versions = prepare_indexes(docs)
     normalize_anchors(docs)
     groups = list(bundles(docs))
     themes = list(local_themes(docs))
@@ -252,6 +289,10 @@ def prepare(docs):
             files = [re.escape(prefix+'site_libs/'+file) for file in group]
             pattern = r'\s*'.join(r'<script defer(?: fetchpriority="low")? src="'+file+'"></script>' for file in files)
             text = re.sub(pattern, lambda m:m[0].split('src="')[0]+'src="'+prefix+'site_libs/'+name+'"></script>', text)
+        if route in ('library/index.html', 'library/record.html', 'research/reading-intake.html'):
+            text = archive_start(text, docs, versions, route)
+        if route in ('library/index.html', 'notes/index.html', 'publications/index.html'):
+            text = text.replace('<script src="../site_libs/quarto-listing/', '<script defer src="../site_libs/quarto-listing/')
         if text != before:
             path.write_bytes(text.encode('utf-8'))
     print(f'Prepared {len(pages)} public entry points')

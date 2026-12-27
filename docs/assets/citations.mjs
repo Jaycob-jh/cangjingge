@@ -37,7 +37,8 @@ const archive=Symbol.for('cangjingge.archive.'+new URL('catalog.json',import.met
 export function loadCatalog({archiveFirst=false}={}) {
   if (!globalThis[cache]) {
     const extra=additions();
-    globalThis[archive] = fetch(new URL('catalog.json', import.meta.url)).then(response => {
+    globalThis[archive] = globalThis[Symbol.for('cangjingge.indexes')]?.get(new URL('catalog.json', import.meta.url).href) ??
+  fetch(new URL('catalog.json', import.meta.url)).then(response => {
       if (!response.ok) throw Error('文献库暂时无法加载');
       return response.json();
     });

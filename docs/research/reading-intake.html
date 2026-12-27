@@ -2,6 +2,63 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
 
 <meta charset="utf-8">
+<!-- archive-start -->
+<script data-indexes='{"catalog.json":"1c307031539f85d8","reading-links.json":"ac2f037a15f46b56"}'>
+// Start the two public indexes before stylesheets or module graphs can block.
+// Normal visits read each JSON once. Only race a second, compressed path on
+// failure or a gap in *progress*, never just because a large transfer is slow.
+(() => {
+  const files = JSON.parse(document.currentScript.dataset.indexes);
+  const pending = globalThis[Symbol.for('cangjingge.indexes')] = new Map();
+  for (const [name, version] of Object.entries(files)) {
+    const url = new URL('../assets/' + name, document.baseURI);
+    const backup = new URL(url.href.replace(/\.json$/, '.bin') + '?v=' + version);
+    const controller = new AbortController();
+    let alarm, startBackup;
+    const stalled = new Promise(resolve => { startBackup = resolve; });
+    function progress() {
+      if (typeof DecompressionStream !== 'function' || !Promise.any) return;
+      clearTimeout(alarm);
+      alarm = setTimeout(startBackup, 2300);
+    }
+    async function read(packed) {
+      const response = await fetch(packed ? backup : url, {
+        signal:controller.signal, priority:'high'
+      });
+      if (!response.ok) throw Error(name + ' HTTP ' + response.status);
+      let data;
+      if (packed) {
+        const stream = response.body.pipeThrough(new DecompressionStream('gzip'));
+        data = await new Response(stream).json();
+      } else if (response.body && typeof TransformStream === 'function') {
+        const stream = response.body.pipeThrough(new TransformStream({
+          transform(chunk, dest) { progress(); dest.enqueue(chunk); }
+        }));
+        data = await new Response(stream).json();
+      } else {
+        data = await response.json();
+      }
+      if (name === 'catalog.json'
+          ? !Array.isArray(data?.records) || !Array.isArray(data.topics)
+          : !data?.records || Array.isArray(data.records)) throw Error(name);
+      return data;
+    }
+    const primary = read(false);
+    let result = primary;
+    if (typeof DecompressionStream === 'function' && Promise.any) {
+      progress();
+      primary.catch(startBackup);
+      result = Promise.any([primary, stalled.then(() => read(true))])
+        .finally(() => { clearTimeout(alarm); controller.abort(); });
+    }
+    // A request can fail before its consuming module has finished downloading.
+    result.catch(() => pending.delete(url.href));
+    pending.set(url.href, result);
+  }
+})();
+
+</script>
+<!-- archive-end -->
 <meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
@@ -81,8 +138,6 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:description" content="神经调控与脑连接组学文献、论文笔记与研究专题。">
 <meta property="og:site_name" content="藏经阁 Cangjingge">
 <link rel="alternate" type="application/rss+xml" title="藏经阁 · RSS" href="../rss.xml">
-<link rel="preload" href="../assets/catalog.json" as="fetch" crossorigin="">
-<link rel="preload" href="../assets/reading-links.json" as="fetch" crossorigin="">
 <link rel="preload" href="../assets/tpbm-studies.json" as="fetch" crossorigin="">
 <link rel="modulepreload" href="../assets/language.mjs?v=20261223-bilingual">
 <link rel="modulepreload" href="../assets/parameter-labels.mjs">

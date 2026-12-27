@@ -58,9 +58,21 @@ let library,index,archive,loading,active,options;
 async function load(){
   if(loading||archive&&index)return loading;
   loading=Promise.allSettled([
-    loadCatalog().then(d=>{library=d.records;index=buildSearchIndex(library)}),
-    fetch(url('assets/discovery.json')).then(r=>r.json()).then(d=>archive=d)
-  ]).then(()=>{loading=null;if(dialog.open)render()});
+    loadCatalog({archiveFirst:true}).then(d=>{
+      library=d.records;index=buildSearchIndex(library);
+      if(dialog.open)refresh();
+      loadCatalog().then(full=>{
+        if(full.records.length===library.length)return;
+        const extras=full.records.filter(r=>r.onlineOnly);
+        for(const [id,item] of buildSearchIndex(extras))index.set(id,item);
+        library=full.records;
+        if(dialog.open)refresh();
+      }).catch(()=>{});
+    }),
+    fetch(url('assets/discovery.json')).then(r=>r.json()).then(d=>{
+      archive=d;if(dialog.open)refresh();
+    })
+  ]).then(()=>{loading=null;if(dialog.open)refresh()});
 }
 function highlight(n){
   if(!options.length)return;
@@ -78,7 +90,12 @@ function execute(i){
     document.querySelector('#experiment-plan').dispatchEvent(new Event('activate'));
   }else location.href=url(action);
 }
-function render(){
+// Retain the keyboard selection when a second source finishes in the background.
+function refresh(){
+  const selected=options?.[active];
+  render(selected);
+}
+function render(selected){
   const q=fold(input.value.trim()),words=q.split(/\s+/),match=s=>words.every(w=>fold(s).includes(w));
   options=[];list.replaceChildren();input.removeAttribute('aria-activedescendant');
   const add=(kind,title,action)=>options.push([kind,stripHtml(title),action]);
@@ -116,7 +133,9 @@ function render(){
     const b=el('button');b.id='cmd-'+i;b.role='option';b.tabIndex=-1;
     b.append(el('small',kind),el('span',name));b.onclick=()=>execute(i);list.append(b);
   });
-  highlight(0);
+  const same=selected ? options.findIndex(([,name,action])=>
+    selected[1]===name && (selected[2]===action || typeof action==='function')) : -1;
+  highlight(Math.max(0,same));
 }
 function open(){
   if(document.querySelector('dialog[open]'))return;

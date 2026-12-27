@@ -22,17 +22,17 @@
       }},'');
     },true);
   }
-  const scriptURL = document.currentScript.src;
+  const scriptURL = document.currentScript.src ||
+    new URL(document.currentScript.dataset.src, document.baseURI).href;
   try {
-    const controlsModule = browser ? import(new URL('query-controls.mjs',scriptURL)) : {};
     const catalogModule = import(new URL('citations.mjs?v=20261222-copy', scriptURL));
     const readingModule = import(new URL('reading-links.js', scriptURL));
     const basketModule = import(new URL('reading-basket.mjs', scriptURL));
     const searchModule = import(new URL('catalog-search.mjs', scriptURL));
     const [initialCatalog, reading, {citationTools, recordStage, recordStageLabel}, {renderReadingLinks},
-      {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery, structured}, {basketButton}, {parameterMatches}] = await Promise.all([
-      catalogModule.then(module => module.loadCatalog({archiveFirst:!!browser})), readingModule.then(module => module.readingIndex),
-      catalogModule, readingModule, searchModule, basketModule, controlsModule
+      {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery, structured}, {basketButton}] = await Promise.all([
+      catalogModule.then(module => module.loadCatalog({archiveFirst:true})), readingModule.then(module => module.readingIndex),
+      catalogModule, readingModule, searchModule, basketModule
     ]);
     let catalog=initialCatalog;
     const hasNote = r => reading.records[r.id]?.some(item => item.kind === 'note');
@@ -97,7 +97,13 @@
     };
     if (detail) {
       const recordId = new URLSearchParams(location.search).get("id") || location.hash.slice(1);
-      const record = catalog.records.find(r => r.id === recordId || r.aliases?.includes(recordId));
+      const findRecord = r => r.id === recordId || r.aliases?.includes(recordId);
+      let record = catalog.records.find(findRecord);
+      // Only a record missing from the static archive needs the live feed.
+      if (!record) {
+        catalog = await (await catalogModule).loadCatalog();
+        record = catalog.records.find(findRecord);
+      }
       detail.replaceChildren();
       if (!record) {
         detail.append(node("p", "找不到这篇文献，请返回文献库搜索。"));
@@ -117,8 +123,10 @@
       }
       if(paths.childElementCount)detail.append(paths);
       const citations=citationTools(record);
-      const {paperButton}=await import(new URL('meeting.mjs',scriptURL));
-      citations.append(basketButton(record),paperButton(record));
+      citations.append(basketButton(record));
+      import(new URL('meeting.mjs',scriptURL))
+        .then(({paperButton}) => citations.append(paperButton(record)))
+        .catch(() => console.warn('Meeting notes unavailable'));
       detail.append(citations);
       if (record.doi) detail.append(link("DOI: " + record.doi, doiUrl(record.doi)));
       const pmid = record.pmid || extractPubmedIds(record.url)[0];
@@ -277,7 +285,24 @@
       }
     }
     describeCatalog();
-    const topicCount = id => catalog.records.filter(r => hasTopic(r, id)).length;
+    // Count once per catalogue, including implied ancestors, even for multi-tagged records.
+    const counts = new Map();
+    function addCounts(records) {
+      for (const row of records) {
+        const keys = new Set();
+        for (const topic of row.topics) {
+          let key = topic;
+          while (key) {
+            keys.add(key);
+            if (!key.includes('.')) break;
+            key = key.slice(0, key.lastIndexOf('.'));
+          }
+        }
+        for (const key of keys) counts.set(key, (counts.get(key) || 0) + 1);
+      }
+    }
+    addCounts(catalog.records);
+    const topicCount = id => counts.get(id) || 0;
     const collectionTopics = new Set(["cuilab"]);
     for (const t of catalog.topics.filter(t => !t.parent)) {
       const target = collectionTopics.has(t.id) ? "collection" : "topic";
@@ -326,7 +351,7 @@
       const item=items.find(it=>it.kind==='parameters');
       if(item)parameterIds.set(id,new URL(item.href,scriptURL).searchParams.get('f_paper'));
     }
-    let requestNo=0;
+    let requestNo=0, typing;
     const grid=browser.querySelector('.zk-catalog-controls');
     const shortcuts=browser.querySelector('.zk-shortcuts');
     const help=browser.querySelector('.catalog-help');
@@ -438,6 +463,7 @@
       entry.text += ' ' + labels.join(' ').normalize('NFKC').toLowerCase();
     }
     const render = async ({focusResult = false, focusFilter = false, focusQuery = false} = {}) => {
+      clearTimeout(typing);
       updateToggle();
       updatePublicSearch(get('query').value);
       const keywords=get('query').value.trim();
@@ -462,7 +488,8 @@
       }
       const current=++requestNo;
       const raw=get('query').value.trim();
-      const parameterQuery=structured(raw)&&parameterMatches(raw);
+      const parameterQuery=structured(raw) && import(new URL('query-controls.mjs',scriptURL))
+        .then(({parameterMatches}) => parameterMatches(raw));
       let matched;
       if(parameterQuery){
         const english=document.documentElement.dataset.ui==='en';
@@ -554,10 +581,23 @@
       if (focusQuery) get("query").focus();
     };
     for (const id of controls) get(id).addEventListener(id === "query" ? "input" : "change", event => {
-      if(event.isComposing)return;
+      if (id === 'query') {
+        ++requestNo;
+        clearTimeout(typing);
+        if (event.isComposing) return;
+        page = 1;
+        typing = setTimeout(render, 90);
+        return;
+      }
       page = 1;
       if (id === "topic") { get("subtopic").value = ""; subtopics(); }
       render();
+    });
+    // IMEs may commit without a final non-composing input event.
+    get("query").addEventListener("compositionend", () => {
+      page = 1;
+      clearTimeout(typing);
+      typing = setTimeout(render, 90);
     });
     previousButtons.forEach(button => button.addEventListener("click", () => { page--; render({focusResult: true}); }));
     nextButtons.forEach(button => button.addEventListener("click", () => { page++; render({focusResult: true}); }));
@@ -585,6 +625,7 @@
       if(full.records.length===catalog.records.length)return false;
       const extras=full.records.filter(r=>r.onlineOnly);
       for(const [id,entry] of buildSearchIndex(extras))searchable.set(id,entry);
+      addCounts(extras);
       catalog=full;
       describeCatalog();
       for(const id of ['topic','collection'])for(const option of get(id).options){
