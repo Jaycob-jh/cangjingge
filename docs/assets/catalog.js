@@ -24,14 +24,15 @@
   }
   const scriptURL = document.currentScript.src;
   try {
+    const controlsModule = browser ? import(new URL('query-controls.mjs',scriptURL)) : {};
     const catalogModule = import(new URL('citations.mjs?v=20261222-copy', scriptURL));
     const readingModule = import(new URL('reading-links.js', scriptURL));
     const basketModule = import(new URL('reading-basket.mjs', scriptURL));
     const searchModule = import(new URL('catalog-search.mjs', scriptURL));
     const [initialCatalog, reading, {citationTools, recordStage, recordStageLabel}, {renderReadingLinks},
-      {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery, structured}, {basketButton}] = await Promise.all([
+      {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery, structured}, {basketButton}, {parameterMatches}] = await Promise.all([
       catalogModule.then(module => module.loadCatalog({archiveFirst:!!browser})), readingModule.then(module => module.readingIndex),
-      catalogModule, readingModule, searchModule, basketModule
+      catalogModule, readingModule, searchModule, basketModule, controlsModule
     ]);
     let catalog=initialCatalog;
     const hasNote = r => reading.records[r.id]?.some(item => item.kind === 'note');
@@ -319,7 +320,6 @@
     actions.className='catalog-saved-actions';
     actions.append(saveControl('library',()=>get('query').value),...savedSearchList());
     get('count').after(actions);
-    const {parameterMatches}=await import(new URL('query-controls.mjs',scriptURL));
     const parameterIds=new Map();
     for(const [id,items] of Object.entries(reading.records)){
       const item=items.find(it=>it.kind==='parameters');
@@ -477,10 +477,12 @@
         }
         if(current!==requestNo)return;
       }
+      const {topic,subtopic,collection,stage:progressFilter,usage}=Object.fromEntries(
+        ['topic','subtopic','collection','stage','usage'].map(id=>[id,get(id).value]));
       let rows = catalog.records.filter(r =>
         (matched ? matched.has(parameterIds.get(r.id)||String(r.pmid)) : matchesQuery(searchable.get(r.id), parsedQuery)) &&
-        hasTopic(r, get("topic").value) && hasTopic(r, get("subtopic").value) && hasTopic(r, get("collection").value) &&
-        (!get("stage").value || stage(r) === get("stage").value) && matchUsage(r, get("usage").value));
+        hasTopic(r, topic) && hasTopic(r, subtopic) && hasTopic(r, collection) &&
+        (!progressFilter || stage(r) === progressFilter) && matchUsage(r, usage));
       drawYears(rows);
       if(yearField.value)rows=rows.filter(r=>String(r.year)===yearField.value);
       if (get("sort").value === "title") {
@@ -550,7 +552,8 @@
       }
       if (focusQuery) get("query").focus();
     };
-    for (const id of controls) get(id).addEventListener(id === "query" ? "input" : "change", () => {
+    for (const id of controls) get(id).addEventListener(id === "query" ? "input" : "change", event => {
+      if(event.isComposing)return;
       page = 1;
       if (id === "topic") { get("subtopic").value = ""; subtopics(); }
       render();

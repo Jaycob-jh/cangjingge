@@ -1,4 +1,7 @@
-import {translations,description,studyText,loadEnglish} from './parameter-labels.mjs';
+import * as labelsModule from './parameter-labels.mjs';
+const {translations,description,studyText,loadEnglish}=labelsModule;
+// A prior cached version of parameter-labels only supports a single request.
+const dictionary=labelsModule.dictionary??(primary=>primary());
 // Chinese UI text | English UI text
 const labels=new Map(`改良 MDS-UPDRS-III|Modified MDS-UPDRS-III
 旷场跨格、中央停留、静止与直立|Open-field crossings, center time, immobility & rearing
@@ -1548,9 +1551,9 @@ function english(text,el){
 // Record the text we wrote. If a component re-renders, its new value takes precedence.
 function localize(node,field=''){
   const el=field?node:node.parentElement;
-  if(!el||el.closest(excluded))return;
+  if(!el)return;
   const value=field?el.getAttribute(field):node.data;
-  if(!value?.trim())return;
+  if(!value?.trim()||el.closest(excluded))return;
   const record=originals.get(node);
   const prev=record?.[field];
   const source=prev?.written===value?prev.source:value;
@@ -1601,7 +1604,13 @@ const observer=new MutationObserver(records=>{
   for(const record of records){
     if(record.type==='childList'){
       for(const node of record.addedNodes)if(node.isConnected&&eligible(node))apply(node);
-    }else if(eligible(record.target))localize(record.target,record.attributeName||'');
+    }else{
+      const field=record.attributeName||'';
+      const previous=originals.get(record.target)?.[field];
+      const value=field?record.target.getAttribute(field):record.target.data;
+      if(previous&&previous.written===value)continue;
+      if(eligible(record.target))localize(record.target,field);
+    }
   }
 });
 let revision=0;
@@ -1631,16 +1640,16 @@ async function change(next){
     }
   }
   if(next==='en'&&page==='notes/daily.html'){
-    try{evidenceLabels=(await import('./digest-english.mjs')).evidenceLabels}
+    try{evidenceLabels=(await dictionary(()=>import('./digest-english.mjs'),()=>import('./digest-english.mjs?retry=1'))).evidenceLabels}
     catch(error){console.warn('English digest unavailable',error)}
     if(request!==revision)return;
   }
   if(next==='en'&&guide){
-    try{guideLabels=(await import('./topic-english.mjs')).topicEnglish}
+    try{guideLabels=(await dictionary(()=>import('./topic-english.mjs'),()=>import('./topic-english.mjs?retry=1'))).topicEnglish}
     catch(error){console.warn('Topic translation unavailable',error)}
     if(request!==revision)return;
   }
-  if(next==='en'&&!guide&&/^(library\/(tpbm\/|record)|research\/)/.test(page)){
+  if(next==='en'&&(/^(?:library\/(?:tpbm\/|record)|research\/(?:ask|tpbm-parameters|tpbm-compare)\.html)/.test(page))){
     try{await loadEnglish()}catch(error){console.warn('English study text unavailable',error)}
     if(request!==revision)return;
   }
@@ -1656,7 +1665,10 @@ async function change(next){
   const paperTitle=page==='library/record.html'?document.querySelector('#catalog-record')?.dataset.paperTitle:'';
   document.title=en?(home?'Neuromodulation Library · Cangjingge':(paperTitle||guideLabels?.get(title)||labels.get(title)||title)+' · Cangjingge'):(paperTitle?paperTitle+' – 藏经阁 Cangjingge':originalTitle);
   for(const button of switcher.children)button.setAttribute('aria-pressed',String(button.lang===lang));
-  document.querySelectorAll(chrome+(landing?',main,.zk-team-page':'')).forEach(apply);
+  const roots=chrome+(landing?',main,.zk-team-page':'');
+  for(const root of document.querySelectorAll(roots)){
+    if(!root.parentElement?.closest(roots))apply(root);
+  }
   if(!landing){
     document.querySelector('main')?.setAttribute('lang',sourceLang);
   }

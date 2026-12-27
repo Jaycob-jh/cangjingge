@@ -3,7 +3,7 @@ import {siteLabels,methodLabels} from './research-map.mjs';
 import {temperatureLabel,groupLabel,fieldLabel,enumLabel,locationText,names,formattedValue} from './parameter-labels.mjs';
 import {fields,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261212';
 import {heatLabels,thermal,heatKeys} from './search-intent.mjs';
-import {courseValue,composeCourseIndex,sourceURL} from './tpbm-course.mjs?v=20261202-field-links';
+import {courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-field-links';
 import {scopeOptions} from './parameter-scope.mjs?v=20261202-wavelength';
 import {copyTable,comparisonCsv,comparisonMarkdown,downloadFile} from './research-exports.mjs';
 const en=()=>globalThis.document?.documentElement.dataset.ui==='en';
@@ -104,8 +104,8 @@ export function parameterStudies(rows){
  }
  return [...byPaper.values()];
 }
-export async function fallbackStudies(keys){
+export async function fallbackStudies(keys,index){
  if(!keys.length)return [];
- const [base,course]=await Promise.all(['tpbm-parameters','tpbm-course-arms'].map(async k=>(await fetch(new URL(k+'.json',import.meta.url))).json()));
- return parameterStudies(restoreParameterRows(composeCourseIndex(base,course),keys));
+ if(!index)index=(await (await import('./search-data.mjs?v=20261227-latency')).loadSearchData()).index;
+ return parameterStudies(restoreParameterRows(index,keys));
 }

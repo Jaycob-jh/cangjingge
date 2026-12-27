@@ -1,6 +1,23 @@
 let descriptions=new Map(), studies={}, loading;
+// A delayed translation must not block ordinary paper and arm retrieval.
+// Keep the original request eligible if the alternate URL fails.
+export function dictionary(primary,backup){
+ if(typeof window==='undefined'||!Promise.any)return primary();
+ let timer,start;
+ const alternate=new Promise(resolve=>{start=()=>{
+   clearTimeout(timer);
+   if(!started){started=true;resolve(backup())}
+ }});
+ let started=false;
+ timer=setTimeout(start,4500);
+ const first=primary().catch(error=>{start();throw error});
+ return Promise.any([first,alternate]).finally(()=>clearTimeout(timer));
+}
 export function loadEnglish(){
- return loading??=Promise.all([import('./parameter-english.mjs'),import('./study-english.mjs')])
+ return loading??=Promise.all([
+   dictionary(()=>import('./parameter-english.mjs'),()=>import('./parameter-english.mjs?retry=1')),
+   dictionary(()=>import('./study-english.mjs'),()=>import('./study-english.mjs?retry=1'))
+ ])
    .then(([params,cards])=>{descriptions=new Map([...params.descriptions,...cards.sourceEnglish]);studies=cards.studyEnglish})
    .catch(error=>{loading=null;throw error});
 }
@@ -13,9 +30,8 @@ export function studyMatches(id,q){
  return isEnglish()&&!!studies[id]?.[1].some(s=>s.toLowerCase().includes(q));
 }
 if(typeof window==='undefined')await loadEnglish();
-else if(/\/(?:library\/(?:tpbm\/|record)|research\/)/.test(location.pathname)){
- try{if(localStorage.getItem('cangjingge-ui-language')==='en')await loadEnglish()}catch{}
-}
+// In browsers language.mjs requests the dictionaries on the pages that
+// actually display study text. Never block the entire static module graph.
 // Presentation only. Keep original values, group keys and citations in the index.
 export const isEnglish=()=>globalThis.document?.documentElement?.dataset?.ui==='en';
 export const names={

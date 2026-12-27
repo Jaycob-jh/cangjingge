@@ -10,11 +10,19 @@
   const button = (label, action, cls='') => {const b=node('button',label,cls);b.type='button';b.addEventListener('click',action);return b;};
   const link = (label,url) => {const a=node('a',label);a.href=url;return a;};
   const urlFor = s => s.parameterRows?new URL('research/tpbm-parameters.html?filters=1&f_paper='+encodeURIComponent(s.parameterRows[0].paper.id),base).href:new URL(`library/tpbm/${s.id}.html`,base).href;
-  fetch(new URL('tpbm-studies.json',scriptURL)).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(async data=>{
-    const {description,studyMatches,studyText}=await import(new URL('parameter-labels.mjs',scriptURL));
-    const {comparisonExports}=await import(new URL('research-exports.mjs',scriptURL));
-    const {basketButton}=await import(new URL('reading-basket.mjs',scriptURL));
-    const {studyFlags}=await import(new URL('research-map.mjs',scriptURL));
+  const armKeys=new URLSearchParams(location.search).getAll('arm');
+  // An arm link needs both the full studies and their exact source rows.
+  // The compressed snapshot already contains both. Ordinary visits stay smaller.
+  const packet=armKeys.length
+    ? import(new URL('search-data.mjs?v=20261227-latency',scriptURL)).then(m=>m.loadSearchData())
+    : fetch(new URL('tpbm-studies.json',scriptURL)).then(async r=>{
+       if(!r.ok)throw new Error('HTTP '+r.status);
+       return {studies:await r.json()};
+      });
+  Promise.all([packet,...['parameter-labels.mjs','research-exports.mjs','reading-basket.mjs','research-map.mjs']
+    .map(name=>import(new URL(name,scriptURL))),
+    armKeys.length?import(new URL('match-detail.mjs',scriptURL)):null
+  ]).then(async ([{studies:data,index},{description,studyMatches,studyText},{comparisonExports},{basketButton},{studyFlags},detail])=>{
     function methodBadges(s){
       const wrap=node('div',undefined,'study-flags');
       for(const flag of flagMap.get(s)){
@@ -33,10 +41,9 @@
     const studies=data.studies.map(s=>({...s,wavelengths:s.wavelengths.map(String),
       measures:s.measures.map(canonical),mode_filter:canonical(s.mode_filter)})), byid=new Map(studies.map(s=>[s.id,s]));
     const flagMap=new Map(studies.map(s=>[s,studyFlags(s)]));
-    const armKeys=new URLSearchParams(location.search).getAll('arm');
     if(armKeys.length){
-      const {fallbackStudies,parameterStudies}=await import(new URL('match-detail.mjs',scriptURL));
-      const rows=(await fallbackStudies(armKeys)).flatMap(s=>s.parameterRows);
+      const {fallbackStudies,parameterStudies}=detail;
+      const rows=(await fallbackStudies(armKeys,index)).flatMap(s=>s.parameterRows);
       rebuildParameters=()=>{for(const s of parameterStudies(rows)){byid.set(s.id,s);flagMap.set(s,[]);}};
       rebuildParameters();
     }
@@ -49,7 +56,10 @@
     readURL(true);syncURL();root.replaceChildren();root.setAttribute('aria-busy','false');
     const filters=node('form',undefined,'tp-filters');filters.setAttribute('role','search');filters.addEventListener('submit',e=>e.preventDefault());
     const inputs={};
-    const field=(key,title,options)=>{const lab=node('label',title);let input;if(options){input=node('select');input.replaceChildren(new Option('全部',''),...Array.from(new Map(options),([v,t])=>new Option(t,v)));}else{input=node('input');input.type='search';input.placeholder='作者、题名、DOI、参数或结果';}input.name=key;input.value=state[key];input.addEventListener(options?'change':'input',()=>{state[key]=input.value;syncURL();renderCards();});inputs[key]=input;lab.append(input);filters.append(lab);};
+    const field=(key,title,options)=>{const lab=node('label',title);let input;if(options){input=node('select');input.replaceChildren(new Option('全部',''),...Array.from(new Map(options),([v,t])=>new Option(t,v)));}else{input=node('input');input.type='search';input.placeholder='作者、题名、DOI、参数或结果';}input.name=key;input.value=state[key];input.addEventListener(options?'change':'input',event=>{
+        if(event.isComposing)return;
+        state[key]=input.value;syncURL();renderCards();
+      });inputs[key]=input;lab.append(input);filters.append(lab);};
     const opts=key=>[...new Set(studies.flatMap(s=>Array.isArray(s[key])?s[key]:[s[key]]))].sort((a,b)=>String(a).localeCompare(String(b),'zh-CN',{numeric:true})).map(x=>[x,x]);
     field('q','搜索研究');field('question','研究问题',questionOptions);field('kind','研究类型',opts('kind'));field('wave','波长（nm）',opts('wavelengths'));field('measure','观察指标',opts('measures'));field('mode','出光方式',opts('mode_filter'));
     field('method','方法记录',[
