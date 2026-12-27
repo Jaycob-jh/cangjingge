@@ -1,4 +1,4 @@
-// A static bibliography: no account data, PDFs, dependencies or remote service.
+// Static catalogue with an optional public bibliography feed.
 (async () => {
   const browser = document.getElementById("catalog-browser");
   const detail = document.getElementById("catalog-record");
@@ -91,7 +91,7 @@
       detail.dataset.paperTitle = record.title;
       document.querySelector("h1").textContent = record.title;
       document.title = record.title + (document.documentElement.dataset.ui === "en" ? " · Cangjingge" : " – 藏经阁 Cangjingge");
-      detail.append(node("p", record.authors.join("; ") || "作者信息整理中"), node("p", citation(record)));
+      if(!record.onlineOnly)detail.append(node("p", record.authors.join("; ") || "作者信息整理中"), node("p", citation(record)));
       const entries=reading.records[record.id]||[];
       const paths=node('nav',undefined,'record-paths');
       paths.setAttribute('aria-label','这篇论文的研究资料');
@@ -487,7 +487,8 @@
         const card = node("article", undefined, "zk-catalog-card");
         const heading = node("h3");
         heading.append(link(r.title, r.curated_path || "record.html?id=" + encodeURIComponent(r.id)));
-        card.append(heading, node("p", r.authors.slice(0, 4).join("; ") + (r.authors.length > 4 ? " et al." : ""), "zk-catalog-authors"), node("p", citation(r), "zk-catalog-meta"));
+        if(r.onlineOnly)card.append(heading);
+        else card.append(heading, node("p", r.authors.slice(0, 4).join("; ") + (r.authors.length > 4 ? " et al." : ""), "zk-catalog-authors"), node("p", citation(r), "zk-catalog-meta"));
         const footer = node("div", undefined, "zk-catalog-meta");
         footer.append(node("span", [typeName(r.type), progress(r)].filter(Boolean).join(' · ')));
         if (r.doi) footer.append(link(r.doi, doiUrl(r.doi)));

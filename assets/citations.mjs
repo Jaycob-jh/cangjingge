@@ -1,11 +1,45 @@
 // Keep one in-flight request even if a cached page imports a prior module URL.
 const cache = Symbol.for('cangjingge.catalog.'+new URL('catalog.json',import.meta.url));
+// The static directory remains authoritative and works without the live feed.
+const additionsURL='https://cangjingge-wechat-index.jaycob6677.chatgpt.site/papers';
+const titleKey=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+export function mergePapers(base, extra) {
+  if(!Array.isArray(extra)||!extra.length)return base;
+  const ids=new Set(base.records.flatMap(r=>[r.id,...(r.aliases||[])]));
+  const dois=new Set(base.records.map(r=>(r.doi||'').toLowerCase()));
+  const titles=new Set(base.records.map(r=>titleKey(r.title)));
+  const known=new Set(base.topics.map(t=>t.id)), added=[];
+  for(const r of extra){
+    if(!r||typeof r.title!=='string'||!r.title.trim()||r.title.length>1200||/[<>]/.test(r.title)||
+       typeof r.doi!=='string'||!/^10\.\d{4,9}\/[-._;()/:a-z0-9]{1,200}$/.test(r.doi)||
+       typeof r.id!=='string'||!/^paper-[a-f0-9]{16}$/.test(r.id)||
+       !Array.isArray(r.topics)||!r.topics.includes('02')||
+       !r.topics.every(t=>known.has(t)&&(!t.includes('.')||r.topics.includes(t.slice(0,2)))))continue;
+    const name=titleKey(r.title);
+    if(!name||ids.has(r.id)||dois.has(r.doi)||titles.has(name))continue;
+    ids.add(r.id);dois.add(r.doi);titles.add(name);
+    added.push({id:r.id,title:r.title,doi:r.doi,topics:r.topics,authors:[],type:'',year:null,
+      journal:'',reading_status:'已编目',url:'https://doi.org/'+r.doi,onlineOnly:true});
+  }
+  return added.length?{...base,records:[...added,...base.records]}:base;
+}
+async function additions(){
+  if(typeof window==='undefined')return [];
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),4000);
+  try{
+    const res=await fetch(additionsURL,{credentials:'omit',referrerPolicy:'no-referrer',
+      cache:'no-store',redirect:'error',signal:controller.signal});
+    return res.ok?await res.json():[];
+  }catch{return []}
+  finally{clearTimeout(timer)}
+}
 export function loadCatalog() {
   if (!globalThis[cache]) {
+    const extra=additions();
     globalThis[cache] = fetch(new URL('catalog.json', import.meta.url)).then(response => {
       if (!response.ok) throw Error('文献库暂时无法加载');
       return response.json();
-    }).catch(error => { globalThis[cache] = undefined; throw error; });
+    }).then(async base=>mergePapers(base,await extra)).catch(error => { globalThis[cache] = undefined; throw error; });
   }
   return globalThis[cache];
 }
