@@ -19,11 +19,11 @@ async function check(browser,width){
  const go=async url=>{
    files.length=0;
    await p.goto(base+url,{waitUntil:'commit'});
-   await p.waitForFunction(()=>document.documentElement.dataset.ui==='en');
+   await p.waitForFunction(()=>document.documentElement?.dataset.ui==='en');
  };
  const toggle=async lang=>{
    await p.locator('.lang-switch [lang='+lang+']').click();
-   await p.waitForFunction(l=>document.documentElement.dataset.ui===l,lang);
+   await p.waitForFunction(l=>document.documentElement?.dataset.ui===l,lang);
  };
  const fit=async()=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  try{

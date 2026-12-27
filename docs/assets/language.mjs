@@ -1410,6 +1410,17 @@ const detailLabels=new Map([
 const page=location.pathname.slice(root.pathname.length).replace(/index\.html$/,'');
 const dailyPage=page==='notes/daily.html';
 const questionList=page==='notes/questions.html';
+const articleContents=new Map([
+  ["把研究放在一起看", "Comparing the studies"],
+  ["做实验时看什么", "Design considerations"],
+  ["相关研究", "Related studies"],
+  ["对实验设计有什么用", "Implications for study design"],
+  ["Tsai · 2020：诱发后一小时的发作评分能说明什么？", "Tsai · 2020: What do seizure scores in the first hour after induction tell us?"],
+  ["You · 2025：放电减少，行为发作也会减少吗？", "You · 2025: Do fewer discharges mean fewer behavioral seizures?"],
+  ["Dos Santos Cardoso · 2025：照光期间发作较少，停光后还会维持吗？", "Dos Santos Cardoso · 2025: Does the reduction in seizures persist after illumination ends?"],
+  ["Pires de Sousa · 2016：照光后 6 小时的机械痛阈还有变化吗？", "Pires de Sousa · 2016: Is the mechanical pain threshold still altered at 6 hours?"],
+  ["Wang · 2026：照光后再诱发疼痛，观察窗从何时算起？", "Wang · 2026: When does observation begin if pain is induced after illumination?"]
+]);
 const deep=/^(?:notes\/issues\/2026-12-27-parkinson-motor-markers|research\/questions\/(?:seizure-endpoints|pain-response-timing))\.html$/.test(page);
 const guide=questionList||/^research\/(?:$|(?:topic-[^/]+|history[^/]*|personalized-networks|tpbm|eeg-cognition|tpbm-questions)\.html$)/.test(page);
 let guideLabels,evidenceLabels;
@@ -1530,6 +1541,7 @@ if(noteSort){
 function english(text,el){
   if(text==='该页面内容')return 'On this page';
   if(detailLabels.has(text))return detailLabels.get(text);
+  if(deep&&el.closest('#TOC')&&articleContents.has(text))return articleContents.get(text);
   if(deep&&el.matches('.date'))return text.replace(/(\d+)年(\d+)月(\d+)日/,'$1-$2-$3');
   if(el.matches('[data-flag]')&&text.includes(' · ')){
     const i=text.indexOf(' · ');
@@ -1841,7 +1853,7 @@ if(deep){
    back.href=new URL(page.startsWith('notes/')?'notes/questions.html':'research/tpbm-questions.html',root);
    back.textContent='Back to questions';intro.append(back);lead.after(intro);
    document.addEventListener('cangjingge:language',()=>{intro.hidden=lang!=='en'});
-   for(const item of document.querySelectorAll('main>ol,main>section,#TOC a.nav-link[href*="%"]')){
+   for(const item of document.querySelectorAll('main>ol,main>section')){
      item.dataset.langOriginal='zh';item.lang='zh';
    }
  }

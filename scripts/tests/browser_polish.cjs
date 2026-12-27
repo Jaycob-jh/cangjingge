@@ -7,6 +7,7 @@ const failures=[];let checks=0,responses=0;
 async function run(browser,width){
  const mobile=width===375,p=await browser.newPage({viewport:{width,height:mobile?812:800},isMobile:mobile,hasTouch:mobile});
  p.setDefaultTimeout(8000);
+ p.setDefaultNavigationTimeout(40000);
  let here;
  const check=(v,...why)=>{checks++;if(!v){failures.push([width,here,...why]);console.error('FAIL',width,here,...why)}};
  p.on('response',r=>{responses++;if(r.status()>=400)check(false,r.status(),r.url())});
@@ -107,6 +108,7 @@ async function run(browser,width){
    check(['hidden','clip'].includes(style[0])&&style[1]==='ellipsis'&&style[2]>=2.74&&style[3]==='none','spacing',style);
   }
   if(here.includes('compare.html')){
+   await p.waitForFunction(()=>document.querySelector('#compare-filter-question')?.options.length>1);
    for(const l of ['zh','en','zh','en']){
     await toggle(l);
     const opts=await p.locator('.tp-filters select').evaluateAll(s=>s.map(el=>Array.from(el.options,o=>o.text)));
@@ -140,7 +142,11 @@ async function run(browser,width){
    }
    check(await p.locator('main h2 a.anchorjs-link[href^="#"]').count()>0,'anchor');
   }
-  if(/\/issues\/|\/questions\//.test(here))check(await loc('.ui-reading-intro').isVisible(),'Chinese commentary notice');
+  if(/\/issues\/|\/questions\//.test(here)){
+   check(await loc('.ui-reading-intro').isVisible(),'Chinese commentary notice');
+   const toc=p.locator('#TOC .nav-link');
+   check(await toc.count()>0&&!/[\u4e00-\u9fff]/.test((await toc.allTextContents()).join('')),'English contents');
+  }
   if(here==='people/')check((await loc('.zk-pi-summary').innerText()).includes('Chenguang Zhao'),'PI');
   if(here.includes('field-updates'))check((await p.locator('.field-person').allTextContents()).join().includes('Xunbin Wei'),'PI romanization');
   if(here.includes('ask.html?'))check((await loc('main').textContent()).includes('Full text: Methods, Results & Figures'),'reading scope');
