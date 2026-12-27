@@ -1503,7 +1503,7 @@ function english(text,el){
     if(text==='按推荐日期读论文')return 'Browse papers by date';
   }
   if(text==='NEUROMODULATION')return 'RESEARCH COLLECTION';
-  if(text==='题名、DOI 或实验条件')return 'Title or DOI';
+  if(text==='题名、DOI 或实验条件')return 'Title, DOI or protocol';
   if(text==='题名、作者、期刊、年份、DOI、PMID 或文献 ID')return 'Title, author or DOI';
   if(text==='输入题名、DOI 或实验条件')return 'Title, DOI or protocol';
   if(text==='按研究问题浏览'&&page==='notes/')return ' Browse by question';

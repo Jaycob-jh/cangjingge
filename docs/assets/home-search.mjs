@@ -23,6 +23,59 @@ export function destination(raw) {
   return parsed.unknown.length ? 'ask' : 'params';
 }
 
+// Shared by the static build and standalone Quarto previews.
+const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+export function homeSections(data){
+  const highlights={
+    'https://doi.org/10.1002/cne.22207':['Light-treated mice had 35–45% more TH-positive cells in the substantia nigra pars compacta. The difference in the zona incerta–hypothalamus was not significant.','小鼠照光后，两个脑区的细胞计数变化一致吗？'],
+    'https://www.nature.com/articles/s41467-026-80528-2':['The study used a normative connectome and data from 1,247 people across 12 cohorts. It did not test whether stimulating the target improves memory.']
+  };
+  const pair=(tag,cn,en)=>'<'+tag+' data-pick-en="'+esc(en)+'">'+esc(cn)+'</'+tag+'>';
+  const picks=(data.picks||[]).map(p=>{
+    if(!/^https?:\/\//i.test(p.source)||!/^notes\/[\w-]+\.html[?#]/.test(p.href))throw Error('Unexpected highlight URL');
+    const [translation,short]=highlights[p.source]||[];
+    const suffix=' · '+p.date+' · ';
+    const topic=({'神经调控':'Neuromodulation','经颅光刺激':'tPBM','经颅磁刺激':'TMS','经颅电刺激':'tES','fMRI 脑网络':'fMRI'})[p.topic]||'Research';
+    return '<article>'+pair('small',(p.original?'最新领域动态':'最新推荐')+suffix,(p.original?'Latest field update':'Latest reading')+suffix)+
+      pair('span',p.topic,topic)+'<a href="'+esc(p.href)+'">'+pair('strong',short||p.title,p.original||p.title)+'</a>'+
+      pair('p',p.finding,translation||'CN · '+p.finding)+'<a href="'+esc(p.source)+'" data-pick-en="Source">原文</a></article>';
+  }).join('');
+  const issues=data.issues.map(i=>'<a href="notes/issues/'+encodeURIComponent(i.slug)+'.html"><time>'+esc(i.date)+'</time>'+esc(i.title)+'</a>').join('');
+  const count=(href,n,label)=>'<a href="'+href+'"><b>'+esc(n.toLocaleString('zh-CN'))+'</b> '+label+'</a>';
+  return {'latest-picks':picks,'home-recent':issues,'home-counts':count(routes.library,data.papers,'篇已归档')+
+    count(routes.params,data.parameters,'篇有参数')+count('research/tpbm-compare.html',data.studies,'篇可对比')};
+}
+async function activateFeed(){
+  const picks=document.getElementById('latest-picks');
+  if(!picks?.hasAttribute('data-built')){
+    const data=await (await fetch(new URL('home-feed.json',import.meta.url))).json();
+    for(const [id,markup] of Object.entries(homeSections(data)))document.getElementById(id).innerHTML=markup;
+  }
+  if(!picks)return;
+  const texts=[...picks.querySelectorAll('[data-pick-en]')].map(n=>[n,n.textContent,n.dataset.pickEn]);
+  const english=()=>document.documentElement.dataset.ui==='en';
+  const buttons=[...picks.querySelectorAll('article')].map(article=>{
+    const button=document.createElement('button');button.type='button';
+    button.onclick=async()=>{
+      const [link,source]=article.querySelectorAll('a');
+      const text=[article.querySelector('small').textContent.split(' · ')[1]+' · '+article.querySelector('span').textContent,
+        link.textContent,article.querySelector('p').textContent,source.getAttribute('href'),link.href].join('\n');
+      try{
+        await navigator.clipboard.writeText(text);
+        button.textContent=english()?'Copied':'已复制';
+        setTimeout(refreshLabels,1800);
+      }catch{window.prompt(english()?'Copy note':'复制笔记',text)}
+    };
+    article.append(button);return button;
+  });
+  function refreshLabels(){
+    const en=english();
+    for(const [node,cn,other] of texts)if(node.textContent!==(en?other:cn))node.textContent=en?other:cn;
+    for(const b of buttons)b.textContent=en?'Copy meeting note':'复制组会笔记';
+  }
+  refreshLabels();document.addEventListener('cangjingge:language',refreshLabels);
+}
+
 if(typeof document!=='undefined'&&document.getElementById('home-search')){
   const form=document.getElementById('home-search');
   const chartLink=document.querySelector('.atlas-tools a[href*="tpbm-parameters"]');
@@ -127,62 +180,8 @@ if(typeof document!=='undefined'&&document.getElementById('home-search')){
     if(name===null)return;
     try{saveSearch({q,scope:scopeFor(q),name});update()}catch{hint.textContent='保存失败，请检查容量'}
   };
-  function add(id,href,label){
-    const link=document.createElement('a');
-    link.href=href;link.textContent=label;
-    if(id==='home-counts'){
-      const digits=label.split(' ')[0];
-      const count=document.createElement('b');count.textContent=digits;
-      link.replaceChildren(count,label.slice(digits.length));
-    }
-    document.getElementById(id).append(link);
-    return link;
-  }
-  try{
-    const data=await (await fetch(new URL('home-feed.json',import.meta.url))).json();
-    const picks=document.getElementById('latest-picks');
-    if(picks){
-      const highlights={
-        'https://doi.org/10.1002/cne.22207':['Light-treated mice had 35–45% more TH-positive cells in the substantia nigra pars compacta. The difference in the zona incerta–hypothalamus was not significant.','小鼠照光后，两个脑区的细胞计数变化一致吗？'],
-        'https://www.nature.com/articles/s41467-026-80528-2':['The study used a normative connectome and data from 1,247 people across 12 cohorts. It did not test whether stimulating the target improves memory.']
-      };
-      function showPicks(){
-        picks.replaceChildren();
-        const en=document.documentElement.dataset.ui==='en',tr=(a,b)=>en?b:a;
-        for(const pick of data.picks||[]){
-          const article=document.createElement('article'),field=!!pick.original;
-          const add=(tag,text,url)=>{
-            const el=document.createElement(tag);el.textContent=text;
-            if(url)el.href=url;
-            article.append(el);return el;
-          };
-          const [translation,short]=highlights[pick.source]||[];
-          const title=tr(short||pick.title,pick.original||pick.title);
-          const finding=tr(pick.finding,translation||'CN · '+pick.finding);
-          const topic=tr(pick.topic,({'神经调控':'Neuromodulation','经颅光刺激':'tPBM','经颅磁刺激':'TMS','经颅电刺激':'tES','fMRI 脑网络':'fMRI'})[pick.topic]||'Research');
-          add('small',(field?tr('最新领域动态','Latest field update'):tr('最新推荐','Latest reading'))+' · '+pick.date+' · ');
-          add('span',topic);
-          const a=add('a','',pick.href),heading=document.createElement('strong');
-          heading.textContent=title;a.append(heading);
-          add('p',finding);
-          add('a',tr('原文','Source'),pick.source);
-          const button=add('button',tr('复制组会笔记','Copy meeting note'));
-          button.onclick=async()=>{
-            const text=[pick.date+' · '+topic,title,finding,pick.source,new URL(pick.href,location.href).href].join('\n');
-            try{await navigator.clipboard.writeText(text);button.textContent=tr('已复制','Copied')}
-            catch{window.prompt(tr('复制笔记','Copy note'),text)}
-          };
-          picks.append(article);
-        }
-      }
-      showPicks();document.addEventListener('cangjingge:language',showPicks);
-    }
-    for(const issue of data.issues){
-      const item=add('home-recent','notes/issues/'+issue.slug+'.html',issue.title);
-      const stamp=document.createElement('time');stamp.textContent=issue.date;item.prepend(stamp);
-    }
-    add('home-counts',routes.library,data.papers.toLocaleString('zh-CN')+' 篇已归档');
-    add('home-counts',routes.params,data.parameters+' 篇有参数');
-    add('home-counts','research/tpbm-compare.html',data.studies+' 篇可对比');
-  }catch{document.getElementById('home-recent').textContent='从一个研究问题出发，对照四篇论文。'}
+  activateFeed().catch(()=>{
+    const recent=document.getElementById('home-recent');
+    if(recent&&!recent.childElementCount)recent.textContent='从一个研究问题出发，对照四篇论文。';
+  });
 }

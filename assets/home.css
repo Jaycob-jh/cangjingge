@@ -122,7 +122,7 @@ body:not(.quarto-dark) .brain-stage img {filter:invert(1) hue-rotate(180deg) sat
   .atlas-home #home-search .home-entry .btn {padding:0 15px;font-size:15px;height:42px}
   .atlas-home .home-samples {gap:6px}
   .atlas-home .home-samples a {padding:5px 8px;font-size:12px}
-  .atlas-home .home-samples a:last-child {display:none}
+  .atlas-home .home-samples a[href$="#target-panel"] {display:none}
   .atlas-home .home-saved {position:absolute;right:0;bottom:calc(100% + 14px);font-size:12px}
   .atlas-home .home-saved .saved-popover {width:min(90vw,320px);top:26px}
   .atlas-home .atlas-deck {margin-right:80px}
@@ -133,7 +133,11 @@ body:not(.quarto-dark) .brain-stage img {filter:invert(1) hue-rotate(180deg) sat
   .atlas-toggle:not([hidden]) {display:block;width:100%;margin:0 0 18px;font-size:14px;padding:8px}
   .atlas-toggle::after {content:"+";margin-left:9px}
   .atlas-toggle[aria-expanded=true]::after {content:"−"}
-  .atlas-toggle:not([hidden])[aria-expanded=false]+.atlas-scene {display:none}
+  /* Reserve the opener before hydration. Never flash the closed map. */
+  .atlas-toggle[aria-expanded=false]+.atlas-scene {display:none}
+  @media (scripting:enabled) {
+    .atlas-hero:has(> .atlas-toggle[hidden])::after {content:"";display:block;height:58px}
+  }
   .atlas-scene {min-height:0;height:auto;grid-template-rows:auto auto;padding:0 0 8px}
   .atlas-scene .brain-stage {width:min(100%,420px);max-width:100%}
   .scene-meta {bottom:5px}

@@ -1338,10 +1338,38 @@ html[data-ui=en] .scale-figure [lang=en]{display:initial}
   body .atlas-home .atlas-tools{margin:0;padding:8px 0;row-gap:4px}
   body .atlas-home #latest-picks{margin-top:12px}
   body .atlas-home .home-samples a,body .atlas-home .home-modes button{min-height:36px;display:inline-flex;align-items:center}
-  body .atlas-home .home-samples a:last-child{display:none}
+  body .atlas-home .home-samples a[href$="#target-panel"]{display:none}
 }
 
 @media(max-width:360px){
   body .research-tools .tool-search-row{grid-template-columns:minmax(0,1fr)}
   body .research-tools .tool-search-row>button.tool-primary{grid-row:2;grid-column:1;width:100%}
+}
+
+/*! Bootstrap Icons 1.13.1, subset of the Quarto-bundled font.
+ * Copyright 2019-2024 The Bootstrap Authors
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
+/* Only the navigation glyphs. Other code points still use the full Quarto font. */
+@font-face {
+  font-family: cj-navigation;
+  font-display: swap;
+  src: url(data:font/woff;base64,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) format("woff");
+}
+body .bi::before,body [class^="bi-"]::before,body [class*=" bi-"]::before {
+  font-family: cj-navigation, bootstrap-icons !important;
 }

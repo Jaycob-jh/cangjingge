@@ -1,4 +1,43 @@
-import {pickRegion,labelRegion,connectSearch} from './brain-search.mjs?v=7';
+// Keep the task taxonomy and study metadata off the collapsed phone homepage.
+const compact=matchMedia('(max-width: 760px)');
+const trigger=document.querySelector('.atlas-toggle');
+const dropdown=document.getElementById('brain-region');
+// Keep the collapsed controls accessible in either language before the map downloads.
+function placeholderLabels(){
+  const en=document.documentElement.dataset.ui==='en';
+  const label=en?'Region or task':'选脑区或任务';
+  dropdown.setAttribute('aria-label',label);
+  dropdown.options[0].textContent=label;
+  document.querySelector('.atlas-reset').setAttribute('aria-label',en?'Reset view':'复位');
+  document.querySelector('#brain-hint').textContent=en?'Drag to rotate · Click a region':'拖动旋转，点选脑区查研究';
+}
+placeholderLabels();
+document.addEventListener('cangjingge:language',placeholderLabels);
+let loading;
+function prepare(){
+  if(loading)return;
+  if(compact.matches && trigger?.getAttribute('aria-expanded')==='false' &&
+    !new URLSearchParams(location.hash.slice(1)).has('task'))return;
+  loading=import('./brain-search.mjs?v=7').then(m=>{
+    document.removeEventListener('cangjingge:language',placeholderLabels);
+    mount(m);
+    dropdown.disabled=false;
+    compact.removeEventListener('change',prepare);
+    trigger?.removeEventListener('click',onOpen);
+    window.removeEventListener('hashchange',prepare);
+  }).catch(()=>{
+    loading=null;
+    const hint=document.querySelector('.atlas-loading');
+    if(hint)hint.textContent=document.documentElement.dataset.ui==='en'?'Refresh to load the map':'脑图加载失败，请刷新重试';
+  });
+}
+function onOpen(){queueMicrotask(prepare)}
+dropdown.disabled=true;
+trigger?.addEventListener('click',onOpen);
+compact.addEventListener('change',prepare);
+window.addEventListener('hashchange',prepare);
+prepare();
+function mount({pickRegion,labelRegion,connectSearch}){
 // fsaverage5 pial surfaces. Coordinates are centered and stored in quarter-mm units.
 // Colors, links and moving lights are artwork, not measurements.
 const canvas=document.getElementById('atlas-cortex');
@@ -6,7 +45,6 @@ const stage=canvas.parentElement;
 const overlay=document.getElementById('atlas-signal');
 const toggle=document.getElementById('atlas-motion');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
-const compact=matchMedia('(max-width: 760px)');
 const poster=stage.querySelector('img');
 let visible=true, paused=reduce.matches, time=0, frame=0, last=0, draw;
 const reset=document.querySelector('.atlas-reset');
@@ -350,3 +388,5 @@ function scheduleStart(){queueMicrotask(start)}
 opener?.addEventListener('click',scheduleStart);
 compact.addEventListener('change',start);
 start();
+
+}
