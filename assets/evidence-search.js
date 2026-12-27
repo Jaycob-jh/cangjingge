@@ -1,10 +1,11 @@
+import {loadSearchData} from './search-data.mjs';
 import {heatLabels} from './search-intent.mjs';
 import {groupLabel} from './parameter-labels.mjs';
 import {preview} from './query-controls.mjs';
 import {saveControl} from './workspace.mjs';
 import {reason} from './match-detail.mjs';
 import {recordBadges,recordHighlights,recordFields} from './research-ui.mjs?v=20261212';
-import {composeCourseIndex,courseValue,courseSelectors} from './tpbm-course.mjs?v=20261202-field-links';
+import {courseValue,courseSelectors} from './tpbm-course.mjs?v=20261202-field-links';
 import {scopeOptions} from './parameter-scope.mjs?v=20261202-wavelength';
 import {loadLocalQwen} from './local-qwen.mjs';
 import {makeEvidencePacket,validateEvidenceSelection} from './evidence-grounding.mjs';
@@ -248,7 +249,7 @@ document.addEventListener('cangjingge:language',()=>{const same=input.value.trim
 });
 for(const button of document.querySelectorAll('[data-question]'))button.onclick=()=>{input.value=localExample(button.dataset.question);run();};
 input.value=localExample(input.value||new URL(location.href).searchParams.get('query')||'');
-try{const responses=await Promise.all(['tpbm-parameters.json','tpbm-studies.json','tpbm-course-arms.json'].map(p=>fetch('../assets/'+p+'?v=20261202-field-links')));if(responses.some(r=>!r.ok))throw Error('index');const [base,studyIndex,courses]=await Promise.all(responses.map(r=>r.json()));index=composeCourseIndex(base,courses);studies=studyIndex;for(const row of restoreParameterRows(index,new URL(location.href).searchParams.getAll('picked')))picked.set(row.key,row);run();}catch{status.textContent='证据索引加载失败，请刷新后重试。';}
+try{({index,studies}=await loadSearchData());for(const row of restoreParameterRows(index,new URL(location.href).searchParams.getAll('picked')))picked.set(row.key,row);run();}catch{status.textContent='证据索引加载失败，请刷新后重试。';}
 
 $('evidence-ai').onclick=async()=>{
  const question=input.value.trim(),version=revision,packet=makeEvidencePacket(currentResult?.cards||[],{fieldHints:currentResult?.scopeHints||[]});

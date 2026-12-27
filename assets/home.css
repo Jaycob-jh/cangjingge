@@ -258,3 +258,20 @@ body:not(.quarto-dark) .brain-stage img {filter:invert(1) hue-rotate(180deg) sat
 .brain-loading button{margin-inline-start:.6rem}
 #latest-picks article>a+button{margin-inline-start:.65rem}
 @media(max-width:760px){#latest-picks button,.brain-actions button,.brain-tabs button{min-height:40px}}
+@media(max-width:760px){
+ #brain-results{padding-top:12px;scroll-margin-top:78px}
+ #brain-results .brain-heading{gap:4px 8px}
+ #brain-results .brain-heading h2{font-size:21px;flex-basis:100%;margin-bottom:2px}
+ #brain-results .brain-heading :is(button,a){min-height:40px;display:inline-flex;align-items:center;padding:4px 7px;font-size:14px}
+ #brain-results .brain-heading a{padding-left:0}
+ #brain-results .brain-heading+ p{margin:7px 0;font-size:13px;line-height:1.5}
+ #brain-results .brain-related:has(select) strong{display:none}
+ #brain-results .brain-related select{width:100%;min-height:44px}
+ #brain-results .brain-related,#brain-results .brain-learn{padding:0}
+ #brain-results .brain-learn summary{line-height:30px}
+ #brain-results .brain-tabs{flex-wrap:nowrap;gap:6px;overflow-x:auto;padding:3px 1px 6px;scrollbar-width:thin;scroll-snap-type:x proximity}
+ #brain-results .brain-tabs button{flex:none;scroll-snap-align:start;font-size:14px;min-height:42px;padding:6px 10px}
+ #brain-results article:first-of-type{margin-top:6px}
+ #brain-results article{padding:14px 0}
+ #brain-results .brain-cite:not(.brain-heading) a{display:inline-flex;align-items:center;min-height:36px}
+}

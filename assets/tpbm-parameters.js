@@ -1,3 +1,4 @@
+import {loadSearchData} from './search-data.mjs';
 import {recordLink} from './parameter-reading.mjs';
 import {groupLabel,fieldWithUnit,formattedValue,locationText,isEnglish,description} from './parameter-labels.mjs';
 import {saveControl} from './workspace.mjs';
@@ -6,9 +7,9 @@ import {heatLabels} from './search-intent.mjs';
 import {armButton} from './meeting.mjs';
 import {siteLabels,methodLabels,hasMethod,targetSites,mountMap,methodLinks} from './research-map.mjs';
 import {basketButton} from './reading-basket.mjs';
-import {mountParameterOverview} from "./tpbm-overview.mjs?v=20261212";
+import {mountParameterOverview} from "./tpbm-overview.mjs?v=20261227";
 import {recordBadges,recordHighlights,recordFields,recordComparison,sourceURL} from './research-ui.mjs?v=20261212';
-import {parameterExclusion,courseNumeric,courseSelectors,composeCourseIndex,courseValue} from './tpbm-course.mjs?v=20261202-field-links';
+import {parameterExclusion,courseNumeric,courseSelectors,courseValue} from './tpbm-course.mjs?v=20261202-field-links';
 import {scopeOptions,scopedCardHints} from './parameter-scope.mjs?v=20261202-wavelength';
 import {parseEvidenceQuestion,rowMatches,restoreParameterRows} from './tpbm-evidence.mjs?v=20261212';
 import {loadLocalQwen} from './local-qwen.mjs';
@@ -697,9 +698,7 @@ form.addEventListener('reset', () => setTimeout(() => {
 form.addEventListener('submit', event => event.preventDefault());
 $('parameter-prompt').value ||= new URL(location.href).searchParams.get('query')?.slice(0,400)||'';
 try {
-  const responses = await Promise.all(['tpbm-parameters.json','tpbm-studies.json','tpbm-course-arms.json'].map(f=>fetch('../assets/'+f+'?v=20261202-field-links')));
-  if(responses.some(r=>!r.ok))throw Error('Index unavailable');
-  const [base,studies,courses]=await Promise.all(responses.map(r=>r.json()));data=composeCourseIndex(base,courses);studyData=studies;
+  ({index:data,studies:studyData}=await loadSearchData());
   restorePage(new URL(location.href),false);
   if (pendingProtocolQuery !== null) {
    const query = pendingProtocolQuery;

@@ -1,6 +1,7 @@
 // Use the same reviewed eligibility and lateralization rules as the full index.
 // Each scope lists ordered rows. Only visible papers need their evidence payload.
 import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {gzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 import {buildAtlas} from '../assets/brain-search.mjs';
 import {tasks,taskMatches} from '../assets/brain-tasks.mjs';
@@ -10,8 +11,15 @@ import {groupLabel,studyText,formattedValue,locationText} from '../assets/parame
 const dir=new URL('../assets/atlas/',import.meta.url);
 mkdirSync(dir,{recursive:true});
 const read=k=>JSON.parse(readFileSync(new URL('../assets/tpbm-'+k+'.json',import.meta.url)));
-const cards=new Map(read('studies').studies.map(s=>[s.id,s]));
-const atlas=buildAtlas(composeCourseIndex(read('parameters'),read('course-arms')),cards);
+const studies=read('studies');
+const cards=new Map(studies.studies.map(s=>[s.id,s]));
+const index=composeCourseIndex(read('parameters'),read('course-arms'));
+// Serve a lossless snapshot of the same validated rows to both search pages.
+// The original exports remain available to older browsers and other consumers.
+const packetBytes=gzipSync(JSON.stringify({schema:1,index,studies}),{level:9});
+writeFileSync(new URL('../search-data.bin',dir),packetBytes);
+console.log('Search data:',packetBytes.length,'bytes');
+const atlas=buildAtlas(index,cards);
 const papers=[],packets=new Map(),rows=[],seen=new Map(),scopes={};
 const fields=new Set('Target Session_Count_Basis Protocol_Note Wavelength_nm Light_Mode Power_mW Irradiance_mW_cm2 Fluence_J_cm2 Duration_min Pulse_Frequency_Hz Duty_Cycle_pct Total_Sessions Sessions_Per_Week Sessions_Per_Day Course_Weeks'.split(' '));
 function packet(paper){

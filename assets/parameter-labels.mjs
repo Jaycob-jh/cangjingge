@@ -92,6 +92,8 @@ export function groupLabel(row,en=isEnglish()){
 }
 export function locationText(v,en=isEnglish()){
  if(en&&descriptions.has(v))return descriptions.get(v);
+ if(en&&v==='正式版 §2.2、图 2A–B｜F5 位置、每日分段照射与关灯对照')
+   return 'Published article §2.2, Fig. 2A–B · F5 placement, daily exposure intervals and light-off control';
  return en?v.replace(/^原文\s*(?=PDF)/,'').replace(/方法｜/g,'Methods · ').replace(/结果｜/g,'Results · ').replace(/^方法\s*(?=\d)/,'Methods ').replace('摘要及',' Abstract and ').replace('头盔组','helmet group').replace(/PDF\s*第?\s*(\d+)\s*页/g,'PDF p. $1').replace(/第\s*(\d+)\s*页/g,'p. $1')
    .replace(/图\s*(\d+)/g,'Fig. $1').replace(/表\s*(\d+)/g,'Table $1'):v;
 }

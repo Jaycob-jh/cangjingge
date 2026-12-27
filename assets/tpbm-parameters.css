@@ -224,3 +224,22 @@ body.quarto-dark .scalp-figure{color:#9ebed7}
 .quarto-dark #target-panel .scalp-figure button:not(:disabled):not([aria-pressed=true]){background:color-mix(in srgb,#268ac1 var(--heat),#142f4a) !important;color:#fff !important;border-color:#7fb1cf !important}
 .quarto-dark #target-panel .scalp-grid button[aria-pressed=true]{background:#1761a0 !important;color:white !important}
 .quarto-dark #target-panel .scalp-grid button:disabled{background:#162438 !important;color:#9fb4c8 !important}
+.overview-evidence:empty,.overview-nearby[hidden]{display:none}
+.overview-nearby,.overview-evidence{scroll-margin-top:5.5rem;min-width:0}
+.overview-nearby strong{display:block;margin:.5rem 0;font-size:.86rem}
+.nearby-options{display:grid;gap:4px;max-height:144px;overflow-y:auto;padding:2px}
+#parameter-overview .nearby-options button{min-height:44px;text-align:left;font-variant-numeric:tabular-nums;font-size:14px;padding:6px 9px;white-space:normal}
+#parameter-overview .nearby-options button[aria-pressed=true]{background:#194dc4!important;color:white!important;border-color:#194dc4}
+.research-tools .overview-dot.is-selected{outline:2px solid currentColor;outline-offset:2px;box-shadow:0 0 0 6px #2263cd;z-index:4}
+.overview-evidence label,.overview-evidence select{display:block;width:100%;min-width:0;text-overflow:ellipsis}
+@media(max-width:760px){
+ .overview-plot{height:clamp(215px,33vh,290px);touch-action:pan-y pinch-zoom}
+ .research-tools .overview-dot:hover{scale:1}
+ .overview-evidence select{min-height:44px;font-size:16px}
+ .overview-sources a{display:inline-flex;align-items:center;min-height:40px}
+}
+.nearby-head{display:flex;gap:.4rem;justify-content:space-between;align-items:center;margin-bottom:4px}
+#parameter-overview :is(.nearby-head button,.overview-return){min-height:42px;background:transparent;border:none;color:var(--bs-link-color);font-size:14px;padding:0 4px}
+#parameter-overview .overview-return{display:block;margin-left:auto}
+#parameter-overview .overview-evidence select{margin:4px auto 10px}
+body.quarto-dark #parameter-picked .parameter-picked-header h2{color:#e8f2ff!important}

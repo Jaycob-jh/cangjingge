@@ -454,7 +454,7 @@ export function connectSearch(onSelect){
         box.append(node('strong',tr('按实验任务看','Studies by task')));
         const pick=node('select');
         pick.setAttribute('aria-label',tr('按任务或测量筛选','Filter by task or measure'));
-        pick.append(new Option(tr('选择任务或测量','Select a task or measure'),''));
+        pick.append(new Option(tr('按任务或测量筛选','Filter by task or measure'),''));
         for(const [key,title] of categories){
           const group=node('optgroup');group.label=tr(...title);
           for(const t of relatedTasks.filter(t=>t.category===key))group.append(new Option(taskName(t),t.id));
@@ -491,12 +491,13 @@ export function connectSearch(onSelect){
   }
   function render(){
     const nav=node('div',null,'brain-tabs');
-    const top=node('div',null,'brain-cite');
+    const top=node('div',null,'brain-cite brain-heading');
+    const compact=matchMedia('(max-width:760px)').matches;
     const url='library/index.html?query='+encodeURIComponent(selectedTask?.query||name(current,true));
-    top.append(node('h2',heading()),link(tr('在文献库扩展检索','Search full library'),url),
-      button(tr('换脑区或任务','Change selection'),()=>{choose(0);back()}),button(tr('收起','Close'),()=>{choose(0);document.querySelector('#home-search input').focus()}));
+    top.append(node('h2',heading()),link(compact?tr('查文献库','Library'):tr('在文献库扩展检索','Search full library'),url),
+      button(compact?tr('换脑区或任务','Change'):tr('换脑区或任务','Change selection'),()=>{choose(0);back()}),button(tr('收起','Close'),()=>{choose(0);document.querySelector('#home-search input').focus()}));
     if(current&&current%10<6&&stage.classList.contains('ready')){
-      const locate=button(tr('在脑图上看','Show on brain'),()=>{
+      const locate=button(compact?tr('看脑图','Map'):tr('在脑图上看','Show on brain'),()=>{
         onSelect(current,true);
         document.querySelector('.atlas-toggle[aria-expanded=false]')?.click();
         stage.scrollIntoView({block:'center'});stage.focus({preventScroll:true});
@@ -521,7 +522,8 @@ export function connectSearch(onSelect){
     }
     const navFocus=()=>panel.querySelector('.brain-tabs [aria-pressed=true]')?.focus({preventScroll:true});
     const n=new Set(rows.map(r=>r.paper.id)).size;
-    const note=tr('共 '+n+' 篇光刺激论文，分类可重叠。头皮位置不能确定实际受照脑区。点击参数看出处。',
+    const note=compact?tr(n+' 篇光刺激论文 · 分类可重叠。头皮位置不能确定受照脑区。',
+      n+' tPBM papers. Categories overlap. Scalp sites do not establish cortical exposure.'):tr('共 '+n+' 篇光刺激论文，分类可重叠。头皮位置不能确定实际受照脑区。点击参数看出处。',
       n+' tPBM papers. Categories may overlap. Scalp sites do not establish cortical exposure. Select a value for its source.');
     panel.replaceChildren(top,node('p',rows.length?note:tr('暂无侧别和位置匹配的光刺激参数记录，可在文献库继续查找。','No indexed tPBM targets match this side and region. Try the library.')),nav,node('div',null,'brain-tray'));
     const tools=related();
@@ -545,6 +547,10 @@ export function connectSearch(onSelect){
       if(relatedRead)cue.append(' ',link(tr('相关导读 · ','Also read · ')+tr(...relatedRead.slice(1)),'notes/daily.html#'+relatedRead[0]));
     }
     if(current)nav.before(explore());
+    const activeTab=nav.querySelector('[aria-pressed=true]');
+    if(activeTab&&nav.scrollWidth>nav.clientWidth){
+      nav.scrollLeft=activeTab.getBoundingClientRect().left-nav.getBoundingClientRect().left-10;
+    }
     const papers=[...grouped.values()].sort((a,b)=>Number(!!a[0].summary)-Number(!!b[0].summary)||Number(cards.has(b[0].paper.card))-Number(cards.has(a[0].paper.card))||b[0].paper.year-a[0].paper.year);
     // Paint the controls and count immediately. Resolve each visible paper
     // independently, keeping the reviewed order even on a slow connection.

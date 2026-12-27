@@ -49,11 +49,7 @@ export function parameterMatches(q){
  if(!q||/10\.\d{4,9}\/|PMID|电刺激|磁刺激|\b(?:tms|rtms|tes|tdcs|tacs)\b/i.test(q))return null;
  const p=parseEvidenceQuestion(q);
  if(p.unknown.length||p.ambiguous||p.unsupportedExclusion||p.unsupportedSchedule||!Object.keys(p.filters).some(k=>k!=='year'))return null;
- const load=async name=>{
-  const r=await fetch(new URL(name+'.json',import.meta.url));
-  if(!r.ok)throw Error(name);return r.json();
- };
- indexPromise??=Promise.all([load('tpbm-parameters'),load('tpbm-course-arms'),import('./tpbm-course.mjs?v=20261202-field-links')])
-  .then(([base,arms,mod])=>mod.composeCourseIndex(base,arms)).catch(e=>{indexPromise=null;throw e});
+ indexPromise??=import('./search-data.mjs').then(m=>m.loadSearchData())
+  .then(data=>data.index).catch(e=>{indexPromise=null;throw e});
  return indexPromise.then(index=>new Set(retrieveEvidence(index,{studies:[]},q).groups.map(r=>String(r.paper.id))));
 }

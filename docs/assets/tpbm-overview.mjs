@@ -1,3 +1,4 @@
+import {isEnglish,locationText,description} from './parameter-labels.mjs';
 import {bindPlan,closestPapers} from './experiment-plan.mjs';
 const axes = {
   irradiance: ['Irradiance_mW_cm2', '辐照度', 'mW/cm²', 'irradiancePlane'],
@@ -56,7 +57,8 @@ function labelled(parent, text, control) {
   else parent.append(label);
 }
 function anchor(item, point, url, label) {
-  const el = element('a', label + ' · ' + item.where);
+  const where=locationText(item.where).replace(/^(?:Source · |原文｜)/,'');
+  const el = element('a', label + ' · ' + where);
   el.href = url(item, point.row.paper);
   el.target = '_blank';
   el.rel = 'noopener';
@@ -82,12 +84,33 @@ function button(text, action) {
   return control;
 }
 
+// Hit test in CSS pixels. Never round scientific coordinates or merge arms.
+export function nearbyPoints(markers,x,y,radius=24){
+  return markers.map(m=>({...m,distance:Math.hypot(m.x-x,m.y-y)}))
+    .filter(m=>m.distance<=radius).sort((a,b)=>a.distance-b.distance);
+}
+
 export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comparisonActions}) {
   const controls = root.querySelector('.overview-controls');
   const scope = root.querySelector('.overview-range');
   const chart = root.querySelector('.overview-chart');
   const description = root.querySelector('.overview-count');
   const detail = root.querySelector('.overview-evidence');
+  const nearby = root.querySelector('.overview-nearby')||element('div',null,'overview-nearby');
+  if(!nearby.isConnected)chart.after(nearby);
+  nearby.hidden=true;
+  const narrow = matchMedia('(max-width:760px)');
+  const en=isEnglish;
+  function clearNearby(){
+    nearby.replaceChildren();
+    nearby.hidden=true;
+  }
+  function reveal(){
+    if(!narrow.matches)return;
+    const first=nearby.hidden?detail:nearby;
+    if(detail.getBoundingClientRect().bottom>innerHeight||first.getBoundingClientRect().top<80)
+      first.scrollIntoView({block:'start',behavior:'instant'});
+  }
   const axis=element('select'), temperature=element('select'), plane=element('select');
   for (const [value,[,label,unit]] of Object.entries(axes)) option(axis,label+'（'+unit+'）',value);
   option(temperature,'全部测温状态','');
@@ -118,7 +141,7 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
     for(const {point:p,clear} of matches){
       const line=element('article');
       const title=button([p.row.paper.author,p.row.paper.year,rowTitle(p.row)].filter(Boolean).join(' · '),()=>{
-        activeKey=p.row.key;overlap=[];choices.value=activeKey;showPoint(p);detail.scrollIntoView({block:'center'});
+        clearNearby();activeKey=p.row.key;overlap=[];choices.value=activeKey;showPoint(p);detail.scrollIntoView({block:'center'});
       });
       const facts=[p.subject,p.wave.value+' nm',p.amount.value+' '+unit,temperatures[p.temperature],clear?'表面 · 平均或连续光':p.plane+' · 需核对口径'];
       const rise=p.row.entries.filter(e=>checked(e)&&/^(Mean|Max)_Delta_T_C$/.test(e.field));
@@ -150,37 +173,54 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
   root.querySelector('.overview-clear').onclick=()=>{reset();refresh();};
   function showPoint(point) {
     detail.replaceChildren();
+    for(const dot of chart.querySelectorAll('.overview-dot'))
+      dot.classList.toggle('is-selected',!!point&&dot.dataset.coord===point.wave.value+':'+point.amount.value);
     focusedPoint=point;
     if (!point) return;
+    if(narrow.matches&&nearby.hidden){
+      const back=button(en()?'Back to plot':'返回图表',()=>chart.scrollIntoView({block:'center'}));
+      back.className='overview-return';detail.append(back);
+    }
     if (overlap.length>1 && overlap.some(candidate=>candidate.row.key===point.row.key)) {
       const list=element('select');
-      for(const candidate of overlap) option(list,rowTitle(candidate.row)+' · '+candidate.row.paper.title,candidate.row.key);
+      for(const candidate of overlap) option(list,[candidate.row.paper.author,candidate.row.paper.year,rowTitle(candidate.row)].filter(Boolean).join(' · ')+' · '+candidate.row.paper.title,candidate.row.key);
       list.value=point.row.key;
       list.onchange=()=>{activeKey=list.value;choices.value=activeKey;showPoint(pointsByKey.get(activeKey));detail.querySelector('select')?.focus();};
-      labelled(detail,'此点重叠的实验组',list);
+      labelled(detail,en()?'Study groups at this point ('+overlap.length+')':'此点重叠的实验组（'+overlap.length+' 组）',list);
     }
     const [,label,unit]=axes[axis.value];
     const {row,wave,amount}=point;
+    const measure=en()?(axis.value==='dose'?'Fluence':'Irradiance'):label;
     detail.append(element('h3',rowTitle(row)),element('p',row.paper.title),
-      element('p',wave.value+' nm · '+label+' '+amount.value+' '+unit+' · '+point.plane+' · '+temperatures[point.temperature]));
+      element('p',wave.value+' nm · '+measure+' '+amount.value+' '+unit+' · '+point.plane+' · '+temperatures[point.temperature]));
     const sources=element('div',null,'overview-sources');
-    sources.append(anchor(wave.item,point,sourceURL,'波长出处'),anchor(amount.item,point,sourceURL,label+'出处'));
+    if(wave.item.where===amount.item.where&&sourceURL(wave.item,row.paper)===sourceURL(amount.item,row.paper)){
+      const shared=en()?'Wavelength and '+measure.toLowerCase()+' source':'波长与'+label+'出处';
+      sources.append(anchor(wave.item,point,sourceURL,shared));
+    }else{
+      sources.append(anchor(wave.item,point,sourceURL,'波长出处'),anchor(amount.item,point,sourceURL,label+'出处'));
+    }
     if (point.temperatureEntry) {
       const temperatureLocation=row.entries.find(e=>e.field==='Temperature_Location' && checked(e));
       sources.append(anchor(point.temperatureEntry,point,sourceURL,'测温出处'+(temperatureLocation?'（'+({Scalp:'头皮',Cortex:'皮层',Skull:'颅骨',Skin:'皮肤',Other:'其他位置'}[temperatureLocation.value]||temperatureLocation.value)+'）':'')));
     }
     detail.append(sources);
-    if (point.temperatureEntry?.source_note) detail.append(element('p',point.temperatureEntry.source_note));
+    if (point.temperatureEntry?.source_note) detail.append(element('p',description(point.temperatureEntry.source_note)));
     const actions=comparisonActions(row);
     actions.append(button('只看这个实验组',()=>{onlyKey=row.key;bounds=null;for(const input of limits)input.value='';refresh();}));
     detail.append(actions);
   }
   choices.onchange=()=>{
+    clearNearby();
     activeKey=choices.value;
-    showPoint(pointsByKey.get(activeKey));
+    const point=pointsByKey.get(activeKey);
+    overlap=point?[...pointsByKey.values()].filter(p=>p.wave.value===point.wave.value&&p.amount.value===point.amount.value):[];
+    showPoint(point);
+    if(activeKey)reveal();
   };
   let pointsByKey=new Map();
   function draw(points) {
+    clearNearby();
     chart.replaceChildren();
     if (!points.length&&!plan) return;
     const xs=points.map(p=>p.wave.value),ys=points.map(p=>p.amount.value);
@@ -221,11 +261,13 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
     for (const bucket of positions.values()) {
       const first=bucket[0];
       const marker=button(bucket.length>1?String(bucket.length):'',()=>{
+        clearNearby();
         overlap=bucket;
         activeKey=bucket[0].row.key;choices.value=activeKey;showPoint(bucket[0]);
-        if(bucket.length>1) status.textContent='此处有 '+bucket.length+' 个实验组，可用下方列表查看各组。';
       });
       marker.className='overview-dot';
+      marker.dataset.coord=first.wave.value+':'+first.amount.value;
+      marker.classList.toggle('is-selected',bucket.some(p=>p.row.key===activeKey));
       marker.style.setProperty('--arrival',Math.round(x.position(first.wave.value)*220)+'ms');
       const locate=()=>{
         plot.style.setProperty('--x-guide',marker.style.left);
@@ -244,6 +286,44 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
       marker.setAttribute('aria-label',marker.title);
       plot.append(marker);
     }
+    // Use the completed tap, not pointerdown: a vertical swipe still scrolls.
+    // Capture before the browser's touch adjustment activates an adjacent dot.
+    plot.addEventListener('click',event=>{
+      if(!event.detail||(!narrow.matches&&event.pointerType!=='touch'))return;
+      const hits=nearbyPoints(Array.from(plot.querySelectorAll('.overview-dot'),dot=>{
+        const r=dot.getBoundingClientRect();
+        return {x:r.left+r.width/2,y:r.top+r.height/2,bucket:positions.get(dot.dataset.coord)};
+      }),event.clientX,event.clientY);
+      if(!hits.length)return;
+      event.stopPropagation();
+      clearNearby();
+      const selectBucket=bucket=>{
+        overlap=bucket;
+        const first=bucket[0];
+        activeKey=first.row.key;choices.value=activeKey;
+        showPoint(first);
+        for(const b of nearby.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.value===activeKey));
+      };
+      if(hits.length>1){
+        nearby.hidden=false;
+        nearby.setAttribute('translate','no');
+        const head=element('div',null,'nearby-head');
+        head.append(element('strong',en()?'Nearby points ('+hits.length+')':'附近 '+hits.length+' 个坐标 · 最近优先'),
+          button(en()?'Back to plot':'返回图表',()=>chart.scrollIntoView({block:'center'})));
+        nearby.append(head);
+        const list=element('div',null,'nearby-options');
+        for(const {bucket} of hits){
+          const {wave,amount}=bucket[0];
+          const count=en()?(bucket.length===1?'1 group':bucket.length+' groups'):bucket.length+' 组';
+          const b=button(wave.value+' nm · '+amount.value+' '+axes[axis.value][2]+' · '+count,()=>selectBucket(bucket));
+          b.value=bucket[0].row.key;
+          list.append(b);
+        }
+        nearby.append(list);
+      }
+      selectBucket(hits[0].bucket);
+      reveal();
+    },true);
     if(plan){
       const star=element('span','★','plan-star');
       star.style.left=x.position(plan.wave)*100+'%';
@@ -301,7 +381,11 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
       }
       choices.disabled=!points.length;
       choices.value=pointsByKey.has(activeKey)?activeKey:'';
-      if(previous!==choices.value || (focusedPoint && !choices.value)) showPoint(pointsByKey.get(choices.value));
+      if(choices.value||previous||focusedPoint){
+        const selectedPoint=pointsByKey.get(choices.value);
+        overlap=selectedPoint?points.filter(p=>p.wave.value===selectedPoint.wave.value&&p.amount.value===selectedPoint.amount.value):[];
+        showPoint(selectedPoint);
+      }
       draw(points);
       recommendations(onlyKey?selected.filter(p=>p.row.key===onlyKey):selected);
       for(const el of root.querySelectorAll('.overview-range,.overview-choice-label,.overview-legend'))el.hidden=!points.length&&!bounds&&!onlyKey;

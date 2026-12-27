@@ -6,6 +6,7 @@ Run `python scripts/build_people.py` before `quarto render`.
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 from pathlib import Path
@@ -35,6 +36,12 @@ def portrait(member: dict, *, large: bool = False, prefix: str = '../') -> str:
             raise ValueError(f"照片路径不存在：{photo}")
         if not photo.startswith('assets/people/') or '..' in Path(photo).parts:
             raise ValueError(f"照片必须存放在 assets/people/：{photo}")
+        # A replacement portrait must never inherit a previous member image.
+        if not large and image.stat().st_size > 250_000:
+            digest = hashlib.sha256(image.read_bytes()).hexdigest()[:12]
+            preview = image.with_name(f'{image.stem}-{digest}-480.jpg')
+            if preview.is_file():
+                photo = preview.relative_to(ROOT).as_posix()
         return f'<div class="{cls} has-photo"><img src="{prefix}{esc(photo)}" alt="{name}" loading="lazy"></div>'
     # Distinct from real photographs: a typographic placeholder until permission is granted.
     initial = name[:1]
