@@ -21,6 +21,7 @@ def main():
     run(sys.executable, 'scripts/build_tpbm.py')
     run('node', 'scripts/audit_study_english.mjs')
     run(sys.executable, 'scripts/build_tpbm_courses.py')
+    run('node', 'scripts/build_brain_index.mjs')
     run(sys.executable, 'scripts/build_topic_literature.py')
     run(sys.executable, 'scripts/build_reading_links.py')
     run(sys.executable, 'scripts/build_discovery.py')

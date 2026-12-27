@@ -11,10 +11,11 @@ async function run(browser,width,en){
  p.setDefaultTimeout(16000);
  const sel=p.locator('#brain-region'),panel=p.locator('#brain-results');
  const check=async()=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'overflow');
- const go=async id=>{if(!await sel.isVisible())await p.locator('.atlas-toggle').tap();await sel.selectOption('task:'+id);await panel.locator('article').first().waitFor();await check()};
+ const settled=()=>p.waitForFunction(()=>document.querySelector('#brain-results article')&&!document.querySelector('#brain-results .brain-loading'));
+ const go=async id=>{if(!await sel.isVisible())await p.locator('.atlas-toggle').tap();await sel.selectOption('task:'+id);await settled();await check()};
  try{
  await p.goto(base+'#task=nback',{waitUntil:'domcontentloaded',timeout:50000});
- await panel.locator('.brain-readout').first().waitFor();
+ await panel.locator('.brain-readout').first().waitFor();await settled();
  assert.equal(await panel.locator('article').count(),5);await check();
  await p.screenshot({path:out+'/'+tag+'.png'});
  if(width>2000){
@@ -41,7 +42,7 @@ async function run(browser,width,en){
  assert.equal(await memory.locator('[data-brain-key*="-8"]').count(),2);
  assert.match(await memory.locator('.brain-finding').first().innerText(),/5C/);
  await go('water');await panel.locator(':scope > button').last()[act]();
- assert.equal(await panel.locator('article').count(),10);
+ await settled();assert.equal(await panel.locator('article').count(),10);
  const extra=panel.locator('article[data-study="cao-2026-target-dose"] .brain-more').last();
  await extra.locator(':scope > summary')[act]();await extra.locator('[data-brain-key]').last()[act]();
  assert.equal(new URL(await panel.locator('.brain-tray a').getAttribute('href')).searchParams.getAll('picked').length,3);
@@ -52,9 +53,12 @@ async function run(browser,width,en){
   const sel=document.querySelector('#brain-region'),root=document.querySelector('#brain-results'),errors=[];
   const opts=Array.from(sel.options).filter(o=>o.value.startsWith('task:'));
   for(const opt of opts){
-   sel.value=opt.value;sel.dispatchEvent(new Event('change'));await new Promise(resolve=>setTimeout(resolve,18));
+   sel.value=opt.value;sel.dispatchEvent(new Event('change'));await Promise.resolve();
+   const until=performance.now()+5000;
+   while((root.querySelector('.brain-loading')||!root.querySelector('article'))&&performance.now()<until)
+     await new Promise(requestAnimationFrame);
    const target=opt.textContent.split(' · ').at(-1);
-   if(!root.querySelector('article')||document.documentElement.scrollWidth>innerWidth+1||!root.innerText.includes(target+' '))errors.push([opt.value,target,root.innerText.slice(0,135)]);
+   if(root.querySelector('.brain-loading')||!root.querySelector('article')||document.documentElement.scrollWidth>innerWidth+1||!root.innerText.includes(target+' '))errors.push([opt.value,target,root.innerText.slice(0,135)]);
   }
   return [opts.length,errors];
  });

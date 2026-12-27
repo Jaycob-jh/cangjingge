@@ -2,7 +2,7 @@ import {temperatureLabel} from './parameter-labels.mjs';
 import {intent,thermal,heatKeys} from './search-intent.mjs';
 import {scopeOptions,entryScopeMatches,parseScopeQuery,maskScopeLanguage,scopedCardHints} from './parameter-scope.mjs?v=20261202-wavelength';
 import {common,range,splitTimingConditions,normalizeQueryText,numericMatches,targetMatches,categoryMatches,queryWarnings,excludesThermometry} from './tpbm-query.mjs?v=20261212';
-import {parameterExclusion,parseCourseQuery,sourceURL,courseNumeric,courseSelectors,courseKeys} from './tpbm-course.mjs?v=20261202-wavelength';
+import {parameterExclusion,parseCourseQuery,sourceURL,courseNumeric,courseSelectors,courseKeys} from './tpbm-course.mjs?v=20261202-field-links';
 export const fields={meanSessions:'Completed_Sessions_Mean',completers:'Completers_N',excludeAnimal:'Subject_Type',sham:'Control_Type',subject:'Subject_Type',health:'Health_Status',mode:'Light_Mode',control:'Control_Type',temperature:'Temperature_Measured',target:'Target',wave:'Wavelength_nm',power:'Power_mW',irradiance:'Irradiance_mW_cm2',dose:'Fluence_J_cm2',duration:'Duration_min',frequency:'Pulse_Frequency_Hz',duty:'Duty_Cycle_pct',spot:'Spot_Area_cm2',sessions:'Total_Sessions'};
 Object.assign(fields,Object.fromEntries([...Object.entries(courseNumeric),...Object.entries(courseSelectors)].map(([k,v])=>[k,v[1]])));
 const numeric=new Set(['year','meanSessions','completers','wave','power','irradiance','dose','duration','frequency','duty','spot','sessions',...Object.keys(courseNumeric)]);

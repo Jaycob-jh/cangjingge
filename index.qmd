@@ -30,7 +30,9 @@ css: assets/home.css
     <div class="atlas-scene" id="atlas-map">
       <div class="cortex-views" hidden><button type="button" data-ui-en="Left" data-view="left">左半球</button><button type="button" data-ui-en="Right" data-view="right">右半球</button><button type="button" data-ui-en="Top" data-view="top">顶视</button></div>
       <div class="brain-stage">
-        <img src="assets/cortex.webp" width="1080" height="900" alt="大脑皮层三维示意，光点与连线为装饰" fetchpriority="high">
+        <img data-src="assets/cortex.webp" hidden width="1080" height="900" alt="大脑皮层三维示意，光点与连线为装饰">
+        <span class="atlas-loading" role="status" data-ui-en="Loading brain model…">正在加载脑图…</span>
+        <noscript><img src="assets/cortex.webp" alt="大脑皮层示意"></noscript>
         <canvas id="atlas-cortex" aria-hidden="true"></canvas>
         <canvas id="atlas-signal" aria-hidden="true"></canvas>
       </div>
@@ -72,5 +74,5 @@ css: assets/home.css
 </div>
 </div>
 <script type="module" src="assets/home-search.mjs"></script>
-<script type="module" src="assets/cortex.mjs?v=regions6"></script>
+<script type="module" src="assets/cortex.mjs?v=regions7"></script>
 ```

@@ -1,4 +1,4 @@
-import {isPendingValue} from './parameter-scope.mjs';
+import {isPendingValue} from './parameter-scope.mjs?v=20261202-wavelength';
 export function makeEvidencePacket(cards,{maxStudies=3,maxChars=1400,fieldHints=[]}={}){
  const packet=[];let length=0;
  for(const study of cards.slice(0,maxStudies)){

@@ -21,7 +21,13 @@ const run=async(browser,width,lang,night)=>{
  const snap=async key=>{if(out)await p.screenshot({path:path.join(out,tag+key+'.png')})};
  try{
  await go('');
- if(phone)await p.locator('.atlas-toggle').click();
+ const atlasFiles=()=>p.evaluate(()=>performance.getEntriesByType('resource').map(e=>new URL(e.name).pathname).filter(path=>/\/atlas\/.*json$|\/tpbm-(parameters|studies|course-arms)\.json$|\/cortex.*(bin|webp)$/.test(path)));
+ const idle=await atlasFiles();
+ assert(!idle.some(path=>path.endsWith('.json')),'do not preload study data');
+ if(phone){
+   assert.deepEqual(idle,[],'collapsed map must not fetch the mesh or poster');
+   await p.locator('.atlas-toggle').click();
+ }
  const model=p.locator('.brain-stage.ready');
  await model.waitFor();await model.scrollIntoViewIfNeeded();
  await p.waitForTimeout(300);
@@ -35,11 +41,17 @@ const run=async(browser,width,lang,night)=>{
  });
  const regionSelect=p.locator('#brain-region');
  const results=p.locator('#brain-results');
+ const settled=()=>p.waitForFunction(()=>document.querySelector('#brain-results article')&&!document.querySelector('#brain-results .brain-loading'));
  await regionSelect.selectOption('task:nback');
  await results.locator('.brain-readout').first().waitFor();
+ await settled();
+ const files=await atlasFiles();
+ assert.equal(files.filter(f=>f.includes('/atlas/')).length,6,'manifest and first five papers only');
+ assert(!files.some(f=>f.includes('/tpbm-')),'no full library download');
  assert.equal(await results.locator('article').count(),5,'all n-back');
  await results.locator('.brain-related button').filter({hasText:/左侧前额叶|Left prefrontal/}).click();
  await results.locator('.brain-learn summary').waitFor();
+ await settled();
  assert.equal(await results.locator('article').count(),3,'left n-back');
  assert((await results.locator('h2').innerText()).includes('n-back'));
  await results.locator('.brain-learn summary').click();
@@ -55,7 +67,8 @@ const run=async(browser,width,lang,night)=>{
  await regionSelect.selectOption('11');
  await results.locator('.brain-related select').selectOption('pvt');
  await results.locator('.brain-readout').first().waitFor();
- assert.equal(await results.locator('article').count(),3);
+ await settled();
+ assert.equal(await results.locator('article').count(),4,'right PFC vigilance studies');
  assert((await results.locator('.brain-tabs').innerText()).match(/头皮|scalp/i));
  assert((await results.locator('.brain-learn-links a').first().getAttribute('href')).endsWith('/rh'));
  await results.locator('[data-brain-key]').first().click();
@@ -125,12 +138,14 @@ const run=async(browser,width,lang,night)=>{
  assert.equal(await p.locator('#brain-region').inputValue(),'11');
  assert.equal(await panel.locator('h2').innerText(),lang==='zh'?'右侧前额叶':'Right prefrontal cortex');
  assert.equal(await panel.locator('.brain-tabs button').first().getAttribute('aria-pressed'),'true','tap switched result tab');
+ await settled();
  const first=panel.locator('[data-brain-key]').first();
  const key=await first.getAttribute('data-brain-key');
  assert(await panel.locator('[data-brain-key^="33525934:course:"]').count()>0,'expected phase records');
  await snap('direct');
  await first.click();
  await panel.locator('.brain-tabs button').nth(1).click();
+ await settled();
  const other=panel.locator('[data-brain-key]').first();
  const key2=await other.getAttribute('data-brain-key');
  await other.click();
@@ -142,6 +157,7 @@ const run=async(browser,width,lang,night)=>{
  assert.deepEqual(new URL(compare).searchParams.getAll('picked'),[key,key2]);
  await p.locator('#brain-region').selectOption('1');
  await p.waitForFunction(()=>document.querySelector('#brain-results h2')?.textContent.match(/左侧|Left/));
+ await settled();
  assert.equal(await panel.locator('[data-brain-key="'+key+'"]').count(),0);
  await p.goto(compare);
  await p.locator('#parameter-picked .selection-comparison[open] .group-compare-table').waitFor();

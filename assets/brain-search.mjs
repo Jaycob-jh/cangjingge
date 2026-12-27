@@ -1,8 +1,6 @@
-import {recordLink,protocols,observations,observationsFor} from './parameter-reading.mjs?v=3';
-import {tasks,categories,titlePatterns,relatedTitles,taskFindings,cardSites,notes,readingLinks,taskSource,taskMatches,regionGuides} from './brain-tasks.mjs?v=6';
-import {composeCourseIndex,sourceURL,courseValue} from './tpbm-course.mjs';
-import {loadEnglish,studyText,groupLabel,fieldLabel,formattedValue,locationText,isEnglish} from './parameter-labels.mjs';
-
+import {recordLink,protocols,observationsFor} from './parameter-reading.mjs?v=3';
+import {tasks,taskPaperCount,categories,titlePatterns,relatedTitles,taskFindings,cardSites,notes,readingLinks,taskSource,regionGuides} from './brain-tasks.mjs?v=7';
+import {fieldLabel,isEnglish} from './parameter-labels.mjs';
 // Desikan-Killiany labels on fsaverage5. These are broad browsing regions,
 // not anatomical assignments for individual electrodes or field models.
 const regions=[
@@ -162,24 +160,70 @@ function link(text,url){
 function button(text,fn,cls){
   const b=node('button',text,cls);b.type='button';b.onclick=fn;return b;
 }
+// The small manifest is a snapshot of the reviewed joins, not a second database.
+// Keep paper identity shared across tabs and reject mixed publication versions.
+export function openAtlas(data,readPacket){
+  if(data.schema!==1)throw Error('Unsupported atlas manifest');
+  const cards=new Map(data.catalog.map(([id,doi])=>[id,{id,doi}]));
+  const papers=data.papers.map(([id,year,card,file,version])=>({id,year,card,file,version}));
+  const rows=data.rows.map(([i,arm,kind,region,key])=>({
+    paper:papers[i],arm,kind,region:region||undefined,summary:arm<0,key
+  }));
+  const cache=new Map();
+  function matches(code,task){
+    return (data.scopes[code]?.[task?.id||'region']||[]).map(i=>rows[i]);
+  }
+  async function load(list){
+    const paper=list[0].paper;
+    let request=cache.get(paper);
+    if(!request){
+      request=readPacket(paper.file,paper.version).then(packet=>{
+        if(packet.version!==paper.version||packet.paper.id!==paper.id||packet.paper.card!==paper.card)
+          throw Error('Atlas update in progress');
+        if(packet.study){
+          if(packet.study.id!==paper.card)throw Error('Card mismatch');
+          cards.set(paper.card,{...packet.study,translations:new Map(Object.entries(packet.translations))});
+        }
+        Object.assign(paper,packet.paper);
+        return packet.arms;
+      }).catch(error=>{cache.delete(paper);throw error});
+      cache.set(paper,request);
+    }
+    const arms=await request;
+    for(const row of list){
+      if(row.entries)continue;
+      if(row.summary){row.entries=[];continue}
+      const [group,zh,en,entries]=arms[row.arm];
+      row.group=group;
+      row.key=paper.id+':'+group;
+      row.labels=[zh,en];
+      row.entries=entries.map(([field,value,source_url,where,cn,english,location])=>
+        ({field,value,source_url,where,cn:cn??value,english:english??value,location:location??where}));
+    }
+  }
+  return {cards,matches,load};
+}
+
 let library;
 async function read(file){
-  const r=await fetch(new URL('tpbm-'+file+'.json',import.meta.url));
+  const r=await fetch(new URL('atlas/'+file,import.meta.url),{signal:AbortSignal.timeout(14000)});
   if(!r.ok)throw Error(file);
   return r.json();
 }
-async function getIndex(){
-  const [base,arms,cards]=await Promise.all(['parameters','course-arms','studies'].map(read));
-  return {index:composeCourseIndex(base,arms),cards:new Map(cards.studies.map(s=>[s.id,s]))};
+function getIndex(){
+  return library??=read('index.json')
+    .then(data=>openAtlas(data,(id,version)=>read(id+'.json?v='+version)))
+    .catch(error=>{library=null;throw error});
 }
+const armTitle=row=>tr(...row.labels);
 const units={Wavelength_nm:'nm',Light_Mode:'',Power_mW:'mW',Irradiance_mW_cm2:'mW/cm²',Fluence_J_cm2:'J/cm²',Duration_min:'',Pulse_Frequency_Hz:'Hz',Duty_Cycle_pct:'%',Total_Sessions:'',Sessions_Per_Week:'',Sessions_Per_Day:'',Course_Weeks:''};
-function evidence(row,item){
-  const {field,where}=item;
+function evidence(item){
+  const {field}=item;
   const basis={Planned:tr('计划','Planned'),Completed:tr('实际完成','Completed')};
-  const text=(field==='Session_Count_Basis'&&basis[item.value])||formattedValue(item,courseValue(item));
+  const text=(field==='Session_Count_Basis'&&basis[item.value])||tr(item.cn,item.english);
   const label=/^(Total_Sessions|Sessions_Per_|Course_Weeks|Duty_Cycle|Power_|Irradiance_|Fluence_)/.test(field)?fieldLabel(field)+' ':'';
-  const a=link(label+text+(units[field]?' '+units[field]:''),sourceURL(item,row.paper));
-  a.title=fieldLabel(field)+' · '+locationText(where);
+  const a=link(label+text+(units[field]?' '+units[field]:''),item.source_url);
+  a.title=fieldLabel(field)+' · '+tr(item.where,item.location);
   a.setAttribute('aria-label',a.textContent+' · '+a.title);
   return a;
 }
@@ -189,7 +233,7 @@ export function connectSearch(onSelect){
   const hint=document.querySelector('#brain-hint'),stage=document.querySelector('.brain-stage');
   let current=0,hovered=0,tab='',limit=5,request=0,rows=[],cards;
   const picked=new Map();
-  let selectedTask=null,atlas,byRegion,regionRows=[];
+  let selectedTask=null,atlas;
   const codes=regions.flatMap((r,i)=>[i+1,i+11]);
   const taskName=t=>tr(...t.label);
   function selectedValue(){
@@ -210,7 +254,7 @@ export function connectSearch(onSelect){
     select.replaceChildren(new Option(label,''));
     for(const [key,title] of categories){
       const group=node('optgroup');group.label=tr(...title);
-      for(const t of tasks.filter(t=>t.category===key))group.append(new Option(taskName(t)+' · '+(Object.keys(t.refs).length+new Set(observations.filter(row=>row[1]===t.id).map(row=>row[0])).size),'task:'+t.id));
+      for(const t of tasks.filter(t=>t.category===key))group.append(new Option(taskName(t)+' · '+taskPaperCount(t),'task:'+t.id));
       select.append(group);
     }
     for(const side of [10,0]){
@@ -235,7 +279,7 @@ export function connectSearch(onSelect){
     if(!tray)return;
     tray.replaceChildren();
     for(const row of picked.values()){
-      const text=titleOf(row.paper)+' · '+groupLabel(row);
+      const text=titleOf(row.paper)+' · '+armTitle(row);
       const remove=button(text+' ×',()=>{picked.delete(row.key);updatePicked()});
       remove.setAttribute('aria-label',tr('移除 ','Remove ')+text);
       tray.append(remove);
@@ -272,18 +316,19 @@ export function connectSearch(onSelect){
     article.append(header,node('h3',paper.title));
     const source=taskSource(cards,selectedTask,paper);
     if(study){
-      const value=k=>studyText(study.id,study.fields[k].value);
+      const translate=v=>isEnglish()?(study.translations.get(v)??v):v;
+      const value=k=>translate(study.fields[k].value);
       function detail(k,label){
         const f=study.fields[k],src=study.sources[f?.source];
         if(!src?.url||!f.value)return;
         const line=node('div',null,'brain-field');
         const a=link(value(k),src.url);
-        a.title=studyText(study.id,src.label);
+        a.title=translate(src.label);
         line.append(node('strong',label+'　'),a);return line;
       }
       if(source){
         const line=node('div',null,'brain-readout');
-        line.append(node('strong',tr('测量指标','Measures')+'　'),value('readout'),' ',link(studyText(study.id,source.label),source.url));
+        line.append(node('strong',tr('测量指标','Measures')+'　'),value('readout'),' ',link(translate(source.label),source.url));
         article.append(line);
       }
       const info=node('details',null,'brain-protocol');
@@ -299,7 +344,7 @@ export function connectSearch(onSelect){
       for(const [i,result] of findings.entries()){
         const src=study.sources[result.source];
         const line=node('p',null,'brain-finding');
-        line.append(node('strong',tr('论文结果','Study finding')+'　'),studyText(study.id,result.text),' ',link(studyText(study.id,src.label),src.url));
+        line.append(node('strong',tr('论文结果','Study finding')+'　'),translate(result.text),' ',link(translate(src.label),src.url));
         (i?more:article).append(line);
       }
       if(findings.length>1)article.append(more);
@@ -340,20 +385,20 @@ export function connectSearch(onSelect){
       const item=node('div',null,'brain-arm');
       const content=node('div',null,'brain-arm-main');
       const params=node('div',null,'brain-values');
-      const group=node('strong',groupLabel(row));
+      const group=node('strong',armTitle(row));
       const note=row.entries.find(e=>e.field==='Protocol_Note');
       if(note){
         const more=node('details');
-        more.append(node('summary',tr('方案说明','Protocol')),link(studyText(study?.id,note.value),sourceURL(note,paper)));
+        more.append(node('summary',tr('方案说明','Protocol')),link(tr(note.value,note.english),note.source_url));
 
         content.append(more);
       }
       const targets=row.entries.filter(e=>e.field==='Target');
-      params.append(group,...targets.map(e=>evidence(row,e)));
+      params.append(group,...targets.map(e=>evidence(e)));
       const basis=row.entries.find(e=>e.field==='Session_Count_Basis');
-      if(basis)params.append(evidence(row,basis));
+      if(basis)params.append(evidence(basis));
       for(const key of Object.keys(units)){
-        for(const e of row.entries.filter(e=>e.field===key))params.append(evidence(row,e));
+        for(const e of row.entries.filter(e=>e.field===key))params.append(evidence(e));
       }
       const add=button('',()=>{
         if(picked.has(row.key))picked.delete(row.key);
@@ -391,11 +436,11 @@ export function connectSearch(onSelect){
   function related(){
     const box=node('div',null,'brain-related');
     if(selectedTask){
-      if(!codes.some(code=>taskMatches(cards,selectedTask,byRegion.get(code)).length))return box;
+      if(!codes.some(code=>atlas.matches(code,selectedTask).length))return box;
       box.append(node('strong',tr('论文涉及的位置','Sites in these studies')));
-      if(current&&rows.length<taskMatches(cards,selectedTask,atlas.rows).length)box.append(button(tr('所有位置','All sites'),()=>choose(0,false,selectedTask)));
+      if(current&&rows.length<atlas.matches(0,selectedTask).length)box.append(button(tr('所有位置','All sites'),()=>choose(0,false,selectedTask)));
       for(const code of codes){
-        const here=taskMatches(cards,selectedTask,byRegion.get(code));
+        const here=atlas.matches(code,selectedTask);
         if(!here.length)continue;
         const jump=button(name(code),()=>choose(code,false,selectedTask,true));
         jump.setAttribute('aria-pressed',String(code===current));box.append(jump);
@@ -404,7 +449,7 @@ export function connectSearch(onSelect){
         box.append(button(tr('看该区全部研究','All studies here'),()=>choose(current)));
       }
     }else{
-      const relatedTasks=tasks.filter(t=>taskMatches(cards,t,regionRows).length);
+      const relatedTasks=tasks.filter(t=>atlas.matches(current,t).length);
       if(relatedTasks.length){
         box.append(node('strong',tr('按实验任务看','Studies by task')));
         const pick=node('select');
@@ -501,7 +546,26 @@ export function connectSearch(onSelect){
     }
     if(current)nav.before(explore());
     const papers=[...grouped.values()].sort((a,b)=>Number(!!a[0].summary)-Number(!!b[0].summary)||Number(cards.has(b[0].paper.card))-Number(cards.has(a[0].paper.card))||b[0].paper.year-a[0].paper.year);
-    for(const list of papers.slice(0,limit))panel.append(renderPaper(list));
+    // Paint the controls and count immediately. Resolve each visible paper
+    // independently, keeping the reviewed order even on a slow connection.
+    for(const list of papers.slice(0,limit)){
+      const slot=node('div',null,'brain-loading');
+      panel.append(slot);
+      const fill=async()=>{
+        slot.textContent=tr('正在读取论文…','Loading paper…');
+        try{
+          await atlas.load(list);
+          if(!slot.isConnected)return;
+          slot.replaceWith(renderPaper(list));
+          updatePicked();
+        }catch{
+          if(!slot.isConnected)return;
+          slot.replaceChildren(node('span',tr('论文未能载入。','Paper unavailable. ')),
+            button(tr('重试','Retry'),fill));
+        }
+      };
+      fill();
+    }
     if(papers.length>limit)panel.append(button(tr('查看更多论文','More papers'),()=>{limit+=5;render()}));
     if(selectedTask&&titlePatterns[selectedTask.id])panel.append(additional(selectedTask));
     updatePicked();
@@ -519,17 +583,13 @@ export function connectSearch(onSelect){
       panel.replaceChildren(node('h2',heading()),node('p',tr('正在查找相关研究…','Finding studies…')));
     }
     try{
-      const data=await (library??=getIndex());
-      if(isEnglish())await loadEnglish();
+      const data=await getIndex();
       if(ticket!==request)return;
-      cards=data.cards;
-      atlas??=buildAtlas(data.index,cards);
-      byRegion=atlas.byRegion;
-      regionRows=current?byRegion.get(current):atlas.rows;
-      rows=task?taskMatches(cards,task,regionRows):regionRows;
+      atlas=data;
+      cards=atlas.cards;
+      rows=atlas.matches(current,task);
       render();
     }catch(error){
-      library=null;
       if(ticket!==request)return;
       panel.replaceChildren(node('p',tr('研究数据暂时无法加载。','Research data unavailable.')),button(tr('重试','Retry'),()=>choose(code,false,task)));
     }
@@ -539,6 +599,12 @@ export function connectSearch(onSelect){
     }
   }
   options();
+  // Warm the manifest on intent, never the full library on a home visit.
+  const warm=()=>{if(!navigator.connection?.saveData)getIndex().catch(()=>{})};
+  for(const control of [select,stage,document.querySelector('.atlas-toggle')]){
+    control?.addEventListener('pointerdown',warm,{passive:true});
+    control?.addEventListener('focus',warm);
+  }
   select.onchange=()=>{
     const id=select.value.split(':')[1];
     if(id)choose(0,false,tasks.find(t=>t.id===id));

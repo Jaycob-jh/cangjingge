@@ -253,3 +253,8 @@ body:not(.quarto-dark) .brain-stage img {filter:invert(1) hue-rotate(180deg) sat
 .atlas-scene .scene-meta{grid-row:4;position:relative;inset:auto;justify-self:center;margin-top:.5rem}
 .atlas-scene .cortex-views button{min-height:40px;white-space:nowrap}}
 @media(max-width:700px){#latest-picks{grid-template-columns:1fr;gap:1rem}}
+.atlas-loading{position:absolute;top:48%;inset-inline:0;text-align:center;color:var(--cj-muted)}
+.brain-loading{padding:1rem 0;color:var(--cj-muted);border-top:1px solid var(--cj-line)}
+.brain-loading button{margin-inline-start:.6rem}
+#latest-picks article>a+button{margin-inline-start:.65rem}
+@media(max-width:760px){#latest-picks button,.brain-actions button,.brain-tabs button{min-height:40px}}

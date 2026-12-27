@@ -1,5 +1,5 @@
 import {temperatureLabel,groupLabel,fieldWithUnit,formattedValue,locationText,description,isEnglish} from './parameter-labels.mjs';
-import {courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-wavelength';
+import {courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-field-links';
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const values=(row,key)=>row.entries.filter(e=>e.field===key).map(e=>courseValue(e));
 const join=(row,key,suffix='')=>values(row,key).map(v=>v+suffix).join(' / ');

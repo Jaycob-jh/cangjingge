@@ -1,4 +1,4 @@
-import {courseFieldLabels, courseValue, sourceURL} from './tpbm-course.mjs?v=20261203-arm-preview';
+import {courseFieldLabels, courseValue, sourceURL} from './tpbm-course.mjs?v=20261202-field-links';
 
 let armIndex;
 function loadArms() {

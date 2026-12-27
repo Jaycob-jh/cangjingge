@@ -176,6 +176,7 @@ route("animal","www","情景样记忆 · What–Where–Which","What–Where–W
   ["salehpour-2017-aging-laser","task_www","task_www"],
 ]);
 route("animal","open","旷场活动","Open field","open field",[
+  ["mohammed-2023-open-field","result","result"],
   ["moro-2013-mptp-strains","b","b"],
   ["athari-2026-dose-synaptic-memory","task_open","task_open"],
   ["cardoso-2021-aging-learning-course","task_open","task_open"],
@@ -284,6 +285,7 @@ route("clinical","concussion","脑损伤症状评估","Brain injury symptoms","t
   ["taylor-2024-concussion","result","result"],
 ]);
 route("clinical","motor","帕金森病运动评估","Parkinson’s motor assessments","Parkinson",[
+  ["mcgee-2023-parkinson-motor","result","result"],
   ["herkes-2023-parkinson-helmet","r","r"],
   ["saltmarche-2025-parkinson-exercise","r","r"],
   ["santos-2019-parkinson-walking","task_motor","task_motor"],
@@ -571,7 +573,20 @@ export function taskSource(cards,task,paper){
 
 // Some cards describe multiple cohorts or independent experiments. Do not
 // transfer a task across cases, calibration runs, species or measurement arms.
-function relevant(task,{group:g,paper:{card:id}}){
+// Two originally arm-only papers now have study cards. Keep their reviewed
+// group restrictions and count each paper once in the task selector.
+const promoted=new Map([
+ ['37109183','mcgee-2023-parkinson-motor'],
+ ['37917308','mohammed-2023-open-field']
+]);
+export function taskPaperCount(task){
+ const ids=new Set(Object.keys(task.refs));
+ for(const [pmid,key] of observations)if(key===task.id)ids.add(promoted.get(pmid)??pmid);
+ return ids.size;
+}
+function relevant(task,{group:g,paper:{card:id,id:pmid}}){
+  if(promoted.get(pmid)===id&&id)return observations.some(([p,k,groups])=>
+    p===pmid&&k===task.id&&groups.includes(g));
   switch(id){
     case 'semyachkina-2023-sleep-drainage': return task.id!=='learn';
     case 'battesha-2025-parkinson-multisite-course': return !g.includes('followup');

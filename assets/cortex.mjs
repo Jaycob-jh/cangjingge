@@ -1,4 +1,4 @@
-import {pickRegion,labelRegion,connectSearch} from './brain-search.mjs?v=6';
+import {pickRegion,labelRegion,connectSearch} from './brain-search.mjs?v=7';
 // fsaverage5 pial surfaces. Coordinates are centered and stored in quarter-mm units.
 // Colors, links and moving lights are artwork, not measurements.
 const canvas=document.getElementById('atlas-cortex');
@@ -12,7 +12,7 @@ let visible=true, paused=reduce.matches, time=0, frame=0, last=0, draw;
 const reset=document.querySelector('.atlas-reset');
 const views=document.querySelector('.cortex-views');
 if(views){
- views.hidden=false;
+ views.hidden=true;
  views.addEventListener('click',e=>{
    const view=e.target.dataset.view;
    if(!view)return;
@@ -46,6 +46,9 @@ function labels(){
   toggle.setAttribute('aria-label',paused?(en?'Play animation':'播放动画'):(en?'Pause animation':'暂停动画'));
   toggle.title=toggle.getAttribute('aria-label');
 }
+// Localize controls even before the mobile WebGL view has been opened.
+labels();
+document.addEventListener('cangjingge:language',labels);
 function refresh(){
   if(!pending)pending=requestAnimationFrame(()=>{pending=0;if(draw&&visible&&!document.hidden)draw()});
 }
@@ -103,7 +106,6 @@ function interact(){
     e.preventDefault();
   });
   reset.onclick=resetView;
-  document.addEventListener('cangjingge:language',labels);
   new MutationObserver(refresh).observe(document.body,{attributes:true,attributeFilter:['class']});
 }
 
@@ -299,21 +301,30 @@ function build(gl,data,parcels){
   canvas.addEventListener('webglcontextlost',()=>observer.disconnect(),{once:true});
   return render;
 }
+const loader=stage.querySelector('.atlas-loading');
+function fallback(){
+  loader.hidden=true;
+  views.hidden=true;
+  poster.src=poster.dataset.src;
+  poster.hidden=false;
+  toggle.hidden=reset.hidden=true;
+  stage.classList.remove('ready');
+}
 async function init(){
   try{
     const gl=canvas.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:true});
-    if(!gl)return;
+    if(!gl)return fallback();
     const [data,labels]=await Promise.all(['cortex.bin','cortex-regions.bin'].map(async file=>{
       const response=await fetch(new URL(file,import.meta.url));
       if(!response.ok)throw Error(file);
       return response.arrayBuffer();
     }));
     draw=build(gl,data,new Uint8Array(labels));draw();
-    poster.hidden=true;toggle.hidden=reset.hidden=false;stage.classList.add('ready');
+    loader.hidden=poster.hidden=true;views.hidden=toggle.hidden=reset.hidden=false;stage.classList.add('ready');
     interact();
     stage.dispatchEvent(new Event('atlas:ready'));
     canvas.addEventListener('webglcontextlost',()=>{
-      paused=true;draw=null;display();poster.hidden=false;toggle.hidden=reset.hidden=true;canvas.hidden=overlay.hidden=true;
+      paused=true;draw=null;display();fallback();canvas.hidden=overlay.hidden=true;
       stage.classList.remove('ready');stage.removeAttribute('tabindex');
       stage.removeAttribute('aria-label');stage.dispatchEvent(new Event('atlas:ready'));
     });
@@ -324,7 +335,18 @@ async function init(){
     display();
   }catch{
     paused=true;cancelAnimationFrame(frame);
-    poster.hidden=false;toggle.hidden=true;stage.classList.remove('ready');
+    fallback();
   }
 }
-init();
+// A collapsed mobile map needs neither a WebGL context nor the mesh.
+const opener=document.querySelector('.atlas-toggle');
+function start(){
+  if(compact.matches&&opener?.getAttribute('aria-expanded')==='false')return;
+  opener?.removeEventListener('click',scheduleStart);
+  compact.removeEventListener('change',start);
+  init();
+}
+function scheduleStart(){queueMicrotask(start)}
+opener?.addEventListener('click',scheduleStart);
+compact.addEventListener('change',start);
+start();
