@@ -12,6 +12,10 @@ toc: false
   <input id="wx-search" class="form-control" type="search" maxlength="400">
   <div id="wx-controls" translate="no">
     <div id="wx-topics" role="group"></div>
+    <div class="wx-fields">
+      <select class="form-select" id="wx-discipline" aria-label="学科"></select>
+      <select class="form-select" id="wx-subject" aria-label="二级主题"></select>
+    </div>
     <div class="wx-summary">
       <span role="status" id="wx-status">正在读取目录…</span>
       <button type="button" id="wx-reset" hidden></button>
@@ -23,6 +27,8 @@ toc: false
 <style>
 .wx-literature {max-width:52rem;margin:auto;line-height:1.7}
 .wx-literature input {margin-block:.4rem 1rem}
+.wx-fields {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:.6rem;margin-top:.8rem}
+.wx-fields select {min-width:0;text-overflow:ellipsis}
 #wx-topics,.wx-summary {display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
 .wx-literature button {background:transparent;border:1px solid var(--bs-border-color);color:inherit;border-radius:.45rem;padding:.35rem .7rem;font-size:.9rem}
 #wx-topics [aria-pressed=true] {background:#12539c;color:white;border-color:#12539c}

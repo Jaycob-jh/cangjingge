@@ -1,5 +1,7 @@
 import {normalize, readingQuery} from './reading-query.mjs';
 
+import {inferTopics,subjectNames} from './catalog-topics.mjs';
+
 const endpoint='https://cangjingge-wechat-index.jaycob6677.chatgpt.site/catalogue';
 const topics=new Map([
   ['经颅光刺激','Transcranial photobiomodulation'],
@@ -29,9 +31,15 @@ export function publicArticles(data){
   return [...unique.values()];
 }
 
-export function findArticles(rows,query,topic){
+export function articleSubjects(row){
+  return inferTopics(row.title);
+}
+
+export function findArticles(rows,query,topic,discipline='',subject=''){
   const matches=readingQuery(query);
   return rows.filter(row=>(!topic || row.topic===topic) &&
+    (!discipline||articleSubjects(row).includes(discipline)) &&
+    (!subject||articleSubjects(row).includes(subject)) &&
     matches(normalize([row.title,row.topic,topics.get(row.topic)].join(' '))));
 }
 
@@ -43,6 +51,11 @@ if(typeof document!=='undefined'){
   const reset=document.getElementById('wx-reset');
   const retry=document.getElementById('wx-retry');
   const params=new URLSearchParams(location.search);
+  const parent=document.getElementById('wx-discipline');
+  const child=document.getElementById('wx-subject');
+  let discipline=params.get('discipline')||'';
+  let subject=params.get('subject')||'';
+  if(!discipline && subjectNames[subject])discipline=subject.split('.')[0];
   let selected=params.get('topic')||'';
   field.value=params.get('keyword')||'';
   let articles;
@@ -56,8 +69,20 @@ if(typeof document!=='undefined'){
         (en?'Could not load articles.':'目录暂时无法读取。');
       return;
     }
-    const matches=findArticles(articles,field.value,selected);
-    const all=findArticles(articles,field.value,'');
+    const codes=new Set(articles.flatMap(articleSubjects));
+    const name=id=>subjectNames[id][en?1:0];
+    function options(control,caption,value,accept){
+      const keys=[...codes].filter(id=>subjectNames[id] && accept(id)).sort();
+      control.setAttribute('aria-label',caption);
+      control.replaceChildren(new Option(caption,''),...keys.map(id=>new Option(name(id),id)));
+      control.value=keys.includes(value)?value:'';
+      control.disabled=!keys.length;
+      return control.value;
+    }
+    discipline=options(parent,en?'All disciplines':'全部学科',discipline,id=>!id.includes('.'));
+    subject=options(child,en?'All subtopics':'全部二级主题',subject,id=>id.includes('.')&&(!discipline||id.startsWith(discipline+'.')));
+    const matches=findArticles(articles,field.value,selected,discipline,subject);
+    const all=findArticles(articles,field.value,'',discipline,subject);
     for(const button of filters.children){
       const name=button.value;
       const n=name?all.filter(row=>row.topic===name).length:all.length;
@@ -65,7 +90,7 @@ if(typeof document!=='undefined'){
       button.textContent=(name?label(name):en?'All':'全部')+' · '+n;
       button.setAttribute('aria-pressed',String(name===selected));
     }
-    reset.hidden=!field.value&&!selected;
+    reset.hidden=!field.value&&!selected&&!discipline&&!subject;
     reset.textContent=en?'Clear filters':'清空筛选';
     status.textContent=matches.length?
       (en?matches.length+(matches.length===1?' article':' articles'):matches.length+' 篇'):
@@ -74,7 +99,7 @@ if(typeof document!=='undefined'){
     for(const row of matches){
       const item=document.createElement('li');
       const topic=document.createElement('small');
-      topic.textContent=label(row.topic);
+      topic.textContent=[...new Set([label(row.topic),...articleSubjects(row).filter(id=>id.includes('.')).map(name)])].join(' · ');
       const link=document.createElement('a');
       link.href=row.url;
       link.rel='noreferrer';
@@ -86,7 +111,7 @@ if(typeof document!=='undefined'){
   }
   function update(){
     const url=new URL(location.href);
-    for(const [key,value] of [['keyword',field.value.trim()],['topic',selected]]){
+    for(const [key,value] of [['keyword',field.value.trim()],['topic',selected],['discipline',discipline],['subject',subject]]){
       if(value)url.searchParams.set(key,value);
       else url.searchParams.delete(key);
     }
@@ -120,7 +145,9 @@ if(typeof document!=='undefined'){
   }
   field.oninput=event=>{if(!event.isComposing)update()};
   field.oncompositionend=update;
-  reset.onclick=()=>{field.value='';selected='';update();field.focus()};
+  parent.onchange=()=>{discipline=parent.value;subject='';update()};
+  child.onchange=()=>{subject=child.value;if(subject)discipline=subject.split('.')[0];update()};
+  reset.onclick=()=>{discipline='';subject='';field.value='';selected='';update();field.focus()};
   retry.onclick=load;
   document.addEventListener('cangjingge:language',render);
   load();

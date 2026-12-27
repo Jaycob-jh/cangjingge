@@ -10,6 +10,7 @@ project:
     - assets/digest-english.mjs
     - assets/reading-query.mjs
     - assets/wechat.mjs
+    - assets/catalog-topics.mjs
     - assets/search-intent.mjs
     - assets/match-detail.mjs
     - assets/workspace.mjs

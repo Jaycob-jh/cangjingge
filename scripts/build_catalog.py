@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Publish only the curated catalog schema; source provenance and merge statistics stay outside Git."""
 from pathlib import Path
+import subprocess
 import argparse, hashlib, html, json, re
 from literature_common import normalize_doi
 
@@ -67,6 +68,19 @@ def validate_catalog(catalog, root=ROOT):
 
 def main():
     catalog=json.loads((ROOT/'data/catalog.json').read_text(encoding='utf-8'))
+    validate_catalog(catalog)
+    # Apply title rules only to the published copy. The editorial file remains authoritative.
+    rows = catalog['records']
+    batch = [{'title':r['title'], 'topics':r['topics']} for r in rows]
+    result = subprocess.run(
+        ['node', '--input-type=module', '-e',
+         "import {fillTopics} from './assets/catalog-topics.mjs';"
+         "import {readFileSync} from 'node:fs';"
+         "console.log(JSON.stringify(JSON.parse(readFileSync(0,'utf8')).map(fillTopics)))"],
+        cwd=ROOT, input=json.dumps(batch,ensure_ascii=False), encoding='utf-8',
+        stdout=subprocess.PIPE, check=True)
+    for row, assigned in zip(rows, json.loads(result.stdout), strict=True):
+        row['topics'] = assigned
     records,topics=validate_catalog(catalog)
     (ROOT/'assets/catalog.json').write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
     print(f'完整目录验证通过：{records} 条，{topics} 类；公开字段及 DOI 唯一性通过。')
