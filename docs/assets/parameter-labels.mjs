@@ -13,7 +13,23 @@ export function dictionary(primary,backup){
  const first=primary().catch(error=>{start();throw error});
  return Promise.any([first,alternate]).finally(()=>clearTimeout(timer));
 }
+// Each static study page can resolve its own text and notes offline.
+export const cardData=(()=>{
+ const packet=globalThis.document?.getElementById?.('card-data');
+ if(!packet)return null;
+ try{
+  const data=JSON.parse(packet.textContent);
+  if(data.study.id===document.getElementById('study-reading-links')?.dataset.study
+    &&Array.isArray(data.labels))return data;
+ }catch{/* Older pages and damaged packets use the full dictionaries. */}
+ return null;
+})();
 export function loadEnglish(){
+ if(cardData&&!loading){
+  descriptions=new Map(cardData.labels);
+  studies={[cardData.study.id]:cardData.english};
+  loading=Promise.resolve();
+ }
  return loading??=Promise.all([
    dictionary(()=>import('./parameter-english.mjs'),()=>import('./parameter-english.mjs?retry=1')),
    dictionary(()=>import('./study-english.mjs'),()=>import('./study-english.mjs?retry=1'))

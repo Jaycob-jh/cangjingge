@@ -55,6 +55,12 @@ source.value = params.get('source') || '';
 let limit = pageSize;
 function render() {
   const matchesQuery=readingQuery(query.value);
+  const shown=[];
+  const visibility=(node,hidden)=>{
+    if(node.hidden===hidden)return;
+    node.hidden=hidden;
+    if(!hidden&&grouped)shown.push(node);
+  };
   let matches = 0;
   const matchedDays = new Set();
   for (const card of cards) {
@@ -66,12 +72,19 @@ function render() {
       matches += 1;
       matchedDays.add(card.date);
     }
-    card.element.hidden = !match || (grouped ? matchedDays.size : matches) > limit;
+    visibility(card.element,!match || (grouped ? matchedDays.size : matches) > limit);
   }
   const pages = grouped ? matchedDays.size : matches;
-  for (const lane of lanes) lane.hidden = !lane.querySelector('.recommendation-card:not([hidden])');
+  for (const lane of lanes) visibility(lane,!lane.querySelector('.recommendation-card:not([hidden])'));
   for (const group of groups) {
-    group.hidden = !group.querySelector('.recommendation-card:not([hidden])');
+    visibility(group,!group.querySelector('.recommendation-card:not([hidden])'));
+  }
+  if(shown.length){
+    const roots=new Set(shown);
+    for(const element of shown){
+      if(!roots.has(element.parentElement)&&!roots.has(element.parentElement.parentElement))
+        document.dispatchEvent(new CustomEvent('cangjingge:recommendation-shown',{detail:element}));
+    }
   }
   count.textContent = grouped ? `${matchedDays.size} 天 · ${matches} 条推荐` : `共 ${matches} 期荐读`;
   empty.hidden = matches > 0;

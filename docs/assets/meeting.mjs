@@ -1,6 +1,7 @@
 import {loadCatalog} from './citations.mjs?v=20261222-copy';
 import {groupLabel,fieldLabel,fieldWithUnit,formattedValue,locationText,description,studyText,loadEnglish} from './parameter-labels.mjs';
 import {courseValue,sourceURL} from './tpbm-course.mjs?v=20261202-field-links';
+import * as labelsModule from './parameter-labels.mjs';
 import {dailyMetadata} from './daily-metadata.mjs';
 const base='https://jaycob-jh.github.io/cangjingge/';
 const en=()=>document.documentElement.dataset.ui==='en';
@@ -10,6 +11,8 @@ const doi=d=>String(d||'').toLowerCase().trim().replace(/^(?:doi:\s*|https?:\/\/
 const root=new URL('../',import.meta.url);
 let studies;
 async function lookup(record){
+  const current=labelsModule.cardData?.study;
+  if(current&&record.card===current.id)return current;
   const all=await (studies??=fetch(new URL('assets/tpbm-studies.json',root)).then(r=>r.json()).then(d=>d.studies));
   return all.find(s=>record.card===s.id||doi(record.doi)&&doi(record.doi)===doi(s.doi));
 }
@@ -96,7 +99,11 @@ export function dailyButton(card){
 if(location.pathname.includes('/library/tpbm/')){
  const id=location.pathname.split('/').pop().replace(/\.html$/,'');
  const target=document.querySelector('.tp-study-actions');
- if(target)Promise.all([lookup({card:id}),loadCatalog()]).then(([s,c])=>{
+ const data=labelsModule.cardData;
+ if(target&&data?.study.id===id){
+   const s=data.study;
+   target.append(paperButton({author:s.short,title:s.title,doi:s.doi,url:s.fulltext,...data.record,card:id}));
+ }else if(target)Promise.all([lookup({card:id}),loadCatalog()]).then(([s,c])=>{
    if(!s)return;
    const paper=c.records.find(r=>s.doi&&doi(r.doi)===doi(s.doi));
    target.append(paperButton({author:s.short,title:s.title,doi:s.doi,url:s.fulltext,...paper,card:id}));

@@ -1,4 +1,5 @@
 """Progressive enhancement of the public entry points after Quarto rendering."""
+from html.parser import HTMLParser
 import hashlib
 import json
 import re
@@ -88,7 +89,7 @@ def early_modules(route, prefix):
                    'research/tpbm-questions.html') or route.startswith('research/topic-'):
         names = ['topic-english.mjs']
     elif route in ('research/ask.html','research/tpbm-parameters.html',
-                   'research/tpbm-compare.html','library/record.html'):
+                   'research/tpbm-compare.html'):
         names = ['parameter-english.mjs','study-english.mjs']
     else:
         return ''
@@ -100,10 +101,74 @@ def early_modules(route, prefix):
             'l.rel="modulepreload";l.href=href;document.head.append(l)}}catch{}</script>')
 
 
+
+
+
+class StudyStrings(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.values = set()
+
+    def handle_data(self, text):
+        value = text.strip()
+        self.values.update((value, value.removesuffix('（')))
+
+    def handle_starttag(self, tag, attrs):
+        for name, value in attrs:
+            if value and name in ('aria-label', 'placeholder', 'title', 'alt', 'label'):
+                self.handle_data(value)
+
+
+def study_packets(docs):
+    """Use only exact matches in the existing dictionaries and public data."""
+    folder = docs/'assets'
+    def data(name):
+        return json.loads((folder/name).read_text(encoding='utf8'))
+    def doi(value):
+        return re.sub(r'^(?:doi:\s*|https?://doi.org/)', '', (value or '').strip().lower())
+    records = {}
+    for record in data('catalog.json')['records']:
+        if key := doi(record.get('doi')):
+            records.setdefault(key, {k:record[k] for k in ('title','authors','year','doi','pmid','url') if k in record})
+    output = subprocess.run(['node','--input-type=module','-e',
+        "import {studyEnglish,sourceEnglish} from './study-english.mjs';"
+        "import {descriptions} from './parameter-english.mjs';"
+        "process.stdout.write(JSON.stringify([studyEnglish,Object.fromEntries([...descriptions,...sourceEnglish])]));"],
+        cwd=folder, capture_output=True, check=True)
+    translations, labels = json.loads(output.stdout)
+    for study in data('tpbm-studies.json')['studies']:
+        key = study['id']
+        path = docs/'library/tpbm'/f'{key}.html'
+        html = path.read_text(encoding='utf8')
+        if f'id="study-reading-links" data-study="{key}"' not in html:
+            raise ValueError(f'Study ID mismatch: {key}')
+        parser = StudyStrings()
+        parser.feed(html)
+        parser.close()
+        # The meeting-notes button also quotes these fields and source labels.
+        fields = {k:v for k,v in study['fields'].items() if k in (
+            'population','design','target','wavelength','mode','irradiance','duration','dose','control')}
+        for text in [study['interpretation'], *(f['value'] for f in fields.values()),
+                     *(r['text'] for r in study['results']), *(s['label'] for s in study['sources'].values())]:
+            parser.handle_data(text)
+        values = {re.sub('[\u00a0\u202f]', ' ', v) for v in parser.values} | parser.values
+        packet = {
+            'study': {**{k:study.get(k) for k in ('id','short','title','doi','fulltext','results','interpretation','reading')},
+                      'fields':fields, 'sources':{k:{'url':s['url'],'label':s['label']} for k,s in study['sources'].items()}},
+            'record': records.get(doi(study.get('doi')), {}),
+            'english': translations.get(key),
+            'labels': [[v,labels[v]] for v in sorted(values) if v in labels],
+        }
+        encoded = json.dumps(packet,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+        yield path.relative_to(docs).as_posix(), '<script type="application/json" id="card-data">'+encoded+'</script>'
+
+
 def prepare(docs):
     groups = list(bundles(docs))
     themes = list(local_themes(docs))
+    packets = dict(study_packets(docs))
     pages = dict(PAGES)
+    pages.update(dict.fromkeys(packets, ("reading-links.json",)))
     for topic in (docs/'research').glob('topic-*.html'):
         pages['research/'+topic.name] = ()
     for route, preloads in pages.items():
@@ -112,6 +177,9 @@ def prepare(docs):
         prefix = '../' * route.count('/')
         for old, new in themes:
             text = text.replace('site_libs/bootstrap/'+old,'site_libs/bootstrap/'+new)
+        if route in packets:
+            text = re.sub(r'<script type="application/json" id="card-data">.*?</script>\n?', '', text, flags=re.S)
+            text = text.replace('</head>', packets[route]+'\n</head>',1)
         if route == 'index.html':
             text = pre_render(text, (docs/'assets/home-feed.json').read_bytes())
         # Never strip the math renderer from a document with expressions.

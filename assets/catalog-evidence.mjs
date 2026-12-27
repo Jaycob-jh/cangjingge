@@ -21,7 +21,7 @@ function element(tag, text) {
   if (text !== undefined) node.textContent = text;
   return node;
 }
-import {fieldWithUnit,groupLabel,formattedValue,locationText,isEnglish,description} from './parameter-labels.mjs';
+import {loadEnglish,fieldWithUnit,groupLabel,formattedValue,locationText,isEnglish,description} from './parameter-labels.mjs';
 const evidenceType = {Direct:'直接报告', Converted:'单位换算', Calculated:'计算值'};
 function status(item) {
   return item.pending || item.source_review_required ? '待核' : evidenceType[item.kind];
@@ -31,7 +31,11 @@ const firstFields = ['Target', 'Light_Source', 'Wavelength_nm', 'Light_Mode', 'P
 
 export async function showArms(container, record, pmid, fieldNames) {
   const normalize = doi => String(doi || '').trim().toLowerCase().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/)/, '');
-  const arms = ((await loadArms()).get(pmid) || []).filter(arm => normalize(arm.doi) === normalize(record.doi));
+  const translate=()=>loadEnglish().catch(()=>console.warn('English labels unavailable'));
+  const english=isEnglish();
+  const [index]=await Promise.all([loadArms(),english?translate():null]);
+  if(!english&&isEnglish())await translate();
+  const arms = (index.get(pmid) || []).filter(arm => normalize(arm.doi) === normalize(record.doi));
   if (!arms.length) throw Error('没有同篇实验组');
   const labels = {...courseFieldLabels(fieldNames), Duration_min:'照射时长'};
   const switcher = element('label', '实验组或治疗阶段');
@@ -123,6 +127,20 @@ export async function showArms(container, record, pmid, fieldNames) {
     compare.href = destination.href;
     panel.append(copy, feedback, compare);
   }
+  // The group may have first been opened in Chinese, before labels were needed.
+  document.addEventListener('cangjingge:language',()=>{
+    if(!isEnglish())return;
+    const open=[...panel.querySelectorAll('details')].map(d=>d.open);
+    const selected=select.value;
+    select.replaceChildren(...arms.map(arm=>{
+      const option=new Option(arm.label,arm.id);
+      option.dataset.uiEn=description(arm.label,true);
+      return option;
+    }));
+    select.value=selected;
+    render();
+    panel.querySelectorAll('details').forEach((d,i)=>{d.open=!!open[i]});
+  });
   select.addEventListener('change', render);
   render();
 }

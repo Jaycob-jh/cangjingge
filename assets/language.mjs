@@ -1310,6 +1310,7 @@ const home=document.querySelector('.atlas-home');
 const toolbar=document.querySelector('#quarto-header .quarto-navbar-tools');
 const root=new URL('../',import.meta.url);
 const page=location.pathname.slice(root.pathname.length).replace(/index\.html$/,'');
+const dailyPage=page==='notes/daily.html';
 const questionList=page==='notes/questions.html';
 const guide=questionList||/^research\/(?:$|(?:topic-[^/]+|history[^/]*|personalized-networks|tpbm|eeg-cognition|tpbm-questions)\.html$)/.test(page);
 let guideLabels,evidenceLabels;
@@ -1552,6 +1553,7 @@ function english(text,el){
 function localize(node,field=''){
   const el=field?node:node.parentElement;
   if(!el)return;
+  if(dailyPage&&lang==='zh'&&!originals.has(node))return;
   const value=field?el.getAttribute(field):node.data;
   if(!value?.trim()||el.closest(excluded))return;
   const record=originals.get(node);
@@ -1559,7 +1561,8 @@ function localize(node,field=''){
   const source=prev?.written===value?prev.source:value;
   const trimmed=source.trim();
   const alternate=field==='aria-label'?el.getAttribute('data-ui-en-label'):field==='title'?el.getAttribute('data-ui-en-title'):field?'':el.getAttribute('data-ui-en');
-  const translated=lang==='en'&&!el.closest('[data-original-zh]')?
+  const translated=lang==='en'&&dailyPage&&el.matches('.meeting-copy')&&trimmed==='复制组会笔记 (MD)'?
+    'Copy meeting notes (Markdown)':lang==='en'&&!el.closest('[data-original-zh]')?
     (alternate&&alternate!==trimmed?alternate:english(trimmed,el)):trimmed;
   let next=source.replace(trimmed,()=>translated);
   if(!field&&el.closest('#evidence-results [data-review-id]')&&el.matches('p,dd,span')&&/\p{Script=Han}/u.test(translated)&&trimmed.length>12){
@@ -1587,9 +1590,39 @@ function localize(node,field=''){
     node.data=next;
   }
 }
+// Do not walk archived days, filtered cards or a closed article's body.
+// Restore the current language when a result is shown or opened, including
+// deep links, keyboard navigation and articles opened before a switch.
+const inactiveDaily='.recommendation-day[hidden],.recommendation-source[hidden],.recommendation-card[hidden],.recommendation-entry > details:not([open]) > .recommendation-text';
+if(dailyPage){
+ const results=document.getElementById('recommendation-results');
+ const reveal=node=>{
+   if(!node.closest(inactiveDaily))apply(node);
+ };
+ // The toggle event may arrive after a frame. Apply the current locale
+ // in the mutation microtask, before the opened content is painted.
+ if(results)new MutationObserver(changes=>{
+   for(const {target} of changes){
+     if(target.open&&target.matches('.recommendation-entry > details')){
+       const body=target.querySelector('.recommendation-text');
+       if(body)reveal(body);
+     }
+   }
+ }).observe(results,{attributes:true,subtree:true,attributeFilter:['open']});
+ document.addEventListener('cangjingge:recommendation-shown',event=>reveal(event.detail));
+}
 function apply(node){
   if(node.nodeType===3){localize(node);return;}
   if(node.nodeType!==1||node.matches(excluded))return;
+  if(dailyPage&&node.matches(inactiveDaily)){
+    // Keep the copy action and its accessible name ready for keyboard users.
+    for(const copy of node.querySelectorAll('.meeting-copy')){
+      localize(copy,'aria-label');
+      localize(copy,'title');
+      if(node.classList.contains('recommendation-text'))apply(copy.firstChild);
+    }
+    return;
+  }
   for(const attr of fields)if(node.hasAttribute(attr))localize(node,attr);
   for(const child of node.childNodes)apply(child);
 }
@@ -1598,6 +1631,7 @@ document.addEventListener('cangjingge:note-title',event=>{
 });
 function eligible(node){
   const el=node.nodeType===3?node.parentElement:node;
+  if(dailyPage&&el?.closest?.(inactiveDaily)&&!el.closest('.meeting-copy'))return false;
   return el?.closest?.(chrome)||(landing&&el?.closest?.('main,.zk-team-page'));
 }
 const observer=new MutationObserver(records=>{
@@ -1649,7 +1683,8 @@ async function change(next){
     catch(error){console.warn('Topic translation unavailable',error)}
     if(request!==revision)return;
   }
-  if(next==='en'&&(/^(?:library\/(?:tpbm\/|record)|research\/(?:ask|tpbm-parameters|tpbm-compare)\.html)/.test(page))){
+  if(next==='en'&&(/^(?:library\/tpbm\/|research\/(?:ask|tpbm-parameters|tpbm-compare)\.html)/.test(page)||
+     (page==='library/record.html'&&document.querySelector('.catalog-evidence[open],.catalog-evidence select')))){
     try{await loadEnglish()}catch(error){console.warn('English study text unavailable',error)}
     if(request!==revision)return;
   }
@@ -1657,7 +1692,14 @@ async function change(next){
   lang=next;
   const en=lang==='en';
   originalButton.hidden=!en;
-  if(studyId)original(false);
+  if(studyId){
+    originalButton.setAttribute('aria-pressed','false');
+    originalButton.textContent='View original Chinese';
+    for(const el of document.querySelectorAll(sections)){
+      el.removeAttribute('data-original-zh');
+      el.lang=lang;
+    }
+  }
   document.documentElement.lang=en?'en':sourceLang;
   document.documentElement.setAttribute('xml:lang',document.documentElement.lang);
   document.documentElement.dataset.ui=lang;
@@ -1665,7 +1707,7 @@ async function change(next){
   const paperTitle=page==='library/record.html'?document.querySelector('#catalog-record')?.dataset.paperTitle:'';
   document.title=en?(home?'Neuromodulation Library · Cangjingge':(paperTitle||guideLabels?.get(title)||labels.get(title)||title)+' · Cangjingge'):(paperTitle?paperTitle+' – 藏经阁 Cangjingge':originalTitle);
   for(const button of switcher.children)button.setAttribute('aria-pressed',String(button.lang===lang));
-  const roots=chrome+(landing?',main,.zk-team-page':'');
+  const roots=dailyPage?'#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,main':chrome+(landing?',main,.zk-team-page':'');
   for(const root of document.querySelectorAll(roots)){
     if(!root.parentElement?.closest(roots))apply(root);
   }
