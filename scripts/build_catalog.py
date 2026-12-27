@@ -66,9 +66,48 @@ def validate_catalog(catalog, root=ROOT):
     return len(ids),len(topics)
 
 
+def linked_facts(row, papers):
+    """Only direct, located observations from a single matching paper."""
+    pmid = catalog_pmid(row)
+    doi = normalize_doi(row.get('doi') or '')
+    hits = [p for p in papers if (doi and normalize_doi(p.get('doi') or '') == doi)
+            or (pmid and str(p.get('id')) == pmid)]
+    if len(hits) != 1:
+        return []
+    paper = hits[0]
+    if (doi and paper.get('doi') and normalize_doi(paper['doi']) != doi or
+            pmid and paper.get('id') and str(paper['id']) != pmid):
+        return []
+    return [{'facts': [[x.get('field'), x.get('value'), x.get('where')] for x in group
+                       if x.get('kind') == 'Direct' and x.get('pending') is False and x.get('where')]}
+            for group in paper.get('groups', {}).values()]
+
+
+def apply_evidence(catalog, original):
+    from new_topics import baseline, enrich
+    frozen = baseline()
+    papers = json.loads((ROOT/'assets/tpbm-parameters.json').read_text('utf8'))['papers']
+    items = [dict(row, pmid=catalog_pmid(row), studyGroups=linked_facts(row, papers))
+             for row in catalog['records'] if row['id'] not in frozen
+             and not any('.' in k for k in original[row['id']])]
+    enrich(items, original, {t['id'] for t in catalog['topics']})
+    by_id = {r['id']: r['topics'] for r in items}
+    for row in catalog['records']:
+        if row['id'] in by_id:
+            row['topics'] = by_id[row['id']]
+        for field in ('keywords', 'mesh'):
+            row.pop(field, None)
+
+
 def main():
     catalog=json.loads((ROOT/'data/catalog.json').read_text(encoding='utf-8'))
-    validate_catalog(catalog)
+    original = {r['id']: r['topics'][:] for r in catalog['records']}
+    for row in catalog['records']:
+        for key in ('keywords', 'mesh'):
+            if key in row and (not isinstance(row[key], list) or not all(isinstance(v,str) for v in row[key])):
+                raise ValueError('Expected a list of terms')
+    validate_catalog({**catalog, 'records': [{k:v for k,v in row.items() if k not in ('keywords','mesh')}
+                                             for row in catalog['records']]})
     # Apply title rules only to the published copy. The editorial file remains authoritative.
     rows = catalog['records']
     batch = [{'title':r['title'], 'topics':r['topics']} for r in rows]
@@ -81,6 +120,7 @@ def main():
         stdout=subprocess.PIPE, check=True)
     for row, assigned in zip(rows, json.loads(result.stdout), strict=True):
         row['topics'] = assigned
+    apply_evidence(catalog, original)
     records,topics=validate_catalog(catalog)
     (ROOT/'assets/catalog.json').write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
     print(f'完整目录验证通过：{records} 条，{topics} 类；公开字段及 DOI 唯一性通过。')

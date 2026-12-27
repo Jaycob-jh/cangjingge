@@ -26,3 +26,4 @@ output/
 .playwright-cli/
 
 /notes/_daily-recommendations.md
+/scripts/.topic-cache/

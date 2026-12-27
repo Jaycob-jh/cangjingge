@@ -9,10 +9,13 @@ test('all public records retain identities and editorial tags; repeat builds are
   const source=load('data'), output=load('assets');
   assert.equal(output.records.length,source.records.length);
   for(const {id,name} of source.topics)if(id!=='cuilab')assert.equal(subjectNames[id][0],name);
+  const baseline=new Set(readFileSync(new URL('../topic-baseline.txt',import.meta.url),'utf8').trim().split(/\r?\n/));
   source.records.forEach((row,i)=>{
     const next=output.records[i];
-    assert.deepEqual(next,{...row,topics:fillTopics(row)});
-    assert.deepEqual(fillTopics(next),next.topics);
+    const {keywords,mesh,...clean}=row;
+    assert.deepEqual(next,{...clean,topics:next.topics});
+    if(baseline.has(row.id))assert.deepEqual(next.topics,fillTopics(row));
+    for(const k of row.topics)assert.ok(next.topics.includes(k));
     if(row.topics.some(k=>k.includes('.')))assert.deepEqual(row.topics,next.topics);
     for(const id of next.topics.filter(k=>!row.topics.includes(k))){
       assert.ok(subjectNames[id]);

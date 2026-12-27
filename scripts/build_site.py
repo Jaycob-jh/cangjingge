@@ -16,9 +16,9 @@ def run(*cmd):
 
 def main():
     run(sys.executable, 'scripts/build_literature.py')
-    run(sys.executable, 'scripts/build_catalog.py')
     run(sys.executable, 'scripts/build_publications.py')
     run(sys.executable, 'scripts/build_tpbm.py')
+    run(sys.executable, 'scripts/build_catalog.py')
     run('node', 'scripts/audit_study_english.mjs')
     run(sys.executable, 'scripts/build_tpbm_courses.py')
     run('node', 'scripts/build_brain_index.mjs')
