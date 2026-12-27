@@ -1,5 +1,95 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Neuroprotection of midbrain dopaminergic cells in MPTP-treated mice after near-infrared light treatment.",
+    "identity": "doi:10.1002/cne.22207",
+    "texts": [
+      "1. **Shaw 等｜奠基研究，2009 年首发**  \n研究者给帕金森病模型小鼠照近红外光，6 天后分别检查两个脑区。照光组黑质致密部的酪氨酸羟化酶阳性细胞比未照光模型组多 35%–45%，未定带至下丘脑区域的组间差异不显著。实验要预先指定目标脑区，另测运动表现。仅核对正式版摘要。[DOI 10.1002/cne.22207](https://doi.org/10.1002/cne.22207)"
+    ],
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1002/cne.22207"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "A Randomized Placebo-Controlled Study of a Transcranial Photobiomodulation Helmet in Parkinson's Disease: Post-Hoc Analysis of Motor Outcomes.",
+    "identity": "doi:10.3390/jcm12082846",
+    "texts": [
+      "2. **McGee 等｜人体随机试验的事后分析，2023 年**  \n40 名帕金森病患者随机接受头盔真刺激或假刺激。表 1 显示，12 周后，真刺激组的改良运动量表均分从 21.35 降到 16.45，假刺激组从 26.00 降到 20.47。两组各自都有改善，组间差异未达显著。应先比较两组，再看哪些人有反应。这批受试者与此前介绍的 Herkes 研究重合，不能算两次独立验证。核对正式版正文和表 1。[DOI 10.3390/jcm12082846](https://doi.org/10.3390/jcm12082846)"
+    ],
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.3390/jcm12082846"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Transcranial photobiomodulation ameliorates midbrain and striatum neurochemical impairments and behavioral deficits in reserpine-induced parkinsonism in rats.",
+    "identity": "doi:10.1007/s43630-023-00497-z",
+    "texts": [
+      "3. **Mohammed 等｜近年研究补位，2023 年**  \n近 30 天未检到紧扣本题的新原始研究。这篇用 830 nm 激光照射利血平诱导的帕金森综合征大鼠。图 2 显示，照光后旷场跨格数、中央区停留时间和静止时间接近正常对照，直立次数仍显著偏低。只测跨格数会漏掉尚未恢复的行为。核对正式版正文、表 1 和图 2。[DOI 10.1007/s43630-023-00497-z](https://doi.org/10.1007/s43630-023-00497-z)"
+    ],
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1007/s43630-023-00497-z"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Longitudinal functional connectivity changes related to dopaminergic decline in Parkinson’s disease",
+    "identity": "doi:10.1016/j.nicl.2020.102409",
+    "texts": [
+      "4. **Li 等｜静息态 fMRI 与 PET，2020 年**  \n图 5 中，30 名帕金森病患者有基线数据，15 名有纵向数据。后部壳核的多巴胺转运体结合指标下降越多，它与丘脑、中脑和辅助运动区等区域的功能连接往往也减弱越多。这是观察性研究。照光试验可借用同一人前后配对的方法，检验连接变化是否伴随运动改善。核对正式版全文和图 5。[DOI 10.1016/j.nicl.2020.102409](https://pmc.ncbi.nlm.nih.gov/articles/PMC7490914/#f0025)"
+    ],
+    "topic": "fMRI 脑网络",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7490914/#f0025"
+  },
+  {
+    "date": "2026-12-27",
+    "identity": "doi:10.1016/j.brs.2026.103291",
+    "title": "共情、心理理论与利他行为的刺激靶点并不相同",
+    "texts": [
+      "**方法类别**　经颅直流电刺激（tDCS）与皮层电场建模。  \n**来源与日期**　Gabriel Makdah 等，*Brain Stimulation*，2026-12-25 在线发表，12-27 入库。  \n**研究设计**　综合 36 项安慰剂对照研究、1,550 名参与者的数据，在 11 个标准头模中模拟各研究的电极布局，将皮层电场与行为结果对应。  \n**关键结果**　共情调节与双侧腹内侧及左侧腹外侧前额叶相关。心理理论，即理解他人心理状态的能力，与右侧缘上回及感觉运动皮层相关。利他行为未指向单一局部靶点。  \n**为什么值得关注**　即使都归入亲社会行为，不同任务也可能对应不同的刺激靶区。  \n**对 TLS/tPBM 的可迁移启示**　可用多个头模重建既往照射方案，按行为终点分别检验靶区光剂量与结果的关联。  \n**证据边界**　本次核实摘要。研究使用标准头模，候选方案尚未经过前瞻试验验证。  \n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43241883/)"
+    ],
+    "topic": "精准神经调控",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241883/"
+  },
+  {
+    "date": "2026-12-27",
+    "identity": "doi:10.1016/j.bbr.2026.116638",
+    "title": "六种小脑刺激条件下，运动序列学习未见稳定差异",
+    "texts": [
+      "**方法类别**　小脑 tDCS 与重复经颅磁刺激（rTMS）。  \n**来源与日期**　L. Melo 等，*Behavioural Brain Research*，2026-12-25 在线发表，12-27 入库。  \n**研究设计**　单盲、假刺激对照交叉试验，招募 18 名健康成人，分析 17 人。每人接受阳极、阴极及假 tDCS，以及 1 Hz、10 Hz 及假 rTMS。六次访视间隔至少 7 天，刺激期间完成序列反应时任务。  \n**关键结果**　序列特异性学习、总体反应提速和准确率均未见稳定差异。10 Hz rTMS 在某一任务区块的提速结果未通过多重比较校正，也未在完整病例分析中重现。  \n**为什么值得关注**　研究区分了学会特定序列与单纯因练习而反应更快。  \n**对 TLS/tPBM 的可迁移启示**　交叉实验可分别预设学习指标和总体反应速度，并检查缺失数据是否改变结论。  \n**证据边界**　小样本探索性研究，结果限于刺激期间的运动学习。  \n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43241890/)"
+    ],
+    "topic": "经颅电刺激与磁刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241890/"
+  },
+  {
+    "date": "2026-12-27",
+    "identity": "doi:10.1186/s12984-026-02170-9",
+    "title": "帕金森病患者连续五天 tDCS 后，脑脊液代谢物出现变化",
+    "texts": [
+      "**方法类别**　运动皮层阳极 tDCS 与脑脊液代谢组学。  \n**来源与日期**　K. W. Park 等，*Journal of NeuroEngineering and Rehabilitation*，2026-10-06 正式发表，12-24 入库｜延迟收录。  \n**研究设计**　14 名患者接受连续 5 天刺激，比较干预前后临床评分和脑脊液代谢谱。质控后，极性与非极性代谢物分析分别有 12 对和 13 对完整样本。  \n**关键结果**　多项临床评分改善。通过预设筛选标准的代谢物涉及嘌呤、酪氨酸及左旋多巴相关通路，也包括多种脂质。  \n**为什么值得关注**　研究报告了各类指标的实际配对样本数，并用敏感性分析检查候选代谢物的稳定性。  \n**对 TLS/tPBM 的可迁移启示**　多模态研究可分别报告各指标的有效样本数，并预设多重比较校正和最小变化幅度。  \n**证据边界**　无假刺激对照，无法确定代谢变化是否由 tDCS 引起，也无法据此解释症状改善。  \n原文：[期刊原文](https://link.springer.com/article/10.1186/s12984-026-02170-9)"
+    ],
+    "topic": "经颅电刺激",
+    "url": "https://link.springer.com/article/10.1186/s12984-026-02170-9"
+  },
+  {
+    "date": "2026-12-27",
+    "identity": "doi:10.3390/neurolint18120243",
+    "title": "三叉神经痛与神经病理性口面痛：运动皮层 rTMS 的结果较一致",
+    "texts": [
+      "**方法类别**　rTMS 靶点比较｜系统综述。  \n**来源与日期**　P. I. Lambeva 等，*Neurology International*，2026-12-09 正式发表，12-25 入库｜延迟收录。  \n**研究设计**　纳入 9 项随机假刺激对照试验和 3 项前瞻性队列，比较不同靶点的疼痛变化及维持时间。  \n**关键结果**　对侧初级运动皮层或邻近面部运动区的高频刺激较一致地伴随疼痛减轻。背外侧前额叶的结果不一致。  \n**为什么值得关注**　即使主要终点都是疼痛强度，靶点定位方式和随访长度也会影响研究间比较。  \n**对 TLS/tPBM 的可迁移启示**　比较不同照射靶点时，可统一定位标准、随访时间和疼痛量表。  \n**证据边界**　研究差异过大，作者未合并效应量。长期获益和靶点间相对优势仍待验证。  \n原文：[期刊原文](https://www.mdpi.com/2035-8377/18/12/243)"
+    ],
+    "topic": "经颅磁刺激",
+    "url": "https://www.mdpi.com/2035-8377/18/12/243"
+  },
+  {
+    "date": "2026-12-27",
+    "identity": "pmid:43222458",
+    "title": "居家 tDCS 快速综述：抑郁症疗效不一致，安全性记录有缺口",
+    "texts": [
+      "**方法类别**　居家 tDCS｜卫生技术评估。  \n**来源与日期**　加拿大药品与卫生技术评估机构（CADTH），2026-11 发布，12-25 入库｜延迟收录。  \n**研究设计**　快速综述纳入 3 项系统综述和 4 项原始随机试验，评估成人居家 tDCS 的疗效、安全性及相关指南。  \n**关键结果**　部分抑郁症研究报告轻度改善，另一些未见优于假刺激的收益。常见不良反应包括皮肤刺激、刺痛和头痛，各研究的记录方式不一致。  \n**为什么值得关注**　居家使用的疗效和安全性判断都受随访及不良事件记录质量影响。  \n**对 TLS/tPBM 的可迁移启示**　居家光刺激试验可逐次记录实际使用时长、提前停止原因和不良事件，并安排主动随访。  \n**证据边界**　检索截至 2025-05-13，整体证据质量低。报告未找到专门针对成人精神健康问题居家 tDCS 的循证指南。  \n原文：[NCBI Bookshelf 报告](https://www.ncbi.nlm.nih.gov/books/NBK626321/)"
+    ],
+    "topic": "经颅电刺激",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK626321/"
+  },
+  {
     "date": "2026-12-26",
     "identity": "doi:10.1016/0031-9384(95)02080-2",
     "title": "Analgesic effects of cranial laser treatment in two rat nociception models",

@@ -1,0 +1,56 @@
+---
+title: "两组运动评分都下降，照光有额外收益吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**McGee · 2023 · 人体研究**
+
+A Randomized Placebo-Controlled Study of a Transcranial Photobiomodulation Helmet in Parkinson's Disease: Post-Hoc Analysis of Motor Outcomes.
+
+*Journal of clinical medicine* · [DOI: 10.3390/jcm12082846](https://doi.org/10.3390/jcm12082846) · [阅读全文](https://doi.org/10.3390/jcm12082846)
+
+阅读范围：正式版全文，图 1–2、表 1。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=mcgee-2023-parkinson-motor){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>40 名帕金森病患者<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+<div><dt>研究设计</dt><dd>三盲随机对照，前 12 周运动指标事后分析<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+<div><dt>波长</dt><dd>先 635 nm 后 810 nm，各 20 颗 LED<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>双波长依次照射，未明确脉冲模式<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+<div><dt>照射位置</dt><dd>头盔覆盖头皮，未单独靶向黑质<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>未报告辐照度<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+<div><dt>光斑</dt><dd>未报告光斑面积<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每次各 12 分钟，共 24 分钟，每周 6 次，共 12 周<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+<div><dt>剂量</dt><dd>方法报告每次 1137 J，摘要写 56.88 J，不能作为同一口径的能量密度<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+<div><dt>对照怎么做</dt><dd>同外观头盔，不输出治疗光<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+<div><dt>观察指标</dt><dd>改良 MDS-UPDRS-III<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+<div><dt>测量时间</dt><dd>基线至第 12 周，不合并后续交叉与洗脱阶段<br><a href="https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002" target="_blank" rel="noopener">方法 §2、图 1–2，PDF 第 3–4 页</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 真刺激组从 21.35 降到 16.45，假刺激组从 26.00 降到 20.47。总分组间差异未达显著。（[表 1，全部参与者的总分](https://www.mdpi.com/2077-0383/12/8/2846#table_body_display_jcm-12-02846-t001)）
+
+## 对实验设计有什么用
+
+两组自身的前后变化不能证明额外收益。与 Herkes 研究涉及同一试验。
+
+## 接着读
+
+- [怎样判断运动表现是否真正改善？](../../research/questions/parkinson-motor-markers.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="mcgee-2023-parkinson-motor"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

@@ -2839,5 +2839,39 @@
       "分别标出照光结束、诱发疼痛和观察终点。",
       "固定一个主要指标，在相邻测量之间补设时间点，以缩小恢复时间范围。"
     ]
+  },
+  {
+    "id": "parkinson-motor-markers",
+    "title": "怎样判断运动表现是否真正改善？",
+    "intro": "分别检查动物行为和患者的组间差异。",
+    "answer": "旷场走动和直立探索不一定同步恢复。患者的运动评分应与同期假刺激比较。",
+    "studies": [
+      "mcgee-2023-parkinson-motor",
+      "mohammed-2023-open-field"
+    ],
+    "evidence": [
+      {
+        "study": "mcgee-2023-parkinson-motor",
+        "heading": "两组运动评分都下降，照光有额外收益吗？",
+        "text": "真刺激组从 21.35 降到 16.45，假刺激组从 26.00 降到 20.47。总分组间差异未达显著。",
+        "sources": [
+          "result",
+          "method"
+        ]
+      },
+      {
+        "study": "mohammed-2023-open-field",
+        "heading": "大鼠恢复走动后，直立探索也恢复了吗？",
+        "text": "相较未治疗模型，照光大鼠的跨格数、中央停留及静止时间接近健康组，直立次数仍显著低于健康组。",
+        "sources": [
+          "result",
+          "method"
+        ]
+      }
+    ],
+    "takeaways": [
+      "预先指定主要运动终点。",
+      "分开报告组内和组间变化。"
+    ]
   }
 ]

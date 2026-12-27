@@ -1,0 +1,14 @@
+---
+title: "黑质细胞计数能代表整个中脑吗？"
+date: 2026-12-27
+doi: "10.1002/cne.22207"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Neuroprotection of midbrain dopaminergic cells in MPTP-treated mice after near-infrared light treatment.
+
+**阅读范围**　正式版摘要。期刊首发 2009-09-16，PMID 19882716。
+
+研究者给帕金森病模型小鼠照近红外光，6 天后分别检查两个脑区。照光组黑质致密部的酪氨酸羟化酶阳性细胞比未照光模型组多 35%–45%，未定带至下丘脑区域的组间差异不显著。实验要预先指定目标脑区，另测运动表现。仅核对正式版摘要。[DOI 10.1002/cne.22207](https://doi.org/10.1002/cne.22207)
+
+[文献记录](../../library/record.html?id=paper-0965a735288a3337) · [按问题读](../issues/2026-12-27-parkinson-motor-markers.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/shaw-2009-nigral-cells.qmd)

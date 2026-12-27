@@ -2955,3 +2955,16 @@ export const descriptions = new Map([
   ["假刺激 · 退出与分析人数", "Sham · Withdrawals and analysis sample"],
   ["假刺激组 3 人退出，27 人纳入分析。未报告个人实际访视次数。", "In the placebo arm, 3 withdrew and 27 were analyzed. Individual visit counts were not reported."],
 ]);
+
+descriptions.set("先 635 nm 后 810 nm，各 20 颗 LED","635 nm followed by 810 nm, 20 LEDs each");
+descriptions.set("双波长依次照射，未明确脉冲模式","Sequential wavelengths, pulse mode unspecified");
+descriptions.set("头盔覆盖头皮，未单独靶向黑质","Scalp helmet, no specific nigral target");
+descriptions.set("未报告光斑面积","Spot size not reported");
+descriptions.set("每次各 12 分钟，共 24 分钟，每周 6 次，共 12 周","12 min each, 24 min per session, 6 sessions per week for 12 weeks");
+descriptions.set("方法报告每次 1137 J，摘要写 56.88 J，不能作为同一口径的能量密度","Methods report 1137 J per session and the abstract lists 56.88 J. Neither is a fluence.");
+descriptions.set("连续波二极管激光（CW）","Continuous-wave diode laser (CW)");
+descriptions.set("剃毛头皮接触照射 6 点","6 contact sites on the shaved scalp");
+descriptions.set("100 mW，127.4 mW/cm²","100 mW, 127.4 mW/cm²");
+descriptions.set("直径 1 cm，面积 0.785 cm²","Diameter 1 cm, area 0.785 cm²");
+descriptions.set("每点 2 分钟，第 15–28 天每日照射","2 min per site, daily on days 15–28");
+descriptions.set("每点 11.99 J，15.28 J/cm²，6 点单次总能量 71.96 J","11.99 J per site, 15.28 J/cm², 71.96 J across 6 sites per session");

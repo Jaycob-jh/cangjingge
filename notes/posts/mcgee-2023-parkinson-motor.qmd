@@ -1,0 +1,18 @@
+---
+title: "两组运动评分都下降，照光有额外收益吗？"
+date: 2026-12-27
+doi: "10.3390/jcm12082846"
+categories: [经颅光刺激]
+---
+
+**英文题名**　A Randomized Placebo-Controlled Study of a Transcranial Photobiomodulation Helmet in Parkinson's Disease: Post-Hoc Analysis of Motor Outcomes.
+
+**阅读范围**　正式版全文，图 1–2、表 1。期刊首发 2023-04-13，PMID 37109183。
+
+40 名帕金森病患者随机接受头盔真刺激或假刺激。表 1 显示，12 周后，真刺激组的改良运动量表均分从 21.35 降到 16.45，假刺激组从 26.00 降到 20.47。两组各自都有改善，组间差异未达显著。应先比较两组，再看哪些人有反应。这批受试者与此前介绍的 Herkes 研究重合，不能算两次独立验证。核对正式版正文和表 1。[DOI 10.3390/jcm12082846](https://doi.org/10.3390/jcm12082846)
+
+[文献记录](../../library/record.html?id=paper-c47beaa4104a3f00) · [按问题读](../issues/2026-12-27-parkinson-motor-markers.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/mcgee-2023-parkinson-motor.qmd)
+
+[参数卡](../../library/tpbm/mcgee-2023-parkinson-motor.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
+
+[同一试验的另一份报告](herkes-2023-parkinson-helmet-sham.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)

@@ -1,17 +1,17 @@
 {
   "issues": [
     {
+      "title": "帕金森病研究中，照光后脑内指标改善，能说明患者运动也改善了吗？",
+      "date": "2026-12-27",
+      "slug": "2026-12-27-parkinson-motor-markers"
+    },
+    {
       "title": "经颅照光后，痛反应减弱能维持多久？",
       "date": "2026-12-26",
       "slug": "2026-12-26-analgesic-time-course"
-    },
-    {
-      "title": "经颅照光后，急性发作减轻，停光后也会少发作吗？",
-      "date": "2026-12-25",
-      "slug": "2026-12-25-acute-versus-recurrent-seizures"
     }
   ],
-  "papers": 2769,
-  "studies": 151,
+  "papers": 2771,
+  "studies": 153,
   "parameters": 331
 }

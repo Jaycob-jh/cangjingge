@@ -82677,6 +82677,65 @@
       ],
       "reading_status": "摘要已读",
       "url": "https://doi.org/10.1038/s41467-023-41689-6"
+    },
+    {
+      "id": "paper-0965a735288a3337",
+      "title": "Neuroprotection of midbrain dopaminergic cells in MPTP-treated mice after near-infrared light treatment.",
+      "authors": [
+        "Shaw VE",
+        "Spana S",
+        "Ashkan K",
+        "Benabid AL",
+        "Stone J",
+        "Baker GE",
+        "Mitrofanis J"
+      ],
+      "doi": "10.1002/cne.22207",
+      "pmid": "19882716",
+      "year": 2010,
+      "journal": "The Journal of comparative neurology",
+      "volume": "518",
+      "issue": "1",
+      "pages": "25-40",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.04"
+      ],
+      "reading_status": "摘要已读",
+      "url": "https://doi.org/10.1002/cne.22207"
+    },
+    {
+      "id": "paper-72faf8dfae164548",
+      "title": "Longitudinal functional connectivity changes related to dopaminergic decline in Parkinson’s disease",
+      "authors": [
+        "Li W",
+        "Lao-Kaim NP",
+        "Roussakis AA",
+        "Martín-Bastida A",
+        "Valle-Guzman N",
+        "Paul G",
+        "Soreq E",
+        "Daws RE",
+        "Foltynie T",
+        "Barker RA",
+        "Hampshire A",
+        "Piccini P"
+      ],
+      "doi": "10.1016/j.nicl.2020.102409",
+      "pmid": "32916466",
+      "year": 2020,
+      "journal": "NeuroImage. Clinical",
+      "volume": "28",
+      "issue": "",
+      "pages": "102409",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7490914/"
     }
   ]
 }

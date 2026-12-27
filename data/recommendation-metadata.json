@@ -596,5 +596,41 @@
     "doi": "10.1016/j.isci.2026.116316",
     "pmid": "42668539",
     "title_en": "Transcranial ultrasound stimulation of the pulvinar and globus pallidus internus facilitates visual search"
+  },
+  "doi:10.1002/cne.22207": {
+    "pmid": "19882716",
+    "title_en": "Neuroprotection of midbrain dopaminergic cells in MPTP-treated mice after near-infrared light treatment."
+  },
+  "doi:10.3390/jcm12082846": {
+    "pmid": "37109183",
+    "title_en": "A Randomized Placebo-Controlled Study of a Transcranial Photobiomodulation Helmet in Parkinson's Disease: Post-Hoc Analysis of Motor Outcomes."
+  },
+  "doi:10.1007/s43630-023-00497-z": {
+    "pmid": "37917308",
+    "title_en": "Transcranial photobiomodulation ameliorates midbrain and striatum neurochemical impairments and behavioral deficits in reserpine-induced parkinsonism in rats."
+  },
+  "doi:10.1016/j.nicl.2020.102409": {
+    "pmid": "32916466",
+    "title_en": "Longitudinal functional connectivity changes related to dopaminergic decline in Parkinson's disease."
+  },
+  "doi:10.1016/j.brs.2026.103291": {
+    "pmid": "43241883",
+    "title_en": "Mapping brain stimulation targets for human prosocial behaviors with electric field modeling."
+  },
+  "doi:10.1016/j.bbr.2026.116638": {
+    "pmid": "43241890",
+    "title_en": "Comparing Cerebellar Non-invasive Brain Stimulation Protocols During Online Motor Sequence Learning: A Pilot Study."
+  },
+  "doi:10.1186/s12984-026-02170-9": {
+    "pmid": "43235414",
+    "title_en": "Paired cerebrospinal fluid metabolomic changes across repeated anodal transcranial direct current stimulation in Parkinson's disease: an exploratory within-subject study."
+  },
+  "doi:10.3390/neurolint18120243": {
+    "pmid": "43239169",
+    "title_en": "Repetitive Transcranial Magnetic Stimulation for Trigeminal Neuralgia and Neuropathic Orofacial Pain: A Systematic Review of Clinical Efficacy, Stimulation Targets, and Treatment Protocols."
+  },
+  "pmid:43222458": {
+    "pmid": "43222458",
+    "title_en": "At-Home Use of Transcranial Direct Current Stimulation Devices: Health Technologies"
   }
 }

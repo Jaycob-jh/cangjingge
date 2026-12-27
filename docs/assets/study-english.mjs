@@ -671,3 +671,11 @@ export const sourceEnglish=new Map([
   ["图 5C、D · 第 145 页，结果 §3.2", "Fig. 5C, D · p. 145, Results §3.2"],
   ["表 2 · 第 5 页，老年抑郁量表简版", "Table 2 · p. 5, Geriatric Depression Scale Short Form"],
 ]);
+
+studyEnglish["mcgee-2023-parkinson-motor"]=[["40 名帕金森病患者", "三盲随机对照，前 12 周运动指标事后分析", "同外观头盔，不输出治疗光", "改良 MDS-UPDRS-III", "基线至第 12 周，不合并后续交叉与洗脱阶段", "真刺激组从 21.35 降到 16.45，假刺激组从 26.00 降到 20.47。总分组间差异未达显著。", "两组自身的前后变化不能证明额外收益。与 Herkes 研究涉及同一试验。"], ["40 participants with Parkinson disease", "Post hoc motor analysis of the first 12 weeks of a triple-blind randomized trial", "Identical helmet without therapeutic light", "Modified MDS-UPDRS-III", "Baseline to week 12, excluding crossover and washout", "Scores fell from 21.35 to 16.45 with active treatment and from 26.00 to 20.47 with sham. The groups did not differ significantly.", "Within-group changes do not establish additional benefit. Herkes reported on the same trial."]];
+sourceEnglish.set("方法 §2、图 1–2，PDF 第 3–4 页","Methods §2, Figs. 1–2, PDF pp. 3–4");
+sourceEnglish.set("表 1，全部参与者的总分","Table 1, total score for all participants");
+
+studyEnglish["mohammed-2023-open-field"]=[["大鼠 3 组，每组 7 只", "健康对照、利血平模型、模型加照光", "健康组关机模拟，模型组未接受治疗光", "旷场跨格、中央停留、静止与直立", "照射 14 天后评估", "相较未治疗模型，照光大鼠的跨格数、中央停留及静止时间接近健康组，直立次数仍显著低于健康组。", "不同运动指标恢复程度不同，不能把单项接近对照解释为全面恢复。"], ["3 groups of 7 rats", "Healthy controls, reserpine model and reserpine model with light", "Device off in healthy controls. Untreated model rats received no therapeutic light.", "Open-field crossings, center time, freezing and rearing", "After 14 days of treatment", "Treated rats approached healthy controls in crossings, center time and freezing. Rearing remained significantly lower.", "Recovery differed across measures. One measure cannot establish overall recovery."]];
+sourceEnglish.set("方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页","Methods §2.4–2.5, Table 1 and Fig. 1, PDF p. 4");
+sourceEnglish.set("结果与图 2，旷场行为","Results and Fig. 2, open field");

@@ -1,0 +1,21 @@
+---
+title: "帕金森病研究中，照光后脑内指标改善，能说明患者运动也改善了吗？"
+date: 2026-12-27
+categories: [安全与临床转化]
+---
+
+不能直接推断。要把脑内变化和运动表现放在同一批受试者身上追踪，还要检验真刺激组是否比假刺激组改善更多。
+
+1. [黑质细胞计数能代表整个中脑吗？](../posts/shaw-2009-nigral-cells.qmd)　两个脑区的细胞计数变化不同。
+
+2. [两组运动评分都下降，照光有额外收益吗？](../posts/mcgee-2023-parkinson-motor.qmd)　两组评分都下降，组间差异未达显著。
+
+3. [大鼠恢复走动后，直立探索也恢复了吗？](../posts/mohammed-2023-open-field.qmd)　跨格数接近对照，直立探索仍有差距。近 30 天未找到合适新文，选用近年研究补位。
+
+4. [壳核连接变化与多巴胺转运体如何一起追踪？](../posts/li-2020-putamen-dat.qmd)　把后部壳核的连接与 PET 指标配对。
+
+[对比两项研究](../../research/tpbm-compare.html?selected=mcgee-2023-parkinson-motor,mohammed-2023-open-field) · [编辑问题页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-27-parkinson-motor-markers.qmd)
+
+## 对实验设计有什么用
+
+**设计建议**　先定一个主要运动终点，统一服药后到测评的间隔。把后部壳核连接作为次要指标，分别报告组间差异和个体变化之间的关联。

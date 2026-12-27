@@ -119,4 +119,9 @@ page-layout: full
 区分照光后的机械痛阈和诱发疼痛后的行为评分。
 :::
 
+::: {.zk-card}
+### [怎样判断运动表现是否真正改善？](questions/parkinson-motor-markers.qmd)
+分别检查动物行为和患者的组间差异。
+:::
+
 :::

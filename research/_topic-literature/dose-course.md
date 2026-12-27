@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">130 篇论文</p>
+<p data-topic-count aria-live="polite">132 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -495,6 +495,15 @@
 <a href="../library/record.html?id=paper-efafef3dac6ce47f">查看文献详情</a> · <a href="../library/tpbm/wang-2023-gad-820-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wang-2023-gad-820-course">加入对比</a>
 </p>
 </article>
+<article id="paper-cdcbdde9a44d82b7931e" class="topic-paper">
+<h3><a href="https://doi.org/10.3390/jcm12082846">A Randomized Placebo-Controlled Study of a Transcranial Photobiomodulation Helmet in Parkinson&#x27;s Disease: Post-Hoc Analysis of Motor Outcomes</a></h3>
+<p>2023 · McGee C; Liebert A; Bicknell B · Journal of clinical medicine</p>
+<p class="topic-doi">10.3390/jcm12082846</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-c47beaa4104a3f00">查看文献详情</a> · <a href="../notes/posts/mcgee-2023-parkinson-motor.html">论文笔记</a> · <a href="../library/tpbm/mcgee-2023-parkinson-motor.html">参数与图表</a> · <a href="tpbm-compare.html?selected=mcgee-2023-parkinson-motor">加入对比</a>
+</p>
+<p>前 12 周依次用两种波长，不拆成两组。</p>
+</article>
 <article id="paper-152768044c1adbcada13" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.eclinm.2023.102338">A novel transcranial photobiomodulation device to address motor signs of Parkinson&#x27;s disease: a parallel randomised feasibility study</a></h3>
 <p>2023 · Herkes G; McGee C; Liebert A · EClinicalMedicine</p>
@@ -560,6 +569,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-3a0ede792c08386a">查看文献详情</a> · <a href="../library/tpbm/paolillo-2023-stroke-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=paolillo-2023-stroke-course">加入对比</a>
 </p>
+</article>
+<article id="paper-1dd2366fadff8955a6e3" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s43630-023-00497-z">Transcranial photobiomodulation ameliorates midbrain and striatum neurochemical impairments and behavioral deficits in reserpine-induced parkinsonism in rats</a></h3>
+<p>2023 · Mohammed HS; Hosny EN; Sawie HG · Photochemical &amp; photobiological sciences : Official journal of the European Photochemistry Association and the European Society for Photobiology</p>
+<p class="topic-doi">10.1007/s43630-023-00497-z</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-24e7fcb70d9572f4">查看文献详情</a> · <a href="../notes/posts/mohammed-2023-open-field.html">论文笔记</a> · <a href="../library/tpbm/mohammed-2023-open-field.html">参数与图表</a> · <a href="tpbm-compare.html?selected=mohammed-2023-open-field">加入对比</a>
+</p>
+<p>表 1 为单点剂量，区分六点照射与治疗天数。</p>
 </article>
 <article id="paper-a988cda467050424076d" class="topic-paper">
 <h3><a href="https://doi.org/10.1038/s42003-023-05630-3">Transcranial photobiomodulation improves insulin therapy in diabetic microglial reactivity and the brain drainage system</a></h3>

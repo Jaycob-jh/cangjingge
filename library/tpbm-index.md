@@ -74,6 +74,8 @@
 - [Wang · 2023：左前额叶 820 nm 照射 14 天的广泛性焦虑试验](../library/tpbm/wang-2023-gad-820-course.qmd)
 - [Pinto · 2023：痉挛患者经颅照射联合心肺康复的分组与疗程](../library/tpbm/pinto-2023-spasticity-rehab-course.qmd)
 - [Liu · 2023：用活体成像，看小胶质怎样响应损伤](../library/tpbm/liu-2023-diabetic-microglial-response.qmd)
+- [McGee · 2023：两组运动评分都下降，照光有额外收益吗？](../library/tpbm/mcgee-2023-parkinson-motor.qmd)
+- [Mohammed · 2023：大鼠恢复走动后，直立探索也恢复了吗？](../library/tpbm/mohammed-2023-open-field.qmd)
 - [Qu · 2022：连续七天刺激的记忆改善能保持多久？](../library/tpbm/qu-2022.qmd)
 - [Zhao · 2022：波长和左右额部位置会改变视觉记忆收益吗？](../library/tpbm/zhao-2022.qmd)
 - [Truong · 2022：连续光会改变哪些慢频段的血氧网络？](../library/tpbm/truong-2022.qmd)

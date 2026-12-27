@@ -1,0 +1,16 @@
+---
+title: "大鼠恢复走动后，直立探索也恢复了吗？"
+date: 2026-12-27
+doi: "10.1007/s43630-023-00497-z"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Transcranial photobiomodulation ameliorates midbrain and striatum neurochemical impairments and behavioral deficits in reserpine-induced parkinsonism in rats.
+
+**阅读范围**　正式版全文，表 1、图 1–2。期刊首发 2023-11-02，PMID 37917308。
+
+近 30 天未检到紧扣本题的新原始研究。这篇用 830 nm 激光照射利血平诱导的帕金森综合征大鼠。图 2 显示，照光后旷场跨格数、中央区停留时间和静止时间接近正常对照，直立次数仍显著偏低。只测跨格数会漏掉尚未恢复的行为。核对正式版正文、表 1 和图 2。[DOI 10.1007/s43630-023-00497-z](https://doi.org/10.1007/s43630-023-00497-z)
+
+[文献记录](../../library/record.html?id=paper-24e7fcb70d9572f4) · [按问题读](../issues/2026-12-27-parkinson-motor-markers.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/mohammed-2023-open-field.qmd)
+
+[参数卡](../../library/tpbm/mohammed-2023-open-field.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)

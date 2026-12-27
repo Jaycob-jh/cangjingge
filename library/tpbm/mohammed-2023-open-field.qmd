@@ -1,0 +1,56 @@
+---
+title: "大鼠恢复走动后，直立探索也恢复了吗？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Mohammed · 2023 · 动物研究**
+
+Transcranial photobiomodulation ameliorates midbrain and striatum neurochemical impairments and behavioral deficits in reserpine-induced parkinsonism in rats.
+
+*Photochemical & photobiological sciences : Official journal of the European Photochemistry Association and the European Society for Photobiology* · [DOI: 10.1007/s43630-023-00497-z](https://doi.org/10.1007/s43630-023-00497-z) · [阅读全文](https://doi.org/10.1007/s43630-023-00497-z)
+
+阅读范围：正式版全文，表 1、图 1–2。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=mohammed-2023-open-field){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>大鼠 3 组，每组 7 只<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+<div><dt>研究设计</dt><dd>健康对照、利血平模型、模型加照光<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+<div><dt>波长</dt><dd>830 nm<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续波二极管激光（CW）<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛头皮接触照射 6 点<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>100 mW，127.4 mW/cm²<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+<div><dt>光斑</dt><dd>直径 1 cm，面积 0.785 cm²<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每点 2 分钟，第 15–28 天每日照射<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+<div><dt>剂量</dt><dd>每点 11.99 J，15.28 J/cm²，6 点单次总能量 71.96 J<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+<div><dt>对照怎么做</dt><dd>健康组关机模拟，模型组未接受治疗光<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+<div><dt>观察指标</dt><dd>旷场跨格、中央停留、静止与直立<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+<div><dt>测量时间</dt><dd>照射 14 天后评估<br><a href="https://doi.org/10.1007/s43630-023-00497-z" target="_blank" rel="noopener">方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 相较未治疗模型，照光大鼠的跨格数、中央停留及静止时间接近健康组，直立次数仍显著低于健康组。（[结果与图 2，旷场行为](https://doi.org/10.1007/s43630-023-00497-z)）
+
+## 对实验设计有什么用
+
+不同运动指标恢复程度不同，不能把单项接近对照解释为全面恢复。
+
+## 接着读
+
+- [怎样判断运动表现是否真正改善？](../../research/questions/parkinson-motor-markers.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="mohammed-2023-open-field"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

@@ -15999,6 +15999,185 @@
         }
       ],
       "interpretation": "发热探头模拟了头皮温感，无法据此确认两组温度一致。18 次是计划访视数，论文未列逐人出勤。"
+    },
+    {
+      "id": "mcgee-2023-parkinson-motor",
+      "short": "McGee · 2023",
+      "year": 2023,
+      "title": "A Randomized Placebo-Controlled Study of a Transcranial Photobiomodulation Helmet in Parkinson's Disease: Post-Hoc Analysis of Motor Outcomes.",
+      "title_zh": "两组运动评分都下降，照光有额外收益吗？",
+      "doi": "10.3390/jcm12082846",
+      "fulltext": "https://doi.org/10.3390/jcm12082846",
+      "journal": "Journal of clinical medicine",
+      "kind": "人体研究",
+      "questions": [
+        "parkinson-motor-markers"
+      ],
+      "measures": [
+        "改良 MDS-UPDRS-III"
+      ],
+      "wavelengths": [
+        635,
+        810
+      ],
+      "mode_filter": "未明确",
+      "reading": "正式版全文，图 1–2、表 1",
+      "sources": {
+        "method": {
+          "label": "方法 §2、图 1–2，PDF 第 3–4 页",
+          "url": "https://www.mdpi.com/2077-0383/12/8/2846#fig_body_display_jcm-12-02846-f002"
+        },
+        "result": {
+          "label": "表 1，全部参与者的总分",
+          "url": "https://www.mdpi.com/2077-0383/12/8/2846#table_body_display_jcm-12-02846-t001"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "40 名帕金森病患者",
+          "source": "method"
+        },
+        "design": {
+          "value": "三盲随机对照，前 12 周运动指标事后分析",
+          "source": "method"
+        },
+        "wavelength": {
+          "value": "先 635 nm 后 810 nm，各 20 颗 LED",
+          "source": "method"
+        },
+        "mode": {
+          "value": "双波长依次照射，未明确脉冲模式",
+          "source": "method"
+        },
+        "target": {
+          "value": "头盔覆盖头皮，未单独靶向黑质",
+          "source": "method"
+        },
+        "irradiance": {
+          "value": "未报告辐照度",
+          "source": "method"
+        },
+        "spot": {
+          "value": "未报告光斑面积",
+          "source": "method"
+        },
+        "duration": {
+          "value": "每次各 12 分钟，共 24 分钟，每周 6 次，共 12 周",
+          "source": "method"
+        },
+        "dose": {
+          "value": "方法报告每次 1137 J，摘要写 56.88 J，不能作为同一口径的能量密度",
+          "source": "method"
+        },
+        "control": {
+          "value": "同外观头盔，不输出治疗光",
+          "source": "method"
+        },
+        "readout": {
+          "value": "改良 MDS-UPDRS-III",
+          "source": "method"
+        },
+        "timing": {
+          "value": "基线至第 12 周，不合并后续交叉与洗脱阶段",
+          "source": "method"
+        }
+      },
+      "results": [
+        {
+          "source": "result",
+          "text": "真刺激组从 21.35 降到 16.45，假刺激组从 26.00 降到 20.47。总分组间差异未达显著。"
+        }
+      ],
+      "interpretation": "两组自身的前后变化不能证明额外收益。与 Herkes 研究涉及同一试验。"
+    },
+    {
+      "id": "mohammed-2023-open-field",
+      "short": "Mohammed · 2023",
+      "year": 2023,
+      "title": "Transcranial photobiomodulation ameliorates midbrain and striatum neurochemical impairments and behavioral deficits in reserpine-induced parkinsonism in rats.",
+      "title_zh": "大鼠恢复走动后，直立探索也恢复了吗？",
+      "doi": "10.1007/s43630-023-00497-z",
+      "fulltext": "https://doi.org/10.1007/s43630-023-00497-z",
+      "journal": "Photochemical & photobiological sciences : Official journal of the European Photochemistry Association and the European Society for Photobiology",
+      "kind": "动物研究",
+      "questions": [
+        "parkinson-motor-markers"
+      ],
+      "measures": [
+        "旷场跨格、中央停留、静止与直立"
+      ],
+      "wavelengths": [
+        830
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式版全文，表 1、图 1–2",
+      "sources": {
+        "method": {
+          "label": "方法 §2.4–2.5、表 1 与图 1，PDF 第 4 页",
+          "url": "https://doi.org/10.1007/s43630-023-00497-z"
+        },
+        "result": {
+          "label": "结果与图 2，旷场行为",
+          "url": "https://doi.org/10.1007/s43630-023-00497-z"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "大鼠 3 组，每组 7 只",
+          "source": "method"
+        },
+        "design": {
+          "value": "健康对照、利血平模型、模型加照光",
+          "source": "method"
+        },
+        "wavelength": {
+          "value": "830 nm",
+          "source": "method"
+        },
+        "mode": {
+          "value": "连续波二极管激光（CW）",
+          "source": "method"
+        },
+        "target": {
+          "value": "剃毛头皮接触照射 6 点",
+          "source": "method"
+        },
+        "irradiance": {
+          "value": "100 mW，127.4 mW/cm²",
+          "source": "method"
+        },
+        "spot": {
+          "value": "直径 1 cm，面积 0.785 cm²",
+          "source": "method"
+        },
+        "duration": {
+          "value": "每点 2 分钟，第 15–28 天每日照射",
+          "source": "method"
+        },
+        "dose": {
+          "value": "每点 11.99 J，15.28 J/cm²，6 点单次总能量 71.96 J",
+          "source": "method"
+        },
+        "control": {
+          "value": "健康组关机模拟，模型组未接受治疗光",
+          "source": "method"
+        },
+        "readout": {
+          "value": "旷场跨格、中央停留、静止与直立",
+          "source": "method"
+        },
+        "timing": {
+          "value": "照射 14 天后评估",
+          "source": "method"
+        }
+      },
+      "results": [
+        {
+          "source": "result",
+          "text": "相较未治疗模型，照光大鼠的跨格数、中央停留及静止时间接近健康组，直立次数仍显著低于健康组。"
+        }
+      ],
+      "interpretation": "不同运动指标恢复程度不同，不能把单项接近对照解释为全面恢复。"
     }
   ]
 }

@@ -1,0 +1,14 @@
+---
+title: "壳核连接变化与多巴胺转运体如何一起追踪？"
+date: 2026-12-27
+doi: "10.1016/j.nicl.2020.102409"
+categories: [fMRI 脑网络]
+---
+
+**英文题名**　Longitudinal functional connectivity changes related to dopaminergic decline in Parkinson’s disease
+
+**阅读范围**　正式版全文，图 5。期刊首发 2020-09-02，PMID 32916466。
+
+图 5 中，30 名帕金森病患者有基线数据，15 名有纵向数据。后部壳核的多巴胺转运体结合指标下降越多，它与丘脑、中脑和辅助运动区等区域的功能连接往往也减弱越多。这是观察性研究。照光试验可借用同一人前后配对的方法，检验连接变化是否伴随运动改善。核对正式版全文和图 5。[DOI 10.1016/j.nicl.2020.102409](https://pmc.ncbi.nlm.nih.gov/articles/PMC7490914/#f0025)
+
+[文献记录](../../library/record.html?id=paper-72faf8dfae164548) · [按问题读](../issues/2026-12-27-parkinson-motor-markers.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/li-2020-putamen-dat.qmd)
