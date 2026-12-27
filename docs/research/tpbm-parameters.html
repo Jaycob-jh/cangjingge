@@ -87,6 +87,17 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:site_name" content="藏经阁 Cangjingge">
 <link rel="alternate" type="application/rss+xml" title="藏经阁 · RSS" href="../rss.xml">
 <link rel="modulepreload" href="../assets/language.mjs?v=20261223-bilingual">
+<link rel="preload" href="../assets/search-data.bin" as="fetch" crossorigin="">
+<link rel="modulepreload" href="../assets/parameter-labels.mjs">
+<link rel="modulepreload" href="../assets/parameter-scope.mjs?v=20261202-wavelength">
+<link rel="modulepreload" href="../assets/research-map.mjs">
+<link rel="modulepreload" href="../assets/research-ui.mjs?v=20261212">
+<link rel="modulepreload" href="../assets/search-data.mjs">
+<link rel="modulepreload" href="../assets/search-intent.mjs">
+<link rel="modulepreload" href="../assets/tpbm-course.mjs?v=20261202-field-links">
+<link rel="modulepreload" href="../assets/tpbm-evidence.mjs?v=20261212">
+<link rel="modulepreload" href="../assets/tpbm-query.mjs?v=20261212">
+<script type="module" async>import {loadSearchData} from "../assets/search-data.mjs";loadSearchData().catch(()=>{});</script>
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -358,7 +369,6 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<link rel="preload" href="../assets/search-data.bin" as="fetch" crossorigin="">
 <div class="research-tools">
 <nav class="tool-breadcrumb" aria-label="当前位置"><a href="index.html">研究专题</a><span>/</span><a href="tpbm.html">经颅光刺激</a></nav>
 <header class="tool-header"><div><p class="tool-eyebrow">经颅光刺激 · 研究工具</p><h1>实验参数</h1><details class="step-guide"><summary>使用说明</summary><ol class="tool-steps" aria-label="使用步骤"><li>输入研究条件，或按需添加筛选项；</li><li>查看匹配实验组，核对参数与原文图表；</li><li>将实验组加入对比，逐项比较参数与出处。</li></ol></details></div><nav class="tool-tabs" aria-label="研究工具"><a href="tpbm-parameters.html" aria-current="page">实验参数</a><a href="ask.html">证据检索</a><a href="tpbm-compare.html">研究对比</a></nav></header>

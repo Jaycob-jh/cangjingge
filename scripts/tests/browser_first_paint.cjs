@@ -16,6 +16,8 @@ assert(base?.endsWith('/'));
    assert.equal(await bare.locator('#home-counts b').count(),3);
    assert.equal(await bare.locator('#home-recent a').count(),2);
    assert(await bare.locator('#latest-picks strong').first().isVisible());
+   // With scripts disabled DOMContentLoaded can precede the external CSS.
+   await bare.waitForLoadState('load');
    assert(!await bare.locator('.atlas-scene').isVisible());
    await noJS.close();
    console.log('static highlights and sources OK');
