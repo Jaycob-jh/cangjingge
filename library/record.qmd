@@ -4,7 +4,7 @@ toc: false
 css: ../assets/catalog-evidence.css
 ---
 
-<div id="catalog-record" aria-live="polite"><p>正在载入书目信息……</p></div>
+<div id="catalog-record" aria-live="polite"><p data-ui-en="Loading bibliographic record...">正在载入书目信息……</p></div>
 
 [返回文献库](index.qmd)
 

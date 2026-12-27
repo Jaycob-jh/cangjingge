@@ -11,6 +11,8 @@ const terms = {'方向相关':'Related work','往期':'Archive','新引用':'New
   '荟萃分析':'Meta-analysis','注册资料引用':'Registry citation','试验方案':'Protocol','合作述评':'Commentary',
   '法文':'French','PI 新作':'New PI paper','同研究版本合并':'Versions combined','预印本':'Preprint',
   '学术海报':'Poster','方法研究':'Methods','方案预印本':'Protocol preprint'};
+const piNames={'周非凡':'Feifan Zhou','吴胜男':'Shengnan Wu','魏勋斌':'Xunbin Wei'};
+const piLabel=s=>s.replace(/^关联 PI：/,'PI: ').replace(/周非凡|吴胜男|魏勋斌/g,name=>piNames[name]).replaceAll('、',', ');
 const translate = s => s.split(' · ').map(t => terms[t] || t).join(' · ');
 const norm = s => s.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/\s+/g,' ').trim();
 let topic = '', en = false;
@@ -18,7 +20,7 @@ const tr = (zh,english) => en ? english : zh;
 const cards = [...document.querySelectorAll('.field-card')].map(el => {
   const tags = el.dataset.topics.split(' ');
   const source = el.querySelector('a').href;
-  const text = norm([el.innerText,el.dataset.identity,source,translate(el.dataset.kind),
+  const text = norm([el.innerText,piLabel(el.querySelector('.field-person')?.textContent||''),el.dataset.identity,source,translate(el.dataset.kind),
     ...tags.flatMap(t=>[t,names[t]]),tags.includes('tpbm')?'tLS 光生物调节':''].join(' '));
   const copy = document.createElement('button');
   copy.type='button';
@@ -66,6 +68,7 @@ function render(){
 }
 function language(){
   en=document.documentElement.dataset.ui==='en';
+  $('.field-chips').setAttribute('aria-label',tr('研究方向','Research areas'));
   label($('h1.title'),'Field updates');
   label($('.subtitle'),'Research group updates in photobiomodulation and neuromodulation');
   const intro=$('main > p:first-of-type');
@@ -83,7 +86,7 @@ function language(){
   for(const {el,tags,copy} of cards){
     label(el.querySelector('.field-meta'),[translate(el.dataset.kind),...tags.map(t=>names[t]||t)].join(' · '));
     const pi=el.querySelector('.field-person');
-    if(pi)label(pi,pi.textContent.replace('关联 PI：','PI: ').replaceAll('、',', '));
+    if(pi)label(pi,piLabel(original.get(pi)??pi.textContent));
     label(copy,'Copy link');
     el.querySelectorAll('[data-en]').forEach(a=>label(a,a.dataset.en));
     const title=el.querySelector('h3'),orig=el.querySelector('.field-original');
@@ -100,6 +103,7 @@ function language(){
       detail.append(body);
     }
     const body=el.querySelector('.field-summary');
+    body.dataset.langOriginal='zh';body.lang='zh';
     if(en)detail.append(body);else detail.before(body);
     detail.hidden=!en;
     detail.open=false;

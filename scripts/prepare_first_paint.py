@@ -148,7 +148,7 @@ def study_packets(docs):
         # The meeting-notes button also quotes these fields and source labels.
         fields = {k:v for k,v in study['fields'].items() if k in (
             'population','design','target','wavelength','mode','irradiance','duration','dose','control')}
-        for text in [study['interpretation'], *(f['value'] for f in fields.values()),
+        for text in [study['reading'], study['interpretation'], *(f['value'] for f in fields.values()),
                      *(r['text'] for r in study['results']), *(s['label'] for s in study['sources'].values())]:
             parser.handle_data(text)
         values = {re.sub('[\u00a0\u202f]', ' ', v) for v in parser.values} | parser.values
@@ -163,7 +163,17 @@ def study_packets(docs):
         yield path.relative_to(docs).as_posix(), '<script type="application/json" id="card-data">'+encoded+'</script>'
 
 
+def normalize_anchors(docs):
+    # Quarto embeds a private font glyph. Keep heading permalinks legible without that font.
+    marker = 'const icon = "\ue9cb";'.encode('utf-8')
+    for path in docs.rglob('*.html'):
+        raw = path.read_bytes()
+        if marker in raw:
+            path.write_bytes(raw.replace(marker, b'const icon = "#";'))
+
+
 def prepare(docs):
+    normalize_anchors(docs)
     groups = list(bundles(docs))
     themes = list(local_themes(docs))
     packets = dict(study_packets(docs))

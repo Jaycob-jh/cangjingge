@@ -68,7 +68,7 @@ export function paperButton(record){
       const field=s.fields[k];if(field)lines.push('- '+clean(studyText(s.id,field.value))+t(' [出处](<',' [Source](<')+s.sources[field.source].url+'>)');
     }
     for(const r of s.results)lines.push(t('- 发现：','- Finding: ')+clean(studyText(s.id,r.text))+' ['+clean(description(s.sources[r.source].label))+'](<'+s.sources[r.source].url+'>)');
-    lines.push(t('- 可借鉴点：','- Design note: ')+clean(studyText(s.id,s.interpretation)),t('- 证据范围：','- Reading scope: ')+clean(s.reading));
+    lines.push(t('- 可借鉴点：','- Design note: ')+clean(studyText(s.id,s.interpretation)),t('- 证据范围：','- Reading scope: ')+clean(studyText(s.id,s.reading)));
   }else{
     const summary=[...document.querySelectorAll('.record-abstract p')].map(p=>p.textContent).join(' ')||record.summary;
     lines.push(t('- 摘要：','- Abstract: ')+clean(summary||t('尚无已核对的摘要','No verified abstract yet')),t('- 可借鉴点：[待核对方法与对照]','- Design note: Check methods and controls'),t('- 局限：未关联参数卡，请核对全文。','- No linked parameter card. Check the full text.'));

@@ -1103,7 +1103,7 @@ main:has(#catalog-browser) h2#catalog-view-title {position:absolute;width:1px;he
 #catalog-browser .catalog-cross-search span {flex-basis:100%;color:var(--cj-muted)}
 #catalog-browser .catalog-cross-search a {text-decoration:none}
 @media(min-width:961px) {
-  #catalog-browser {display:grid;grid-template-columns:minmax(264px,25%) minmax(0,1fr);align-items:start;gap:clamp(24px,3vw,50px)}
+  #catalog-browser {display:grid;grid-template-columns:minmax(330px,25%) minmax(0,1fr);align-items:start;gap:clamp(24px,3vw,50px)}
   #catalog-browser .zk-catalog-controls {grid-template-columns:minmax(0,1fr);margin:0}
   #catalog-browser .zk-catalog-controls>label {grid-column:1/-1}
   #catalog-browser .catalog-list>label:has(#catalog-query) {display:block;width:100%;font-size:0}
@@ -1373,3 +1373,26 @@ html[data-ui=en] .scale-figure [lang=en]{display:initial}
 body .bi::before,body [class^="bi-"]::before,body [class*=" bi-"]::before {
   font-family: cj-navigation, bootstrap-icons !important;
 }
+
+/* Keep the closed navbar in one row. The expanded menu can still grow. */
+@media(max-width:767.98px){
+  body #quarto-header .navbar-container{column-gap:0!important;min-height:0}
+  body #quarto-header .navbar{padding-block:5px!important}
+  body #quarto-header .navbar-brand-container{margin:0!important;flex:0 1 auto!important;min-width:0}
+  body #quarto-header .navbar-brand{margin:0!important;white-space:nowrap;padding-inline:0!important}
+  body #quarto-header .navbar-title{white-space:nowrap;letter-spacing:0}
+  html:not([data-ui=en]) #quarto-header .brand-english{display:none!important}
+  body #quarto-header .navbar-brand::before{display:none!important}
+  body #quarto-header .navbar-toggler{padding-inline:6px}
+  body.quarto-light,body.quarto-dark{padding-top:calc(var(--closed-nav-height, 62px) + 8px)!important}
+}
+html body #catalog-subtopic,html body #experiment-plan select[name=basis]{
+  overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important;
+  padding-inline-end:2.75rem!important;min-width:0;width:100%;
+}
+#experiment-plan .plan-help[hidden],#experiment-plan .plan-help [hidden]{display:none!important}
+#experiment-plan .plan-form label:has(select[name=basis]){grid-column:1/-1}
+#compare-filter-question{max-width:100%;text-overflow:ellipsis}
+.atlas-sides:not([hidden]){display:flex;justify-content:space-between;position:absolute;inset:46% 3% auto;pointer-events:none;z-index:2;color:var(--bs-body-color);opacity:.72;font:600 15px/1.4 system-ui,sans-serif}
+.ui-reading-intro{font-size:.94rem;line-height:1.6;border-block:1px solid var(--bs-border-color);padding:.8rem 0;margin:0 0 1rem}
+.ui-reading-intro[hidden]{display:none!important}

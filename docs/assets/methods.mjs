@@ -1,4 +1,4 @@
-import {incidentPlan,waveConflict,exposureSentence} from './experiment-plan.mjs';
+import {pulseHints,incidentPlan,waveConflict,exposureSentence} from './experiment-plan.mjs';
 const panel=document.querySelector('#experiment-plan');
 const form=panel.querySelector('.plan-form'), c=form.elements;
 const editor=panel.querySelector('.methods-editor'),result=editor.querySelector('output');
@@ -19,7 +19,7 @@ for(const [i,b] of [...fixes.children].entries()){
  b.onclick=()=>{
    c.basis.value=i?'pulsed-average':'peak';
    c.basis.dispatchEvent(new Event('input',{bubbles:true}));
-   const input=i?c.dutyAverage:c.duty;
+   const input=i?(c.dutyAverage.valueAsNumber>0&&c.dutyAverage.valueAsNumber<=100?c.hz:c.dutyAverage):c.duty;
    input.focus({preventScroll:true});
    input.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
  };
@@ -32,8 +32,6 @@ function validate(){
  const conflict=waveConflict(c.basis.value,c.waveform.value);
  mark('waveform',!c.waveform.value||conflict,conflict?'波形与功率类型冲突':'波形',conflict?'waveform and power basis conflict':'waveform');
  const pulsed=c.basis.value!=='average';
- const dutyInput=c.basis.value==='peak'?c.duty:c.dutyAverage;
- fixes.hidden=c.waveform.value!=='rect'||(pulsed&&dutyInput.valueAsNumber>0&&dutyInput.valueAsNumber<=100);
  mark('hz',pulsed&&!(c.hz.valueAsNumber>0),'频率','frequency');
  for(const [k,basis] of [['duty','peak'],['dutyAverage','pulsed-average']])mark(k,c.basis.value===basis&&!(c[k].valueAsNumber>0&&c[k].valueAsNumber<=100),'占空比','duty cycle');
  for(const [k,zh,en] of [['temperature','测温','temperature monitoring'],['sham','假刺激','sham control']]){
@@ -75,6 +73,16 @@ function render(){
  c.hz.parentElement.hidden=!pulsed;
  c.dutyAverage.parentElement.hidden=c.basis.value!=='pulsed-average';
  for(const name of ['sham','temperature'])c[name+'Text'].disabled=!c[name].checked;
+ const dutyInput=c.basis.value==='peak'?c.duty:c.dutyAverage;
+ const conflict=waveConflict(c.basis.value,c.waveform.value);
+ const hints=pulseHints(c.waveform.value,c.basis.value,dutyInput.valueAsNumber,c.hz.valueAsNumber);
+ help.firstElementChild.hidden=!hints.formula;
+ fixes.children[0].hidden=!hints.peak;
+ fixes.children[1].hidden=!hints.average;
+ fixes.hidden=!hints.peak&&!hints.average;
+ help.hidden=!hints.formula&&fixes.hidden;
+ c.basis.setAttribute('aria-invalid',String(conflict));
+ c.waveform.setAttribute('aria-invalid',String(conflict));
  if(!result.hidden){
   validate();
   result.replaceChildren();result.lang=language;

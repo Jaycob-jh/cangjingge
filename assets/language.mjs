@@ -97,7 +97,7 @@ Iba-1 免疫组化|Iba-1 immunohistochemistry
 连续光 CW|Continuous wave (CW)
 矩形脉冲|Rectangular pulses
 正弦或其他波形|Sinusoidal or other waveform
-峰值功率（仅矩形脉冲）|Peak power (rectangular pulses only)
+峰值功率（仅矩形脉冲）|Peak (rect. pulses only)
 导入备份|Import backup
 导出工作台备份 (.json)|Export workspace (.json)
 已合并，原有收藏和检索已保留|Merged without replacing saved items
@@ -423,7 +423,7 @@ fMRI 与脑网络|fMRI and brain networks
 原文支持的内容|Source evidence
 研究与证据|Studies and evidence
 改用参数筛选|Filter by parameters
-输入研究问题，或选一个例子。|Enter a research question in Chinese or choose an example.
+输入研究问题，或选一个例子。|Enter a research question (English or Chinese) or choose an example.
 这些结果怎样用？|How to read these results
 实验参数 · 经颅光刺激|tPBM parameters
 按实验条件、PMID 或 DOI 查找|Search by protocol, PMID or DOI
@@ -631,7 +631,7 @@ EEG/MEG 数据与预处理|EEG/MEG preprocessing
 认知的网络与脑刺激机制|Networks, stimulation and cognition
 抑郁、焦虑与双相障碍|Depression, anxiety and bipolar disorder
 精神分裂症、孤独症与 ADHD|Schizophrenia, autism and ADHD
-阿尔茨海默病、帕金森病与认知障碍|Alzheimer’s, Parkinson’s and cognitive impairment
+阿尔茨海默病、帕金森病与认知障碍|Alzheimer's, Parkinson's and cognitive impairment
 卒中、脑损伤与神经康复|Stroke, brain injury and rehabilitation
 癫痫、疼痛与其他神经疾病|Epilepsy, pain and other disorders
 MRI采集、预处理与质量控制|MRI acquisition and preprocessing
@@ -1309,9 +1309,108 @@ const key='cangjingge-ui-language';
 const home=document.querySelector('.atlas-home');
 const toolbar=document.querySelector('#quarto-header .quarto-navbar-tools');
 const root=new URL('../',import.meta.url);
+const detailLabels=new Map([
+ [
+  "查看更多参数记录",
+  "Show more parameter records"
+ ],
+ [
+  "阅读范围：",
+  "Reading scope: "
+ ],
+ [
+  "睡眠与光刺激",
+  "Sleep & tPBM"
+ ],
+ [
+  "研究方向",
+  "Research areas"
+ ],
+ [
+  "tES 刺激参数与脑网络相关论文",
+  "Papers on tES parameters and brain networks"
+ ],
+ [
+  "查看李智林的个人主页",
+  "View Zhilin Li’s profile"
+ ],
+ [
+  "查看贾海的个人主页",
+  "View Hai Jia’s profile"
+ ],
+ [
+  "对比本页研究",
+  "Compare these studies"
+ ],
+ [
+  "全部问题",
+  "All questions"
+ ],
+ [
+  "问题更新",
+  "Question updates"
+ ],
+ [
+  "对比两项研究",
+  "Compare both studies"
+ ],
+ [
+  "编辑问题页",
+  "Edit this question"
+ ],
+ [
+  "修改这页内容",
+  "Edit this page"
+ ],
+ [
+  "发布于",
+  "Published"
+ ],
+ [
+  "安全与临床转化",
+  "Safety and clinical translation"
+ ],
+ [
+  "赵晨光，北京脑科学与类脑研究所副研究员。主要研究视觉注意、神经血氧耦合与经颅光生物调节，结合 EEG–fNIRS 等多模态记录方法探索非侵入性神经调控的作用机制。",
+  "Chenguang Zhao is an associate investigator at the Chinese Institute for Brain Research, Beijing. He studies visual attention, neurovascular coupling and transcranial photobiomodulation. He combines EEG and fNIRS to investigate how noninvasive neuromodulation works."
+ ],
+ [
+  "帕金森病研究中，照光后脑内指标改善，能说明患者运动也改善了吗？",
+  "In Parkinson's disease, do improved brain markers after light stimulation imply better motor performance?"
+ ],
+ [
+  "急性发作减轻，停光后也会少发作吗？",
+  "If acute seizures improve, do seizures also become less frequent after stimulation stops?"
+ ],
+ [
+  "照光后痛反应的变化能维持多久？",
+  "How long do changes in pain responses last after light stimulation?"
+ ],
+ [
+  "三项大鼠研究分别覆盖急性发作、脑电放电和照射期行为。要检验效果能否维持，需要预先设定停光后的观察窗。",
+  "Three rat studies examined acute seizures, EEG discharges and behavior during illumination. To test whether the effects persist, specify the observation period after stimulation in advance."
+ ],
+ [
+  "小鼠的机械痛阈在照光后 6 小时仍较对照高，24 小时已恢复。大鼠实验只观察注射后的第一个小时，无法据此比较两种照射方案的持续时间。",
+  "In mice, the mechanical pain threshold was still higher than in controls after 6 hours and had returned to baseline by 24 hours. The rat study only tracked the first hour after injection, so the duration of the two effects cannot be compared."
+ ],
+ [
+  "不能直接推断。要把脑内变化和运动表现放在同一批受试者身上追踪，还要检验真刺激组是否比假刺激组改善更多。",
+  "Not necessarily. Track brain markers and motor performance in the same participants and test whether the active group improves more than the sham group."
+ ],
+ [
+  "先看计时从哪里开始，再看测的是哪种反应。小鼠实验中，照光后 6 小时仍能测到机械痛阈升高，24 小时已回到基线。另一项大鼠实验只追踪了注射致痛剂后的 1 小时。",
+  "Check when timing starts and what response was measured. In mice, the mechanical pain threshold remained elevated at 6 hours and returned to baseline at 24 hours. One rat study tracked only the first hour after injection of the pain-inducing agent."
+ ],
+ [
+  "还不能这样推断。要看研究数的是哪种发作，尤其要看最后一次照光之后还观察了多久。",
+  "We cannot conclude that yet. Check which seizure types were counted and how long observation continued after the last exposure."
+ ]
+]);
 const page=location.pathname.slice(root.pathname.length).replace(/index\.html$/,'');
 const dailyPage=page==='notes/daily.html';
 const questionList=page==='notes/questions.html';
+const deep=/^(?:notes\/issues\/2026-12-27-parkinson-motor-markers|research\/questions\/(?:seizure-endpoints|pain-response-timing))\.html$/.test(page);
 const guide=questionList||/^research\/(?:$|(?:topic-[^/]+|history[^/]*|personalized-networks|tpbm|eeg-cognition|tpbm-questions)\.html$)/.test(page);
 let guideLabels,evidenceLabels;
 const landing=guide||['','library/','library/wechat.html','library/record.html','notes/','notes/questions.html','notes/daily.html','research/','research/tpbm.html','research/ask.html','research/tpbm-parameters.html','research/tpbm-compare.html','research/reading-intake.html','people/','publications/','join/'].includes(page);
@@ -1322,7 +1421,7 @@ const fields=['aria-label','placeholder','title','alt','label'];
 const excluded=(questionList||page==='notes/daily.html'?'' :page==='notes/'?'.listing-description,':'.listing-description,.listing-title,')+'.lang-switch,script,style,code:not(pre.text>code),pre:not(.text),kbd,textarea,[contenteditable],.saved-popover a,.aa-Item,.aa-InputWrapper,.topic-doi,.basket-list a,[translate=no]';
 const studyId=document.querySelector('#study-reading-links')?.dataset.study;
 const sections='.tp-study-fields,#结果怎么看,#对实验设计有什么用';
-const chrome=(studyId?'#怎么做,#结果怎么看,#对实验设计有什么用,':'')+'.tp-study-fields,.tp-study-actions,.meeting-copy,.study-flags,#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools,.topic-bibliography,#topic-updates,[data-topic-overview],.zk-reading-links,.record-citations';
+const chrome=(deep?'#title-block-header,main>p,main>section>p:last-child,':'')+(studyId?'#怎么做,#结果怎么看,#对实验设计有什么用,':'')+'.tp-study-fields,.tp-study-actions,.meeting-copy,.study-flags,#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools,.topic-bibliography,#topic-updates,[data-topic-overview],.zk-reading-links,.record-citations';
 let lang='zh';
 try{if(localStorage.getItem(key)==='en')lang='en';}catch{}
 
@@ -1429,6 +1528,19 @@ if(noteSort){
   };
 }
 function english(text,el){
+  if(text==='该页面内容')return 'On this page';
+  if(detailLabels.has(text))return detailLabels.get(text);
+  if(deep&&el.matches('.date'))return text.replace(/(\d+)年(\d+)月(\d+)日/,'$1-$2-$3');
+  if(el.matches('[data-flag]')&&text.includes(' · ')){
+    const i=text.indexOf(' · ');
+    return english(text.slice(0,i),el)+' · '+description(text.slice(i+3),true);
+  }
+  if(el.closest('.tp-card,#evidence-results,#tpbm-workbench,.tp-table,.tp-selected')){
+    const authors=text.replace('刘欣彤等','Liu et al.').replace('（水下创伤）',' (underwater trauma)').replace(/([A-Za-zÀ-ž])\s*等(?=\s*(?:·|：|$))/g,'$1 et al.');
+    if(authors!==text)return english(authors,el);
+    const scope=text.match(/^(?:阅读范围：|Reading scope:\s*)(.+)$/);
+    if(scope)return 'Reading scope: '+description(scope[1],true);
+  }
   if(text==='快速检索 / Quick search (Ctrl+K)')return 'Quick search (Ctrl+K)';
   if(text==='快速检索 / Quick search')return 'Quick search';
   if(text.endsWith('810 nm 和 1064 nm 光刺激，运动皮层有什么反应？'))return (text.startsWith('论文解读')?'Paper notes: ':'')+'How does motor cortex respond to 810 and 1064 nm?';
@@ -1578,7 +1690,7 @@ function localize(node,field=''){
     if(node.nextSibling?.nodeType===1&&/[\w.,?”)—]$/.test(next))next+=' ';
   }
   if(lang==='en'&&!field&&!el.closest('[data-original-zh]')){
-    next=next.replace(/、/g,', ').replace(/([^\s])·/g,'$1 ·').replace(/·([^\s])/g,'· $1');
+    next=next.replace(/\u3000/g,' ').replace(/([A-Za-z])’\s*(?=[A-Za-z])/g,"$1'").replace(/、/g,', ').replace(/([^\s])·/g,'$1 ·').replace(/·([^\s])/g,'· $1');
     if(!/\p{Script=Han}/u.test(next))next=next.replace(/。/g,'.');
   }
   if(next===value)return;
@@ -1615,6 +1727,7 @@ function apply(node){
   if(node.nodeType===3){localize(node);return;}
   if(node.nodeType!==1||node.matches(excluded))return;
   if(dailyPage&&node.matches(inactiveDaily)){
+    for(const nav of node.querySelectorAll('nav[aria-label]'))localize(nav,'aria-label');
     // Keep the copy action and its accessible name ready for keyboard users.
     for(const copy of node.querySelectorAll('.meeting-copy')){
       localize(copy,'aria-label');
@@ -1705,7 +1818,7 @@ async function change(next){
   document.documentElement.dataset.ui=lang;
   const title=originalTitle.split(' – ')[0];
   const paperTitle=page==='library/record.html'?document.querySelector('#catalog-record')?.dataset.paperTitle:'';
-  document.title=en?(home?'Neuromodulation Library · Cangjingge':(paperTitle||guideLabels?.get(title)||labels.get(title)||title)+' · Cangjingge'):(paperTitle?paperTitle+' – 藏经阁 Cangjingge':originalTitle);
+  document.title=en?(home?'Neuromodulation Library · Cangjingge':(paperTitle||detailLabels.get(title)||guideLabels?.get(title)||labels.get(title)||title)+' · Cangjingge'):(paperTitle?paperTitle+' – 藏经阁 Cangjingge':originalTitle);
   for(const button of switcher.children)button.setAttribute('aria-pressed',String(button.lang===lang));
   const roots=dailyPage?'#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,main':chrome+(landing?',main,.zk-team-page':'');
   for(const root of document.querySelectorAll(roots)){
@@ -1716,6 +1829,22 @@ async function change(next){
   }
   if(en)observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:fields,characterData:true});
   document.dispatchEvent(new CustomEvent('cangjingge:language',{detail:lang}));
+}
+// Keep the original article intact when only the introduction is translated.
+if(deep){
+ const lead=document.querySelector('main > header + p');
+ if(lead){
+   const intro=document.createElement('aside');
+   intro.className='ui-reading-intro';intro.translate=false;intro.lang='en';intro.hidden=true;
+   intro.append('Full commentary in Chinese. ');
+   const back=document.createElement('a');
+   back.href=new URL(page.startsWith('notes/')?'notes/questions.html':'research/tpbm-questions.html',root);
+   back.textContent='Back to questions';intro.append(back);lead.after(intro);
+   document.addEventListener('cangjingge:language',()=>{intro.hidden=lang!=='en'});
+   for(const item of document.querySelectorAll('main>ol,main>section,#TOC a.nav-link[href*="%"]')){
+     item.dataset.langOriginal='zh';item.lang='zh';
+   }
+ }
 }
 const switcher=document.createElement('div');
 switcher.className='lang-switch';switcher.setAttribute('role','group');switcher.setAttribute('aria-label','语言 / Language');
@@ -1728,6 +1857,40 @@ for(const [code,name,label] of [['zh','中','中文'],['en','EN','English']]){
     change(code);
   };
   switcher.append(btn);
+}
+const header=document.getElementById('quarto-header');
+const narrow=matchMedia('(max-width:767.98px)');
+function navigation(){
+  const brand=header?.querySelector('.navbar-title');
+  if(brand){
+    brand.translate=false;
+    const name=lang==='en'?'Cangjingge':narrow.matches?'藏经阁':'藏经阁 Cangjingge';
+    if(brand.textContent!==name)brand.textContent=name;
+  }
+  const zh=switcher.querySelector('[lang=zh]');
+  switcher.setAttribute('aria-label',lang==='en'?'Language':'语言');
+  zh.title=lang==='en'?'Chinese':'中文';zh.setAttribute('aria-label',zh.title);
+  for(const link of document.querySelectorAll('link[type="application/rss+xml"]'))link.title=lang==='en'?'Cangjingge RSS':'藏经阁 · RSS';
+  themeLabel();
+}
+function themeLabel(){
+  const dark=document.body.classList.contains('quarto-dark');
+  for(const button of document.querySelectorAll('.quarto-color-scheme-toggle')){
+    button.translate=false;
+    button.title=lang==='en'?(dark?'Toggle light mode':'Toggle dark mode'):(dark?'切换浅色模式':'切换深色模式');
+    button.setAttribute('aria-label',button.title);
+  }
+}
+if(header){
+ new ResizeObserver(()=>{
+   if(!header.querySelector('.navbar-collapse.show,.navbar-collapse.collapsing')){
+     document.documentElement.style.setProperty('--closed-nav-height',Math.ceil(header.getBoundingClientRect().height)+'px');
+   }
+ }).observe(header);
+ new MutationObserver(themeLabel).observe(document.body,{attributes:true,attributeFilter:['class']});
+ narrow.addEventListener('change',navigation);
+ document.addEventListener('cangjingge:language',navigation);
+ navigation();
 }
 if(toolbar){
   toolbar.insertBefore(switcher,toolbar.querySelector('.quarto-color-scheme-toggle'));

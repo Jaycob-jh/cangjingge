@@ -22,6 +22,9 @@ test('study pages contain only their own matching public facts and exact transla
     assert.deepEqual(card.english,studyEnglish[study.id]??null);
     assert.deepEqual(card.study.results,study.results);
     assert.equal(card.study.interpretation,study.interpretation);
+    const i=card.english?.[0].indexOf(study.reading)??-1;
+    const scope=card.english?.[1][i]||new Map(card.labels).get(study.reading);
+    assert.ok(scope&&!/\p{Script=Han}/u.test(scope),study.id+' scope');
     for(const field of ['population','design','target','wavelength','mode','irradiance','duration','dose','control']){
       assert.deepEqual(card.study.fields[field],study.fields[field],study.id+' '+field);
     }

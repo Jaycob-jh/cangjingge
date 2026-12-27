@@ -27,17 +27,19 @@ export function destination(raw) {
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 export function homeSections(data){
   const highlights={
+    'https://ajcn.nutrition.org/article/S0022-3166%2826%2900646-2/fulltext':['At about two weeks, maternal milk profiles showed no association with neonatal outcomes.',null,'Does a larger head circumference in very preterm infants correspond to differences on brain MRI?'],
+    'https://academic.oup.com/brain/advance-article-abstract/doi/10.1093/brain/awag455/9280464':['The review distinguishes field focusing, target engagement and clinical benefit. It does not establish that temporal interference can replace implanted deep brain stimulation.'],
     'https://doi.org/10.1002/cne.22207':['Light-treated mice had 35–45% more TH-positive cells in the substantia nigra pars compacta. The difference in the zona incerta–hypothalamus was not significant.','小鼠照光后，两个脑区的细胞计数变化一致吗？'],
     'https://www.nature.com/articles/s41467-026-80528-2':['The study used a normative connectome and data from 1,247 people across 12 cohorts. It did not test whether stimulating the target improves memory.']
   };
   const pair=(tag,cn,en)=>'<'+tag+' data-pick-en="'+esc(en)+'">'+esc(cn)+'</'+tag+'>';
   const picks=(data.picks||[]).map(p=>{
     if(!/^https?:\/\//i.test(p.source)||!/^notes\/[\w-]+\.html[?#]/.test(p.href))throw Error('Unexpected highlight URL');
-    const [translation,short]=highlights[p.source]||[];
+    const [translation,short,englishTitle]=highlights[p.source]||[];
     const suffix=' · '+p.date+' · ';
-    const topic=({'神经调控':'Neuromodulation','经颅光刺激':'tPBM','经颅磁刺激':'TMS','经颅电刺激':'tES','fMRI 脑网络':'fMRI'})[p.topic]||'Research';
+    const topic=({'脑发育与个体差异':'Brain development and individual differences','神经调控':'Neuromodulation','经颅光刺激':'tPBM','经颅磁刺激':'TMS','经颅电刺激':'tES','fMRI 脑网络':'fMRI'})[p.topic]||'Research';
     return '<article>'+pair('small',(p.original?'最新领域动态':'最新推荐')+suffix,(p.original?'Latest field update':'Latest reading')+suffix)+
-      pair('span',p.topic,topic)+'<a href="'+esc(p.href)+'">'+pair('strong',short||p.title,p.original||p.title)+'</a>'+
+      pair('span',p.topic,topic)+'<a href="'+esc(p.href)+'">'+pair('strong',short||p.title,englishTitle||p.original||(/[\u4e00-\u9fff]/.test(p.title)?'CN · '+p.title:p.title))+'</a>'+
       pair('p',p.finding,translation||'CN · '+p.finding)+'<a href="'+esc(p.source)+'" data-pick-en="Source">原文</a></article>';
   }).join('');
   const issues=data.issues.map(i=>'<a href="notes/issues/'+encodeURIComponent(i.slug)+'.html"><time>'+esc(i.date)+'</time>'+esc(i.title)+'</a>').join('');

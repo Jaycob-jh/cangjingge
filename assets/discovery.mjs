@@ -45,7 +45,8 @@ openButton.type='button';openButton.setAttribute('aria-keyshortcuts','Meta+k Con
 openButton.title='快速检索 / Quick search (Ctrl+K)';
 document.querySelector('#quarto-header .quarto-navbar-tools')?.append(openButton);
 const dialog=el('dialog',null,'command-menu');
-dialog.setAttribute('aria-label','快速检索 / Quick search');
+const labelSearch=()=>dialog.setAttribute('aria-label',document.documentElement.dataset.ui==='en'?'Quick search':'快速检索');
+document.addEventListener('cangjingge:language',labelSearch);labelSearch();
 dialog.translate=false;
 const bar=el('div'),input=el('input'),close=el('button','Esc'),list=el('div'),info=el('small');
 input.type='search';input.maxLength=300;

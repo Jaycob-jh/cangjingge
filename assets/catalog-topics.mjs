@@ -36,7 +36,7 @@ export const subjectNames = {
   "05": ["临床神经精神疾病与康复", "Clinical neuroscience and rehabilitation"],
   "05.01": ["抑郁、焦虑与双相障碍", "Depression, anxiety and bipolar disorder"],
   "05.02": ["精神分裂症、孤独症与 ADHD", "Schizophrenia, autism and ADHD"],
-  "05.03": ["阿尔茨海默病、帕金森病与认知障碍", "Alzheimer’s, Parkinson’s and cognitive impairment"],
+  "05.03": ["阿尔茨海默病、帕金森病与认知障碍", "Alzheimer's, Parkinson's and cognitive impairment"],
   "05.04": ["卒中、脑损伤与神经康复", "Stroke, brain injury and rehabilitation"],
   "05.05": ["癫痫、疼痛与其他神经疾病", "Epilepsy, pain and other disorders"],
   "06": ["脑影像、计算与方法", "Neuroimaging and methods"],

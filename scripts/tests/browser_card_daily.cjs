@@ -33,6 +33,8 @@ async function check(browser,width){
    const copy=p.locator('.tp-study-actions .meeting-copy');
    await copy.click();
    await p.waitForFunction(()=>window.testClipboard?.includes('https://doi.org/')&&window.testClipboard.includes('Source'));
+   const scope=await p.evaluate(()=>window.testClipboard.split('\n').find(l=>l.includes('Reading scope:')));
+   assert(scope&&!/[\u4e00-\u9fff]/.test(scope),scope);
    await toggle('zh');assert.notEqual(await table.innerText(),en);
    await toggle('en');assert.equal(await table.innerText(),en);
    assert(!files.some(f=>['parameter-english.mjs','study-english.mjs','tpbm-studies.json','catalog.json'].includes(f)));

@@ -47,3 +47,33 @@ export async function lookupAbstract(ids){
  if(error)throw error;
  return null;
 }
+
+// Preserve every paragraph. Never use a section heading as the whole preview.
+export function abstractParts(value){
+ const lines=value.trim().split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean);
+ const heading=t=>t.length<45&&!/[.!?。？！]$/.test(t);
+ const blocks=[];
+ for(let i=0;i<lines.length;i++){
+   const title=i+1<lines.length&&heading(lines[i])?lines[i++].replace(/[：:]$/,''):'';
+   blocks.push({title,text:lines[i]});
+ }
+ if(value.trim().length<450||!blocks.length)return {visible:blocks,more:[]};
+ const visible=[];
+ let size=0;
+ while(blocks.length&&size<240){
+   const part=blocks.shift(),s=part.text;
+   const limit=Math.max(100,375-size-part.title.length);
+   let cut=s.length;
+   if(s.length>limit){
+     const start=Math.min(limit,Math.max(100,260-size));
+     const stop=s.slice(start,limit).search(/[.!?。！？](?=\s)/);
+     cut=stop<0?s.lastIndexOf(' ',limit):start+stop+1;
+     if(cut<100)cut=s.indexOf(' ',limit);
+     if(cut<0||s.length-cut<36)cut=s.length;
+   }
+   visible.push({...part,text:s.slice(0,cut)});
+   if(cut<s.length){blocks.unshift({title:'',text:s.slice(cut).trimStart()});break}
+   size+=s.length;
+ }
+ return {visible,more:blocks};
+}

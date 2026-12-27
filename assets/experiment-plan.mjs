@@ -78,3 +78,11 @@ export function exposureSentence(planned, irradiance, dose) {
     tense + ' ' + irradiance + ' mW/cm² and the radiant exposure per site per session ' +
     tense + ' ' + dose + ' J/cm².';
 }
+
+export function pulseHints(wave,basis,duty,hz){
+  const rect=wave==='rect';
+  const conflict=wave==='other'&&basis!=='pulsed-average';
+  const incomplete=!(duty>0&&duty<=100&&hz>0);
+  return {formula:rect,peak:rect&&basis==='average',
+          average:conflict||(rect&&(basis==='average'||incomplete))};
+}

@@ -4,7 +4,7 @@ export const readingIndex = fetch(new URL('reading-links.json', import.meta.url)
   return response.json();
 });
 
-export function renderReadingLinks(target, links = [], compact = false) {
+export function renderReadingLinks(target, links = [], compact = false, noteTitle = '') {
   const visible = links.filter(link => !compact || link.kind !== 'question');
   if (!visible.length) return;
   const nav = document.createElement('nav');
@@ -17,6 +17,12 @@ export function renderReadingLinks(target, links = [], compact = false) {
     anchor.textContent = compact && link.kind === 'note' ? '论文解读' : link.title;
     anchor.title = link.title;
     if (compact && link.kind === 'note') anchor.setAttribute('aria-label', '论文解读：' + link.title);
+    if(link.kind==='note'){
+      const en=noteTitle&&!/\p{Script=Han}/u.test(noteTitle)?'Paper notes: '+noteTitle:'CN note';
+      anchor.dataset.uiEnTitle=en;
+      if(compact)anchor.dataset.uiEnLabel=en;
+      anchor.dataset.uiEn=compact&&en!=='CN note'?'Paper notes':en;
+    }
     nav.append(anchor);
   }
   target.append(nav);

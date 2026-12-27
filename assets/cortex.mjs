@@ -49,6 +49,14 @@ const poster=stage.querySelector('img');
 let visible=true, paused=reduce.matches, time=0, frame=0, last=0, draw;
 const reset=document.querySelector('.atlas-reset');
 const views=document.querySelector('.cortex-views');
+// In the fixed superior projection screen x increases with fsaverage RAS x.
+const sides=document.createElement('div');
+sides.className='atlas-sides';sides.translate=false;sides.hidden=true;
+sides.setAttribute('aria-hidden','true');
+for(const side of ['L','R']){
+ const letter=document.createElement('span');letter.textContent=side;sides.append(letter);
+}
+stage.append(sides);
 if(views){
  views.hidden=true;
  views.addEventListener('click',e=>{
@@ -91,9 +99,11 @@ function refresh(){
   if(!pending)pending=requestAnimationFrame(()=>{pending=0;if(draw&&visible&&!document.hidden)draw()});
 }
 function rotate(x,y){
+  sides.hidden=x!==Math.PI/2||y!==Math.PI/2;
   manual=true;yaw=x;pitch=Math.max(-Math.PI/2,Math.min(Math.PI/2,y));refresh();
 }
 function resetView(){
+  sides.hidden=true;
   point(0);manual=false;[yaw,pitch]=initial;time=0;refresh();
 }
 function interact(){
@@ -341,6 +351,7 @@ function build(gl,data,parcels){
 }
 const loader=stage.querySelector('.atlas-loading');
 function fallback(){
+  sides.hidden=true;
   loader.hidden=true;
   views.hidden=true;
   poster.src=poster.dataset.src;

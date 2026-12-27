@@ -77,7 +77,15 @@
     extra.forEach(input=>input.id='compare-filter-'+input.name);
     filterToggle.setAttribute('aria-controls',extra.map(input=>input.id).join(' '));
     inputs.q.parentElement.after(filterToggle);
+    const fullQuestion=node('small');
+    fullQuestion.className='compare-full-question';
+    fullQuestion.translate=false;
+    inputs.question.after(fullQuestion);
     function updateFilters(){
+      const choice=inputs.question;
+      fullQuestion.hidden=!choice.value;
+      fullQuestion.textContent=choice.value?choice.selectedOptions[0]?.textContent||'':'';
+      choice.title=fullQuestion.textContent;
       const english=document.documentElement.dataset.ui==='en';
       const open=filterToggle.getAttribute('aria-expanded')==='true';
       const count=extra.filter(input=>input.value).length;

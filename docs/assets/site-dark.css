@@ -107,3 +107,5 @@ body.quarto-dark .meeting-copy{color:var(--night-ink)!important}
 
 body.quarto-dark .recommendation-controls,body.quarto-dark .recommendation-meta span{background-color:#162639!important;color:#e3edf9!important}
 body.quarto-dark #quarto-header .navbar-toggler-icon{opacity:1;filter:none!important}
+
+body.quarto-dark #TOC .nav-link:not(.active),body.quarto-dark .sidebar nav[role="doc-toc"] ul>li>a:not(.active){color:#d5e3f6!important;opacity:1!important}

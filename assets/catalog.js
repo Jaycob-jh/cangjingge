@@ -131,7 +131,8 @@
       if (record.title?.trim()) {
         const exactTitle = new URL('https://scholar.google.com/scholar');
         exactTitle.searchParams.set('q', '"' + record.title.trim().replaceAll('"', '') + '"');
-        const byTitle = link(document.documentElement.dataset.ui === 'en' ? 'Search by original title' : '按原题搜索', exactTitle.href);
+        const byTitle = link('按原题搜索', exactTitle.href);
+        byTitle.dataset.uiEn='Search by original title';
         byTitle.target = '_blank';
         byTitle.rel = 'noopener noreferrer';
         detail.append(' · ', byTitle);
@@ -143,21 +144,21 @@
       detail.append(link('整理这篇论文 · 补充实验参数', '../research/reading-intake.html?' + intake));
       const abstract=node('section',undefined,'record-abstract');
       detail.append(abstract);
-      function renderAbstract(text,credit){
-        const original=t=>{const p=node('p',t);p.translate=false;return p};
-        const paragraphs=text.trim().split(/\n\n+/).map(original);
-        abstract.replaceChildren(node('h2','论文摘要（Abstract）'));
-        if(text.length>850){
+      async function renderAbstract(text,credit){
+        const {abstractParts}=await import(new URL('abstracts.mjs',scriptURL));
+        const {visible,more}=abstractParts(text);
+        const paragraph=part=>{
+          const p=node('p');p.translate=false;p.lang='en';
+          if(part.title)p.append(node('strong',part.title+':'),' ');
+          p.append(part.text);
+          return p;
+        };
+        abstract.replaceChildren(node('h2','论文摘要（Abstract）'),...visible.map(paragraph));
+        if(more.length){
           const fold=node('details');
-          const first=paragraphs.shift();
-          if(first.textContent.length>650){
-            const stop=first.textContent.slice(300).search(/[.。] /);
-            const cut=stop<0?-1:stop+300;
-            if(cut>0){paragraphs.unshift(original(first.textContent.slice(cut+2)));first.textContent=first.textContent.slice(0,cut+1);}
-          }
-          fold.append(node('summary','展开完整摘要'),...paragraphs);
-          abstract.append(first,fold);
-        }else abstract.append(...paragraphs);
+          fold.append(node('summary','展开完整摘要'),...more.map(paragraph));
+          abstract.append(fold);
+        }
         if(credit)abstract.append(credit);
       }
       if(record.abstract)renderAbstract(record.abstract);
@@ -203,7 +204,7 @@
             sources.querySelector('button')?.remove();
             const by=node('small',item.authors.join(', ')+' · ');
             by.append(item.pmcid?link('开放全文','https://pmc.ncbi.nlm.nih.gov/articles/'+item.pmcid+'/'):link('原文','https://doi.org/'+item.doi),' · ',link('转载许可',item.license));
-            renderAbstract(item.text,by);
+            return renderAbstract(item.text,by);
           });
         }).catch(()=>{});
         Promise.all([info,local]).then(async()=>{
@@ -223,7 +224,7 @@
               const result=await api.lookupAbstract(ids);
               if(result){
                 const url='https://europepmc.org/'+(result.pmid?'article/MED/'+result.pmid:'search?query='+encodeURIComponent(api.queries(ids)[0]));
-                renderAbstract(result.text,link('Europe PMC',url));
+                await renderAbstract(result.text,link('Europe PMC',url));
               }else{
                 message.dataset.uiEn='No public abstract is available from PubMed or Europe PMC. Follow the link below.';
                 message.textContent='PubMed / Europe PMC 暂未提供该文献的公开摘要，请点击下方链接查看原文。';
@@ -238,7 +239,7 @@
       const related=entries.filter(item=>!Array.from(paths.children).some(a=>a.href===new URL('../'+item.href,scriptURL).href));
       if (related.length) {
         detail.append(node('h2', '相关问题与延伸阅读'));
-        renderReadingLinks(detail, related);
+        renderReadingLinks(detail, related, false, reading.noteTitles?.[record.id]);
       }
       return;
     }
@@ -532,7 +533,7 @@
         card.append(footer);
         appendEvidence(card, r);
         card.append(topicLinks(r, true));
-        renderReadingLinks(card, reading.records[r.id], true);
+        renderReadingLinks(card, reading.records[r.id], true, reading.noteTitles?.[r.id]);
         return card;
       });
       get("results").replaceChildren(...(cards.length ? cards : [node("p", "没有匹配文献，可更换检索词或分类。")]));
