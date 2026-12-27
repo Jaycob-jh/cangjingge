@@ -10,6 +10,15 @@ const compact=matchMedia('(max-width: 760px)');
 const poster=stage.querySelector('img');
 let visible=true, paused=reduce.matches, time=0, frame=0, last=0, draw;
 const reset=document.querySelector('.atlas-reset');
+const views=document.querySelector('.cortex-views');
+if(views){
+ views.hidden=false;
+ views.addEventListener('click',e=>{
+   const view=e.target.dataset.view;
+   if(!view)return;
+   rotate(view==='right'?Math.PI:view==='top'?Math.PI/2:0,view==='top'?Math.PI/2:0);
+ });
+}
 const initial=[Math.PI+.23,.31];
 let [yaw,pitch]=initial,drag=null,pending=0,manual=false;
 let active=0,hover=0,pick=()=>0,lastSpin=initial;

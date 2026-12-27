@@ -53,6 +53,11 @@ export function savedSearchList(){
  button.className='saved-searches';
  const dialog=document.createElement('dialog');
  dialog.className='saved-search-dialog';
+ dialog.addEventListener('click',e=>{
+   if(e.target!==dialog)return;
+   const b=dialog.getBoundingClientRect();
+   if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close();
+ });
  dialog.setAttribute('aria-label','已保存检索');
  const title=document.createElement('h2');
  title.textContent='已保存检索';

@@ -15,7 +15,6 @@
     const {comparisonExports}=await import(new URL('research-exports.mjs',scriptURL));
     const {basketButton}=await import(new URL('reading-basket.mjs',scriptURL));
     const {studyFlags}=await import(new URL('research-map.mjs',scriptURL));
-    const flagMap=new Map(data.studies.map(s=>[s,studyFlags(s)]));
     function methodBadges(s){
       const wrap=node('div',undefined,'study-flags');
       for(const flag of flagMap.get(s)){
@@ -29,7 +28,11 @@
       return wrap;
     }
     let rebuildParameters;
-    const studies=data.studies, byid=new Map(studies.map(s=>[s.id,s]));
+    // Normalize only the search view, preserving each source and old URL.
+    const canonical=v=>({'脑电':'EEG','睡眠脑电':'睡眠 EEG','连续+脉冲':'连续与脉冲'})[v]||String(v);
+    const studies=data.studies.map(s=>({...s,wavelengths:s.wavelengths.map(String),
+      measures:s.measures.map(canonical),mode_filter:canonical(s.mode_filter)})), byid=new Map(studies.map(s=>[s.id,s]));
+    const flagMap=new Map(studies.map(s=>[s,studyFlags(s)]));
     const armKeys=new URLSearchParams(location.search).getAll('arm');
     if(armKeys.length){
       const {fallbackStudies,parameterStudies}=await import(new URL('match-detail.mjs',scriptURL));
@@ -42,11 +45,11 @@
     let selected=[], state={}, shown=[];
     const arrival=new URL(performance.getEntriesByType('navigation')[0]?.name || location.href);
     const readURL=(initial=false)=>{const p=new URLSearchParams(location.search);const wanted=[...new Set((p.get('selected')||'').split(',').filter(Boolean))];selected=wanted.filter(x=>byid.has(x)).slice(0,5);
-      root.dataset.unavailable=String(wanted.length-selected.length);state={};for(const k of ['q','kind','wave','measure','mode','question','method'])state[k]=k==='q'?(p.get('query')||p.get('q')||(initial?arrival.searchParams.get('q'):'')||''):(p.get(k)||'');};
+      root.dataset.unavailable=String(wanted.length-selected.length);state={};for(const k of ['q','kind','wave','measure','mode','question','method'])state[k]=k==='q'?(p.get('query')||p.get('q')||(initial?arrival.searchParams.get('q'):'')||''):(p.get(k)||'');for(const k of ['measure','mode'])state[k]=canonical(state[k]);};
     readURL(true);syncURL();root.replaceChildren();root.setAttribute('aria-busy','false');
     const filters=node('form',undefined,'tp-filters');filters.setAttribute('role','search');filters.addEventListener('submit',e=>e.preventDefault());
     const inputs={};
-    const field=(key,title,options)=>{const lab=node('label',title);let input;if(options){input=node('select');input.append(new Option('全部',''));for(const [v,t] of options)input.append(new Option(t,v));}else{input=node('input');input.type='search';input.placeholder='作者、题名、DOI、参数或结果';}input.name=key;input.value=state[key];input.addEventListener(options?'change':'input',()=>{state[key]=input.value;syncURL();renderCards();});inputs[key]=input;lab.append(input);filters.append(lab);};
+    const field=(key,title,options)=>{const lab=node('label',title);let input;if(options){input=node('select');input.replaceChildren(new Option('全部',''),...Array.from(new Map(options),([v,t])=>new Option(t,v)));}else{input=node('input');input.type='search';input.placeholder='作者、题名、DOI、参数或结果';}input.name=key;input.value=state[key];input.addEventListener(options?'change':'input',()=>{state[key]=input.value;syncURL();renderCards();});inputs[key]=input;lab.append(input);filters.append(lab);};
     const opts=key=>[...new Set(studies.flatMap(s=>Array.isArray(s[key])?s[key]:[s[key]]))].sort((a,b)=>String(a).localeCompare(String(b),'zh-CN',{numeric:true})).map(x=>[x,x]);
     field('q','搜索研究');field('question','研究问题',questionOptions);field('kind','研究类型',opts('kind'));field('wave','波长（nm）',opts('wavelengths'));field('measure','观察指标',opts('measures'));field('mode','出光方式',opts('mode_filter'));
     field('method','方法记录',[

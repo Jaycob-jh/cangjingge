@@ -1,7 +1,9 @@
 // Publication year must come from a citation, never the digest date.
 export function dailyMetadata(record={},meta={},text=''){
  const doi=String(meta.doi||record.doi||'').trim().toLowerCase().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/)/,'');
- const verified=references[doi];
+ // La Lettre, vol. 71, no. 1 (2026). No verified DOI.
+ const verified=references[doi]||(!doi&&meta.url==='https://www.neurosciences.asso.fr/lalettre/index.php/revue/article/view/137/137'
+   ? {author:'Corrado Calì',year:'2026'} : null);
  const source=text.match(/(?:来源与日期|来源和日期|来源|期刊与日期)[：:\s]+([^\n。]{1,240})/)?.[1]||'';
  const lead=(source||text.trim().split('\n')[0]).replace(/^[\s*#\d.、]+/,'');
  const byline=lead.match(/(?:^|[；;｜|]\s*|[，,]\s*)([\p{Lu}][\p{L}.'’\-]*(?:[ \u00a0]+[\p{L}.'’\-]+){0,6}(?:、[\p{L}.'’\-]+(?: +[\p{L}.'’\-]+){0,4}){0,6})\s*(?:等|et\s+al\.?)/u)?.[1];
@@ -16,6 +18,13 @@ export function dailyMetadata(record={},meta={},text=''){
 // entries with a PMID here. Use electronic publication year before print.
 // Supplement only missing citation fields. Original dispatches stay intact.
 const references={
+ // Publication years checked on the journal pages.
+ "10.1038/s41598-026-85095-6":{"author":"Gore et al.","year":"2026"},
+ "10.1038/s41531-026-01687-z":{"author":"Z. Lin","year":"2026"},
+ "10.1038/s41467-026-80539-z":{"author":"Seohyun Park","year":"2026"},
+ "10.1038/s41562-026-02581-7":{"author":"Lianglong Sun","year":"2026"},
+ "10.1186/s12984-026-02257-3":{"author":"Hanieh Ghaempanah","year":"2026"},
+ "10.1186/s12984-026-02258-2":{"author":"Dilinuer Maimaitiali","year":"2026"},
  "10.1001/jamanetworkopen.2026.39400":{"author": "Dechantsreiter E", "year": "2026", "pmid": "42895746"},
  "10.1002/gps3.70049":{"author": "Zhenxiang Zang", "year": "2026"},
  "10.1007/s00415-026-14262-6":{"author": "Chen Liu", "year": "2026"},

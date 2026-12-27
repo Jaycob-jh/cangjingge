@@ -56,6 +56,11 @@
           const id=new URL(match.href,root).searchParams.get('id');
           if(id){
             const title=anchor.querySelector('.listing-title')?.textContent.trim();
+            const heading=anchor.querySelector('.listing-title');
+            if(heading&&index.noteTitles?.[id]){
+              heading.dataset.uiEn=index.noteTitles[id];
+              if(document.documentElement.dataset.ui==='en')document.dispatchEvent(new CustomEvent('cangjingge:note-title',{detail:heading}));
+            }
             const footer=anchor.querySelector('.card-attribution');
             if(!footer)continue;
             const button=basketButton({id,title});

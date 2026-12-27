@@ -23,7 +23,10 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  await p.selectOption('#field-kind',v);assert(await visible.count()>0);
  await p.fill('#field-query','zznothingzz');assert.equal(await visible.count(),0);
  await p.click('#field-reset');
- await p.fill('#field-query','https://doi.org/10.1038/s41598-026-85095-6');assert.equal(await visible.count(),1);
+ // The daily reading archive and the field feed have different inclusion rules.
+ const doi=await p.locator('.field-card[data-identity^="10."]').first().getAttribute('data-identity');
+ await p.fill('#field-query','https://doi.org/'+doi);assert.equal(await visible.count(),1);
+ assert.equal(await visible.first().getAttribute('data-identity'),doi);
  await visible.locator('.field-links button').click();
  const url=await p.evaluate(()=>navigator.clipboard.readText());assert(url.includes('#field-'));
  await p.goto(url);await p.waitForSelector('.field-card:target');

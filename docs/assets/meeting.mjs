@@ -76,12 +76,12 @@ export function paperButton(record){
 export function dailyButton(card){
  return copyControl(async()=>{
    const field=k=>[...card.querySelectorAll('dt')].find(n=>n.textContent===k)?.nextElementSibling?.textContent;
-   const item={doi:field('DOI'),pmid:field('PMID'),title:card.querySelector('.recommendation-original-title, .daily-en-title')?.textContent||card.querySelector('summary span').textContent};
+   const item={url:card.querySelector('.recommendation-text nav a[href^="https://"]')?.href,doi:field('DOI'),pmid:field('PMID'),title:card.querySelector('.recommendation-original-title, .daily-en-title')?.textContent||card.querySelector('summary span').textContent};
    const records=(await loadCatalog()).records;
    const record=(item.doi&&records.find(r=>doi(r.doi)===doi(item.doi)))||
     (item.pmid&&records.find(r=>String(r.pmid)===item.pmid&&(!item.doi||!r.doi||doi(r.doi)===doi(item.doi))))||{};
    const body=[...card.querySelectorAll('.recommendation-text>div[translate=no] p')].map(p=>p.textContent).join('\n');
-   const meta=dailyMetadata(record,{doi:item.doi,author:card.dataset.author||field('作者')||field('Authors'),year:card.dataset.year||field('发表年份')||field('Year')},body);
+   const meta=dailyMetadata(record,{doi:item.doi,url:item.url,author:card.dataset.author||field('作者')||field('Authors'),year:card.dataset.year||field('发表年份')||field('Year')},body);
    const lines=citation({...record,...item,...meta,doi:item.doi||record?.doi,pmid:item.pmid||record?.pmid},'notes/daily.html?date='+card.dataset.date+'#'+card.querySelector('details').id);
    const summary=en()&&card.querySelector('.digest-en');
    for(const p of (summary||card).querySelectorAll(summary?'p':'.recommendation-text>div[translate=no] p')){

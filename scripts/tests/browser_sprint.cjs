@@ -164,10 +164,13 @@ async function suite(browser,root,width,lang,dark){
    const paragraph=page.locator('.evidence-study-card').first().locator('p').first();
    await paragraph.evaluate(e=>e.textContent='这是一段仅用于检查英文模式语言标记的中文摘要。');
    if(lang==='en'){
-     await page.waitForFunction(()=>document.querySelector('.evidence-study-card p')?.innerText.startsWith('Chinese original · '));
+     await page.waitForFunction(()=>getComputedStyle(document.querySelector('.evidence-study-card p'),'::before').content.includes('CN original'));
+     check((await paragraph.innerText())==='这是一段仅用于检查英文模式语言标记的中文摘要。','language badge is separate from text');
      await page.locator('.lang-switch [lang=zh]').first().click();
      await wait(page);
-     check(!(await paragraph.innerText()).includes('Chinese original'),'restore Chinese');
+     // The search renders fresh cards on language change, replacing the test paragraph.
+     check(await paragraph.evaluate(e=>document.documentElement.dataset.ui==='zh'&&!getComputedStyle(e,'::before').content.includes('CN original')&&!e.innerText.includes('Chinese original')&&/[一-龥]/.test(e.closest('.evidence-study-card').innerText)),'restore Chinese');
+     check(await results.evaluate(el=>['实测温度','离体实测','细胞实测'].every(s=>el.innerText.includes(s))),'restore temperature labels');
    }
   }catch(e){check(false,name+' temperature and language '+e.message.slice(0,140))}
  }

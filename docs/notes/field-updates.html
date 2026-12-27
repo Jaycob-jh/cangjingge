@@ -82,7 +82,7 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="../assets/styles.css">
 <meta property="og:title" content="领域动态 – 藏经阁 Cangjingge">
-<meta property="og:description" content="查找关注的课题组新作、重要合作与引用进展">
+<meta property="og:description" content="跟踪光刺激课题组，以及光刺激与神经调控进展">
 <meta property="og:site_name" content="藏经阁 Cangjingge">
 <link rel="alternate" type="application/rss+xml" title="藏经阁 · RSS" href="../rss.xml">
 </head>
@@ -379,8 +379,9 @@ ul.task-list li input[type="checkbox"] {
 .field-controls select { max-width:100%; }
 .field-chips button { font-size:.9rem; }
 .field-filters button[aria-pressed=true] { background:#155bbe; }
-.field-links { display:flex; gap:.4rem 1rem; flex-wrap:wrap; align-items:baseline; font-size:.9rem; }
-.field-links button { background:none; color:var(--bs-link-color); border:none; padding:.4rem 0; }
+.field-links { display:inline-flex; gap:.5rem .75rem; flex-wrap:wrap; align-items:center; font-size:.9rem; }
+.field-links button { background:none; color:var(--bs-link-color); border:1px solid var(--bs-border-color); padding:.35rem .7rem; border-radius:.45rem; }
+.field-links button:hover,.field-links button.copied { background:var(--bs-tertiary-bg); border-color:currentColor; }
 .field-card { scroll-margin-top:7rem; }
 .field-card:target { border-color:var(--bs-link-color); }
 .field-card h3 { font-size:1.18rem; line-height:1.45; }

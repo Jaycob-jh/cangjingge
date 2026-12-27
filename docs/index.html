@@ -283,9 +283,10 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./notes/daily.html"> 
 <span class="menu-text">每日推荐</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="notes/field-updates.html"><span class="menu-text">领域动态</span></a>
+    <a class="nav-link" href="./notes/field-updates.html"> 
+<span class="menu-text">领域动态</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./notes/index.html"> 
@@ -365,6 +366,7 @@ ul.task-list li input[type="checkbox"] {
     </section>
     <button class="atlas-toggle" type="button" aria-controls="atlas-map" aria-expanded="false" hidden="">按任务或脑区查研究</button>
     <div class="atlas-scene" id="atlas-map">
+      <div class="cortex-views" hidden=""><button type="button" data-ui-en="Left" data-view="left">左半球</button><button type="button" data-ui-en="Right" data-view="right">右半球</button><button type="button" data-ui-en="Top" data-view="top">顶视</button></div>
       <div class="brain-stage">
         <img src="assets/cortex.webp" width="1080" height="900" alt="大脑皮层三维示意，光点与连线为装饰" fetchpriority="high">
         <canvas id="atlas-cortex" aria-hidden="true"></canvas>
@@ -388,6 +390,7 @@ ul.task-list li input[type="checkbox"] {
 <a href="research/index.html"><span class="atlas-ico"><svg width="26" height="26" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><circle cx="5" cy="7" r="2.6"></circle><circle cx="18" cy="5" r="2.6"></circle><circle cx="13" cy="18" r="3.3"></circle><path d="m7.6 6.6 7.8-1.2M6.5 9l4.5 6m3.2 0 3-7.6"></path></svg></span><span><strong>研究专题</strong><small>从机制、剂量到临床研究</small></span></a>
 
 </nav>
+<section id="latest-picks" translate="no"></section>
 <div class="atlas-columns">
 <section class="atlas-feed">
   <header><h2 class="anchored">最近更新的研究问题</h2><a href="notes/questions.html">查看全部研究问题</a></header>

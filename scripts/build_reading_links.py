@@ -178,7 +178,26 @@ def main():
                  and any(checked(g) for g in p['groups'].values())}
     param_ids.update(a['paper_id'] for a in arms if checked(a['entries']))
     feed = dict(issues=issues, papers=len(catalog), studies=len(studies), parameters=len(param_ids))
+    from hashlib import sha256
+    daily = json.loads((ROOT/'data/daily-recommendations.json').read_text('utf8'))
+    field = json.loads((ROOT/'data/pi-field-updates.json').read_text('utf8'))
+    feed['picks'] = []
+    if daily:
+        r = max(daily, key=lambda x:x['date'])
+        rid = sha256(r['identity'].encode()).hexdigest()[:16]
+        body = re.sub(r'^.*?\n', '', r['texts'][0], count=1)
+        finding = next((x for x in re.split(r'(?<=。)', body) if re.search(r'关键结果|相比|高于|低于|显著|增加|减少|下降|升高', x)), body.split('。')[0])
+        feed['picks'].append(dict(date=r['date'], title=r['title'], topic=r['topic'], source=r['url'],
+            finding=finding.replace('**','').strip(), href=f"notes/daily.html?date={r['date']}#{r['date']}-{rid}"))
+    if field['entries']:
+        r = max(field['entries'], key=lambda x:x['date'])
+        rid = sha256(r['id'].strip().casefold().encode()).hexdigest()[:16]
+        topic = next(t['label'] for t in field['categories'] if t['id']==r['topics'][0])
+        feed['picks'].append(dict(date=r['date'],title=r['title'],original=r['titleOriginal'],topic=topic,
+            finding=r['summary'],source=r['url'],href=f"notes/field-updates.html#field-{rid}"))
     (ROOT/'assets/home-feed.json').write_text(json.dumps(feed,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    index['noteTitles'] = {rec['id']:rec['title'] for rec in catalog
+        if any(item['kind']=='note' for item in index['records'].get(rec['id'],[]))}
     index['cardCategories'] = {}
     for record in catalog:
         path = record.get('curated_path', '')

@@ -1,6 +1,26 @@
 import {translations,description,studyText,loadEnglish} from './parameter-labels.mjs';
 // Chinese UI text | English UI text
-const labels=new Map(`赵晨光|Chenguang Zhao
+const labels=new Map(`改良 MDS-UPDRS-III|Modified MDS-UPDRS-III
+旷场跨格、中央停留、静止与直立|Open-field crossings, center time, immobility & rearing
+怎样判断运动表现是否真正改善？|How can we tell whether motor performance truly improved?
+分别检查动物行为和患者的组间差异。|Compare groups separately on animal behavior and patient motor scores.
+帕金森病研究中，照光后脑内指标改善，能说明患者运动也改善了吗？|Do changes in brain markers after tPBM predict motor improvement in Parkinson’s disease?
+区分诱发后的评分、发作间期放电和自发发作次数。|Distinguish provoked seizure scores, interictal discharges and spontaneous seizure counts.
+区分照光后的机械痛阈和诱发疼痛后的行为评分。|Separate mechanical pain thresholds after irradiation from behavioral scores after pain induction.
+按研究方向浏览领域动态|Browse field updates by topic
+经颅电刺激与磁刺激|tES & TMS
+白质功能|White-matter function
+脑梯度与连接组学|Cortical gradients & connectomics
+脑发育与个体差异|Brain development & individual differences
+1. 找到论文|1. Find the paper
+可保存一篇草稿到此浏览器，包括编辑、来源页码和 PDF 摘录；不保存 PDF 文件，不上传。共用电脑请下载 JSON 后删除已保存草稿。|This browser can store one draft with your edits, page references and PDF excerpts. The PDF is neither saved nor uploaded. On shared devices, download the draft and delete the saved copy.
+题名、作者、年份或 DOI|Title, author, year or DOI
+论文|Paper
+选脑区或任务|Region or task
+拖动旋转，点选脑区查研究|Drag to rotate · Select a region
+按脑区查研究|Browse by region
+按任务或脑区查研究|Search by task or region
+赵晨光|Chenguang Zhao
 李智林|Zhilin Li
 贾海|Hai Jia
 照光后更快找到平台，是记住了位置，还是换了搜索策略？|Faster platform finding after light exposure: spatial memory or a different search strategy?
@@ -1293,7 +1313,7 @@ const sourceLang=document.documentElement.lang||'zh';
 const originalTitle=document.title;
 const originals=new WeakMap();
 const fields=['aria-label','placeholder','title','alt','label'];
-const excluded=(questionList||page==='notes/daily.html'?'':'.listing-description,.listing-title,')+'.lang-switch,script,style,code:not(pre.text>code),pre:not(.text),kbd,textarea,[contenteditable],.saved-popover a,.aa-Item,.aa-InputWrapper,.topic-doi,.basket-list a,[translate=no]';
+const excluded=(questionList||page==='notes/daily.html'?'' :page==='notes/'?'.listing-description,':'.listing-description,.listing-title,')+'.lang-switch,script,style,code:not(pre.text>code),pre:not(.text),kbd,textarea,[contenteditable],.saved-popover a,.aa-Item,.aa-InputWrapper,.topic-doi,.basket-list a,[translate=no]';
 const studyId=document.querySelector('#study-reading-links')?.dataset.study;
 const sections='.tp-study-fields,#结果怎么看,#对实验设计有什么用';
 const chrome=(studyId?'#怎么做,#结果怎么看,#对实验设计有什么用,':'')+'.tp-study-fields,.tp-study-actions,.meeting-copy,.study-flags,#quarto-header,footer,.basket-dialog,.basket-message,.aa-DetachedContainer,#quarto-back-to-top,.zk-related-reading,.basket-add,#TOC,.research-tools,.topic-bibliography,#topic-updates,[data-topic-overview],.zk-reading-links,.record-citations';
@@ -1387,7 +1407,39 @@ function runtimeLabel(text, el) {
 }
 
 
+// Quarto uses the same sort key for both directions. Preserve that key
+// separately so the select can restore ascending and descending independently.
+const noteSort=document.getElementById('listing-notes-sort');
+if(noteSort){
+  for(const o of noteSort.options){
+    if(!o.dataset.direction)continue;
+    o.dataset.sortKey=o.value;
+    if(o.dataset.direction==='desc')o.value+='-desc';
+  }
+  noteSort.onchange=()=>{
+    const item=noteSort.selectedOptions[0];
+    if(item?.dataset.sortKey)window['quarto-listings']['listing-notes'].sort(item.dataset.sortKey,{order:item.dataset.direction});
+  };
+}
 function english(text,el){
+  if(text==='快速检索 / Quick search (Ctrl+K)')return 'Quick search (Ctrl+K)';
+  if(text==='快速检索 / Quick search')return 'Quick search';
+  if(text.endsWith('810 nm 和 1064 nm 光刺激，运动皮层有什么反应？'))return (text.startsWith('论文解读')?'Paper notes: ':'')+'How does motor cortex respond to 810 and 1064 nm?';
+  if(el.matches('.overview-dot')&&text.endsWith(' 组'))return text.replace(/ (\d+) 组$/,(_,n)=>' '+n+(n==='1'?' group':' groups'));
+  if(el.matches('.basket-add')&&/^(取消)?收藏：/.test(text)){
+    const title=el.closest('[data-index]')?.querySelector('.listing-title')?.dataset.uiEn;
+    if(title)return (text.startsWith('取消')?'Unsave: ':'Save: ')+title;
+    if(/[\u4e00-\u9fff]/.test(text.split('：').slice(1).join('')))return text.startsWith('取消')?'Remove this paper from saved papers':'Save this paper';
+  }
+  if(el.matches('[data-methods=zh]'))return 'Chinese';
+  if(text==='。')return '.';
+  if(text==='发表版本：')return 'Versions: ';
+  if(text.startsWith('成员关联：'))return 'Team member: '+text.slice(5).split('、').map(n=>labels.get(n.trim())||n.trim()).join(', ');
+  if(/预印本（\d{4}）/.test(text))return text.replace(/预印本（(\d{4})）/,'preprint ($1)');
+  if(text.startsWith('笔记于 '))return text.replace(/^笔记于 /,'Note · ').replace(/年|月/g,'-').replace('日','');
+  if(text.includes('duty cycle, 假刺激'))return text.replace('假刺激','sham');
+  if(text==='藏经阁 Cangjingge')return 'Cangjingge';
+
   if(text==='在家照光半年，怎么测认知变化？')return 'How should cognition be measured after six months of home illumination?';
   if(text==='戴同样的头盔，怎么测出经颅光刺激对认知有没有帮助？')return 'How can identical helmets reveal a cognitive benefit from light?';
   if(text==='PI 邮报导读')return 'PI reading guides';
@@ -1505,7 +1557,7 @@ function localize(node,field=''){
     (alternate&&alternate!==trimmed?alternate:english(trimmed,el)):trimmed;
   let next=source.replace(trimmed,()=>translated);
   if(!field&&el.closest('#evidence-results [data-review-id]')&&el.matches('p,dd,span')&&/\p{Script=Han}/u.test(translated)&&trimmed.length>12){
-    if(lang==='en')next='Chinese original · '+next;
+    el.classList.toggle('cn-original',lang==='en');
   }
   if(guide&&lang==='en'&&!field&&el.closest('main p, main li, main td, main blockquote')){
     if(next==='、'||next==='，')next=', ';
@@ -1515,6 +1567,10 @@ function localize(node,field=''){
     // Chinese prose often has no space between a bold phrase and its neighbors.
     if(node.previousSibling?.nodeType===1&&/^[\w“—(]/.test(next))next=' '+next;
     if(node.nextSibling?.nodeType===1&&/[\w.,?”)—]$/.test(next))next+=' ';
+  }
+  if(lang==='en'&&!field&&!el.closest('[data-original-zh]')){
+    next=next.replace(/、/g,', ').replace(/([^\s])·/g,'$1 ·').replace(/·([^\s])/g,'· $1');
+    if(!/\p{Script=Han}/u.test(next))next=next.replace(/。/g,'.');
   }
   if(next===value)return;
   const memory=record||{};
@@ -1531,6 +1587,9 @@ function apply(node){
   for(const attr of fields)if(node.hasAttribute(attr))localize(node,attr);
   for(const child of node.childNodes)apply(child);
 }
+document.addEventListener('cangjingge:note-title',event=>{
+ if(lang==='en')apply(event.detail);
+});
 function eligible(node){
   const el=node.nodeType===3?node.parentElement:node;
   return el?.closest?.(chrome)||(landing&&el?.closest?.('main,.zk-team-page'));
@@ -1558,6 +1617,16 @@ function original(on){
 originalButton.onclick=()=>original(originalButton.getAttribute('aria-pressed')!=='true');
 async function change(next){
   const request=++revision;
+  if(page==='notes/'){
+    for(const title of document.querySelectorAll('#listing-notes .listing-title')){
+      const card=title.closest('.card-body');
+      if(!card)continue;
+      card.classList.add('note-cn');
+      const original=card.querySelector('.listing-description')?.textContent.trim().match(/^英文题名\s*(.+)$/)?.[1];
+      if(!title.dataset.uiEn&&original&&!original.endsWith('…'))title.dataset.uiEn=original;
+      if(!title.dataset.uiEn)title.dataset.langOriginal='zh';
+    }
+  }
   if(next==='en'&&page==='notes/daily.html'){
     try{evidenceLabels=(await import('./digest-english.mjs')).evidenceLabels}
     catch(error){console.warn('English digest unavailable',error)}
@@ -1628,7 +1697,7 @@ if(page==='research/'){
  async function search(){
    const seq=++sequence, en=lang==='en';
    label.textContent=en?'Search within guides':'检索专题正文';
-   input.placeholder=en?'e.g. duty cycle, 假刺激, 810 nm':'例如 占空比、sham、810 nm';
+   input.placeholder=en?'e.g. duty cycle, sham, 810 nm':'例如 占空比、sham、810 nm';
    const value=input.value.trim();
    list.replaceChildren();list.hidden=true;status.textContent='';
    if(!value)return;

@@ -27,7 +27,7 @@ const cards = [...document.querySelectorAll('.field-card')].map(el => {
     const url = location.origin + location.pathname + '#' + el.id;
     try {
       await navigator.clipboard.writeText(url);
-      copy.textContent=tr('已复制','Copied');
+      copy.classList.add('copied');copy.textContent=tr('已复制','Copied');setTimeout(()=>copy.classList.remove('copied'),1800);
       setTimeout(()=>copy.textContent=tr('复制链接','Copy link'),1800);
     } catch { window.prompt(tr('复制这条动态的链接','Copy this link'),url); }
   };
@@ -71,9 +71,9 @@ function language(){
   const intro=$('main > p:first-of-type');
   if(intro?.querySelector('a[href*="daily"]')){
     label(intro.firstChild,'Dates use Beijing time. See the source for publication dates. ');
-    label(intro.lastChild,'.');
+    label(intro.lastChild,'');
   }
-  label($('main > p:first-of-type a'),'Daily reading');
+  label($('main > p:first-of-type a'),'Daily reading.');
   label($('main a[href*="pi-reading-archive"]'),'Transcranial PBM archive · Nov–Dec 2026');
   label(reset,'Clear filters');
   for(const [input,title] of [[query,'Search'],[date,'Update date'],[kind,'Update type']])label(input.parentElement.firstChild,title);
@@ -83,7 +83,7 @@ function language(){
   for(const {el,tags,copy} of cards){
     label(el.querySelector('.field-meta'),[translate(el.dataset.kind),...tags.map(t=>names[t]||t)].join(' · '));
     const pi=el.querySelector('.field-person');
-    if(pi)label(pi,pi.textContent.replace('关联 PI：','PI: '));
+    if(pi)label(pi,pi.textContent.replace('关联 PI：','PI: ').replaceAll('、',', '));
     label(copy,'Copy link');
     el.querySelectorAll('[data-en]').forEach(a=>label(a,a.dataset.en));
     const title=el.querySelector('h3'),orig=el.querySelector('.field-original');

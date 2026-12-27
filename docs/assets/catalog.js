@@ -164,7 +164,8 @@
           summary.dataset.uiEn=entry.en;
           abstract.append(node('h2','论文摘要（Abstract）'),summary,node('small','本站整理 · 据原文摘要'));
         }).catch(()=>{ /* Preserve the original publication link. */ });
-        if(digit && pmid)directory('info-'+digit+'.json').then(shard=>{
+        let pmcid=record.pmcid;
+        const info=digit && pmid && directory('info-'+digit+'.json').then(shard=>{
           const item=shard[record.id];
           if(!item || String(pmid)!==item.pmid || (record.doi||'').trim().toLowerCase()!==item.doi)return;
           const labels={'Book Chapter':'书籍章节','Randomized Controlled Trial':'随机对照试验','Clinical Trial':'临床试验',
@@ -175,29 +176,9 @@
             'Published Erratum':'勘误','Editorial':'社论','Comment':'评论','Letter':'来信'};
           if(item.types?.length)sources.append(node('p','PubMed 类型 · '+item.types.map(k=>Object.hasOwn(labels,k)?labels[k]:k).join(' / ')));
           if(/^PMC[0-9]+$/.test(item.pmcid||''))sources.append(link('PMC 原文 · '+item.pmcid,'https://pmc.ncbi.nlm.nih.gov/articles/'+item.pmcid+'/'));
-          if(item.hasAbstract){
-            // A PubMed availability flag is not permission to redistribute the abstract.
-            const lookup=node('button','在本页读取英文摘要','btn btn-outline-secondary');
-            lookup.type='button';
-            lookup.onclick=async()=>{
-              lookup.disabled=true;
-              try{
-                const url=new URL('https://www.ebi.ac.uk/europepmc/webservices/rest/search');
-                url.search=new URLSearchParams({query:'EXT_ID:'+pmid+' AND SRC:MED',format:'json',resultType:'core'});
-                const response=await fetch(url,{signal:AbortSignal.timeout(12000),referrerPolicy:'no-referrer'});
-                const row=(await response.json()).resultList.result[0];
-                if(String(row?.pmid)!==item.pmid||!row.abstractText||item.doi&&row.doi?.toLowerCase()!==item.doi)throw Error();
-                const text=row.abstractText.replace(/<\/h[1-6]>/gi,'\n').replace(/<h[1-6]>/gi,'\n\n').replace(/<[^>]+>/g,'');
-                renderAbstract(text,link('Europe PMC','https://europepmc.org/article/MED/'+pmid));
-                lookup.remove();
-              }catch{lookup.disabled=false;lookup.textContent='读取失败，请重试或前往 PubMed';}
-            };
-            if(!abstract.querySelector('p[translate=no]'))sources.append(lookup);
-            if(sources.querySelector('a'))sources.append(' · ');
-            sources.append(link('在 PubMed 读摘要','https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/#abstract'));
-          }
-        }).catch(()=>{ /* The original DOI and PubMed links remain available. */ });
-        directory('index.json').then(index=>{
+          pmcid=item.pmcid||pmcid;
+        }).catch(()=>{});
+        const local=directory('index.json').then(index=>{
           const shard=index[record.id];
           if(!/^[0-9a-f]$/.test(shard||''))return;
           return directory(shard+'.json').then(rows=>{
@@ -205,10 +186,36 @@
             if(!item?.text||item.doi!==(record.doi||'').trim().toLowerCase())return;
             sources.querySelector('button')?.remove();
             const by=node('small',item.authors.join(', ')+' · ');
-            by.append(link('开放全文','https://pmc.ncbi.nlm.nih.gov/articles/'+item.pmcid+'/'),' · ',link('转载许可',item.license));
+            by.append(item.pmcid?link('开放全文','https://pmc.ncbi.nlm.nih.gov/articles/'+item.pmcid+'/'):link('原文','https://doi.org/'+item.doi),' · ',link('转载许可',item.license));
             renderAbstract(item.text,by);
           });
         }).catch(()=>{});
+        Promise.all([info,local]).then(async()=>{
+          if(abstract.querySelector('p[translate=no]'))return;
+          const ids={pmid,pmcid,doi:record.doi};
+          const api=await import(new URL('abstracts.mjs',scriptURL));
+          if(!api.queries(ids).length)return;
+          const lookup=node('button','在本页读取英文摘要','btn btn-outline-secondary');
+          lookup.type='button';
+          const message=node('p'); message.role='status';
+          sources.append(lookup,message);
+          if(pmid)sources.append(link('在 PubMed 读摘要','https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/#abstract'));
+          else sources.append(link('原文',record.doi?'https://doi.org/'+record.doi:'https://pmc.ncbi.nlm.nih.gov/articles/'+pmcid+'/'));
+          lookup.onclick=async()=>{
+            lookup.disabled=true;
+            try{
+              const result=await api.lookupAbstract(ids);
+              if(result){
+                const url='https://europepmc.org/'+(result.pmid?'article/MED/'+result.pmid:'search?query='+encodeURIComponent(api.queries(ids)[0]));
+                renderAbstract(result.text,link('Europe PMC',url));
+              }else{
+                message.dataset.uiEn='No public abstract is available from PubMed or Europe PMC. Follow the link below.';
+                message.textContent='PubMed / Europe PMC 暂未提供该文献的公开摘要，请点击下方链接查看原文。';
+              }
+              lookup.remove();
+            }catch{lookup.disabled=false;lookup.textContent='读取失败，请重试或前往 PubMed'}
+          };
+        });
       }
       if (record.summary) detail.append(node("h2", "阅读摘要"), node("p", record.summary));
       if (record.curated_path) detail.append(link("阅读已整理卡片", record.curated_path));

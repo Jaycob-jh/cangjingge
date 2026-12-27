@@ -9,6 +9,21 @@ deviceInput.name='apparatus';
 deviceLabel.append(deviceInput);
 form.querySelector('[type=reset]').before(deviceLabel);
 let language='en';
+const help=document.createElement('div');
+help.className='plan-help';
+help.innerHTML='<small data-ui-en="Rectangular pulses: average irradiance = peak irradiance × duty cycle (fraction)">矩形脉冲下，平均辐照度 = 峰值辐照度 × 占空比（小数）</small><div><button type="button" data-ui-en="Use peak power and enter duty cycle">切换为峰值功率并填写占空比</button><button type="button" data-ui-en="Use pulse-average power and enter duty cycle and frequency">使用脉冲平均功率，补充占空比与频率</button></div>';
+c.basis.parentElement.after(help);
+const fixes=help.lastElementChild;
+for(const [i,b] of [...fixes.children].entries()){
+ b.className='btn btn-outline-primary btn-sm';
+ b.onclick=()=>{
+   c.basis.value=i?'pulsed-average':'peak';
+   c.basis.dispatchEvent(new Event('input',{bubbles:true}));
+   const input=i?c.dutyAverage:c.duty;
+   input.focus({preventScroll:true});
+   input.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ };
+}
 const check=document.createElement('p');check.role='status';check.className='method-check';editor.append(check);
 function validate(){
  const problems=[];
@@ -17,6 +32,8 @@ function validate(){
  const conflict=waveConflict(c.basis.value,c.waveform.value);
  mark('waveform',!c.waveform.value||conflict,conflict?'波形与功率类型冲突':'波形',conflict?'waveform and power basis conflict':'waveform');
  const pulsed=c.basis.value!=='average';
+ const dutyInput=c.basis.value==='peak'?c.duty:c.dutyAverage;
+ fixes.hidden=c.waveform.value!=='rect'||(pulsed&&dutyInput.valueAsNumber>0&&dutyInput.valueAsNumber<=100);
  mark('hz',pulsed&&!(c.hz.valueAsNumber>0),'频率','frequency');
  for(const [k,basis] of [['duty','peak'],['dutyAverage','pulsed-average']])mark(k,c.basis.value===basis&&!(c[k].valueAsNumber>0&&c[k].valueAsNumber<=100),'占空比','duty cycle');
  for(const [k,zh,en] of [['temperature','测温','temperature monitoring'],['sham','假刺激','sham control']]){

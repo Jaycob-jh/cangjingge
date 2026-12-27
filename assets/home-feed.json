@@ -13,5 +13,24 @@
   ],
   "papers": 2771,
   "studies": 153,
-  "parameters": 331
+  "parameters": 331,
+  "picks": [
+    {
+      "date": "2026-12-27",
+      "title": "Neuroprotection of midbrain dopaminergic cells in MPTP-treated mice after near-infrared light treatment.",
+      "topic": "经颅光刺激",
+      "source": "https://doi.org/10.1002/cne.22207",
+      "finding": "照光组黑质致密部的酪氨酸羟化酶阳性细胞比未照光模型组多 35%–45%，未定带至下丘脑区域的组间差异不显著。",
+      "href": "notes/daily.html?date=2026-12-27#2026-12-27-0965a735288a3337"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "言语情景记忆：怎样用病灶与刺激证据定位环路？",
+      "original": "A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites",
+      "topic": "神经调控",
+      "finding": "整合 12 个队列、1,247 人，另在外部队列检验。用的是规范连接组，不是每位参与者的个体静息图，也不证明照此选点能改善记忆。",
+      "source": "https://www.nature.com/articles/s41467-026-80528-2",
+      "href": "notes/field-updates.html#field-aa18dba4cae2def7"
+    }
+  ]
 }

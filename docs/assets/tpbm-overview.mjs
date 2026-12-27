@@ -297,7 +297,7 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
       choices.replaceChildren(new Option('选择一个实验组',''));
       for (const point of points) {
         const {row,wave,amount}=point;
-        option(choices,wave.value+' nm · '+amount.value+' · '+(row.paper.author||row.paper.year||'')+' · '+rowTitle(row),row.key);
+        option(choices,wave.value+' nm · '+amount.value+' · '+(row.paper.author||row.paper.year||'')+' · '+rowTitle(row)+' · PMID '+row.paper.id,row.key);
       }
       choices.disabled=!points.length;
       choices.value=pointsByKey.has(activeKey)?activeKey:'';

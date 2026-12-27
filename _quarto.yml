@@ -42,6 +42,7 @@ project:
     - "assets/reading-basket.mjs"
     - "assets/research-exports.mjs"
     - "assets/catalog.js"
+    - "assets/abstracts.mjs"
     - "assets/catalog-search.mjs"
     - "assets/catalog-evidence.mjs"
     - "assets/publications.js"
