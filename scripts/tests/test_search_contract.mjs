@@ -21,7 +21,7 @@ for(const [expect,qs] of [
  [{meanSessions:'12'},['平均完成12次','mean 12 sessions']],
  [{completers:'12'},['完成者12人','12 completers']],
  [{year:'2026'},['2026']], [{wave:'2026'},['2026 nm','2026纳米','2026 波长']],
-])for(const q of qs)test(q,()=>{const r=parse(q);assert.deepEqual(r.filters,expect);assert.deepEqual(r.unknown,[]);assert.equal(destination(q),expect.year?'library':q.includes('有没有')?'ask':'params')});
+])for(const q of qs)test(q,()=>{const r=parse(q);assert.deepEqual(r.filters,expect);assert.deepEqual(r.unknown,[]);assert.equal(destination(q),expect.year?'library':expect.temperature?'ask':'params')});
 for(const target of ['F3','F4','Fp1','Fp2','C3','C4','O1','O2','M1'])test(target,()=>{
  const id='paper-'+target.toLowerCase()+'00000000000000',idx=buildSearchIndex([{id,title:'unrelated',doi:'10.1234/'+target+'0'}]).get(id);
  assert(!matchesQuery(idx,target));assert(matchesQuery(idx,id));assert(!matchesQuery(idx,id.slice(0,-2)));

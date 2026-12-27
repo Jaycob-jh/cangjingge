@@ -1,4 +1,4 @@
-import {backupControls} from './workspace.mjs';
+import {backupControls,bindSavedList} from './workspace.mjs';
 import {bibtex,loadCatalog} from './citations.mjs?v=20261222-copy';
 import {extractPubmedIds} from './catalog-search.mjs';
 import {downloadFile,normalizeDoi,ris} from './research-exports.mjs';
@@ -121,9 +121,54 @@ let dialog, content;
 let sharedIds=null;
 const comparePicks=new Set();
 
+// Only public catalog IDs in session storage, opt-in. Never include them in shared lists.
+const recentKey='cangjingge-recent-session';
+function sessionIDs(){
+  try{
+    const values=JSON.parse(sessionStorage.getItem(recentKey));
+    return Array.isArray(values)?values.filter(validId).slice(0,10):null;
+  }catch{return null;}
+}
+export function rememberPaper(id){
+  const ids=sessionIDs();
+  if(ids&&validId(id))try{sessionStorage.setItem(recentKey,JSON.stringify([id,...ids.filter(x=>x!==id)].slice(0,10)));}catch{}
+}
+function workspace(data){
+  const panel=node('details',undefined,'reading-workspace');
+  const summary=node('summary','已保存检索与最近阅读');
+  summary.dataset.uiEn='Saved searches and recent reading';
+  const list=node('div',undefined,'saved-entries'),hint=node('small');
+  panel.append(summary,list,hint);
+  const routes={library:new URL('library/',root),params:new URL('research/tpbm-parameters.html',root),ask:new URL('research/ask.html',root)};
+  // Reuse the homepage resolver for saved automatic searches.
+  import('./home-search.mjs').then(({destination})=>{
+    bindSavedList(list,hint,routes,destination)();
+  });
+  const recent=node('div');
+  function render(){
+    const ids=sessionIDs();
+    const toggle=control(ids?'关闭并清除本标签页阅读记录':'在本标签页记录最近阅读（最多 10 篇）',()=>{
+      try{
+        if(ids)sessionStorage.removeItem(recentKey);
+        else sessionStorage.setItem(recentKey,'[]');
+        render();
+      }catch{notify('当前浏览器无法保存记录。')}
+    });
+    toggle.dataset.uiEn=ids?'Stop and clear recent reading':'Remember the last 10 papers in this tab';
+    recent.replaceChildren(toggle);
+    for(const id of ids||[]){
+      const entry=data.records.get(id);if(!entry)continue;
+      const a=node('a',entry.title);a.href=new URL('library/record.html?id='+id,root);
+      recent.append(node('p'));
+      recent.lastChild.append(a);
+    }
+  }
+  render();panel.append(recent);return panel;
+}
 function showList(data, ids) {
   content.replaceChildren();
   if (!sharedIds) content.append(node('p','收藏保存在当前浏览器，可导出引用或选论文做对比。'));
+  if(!sharedIds)content.append(workspace(data));
   const records=ids.map(id=>data.records.get(id)).filter(Boolean);
   if (!records.length) {
     content.append(node('p','在论文旁点「收藏」，就能在这里找到它。'));

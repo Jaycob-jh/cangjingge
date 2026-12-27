@@ -147,7 +147,11 @@ export function mountParameterOverview(root, {refresh, sourceURL, rowTitle, comp
       const rise=p.row.entries.filter(e=>checked(e)&&/^(Mean|Max)_Delta_T_C$/.test(e.field));
       facts.push(rise.length?'温升记录 '+rise.map(e=>e.value+' °C').join(' / '):'本组未核实温升数值');
       for(const entry of rise)line.append(anchor(entry,p,sourceURL,'温升出处'));
-      line.append(title,element('p',facts.join(' · ')),anchor(p.amount.item,p,sourceURL,label));
+      const delta=(a,b)=>{const n=Number((a-b).toPrecision(4));return (n>0?'+':'')+n;};
+      const diff=element('small',(en()?'Study minus plan: ':'研究值减方案值　')+
+        delta(p.wave.value,plan.wave)+' nm · '+delta(p.amount.value,plan[axis.value])+' '+unit);
+      diff.translate=false;
+      line.append(title,diff,element('p',facts.join(' · ')),anchor(p.wave.item,p,sourceURL,en()?'Wavelength':'波长'),' · ',anchor(p.amount.item,p,sourceURL,en()?(axis.value==='dose'?'Fluence':'Irradiance'):label));
       const result=p.row.entries.find(e=>e.field==='Behavioral_Outcome'&&checked(e)&&e.where&&!e.summary_only);
       if(result)line.append(element('p',String(result.value)),anchor(result,p,sourceURL,'结果'));
       near.append(line);

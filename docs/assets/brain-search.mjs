@@ -333,10 +333,12 @@ export function connectSearch(onSelect){
       }
       const info=node('details',null,'brain-protocol');
       info.append(node('summary',tr('研究对象、照射方案与对照','Sample, exposure and controls')));
-      for(const [k,zh,en] of [['population','对象','Sample'],['design','设计','Design'],['wavelength','波长','Wavelength'],['mode','模式','Mode'],['irradiance','辐照度','Irradiance'],['spot','光斑','Spot'],['duration','时间','Duration'],['dose','剂量','Dose'],['control','对照','Control'],['timing','测量时间','Timing']]){
+      for(const [k,zh,en] of [['population','对象','Sample'],['design','设计','Design'],['mode','模式','Mode'],['irradiance','辐照度','Irradiance'],['spot','光斑','Spot'],['duration','时间','Duration'],['dose','剂量','Dose'],['control','对照','Control'],['timing','测量时间','Timing']]){
         const line=detail(k,tr(zh,en));if(line)info.append(line);
       }
       const target=detail('target',tr('论文照射位置','Study sites'));if(target)article.append(target);
+      const wave=detail('wavelength',tr('论文波长','Study wavelengths'));
+      if(wave)article.append(wave);
       article.append(info);
       const findings=taskFindings(study,selectedTask);
       const more=node('details',null,'brain-more');

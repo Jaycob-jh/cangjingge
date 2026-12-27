@@ -125,7 +125,20 @@ function jumpToResults(){
 }
 showResults.onclick=jumpToResults;
 const mobile=matchMedia('(max-width: 899px)');
-$('plot-panel').open=!mobile.matches||location.hash==='#experiment-plan';
+function compactControls(){
+  const en=isEnglish();
+  for(const [id,zh,english] of [['target-panel','头皮点位与方法','Scalp sites'],['protocol-check','核对实验方案','Check plan']]){
+    const label=$(id).querySelector('summary');
+    if(id==='target-panel'&&label.textContent.includes(' · ')){label.translate=true;continue}
+    if(!label.dataset.originalTitle)label.dataset.originalTitle=label.textContent;
+    label.translate=!mobile.matches;
+    label.textContent=mobile.matches?(en?english:zh):label.dataset.originalTitle;
+  }
+}
+mobile.addEventListener('change',compactControls);
+document.addEventListener('cangjingge:language',compactControls);
+compactControls();
+$('plot-panel').open=!mobile.matches||['#plot-panel','#experiment-plan'].includes(location.hash);
 if(mobile.matches)$('parameter-filter-panel').open=false;
 filterActions.append(showResults,reset);form.append(filterActions);syncConditionEditor();
 function normalize(filters) {
@@ -209,7 +222,12 @@ function searchConditions(question) {
 }
 function needsSeparateFilters(question, restoring=false) {
   const parsed=parseEvidenceQuestion(question);
-  if(parsed.variants.length>1 && !parsed.ambiguous && !parsed.unsupportedExclusion && !parsed.unsupportedSchedule){
+  if(parsed.filters.temperature && (parsed.unknown.length||parsed.unsupportedExclusion)){
+    const url=new URL('ask.html',location.href);url.searchParams.set('query',question);
+    if(restoring)location.replace(url.href);else location.assign(url.href);
+    return true;
+  }
+  if((parsed.variants.length>1 || /脑温|脑内温|brain temperature/i.test(question)) && !parsed.ambiguous && !parsed.unsupportedExclusion && !parsed.unsupportedSchedule){
     const url=new URL('ask.html',location.href);
     url.searchParams.set('query',question);
     if(restoring)location.replace(url.href);else location.assign(url.href);
@@ -484,7 +502,7 @@ function renderList(target, rows, limit, more, allowCompare) {
     article.append(recordBadges(row),methodLinks(row));if(row.hasPending)article.append(node('span','本组还有参数待核对','record-badge pending'));article.append(node('h3',rowTitle(row)));
     const title=link(row.paper.title,origin(row.paper));title.className='record-paper-title';title.title=row.paper.title;
     const meta=node('p',[row.paper.author,'PMID '+row.paper.id].filter(Boolean).join(' · '));meta.className='record-meta';article.append(title,meta,recordHighlights(row),reason(row,active));
-    if(!row.pending&&inputs.site.value){
+    if(!row.pending&&row.paper.card){
       const study=studyData.studies.find(s=>s.id===row.paper.card&&s.doi?.toLowerCase()===row.paper.doi?.toLowerCase());
       const result=study?.results[0];
       const ref=study?.sources[result?.source];
@@ -583,6 +601,7 @@ function render() {
     ?candidates.filter(row=>!row.pending&&match(row,rest)):rows;
   const displayed = overview.render(rows);
   updateMap(eligibleRows,rows);
+  compactControls();
   const quick=$('quick-results');
   quick.replaceChildren();
   if(Object.keys(filters).length || invalid.length){
@@ -592,6 +611,10 @@ function render() {
     jump.type='button';jump.onclick=invalid.length?()=>{$('parameter-filter-panel').open=true;inputs[invalid[0]].focus();}:jumpToResults;
     const edit=node('button','改条件');edit.type='button';
     edit.onclick=()=>{$('parameter-filter-panel').open=true;$('parameter-filter-panel').scrollIntoView({block:'start'});};
+    if(mobile.matches&&isEnglish()&&displayed.length){
+      jump.translate=false;jump.textContent='View '+displayed.length+' records';
+      edit.translate=false;edit.textContent='Filters';
+    }
     quick.append(jump,edit);
   }
   if(!overview.hasPoints && !overview.hasPlan)$('plot-panel').open=false;
@@ -700,6 +723,10 @@ $('parameter-prompt').value ||= new URL(location.href).searchParams.get('query')
 try {
   ({index:data,studies:studyData}=await loadSearchData());
   restorePage(new URL(location.href),false);
+  if(location.hash==='#plot-panel'){
+    $('plot-panel').open=true;
+    requestAnimationFrame(()=>$('plot-panel').scrollIntoView({block:'start'}));
+  }
   if (pendingProtocolQuery !== null) {
    const query = pendingProtocolQuery;
    pendingProtocolQuery = null;

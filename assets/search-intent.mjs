@@ -20,14 +20,35 @@ export function thermal(entries,group){
 export const heatKeys={...Object.fromEntries(Object.keys(temperatureSites).map(site=>[site,site])),mentioned:'temp_mentioned',Yes:'temp_measured',delta:'temp_delta_reported',anchored:'temp_anchored',matched:'thermal_matched_sham'};
 export function intent(raw){
  let text=String(raw).normalize('NFKC').trim(),extra={};
- if(!/10\.\d{4,9}\/|^PMID/i.test(text))text=englishConditions(text);
- text=text.replace(/\b(?:(?:monitored|recorded|measured|monitor|measure|record)\s+(?:the )?(scalp|skin|cortex|cortical|skull)\s+temperature|(scalp|skin|cortex|cortical|skull)\s+temperature (?:measurement[s]?|was measured|was monitored))\b/gi,(_,a,b)=>{
-   const name=(a||b).toLowerCase().replace('cortical','cortex');
-   const site=name[0].toUpperCase()+name.slice(1);
-   if(extra.temperature&&extra.temperature!==site)return ' distinctMeasurementSites ';
-   extra.temperature=site;return ' ';
- });
- if(publicationYear(text))return {text:'',extra:{year:text}};
+ if(!/10\.\d{4,9}\/|^PMID/i.test(text)){
+   // Bind thermometer sites before anatomy and dose parsing. Brain is not a synonym for cortex.
+   const markSite=site=>{
+     if(extra.temperature&&extra.temperature!==site)return ' distinctMeasurementSites ';
+     extra.temperature=site;
+     return ' ';
+   };
+   text=text
+    .replace(/(?:测温|温度测量)\s*(?:位置|部位)?\s*[:：]?\s*(头皮|皮肤|颅骨|皮层)(?!剂量|照射|辐照度)/g,'$1测温')
+    .replace(/\b(?:measured|recorded|monitored) temperature (?:of|on|at) (?:the )?(scalp|skin|skull|cortex)\b/gi,'measured $1 temperature')
+    .replace(/\bcompared (?:to|with)\b/gi,'vs')
+    .replace(/(?:实测|测量|监测|记录)?\s*(头皮|皮肤|大脑皮层|皮层|颅骨)(?:表面)?(?:的)?\s*(?:实测温度|温度(?:测量|实测|监测)?|测温)/g,
+     (_,s)=>markSite(({头皮:'Scalp',皮肤:'Skin',皮层:'Cortex',大脑皮层:'Cortex',颅骨:'Skull'})[s]))
+    .replace(/\b(?:(?:monitored|recorded|measured|monitor|measure|record)\s+(?:the )?)?(scalp|skin|cortex|cortical|skull)\s+temperature(?: measurements?| was measured| was monitored)?\b/gi,
+     (_,s)=>markSite(({scalp:'Scalp',skin:'Skin',cortex:'Cortex',cortical:'Cortex',skull:'Skull'})[s.toLowerCase()]))
+    .replace(/(?:实测|测量|监测)?脑(?:内)?温(?:度)?|\b(?:measured )?brain temperature\b/gi,' brainTemperatureSite ');
+   // A bare year may accompany a wavelength. Never strip a quantity with units.
+   if(!publicationYear(text)&&/(?:年|\bnm\b|\d\s*nm|纳米|\bin\s+\d{4})/i.test(text))text=text.replace(/(?<![\d./–~-])(?:\b(?:published\s+)?in\s+|发表于\s*)?(19[5-9]\d|20[0-2]\d|203[0-5])(?:\s*年(?:发表的?)?|(?=\s*(?:$|[,，]|(?:\d+\s*(?:nm|纳米)))))/gi,(all,y)=>{
+     if(extra.year&&extra.year!==y)return all;
+     extra.year=y;return ' ';
+   });
+   text=englishConditions(text);
+   if(/\b(?:sleep|insomnia)\b/i.test(text)){
+     text=text.replace(/\b(?:improve[sd]?|improving|improvement in)\s+(?:sleep(?: quality)?|insomnia)\b/gi,'改善睡眠')
+       .replace(/\bmore\s*[,，]?\s*(?=\d+\s*Hz)/gi,' ')
+       .replace(/(Hz)\s+or\s+(?=连续光)/gi,'$1 vs ');
+   }
+ }
+ if(!extra.year&&publicationYear(text))return {text:'',extra:{year:text}};
  if(/^\d{3,4}$/.test(text))text+=' nm';
  text=text.replace(/^(\d{3,4})\s*波长$/,'$1 nm').replace(/^波长\s*(\d{3,4})$/,'$1 nm')
  .replace(/只看(?=人体|动物|健康成)/g,"").replace(/有无测温/g,'有没有测温')

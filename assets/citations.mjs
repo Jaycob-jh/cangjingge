@@ -33,13 +33,21 @@ async function additions(){
   }catch{return []}
   finally{clearTimeout(timer)}
 }
-export function loadCatalog() {
+const archive=Symbol.for('cangjingge.archive.'+new URL('catalog.json',import.meta.url));
+export function loadCatalog({archiveFirst=false}={}) {
   if (!globalThis[cache]) {
     const extra=additions();
-    globalThis[cache] = fetch(new URL('catalog.json', import.meta.url)).then(response => {
+    globalThis[archive] = fetch(new URL('catalog.json', import.meta.url)).then(response => {
       if (!response.ok) throw Error('文献库暂时无法加载');
       return response.json();
-    }).then(async base=>mergePapers(base,await extra)).catch(error => { globalThis[cache] = undefined; throw error; });
+    });
+    globalThis[cache] = Promise.all([globalThis[archive],extra])
+      .then(([base,items])=>mergePapers(base,items))
+      .catch(error=>{globalThis[cache]=undefined;throw error});
+  }
+  if(archiveFirst){
+    // The optional feed may still be in transit. Details resolve against the full list.
+    return Promise.race([globalThis[cache],globalThis[archive]]);
   }
   return globalThis[cache];
 }

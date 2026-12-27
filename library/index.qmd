@@ -2,6 +2,10 @@
 title: "文献库"
 subtitle: "按主题查找论文、书籍和报告"
 toc: false
+html-math-method: mathml
+include-in-header:
+  text: |
+    <link rel="preload" href="../assets/catalog.json" as="fetch" crossorigin>
 css: ../assets/catalog-evidence.css
 page-layout: full
 listing:

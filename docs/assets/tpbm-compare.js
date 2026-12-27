@@ -11,7 +11,7 @@
   const link = (label,url) => {const a=node('a',label);a.href=url;return a;};
   const urlFor = s => s.parameterRows?new URL('research/tpbm-parameters.html?filters=1&f_paper='+encodeURIComponent(s.parameterRows[0].paper.id),base).href:new URL(`library/tpbm/${s.id}.html`,base).href;
   fetch(new URL('tpbm-studies.json',scriptURL)).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(async data=>{
-    const {description,studyMatches}=await import(new URL('parameter-labels.mjs',scriptURL));
+    const {description,studyMatches,studyText}=await import(new URL('parameter-labels.mjs',scriptURL));
     const {comparisonExports}=await import(new URL('research-exports.mjs',scriptURL));
     const {basketButton}=await import(new URL('reading-basket.mjs',scriptURL));
     const {studyFlags}=await import(new URL('research-map.mjs',scriptURL));
@@ -131,7 +131,28 @@
     function source(s,key){const r=s.sources[key];const a=link(r.label,r.url);a.className='tp-source';a.target='_blank';a.rel='noopener';return a;}
     function toggle(id){notice.textContent='';if(selected.includes(id))selected=selected.filter(x=>x!==id);else if(selected.length<5)selected.push(id);else{notice.textContent='最多同时比较 5 篇，请先移除一篇。';return;}syncURL();renderCards();renderCompare();const b=[...cards.querySelectorAll('button[data-study-id]')].find(b=>b.dataset.studyId===id);if(b)b.focus({preventScroll:true});}
     function renderTray(){tray.hidden=!selected.length;tray.replaceChildren();tray.append(node('strong',`已选 ${selected.length} / 5 篇`));for(const id of selected){const s=byid.get(id);tray.append(button(`${s.short} ×`,()=>toggle(id),'tp-chip'));}const jump=button('查看对比',()=>{compare.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});compare.querySelector('h2').focus();},'tp-primary');jump.disabled=!selected.length;tray.append(jump);if(selected.length){tray.append(button('清空已选',()=>{selected=[];syncURL();renderCards();renderCompare();}));tray.append(button('复制对比链接',async()=>{try{await navigator.clipboard.writeText(location.href);notice.textContent='已复制，可以分享当前筛选和已选研究。';}catch{notice.replaceChildren(node('span','复制此链接： '));const input=node('input');input.value=location.href;input.setAttribute('aria-label','对比链接');notice.append(input);input.select();}}));}}
-    function renderCards(){updateFilters();const q=state.q.toLowerCase().trim();shown=studies.filter(s=>(!state.method||flagMap.get(s).some(f=>f.kind===state.method))&&(!q||studyMatches(s.id,q)||JSON.stringify(s).toLowerCase().includes(q))&&(!state.kind||s.kind===state.kind)&&(!state.wave||s.wavelengths.includes(state.wave))&&(!state.measure||s.measures.includes(state.measure))&&(!state.mode||s.mode_filter===state.mode)&&(!state.question||s.questions.includes(state.question))).sort((a,b)=>b.year-a.year);status.textContent=`${shown.length} / ${studies.length} 篇研究 · 全文整理 · 可选 1–5 篇对比`;if(matrix.open)updateMatrix();cards.replaceChildren();if(!shown.length)cards.append(node('p','没有符合条件的研究。试试减少筛选条件。'));for(const s of shown){const card=node('article',undefined,'tp-card');card.dataset.reviewId=s.id;const meta=node('p',`${s.short} · ${s.kind}`,'tp-meta');card.append(meta,methodBadges(s));const h=node('h3');const paper=link(s.title_zh||s.title,urlFor(s));if(s.title)paper.dataset.uiEn=s.title;h.append(paper);const spec=node('p',`${s.fields.wavelength.value} · ${s.mode_filter}`,'tp-spec');spec.dataset.uiEn=description(s.fields.wavelength.value,true)+' · '+(description(s.mode_filter,true));card.append(h,spec,node('p',s.fields.population.value),node('p',s.results[0].text,'tp-finding'));const actions=node('div',undefined,'tp-actions');const b=button(selected.includes(s.id)?'已加入 ✓':'加入对比',()=>toggle(s.id));b.dataset.studyId=s.id;if(s.title)b.dataset.uiEnLabel=(selected.includes(s.id)?'Remove from comparison: ':'Add to comparison: ')+s.title;b.setAttribute('aria-pressed',String(selected.includes(s.id)));b.setAttribute('aria-label',`${selected.includes(s.id)?'移除':'加入'} ${s.short}`);actions.append(b,link('查看参数与图表',urlFor(s)),basketButton({doi:s.doi,title:s.title}));card.append(actions);cards.append(card);}renderTray();}
+    let count=18,lastFilter='';
+    const searchTexts=new WeakMap();
+    function searchable(s){
+      if(!searchTexts.has(s))searchTexts.set(s,JSON.stringify(s).toLowerCase());
+      return searchTexts.get(s);
+    }
+    function renderCards(){
+      const filterKey=JSON.stringify(state);
+      if(lastFilter!==filterKey){lastFilter=filterKey;count=18;}
+      updateFilters();const q=state.q.toLowerCase().trim();shown=studies.filter(s=>(!state.method||flagMap.get(s).some(f=>f.kind===state.method))&&(!q||studyMatches(s.id,q)||searchable(s).includes(q))&&(!state.kind||s.kind===state.kind)&&(!state.wave||s.wavelengths.includes(state.wave))&&(!state.measure||s.measures.includes(state.measure))&&(!state.mode||s.mode_filter===state.mode)&&(!state.question||s.questions.includes(state.question))).sort((a,b)=>b.year-a.year);status.textContent=`${shown.length} / ${studies.length} 篇研究 · 全文整理 · 可选 1–5 篇对比`;if(matrix.open)updateMatrix();cards.replaceChildren();if(!shown.length)cards.append(node('p','没有符合条件的研究。试试减少筛选条件。'));for(const s of shown.slice(0,count)){const card=node('article',undefined,'tp-card');card.dataset.reviewId=s.id;const meta=node('p',`${s.short} · ${s.kind}`,'tp-meta');card.append(meta,methodBadges(s));const h=node('h3');const paper=link(s.title_zh||s.title,urlFor(s));if(s.title)paper.dataset.uiEn=s.title;h.append(paper);const spec=node('p',`${s.fields.wavelength.value} · ${s.mode_filter}`,'tp-spec');spec.dataset.uiEn=description(s.fields.wavelength.value,true)+' · '+(description(s.mode_filter,true));card.append(h,spec,node('p',s.fields.population.value),node('p',s.results[0].text,'tp-finding'));const actions=node('div',undefined,'tp-actions');const b=button(selected.includes(s.id)?'已加入 ✓':'加入对比',()=>toggle(s.id));b.dataset.studyId=s.id;if(s.title)b.dataset.uiEnLabel=(selected.includes(s.id)?'Remove from comparison: ':'Add to comparison: ')+s.title;b.setAttribute('aria-pressed',String(selected.includes(s.id)));b.setAttribute('aria-label',`${selected.includes(s.id)?'移除':'加入'} ${s.short}`);actions.append(b,link('查看参数与图表',urlFor(s)),basketButton({doi:s.doi,title:s.title}));card.append(actions);cards.append(card);}
+      if(count<shown.length){
+        const next=Math.min(shown.length-count,18);
+        const more=button('再显示 '+next+' 篇（共 '+shown.length+' 篇）',()=>{
+          const first=count;
+          count+=next;renderCards();
+          cards.children[first]?.querySelector('h3 a')?.focus({preventScroll:true});
+        },'tp-more');
+        more.dataset.uiEn='Show '+next+' more ('+shown.length+' total)';
+        cards.append(more);
+      }
+      renderTray();
+    }
     function cell(s,key){const box=node('div');box.dataset.reviewId=s.id;
       if(s.parameterRows&&key!=='interpretation'){
         const parts=key==='results'?s.results:s.fields[key]?.parts;
@@ -139,7 +160,42 @@
         for(const part of parts||[]){const a=source(s,part.source);a.textContent=part.text;box.append(a,node('br'));}
         return box;
       }if(key==='control')box.append(methodBadges(s));if(key==='results'){for(const r of s.results){const p=node('p',r.text);p.append(document.createTextNode(' '),source(s,r.source));box.append(p);}}else if(key==='interpretation')box.append(node('p',s.interpretation));else{box.append(node('span',s.fields[key].value),document.createTextNode(' '),source(s,s.fields[key].source));}return box;}
-    function renderCompare(){compare.hidden=!selected.length&&!+root.dataset.unavailable;compare.replaceChildren();const h=node('h2','已选研究');h.tabIndex=-1;compare.append(h);if(+root.dataset.unavailable)compare.append(node('p','部分研究未能载入，请回到实验参数核对。'));if(!selected.length){compare.append(node('p','在下方选择研究，选中后即可比较参数、对照和结果。'));return;}compare.append(node('p','点击方法标签查看原文。测温可能来自独立实验，假刺激不代表盲法成功。单点、单次与整个疗程的剂量分开比较。','tp-note'));const picked=selected.map(id=>byid.get(id));compare.append(comparisonExports(picked,labels));const wrap=node('div',undefined,'tp-table-wrap');wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','研究对比表，可横向滚动');const table=node('table',undefined,'tp-table');const cap=node('caption','经颅光刺激：参数、设计与结果');table.append(cap);const head=node('thead'),hr=node('tr');const label=node('th','比较项目');label.scope='col';hr.append(label);for(const s of picked){const th=node('th');th.scope='col';th.append(link(s.short,urlFor(s)),node('small',s.kind));hr.append(th);}head.append(hr);
+    // Group only explicit statements. Keep units, qualifiers, and the paper's own wording.
+    function outcomeReader(picked){
+      const en=document.documentElement.dataset.ui==='en';
+      const panel=node('details',undefined,'tp-outcomes');
+      const title=node('summary',en?'Review results by outcome':'按结局核对研究结果');
+      const field=node('input');field.type='search';
+      field.placeholder=en?'Filter reported outcomes, e.g. PSQI':'按结局筛选，如 PSQI、反应时';
+      field.setAttribute('aria-label',field.placeholder);
+      const list=node('div');
+      const direction=node('select');
+      direction.setAttribute('aria-label',en?'Reported comparison':'报告的比较结果');
+      const names=en?['All statements','Significant increase','Significant decrease','No significant difference','Other or mixed']:['全部结果','显著升高','显著降低','差异未达显著','其他或混合结果'];
+      const rows=picked.flatMap(s=>s.results.map(r=>{
+        const flags=[/显著(?:升高|增加|上升|高于|增大)/,/显著(?:下降|降低|减少|低于|减小)/,/未达(?:统计学)?显著|差异不显著|无显著差异|未见显著差异/].map(re=>re.test(r.text));
+        const category=flags.filter(Boolean).length===1&&!/(?:并未|没有|未见|未能|未|无|不)显著(?:升高|下降|增加|降低|减少|上升|高于|低于)/.test(r.text)?flags.indexOf(true)+1:4;
+        return {s,r,category};
+      }));
+      names.forEach((name,i)=>direction.add(new Option(name+' ('+rows.filter(x=>!i||x.category===i).length+')',i)));
+      const render=()=>{
+        list.replaceChildren();
+        const q=field.value.trim().toLowerCase();
+        for(const {s,r,category} of rows){
+          if(+direction.value&&category!==+direction.value)continue;
+          if(q&&!(r.text+' '+studyText(s.id,r.text,true)).toLowerCase().includes(q))continue;
+          const p=node('p');p.dataset.reviewId=s.id;
+          p.append(node('strong',s.short+' · '+names[category]),node('br'),node('span',r.text),' ');
+          if(s.sources[r.source])p.append(source(s,r.source));
+          list.append(p);
+        }
+        if(!list.childElementCount)list.append(node('p',en?'No matching statement.':'没有匹配的结果。'));
+      };
+      field.oninput=direction.onchange=render;
+      panel.append(title,node('p',en?'Labels reflect explicit wording in the Chinese notes. Counts are statements, not studies. A decrease is not necessarily a benefit. Check the original comparison.':'按中文笔记中明确报告的措辞筛选，数字为结果条数。升降不代表获益或损害，请核对比较对象和原文。'),field,direction,list);
+      render();return panel;
+    }
+    function renderCompare(){compare.hidden=!selected.length&&!+root.dataset.unavailable;compare.replaceChildren();const h=node('h2','已选研究');h.tabIndex=-1;compare.append(h);if(+root.dataset.unavailable)compare.append(node('p','部分研究未能载入，请回到实验参数核对。'));if(!selected.length){compare.append(node('p','在下方选择研究，选中后即可比较参数、对照和结果。'));return;}compare.append(node('p','点击方法标签查看原文。测温可能来自独立实验，假刺激不代表盲法成功。单点、单次与整个疗程的剂量分开比较。','tp-note'));const picked=selected.map(id=>byid.get(id));compare.append(comparisonExports(picked,labels),outcomeReader(picked));const wrap=node('div',undefined,'tp-table-wrap');wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','研究对比表，可横向滚动');const table=node('table',undefined,'tp-table');const cap=node('caption','经颅光刺激：参数、设计与结果');table.append(cap);const head=node('thead'),hr=node('tr');const label=node('th','比较项目');label.scope='col';hr.append(label);for(const s of picked){const th=node('th');th.scope='col';th.append(link(s.short,urlFor(s)),node('small',s.kind));hr.append(th);}head.append(hr);
       const sticky=node('div',undefined,'tp-sticky-header');
       const headerTable=node('table',undefined,'tp-table');
       headerTable.setAttribute('role','presentation');

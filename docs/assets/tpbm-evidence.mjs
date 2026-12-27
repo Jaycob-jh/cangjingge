@@ -36,7 +36,7 @@ function remainder(question,filters){
  if(Object.keys(filters).length||concepts.some(([q])=>q.test(question)))rest=rest.replace(/\b(?:which|what|were|was|are|is|any|do|did|who|show|find|list|me|there|have|has|had|use[ds]?|using|received?|compared|tested|assessed|examined|measured|evaluated|reported|changes?|effects?|applied|delivered|given|included|with|on|over|in|among|to|at|the|of|per|an?|for|and|trials?|studies|study|papers?|protocols?|participants?|human[s]?|light|controlled|controls?|treatment|stimulation|irradiance|fluence|wavelength|dose|frequency|sessions?|duty cycle)\b/gi,' ');
  for(const[q]of concepts)rest=rest.replace(new RegExp(q.source,'gi'),'');
  rest=rest.replace(/(?:至少|不低于|大于等于|不小于|超过|大于|不超过|至多|最多|不高于|小于等于|低于|小于|>=|<=|≥|≤|>|<)?\s*\d+(?:\.\d+)?(?:\s*[-–—~～至到]\s*\d+(?:\.\d+)?)?\s*(?:mW|毫瓦|W|纳米|nm|cm[²2]|平方厘米|J|焦耳|分钟|minutes?|min|秒|s|Hz|赫兹|%|次)(?:\s*\/\s*(?:cm[²2]|平方厘米))?/gi,'');
- rest=rest.replace(/健康人|被试|受试者|志愿者|照射|经颅光生物调节|经颅光刺激|光生物调节|光刺激|tPBM|PBM|人体|人脑|人类|健康|成人|患者|疾病|动物|小鼠|大鼠|离体(?:组织)?|ex[ ]+vivo|细胞|仿真|模拟|human|animal|mouse|rat|healthy|脉冲频率|占空比|辐照度|能量密度|照射时间|光斑|波长|剂量|功率|时间|累计|点亮|运行|表面|头皮|脑内|估算|估计|实测温度|实测|到脑|每次|疗程|连续光|连续波|脉冲光|脉冲|假刺激|热对照|无处理|无对照|实测温度|测温|温升|CW|PW|sham|分别|各自|都要|都需|有没有做过|做过|做了|是否有|有无|客观|必须记录|必须|不要求有|不要求|为什么|怎么样|能不能|有没有|能否|有哪些|哪一种|哪种|哪个|多长时间|是否|可以|怎样|怎么|多少|什么|查找|看看|帮我|研究|文献|论文|参数|证据|结果|方面|比较|对比|差别|区别|相比|改善|影响|作用|改变|变化|有效|更好|请|的吗|吗|能|会|有|没有|查|看|做|照|的|与|和|或|后|在|对|中|了/gi,' ');
+ rest=rest.replace(/健康人|被试|受试者|志愿者|照射|经颅光生物调节|经颅光刺激|光生物调节|光刺激|tPBM|PBM|人体|人脑|人类|健康|成人|患者|疾病|动物|小鼠|大鼠|离体(?:组织)?|ex[ ]+vivo|细胞|仿真|模拟|\b(?:human|animal|mouse|rat|healthy)\b|脉冲频率|占空比|辐照度|能量密度|照射时间|光斑|波长|剂量|功率|时间|累计|点亮|运行|表面|头皮|脑内|估算|估计|实测温度|实测|到脑|每次|疗程|连续光|连续波|脉冲光|脉冲|假刺激|热对照|无处理|无对照|实测温度|测温|温升|CW|PW|sham|分别|各自|都要|都需|有没有做过|做过|做了|是否有|有无|客观|必须记录|必须|不要求有|不要求|为什么|怎么样|能不能|有没有|能否|有哪些|哪一种|哪种|哪个|多长时间|是否|可以|怎样|怎么|多少|什么|查找|看看|帮我|研究|文献|论文|参数|证据|结果|方面|比较|对比|差别|区别|相比|改善|影响|作用|改变|变化|有效|更好|请|的吗|吗|能|会|有|没有|查|看|做|照|的|与|和|或|后|在|对|中|了/gi,' ');
  return rest.replace(/[\p{P}\p{S}]+/gu,' ').trim();
 }
 function scientificText(study){return [study.title,study.title_zh,study.kind,study.reading,...Object.values(study.fields).map(f=>f.value),...study.results.map(r=>r.text),study.interpretation].join(' ');}
@@ -73,9 +73,11 @@ export function parseEvidenceQuestion(question,corpus=''){
   [/\b(?:rodents?|murine)\b/i,/\b(?:rodents?|murine|mouse|mice|rats?|hamsters?|gerbils?)\b|啮齿|小鼠|大鼠|仓鼠|沙鼠/i,'population']
  ].filter(([q])=>q.test(question)&&!/10\.\d{4,9}\//.test(question));
  const semantics=intent(question);question=semantics.text;
+ const brainSite=question.includes('brainTemperatureSite');
+ if(brainSite)question=question.replaceAll('brainTemperatureSite',' ');
  const {searchable,conditions} = splitTimingConditions(question);
  question=normalizeQueryText(searchable);
- const unsupportedExclusion=/不要(?!求)|排除|不含|除了|非连续|非脉冲/.test(question)||excludesThermometry(question);
+ const unsupportedExclusion=Boolean(semantics.extra.temperature&&/(?:未|无|没有|不含|without|no)\s*$/i.test(question.trim()))||/不要(?!求)|排除|不含|除了|非连续|非脉冲/.test(question)||excludesThermometry(question);
  const course=parseCourseQuery(question),unsupportedSchedule=course.errors.length>0;
  const explicitPair=explicitParameterPair(course.masked);
  const filters=Object.assign(common(question.replace(/细胞机制/g,'机制')),semantics.extra),warnings=queryWarnings(question),required=concepts.filter(([q])=>q.test(question)).concat(species);
@@ -126,6 +128,7 @@ export function parseEvidenceQuestion(question,corpus=''){
  if(variants.length>9)ambiguous=true;
  if(filters.excludeAnimal&&filters.subject==='Animal'||filters.sham==='no'&&filters.control==='Sham')ambiguous=true;
  const rest=remainder(masked,filters);const literals=[],unknown=[...conditions];
+ if(brainSite)unknown.push('脑温（请指定皮层实测或其他测温位置）');
  const normalized=normalizeText(corpus);
  // Keep dictionary matches searchable. Join adjacent unknown Han tokens within a single phrase.
  for(const part of rest.matchAll(/\p{Script=Han}+|[^\p{Script=Han}\s]+/gu)){
@@ -238,7 +241,7 @@ function cardContainsSimpleParameter(study,variant){
 // Keep broad sleep searches broad. For an outcome question a mention in
 // limitations, an adverse event or a sleep-deprivation model is insufficient.
 export function asksSleepOutcome(q){
- return /(?:改善|提高|延长|缩短|缓解|影响|改变|促进|有助于).{0,6}(?:睡眠|失眠|入睡)(?!剥夺)|睡眠质量|失眠严重度|入睡潜伏期|sleep quality/i.test(q);
+ return /(?:改善|提高|延长|缩短|缓解|影响|改变|促进|有助于).{0,6}(?:睡眠|失眠|入睡)(?!剥夺)|睡眠质量|失眠严重度|入睡潜伏期|sleep quality|\b(?:improve[sd]?|improving|improvement in)\s+(?:sleep|insomnia)\b/i.test(q);
 }
 function reportsSleepOutcome(study){
  if(!study)return false;

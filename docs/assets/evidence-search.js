@@ -1,6 +1,6 @@
 import {loadSearchData} from './search-data.mjs';
 import {heatLabels} from './search-intent.mjs';
-import {groupLabel} from './parameter-labels.mjs';
+import {groupLabel,studyText} from './parameter-labels.mjs';
 import {preview} from './query-controls.mjs';
 import {saveControl} from './workspace.mjs';
 import {reason} from './match-detail.mjs';
@@ -12,6 +12,7 @@ import {makeEvidencePacket,validateEvidenceSelection} from './evidence-grounding
 import {retrieveEvidence,restoreParameterRows,asksSleepOutcome} from './tpbm-evidence.mjs?v=20261212';
 const $=id=>document.getElementById(id), node=(tag,text)=>{const e=document.createElement(tag);if(text)e.textContent=text;return e;};
 const link=(text,url)=>{const e=node('a',text);e.href=url;return e;};
+const tr=(zh,en)=>document.documentElement.dataset.ui==='en'?en:zh;
 const labels={population:'研究对象',design:'研究设计',wavelength:'波长',mode:'照射模式',target:'靶点',irradiance:'辐照度',spot:'光斑',duration:'时间',dose:'剂量',control:'对照',readout:'测量',timing:'测量时间',perWeek:'每周次数',perDay:'每日次数',courseWeeks:'持续周数',countBasis:'总次数类型',armType:'照射组别',sessions:'总次数',power:'功率',wave:'波长',frequency:'脉冲频率',duty:'占空比',subject:'对象',health:'健康状态',temperature:'测温'};
 let index,studies,currentResult,lastQuestion='',revision=0,modelBusy=false;const form=$('evidence-form'),input=$('evidence-question'),status=$('evidence-status'),results=$('evidence-results');
 const picked=new Map();
@@ -24,9 +25,12 @@ function paperHeading(tag,study){
  return title;
 }
 const units={wave:' nm',duration:' 分钟',frequency:' Hz',duty:'%',power:' mW',irradiance:' mW/cm²',dose:' J/cm²',spot:' cm²',sessions:' 次',perWeek:' 次/周',perDay:' 次/日',courseWeeks:' 周'};
+const englishOptions={CW:'Continuous',PW:'Pulsed',Human:'Human',Animal:'Animal',Healthy:'Healthy',Disease:'Clinical',Sham:'Sham'};
 const options={CW:'连续光',PW:'脉冲光',Human:'人体',Animal:'动物',Sham:'假刺激',Healthy:'健康',Disease:'疾病'};
 function conditionText(entries){
- return entries.map(([key,value])=>units[key] ? value+units[key] : (key==='temperature'&&heatLabels[value]?heatLabels[value][Number(document.documentElement.dataset.ui==='en')]:scopeOptions[key]?.choices[value]||courseSelectors[key]?.[2][value]||options[value]||(labels[key]?labels[key]+' '+value:value))).join(' · ');
+ const english=document.documentElement.dataset.ui==='en';
+ const suffix=english?{...units,duration:' min',sessions:' sessions',perWeek:'/week',perDay:'/day',courseWeeks:' weeks'}:units;
+ return entries.map(([key,value])=>english&&englishOptions[value]?englishOptions[value]:suffix[key] ? value+suffix[key] : (key==='temperature'&&heatLabels[value]?heatLabels[value][Number(document.documentElement.dataset.ui==='en')]:scopeOptions[key]?.choices[value]||courseSelectors[key]?.[2][value]||options[value]||(labels[key]?labels[key]+' '+value:value))).join(' · ');
 }
 function parameterLink(text,question,filters){
  const target=new URL('tpbm-parameters.html',location.href);
@@ -70,7 +74,7 @@ function groupCard(row){
  const card=node('article');card.dataset.groupKey=row.paper.id+':'+row.group;
    const count=row.entries.find(e=>e.field==='Total_Sessions');const heading=groupName(row)||'仅按论文记录 · 未区分实验组';
    const showCount=row.group&&count&&!/[\d一二三四五六七八九十百]+\s*次/.test(heading);
-   card.append(node('h3',heading+(showCount?' · '+count.value+' 次':'')),node('p',[row.paper.author,row.paper.year].filter(Boolean).join(' · ')));
+   card.append(node('h3',heading+(showCount?' · '+count.value+tr(' 次',Number(count.value)===1?' session':' sessions'):'')),node('p',[row.paper.author,row.paper.year].filter(Boolean).join(' · ')));
    card.prepend(recordBadges(row));const identity=link(row.paper.title,row.paper.doi?'https://doi.org/'+encodeURI(row.paper.doi):'https://pubmed.ncbi.nlm.nih.gov/'+row.paper.id+'/');identity.className='record-paper-title';identity.title=row.paper.title;card.append(identity,recordHighlights(row),reason(row,row.variants[0]));
    if(row.variants.some(v=>v.temperature)){
     const temperature=row.entries.filter(e=>e.field==='Temperature_Measured');
@@ -92,8 +96,8 @@ function parameterResults(result,question){
  if(variants.length>1){
    const count=result.comparisonPapers?.size||0;
    section.append(node('p',count
-     ? '有 '+count+' 篇在同一论文中分别记录了各组条件，已排在前面。请核对是否直接比较了相同结局。'
-     : '暂未找到同一论文中各组条件都明确的记录。可以分组查看，不能据此判定哪种更好。'));
+     ? tr('有 '+count+' 篇在同一论文中分别记录了各组条件，已排在前面。请核对是否直接比较了相同结局。',count+' papers report separate groups. Check whether they directly compared the same outcome.')
+     : tr('暂未找到同一论文中各组条件都明确的记录。可以分组查看，不能据此判定哪种更好。','No paper has verified arms for all conditions. Separate studies cannot establish which is better.')));
  }
  section.append(summary,list,pending);
  let active=-1;
@@ -136,15 +140,22 @@ function parameterResults(result,question){
    button.onclick=()=>{active=i;show();};summary.append(button);
   }
   summary.setAttribute('role','group');summary.setAttribute('aria-label','分别查看各套条件的参数记录');
-  option(-1,'全部条件 · '+result.groups.length);
+  option(-1,tr('全部条件 · ','All groups · ')+result.groups.length);
   variants.forEach((filters,i)=>{
    const count=result.groups.filter(row=>row.variants.includes(filters)).length;
    const title=conditionText(variantEntries(filters,variants));
-   option(i,title+' · '+count+' 条');
+   option(i,title+' · '+count+tr(' 条',''));
   });
  }
  show();
  return section;
+}
+function warningEnglish(w){
+ if(w.startsWith('未筛选：'))return 'Some filters could not be applied. Check the highlighted terms or use manual filters.';
+ if(w.startsWith('连续光与脉冲光'))return 'Pulse frequency and duty cycle apply to pulsed arms only. Continuous light is searched separately.';
+ if(w.startsWith('连续光没有'))return 'Continuous light has no pulse frequency. Specify the two arms separately.';
+ if(w.includes('最优方案'))return 'Cross-study differences cannot identify an optimal protocol.';
+ return /[\u4e00-\u9fff]/.test(w)?'Search note (Chinese): '+w:w;
 }
 function run(){
  if(!index)return;
@@ -163,13 +174,13 @@ function run(){
    status.textContent='这篇论文属于另一类研究，已从经颅光刺激参数比较中排除。';
    results.append(link('查看 PubMed 记录','https://pubmed.ncbi.nlm.nih.gov/'+result.outsideScope.pmid+'/'));
  }
- if(result.warnings.length){const warnings=node('details');warnings.className='evidence-search-notes';warnings.open=!result.recognized;warnings.append(node('summary','检索说明'),node('p',[...new Set(result.warnings)].join(' ')));results.append(warnings);}
+ if(result.warnings.length){const warnings=node('details');warnings.className='evidence-search-notes';warnings.open=!result.recognized;warnings.append(node('summary',tr('检索说明','How this search works')),node('p',[...new Set(result.warnings)].map(w=>tr(w,warningEnglish(w))).join(' ')));results.append(warnings);}
  const url=new URL(location.href);url.searchParams.set('query',question);history.replaceState(null,'',url);
  const variants=result.variants||[result.filters];
- if(result.recognized && asksSleepOutcome(question))results.append(node('p','只列参数卡中有睡眠量表或睡眠结局记录的研究。分组数量按参数记录统计，不表示疗效。'));
+ if(result.recognized && asksSleepOutcome(question))results.append(node('p',tr('只列参数卡中有睡眠量表或睡眠结局记录的研究。分组数量按参数记录统计，不表示疗效。','Only studies reporting sleep outcomes are included. Counts refer to records, not efficacy.')));
  if(result.recognized && variants.length>1) {
-   results.append(node('p','分开检索 '+variants.map(v=>conditionText(Object.entries(v))).join('  /  ')));
-   if(/睡眠|失眠|sleep/i.test(question))results.append(link('继续看睡眠与经颅光刺激专题','topic-sleep-light.html'));
+   results.append(node('p',tr('分开检索 ','Separate searches: ')+variants.map(v=>conditionText(Object.entries(v))).join('  /  ')));
+   if(/睡眠|失眠|sleep/i.test(question))results.append(link(tr('继续看睡眠与经颅光刺激专题','Explore sleep and tPBM'),'topic-sleep-light.html'));
  }
  const refinements=node('div');refinements.className='evidence-refinements';results.append(refinements);
  if(result.recognized||result.canCarryFilters){
@@ -180,7 +191,7 @@ function run(){
   }
   if(variants.length>1 && /睡眠|失眠|sleep/i.test(question))refinements.append(node('span','打开参数页后，只会按光照条件筛选。'));
   for(const filters of variants){
-   const label=result.canCarryFilters?'只按已识别的实验参数查找':variants.length===1?'修改参数筛选条件':'筛选 '+conditionText(variantEntries(filters,variants));
+   const label=result.canCarryFilters?'只按已识别的实验参数查找':variants.length===1?'修改参数筛选条件':tr('筛选 ','Filter by ')+conditionText(variantEntries(filters,variants));
    refinements.append(parameterLink(label,question,filters));
   }
  }else refinements.append(link('手动筛选参数','tpbm-parameters.html'));
@@ -210,10 +221,10 @@ function run(){
  if(result.documentCandidates?.length){
   const section=node('section');section.id='evidence-document-clues';section.append(node('h2','原文中有这些条件'),node('p','以下条件在同一篇文献中有记录，尚未对应到同一实验组。方法与结果按原有原文位置列出。'));
   for(const {study,matches}of result.documentCandidates.slice(0,6)){
-   const article=node('article');article.dataset.reviewId=study.id;article.append(paperHeading('h3',study),node('p',study.short+' · '+study.reading));
+   const article=node('article');article.dataset.reviewId=study.id;article.append(paperHeading('h3',study),node('p',tr(study.short,study.short.replace(/\s*等$/, ' et al.'))+' · '+studyText(study.id,study.reading)));
    const fields=new Map();for(const key of ['population','design'])if(study.fields[key])fields.set(key,{text:study.fields[key].value,source:study.sources[study.fields[key].source]});
    for(const match of matches)for(const c of match.clues)fields.set(c.field,c);
-   for(const[key,c]of fields)sourceParagraph(article,(labels[key]||key)+'：'+c.text,c.source);
+   for(const[key,c]of fields)sourceParagraph(article,(labels[key]||key)+'：'+studyText(study.id,c.text),c.source);
    article.append(node('h4','原文报告的结果'));
    for(const item of study.results)sourceParagraph(article,item.text,study.sources[item.source]);
    article.append(link('查看参数与图表','../library/tpbm/'+study.id+'.html'),' · ',link('加入文献对比','tpbm-compare.html?selected='+encodeURIComponent(study.id)));section.append(article);
@@ -232,6 +243,7 @@ const examples=new Map([
  ['人体670纳米每周两次持续九周共十八次','Humans, 670 nm, twice weekly, 9 weeks, 18 sessions'],
  ['健康成人810纳米，占空比百分之五十','Healthy adults, 810 nm, 50% duty cycle'],
  ['808 nm 有没有测温','808 nm temperature'],
+ ['808nm有没有测温','808 nm temperature'],
  ['3次和14次照射的脑损伤研究','Brain injury, 3 vs 14 sessions'],
  ['1064 nm 8 分钟和 810 nm 20 分钟分别有哪些研究','1064 nm for 8 min vs 810 nm for 20 min']
 ]);

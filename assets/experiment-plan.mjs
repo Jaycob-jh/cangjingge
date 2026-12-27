@@ -29,9 +29,32 @@ export function closestPapers(points,plan,axis,strict=false) {
   }
   return [...byPaper.values()].sort((a,b)=>a.distance-b.distance).slice(0,5);
 }
+export function reportingGaps(values){
+ const gaps=[];
+ for(const k of ['wave','power','size','minutes'])if(!(Number(values[k])>0))gaps.push(k);
+ if(!values.waveform)gaps.push('waveform');
+ if(values.waveform==='rect'||values.basis==='peak'){
+   if(!(Number(values.hz)>0))gaps.push('hz');
+   const duty=Number(values.basis==='peak'?values.duty:values.dutyAverage);
+   if(!(duty>0&&duty<=100))gaps.push('duty');
+ }
+ for(const k of ['scalp','temperatureText','shamText'])if(!String(values[k]||'').trim())gaps.push(k);
+ return gaps;
+}
 export function bindPlan(root,update) {
   const form=root.querySelector('.plan-form'), output=root.querySelector('.plan-output');
   const controls=form.elements;
+  const checklist=document.createElement('p');
+  checklist.className='plan-checklist';checklist.translate=false;output.after(checklist);
+  const names={wave:['波长','wavelength'],power:['功率','power'],size:['光斑尺寸','spot size'],minutes:['时长','duration'],waveform:['波形','waveform'],hz:['频率','frequency'],duty:['占空比','duty cycle'],scalp:['靶点','target'],temperatureText:['测温安排','temperature monitoring'],shamText:['对照和盲法','control and blinding']};
+  function review(){
+    const en=document.documentElement.dataset.ui==='en';
+    const missing=reportingGaps(Object.fromEntries(new FormData(form)));
+    checklist.textContent=missing.length?(en?'Check or mark as not applicable: ':'请补充或确认不适用　')+
+      missing.map(k=>names[k][+en]).join(en?', ':'、'):(en?'Reporting fields filled. Verify against the protocol.':'报告项已填写，请与原方案核对。');
+  }
+  form.addEventListener('change',review);
+  document.addEventListener('cangjingge:language',review);review();
   function calculate(){
     const basis=controls.basis.value, geometry=controls.geometry.value;
     controls.duty.disabled=basis!=='peak';
@@ -42,7 +65,7 @@ export function bindPlan(root,update) {
     const fmt=n=>Number(n.toPrecision(5));
     output.textContent=plan?'★ 我的方案　平均辐照度 '+fmt(plan.irradiance)+' mW/cm² · 单次能量密度 '+fmt(plan.dose)+' J/cm² · 面积 '+fmt(plan.area)+' cm²':
       '请填入正数。平均功率已计入占空比，峰值模式需填写 0 到 100% 之间的占空比（不含 0）。';
-    update(plan);
+    review();update(plan);
   }
   form.oninput=calculate;
   form.onsubmit=e=>{e.preventDefault();calculate();};

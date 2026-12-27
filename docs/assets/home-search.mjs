@@ -13,6 +13,7 @@ export function destination(raw) {
   const light=/光刺激|光生物调节|t-?PBM|照射|激光|连续光|脉冲光|纳米|\d\s*nm|占空比|辐照度|[能光]量密度/i.test(q);
   const parameters=structured(q)||light||parsed.filters.frequency||parsed.filters.wave||parsed.filters.year||parsed.filters.completers||parsed.filters.meanSessions||/每周|每[日天]|测温|假刺激/.test(q)||parsed.filters.target;
   if(!parameters) return 'library';
+  if(parsed.filters.temperature || /脑温|脑内温|brain temperature/i.test(q))return 'ask';
   // Short topic combinations are bibliography searches. Explicit questions
   // and arm-level filters still use the evidence and parameter tools.
   if(!conditions && !/[?？]|哪些|什么|如何|有没有|是否|相比|改善|\b(?:does|can|which|how|what)\b/i.test(q))return 'library';
@@ -22,8 +23,16 @@ export function destination(raw) {
   return parsed.unknown.length ? 'ask' : 'params';
 }
 
-if(typeof document!=='undefined'){
+if(typeof document!=='undefined'&&document.getElementById('home-search')){
   const form=document.getElementById('home-search');
+  const chartLink=document.querySelector('.atlas-tools a[href*="tpbm-parameters"]');
+  if(chartLink){
+    chartLink.hash='plot-panel';
+    const heading=chartLink.querySelector('strong');
+    heading.translate=false;
+    const label=()=>heading.textContent=document.documentElement.dataset.ui==='en'?'Parameter map':'参数分布图';
+    label();document.addEventListener('cangjingge:language',label);
+  }
   const input=form.elements.query;
   if(matchMedia('(max-width:540px)').matches)input.placeholder='题名、DOI 或实验条件';
   const tabs=form.querySelectorAll('[data-route]');
@@ -172,7 +181,7 @@ if(typeof document!=='undefined'){
       const item=add('home-recent','notes/issues/'+issue.slug+'.html',issue.title);
       const stamp=document.createElement('time');stamp.textContent=issue.date;item.prepend(stamp);
     }
-    add('home-counts',routes.library,data.papers.toLocaleString('zh-CN')+' 篇文献');
+    add('home-counts',routes.library,data.papers.toLocaleString('zh-CN')+' 篇已归档');
     add('home-counts',routes.params,data.parameters+' 篇有参数');
     add('home-counts','research/tpbm-compare.html',data.studies+' 篇可对比');
   }catch{document.getElementById('home-recent').textContent='从一个研究问题出发，对照四篇论文。'}

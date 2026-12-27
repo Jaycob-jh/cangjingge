@@ -9,17 +9,31 @@
     if (cls) el.className = cls;
     return el;
   };
+  // Remember only this history entry. No search history or account storage.
+  const resume=browser && performance.getEntriesByType('navigation')[0]?.type==='back_forward'
+    ? history.state?.catalogAnchor : null;
+  if(browser){
+    history.scrollRestoration='manual';
+    browser.addEventListener('click',event=>{
+      const card=event.target.closest('.zk-catalog-card[data-record]');
+      if(!card||!event.target.closest('a')||event.metaKey||event.ctrlKey)return;
+      history.replaceState({...history.state,catalogAnchor:{
+        id:card.dataset.record,y:card.getBoundingClientRect().top,search:location.search
+      }},'');
+    },true);
+  }
   const scriptURL = document.currentScript.src;
   try {
     const catalogModule = import(new URL('citations.mjs?v=20261222-copy', scriptURL));
     const readingModule = import(new URL('reading-links.js', scriptURL));
     const basketModule = import(new URL('reading-basket.mjs', scriptURL));
     const searchModule = import(new URL('catalog-search.mjs', scriptURL));
-    const [catalog, reading, {citationTools, recordStage, recordStageLabel}, {renderReadingLinks},
+    const [initialCatalog, reading, {citationTools, recordStage, recordStageLabel}, {renderReadingLinks},
       {buildSearchIndex, extractPubmedIds, matchesQuery, parseQuery, structured}, {basketButton}] = await Promise.all([
-      catalogModule.then(module => module.loadCatalog()), readingModule.then(module => module.readingIndex),
+      catalogModule.then(module => module.loadCatalog({archiveFirst:!!browser})), readingModule.then(module => module.readingIndex),
       catalogModule, readingModule, searchModule, basketModule
     ]);
+    let catalog=initialCatalog;
     const hasNote = r => reading.records[r.id]?.some(item => item.kind === 'note');
     const stage = r => recordStage(r, reading.records[r.id]);
     const methodReference = r => r.reading_status === '方法参考';
@@ -88,6 +102,7 @@
         detail.append(node("p", "找不到这篇文献，请返回文献库搜索。"));
         return;
       }
+      (await basketModule).rememberPaper(record.id);
       detail.dataset.paperTitle = record.title;
       document.querySelector("h1").textContent = record.title;
       document.title = record.title + (document.documentElement.dataset.ui === "en" ? " · Cangjingge" : " – 藏经阁 Cangjingge");
@@ -247,6 +262,19 @@
       sort: value => value === "title" ? "排序：题名" : ""
     };
     const hasTopic = (r, id) => !id || r.topics.some(t => t === id || t.startsWith(id + "."));
+    const onlineCount=node('small',undefined,'catalog-coverage');
+    onlineCount.hidden=true;
+    get('count').after(onlineCount);
+    function describeCatalog(){
+      const extra=catalog.records.filter(r=>r.onlineOnly).length;
+      onlineCount.hidden=!extra;
+      if(extra){
+        const n=(catalog.records.length-extra).toLocaleString();
+        onlineCount.textContent=n+' 篇已归档 + '+extra+' 篇在线补充';
+        onlineCount.dataset.uiEn=n+' archived + '+extra+(extra===1?' online addition':' online additions');
+      }
+    }
+    describeCatalog();
     const topicCount = id => catalog.records.filter(r => hasTopic(r, id)).length;
     const collectionTopics = new Set(["cuilab"]);
     for (const t of catalog.topics.filter(t => !t.parent)) {
@@ -485,6 +513,7 @@
       translateTrend();
       const cards = rows.slice((page - 1) * pageSize, page * pageSize).map(r => {
         const card = node("article", undefined, "zk-catalog-card");
+        card.dataset.record=r.id;
         const heading = node("h3");
         heading.append(link(r.title, r.curated_path || "record.html?id=" + encodeURIComponent(r.id)));
         if(r.onlineOnly)card.append(heading);
@@ -546,7 +575,41 @@
       page = 1;
       render({focusQuery: true});
     });
-    render();
+    // Never wait for the optional feed before showing searchable archive records.
+    const complete=(await catalogModule).loadCatalog();
+    const incorporate=full=>{
+      if(full.records.length===catalog.records.length)return false;
+      const extras=full.records.filter(r=>r.onlineOnly);
+      for(const [id,entry] of buildSearchIndex(extras))searchable.set(id,entry);
+      catalog=full;
+      describeCatalog();
+      for(const id of ['topic','collection'])for(const option of get(id).options){
+        if(option.value)option.textContent=topicName(option.value)+' ('+topicCount(option.value)+')';
+      }
+      subtopics();
+      return true;
+    };
+    complete.then(full=>{
+      if(!incorporate(full))return;
+      render();
+    });
+    await render();
+    if(resume && resume.search===location.search){
+      const target=[...get('results').children].find(card=>card.dataset.record===resume.id);
+      if(target){
+        let cancelled=false;
+        for(const type of ['pointerdown','keydown','wheel','touchstart'])
+          window.addEventListener(type,()=>{cancelled=true},{once:true,passive:true});
+        const locate=()=>{
+          if(cancelled||!target.isConnected)return;
+          window.scrollBy({top:target.getBoundingClientRect().top-resume.y,behavior:'instant'});
+        };
+        requestAnimationFrame(locate);
+        Promise.all([document.fonts.ready,document.readyState==='complete'?null:
+          new Promise(done=>window.addEventListener('load',done,{once:true}))])
+          .then(()=>requestAnimationFrame(locate));
+      }
+    }
   } catch (error) {
     if (detail) detail.replaceChildren(node("p", "文献库未能加载，请刷新重试。"));
     else document.getElementById("catalog-count").textContent = "文献库未能加载，请刷新重试。";

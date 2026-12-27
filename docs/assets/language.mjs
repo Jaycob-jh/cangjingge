@@ -276,6 +276,7 @@ GitHub 仓库|GitHub repository
 按头皮点位查|Scalp map
 按任务或脑区查研究|Browse tasks and regions
 篇文献|papers
+篇已归档|archived papers
 篇有参数|with parameters
 篇可对比|to compare
 皮层示意 · fsaverage|Cortical model · fsaverage
@@ -1328,6 +1329,7 @@ const countLabels = [
   [/^待核字段（(\d+)）$/, 'Fields to verify ($1)'],
   [/^查看 (\d+) 篇研究 · (\d+) 条记录$/, 'View $1 studies · $2 records'],
   [/^再显示 (\d+) 条$/, 'Show $1 more'],
+  [/^已选 1 项$/, '1 filter applied'],
   [/^已选 (\d+) 项$/, '$1 filters applied'],
   [/^已选对比 · (\d+ \/ 5)$/, 'Selected for comparison · $1'],
   [/^已选 (\d+ \/ 5) 条参数记录$/, 'Selected study groups · $1'],
