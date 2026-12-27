@@ -1,4 +1,4 @@
-import {loadSearchData} from './search-data.mjs';
+import {loadSearchData} from './search-data.mjs?v=20261227-latency';
 import {heatLabels} from './search-intent.mjs';
 import {groupLabel,studyText} from './parameter-labels.mjs';
 import {preview} from './query-controls.mjs';
@@ -80,7 +80,13 @@ function groupCard(row){
     const temperature=row.entries.filter(e=>e.field==='Temperature_Measured');
     if(temperature.length)card.append(recordFields({...row,entries:temperature},index.fields));
    }
-   const details=node('details');details.className='record-details';details.append(node('summary','展开全部参数和出处（'+row.entries.length+'）'),recordFields(row,index.fields));card.append(details);
+   const details=node('details');details.className='record-details';details.append(node('summary','展开全部参数和出处（'+row.entries.length+'）'));
+   details.ontoggle=()=>{
+    if(!details.open)return;
+    details.ontoggle=null;
+    details.querySelector('summary').after(recordFields(row,index.fields));
+   };
+   card.append(details);
    const study=studies.studies.find(s=>s.id===row.paper.card||s.doi?.toLowerCase()===row.paper.doi?.toLowerCase());
    const figures=study?Object.values(study.sources).filter(s=>/图|表|fig|table/i.test(s.label)):[];
    if(figures.length){const p=node('p','论文图表（按原文核对组别）：');for(const source of figures)p.append(link(source.label,source.url),' · ');details.append(p);}
@@ -157,8 +163,10 @@ function warningEnglish(w){
  if(w.includes('最优方案'))return 'Cross-study differences cannot identify an optimal protocol.';
  return /[\u4e00-\u9fff]/.test(w)?'Search note (Chinese): '+w:w;
 }
+let renderedEnglish;
 function run(){
  if(!index)return;
+ renderedEnglish=document.documentElement.dataset.ui==='en';
  const question=exampleQuery(input.value.trim());preview(chips,input,run,question);lastQuestion=input.value.trim();revision++;results.replaceChildren();$('evidence-selected').replaceChildren();$('evidence-ai-status').textContent='';if(!question){
   currentResult=undefined;
   $('evidence-ai').disabled=true;
@@ -251,7 +259,7 @@ function exampleQuery(text){return [...examples].find(([,en])=>en===text)?.[0]||
 function localExample(text){return document.documentElement.dataset.ui==='en'?examples.get(text)||text:text;}
 document.addEventListener('cangjingge:language',()=>{const same=input.value.trim()===lastQuestion;
  input.value=localExample(exampleQuery(input.value));
- if(same&&lastQuestion&&currentResult){
+ if(same&&lastQuestion&&currentResult&&renderedEnglish!==(document.documentElement.dataset.ui==='en')){
    const opened=new Set([...results.querySelectorAll('.evidence-study-card:has(details[open])')].map(card=>card.dataset.reviewId));
    run();
    for(const card of results.querySelectorAll('.evidence-study-card')){

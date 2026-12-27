@@ -44,3 +44,43 @@ test('shared search loader retries failed requests and falls back to the origina
  };
  assert.deepEqual(await retry(),a);
 });
+test('stalled snapshot gets one backup, a progressing download gets none',async t=>{
+ t.mock.timers.enable({apis:['setTimeout']});
+ const orig=globalThis.fetch;
+ t.after(()=>{globalThis.fetch=orig});
+ const payload=bytes('search-data.bin');
+ for(const scenario of ['headers','body','slow','backup-fails']){
+  const requests=[];
+  let stream,first;
+  globalThis.fetch=async (url,{signal})=>{
+   requests.push(url.search);
+   if(url.search){
+    if(scenario==='backup-fails')return new Response('',{status:503});
+    return new Response(payload);
+   }
+   first=signal;
+   if(scenario==='headers')return new Promise((_,reject)=>signal.addEventListener('abort',()=>reject(signal.reason)));
+   return new Response(new ReadableStream({start(ctrl){stream=ctrl}}));
+  };
+  const {loadSearchData}=await import('../../assets/search-data.mjs?test='+scenario);
+  const result=loadSearchData();
+  const turn=()=>new Promise(resolve=>setImmediate(resolve));
+  if(stream)stream.enqueue(payload.subarray(0,128));
+  await turn();
+  t.mock.timers.tick(3000);
+  assert.deepEqual(requests,['']);
+  if(scenario==='slow')stream.enqueue(payload.subarray(128,256));
+  await turn();
+  t.mock.timers.tick(600);
+  await turn();
+  if(scenario==='slow'||scenario==='backup-fails'){
+   stream.enqueue(payload.subarray(scenario==='slow'?256:128));
+   stream.close();
+  }
+  const data=await result;
+  assert(data.index.papers.length&&data.studies.studies.length);
+  assert(first.aborted);
+  assert.deepEqual(requests,scenario==='slow'?['']:['','?retry=1']);
+  t.mock.timers.tick(15000);
+ }
+});

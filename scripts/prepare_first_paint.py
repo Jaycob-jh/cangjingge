@@ -48,15 +48,19 @@ def prepare(docs):
         hints = [f'<link rel="preload" href="{prefix}assets/{file}" as="fetch" crossorigin="">' for file in preloads]
         hints.append(f'<link rel="modulepreload" href="{prefix}assets/language.mjs?v=20261223-bilingual">')
         if route in ('research/tpbm-parameters.html','research/ask.html'):
-            # Fetch the binary before its consumer. A late body preload can
-            # otherwise issue another request after the first one was consumed.
+            # Prioritize the one snapshot and both entry points over optional UI.
             snapshot = '<link rel="preload" href="../assets/search-data.bin" as="fetch" crossorigin="">'
-            if snapshot not in text.split('</head>')[0]:
-                text = text.replace(snapshot+'\n','')
-                text = text.replace('</head>', snapshot+'\n</head>', 1)
+            text = text.replace(snapshot+'\n', '')
+            priority = snapshot.replace(' as=', ' fetchpriority="high" as=')
+            if priority not in text:
+                text = text.replace('<head>', '<head>\n'+priority, 1)
+            if priority not in text.partition('</head>')[0]:
+                raise ValueError('Missing early search preload')
+            hints.append('<link rel="preload" href="../assets/site-dark.css" as="style">')
             # Discover the exact versioned imports used by this build, avoiding a
             # second module instance or fetching optional features such as Qwen.
             entry = 'tpbm-parameters.js' if 'parameters' in route else 'evidence-search.js'
+            loader = 'search-data.mjs?v=20261227-latency'
             pending = [entry]
             seen = set()
             while pending:
@@ -66,15 +70,17 @@ def prepare(docs):
                 seen.add(file)
                 code = (docs/'assets'/file.partition('?')[0]).read_text(encoding='utf8')
                 for dep in re.findall(r'''(?m)^import [^;\n]+from ['"]\./([\w.-]+\.mjs(?:\?v=[\w.-]+)?)['"]''',code):
-                    if dep.split('?')[0] in ('search-data.mjs','tpbm-evidence.mjs','tpbm-course.mjs',
-                            'parameter-labels.mjs','parameter-scope.mjs','search-intent.mjs','tpbm-query.mjs',
-                            'query-controls.mjs','research-map.mjs','research-ui.mjs'):
-                        pending.append(dep)
-            if 'search-data.mjs' not in seen:
+                    # Static imports only. Include the export and workspace dependencies
+                    # that otherwise add three serial round trips on mobile.
+                    pending.append(dep)
+            if [f for f in seen if f.startswith('search-data.mjs')] != [loader]:
                 raise ValueError('Expected a single shared search index loader')
             hints.extend(f'<link rel="modulepreload" href="../assets/{file}">' for file in sorted(seen-{entry}))
-            # Shared promise: start inflating the snapshot while the UI modules load.
-            hints.append('''<script type="module" async>import {loadSearchData} from "../assets/search-data.mjs";loadSearchData().catch(()=>{});</script>''')
+            hints.append(f'<script type="module" async>import {{loadSearchData}} from "../assets/{loader}";loadSearchData().catch(()=>{{}});</script>')
+            # Preserve the relative order of Quarto's dependencies. A slow one must
+            # not gate the independent async research app at the end of its form.
+            text = re.sub(r'<script (?:defer )?src="(\.\./site_libs/[^"]+\.js)"></script>',
+                          r'<script defer fetchpriority="low" src="\1"></script>', text)
         for hint in hints:
             if hint not in text:
                 text = text.replace('</head>',hint+'\n</head>',1)

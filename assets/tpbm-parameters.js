@@ -1,4 +1,4 @@
-import {loadSearchData} from './search-data.mjs';
+import {loadSearchData} from './search-data.mjs?v=20261227-latency';
 import {recordLink} from './parameter-reading.mjs';
 import {groupLabel,fieldWithUnit,formattedValue,locationText,isEnglish,description} from './parameter-labels.mjs';
 import {saveControl} from './workspace.mjs';
@@ -513,7 +513,14 @@ function renderList(target, rows, limit, more, allowCompare) {
         article.append(findings);
       }
     }
-    const details=node('details');details.className='record-details';details.append(node('summary','展开全部参数和出处（'+row.entries.length+'）'),evidence(row));article.append(details);
+    const details=node('details');details.className='record-details';details.append(node('summary','展开全部参数和出处（'+row.entries.length+'）'));
+    // Build the long field list only when the reader actually expands this arm.
+    details.ontoggle=()=>{
+      if(!details.open)return;
+      details.ontoggle=null;
+      details.append(evidence(row));
+    };
+    article.append(details);
     if(allowCompare){
       if(row.pending)article.append(node('p','这些参数待核对，可先查看原文。'));
       else article.append(comparisonActions(row));
@@ -535,9 +542,11 @@ const updateMap=mountMap(mapPanel,inputs,(key,value)=>{
   overview.reset();
   refresh();
 },jumpToResults);
+let renderedEnglish;
 function render() {
   syncConditionEditor();
   if (!data) return;
+  renderedEnglish=isEnglish();
   const raw = Object.fromEntries(Object.entries(inputs).map(([key,input]) => [key,input.value.trim()]));
   const filters = normalize(raw);
   const invalid = Object.keys(numeric).filter(key => raw[key] && !filters[key]);
@@ -570,7 +579,11 @@ function render() {
     if (unverified.length) candidates.push(entriesFor(paper,group,entries,true));
     if (unverified.length && match(entriesFor(paper,group,entries,true),filters)) pending.push(entriesFor(paper,group,unverified,true));
   }
-  const completeness=row=>new Set(row.entries.filter(e=>['Subject_Type','Target','Wavelength_nm','Duration_min','Fluence_J_cm2','Irradiance_mW_cm2'].includes(e.field)).map(e=>e.field)).size;
+  const scores=new Map();
+  const completeness=row=>{
+    if(!scores.has(row))scores.set(row,new Set(row.entries.filter(e=>['Subject_Type','Target','Wavelength_nm','Duration_min','Fluence_J_cm2','Irradiance_mW_cm2'].includes(e.field)).map(e=>e.field)).size);
+    return scores.get(row);
+  };
   const relevance=(a,b)=>completeness(b)-completeness(a)||Number(Boolean(b.paper.card))-Number(Boolean(a.paper.card))||Number(Boolean(b.group))-Number(Boolean(a.group));
   const sortFields={'wave-asc':['Wavelength_nm',1],'wave-desc':['Wavelength_nm',-1],'irradiance-asc':['Irradiance_mW_cm2',1],'dose-asc':['Fluence_J_cm2',1],'duration-asc':['Duration_min',1]};
   const numericState=(row,field)=>{
@@ -664,8 +677,22 @@ function render() {
   const section = $('parameter-pending');
   section.hidden = false;
   section.querySelector('summary').textContent = '待核对的记录 ·' + pending.length + ' 条';
-  renderList(section.querySelector('div'),pending,pendingOffset,()=>{pendingOffset+=20;render();},false);
-  if(pendingHints.length){section.querySelector('summary').textContent+=' · '+pendingHints.length+' 条论文参数说明待核对';const box=section.querySelector('div');for(const h of pendingHints){const card=node('article');card.append(node('h3',h.study.short+' · 参数类型待核对'),node('p',h.text));if(h.source)card.append(link(h.source.label,h.source.url));box.append(card);}}
+  if(pendingHints.length)section.querySelector('summary').textContent+=' · '+pendingHints.length+' 条论文参数说明待核对';
+  const box=section.querySelector('div');
+  box.replaceChildren();
+  // Always use the current filter and language, including when already open.
+  section.ontoggle=()=>{
+    if(!section.open)return;
+    section.ontoggle=null;
+    renderList(box,pending,pendingOffset,()=>{pendingOffset+=20;render();},false);
+    for(const h of pendingHints){
+      const card=node('article');
+      card.append(node('h3',h.study.short+' · 参数类型待核对'),node('p',h.text));
+      if(h.source)card.append(link(h.source.label,h.source.url));
+      box.append(card);
+    }
+  };
+  if(section.open)section.ontoggle();
 }
 function saveSelection() {
   const url=new URL(location.href);
@@ -740,7 +767,7 @@ try {
 }
 
 document.addEventListener('cangjingge:language',()=>{
- if(!data)return;
+ if(!data||renderedEnglish===isEnglish())return;
  const open=[...document.querySelectorAll('#parameter-results details,#parameter-picked details')].map(d=>d.open);
  render();
  document.querySelectorAll('#parameter-results details,#parameter-picked details').forEach((d,i)=>{if(i<open.length)d.open=open[i]});
