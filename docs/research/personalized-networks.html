@@ -462,6 +462,14 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </div>
+<details class="method-example">
+<summary>
+从头皮到网络，有哪几步？
+</summary>
+<figure class="field-guide figure"><div class="field-panels"><div><svg viewbox="0 0 244 162" role="img" aria-label="甲 · 两个位置接近"><title>甲 · 两个位置接近</title><path fill="#dce9f4" stroke="#7691ad" stroke-width="2" d="M27 116Q6 70 67 43T197 51Q231 72 216 119Q211 147 152 149L75 146Q36 149 27 116Z"></path><path fill="none" stroke="#8ba8c3" stroke-width="2" d="M22 84Q59 52 63 83T109 82T158 84T216 80M41 133Q69 102 90 121T125 119T178 111T205 132M117 31Q129 46 112 60M151 147L148 128"></path><path d="M11 85Q33 7 129 16T233 91" fill="none" stroke="#8198ae" stroke-width="4"></path><path fill="none" stroke="#287a8a" stroke-dasharray="4 4" stroke-width="2" d="M81 79L172 112L188 72Z"></path><g fill="#168678"><circle cx="172" cy="112" r="8"></circle><circle cx="188" cy="72" r="7"></circle><circle cx="81" cy="79" r="16"></circle></g><path d="M75 22V82" stroke="#284776" stroke-dasharray="4 3" stroke-width="2"></path><circle cx="75" cy="82" r="6" fill="#dc4a3c" stroke="white" stroke-width="2"></circle><circle cx="75" cy="22" r="6" fill="#dc4a3c"></circle><text x="49" y="16" fill="currentColor" font-size="14">F3</text></svg><strong>甲 · 两个位置接近</strong><p>红点是示例投影，绿色是按功能连接选出的候选区。</p></div><div><svg viewbox="0 0 244 162" role="img" aria-label="乙 · 两个位置分开"><title>乙 · 两个位置分开</title><path fill="#dce9f4" stroke="#7691ad" stroke-width="2" d="M27 116Q6 70 67 43T197 51Q231 72 216 119Q211 147 152 149L75 146Q36 149 27 116Z"></path><path fill="none" stroke="#8ba8c3" stroke-width="2" d="M22 84Q59 52 63 83T109 82T158 84T216 80M41 133Q69 102 90 121T125 119T178 111T205 132M117 31Q129 46 112 60M151 147L148 128"></path><path d="M11 85Q33 7 129 16T233 91" fill="none" stroke="#8198ae" stroke-width="4"></path><path fill="none" stroke="#287a8a" stroke-dasharray="4 4" stroke-width="2" d="M132 64L172 112L188 72Z"></path><g fill="#168678"><circle cx="172" cy="112" r="8"></circle><circle cx="188" cy="72" r="7"></circle><circle cx="132" cy="64" r="16"></circle></g><path d="M75 22V82" stroke="#284776" stroke-dasharray="4 3" stroke-width="2"></path><circle cx="75" cy="82" r="6" fill="#dc4a3c" stroke="white" stroke-width="2"></circle><circle cx="75" cy="22" r="6" fill="#dc4a3c"></circle><text x="49" y="16" fill="currentColor" font-size="14">F3</text></svg><strong>乙 · 两个位置分开</strong><p>沿用相同的头皮标记，候选区与投影仍可能相距较远。</p></div></div><figcaption>图 2 · 定位逻辑示意，甲、乙是虚构例子。图中距离、网络边界和连线均不代表实测数据。</figcaption></figure>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/14741647/">Okamoto 等（2004）</a>用 17 名健康成人的 MRI，把头皮点位投影到皮层，再映射到标准空间。各点投影位置的标准差平均约 8 mm。这个数概括多个点位的空间差异，不能拿来当作 F3 的固定误差，更不能据此判断某个人的网络归属。<a href="../library/record.html?id=paper-667e1538bff19038">文献记录</a></p>
+<p><strong>先看重复性。</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/23142067/">Fox 等（2013）</a>研究了用静息态功能连接为个体选择背外侧前额叶刺激位置的方法。可以把两次扫描分开，第一次选靶点，第二次检验位置和连接是否稳定。若两次结果差得很远，先检查扫描时长、头动和预处理。</p>
+</details>
 </section>
 <section id="三个容易混淆的证据层次" class="level2">
 <h2 class="anchored" data-anchor-id="三个容易混淆的证据层次">三个容易混淆的证据层次</h2>
@@ -492,6 +500,19 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="核心文献">核心文献</h2>
 <p><a href="../library/papers/khan-2026-personalized-neuromodulation.html">Khan et al., 2026：个体网络引导的工作记忆神经调控</a>将个体靶点定位、同步 TMS–fMRI 和实时解码结合，比较个体在不同频率下的网络响应。</p>
 <p><a href="../notes/posts/personalized-neuromodulation.html">摘要笔记</a>记录其方法思路与全文研读问题。</p>
+<p>这项研究在同一人身上比较 5、10 和 20 Hz，先用解码结果选出候选频率，再在交叉实验中检验工作记忆。摘要报告，只有按个人选出的最佳频率条件出现显著改善。判断两个频率的效果是否有差别，还要看条件间的直接比较。<a href="https://pubmed.ncbi.nlm.nih.gov/42284508/">核对原刊摘要</a></p>
+<details class="method-example">
+<summary>
+换成经颅光刺激，哪些步骤可以沿用？
+</summary>
+<p>可以沿用选定目标、独立复测和预先指定行为终点的做法。换设备后，要重新检查光能到达的位置。比如，从 <a href="../research/tpbm-parameters.html#target-panel">头皮点位图</a> 找出使用相同头皮标记的实验，逐项看光斑、波长、入射位置和穿透估算。只记录了头皮点位的研究，无法据此认定照到了同一功能网络。</p>
+<p>写方案时，把三个检查分开记录。</p>
+<ol type="1">
+<li><strong>定位</strong>　保存头皮测量方法或脑坐标，说明如何选点、如何复测。</li>
+<li><strong>覆盖</strong>　记录设备放置与目标区域的关系，分清模型预测和实测信号。</li>
+<li><strong>效果</strong>　预先写明比较哪两组、测哪个指标、何时测，留一份独立数据验证选择。</li>
+</ol>
+</details>
 </section>
 <section id="比较维度" class="level2">
 <h2 class="anchored" data-anchor-id="比较维度">比较维度</h2>

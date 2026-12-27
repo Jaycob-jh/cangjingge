@@ -56,6 +56,27 @@ toc-depth: 2
 
 三种方法的证据来源也不同。[Tedford 等](https://pubmed.ncbi.nlm.nih.gov/25772014/)在人尸头部测量光衰减。[Deng 等](https://pubmed.ncbi.nlm.nih.gov/22483681/)在球形头模型中比较 50 种 TMS 线圈，发现半值深度增加伴随更宽的场分布。[Huang 等](https://elifesciences.org/articles/18834)用人体颅内电极记录来检验电刺激模型。离体透射、仿真半值深度和在体电场没有可直接互换的单位。
 
+<details class="method-example">
+<summary>同一头皮位置，脑内发生了什么？</summary>
+
+```{=html}
+<figure class="field-guide"><div class="field-panels"><div><svg viewBox="0 0 244 162" role="img" aria-label="光 · 散射与吸收"><title>光 · 散射与吸收</title><path fill="#f4c6a8" d="M5 65Q122 44 239 65V77Q122 56 5 77Z"/><path fill="#c5d3e4" d="M5 78Q122 57 239 78V97Q122 76 5 97Z"/><path fill="#d6e8f2" stroke="#91a9bf" d="M5 157V114Q29 82 51 108T88 105T130 110T172 104T211 111L239 99V157Z"/><path fill="#ef8d32" opacity=".32" d="M107 39H137L193 146H51Z"/><rect x="95" y="15" width="54" height="24" rx="6" fill="#ce641d"/><path stroke="#cb591b" stroke-width="3" fill="none" d="M110 42L108 59L94 72L99 89L77 106M134 42L134 65L152 81L142 93L164 126M122 42V79L116 108L127 131"/></svg><strong>光 · 散射与吸收</strong><p>光在组织中改变方向，部分能量被吸收。</p></div><div><svg viewBox="0 0 244 162" role="img" aria-label="磁 · 感应电场"><title>磁 · 感应电场</title><path fill="#f4c6a8" d="M5 65Q122 44 239 65V77Q122 56 5 77Z"/><path fill="#c5d3e4" d="M5 78Q122 57 239 78V97Q122 76 5 97Z"/><path fill="#d6e8f2" stroke="#91a9bf" d="M5 157V114Q29 82 51 108T88 105T130 110T172 104T211 111L239 99V157Z"/><g stroke="#3f69ba" stroke-width="8" fill="none"><ellipse cx="86" cy="29" rx="34" ry="14"/><ellipse cx="158" cy="29" rx="34" ry="14"/></g><path d="M64 37Q20 104 115 120M180 37Q224 104 129 120" stroke="#3f69ba" stroke-width="2" stroke-dasharray="5 4" fill="none"/><path d="M78 130H162M150 120L162 130L150 140" fill="none" stroke="#3f69ba" stroke-width="4"/></svg><strong>磁 · 感应电场</strong><p>线圈电流随时间变化，在组织内产生感应电场。</p></div><div><svg viewBox="0 0 244 162" role="img" aria-label="电 · 电流路径"><title>电 · 电流路径</title><path fill="#f4c6a8" d="M5 65Q122 44 239 65V77Q122 56 5 77Z"/><path fill="#c5d3e4" d="M5 78Q122 57 239 78V97Q122 76 5 97Z"/><path fill="#d6e8f2" stroke="#91a9bf" d="M5 157V114Q29 82 51 108T88 105T130 110T172 104T211 111L239 99V157Z"/><path d="M52 46Q122 79 192 46M52 46Q122 123 192 46M52 46Q122 212 192 46" stroke="#0d887f" stroke-width="3" fill="none"/><rect x="26" y="28" width="52" height="20" rx="5" fill="#08857d"/><rect x="166" y="28" width="52" height="20" rx="5" fill="#08857d"/></svg><strong>电 · 电流路径</strong><p>电极之间有多条导电路径，部分电流经过浅层。</p></div></div><figcaption>图 2 · 从上到下依次为头皮、颅骨与脑组织。简化剖面只解释作用方式，线条和色块不表示强度、实际方向或穿透深度。</figcaption></figure>
+```
+
+### 光刺激（tPBM）
+
+先区分头皮入射量和脑内估算量。[一项 800 nm、F3 位置的头部模型研究](https://pubmed.ncbi.nlm.nih.gov/40714136/)估算，到达灰质的辐照度约为入射值的 1%。这个比例只描述该模型的条件。换位置、波长或组织结构后，需要重新估计。[波长与光穿透](topic-wavelength-penetration.qmd)
+
+### 磁刺激（TMS）
+
+线圈中心对准某个点，还要看线圈朝向与脑回走向。比较两项研究时，先查线圈型号、方向和强度参照，再看作者有没有估计目标处电场。[电场建模综述](https://pubmed.ncbi.nlm.nih.gov/38061463/) · [磁刺激发展史](history-tms.qmd)
+
+### 电刺激（tES）
+
+电流路径受电极布局和组织结构影响。[一项覆盖 12 至 100 岁的建模研究](https://pubmed.ncbi.nlm.nih.gov/39424454/)比较前额叶和运动区的高精度电刺激，发现个体间的电场差异与头皮、颅骨和脑脊液厚度等有关。研究中的同步 fMRI 提供了空间上的对照，电场强度来自模型计算。[电刺激发展史](history-tes.qmd)
+
+</details>
+
 ## 九个维度，逐项决定能不能回答问题
 
 以下比较常见经颅光生物调节（tPBM）、经颅磁刺激（TMS）和经颅电刺激（tES，包括直流 tDCS 与交流 tACS）。监管行仅列美国公开文件示例，具体使用范围取决于地区、型号与人群。
@@ -87,6 +108,17 @@ toc-depth: 2
 
 **共同检查　若无法匹配感觉或排除仪器伪迹，先验证测量，再比较生理终点。**
 :::
+
+<details class="method-example">
+<summary>用同一项注意任务，设计三种比较</summary>
+
+**想分清光效应和热效应。** 查找同时报告光照、温度变化和匹配加热对照的实验。把不同条件的温度曲线和行为测量时间对齐。只有温热感问卷时，保留主观评分，别把它换成温升数值。[热效应与假刺激](topic-heat-sham.qmd) · [研究对比](tpbm-compare.qmd)
+
+**想知道哪个时间窗重要。** 查看与任务事件对齐的 TMS 研究。比较同一靶点在两个时间窗的表现，并检查声音与触觉是否也能提示受试者作答。[磁刺激论文](../library/index.html?topic=02&subtopic=02.02)
+
+**想检验节律特异性。** 查找含其他频率对照的交流电刺激研究。分别看刺激中和结束后的脑电，核对作者如何排除刺激伪迹，再比较行为变化。[电刺激论文](../library/index.html?topic=02&subtopic=02.03)
+
+</details>
 
 ## 双位点 tES 如何区分相位、电场与行为效应？
 

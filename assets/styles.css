@@ -1396,3 +1396,14 @@ html body #catalog-subtopic,html body #experiment-plan select[name=basis]{
 .atlas-sides:not([hidden]){display:flex;justify-content:space-between;position:absolute;inset:46% 3% auto;pointer-events:none;z-index:2;color:var(--bs-body-color);opacity:.72;font:600 15px/1.4 system-ui,sans-serif}
 .ui-reading-intro{font-size:.94rem;line-height:1.6;border-block:1px solid var(--bs-border-color);padding:.8rem 0;margin:0 0 1rem}
 .ui-reading-intro[hidden]{display:none!important}
+
+
+/* Supplemental examples from the original field guides. */
+.method-example { margin:1.25rem 0; border-block:1px solid var(--bs-border-color); padding:.75rem 0 }
+.method-example summary { color:var(--bs-link-color); font-weight:600 }
+.method-example[open] summary { margin-bottom:1rem }
+.field-panels { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr)); gap:1rem }
+.field-guide { margin:1.6rem 0; max-width:100% }
+.field-panels svg { display:block; width:100%; max-width:290px; margin:0 auto 1rem }
+.field-panels p { margin-top:.4rem; font-size:.88rem; line-height:1.65 }
+.field-guide figcaption { font-size:.83rem; line-height:1.6; color:var(--bs-secondary-color); margin:.7rem 0; text-align:left }

@@ -60,6 +60,19 @@ toc: true
 | 网络与物理场双重个体化 | 在个人头模型上比较多个摆位 | 物理模型、组织参数、目标和邻区的暴露分布 | 覆盖改变是否带来预设终点的改变？ |
 :::
 
+<details class="method-example">
+<summary>从头皮到网络，有哪几步？</summary>
+
+```{=html}
+<figure class="field-guide"><div class="field-panels"><div><svg viewBox="0 0 244 162" role="img" aria-label="甲 · 两个位置接近"><title>甲 · 两个位置接近</title><path fill="#dce9f4" stroke="#7691ad" stroke-width="2" d="M27 116Q6 70 67 43T197 51Q231 72 216 119Q211 147 152 149L75 146Q36 149 27 116Z"/><path fill="none" stroke="#8ba8c3" stroke-width="2" d="M22 84Q59 52 63 83T109 82T158 84T216 80M41 133Q69 102 90 121T125 119T178 111T205 132M117 31Q129 46 112 60M151 147L148 128"/><path d="M11 85Q33 7 129 16T233 91" fill="none" stroke="#8198ae" stroke-width="4"/><path fill="none" stroke="#287a8a" stroke-dasharray="4 4" stroke-width="2" d="M81 79L172 112L188 72Z"/><g fill="#168678"><circle cx="172" cy="112" r="8"/><circle cx="188" cy="72" r="7"/><circle cx="81" cy="79" r="16"/></g><path d="M75 22V82" stroke="#284776" stroke-dasharray="4 3" stroke-width="2"/><circle cx="75" cy="82" r="6" fill="#dc4a3c" stroke="white" stroke-width="2"/><circle cx="75" cy="22" r="6" fill="#dc4a3c"/><text x="49" y="16" fill="currentColor" font-size="14">F3</text></svg><strong>甲 · 两个位置接近</strong><p>红点是示例投影，绿色是按功能连接选出的候选区。</p></div><div><svg viewBox="0 0 244 162" role="img" aria-label="乙 · 两个位置分开"><title>乙 · 两个位置分开</title><path fill="#dce9f4" stroke="#7691ad" stroke-width="2" d="M27 116Q6 70 67 43T197 51Q231 72 216 119Q211 147 152 149L75 146Q36 149 27 116Z"/><path fill="none" stroke="#8ba8c3" stroke-width="2" d="M22 84Q59 52 63 83T109 82T158 84T216 80M41 133Q69 102 90 121T125 119T178 111T205 132M117 31Q129 46 112 60M151 147L148 128"/><path d="M11 85Q33 7 129 16T233 91" fill="none" stroke="#8198ae" stroke-width="4"/><path fill="none" stroke="#287a8a" stroke-dasharray="4 4" stroke-width="2" d="M132 64L172 112L188 72Z"/><g fill="#168678"><circle cx="172" cy="112" r="8"/><circle cx="188" cy="72" r="7"/><circle cx="132" cy="64" r="16"/></g><path d="M75 22V82" stroke="#284776" stroke-dasharray="4 3" stroke-width="2"/><circle cx="75" cy="82" r="6" fill="#dc4a3c" stroke="white" stroke-width="2"/><circle cx="75" cy="22" r="6" fill="#dc4a3c"/><text x="49" y="16" fill="currentColor" font-size="14">F3</text></svg><strong>乙 · 两个位置分开</strong><p>沿用相同的头皮标记，候选区与投影仍可能相距较远。</p></div></div><figcaption>图 2 · 定位逻辑示意，甲、乙是虚构例子。图中距离、网络边界和连线均不代表实测数据。</figcaption></figure>
+```
+
+[Okamoto 等（2004）](https://pubmed.ncbi.nlm.nih.gov/14741647/)用 17 名健康成人的 MRI，把头皮点位投影到皮层，再映射到标准空间。各点投影位置的标准差平均约 8 mm。这个数概括多个点位的空间差异，不能拿来当作 F3 的固定误差，更不能据此判断某个人的网络归属。[文献记录](../library/record.html?id=paper-667e1538bff19038)
+
+**先看重复性。** [Fox 等（2013）](https://pubmed.ncbi.nlm.nih.gov/23142067/)研究了用静息态功能连接为个体选择背外侧前额叶刺激位置的方法。可以把两次扫描分开，第一次选靶点，第二次检验位置和连接是否稳定。若两次结果差得很远，先检查扫描时长、头动和预处理。
+
+</details>
+
 ## 三个容易混淆的证据层次
 
 ### DLPFC–sgACC 与 SAINT，试验验证了哪个环节？
@@ -88,6 +101,21 @@ toc: true
 [Khan et al., 2026：个体网络引导的工作记忆神经调控](../library/papers/khan-2026-personalized-neuromodulation.qmd)将个体靶点定位、同步 TMS–fMRI 和实时解码结合，比较个体在不同频率下的网络响应。
 
 [摘要笔记](../notes/posts/personalized-neuromodulation.qmd)记录其方法思路与全文研读问题。
+
+这项研究在同一人身上比较 5、10 和 20 Hz，先用解码结果选出候选频率，再在交叉实验中检验工作记忆。摘要报告，只有按个人选出的最佳频率条件出现显著改善。判断两个频率的效果是否有差别，还要看条件间的直接比较。[核对原刊摘要](https://pubmed.ncbi.nlm.nih.gov/42284508/)
+
+<details class="method-example">
+<summary>换成经颅光刺激，哪些步骤可以沿用？</summary>
+
+可以沿用选定目标、独立复测和预先指定行为终点的做法。换设备后，要重新检查光能到达的位置。比如，从 [头皮点位图](tpbm-parameters.qmd#target-panel) 找出使用相同头皮标记的实验，逐项看光斑、波长、入射位置和穿透估算。只记录了头皮点位的研究，无法据此认定照到了同一功能网络。
+
+写方案时，把三个检查分开记录。
+
+1. **定位**　保存头皮测量方法或脑坐标，说明如何选点、如何复测。
+2. **覆盖**　记录设备放置与目标区域的关系，分清模型预测和实测信号。
+3. **效果**　预先写明比较哪两组、测哪个指标、何时测，留一份独立数据验证选择。
+
+</details>
 
 ## 比较维度
 
