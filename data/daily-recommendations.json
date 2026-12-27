@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-27",
+    "identity": "doi:10.1016/j.tjnut.2026.101997",
+    "title": "极早产儿头围较大，脑 MRI 也有差异吗？",
+    "topic": "脑发育与个体差异",
+    "url": "https://ajcn.nutrition.org/article/S0022-3166%2826%2900646-2/fulltext",
+    "texts": [
+      "**来源与设计**　Berger 等发表于 *The Journal of Nutrition*（12 月 24 日上线）。这项观察性研究纳入 134 名胎龄不足 32 周出生的婴儿，在出生约 2 周和经后胎龄 36 周采集母乳样本，并在足月等效年龄评估脑 MRI。\n\n**关键结果**　约 2 周的母乳样本分型未见与新生儿结局相关。36 周样本中，与假单胞菌–葡萄球菌乳样类型相比，混合葡萄球菌类型对应的头围 z 分数高 0.40（95% CI 0.01–0.80），但 MRI 脑容积未见显著差异。\n\n**怎么读**　头围是床旁生长指标，不能替代 MRI 脑容积；二者在这里没有给出同样的结果。这项观察性研究也不能证明母乳菌群分型使婴儿头围增大或改变了脑发育。\n\n原文：[期刊论文](https://ajcn.nutrition.org/article/S0022-3166%2826%2900646-2/fulltext)"
+    ]
+  },
+  {
+    "date": "2026-12-27",
     "title": "Neuroprotection of midbrain dopaminergic cells in MPTP-treated mice after near-infrared light treatment.",
     "identity": "doi:10.1002/cne.22207",
     "texts": [

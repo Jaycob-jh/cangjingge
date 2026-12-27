@@ -11,6 +11,19 @@
   ],
   "entries": [
     {
+      "id": "10.1093/brain/awag455",
+      "date": "2026-12-27",
+      "title": "时间干涉刺激：电场聚焦不等于有效治疗",
+      "titleOriginal": "Temporal interference stimulation: from mechanisms to circuit-based therapeutics",
+      "topics": [
+        "translation"
+      ],
+      "kind": "方向相关 · 综述",
+      "pis": [],
+      "summary": "Demchenko 等的《Brain》综述接受稿于 12 月 23 日上线。电场模型算出的聚焦、人体靶区是否出现生理响应、受控试验中患者是否获益，是三个不同的问题。本文梳理证据，不是一项新试验，也未证明时间干涉能替代植入式深部脑刺激。",
+      "url": "https://academic.oup.com/brain/advance-article-abstract/doi/10.1093/brain/awag455/9280464"
+    },
+    {
       "id": "10.1016/j.biopsych.2026.12.004",
       "date": "2026-12-19",
       "title": "个体化靶点找到了，下一步验证什么？",

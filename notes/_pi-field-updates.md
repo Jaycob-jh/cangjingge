@@ -11,6 +11,16 @@
 <button id="field-reset" type="button">清空筛选</button></div>
 <p id="field-status" role="status"></p></div>
 <div id="field-results">
+<section data-field-day="2026-12-27"><h2><time datetime="2026-12-27">2026-12-27</time></h2>
+<article class="field-card" id="field-acccdf1ef82a01a8" data-topics="translation" data-kind="方向相关 · 综述" data-identity="10.1093/brain/awag455">
+<p class="field-meta">方向相关 · 综述 · 神经调控</p>
+<h3>时间干涉刺激：电场聚焦不等于有效治疗</h3>
+<p class="field-original">Temporal interference stimulation: from mechanisms to circuit-based therapeutics</p>
+
+<p class="field-summary" lang="zh">Demchenko 等的《Brain》综述接受稿于 12 月 23 日上线。电场模型算出的聚焦、人体靶区是否出现生理响应、受控试验中患者是否获益，是三个不同的问题。本文梳理证据，不是一项新试验，也未证明时间干涉能替代植入式深部脑刺激。</p>
+<div class="field-links"><a data-en="Source" href="https://academic.oup.com/brain/advance-article-abstract/doi/10.1093/brain/awag455/9280464" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-25-8e490d5e9273393f" data-en="Daily reading · 2026-12-25">每日解读 · 2026-12-25</a></div>
+</article>
+</section>
 <section data-field-day="2026-12-25"><h2><time datetime="2026-12-25">2026-12-25</time></h2>
 <article class="field-card" id="field-aa18dba4cae2def7" data-topics="translation" data-kind="合作论文 · 原始研究" data-identity="10.1038/s41467-026-80528-2">
 <p class="field-meta">合作论文 · 原始研究 · 神经调控</p>
