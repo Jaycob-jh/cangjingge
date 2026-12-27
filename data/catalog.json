@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "topics": [
     {
       "id": "01",
@@ -224,6 +224,11 @@
     {
       "id": "06.05",
       "name": "统计、复现性与开放方法",
+      "parent": "06"
+    },
+    {
+      "id": "06.06",
+      "name": "光学脑成像与头部光传输",
       "parent": "06"
     },
     {
@@ -1354,7 +1359,12 @@
       "pages": "e0039262026",
       "type": "journalArticle",
       "topics": [
-        "cuilab"
+        "cuilab",
+        "06",
+        "03",
+        "03.01",
+        "05",
+        "05.05"
       ],
       "reading_status": "已编目",
       "id": "paper-fc658a41c571c249",
@@ -1862,7 +1872,10 @@
       "issue": "",
       "pages": "857–863",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.03"
+      ],
       "reading_status": "方法参考",
       "curated_path": "papers/openscholar.html",
       "id": "paper-32c626592bd7842a",
@@ -7074,7 +7087,13 @@
       "issue": "6",
       "pages": "1014-1082",
       "type": "journalArticle",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "01.04",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "id": "paper-f5fd3f7d720f2ac6",
       "pmid": "38489238"
@@ -7854,7 +7873,10 @@
       "pages": "795-805",
       "type": "journalArticle",
       "topics": [
-        "02"
+        "02",
+        "02.01",
+        "02.02",
+        "02.03"
       ],
       "reading_status": "已编目",
       "id": "paper-97c77d60bcf9b8c7",
@@ -10510,7 +10532,8 @@
       "pages": "",
       "type": "journalArticle",
       "topics": [
-        "02"
+        "02",
+        "02.02"
       ],
       "reading_status": "已编目",
       "id": "paper-8a2878f57ea507af"
@@ -14447,7 +14470,11 @@
       "issue": "",
       "pages": "e82823",
       "type": "journalArticle",
-      "topics": [],
+      "topics": [
+        "04",
+        "03",
+        "03.01"
+      ],
       "reading_status": "已编目",
       "id": "paper-612e7af944f22ca9",
       "pmid": "37883173"
@@ -14918,7 +14945,12 @@
       "issue": "",
       "pages": "21(3), e3002014",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "03",
+        "03.01",
+        "04",
+        "04.02"
+      ],
       "reading_status": "已编目",
       "summary": "围绕视觉空间线索、预期性 alpha 活动与干扰信息抑制的关系展开研究，收录于脑振荡和注意控制主题。",
       "curated_path": "papers/zhao-2023-alpha-attention.html",
@@ -15056,7 +15088,9 @@
       "pages": "782-791",
       "type": "journalArticle",
       "topics": [
-        "cuilab"
+        "cuilab",
+        "07",
+        "07.01"
       ],
       "reading_status": "已编目",
       "id": "paper-3f3adb398a1f7273"
@@ -18697,7 +18731,8 @@
       "pages": "",
       "type": "journalArticle",
       "topics": [
-        "02"
+        "02",
+        "02.06"
       ],
       "reading_status": "已编目",
       "id": "paper-1f2752b5a1f03480",
@@ -18912,7 +18947,9 @@
       "pages": "",
       "type": "book",
       "topics": [
-        "02"
+        "02",
+        "02.02",
+        "02.03"
       ],
       "reading_status": "已编目",
       "id": "paper-76d904718e035037"
@@ -23215,7 +23252,13 @@
       "issue": "6",
       "pages": "1211-1225",
       "type": "journalArticle",
-      "topics": [],
+      "topics": [
+        "02",
+        "03",
+        "03.03",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "id": "paper-b67897eb3371e3f7",
       "pmid": "31871276"
@@ -27642,7 +27685,8 @@
       "pages": "S73-S81",
       "type": "journalArticle",
       "topics": [
-        "06"
+        "06",
+        "06.06"
       ],
       "reading_status": "已编目",
       "id": "paper-d3a01b179b70f82b",
@@ -28883,7 +28927,13 @@
       "pages": "1656-1672",
       "type": "journalArticle",
       "topics": [
-        "cuilab"
+        "cuilab",
+        "06",
+        "01",
+        "01.04",
+        "04",
+        "04.04",
+        "06.04"
       ],
       "reading_status": "已编目",
       "id": "paper-877201f388b92b63",
@@ -30108,7 +30158,10 @@
       "issue": "2",
       "pages": "653-673",
       "type": "journalArticle",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "id": "paper-70a79710f940c014",
       "pmid": "26944576"
@@ -30798,7 +30851,8 @@
       "pages": "68-75",
       "type": "journalArticle",
       "topics": [
-        "06"
+        "06",
+        "06.06"
       ],
       "reading_status": "已编目",
       "id": "paper-f34be2b4b1becba0",
@@ -32878,7 +32932,10 @@
       "issue": "",
       "pages": "556-572",
       "type": "journalArticle",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "id": "paper-4bb410c820c76b9f",
       "pmid": "27393418"
@@ -33325,7 +33382,12 @@
       "issue": "20",
       "pages": "5623-5635",
       "type": "journalArticle",
-      "topics": [],
+      "topics": [
+        "04",
+        "04.01",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "id": "paper-35d33d8be6e842cc",
       "pmid": "27194340"
@@ -34264,7 +34326,10 @@
       "type": "journalArticle",
       "topics": [
         "02",
-        "04"
+        "04",
+        "04.02",
+        "06",
+        "06.06"
       ],
       "reading_status": "已编目",
       "id": "paper-5be9d725be4d33fc"
@@ -35829,7 +35894,11 @@
       "pages": "1-14",
       "type": "journal-article",
       "topics": [
-        "06"
+        "06",
+        "05",
+        "05.02",
+        "07",
+        "07.01"
       ],
       "reading_status": "已编目",
       "id": "paper-729e4b878e334d6c",
@@ -36899,7 +36968,9 @@
       "pages": "1-22",
       "type": "bookSection",
       "topics": [
-        "02"
+        "02",
+        "06",
+        "06.06"
       ],
       "reading_status": "已编目",
       "id": "paper-39aaa66dbdf49d80"
@@ -37912,7 +37983,9 @@
       "pages": "",
       "type": "book",
       "topics": [
-        "02"
+        "02",
+        "02.02",
+        "02.03"
       ],
       "aliases": [
         "paper-075acd5a60e00fbf"
@@ -38838,7 +38911,10 @@
       "issue": "",
       "pages": "13",
       "type": "journalArticle",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "id": "paper-116a81405286a1e0",
       "pmid": "21897815"
@@ -39533,7 +39609,10 @@
       "issue": "6",
       "pages": "1310-1320",
       "type": "journalArticle",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "id": "paper-8bde0f57f3167ccf",
       "pmid": "20378467"
@@ -40075,7 +40154,8 @@
       "pages": "5285",
       "type": "journalArticle",
       "topics": [
-        "06"
+        "06",
+        "06.06"
       ],
       "reading_status": "已编目",
       "id": "paper-3f11ffb6f75b2b53",
@@ -40354,7 +40434,10 @@
       "issue": "7192",
       "pages": "233-235",
       "type": "journalArticle",
-      "topics": [],
+      "topics": [
+        "04",
+        "04.01"
+      ],
       "reading_status": "已编目",
       "id": "paper-8a56603b0a276183",
       "pmid": "18385672"
@@ -41855,7 +41938,9 @@
       "pages": "154-61",
       "type": "journalArticle",
       "topics": [
-        "05"
+        "05",
+        "03",
+        "03.01"
       ],
       "reading_status": "已编目",
       "id": "paper-1574f07e2e82a458",
@@ -42233,7 +42318,9 @@
       "pages": "728-39",
       "type": "journalArticle",
       "topics": [
-        "02"
+        "02",
+        "07",
+        "07.01"
       ],
       "reading_status": "已编目",
       "id": "paper-506379ad445bdde4",
@@ -42277,7 +42364,8 @@
       "type": "journalArticle",
       "topics": [
         "02",
-        "06"
+        "06",
+        "06.06"
       ],
       "reading_status": "已编目",
       "id": "paper-b27117809403f214",
@@ -42717,7 +42805,10 @@
       "issue": "1",
       "pages": "13",
       "type": "journalArticle",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "id": "paper-8409fb6ff1aae52d"
     },
@@ -42975,7 +43066,10 @@
       "issue": "6",
       "pages": "e70289",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "42205110"
     },
@@ -43068,7 +43162,12 @@
       "issue": "4",
       "pages": "1543-1554",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "41942645"
     },
@@ -43158,7 +43257,14 @@
       "issue": "",
       "pages": "",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "06",
+        "06.01",
+        "06.04",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "42675135"
     },
@@ -43515,7 +43621,10 @@
       "issue": "6815",
       "pages": "961-962",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.02"
+      ],
       "reading_status": "已编目",
       "pmid": "42691182"
     },
@@ -43533,7 +43642,11 @@
       "issue": "10",
       "pages": "696-707",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.02",
+        "02.05"
+      ],
       "reading_status": "已编目",
       "pmid": "42816826"
     },
@@ -43972,7 +44085,11 @@
       "issue": "5",
       "pages": "464-476",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "41058412"
     },
@@ -44045,7 +44162,14 @@
       "issue": "1",
       "pages": "2943",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "05",
+        "01",
+        "01.04",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "41714617"
     },
@@ -44699,7 +44823,10 @@
       "issue": "2",
       "pages": "025003",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "42038099"
     },
@@ -44852,7 +44979,13 @@
       "issue": "",
       "pages": "",
       "type": "journal-article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.02",
+        "03",
+        "03.01",
+        "03.03"
+      ],
       "reading_status": "已编目",
       "pmid": "43116727"
     },
@@ -45040,7 +45173,10 @@
       "issue": "23",
       "pages": "33504-33512",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.05"
+      ],
       "reading_status": "已编目",
       "pmid": "42326682"
     },
@@ -45059,7 +45195,11 @@
       "issue": "1",
       "pages": "128",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "05",
+        "05.05"
+      ],
       "reading_status": "已编目",
       "pmid": "42250031"
     },
@@ -45137,7 +45277,10 @@
       "issue": "",
       "pages": "1920821",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.05"
+      ],
       "reading_status": "已编目",
       "pmid": "42683018"
     },
@@ -45220,7 +45363,12 @@
       "issue": "15",
       "pages": "2884-2904.e7",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "41923615"
     },
@@ -45313,7 +45461,11 @@
       "issue": "3",
       "pages": "500-504",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "01",
+        "01.01"
+      ],
       "reading_status": "已编目",
       "pmid": "40912944"
     },
@@ -45344,7 +45496,11 @@
       "issue": "44",
       "pages": "eaef7843",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "42950029"
     },
@@ -45448,7 +45604,13 @@
       "issue": "",
       "pages": "113411",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "05",
+        "05.05",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "41807896"
     },
@@ -45810,7 +45972,12 @@
       "issue": "3",
       "pages": "e105322",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.03",
+        "07",
+        "07.03"
+      ],
       "reading_status": "已编目",
       "pmid": "41994801"
     },
@@ -46223,7 +46390,11 @@
       "issue": "",
       "pages": "105561",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "05",
+        "05.05"
+      ],
       "reading_status": "已编目",
       "pmid": "42373001"
     },
@@ -46583,7 +46754,11 @@
       "issue": "2",
       "pages": "267-278",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "01.02"
+      ],
       "reading_status": "已编目",
       "pmid": "41436651"
     },
@@ -46756,7 +46931,14 @@
       "issue": "16",
       "pages": "7505",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.04",
+        "05",
+        "05.04",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "42653501"
     },
@@ -46792,7 +46974,10 @@
       "issue": "2",
       "pages": "384-402",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "41168426"
     },
@@ -46811,7 +46996,13 @@
       "issue": "2",
       "pages": "359-372.e5",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "03",
+        "03.01",
+        "04.01",
+        "04.02"
+      ],
       "reading_status": "已编目",
       "pmid": "41205610"
     },
@@ -47753,7 +47944,14 @@
       "issue": "",
       "pages": "101828",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "42858495"
     },
@@ -47964,7 +48162,11 @@
       "issue": "8078",
       "pages": "1002-1009",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "06",
+        "06.03"
+      ],
       "reading_status": "已编目",
       "pmid": "40604288"
     },
@@ -48002,7 +48204,13 @@
       "issue": "1",
       "pages": "2930",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "01",
+        "01.04",
+        "06.01",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "40133295"
     },
@@ -48033,7 +48241,12 @@
       "issue": "27",
       "pages": "e2502021122",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "01",
+        "01.04",
+        "01.07"
+      ],
       "reading_status": "已编目",
       "pmid": "40587801"
     },
@@ -48364,7 +48577,13 @@
       "issue": "",
       "pages": "IMAG.a.21",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "03",
+        "03.01",
+        "06.01",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "40800817"
     },
@@ -48585,7 +48804,10 @@
       "issue": "4",
       "pages": "115570",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "40220292"
     },
@@ -48871,7 +49093,11 @@
       "issue": "",
       "pages": "imag_a_00474",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.02",
+        "01.04"
+      ],
       "reading_status": "已编目",
       "pmid": "40800910"
     },
@@ -48943,7 +49169,12 @@
       "issue": "1",
       "pages": "6077",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "01",
+        "01.04",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "40603311"
     },
@@ -48992,7 +49223,14 @@
       "issue": "9",
       "pages": "116265",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "40946311"
     },
@@ -49434,7 +49672,12 @@
       "issue": "",
       "pages": "1692573",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "03",
+        "03.01",
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "41393113"
     },
@@ -49479,7 +49722,10 @@
       "issue": "8077",
       "pages": "731-740",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "40670782"
     },
@@ -49651,7 +49897,14 @@
       "issue": "1",
       "pages": "791",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "04.02",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "41390824"
     },
@@ -49694,7 +49947,12 @@
       "issue": "",
       "pages": "imag_a_00426",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "40800744"
     },
@@ -49728,7 +49986,11 @@
       "issue": "1",
       "pages": "3911",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.02",
+        "01.04"
+      ],
       "reading_status": "已编目",
       "pmid": "40280959"
     },
@@ -50393,7 +50655,11 @@
       "issue": "3",
       "pages": "462-488",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "41415680"
     },
@@ -50520,7 +50786,13 @@
       "issue": "1",
       "pages": "43188",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.04",
+        "02.06",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "41345143"
     },
@@ -50565,7 +50837,11 @@
       "issue": "4",
       "pages": "045002",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "06.03"
+      ],
       "reading_status": "已编目",
       "pmid": "41104354"
     },
@@ -50588,7 +50864,10 @@
       "issue": "1",
       "pages": "300",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.03"
+      ],
       "reading_status": "已编目",
       "pmid": "40436998"
     },
@@ -50739,7 +51018,10 @@
       "issue": "3",
       "pages": "158-168",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04"
+      ],
       "reading_status": "已编目",
       "pmid": "39743556"
     },
@@ -50849,7 +51131,10 @@
       "issue": "1",
       "pages": "3398",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "40210909"
     },
@@ -50891,7 +51176,11 @@
       "issue": "6",
       "pages": "541-555",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "07",
+        "07.02"
+      ],
       "reading_status": "已编目",
       "pmid": "39809687"
     },
@@ -51015,7 +51304,10 @@
       "issue": "3",
       "pages": "1206-1217",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "39446549"
     },
@@ -51038,7 +51330,13 @@
       "issue": "15",
       "pages": "2416-2420",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "01",
+        "01.04",
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "40023727"
     },
@@ -51467,7 +51765,10 @@
       "issue": "1",
       "pages": "4-5",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.04"
+      ],
       "reading_status": "已编目",
       "pmid": "38253847"
     },
@@ -51487,7 +51788,12 @@
       "issue": "9",
       "pages": "1736-1742",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "39014074"
     },
@@ -51668,7 +51974,14 @@
       "issue": "8",
       "pages": "1609-1619",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "38858608"
     },
@@ -52118,7 +52431,12 @@
       "issue": "1",
       "pages": "7897",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "04",
+        "04.04"
+      ],
       "reading_status": "已编目",
       "pmid": "39284848"
     },
@@ -52172,7 +52490,12 @@
       "issue": "6",
       "pages": "1122-1130",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "01",
+        "01.05",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "38831210"
     },
@@ -52705,7 +53028,12 @@
       "issue": "45",
       "pages": "eadn1862",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "06",
+        "06.01",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "39504381"
     },
@@ -52725,7 +53053,10 @@
       "issue": "6710",
       "pages": "eadh7814",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "39146415"
     },
@@ -52752,7 +53083,12 @@
       "issue": "1",
       "pages": "19",
       "type": "journal-article",
-      "topics": [],
+      "topics": [
+        "04",
+        "04.01",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -52778,7 +53114,10 @@
       "issue": "4",
       "pages": "537-547",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.04"
+      ],
       "reading_status": "已编目",
       "pmid": "37619783"
     },
@@ -52830,7 +53169,12 @@
       "issue": "1",
       "pages": "437",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.05",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "39448456"
     },
@@ -52869,7 +53213,13 @@
       "issue": "23",
       "pages": "e2318641121",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "03",
+        "03.04",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "38814872"
     },
@@ -53002,7 +53352,12 @@
       "issue": "1",
       "pages": "5954",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "07",
+        "07.02"
+      ],
       "reading_status": "已编目",
       "pmid": "39009591"
     },
@@ -53113,7 +53468,12 @@
       "issue": "1",
       "pages": "7063",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.03",
+        "04",
+        "04.04"
+      ],
       "reading_status": "已编目",
       "pmid": "39152127"
     },
@@ -53179,7 +53539,10 @@
       "issue": "3",
       "pages": "260",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "38534534"
     },
@@ -53215,7 +53578,11 @@
       "issue": "10",
       "pages": "2003-2017",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "39103610"
     },
@@ -53241,7 +53608,14 @@
       "issue": "1",
       "pages": "10380",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.02",
+        "04",
+        "04.02",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "39627197"
     },
@@ -53259,7 +53633,12 @@
       "issue": "5",
       "pages": "988-999",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "04.04",
+        "06",
+        "06.03"
+      ],
       "reading_status": "已编目",
       "pmid": "38499855"
     },
@@ -53295,7 +53674,10 @@
       "issue": "8",
       "pages": "535-552",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "38783147"
     },
@@ -53321,7 +53703,10 @@
       "issue": "11",
       "pages": "2253-2260",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "39284962"
     },
@@ -53789,7 +54174,14 @@
       "issue": "8023",
       "pages": "131-138",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.08",
+        "04",
+        "04.01",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "39020167"
     },
@@ -53905,7 +54297,13 @@
       "issue": "1",
       "pages": "7987",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "07",
+        "07.01",
+        "07.02"
+      ],
       "reading_status": "已编目",
       "pmid": "39284858"
     },
@@ -54166,7 +54564,10 @@
       "issue": "1",
       "pages": "e26531",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "37986643"
     },
@@ -54330,7 +54731,14 @@
       "issue": "11",
       "pages": "2167-2177",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.05",
+        "06",
+        "06.01",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "39284964"
     },
@@ -54714,7 +55122,12 @@
       "issue": "",
       "pages": "115563",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.03",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "37595474"
     },
@@ -54762,7 +55175,10 @@
       "issue": "10",
       "pages": "1189-1193",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.03"
+      ],
       "reading_status": "已编目",
       "pmid": "37866903"
     },
@@ -54945,7 +55361,12 @@
       "issue": "5",
       "pages": "1232-1242",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "37095248"
     },
@@ -55009,7 +55430,13 @@
       "issue": "7960",
       "pages": "351-359",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "01",
+        "01.04",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "37076628"
     },
@@ -55032,7 +55459,12 @@
       "issue": "5",
       "pages": "eabq3851",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "36724223"
     },
@@ -55245,7 +55677,12 @@
       "issue": "10",
       "pages": "e3219",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "06.03",
+        "06.04"
+      ],
       "reading_status": "已编目",
       "pmid": "37587620"
     },
@@ -55264,7 +55701,10 @@
       "issue": "4",
       "pages": "250-262",
       "type": "journal-article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.07"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -55346,7 +55786,12 @@
       "issue": "4",
       "pages": "537-541",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "36894655"
     },
@@ -55673,7 +56118,11 @@
       "issue": "5",
       "pages": "553",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.03",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "37237623"
     },
@@ -55697,7 +56146,10 @@
       "issue": "7956",
       "pages": "259-265",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.03"
+      ],
       "reading_status": "已编目",
       "pmid": "37045921"
     },
@@ -55837,7 +56289,14 @@
       "issue": "12",
       "pages": "5168-5181",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "03",
+        "03.01",
+        "03.02",
+        "05",
+        "05.05"
+      ],
       "reading_status": "已编目",
       "pmid": "37527460"
     },
@@ -55861,7 +56320,10 @@
       "issue": "",
       "pages": "203-207",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "37845462"
     },
@@ -55947,7 +56409,13 @@
       "issue": "1",
       "pages": "49",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "05",
+        "05.05",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "36689023"
     },
@@ -56021,7 +56489,13 @@
       "issue": "11",
       "pages": "1068-1084",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "01.05",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "37716895"
     },
@@ -56081,7 +56555,10 @@
       "issue": "",
       "pages": "45-50",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.05"
+      ],
       "reading_status": "已编目",
       "pmid": "37845438"
     },
@@ -56509,7 +56986,11 @@
       "issue": "8",
       "pages": "763-764",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "01",
+        "01.01"
+      ],
       "reading_status": "已编目",
       "pmid": "37285163"
     },
@@ -56579,7 +57060,10 @@
       "issue": "2",
       "pages": "193-202",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "38107524"
     },
@@ -56673,7 +57157,14 @@
       "issue": "5",
       "pages": "112521",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "37200192"
     },
@@ -56763,7 +57254,10 @@
       "issue": "2",
       "pages": "324-366",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "36536633"
     },
@@ -56851,7 +57345,10 @@
       "issue": "13",
       "pages": "e1376-e1381",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "37336767"
     },
@@ -57207,7 +57704,11 @@
       "issue": "9",
       "pages": "655-666",
       "type": "journal-article",
-      "topics": [],
+      "topics": [
+        "05",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -57252,7 +57753,10 @@
       "issue": "42",
       "pages": "e2219666120",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "37824529"
     },
@@ -57274,7 +57778,12 @@
       "issue": "3",
       "pages": "",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.04",
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "35235912"
     },
@@ -57299,7 +57808,10 @@
       "issue": "",
       "pages": "121612",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "35671577"
     },
@@ -57367,7 +57879,10 @@
       "issue": "20",
       "pages": "6224",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.04"
+      ],
       "reading_status": "已编目",
       "pmid": "36294545"
     },
@@ -57409,7 +57924,12 @@
       "issue": "8",
       "pages": "",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "35810323"
     },
@@ -57461,7 +57981,10 @@
       "issue": "3",
       "pages": "tgac035",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "36196360"
     },
@@ -57487,7 +58010,13 @@
       "issue": "1",
       "pages": "16730",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "05",
+        "05.05",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "36202956"
     },
@@ -57802,7 +58331,10 @@
       "issue": "",
       "pages": "119399",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "35724855"
     },
@@ -57980,7 +58512,14 @@
       "issue": "10",
       "pages": "e0274025",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.04",
+        "06",
+        "06.05",
+        "07",
+        "07.03"
+      ],
       "reading_status": "已编目",
       "pmid": "36201498"
     },
@@ -58068,7 +58607,10 @@
       "issue": "",
       "pages": "24-30",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "34861295"
     },
@@ -58186,7 +58728,11 @@
       "issue": "",
       "pages": "812314",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "01.07"
+      ],
       "reading_status": "已编目",
       "pmid": "36304271"
     },
@@ -58209,7 +58755,14 @@
       "issue": "1",
       "pages": "381-392",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "01",
+        "01.04",
+        "04",
+        "04.01",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "34812936"
     },
@@ -58261,7 +58814,12 @@
       "issue": "1",
       "pages": "14",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.04"
+      ],
       "reading_status": "已编目",
       "pmid": "35739201"
     },
@@ -58296,7 +58854,13 @@
       "issue": "13",
       "pages": "2868-2884",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "01.04",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "34718460"
     },
@@ -58341,7 +58905,12 @@
       "issue": "2",
       "pages": "159-173",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "03",
+        "03.01",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "34991988"
     },
@@ -58430,7 +58999,12 @@
       "issue": "1",
       "pages": "4682",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "35948562"
     },
@@ -58703,7 +59277,13 @@
       "issue": "8",
       "pages": "493-504",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "01.05",
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "35641793"
     },
@@ -58736,7 +59316,10 @@
       "issue": "4",
       "pages": "e202100072",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "35048541"
     },
@@ -58757,7 +59340,13 @@
       "issue": "",
       "pages": "119589",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "01",
+        "01.04",
+        "06.01",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "36030062"
     },
@@ -58970,7 +59559,10 @@
       "issue": "8",
       "pages": "",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "35733242"
     },
@@ -59056,7 +59648,11 @@
       "issue": "7902",
       "pages": "654-660",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.04",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "35296861"
     },
@@ -59179,7 +59775,10 @@
       "issue": "5",
       "pages": "1377-1388",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.04"
+      ],
       "reading_status": "已编目",
       "pmid": "36066188"
     },
@@ -59318,7 +59917,10 @@
       "issue": "6619",
       "pages": "505-510",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04"
+      ],
       "reading_status": "已编目",
       "pmid": "36378968"
     },
@@ -59346,7 +59948,10 @@
       "issue": "7",
       "pages": "1711-1734",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.04"
+      ],
       "reading_status": "已编目",
       "pmid": "35650452"
     },
@@ -59823,7 +60428,12 @@
       "issue": "45",
       "pages": "e2106143118",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "34740969"
     },
@@ -59841,7 +60451,12 @@
       "issue": "6",
       "pages": "e0252036",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "34101747"
     },
@@ -59926,7 +60541,12 @@
       "issue": "",
       "pages": "72-78",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "35369044"
     },
@@ -60035,7 +60655,10 @@
       "issue": "",
       "pages": "101020",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "34653938"
     },
@@ -60082,7 +60705,13 @@
       "issue": "",
       "pages": "118052",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "01.05",
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "33857618"
     },
@@ -60159,7 +60788,11 @@
       "issue": "1",
       "pages": "1429",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "01.07"
+      ],
       "reading_status": "已编目",
       "pmid": "33658486"
     },
@@ -60421,7 +61054,10 @@
       "issue": "6",
       "pages": "1586-1601",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "04.02"
+      ],
       "reading_status": "已编目",
       "pmid": "34881727"
     },
@@ -60679,7 +61315,10 @@
       "issue": "3",
       "pages": "035003",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "34322572"
     },
@@ -60720,7 +61359,10 @@
       "issue": "3",
       "pages": "218-229",
       "type": "journal-article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.03"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -60739,7 +61381,14 @@
       "issue": "",
       "pages": "117784",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.05",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "33503482"
     },
@@ -60782,7 +61431,10 @@
       "issue": "4",
       "pages": "395-402",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "34292132"
     },
@@ -61168,7 +61820,10 @@
       "issue": "44",
       "pages": "e2103104118",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "34716261"
     },
@@ -61212,7 +61867,12 @@
       "issue": "",
       "pages": "359-363",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "33966243"
     },
@@ -61331,7 +61991,14 @@
       "issue": "",
       "pages": "105167",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.03",
+        "06",
+        "06.06",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "34358800"
     },
@@ -61414,7 +62081,14 @@
       "issue": "1",
       "pages": "9451",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "04.02",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "33947919"
     },
@@ -61436,7 +62110,13 @@
       "issue": "7",
       "pages": "110032",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "01.05",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "34788617"
     },
@@ -61453,7 +62133,10 @@
       "issue": "6",
       "pages": "783",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.04"
+      ],
       "reading_status": "已编目",
       "pmid": "34202965"
     },
@@ -61681,7 +62364,11 @@
       "issue": "1",
       "pages": "1417",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "01",
+        "01.04"
+      ],
       "reading_status": "已编目",
       "pmid": "34931033"
     },
@@ -61768,7 +62455,14 @@
       "issue": "",
       "pages": "102856",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "03",
+        "03.01",
+        "06",
+        "06.06",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "34715603"
     },
@@ -61931,7 +62625,14 @@
       "issue": "",
       "pages": "117044",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.02",
+        "03",
+        "03.01",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "32534963"
     },
@@ -62088,7 +62789,12 @@
       "issue": "9",
       "pages": "380-386",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.04",
+        "05",
+        "05.04"
+      ],
       "reading_status": "已编目",
       "pmid": "32925378"
     },
@@ -62138,7 +62844,11 @@
       "issue": "2",
       "pages": "2050001",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "01",
+        "01.07"
+      ],
       "reading_status": "已编目",
       "pmid": "31969078"
     },
@@ -62170,7 +62880,11 @@
       "issue": "7",
       "pages": "677-688",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "32672986"
     },
@@ -62508,7 +63222,10 @@
       "issue": "3",
       "pages": "1521-1530",
       "type": "journal-article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.07"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -62530,7 +63247,12 @@
       "issue": "32",
       "pages": "19556-19565",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.05",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "32694207"
     },
@@ -62598,7 +63320,10 @@
       "issue": "1",
       "pages": "tgaa056",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "33073237"
     },
@@ -62621,7 +63346,12 @@
       "issue": "",
       "pages": "33-38",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "31893391"
     },
@@ -62688,7 +63418,11 @@
       "issue": "4",
       "pages": "742-758.e6",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "01.04"
+      ],
       "reading_status": "已编目",
       "pmid": "31836321"
     },
@@ -62754,7 +63488,13 @@
       "issue": "9",
       "pages": "1810-1818",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "31988059"
     },
@@ -62847,7 +63587,10 @@
       "issue": "",
       "pages": "e9384",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "32596055"
     },
@@ -62941,7 +63684,10 @@
       "issue": "1",
       "pages": "17346",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.07"
+      ],
       "reading_status": "已编目",
       "pmid": "33060617"
     },
@@ -63224,7 +63970,10 @@
       "issue": "1",
       "pages": "28",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.05"
+      ],
       "reading_status": "已编目",
       "pmid": "31952468"
     },
@@ -63531,7 +64280,13 @@
       "issue": "4",
       "pages": "883-895",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "06",
+        "05.01",
+        "05.02",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "31780770"
     },
@@ -63553,7 +64308,14 @@
       "issue": "",
       "pages": "509258",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "01",
+        "01.04",
+        "04",
+        "04.01",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "33192383"
     },
@@ -63624,7 +64386,12 @@
       "issue": "10",
       "pages": "e201900043",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.05",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "31219220"
     },
@@ -63723,7 +64490,10 @@
       "issue": "6",
       "pages": "2253-2266",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.07"
+      ],
       "reading_status": "已编目",
       "pmid": "30239577"
     },
@@ -63753,7 +64523,10 @@
       "issue": "42",
       "pages": "6623-6629",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "31591622"
     },
@@ -63909,7 +64682,13 @@
       "issue": "12",
       "pages": "1000-1009",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "31230463"
     },
@@ -64014,7 +64793,14 @@
       "issue": "6",
       "pages": "1181-1194.e13",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "03",
+        "03.01",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "30744986"
     },
@@ -64060,7 +64846,10 @@
       "issue": "11",
       "pages": "e201900175",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "31291506"
     },
@@ -64119,7 +64908,14 @@
       "issue": "6",
       "pages": "545-552",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.04",
+        "06",
+        "06.06",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "31086342"
     },
@@ -64170,7 +64966,10 @@
       "issue": "",
       "pages": "116137",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "31473352"
     },
@@ -64292,7 +65091,13 @@
       "issue": "3",
       "pages": "e2007032",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "01.04",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "30908490"
     },
@@ -64553,7 +65358,11 @@
       "issue": "10",
       "pages": "779-791",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "01",
+        "01.04"
+      ],
       "reading_status": "已编目",
       "pmid": "31515054"
     },
@@ -64623,7 +65432,11 @@
       "issue": "4",
       "pages": "1977-2005",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "32523321"
     },
@@ -65047,7 +65860,12 @@
       "issue": "",
       "pages": "180063",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "29664465"
     },
@@ -65163,7 +65981,10 @@
       "issue": "9",
       "pages": "3793-3808",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "29770530"
     },
@@ -65310,7 +66131,11 @@
       "issue": "3",
       "pages": "",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "01.07"
+      ],
       "reading_status": "已编目",
       "pmid": "29193146"
     },
@@ -65346,7 +66171,12 @@
       "issue": "Pt A",
       "pages": "68-77",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "06.04",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "28655633"
     },
@@ -65363,7 +66193,12 @@
       "issue": "2",
       "pages": "87-99",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.02",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "30250386"
     },
@@ -65408,7 +66243,12 @@
       "issue": "3",
       "pages": "595-600",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "01",
+        "01.04",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "29282320"
     },
@@ -65429,7 +66269,11 @@
       "issue": "6",
       "pages": "667-675",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "29197107"
     },
@@ -65508,7 +66352,10 @@
       "issue": "",
       "pages": "7609713",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "29796235"
     },
@@ -65660,7 +66507,10 @@
       "issue": "7693",
       "pages": "441-450",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "29469094"
     },
@@ -65752,7 +66602,10 @@
       "issue": "",
       "pages": "331-337",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -65957,7 +66810,10 @@
       "issue": "",
       "pages": "16-22",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "29703560"
     },
@@ -65980,7 +66836,13 @@
       "issue": "4",
       "pages": "e2003993",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "04",
+        "04.04",
+        "06.01",
+        "06.03"
+      ],
       "reading_status": "已编目",
       "pmid": "29624578"
     },
@@ -66024,7 +66886,12 @@
       "issue": "14",
       "pages": "8576-8582",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.03",
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "29902376"
     },
@@ -66231,7 +67098,10 @@
       "issue": "",
       "pages": "2802-2807",
       "type": "proceedings-article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.07"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -66280,7 +67150,12 @@
       "issue": "7",
       "pages": "1687-1695.e4",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "30110625"
     },
@@ -66441,7 +67316,13 @@
       "issue": "3",
       "pages": "136-141",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "02",
+        "02.04",
+        "03",
+        "03.01",
+        "03.05"
+      ],
       "reading_status": "已编目",
       "pmid": "27855264"
     },
@@ -66547,7 +67428,14 @@
       "issue": "",
       "pages": "170181",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "03",
+        "03.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "29257126"
     },
@@ -66597,7 +67485,10 @@
       "issue": "4",
       "pages": "956-966",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.03"
+      ],
       "reading_status": "已编目",
       "pmid": "27076473"
     },
@@ -66616,7 +67507,10 @@
       "issue": "4",
       "pages": "R1-R26",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "28199219"
     },
@@ -66862,7 +67756,10 @@
       "issue": "9",
       "pages": "656-657",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "36659309"
     },
@@ -66940,7 +67837,11 @@
       "issue": "",
       "pages": "1128-1141",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "27720819"
     },
@@ -67092,7 +67993,10 @@
       "issue": "1",
       "pages": "147-152",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "url": "https://pubmed.ncbi.nlm.nih.gov/28337884/"
     },
@@ -67147,7 +68051,12 @@
       "issue": "4",
       "pages": "727-729",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "28817793"
     },
@@ -67335,7 +68244,10 @@
       "issue": "6362",
       "pages": "478-482",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "29074767"
     },
@@ -67353,7 +68265,10 @@
       "issue": "6",
       "pages": "1239-1251",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "29268094"
     },
@@ -67504,7 +68419,12 @@
       "issue": "9",
       "pages": "1250-1255",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "27500407"
     },
@@ -67592,7 +68512,10 @@
       "issue": "9",
       "pages": "R73-87",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.03"
+      ],
       "reading_status": "已编目",
       "pmid": "27510570"
     },
@@ -67660,7 +68583,12 @@
       "issue": "",
       "pages": "32833",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "04.01",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "27713470"
     },
@@ -67952,7 +68880,10 @@
       "issue": "",
       "pages": "160018",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "26978244"
     },
@@ -68233,7 +69164,10 @@
       "issue": "7",
       "pages": "1602-1615",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "25730826"
     },
@@ -68300,7 +69234,10 @@
       "issue": "305",
       "pages": "305ra145",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.05"
+      ],
       "reading_status": "已编目",
       "pmid": "26378245"
     },
@@ -68323,7 +69260,11 @@
       "issue": "5",
       "pages": "378-391",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "06",
+        "06.04"
+      ],
       "reading_status": "已编目",
       "pmid": "26030001"
     },
@@ -68388,7 +69329,10 @@
       "issue": "",
       "pages": "3279-3282",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "26736992"
     },
@@ -68409,7 +69353,10 @@
       "issue": "6",
       "pages": "495-502",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "26041069"
     },
@@ -68456,7 +69403,10 @@
       "issue": "",
       "pages": "8885",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "26648521"
     },
@@ -68499,7 +69449,11 @@
       "issue": "10",
       "pages": "2869-2876",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.02",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "26149919"
     },
@@ -68573,7 +69527,10 @@
       "issue": "2",
       "pages": "25006",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "25706688"
     },
@@ -68778,7 +69735,10 @@
       "issue": "6",
       "pages": "376-387",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "25230245"
     },
@@ -68861,7 +69821,12 @@
       "issue": "",
       "pages": "i7-i8",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "25359846"
     },
@@ -68881,7 +69846,10 @@
       "issue": "12",
       "pages": "2323-2331",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "25055380"
     },
@@ -68964,7 +69932,10 @@
       "issue": "17",
       "pages": "5192-5195",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "25166107"
     },
@@ -69098,7 +70069,11 @@
       "issue": "",
       "pages": "96-110",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.03",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "24239590"
     },
@@ -69142,7 +70117,11 @@
       "issue": "",
       "pages": "140037",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "25977792"
     },
@@ -69162,7 +70141,14 @@
       "issue": "3",
       "pages": "501-513",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "24188367"
     },
@@ -69247,7 +70233,10 @@
       "issue": "",
       "pages": "29-52",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.08"
+      ],
       "reading_status": "已编目",
       "pmid": "24502540"
     },
@@ -69266,7 +70255,13 @@
       "issue": "6",
       "pages": "652-664",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "01.07",
+        "04",
+        "04.02"
+      ],
       "reading_status": "已编目",
       "pmid": "24622818"
     },
@@ -69321,7 +70316,10 @@
       "issue": "9",
       "pages": "723-730",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "27642366"
     },
@@ -69344,7 +70342,10 @@
       "issue": "",
       "pages": "28-50",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "23747285"
     },
@@ -69561,7 +70562,11 @@
       "issue": "11 Suppl 3",
       "pages": "S54-64",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "04.01",
+        "04.02"
+      ],
       "reading_status": "已编目",
       "pmid": "23479546"
     },
@@ -69583,7 +70588,10 @@
       "issue": "",
       "pages": "353-359",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "23852515"
     },
@@ -69642,7 +70650,10 @@
       "issue": "9",
       "pages": "097005",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "24057194"
     },
@@ -69682,7 +70693,10 @@
       "issue": "12",
       "pages": "719-731",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "22729957"
     },
@@ -69749,7 +70763,14 @@
       "issue": "4",
       "pages": "045003",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.04",
+        "06",
+        "06.06",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "23558510"
     },
@@ -69798,7 +70819,12 @@
       "issue": "",
       "pages": "91-105",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "23357075"
     },
@@ -69903,7 +70929,12 @@
       "issue": "12",
       "pages": "e82107",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "24339997"
     },
@@ -70001,7 +71032,10 @@
       "issue": "12",
       "pages": "648-665",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04"
+      ],
       "reading_status": "已编目",
       "pmid": "24210963"
     },
@@ -70123,7 +71157,11 @@
       "issue": "4",
       "pages": "119-132",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "23952206"
     },
@@ -70160,7 +71198,10 @@
       "issue": "11",
       "pages": "1093-1106",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "23109380"
     },
@@ -70275,7 +71316,10 @@
       "issue": "7416",
       "pages": "391-399",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01"
+      ],
       "reading_status": "已编目",
       "pmid": "22996553"
     },
@@ -70456,7 +71500,10 @@
       "issue": "10",
       "pages": "2857-2872",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "22513789"
     },
@@ -70500,7 +71547,10 @@
       "issue": "10",
       "pages": "2550-2566",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "23082295"
     },
@@ -70684,7 +71734,11 @@
       "issue": "11",
       "pages": "2324-2325",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "03",
+        "03.01",
+        "03.02"
+      ],
       "reading_status": "已编目",
       "pmid": "21543253"
     },
@@ -70806,7 +71860,10 @@
       "issue": "2",
       "pages": "455-475",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "20656037"
     },
@@ -70913,7 +71970,10 @@
       "issue": "4",
       "pages": "550-562",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.08"
+      ],
       "reading_status": "已编目",
       "pmid": "20188659"
     },
@@ -70931,7 +71991,10 @@
       "issue": "",
       "pages": "21-37",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "28539759"
     },
@@ -71056,7 +72119,11 @@
       "issue": "1",
       "pages": "112-122",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "03",
+        "03.02",
+        "03.03"
+      ],
       "reading_status": "已编目",
       "pmid": "20114076"
     },
@@ -71073,7 +72140,10 @@
       "issue": "11",
       "pages": "1401-1406",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "05",
+        "05.05"
+      ],
       "reading_status": "已编目",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19928507/"
     },
@@ -71232,7 +72302,10 @@
       "issue": "3",
       "pages": "242-249",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "04.03"
+      ],
       "reading_status": "已编目",
       "pmid": "19564050"
     },
@@ -71290,7 +72363,12 @@
       "issue": "3",
       "pages": "447-457",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "01",
+        "01.01",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "18692144"
     },
@@ -71375,7 +72453,13 @@
       "issue": "10",
       "pages": "4028-4032",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "01.08",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "18322013"
     },
@@ -71414,7 +72498,10 @@
       "issue": "1",
       "pages": "118-127",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "16632515"
     },
@@ -71466,7 +72553,14 @@
       "issue": "33",
       "pages": "13507-13512",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "17679691"
     },
@@ -71532,7 +72626,12 @@
       "issue": "2",
       "pages": "209-225",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "07",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "17964241"
     },
@@ -71554,7 +72653,14 @@
       "issue": "20",
       "pages": "8556-8561",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "04",
+        "04.04",
+        "06",
+        "06.01",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "17483487"
     },
@@ -71597,7 +72703,10 @@
       "issue": "",
       "pages": "616310-616310-11",
       "type": "proceedings-article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -71649,7 +72758,11 @@
       "issue": "10",
       "pages": "3863-3868",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "16537458"
     },
@@ -71845,7 +72958,10 @@
       "issue": "6",
       "pages": "064032",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "16409097"
     },
@@ -71883,7 +72999,10 @@
       "issue": "2",
       "pages": "143-156",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "15020033"
     },
@@ -71901,7 +73020,10 @@
       "issue": "",
       "pages": "3-12",
       "type": "book-chapter",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -71986,7 +73108,10 @@
       "issue": "12",
       "pages": "2753-2765",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "15272686"
     },
@@ -72028,7 +73153,12 @@
       "issue": "",
       "pages": "421-431",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "03",
+        "03.05",
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "14562737"
     },
@@ -72051,7 +73181,10 @@
       "issue": "4",
       "pages": "521-528",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "14570160"
     },
@@ -72070,7 +73203,10 @@
       "issue": "16",
       "pages": "2881-2887",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "12790436"
     },
@@ -72088,7 +73224,10 @@
       "issue": "16",
       "pages": "2915-2922",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "12790440"
     },
@@ -72154,7 +73293,10 @@
       "issue": "4",
       "pages": "1868-1875",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "12498761"
     },
@@ -72175,7 +73317,10 @@
       "issue": "",
       "pages": "295-297",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "12168329"
     },
@@ -72197,7 +73342,10 @@
       "issue": "12",
       "pages": "2059-2073",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "12118601"
     },
@@ -72215,7 +73363,12 @@
       "issue": "",
       "pages": "167-202",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.07",
+        "04",
+        "04.02"
+      ],
       "reading_status": "已编目",
       "pmid": "11283309"
     },
@@ -72233,7 +73386,10 @@
       "issue": "8",
       "pages": "1293-1313",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "11800458"
     },
@@ -72250,7 +73406,10 @@
       "issue": "",
       "pages": "715-754",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "11701529"
     },
@@ -72295,7 +73454,10 @@
       "issue": "2-3",
       "pages": "125-142",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "10677642"
     },
@@ -72350,7 +73512,10 @@
       "issue": "6755",
       "pages": "788-791",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.03"
+      ],
       "reading_status": "已编目",
       "pmid": "10548103"
     },
@@ -72423,7 +73588,10 @@
       "issue": "3",
       "pages": "162-173",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "8812068"
     },
@@ -72460,7 +73628,10 @@
       "issue": "1",
       "pages": "289-300",
       "type": "journal-article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -72534,7 +73705,10 @@
       "issue": "4",
       "pages": "1049-1060",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.05"
+      ],
       "reading_status": "已编目",
       "pmid": "3233245"
     },
@@ -72552,7 +73726,10 @@
       "issue": "4",
       "pages": "459-464",
       "type": "article",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.06"
+      ],
       "reading_status": "已编目",
       "pmid": "3683777"
     },
@@ -72782,7 +73959,13 @@
       "issue": "",
       "pages": "",
       "type": "posted-content",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "01.04",
+        "06",
+        "06.01"
+      ],
       "reading_status": "已编目",
       "pmid": "42079260"
     },
@@ -72990,7 +74173,13 @@
       "issue": "",
       "pages": "",
       "type": "posted-content",
-      "topics": [],
+      "topics": [
+        "04",
+        "01",
+        "01.04",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "40502168"
     },
@@ -73076,7 +74265,11 @@
       "issue": "",
       "pages": "",
       "type": "posted-content",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "01.04"
+      ],
       "reading_status": "已编目",
       "pmid": "40661398"
     },
@@ -73099,7 +74292,10 @@
       "issue": "",
       "pages": "",
       "type": "posted-content",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -73479,7 +74675,12 @@
       "issue": "",
       "pages": "",
       "type": "posted-content",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.01",
+        "02",
+        "02.01"
+      ],
       "reading_status": "已编目",
       "pmid": "40766607"
     },
@@ -73617,7 +74818,13 @@
       "issue": "",
       "pages": "",
       "type": "posted-content",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.02",
+        "01.05",
+        "07",
+        "07.01"
+      ],
       "reading_status": "已编目",
       "pmid": "38915591"
     },
@@ -73725,7 +74932,11 @@
       "issue": "",
       "pages": "",
       "type": "posted-content",
-      "topics": [],
+      "topics": [
+        "01",
+        "01.04",
+        "01.05"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -73809,7 +75020,11 @@
       "issue": "",
       "pages": "",
       "type": "posted-content",
-      "topics": [],
+      "topics": [
+        "07",
+        "07.01",
+        "07.06"
+      ],
       "reading_status": "已编目",
       "pmid": "39005403"
     },
@@ -73871,7 +75086,11 @@
       "issue": "",
       "pages": "",
       "type": "posted-content",
-      "topics": [],
+      "topics": [
+        "06",
+        "06.01",
+        "06.05"
+      ],
       "reading_status": "已编目"
     },
     {
@@ -74558,7 +75777,11 @@
       "type": "journalArticle",
       "topics": [
         "01",
-        "06"
+        "06",
+        "01.04",
+        "05",
+        "05.03",
+        "06.01"
       ],
       "reading_status": "全文已读",
       "url": "https://doi.org/10.1002/ana.26291",
@@ -74663,7 +75886,10 @@
       "type": "journalArticle",
       "topics": [
         "01",
-        "06"
+        "06",
+        "04",
+        "04.02",
+        "06.01"
       ],
       "reading_status": "全文已读",
       "url": "https://doi.org/10.1016/j.neuropsychologia.2009.02.015",
@@ -74722,7 +75948,8 @@
       "type": "journalArticle",
       "topics": [
         "01",
-        "06"
+        "06",
+        "01.04"
       ],
       "reading_status": "全文已读",
       "url": "https://doi.org/10.1371/journal.pone.0124141",
@@ -74838,7 +76065,8 @@
       "type": "journalArticle",
       "topics": [
         "01",
-        "06"
+        "06",
+        "01.04"
       ],
       "reading_status": "摘要已读",
       "url": "https://doi.org/10.1523/jneurosci.4544-08.2008",
@@ -74861,7 +76089,10 @@
       "type": "journalArticle",
       "topics": [
         "01",
-        "06"
+        "06",
+        "04",
+        "04.01",
+        "06.01"
       ],
       "reading_status": "全文已读",
       "url": "https://doi.org/10.7554/elife.00801",

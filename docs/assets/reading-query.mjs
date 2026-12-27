@@ -9,6 +9,7 @@ const concepts = [
  ['tms','经颅磁刺激','transcranial magnetic stimulation'],
  ['tacs','经颅交流电刺激','transcranial alternating current stimulation'],
  ['tdcs','经颅直流电刺激','transcranial direct current stimulation'],
+ ['fnirs','功能近红外光谱','functional near infrared spectroscopy'],
  ['fmri','功能磁共振','functional mri'],
  ['eeg','脑电','脑电图','electroencephalography'],
  ['sleep','睡眠'],['sham','假刺激','假照射'],['duty cycle','占空比'],

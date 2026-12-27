@@ -558,6 +558,7 @@ fMRI 与脑网络|fMRI and brain networks
 课题组负责人|Principal investigator
 神经调控与脑刺激|Neuromodulation and brain stimulation
 脑影像、计算与方法|Neuroimaging and methods
+光学脑成像与头部光传输|Optical neuroimaging and light transport in the head
 睡眠与昼夜节律|Sleep and circadian rhythms
 动物模型与跨物种转化|Animal models and translation
 调控靶点、闭环与个体化|Targets and personalized stimulation

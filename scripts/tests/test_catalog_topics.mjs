@@ -38,3 +38,21 @@ test('filter new public articles across disciplines without extra metadata',()=>
   assert.deepEqual(findArticles(rows,'','经颅磁刺激','02','02.02'),rows);
   assert.deepEqual(findArticles(rows,'','','02','02.04'),[]);
 });
+
+test('optical measurements, stimulation and peripheral light applications stay separate',()=>{
+  for(const title of ['Transcranial near-infrared spectroscopy in the adult brain',
+    'Monte Carlo study of light propagation in a head model','近红外光谱评估脑血氧']){
+    const codes=inferTopics(title);
+    assert.ok(codes.includes('06.06'),title);
+    assert.ok(!codes.includes('02.04'),title);
+  }
+  assert.ok(!inferTopics('Optical properties of human skin').includes('06.06'));
+  assert.ok(inferTopics('Transcranial near-infrared stimulation of the brain').includes('02.04'));
+  const topics=id=>load('assets').records.find(row=>row.id===id).topics;
+  const recording=topics('paper-8b9971c382cdb066');
+  assert.ok(recording.includes('06.06')&&!recording.includes('02.04'));
+  const healthy=topics('paper-c90fb10938962543');
+  assert.ok(healthy.includes('03.01')&&healthy.includes('02.04')&&!healthy.includes('05.04'));
+  const resonance=topics('paper-ee99b7dfac504707');
+  assert.ok(resonance.includes('07.06')&&resonance.includes('02.06'));
+});

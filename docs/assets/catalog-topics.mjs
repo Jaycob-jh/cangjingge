@@ -45,6 +45,7 @@ export const subjectNames = {
   "06.03": ["机器学习、深度学习与神经解码", "Machine learning and neural decoding"],
   "06.04": ["预测、规范模型与个体差异", "Prediction, normative models and individual variation"],
   "06.05": ["统计、复现性与开放方法", "Statistics and reproducibility"],
+  "06.06": ["光学脑成像与头部光传输", "Optical neuroimaging and light transport in the head"],
   "07": ["生命历程、脑状态与转化研究", "Lifespan, brain states and translation"],
   "07.01": ["儿童、青少年与脑发育", "Brain development"],
   "07.02": ["衰老与全生命周期", "Aging and lifespan"],
@@ -65,7 +66,7 @@ const rules = {
   '01.09': /granger causality|effective connectivity|dynamic causal model\w*|有效连接/,
   '02.02': /(?:transcranial |repetitive )+magnetic stimul\w*|[ri]?tms|[ic]tbs|theta burst stimulation|stanford neuromodulation therapy|经颅磁刺激|斯坦福脑刺激/,
   '02.03': /transcranial (?:electrical|electric|alternating|direct|random noise)|t(?:dcs|acs|rns|tis)|temporal interference stimulation|经颅电刺激|时域干涉刺激/,
-  '02.04': /tpbm|transcranial (?:near infrared|infrared|laser|light|photobiomodulation)|经颅(?:近红外|光刺激|光生物)/,
+  '02.04': /tpbm|transcranial (?:near infrared(?! spectroscopy)|infrared|laser|light|photobiomodulation)|经颅(?:近红外|光刺激|光生物)/,
   '02.05': /deep brain stimulation|dbs|tfus|transcranial (?:focused )?ultrasound|vagus nerve stimulation|optogenetic\w*|迷走神经刺激|脑深部刺激|经颅超声|光遗传/,
   '03.01': /eeg|meg|electroencephalogra\w*|magnetoencephalogra\w*|脑电|脑磁/,
   '03.02': /source localization|eeg source|电生理连接|脑电源定位/,
@@ -116,6 +117,9 @@ export function inferTopics(title) {
     if(/cognition|cognitive|认知/.test(s))ids.add('04.05');
   }
   if(/stimulat|脑刺激/.test(s)&&/closed loop|闭环|双靶点|靶向/.test(s))ids.add('02.01');
+  // Head optical measurements and photon transport are distinct from stimulation.
+  const optics=/\b(?:fnirs|nirs|near infrared spectroscopy|diffuse optical tomography|optical properties|light propagation|photon transport|optical imaging)\b|近红外光谱|漫射光学成像|光传输|光学成像/;
+  if(![...ids].some(id=>id.includes('.'))&&optics.test(s)&&/\b(?:brain|cerebral|cortex|cortical|skull|cranial|scalp|prefrontal|head model)\b|脑|颅骨|头部/.test(s))ids.add('06.06');
   if(/neuroimaging|white matter|gray matter|grey matter|optical properties of human heads|photon transport in (?:the |an )?(?:adult |human )?head/.test(s))ids.add('06');
   if(/(?:brain|cortical|intrinsic|functional) (?:network organization|dynamics|networks?|architecture)|functional connectome|脑功能网络/.test(s))ids.add('01.04');
   if(/cognitive|cognition|decision making/.test(s))ids.add('04');
