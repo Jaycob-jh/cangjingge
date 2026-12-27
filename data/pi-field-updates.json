@@ -5,28 +5,8 @@
       "label": "经颅光刺激"
     },
     {
-      "id": "individualized",
-      "label": "个体化脑网络"
-    },
-    {
-      "id": "development",
-      "label": "脑发育与个体差异"
-    },
-    {
-      "id": "gradients",
-      "label": "脑梯度与连接组学"
-    },
-    {
-      "id": "white-matter",
-      "label": "白质功能"
-    },
-    {
-      "id": "methods",
-      "label": "研究方法与可重复性"
-    },
-    {
       "id": "translation",
-      "label": "精准环路与临床转化"
+      "label": "神经调控"
     }
   ],
   "entries": [
@@ -36,9 +16,7 @@
       "title": "个体化靶点找到了，下一步验证什么？",
       "titleOriginal": "Define, Assess, Read Out, Treat (DART): A Staged Framework for Precision Circuit Therapeutics in Psychiatry",
       "topics": [
-        "individualized",
-        "translation",
-        "methods"
+        "translation"
       ],
       "kind": "合作论文 · 综述",
       "pis": [
@@ -52,29 +30,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43186718/"
     },
     {
-      "id": "10.1371/journal.pbio.3004157",
-      "date": "2026-12-15",
-      "title": "髓鞘微结构怎样影响宏观脑功能连接？",
-      "titleOriginal": "White matter myelin shapes macroscale functional connectivity along the sensory-association axis",
-      "topics": [
-        "white-matter",
-        "gradients"
-      ],
-      "kind": "合作论文 · 原始研究",
-      "pis": [
-        "Bratislav Mišić"
-      ],
-      "summary": "用多模态 MRI 构建髓鞘和轴突口径加权的连接组；髓鞘敏感的通信指标与注意和联合网络的 α 频段功能连接关系最突出。群体层面的结构–功能证据，不是直接的白质 BOLD 测量。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43191784/"
-    },
-    {
       "id": "10.1186/s41983-026-01313-y",
       "date": "2026-12-18",
       "title": "抑郁症光刺激：假刺激对照试验合并后有多大把握？",
       "titleOriginal": "Efficacy and safety of transcranial photobiomodulation in major depressive disorder: a systematic review and meta-analysis of randomized controlled trials",
       "topics": [
-        "tpbm",
-        "methods"
+        "tpbm"
       ],
       "kind": "新引用 · 荟萃分析",
       "pis": [
@@ -133,22 +94,6 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13884021/"
     },
     {
-      "id": "10.1038/s41562-026-02581-7",
-      "date": "2026-12-24",
-      "title": "中国人群脑结构参考图：参照人群为什么重要？",
-      "titleOriginal": "Population-specific brain charts reveal differences between Chinese and predominantly white participants from Europe, North America and Oceania",
-      "topics": [
-        "development",
-        "methods"
-      ],
-      "kind": "合作论文 · 原始研究",
-      "pis": [
-        "崔再续（Zaixu Cui）"
-      ],
-      "summary": "中国样本 43,037 人，欧美大洋洲比较样本 56,339 人。独立样本验证支持匹配参照人群，不代表某套标尺对所有人都更好。",
-      "url": "https://www.nature.com/articles/s41562-026-02581-7"
-    },
-    {
       "id": "society:neurosciences-137",
       "date": "2026-12-24",
       "title": "红外光照脑：法国神经科学学会的机制述评",
@@ -169,8 +114,7 @@
       "title": "言语情景记忆：怎样用病灶与刺激证据定位环路？",
       "titleOriginal": "A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites",
       "topics": [
-        "translation",
-        "individualized"
+        "translation"
       ],
       "kind": "合作论文 · 原始研究",
       "pis": [
@@ -179,51 +123,6 @@
       ],
       "summary": "整合 12 个队列、1,247 人，另在外部队列检验。用的是规范连接组，不是每位参与者的个体静息图，也不证明照此选点能改善记忆。",
       "url": "https://www.nature.com/articles/s41467-026-80528-2"
-    },
-    {
-      "id": "10.1038/s41598-026-85095-6",
-      "date": "2026-12-26",
-      "title": "白质 BOLD 的 0.06 Hz 谱峰怎样产生？",
-      "titleOriginal": "A realistic model of resting-state BOLD spectra in white matter",
-      "topics": [
-        "white-matter",
-        "methods"
-      ],
-      "kind": "PI 新作 · 同研究版本合并",
-      "pis": [
-        "John Gore",
-        "丁兆华（Zhaohua Ding）"
-      ],
-      "summary": "模型说明白质血流动力学响应本身如何塑造谱峰，不必假定存在同频神经振荡。此处链接同一研究可访问的公开预印本。",
-      "url": "https://www.researchsquare.com/article/rs-11473671/v1"
-    },
-    {
-      "id": "10.1038/s41467-026-80539-z",
-      "date": "2026-12-26",
-      "title": "看电影时，后扣带网络如何跟上共同的情绪评价？",
-      "titleOriginal": "Posterior cingulate cortex-centered default mode network dynamics encode shared affective appraisal during narrative comprehension",
-      "topics": [
-        "individualized",
-        "development"
-      ],
-      "kind": "方向相关 · 原始研究",
-      "pis": [],
-      "summary": "研究用青少年和成人的两套观影数据考察默认网络动态与共享情绪评价；不同年龄数据的观看情境不同，不能直接解释为年龄效应。",
-      "url": "https://www.nature.com/articles/s41467-026-80539-z"
-    },
-    {
-      "id": "10.1038/s41531-026-01687-z",
-      "date": "2026-12-26",
-      "title": "帕金森症状与脑结构–功能耦合有什么关系？",
-      "titleOriginal": "Associations between brain structure-function coupling and non-motor symptom burdens in Parkinson’s disease",
-      "topics": [
-        "gradients",
-        "translation"
-      ],
-      "kind": "方向相关 · 原始研究",
-      "pis": [],
-      "summary": "比较 196 名帕金森病患者和 60 名对照，未见全局组间差异；部分症状关联在考虑距离后减弱。横断面资料不能说明疾病如何随时间进展。",
-      "url": "https://www.nature.com/articles/s41531-026-01687-z"
     },
     {
       "id": "NCT07992946",
@@ -743,23 +642,6 @@
       "pis": [],
       "summary": "计划纳入60名成人，主动和假刺激两组各治疗6周。设备登记与预印本的 LED 数不同，尚不能判断温感是否匹配；没有疗效结果。",
       "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370813v1"
-    },
-    {
-      "id": "10.1109/tbme.2026.3761602",
-      "date": "2026-12-15",
-      "title": "用白质功能连接区分临床前阿尔茨海默病",
-      "titleOriginal": "Classification of Preclinical Alzheimer's Disease Based on White Matter Functional Connectivity",
-      "topics": [
-        "white-matter",
-        "methods"
-      ],
-      "kind": "合作论文 · 原始研究",
-      "pis": [
-        "丁兆华（Zhaohua Ding）",
-        "John Gore"
-      ],
-      "summary": "12 月 15 日学术快讯收录。IEEE 书目确认丁兆华、John C. Gore 共同署名。较早的 BrainVAE 预印本与这项工作高度相关，但两版结果未逐项核对，不把预印本指标当作正式发表结果或独立复现。",
-      "url": "https://ieeexplore.ieee.org/document/11840069/"
     }
   ]
 }

@@ -1,6 +1,6 @@
 ---
 title: "领域动态"
-subtitle: "查找关注的课题组新作、重要合作与引用进展"
+subtitle: "跟踪光刺激课题组，以及光刺激与神经调控进展"
 toc: false
 ---
 
@@ -48,5 +48,5 @@ toc: false
 [2026 年 11 月至 12 月：经颅光刺激往期导读](issues/2026-12-20-pi-reading-archive.qmd)
 
 ```{=html}
-<script type="module" src="../assets/pi-field-updates.mjs?v=2"></script>
+<script type="module" src="../assets/pi-field-updates.mjs?v=3"></script>
 ```

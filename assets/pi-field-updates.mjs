@@ -5,7 +5,7 @@ const groups = [...document.querySelectorAll('[data-field-day]')];
 const buttons = [...filters.querySelectorAll('[data-topic]')];
 const names = {'':'All topics',tpbm:'Transcranial PBM',individualized:'Individual networks',
   development:'Brain development',gradients:'Gradients & connectomics','white-matter':'White matter',
-  methods:'Methods & reproducibility',translation:'Clinical translation'};
+  methods:'Methods & reproducibility',translation:'Neuromodulation'};
 const terms = {'方向相关':'Related work','往期':'Archive','新引用':'New citation','综述':'Review',
   '合作论文':'Collaboration','原始研究':'Original research','团队相关':'Group update','登记':'Registration',
   '荟萃分析':'Meta-analysis','注册资料引用':'Registry citation','试验方案':'Protocol','合作述评':'Commentary',
@@ -67,7 +67,7 @@ function render(){
 function language(){
   en=document.documentElement.dataset.ui==='en';
   label($('h1.title'),'Field updates');
-  label($('.subtitle'),'New papers, collaborations and citations from research groups');
+  label($('.subtitle'),'Research group updates in photobiomodulation and neuromodulation');
   const intro=$('main > p:first-of-type');
   if(intro?.querySelector('a[href*="daily"]')){
     label(intro.firstChild,'Dates use Beijing time. See the source for publication dates. ');
