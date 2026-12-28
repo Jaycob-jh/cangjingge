@@ -1,6 +1,26 @@
 [
   {
     "date": "2026-12-28",
+    "identity": "doi:10.64898/2026.12.22.775989",
+    "title": "时间干涉刺激：同一头模里，三种指标指向哪里？",
+    "topic": "经颅电刺激",
+    "url": "https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html",
+    "texts": [
+      "**Ruffini 等｜bioRxiv 预印本，2026-12-26**\n\n在单个头模中保持电极和总电流不变，把两对电极的电流配比从 50:50 调到 25:75。左海马各指标最高 10% 的点位中心，按包络调制指标前移约 2.5 mm，按二次差频项不移动，按均方项后移约 4.5 mm。二次差频项的位置不变来自固定方向、线性缩放的假设。\n\n**阅读提示：** 读仿真图时，先看作者用哪个量定义靶点，再比较这个指标在不同头模和配比下的靶区覆盖。\n\n[预印本 DOI](https://doi.org/10.64898/2026.12.22.775989) · [可访问来源](https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html)"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "identity": "doi:10.64898/2026.12.20.774397",
+    "title": "发音脑图谱：把个体定位、皮层脑电和直接刺激对齐",
+    "topic": "个体化脑网络",
+    "url": "https://www.lifescience.net/preprints/36438/a-causal-spatiotemporal-atlas-of-speech-production/",
+    "texts": [
+      "**Ren 等｜bioRxiv 预印本，2026-12-26**\n\n研究用 12 人的高密度静息和任务 fMRI 定位（每人约 387–509 分钟），结合 118 人的 3,802 个皮层脑电电极，以及 13 人、60 个位点的 1,205 次直接电刺激试验。三类数据分别提供空间、时序和干预信息。Evan Gordon 与 Nico Dosenbach 合著。\n\n**阅读提示：** 把网络定位、任务时序和刺激后的改变分开量化，再对照它们是否指向同一功能。\n\n[预印本 DOI](https://doi.org/10.64898/2026.12.20.774397) · [可访问来源](https://www.lifescience.net/preprints/36438/a-causal-spatiotemporal-atlas-of-speech-production/)"
+    ]
+  },
+  {
+    "date": "2026-12-28",
     "identity": "doi:10.1089/neu.2006.0198",
     "title": "low-level laser therapy applied transcranially to mice following traumatic brain injury significantly reduces long-term neurological deficits.",
     "topic": "经颅光刺激",

@@ -17,20 +17,20 @@
   "picks": [
     {
       "date": "2026-12-28",
-      "title": "low-level laser therapy applied transcranially to mice following traumatic brain injury significantly reduces long-term neurological deficits.",
-      "topic": "经颅光刺激",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/17439348/",
-      "finding": "伤后 24 和 48 小时，照光组与假刺激组的神经功能缺损评分差异不显著。",
-      "href": "notes/daily.html?date=2026-12-28#2026-12-28-8d75934b518f73a2"
+      "title": "时间干涉刺激：同一头模里，三种指标指向哪里？",
+      "topic": "经颅电刺激",
+      "source": "https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html",
+      "finding": "在单个头模中保持电极和总电流不变，把两对电极的电流配比从 50:50 调到 25:75",
+      "href": "notes/daily.html?date=2026-12-28#2026-12-28-fbad606f9aab47ae"
     },
     {
-      "date": "2026-12-27",
-      "title": "时间干涉刺激：电场聚焦不等于有效治疗",
-      "original": "Temporal interference stimulation: from mechanisms to circuit-based therapeutics",
+      "date": "2026-12-28",
+      "title": "时间干涉刺激：同一头模里，三种指标指向哪里？",
+      "original": "The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation",
       "topic": "神经调控",
-      "finding": "Demchenko 等的《Brain》综述接受稿于 12 月 23 日上线。电场模型算出的聚焦、人体靶区是否出现生理响应、受控试验中患者是否获益，是三个不同的问题。本文梳理证据，不是一项新试验，也未证明时间干涉能替代植入式深部脑刺激。",
-      "source": "https://academic.oup.com/brain/advance-article-abstract/doi/10.1093/brain/awag455/9280464",
-      "href": "notes/field-updates.html#field-acccdf1ef82a01a8"
+      "finding": "在单个头模中保持电极和总电流不变，把两对电极的电流配比从 50:50 调到 25:75。左海马各指标最高 10% 的点位中心，按包络调制指标前移约 2.5 mm，按二次差频项不移动，按均方项后移约 4.5 mm。二次差频项的位置不变来自固定方向、线性缩放的假设。",
+      "source": "https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html",
+      "href": "notes/field-updates.html#field-3c7d65a18bb7a2e9"
     }
   ]
 }

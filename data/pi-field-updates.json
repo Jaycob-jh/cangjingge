@@ -11,6 +11,19 @@
   ],
   "entries": [
     {
+      "id": "10.64898/2026.12.22.775989",
+      "date": "2026-12-28",
+      "title": "时间干涉刺激：同一头模里，三种指标指向哪里？",
+      "titleOriginal": "The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation",
+      "topics": [
+        "translation"
+      ],
+      "kind": "方向相关 · 仿真预印本",
+      "pis": [],
+      "summary": "在单个头模中保持电极和总电流不变，把两对电极的电流配比从 50:50 调到 25:75。左海马各指标最高 10% 的点位中心，按包络调制指标前移约 2.5 mm，按二次差频项不移动，按均方项后移约 4.5 mm。二次差频项的位置不变来自固定方向、线性缩放的假设。",
+      "url": "https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html"
+    },
+    {
       "id": "10.1093/brain/awag455",
       "date": "2026-12-27",
       "title": "时间干涉刺激：电场聚焦不等于有效治疗",

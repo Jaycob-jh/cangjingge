@@ -11,6 +11,16 @@
 <button id="field-reset" type="button">清空筛选</button></div>
 <p id="field-status" role="status"></p></div>
 <div id="field-results">
+<section data-field-day="2026-12-28"><h2><time datetime="2026-12-28">2026-12-28</time></h2>
+<article class="field-card" id="field-3c7d65a18bb7a2e9" data-topics="translation" data-kind="方向相关 · 仿真预印本" data-identity="10.64898/2026.12.22.775989">
+<p class="field-meta">方向相关 · 仿真预印本 · 神经调控</p>
+<h3>时间干涉刺激：同一头模里，三种指标指向哪里？</h3>
+<p class="field-original">The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation</p>
+
+<p class="field-summary" lang="zh">在单个头模中保持电极和总电流不变，把两对电极的电流配比从 50:50 调到 25:75。左海马各指标最高 10% 的点位中心，按包络调制指标前移约 2.5 mm，按二次差频项不移动，按均方项后移约 4.5 mm。二次差频项的位置不变来自固定方向、线性缩放的假设。</p>
+<div class="field-links"><a data-en="Source" href="https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-28-fbad606f9aab47ae" data-en="Daily reading · 2026-12-28">每日解读 · 2026-12-28</a></div>
+</article>
+</section>
 <section data-field-day="2026-12-27"><h2><time datetime="2026-12-27">2026-12-27</time></h2>
 <article class="field-card" id="field-acccdf1ef82a01a8" data-topics="translation" data-kind="方向相关 · 综述" data-identity="10.1093/brain/awag455">
 <p class="field-meta">方向相关 · 综述 · 神经调控</p>
