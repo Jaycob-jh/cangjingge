@@ -21,6 +21,26 @@
   },
   {
     "date": "2026-12-28",
+    "identity": "doi:10.1038/s41398-026-04615-0",
+    "title": "抑郁发作期，左额下回静息与语言任务读数的关联减弱",
+    "topic": "临床脑影像",
+    "url": "https://www.nature.com/articles/s41398-026-04615-0",
+    "texts": [
+      "**设计**　Jin 等在 *Translational Psychiatry* 发表的研究以 fNIRS 测量左侧额下回。第一阶段横断面比较发作期抑郁、缓解期抑郁与健康对照（46、46、45 人）；第二阶段在扩展的缓解组（102 人）检验与既往发作次数或复发状态的关系。\n\n**结果**　当前发作组的语言流畅性任务响应低于对照（FDR 校正 q＝0.045）；静息低频振幅差异未达校正阈值（q＝0.083）。静息读数与任务响应的组内相关在健康对照为 r＝0.402、当前发作组为 r＝−0.018，两组相关差异 p＝0.041。缓解组的初步复发差异未通过协变量调整或直接比较。\n\n**怎么读**　这里的“耦合”是组内跨参与者关联，不是个体脑区间的实时连接。横断面结果也不能证明同一人缓解后耦合恢复，不能把该指标当作复发预测工具。\n\n原文：[期刊论文](https://www.nature.com/articles/s41398-026-04615-0)"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "identity": "doi:10.1002/hbm.26517",
+    "title": "方法学回顾｜脑功能主梯度比逐边连接更稳定吗？",
+    "topic": "研究方法与可重复性",
+    "url": "https://kclpure.kcl.ac.uk/ws/files/359915508/Test_retest_reliability_and_predictive_utility_of_a_macroscale_principal_functional_connectivity_gradient_Version_of_Record.pdf",
+    "texts": [
+      "**来源与设计**　Knodt 等发表于 *Human Brain Mapping*（2023 年，非当日新发表）。研究用 HCP-YA 与 Dunedin 的重测数据，比较主功能连接梯度与逐边连接的重测信度；也比较仅静息数据与合并静息、去除任务效应后任务数据的通用功能连接。\n\n**结果**　HCP-YA 的 40 分钟静息数据中，360 区域的平均 ICC：主梯度 0.653、未阈值化逐边连接 0.587；但只保留最强 10% 边时，逐边连接平均 ICC 为 0.676，超过静息主梯度。用通用功能连接时，约 15 分钟即可使超过四分之一区域的梯度 ICC 达到 0.60，并非全脑达标。\n\n**怎么读**　梯度是降维后的稳定表征之一，优势依赖对照方法、时长和区域。ICC 测的是跨次扫描相对排名的稳定，不是个体靶点的毫米定位误差，也不直接证明能预测刺激疗效。\n\n原文：[伦敦国王学院开放全文](https://kclpure.kcl.ac.uk/ws/files/359915508/Test_retest_reliability_and_predictive_utility_of_a_macroscale_principal_functional_connectivity_gradient_Version_of_Record.pdf) · [Wiley 期刊页](https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.26517)"
+    ]
+  },
+  {
+    "date": "2026-12-28",
     "identity": "doi:10.1089/neu.2006.0198",
     "title": "low-level laser therapy applied transcranially to mice following traumatic brain injury significantly reduces long-term neurological deficits.",
     "topic": "经颅光刺激",
