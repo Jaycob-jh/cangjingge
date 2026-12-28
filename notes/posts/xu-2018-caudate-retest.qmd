@@ -1,0 +1,16 @@
+---
+title: "轻型脑外伤后，哪些连接会随时间改变？"
+date: 2026-12-28
+doi: "10.3389/fneur.2018.00467"
+categories: [fMRI 脑网络]
+---
+
+**英文题名**　Longitudinal Changes of Caudate-Based Resting State Functional Connectivity in Mild Traumatic Brain Injury.
+
+**阅读范围**　正式版全文，方法、表 2、图 2B 和图 4A，2018-06-19 首发。PMID 29973909。
+
+50 名轻型脑外伤患者在伤后 7 天内和约 1 个月时接受检查，健康对照同期复测。表 2 显示，患者数字符号编码均分从 33.5 升至 40.1，对照从 46.6 升至 48.5。图 4A 显示，患者左侧尾状核背部与腹外侧前额叶的功能连接起初较弱，复测时组间差异不再显著。这项观察研究没有施加光刺激。照光试验也要安排对照组同期复测，才能估计自然恢复和重复测试带来的变化。核对正式版全文、[表 2 和图 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6020789/#F4)（DOI 10.3389/fneur.2018.00467）。
+
+图 2B 中，数字符号编码的组别与时间交互显著（p < 0.05）。图 4A 中，随访时组间差异未达到显著，不能据此判定两组等效。作者在两个时点均未观察到尾状核连接与神经心理测验表现之间的显著线性相关。
+
+[文献记录](../../library/record.html?id=paper-160e198ca04ddab7) · [按问题读](../issues/2026-12-28-tbi-follow-up.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/xu-2018-caudate-retest.qmd)

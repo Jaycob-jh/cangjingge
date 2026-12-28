@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "topics": [
     {
       "id": "01",
@@ -83967,6 +83967,45 @@
       ],
       "reading_status": "全文已读",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7490914/"
+    },
+    {
+      "id": "paper-160e198ca04ddab7",
+      "title": "Longitudinal Changes of Caudate-Based Resting State Functional Connectivity in Mild Traumatic Brain Injury",
+      "authors": [
+        "Xu H",
+        "Wang X",
+        "Chen Z",
+        "Bai G",
+        "Yin B",
+        "Wang S",
+        "Sun C",
+        "Gan S",
+        "Wang Z",
+        "Cao J",
+        "Niu X",
+        "Shao M",
+        "Gu C",
+        "Hu L",
+        "Ye L",
+        "Li D",
+        "Yan Z",
+        "Zhang M",
+        "Bai L"
+      ],
+      "year": 2018,
+      "doi": "10.3389/fneur.2018.00467",
+      "journal": "Frontiers in Neurology",
+      "volume": "9",
+      "issue": "",
+      "pages": "467",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05"
+      ],
+      "reading_status": "全文已读",
+      "pmid": "29973909",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6020789/"
     }
   ]
 }

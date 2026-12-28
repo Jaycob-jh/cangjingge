@@ -1,0 +1,16 @@
+---
+title: "只在伤后两天内评分，会错过什么？"
+date: 2026-12-28
+doi: "10.1089/neu.2006.0198"
+categories: [经颅光刺激]
+---
+
+**英文题名**　low-level laser therapy applied transcranially to mice following traumatic brain injury significantly reduces long-term neurological deficits.
+
+**阅读范围**　正式版摘要，2007 年 4 月刊，未核到精确上线日。PMID 17439348。
+
+24 只脑外伤小鼠分成两种光强组和假刺激组，每组 8 只。伤后 4 小时用 808 nm 激光照射。伤后 24 和 48 小时，照光组与假刺激组的神经功能缺损评分差异不显著。第 5 至 28 天，照光组评分显著更低，提示缺损较轻。若实验只做到第 2 天，就会漏掉后面的差异。仅核对正式版摘要。[DOI 10.1089/neu.2006.0198](https://pubmed.ncbi.nlm.nih.gov/17439348/)
+
+摘要将两种光强合并描述，不能据此给 10 和 20 mW/cm² 排序。第 5 天是文中报告组间差异的时间点，不能据此断言效果从这一天开始。
+
+[文献记录](../../library/record.html?id=paper-8d75934b518f73a2) · [按问题读](../issues/2026-12-28-tbi-follow-up.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/oron-2007-tbi-delayed-score.qmd)

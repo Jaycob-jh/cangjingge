@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">132 篇论文</p>
+<p data-topic-count aria-live="polite">133 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -377,7 +377,7 @@
 <p>2025 · Chen G; Xu Z; Ma H · Journal of translational medicine</p>
 <p class="topic-doi">10.1186/s12967-025-07170-2</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-85ac2fd1813940b6">查看文献详情</a> · <a href="../library/tpbm/chen-2025-tbi-led.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chen-2025-tbi-led">加入对比</a>
+<a href="../library/record.html?id=paper-85ac2fd1813940b6">查看文献详情</a> · <a href="../notes/posts/chen-2025-tbi-maze-timing.html">论文笔记</a> · <a href="../library/tpbm/chen-2025-tbi-led.html">参数与图表</a> · <a href="tpbm-compare.html?selected=chen-2025-tbi-led">加入对比</a>
 </p>
 </article>
 <article id="paper-510793bb5c7da57ce9fd" class="topic-paper">
@@ -1078,6 +1078,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-a2c9a4afc4271a1f">查看文献详情</a>
 </p>
+</article>
+<article id="paper-b6c328ada67bd1e55120" class="topic-paper">
+<h3><a href="https://doi.org/10.1089/neu.2006.0198">low-level laser therapy applied transcranially to mice following traumatic brain injury significantly reduces long-term neurological deficits</a></h3>
+<p>2007 · Oron A; Oron U; Streeter J · Journal of neurotrauma</p>
+<p class="topic-doi">10.1089/neu.2006.0198</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-8d75934b518f73a2">查看文献详情</a> · <a href="../notes/posts/oron-2007-tbi-delayed-score.html">论文笔记</a>
+</p>
+<p>小鼠伤后 4 小时接受 808 nm 照射，比较 10 和 20 mW/cm² 两档。摘要合并报告照光组，无法判断哪档更好。</p>
 </article>
 <article id="paper-223583d16c9c868f7e92" class="topic-paper">
 <h3><a href="https://doi.org/10.1089/pho.2006.24.458">Effects of power densities, continuous and pulse frequencies, and number of sessions of low-level laser therapy on intact rat brain.</a></h3>

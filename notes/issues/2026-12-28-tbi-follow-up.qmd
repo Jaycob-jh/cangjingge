@@ -1,0 +1,21 @@
+---
+title: "脑外伤后照光，前两天看不出差异，还要继续随访吗？"
+date: 2026-12-28
+categories: [安全与临床转化]
+---
+
+值得继续。早期评分可能漏掉较晚出现的变化。反过来，早期血流改善能维持多久，也得靠后续测量回答。
+
+1. [只在伤后两天内评分，会错过什么？](../posts/oron-2007-tbi-delayed-score.qmd)　比较早期与后期的同一量表。
+
+2. [第 17 天迷宫表现更好，能倒推出何时开始改善吗？](../posts/chen-2025-tbi-maze-timing.qmd)　用运动读数核对迷宫解释，区分测试日与起效日。
+
+3. [受伤早期血流回升，能预测远期功能吗？](../posts/bragin-2026-concussion-perfusion.qmd)　把早期灌注和远期行为分开检验。近 30 天未检到合适新文，用近年研究补位。
+
+4. [轻型脑外伤后，哪些连接会随时间改变？](../posts/xu-2018-caudate-retest.qmd)　将患者与对照的变化放在同一时间轴上。
+
+[比较两项脑外伤动物研究](../../research/tpbm-compare.html?selected=chen-2025-tbi-led,ando-2011-pulse-tbi#comparison) · [按疗程看研究](../../research/questions/repeated-clinical.qmd) · [编辑问题页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-28-tbi-follow-up.qmd)
+
+## 对实验设计有什么用
+
+**设计建议**　真刺激组和假刺激组在相同时间点重复测同一项功能，提前选定主要随访时间，再比较两组从基线到随访的变化量。动物实验的第 5 天不能直接当作患者的最佳复测日。

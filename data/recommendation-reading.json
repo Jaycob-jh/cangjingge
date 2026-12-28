@@ -447,5 +447,45 @@
   "2026-12-27|pmid:43222458": {
     "section": "digest",
     "scope": "原推送未注明"
+  },
+  "2026-12-28|doi:10.1089/neu.2006.0198": {
+    "section": "question",
+    "scope": "摘要阅读"
+  },
+  "2026-12-28|doi:10.1186/s12967-025-07170-2": {
+    "section": "question",
+    "scope": "全文阅读",
+    "locator": "图 1A、1L–M，照光时间线与第 17 天 Y 迷宫表现"
+  },
+  "2026-12-28|doi:10.1016/j.acra.2025.12.048": {
+    "section": "question",
+    "scope": "摘要阅读"
+  },
+  "2026-12-28|doi:10.3389/fneur.2018.00467": {
+    "section": "question",
+    "scope": "全文阅读",
+    "locator": "表 2、图 2B 和图 4A，数字符号编码与尾状核连接",
+    "evidence": [
+      {
+        "label": "表 2",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6020789/#T2"
+      },
+      {
+        "label": "图 2",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6020789/#F2"
+      }
+    ]
+  },
+  "2026-12-28|doi:10.1016/j.jclinane.2026.112421": {
+    "section": "digest",
+    "scope": "摘要阅读"
+  },
+  "2026-12-28|doi:10.1016/j.inpsyc.2026.100334": {
+    "section": "digest",
+    "scope": "摘要阅读"
+  },
+  "2026-12-28|doi:10.3390/jfmk11040495": {
+    "section": "digest",
+    "scope": "原推送未注明"
   }
 }

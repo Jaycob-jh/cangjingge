@@ -1,0 +1,16 @@
+---
+title: "第 17 天迷宫表现更好，能倒推出何时开始改善吗？"
+date: 2026-12-28
+doi: "10.1186/s12967-025-07170-2"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Transcranial photobiomodulation promotes traumatic brain injury recovery via modulating glial cell polarization and neuroinflammation: a study of 1064 nm light-emitting diodes.
+
+**阅读范围**　正式版全文，方法和图 1A、1L–M，2025-11-07 首发。PMID 41204266。
+
+小鼠脑外伤后 4 小时开始接受 1064 nm 照光，每天 12 分钟，连续 14 天。图 1L–M 显示，第 17 天照光组比受伤关灯组更常连续进入三个不同的迷宫臂。加上假手术组，三组小鼠的总入臂次数和平均速度均无显著差异。因此，很难单用跑得更快来解释迷宫表现的差异。但只在第 17 天做这项测试，无法判断改善从哪天开始。核对正式版全文和[图 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig1)（DOI 10.1186/s12967-025-07170-2）。
+
+研究者将小鼠随机分到假手术组、受伤关灯组和受伤照光组，每组 12 只。图 1A 展示时间线。图 1L–M 的读数是 Y 迷宫自发交替率。若要估计变化何时出现，可在多个时间点用独立动物重复同一任务，减少熟悉迷宫对结果的影响。
+
+[文献记录](../../library/record.html?id=paper-85ac2fd1813940b6) · [按问题读](../issues/2026-12-28-tbi-follow-up.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/chen-2025-tbi-maze-timing.qmd) · [参数卡](../../library/tpbm/chen-2025-tbi-led.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd)

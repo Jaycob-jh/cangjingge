@@ -1,5 +1,75 @@
 [
   {
+    "date": "2026-12-28",
+    "identity": "doi:10.1089/neu.2006.0198",
+    "title": "low-level laser therapy applied transcranially to mice following traumatic brain injury significantly reduces long-term neurological deficits.",
+    "topic": "经颅光刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17439348/",
+    "texts": [
+      "1. **Oron 等｜奠基研究，2007 年**  \n24 只脑外伤小鼠分成两种光强组和假刺激组，每组 8 只。伤后 4 小时用 808 nm 激光照射。伤后 24 和 48 小时，照光组与假刺激组的神经功能缺损评分差异不显著。第 5 至 28 天，照光组评分显著更低，提示缺损较轻。若实验只做到第 2 天，就会漏掉后面的差异。仅核对正式版摘要。[DOI 10.1089/neu.2006.0198](https://pubmed.ncbi.nlm.nih.gov/17439348/)"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "identity": "doi:10.1186/s12967-025-07170-2",
+    "title": "Transcranial photobiomodulation promotes traumatic brain injury recovery via modulating glial cell polarization and neuroinflammation: a study of 1064 nm light-emitting diodes.",
+    "topic": "经颅光刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig1",
+    "texts": [
+      "2. **Chen 等｜重复照光，2025 年**  \n小鼠脑外伤后 4 小时开始接受 1064 nm 照光，每天 12 分钟，连续 14 天。图 1L–M 显示，第 17 天照光组比受伤关灯组更常连续进入三个不同的迷宫臂。加上假手术组，三组小鼠的总入臂次数和平均速度均无显著差异。因此，很难单用跑得更快来解释迷宫表现的差异。但只在第 17 天做这项测试，无法判断改善从哪天开始。核对正式版全文和[图 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595661/#Fig1)（DOI 10.1186/s12967-025-07170-2）。"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "identity": "doi:10.1016/j.acra.2025.12.048",
+    "title": "Transcranial Photobiomodulation Ameliorates Cerebrovascular and Meningeal Lymphatic Dysfunction after Repetitive Concussion: A Multimodal Optical Study in Mice.",
+    "topic": "经颅光刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41592971/",
+    "texts": [
+      "3. **Bragin 等｜近年原始研究补位，2026 年**  \n近 30 天未检到紧扣本题的新原始研究。研究者将 20 只雄鼠随机分组，在第三次撞击后 4 小时给予 1267 nm 照光或假刺激。与假刺激组相比，照光组的皮层微循环和组织供氧部分恢复，神经功能缺损评分也更低。摘要没有交代这些差异能维持多久。要检验早期血流能否预测后期功能，需对同一只小鼠连续追踪。仅核对正式版摘要。[DOI 10.1016/j.acra.2025.12.048](https://pubmed.ncbi.nlm.nih.gov/41592971/)"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "identity": "doi:10.3389/fneur.2018.00467",
+    "title": "Longitudinal Changes of Caudate-Based Resting State Functional Connectivity in Mild Traumatic Brain Injury.",
+    "topic": "fMRI 脑网络",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6020789/#F4",
+    "texts": [
+      "4. **Xu 等｜人体静息态 fMRI，2018 年**  \n50 名轻型脑外伤患者在伤后 7 天内和约 1 个月时接受检查，健康对照同期复测。表 2 显示，患者数字符号编码均分从 33.5 升至 40.1，对照从 46.6 升至 48.5。图 4A 显示，患者左侧尾状核背部与腹外侧前额叶的功能连接起初较弱，复测时组间差异不再显著。这项观察研究没有施加光刺激。照光试验也要安排对照组同期复测，才能估计自然恢复和重复测试带来的变化。核对正式版全文、[表 2 和图 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6020789/#F4)（DOI 10.3389/fneur.2018.00467）。"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "identity": "doi:10.1016/j.jclinane.2026.112421",
+    "title": "围术期 iTBS 组术后谵妄发生率较低，睡眠质量可能参与其中",
+    "topic": "经颅磁刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242793/",
+    "texts": [
+      "**方法类别**　间歇性 θ 爆发刺激（iTBS）｜随机假刺激对照试验。  \n**来源与日期**　X. Wan 等，*Journal of Clinical Anesthesia*，2026-12-26 在线发表，12-27 入库。  \n**研究设计**　单中心纳入 152 名接受非心脏大手术的老年患者。麻醉诱导前及拔管后 30 分钟，分别对背外侧前额叶施加真或假刺激。患者与结局评估者设盲。  \n**关键结果**　术后 3 天内谵妄发生率为 **6.6% 对 23.7%**（相对风险 0.3，p＝0.007）。真刺激组睡眠质量和疼痛评分也较好，谵妄持续时间及住院时长无显著差异。  \n**为什么值得关注**　探索性中介分析提示，睡眠质量改善可能解释部分组间差异，疼痛减轻也可能有贡献。  \n**对 TLS/tPBM 的可迁移启示**　若检验睡眠是否介导次日认知变化，可按时间顺序记录刺激、夜间睡眠和次日表现，并同步测量疼痛等可能影响睡眠的因素。  \n**证据边界**　仅核实摘要。睡眠和疼痛没有独立随机分配，中介分析仍受未测混杂因素影响。  \n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43242793/)"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "identity": "doi:10.1016/j.inpsyc.2026.100334",
+    "title": "老年抑郁辅助治疗：10 次 HD-tDCS 未显示优于假刺激",
+    "topic": "经颅电刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243437/",
+    "texts": [
+      "**方法类别**　高定义经颅直流电刺激（HD-tDCS）｜双盲随机试验。  \n**来源与日期**　S. K. W. Lee 等，*International Psychogeriatrics*，2026-12-26 在线发表，12-27 入库。  \n**研究设计**　58 名既往治疗反应不佳的老年抑郁患者随机接受左侧背外侧前额叶真或假刺激，两周内完成计划中的 10 次治疗，每次 20 分钟。54 人提供了结局数据。  \n**关键结果**　HAMD-17 抑郁评分的组别与访视时间交互不显著（p＝0.859）。12 周时，真刺激减假刺激的评分变化差为 **0.06 分**（99% CI −4.08 至 4.20）。  \n**为什么值得关注**　研究同时报告疗程结束、4 周和 12 周的结果，并对多个比较进行校正。  \n**对 TLS/tPBM 的可迁移启示**　可预先指定主要随访时间点，按组报告缺失情况，并用敏感性分析检验结论是否依赖缺失数据处理方式。  \n**证据边界**　仅核实摘要。假刺激组有 4 人缺少全部 HAMD 观测，样本量和置信区间仍限制对疗效大小的判断。  \n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43243437/)"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "identity": "doi:10.3390/jfmk11040495",
+    "title": "纤维肌痛患者运动训练中加用 tDCS，额外收益仍不确定",
+    "topic": "经颅电刺激",
+    "url": "https://www.mdpi.com/2411-5142/11/4/495",
+    "texts": [
+      "**方法类别**　tDCS 联合治疗性运动｜系统综述。  \n**来源与日期**　S. E. Martín Pérez 等，*Journal of Functional Morphology and Kinesiology*，2026-11-25 正式发表，12-25 入库｜延迟收录。  \n**研究设计**　纳入 10 项研究、636 人，评估疼痛、运动表现、疲劳、睡眠及不良事件。多数研究采用初级运动皮层阳极刺激。  \n**关键结果**　部分研究报告疼痛、疲劳或睡眠改善，但多项试验未发现真刺激比假刺激带来额外收益。  \n**为什么值得关注**　运动训练本身也可能改变睡眠和疼痛，联合方案的前后变化很难单独归因于刺激。  \n**对 TLS/tPBM 的可迁移启示**　光刺激联合运动时，可让两组接受相同训练，记录实际运动量，再比较真光与假光的增量效果。  \n**证据边界**　各研究的方案与结局差异较大，单项研究的改善幅度不能代表整体效果。  \n原文：[期刊原文](https://www.mdpi.com/2411-5142/11/4/495)"
+    ]
+  },
+  {
     "date": "2026-12-27",
     "identity": "doi:10.1016/j.tjnut.2026.101997",
     "title": "极早产儿头围较大，脑 MRI 也有差异吗？",

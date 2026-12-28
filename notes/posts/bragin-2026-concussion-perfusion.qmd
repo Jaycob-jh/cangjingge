@@ -1,0 +1,16 @@
+---
+title: "受伤早期血流回升，能预测远期功能吗？"
+date: 2026-12-28
+doi: "10.1016/j.acra.2025.12.048"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Transcranial Photobiomodulation Ameliorates Cerebrovascular and Meningeal Lymphatic Dysfunction after Repetitive Concussion: A Multimodal Optical Study in Mice.
+
+**阅读范围**　正式版摘要，2026-01-26 在线，2026 年 5 月刊。PMID 41592971。
+
+近 30 天未检到紧扣本题的新原始研究。研究者将 20 只雄鼠随机分组，在第三次撞击后 4 小时给予 1267 nm 照光或假刺激。与假刺激组相比，照光组的皮层微循环和组织供氧部分恢复，神经功能缺损评分也更低。摘要没有交代这些差异能维持多久。要检验早期血流能否预测后期功能，需对同一只小鼠连续追踪。仅核对正式版摘要。[DOI 10.1016/j.acra.2025.12.048](https://pubmed.ncbi.nlm.nih.gov/41592971/)
+
+三次闭合性撞击间隔 1.5 小时。作者同时测量循环、供氧和神经行为。多个结果同向变化，不能说明其中一个导致了另一个。
+
+[文献记录](../../library/record.html?id=paper-d3f77faea2e4b45f) · [按问题读](../issues/2026-12-28-tbi-follow-up.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/bragin-2026-concussion-perfusion.qmd)

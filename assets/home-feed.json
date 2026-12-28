@@ -1,27 +1,27 @@
 {
   "issues": [
     {
+      "title": "脑外伤后照光，前两天看不出差异，还要继续随访吗？",
+      "date": "2026-12-28",
+      "slug": "2026-12-28-tbi-follow-up"
+    },
+    {
       "title": "帕金森病研究中，照光后脑内指标改善，能说明患者运动也改善了吗？",
       "date": "2026-12-27",
       "slug": "2026-12-27-parkinson-motor-markers"
-    },
-    {
-      "title": "经颅照光后，痛反应减弱能维持多久？",
-      "date": "2026-12-26",
-      "slug": "2026-12-26-analgesic-time-course"
     }
   ],
-  "papers": 2771,
+  "papers": 2772,
   "studies": 153,
   "parameters": 331,
   "picks": [
     {
-      "date": "2026-12-27",
-      "title": "极早产儿头围较大，脑 MRI 也有差异吗？",
-      "topic": "脑发育与个体差异",
-      "source": "https://ajcn.nutrition.org/article/S0022-3166%2826%2900646-2/fulltext",
-      "finding": "关键结果　约 2 周的母乳样本分型未见与新生儿结局相关。",
-      "href": "notes/daily.html?date=2026-12-27#2026-12-27-df268c7d84830f51"
+      "date": "2026-12-28",
+      "title": "low-level laser therapy applied transcranially to mice following traumatic brain injury significantly reduces long-term neurological deficits.",
+      "topic": "经颅光刺激",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/17439348/",
+      "finding": "伤后 24 和 48 小时，照光组与假刺激组的神经功能缺损评分差异不显著。",
+      "href": "notes/daily.html?date=2026-12-28#2026-12-28-8d75934b518f73a2"
     },
     {
       "date": "2026-12-27",
