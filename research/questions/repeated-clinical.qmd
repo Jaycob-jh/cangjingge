@@ -248,6 +248,12 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 
 [研究参数与结果](../../library/tpbm/taylor-2024-concussion.qmd) · [方法 · 评估时点](https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=Assessment%20tools) · [表 4 及表后段落 · 组间比较与多重校正](https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T4)
 
+### Cardoso · 2022：连续照光后在何时测量？
+
+研究者连续照光 58 天后取材，能比较不同年龄大鼠的组织酶活性，无法判断停止照光后差异维持多久。
+
+[研究参数与结果](../../library/tpbm/cardoso-2022-age-cco.qmd) · [Laser Treatment, List of laser parameters, Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2) · [Quantitative Histochemistry of Brain Cytochrome Oxidase](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS3)
+
 ## 做实验时看什么
 
 - 把即时反应、疗程末结果和停用后保持分别设定测量时间。
@@ -297,5 +303,6 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 - [Battesha · 2025：帕金森病 940 nm 多部位照射与常规康复比较](../../library/tpbm/battesha-2025-parkinson-multisite-course.qmd)
 - [Lai · 2025：养老院 660/850 nm 头帽照射六周的单组可行性研究](../../library/tpbm/lai-2025-nursing-home-light-course.qmd)
 - [Taylor · 2024：脑震荡症状持续超过四周，六周照光比模拟发热更有效吗？](../../library/tpbm/taylor-2024-concussion.qmd)
+- [Cardoso · 2022：年轻和老年大鼠的局部氧化酶活性如何随照光变化？](../../library/tpbm/cardoso-2022-age-cco.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

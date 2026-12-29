@@ -83480,6 +83480,184 @@
           "course_plan_id": "taylor-2024-concussion-sham-attendance"
         }
       ]
+    },
+    {
+      "id": "chronic2022-young-off",
+      "paper_id": "35368252",
+      "doi": "10.3389/fnins.2022.818005",
+      "title": "Photobiomodulation of Cytochrome c Oxidase by Chronic Transcranial Laser in Young and Aged Brains.",
+      "author": "Cardoso",
+      "year": "2022",
+      "label": "4 月龄关灯对照 · 7 只",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-young-off"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-young-off"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-young-off"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-young-off"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "方法写明对照组同流程、激光关闭，方案每日一次、连续 58 天。周数由天数除以 7 换算。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-young-off"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "8.28571428571",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "方法写明对照组同流程、激光关闭，方案每日一次、连续 58 天。周数由天数除以 7 换算。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-young-off"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "与同龄照光组操作相同，激光关闭。连续 58 天，不计适应期。未报告逐只完成次数。",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-young-off"
+        }
+      ]
+    },
+    {
+      "id": "chronic2022-aged-off",
+      "paper_id": "35368252",
+      "doi": "10.3389/fnins.2022.818005",
+      "title": "Photobiomodulation of Cytochrome c Oxidase by Chronic Transcranial Laser in Young and Aged Brains.",
+      "author": "Cardoso",
+      "year": "2022",
+      "label": "20 月龄关灯对照 · 6 只",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-aged-off"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Healthy",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-aged-off"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-aged-off"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-aged-off"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "方法写明对照组同流程、激光关闭，方案每日一次、连续 58 天。周数由天数除以 7 换算。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-aged-off"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "8.28571428571",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "方法写明对照组同流程、激光关闭，方案每日一次、连续 58 天。周数由天数除以 7 换算。",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-aged-off"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "与同龄照光组操作相同，激光关闭。连续 58 天，不计适应期。未报告逐只完成次数。",
+          "where": "Laser Treatment，分组段、关灯对照及照射参数表列",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "chronic2022-aged-off"
+        }
+      ]
     }
   ],
   "documents": {
@@ -83981,7 +84159,7 @@
       "identity_source": "original_pmc_article"
     }
   },
-  "updated": "2026-12-10",
+  "updated": "2026-12-29",
   "source_editions": {
     "10.1007/s10103-025-04699-y": [
       "https://www.researchgate.net/profile/Masoud-Mehdizadeh-2/publication/396826645_Transcranial_photobiomodulation_improves_sleep_quality_reduces_daytime_sleepiness_and_modulates_delta_power_in_chronic_insomnia_a_randomized_controlled_trial/links/694bc4c027359023a00fb8dc/Transcranial-photobiomodulation-improves-sleep-quality-reduces-daytime-sleepiness-and-modulates-delta-power-in-chronic-insomnia-a-randomized-controlled-trial.pdf"

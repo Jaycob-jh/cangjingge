@@ -1,0 +1,21 @@
+---
+title: "年龄越大，经颅光刺激的效果越弱吗？"
+date: 2026-12-29
+categories: [认知与睡眠]
+---
+
+看你测什么。同一项人体试验中，年龄越大，照光时的代谢信号变化越大，血氧反应却越小。要判断年龄是否影响刺激效果，得直接比较不同年龄下真、假刺激的差值。
+
+1. [照光时，代谢和血氧会随年龄一起变化吗？](../posts/saucedo-2021-age-cco-oxygenation.qmd)　在同一组人中比较两项生理信号。
+
+2. [全脑平均值会掩盖局部差异吗？](../posts/cardoso-2022-age-regional-cco.qmd)　用全脑和局部读数分别判断年龄与刺激的交互作用。
+
+3. [同一批动物换个任务，年龄差异还在吗？](../posts/garcia-castro-2026-age-behavior.qmd)　把焦虑样行为和空间学习分开分析。近年原始研究补位。
+
+4. [血管反应能解释一部分年龄差异吗？](../posts/liu-2013-vascular-aging-encoding.qmd)　比较血管校正前后的任务激活。
+
+[对比两项研究](../../research/tpbm-compare.html?selected=saucedo-2021-age-cco,cardoso-2022-age-cco#comparison) · [血氧与代谢](../../research/questions/brain-signals.qmd) · [编辑问题页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-29-age-response.qmd)
+
+## 对实验设计有什么用
+
+**设计建议**　按年龄分层随机分组，预先指定一项主要行为指标。分析时保留连续年龄，检验年龄与刺激条件的交互作用。若同时采集 fMRI，分别报告血管校正前后的结果。

@@ -1,0 +1,18 @@
+---
+title: "全脑平均值会掩盖局部差异吗？"
+date: 2026-12-29
+doi: "10.3389/fnins.2022.818005"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Photobiomodulation of Cytochrome c Oxidase by Chronic Transcranial Laser in Young and Aged Brains.
+
+**阅读范围**　正式版全文，表 1、图 1、4 和补充表 1。期刊首发 2022-03-18。PMID 35368252。
+
+研究者给年轻和老年雄鼠照射 810 nm 激光或做关灯对照，连续 58 天。全脑平均 CCO 活性的年龄与刺激交互不显著（p＝0.814）。乳头丘脑束却呈相反方向，年轻鼠照光组均值低于同龄对照，老年鼠则更高（交互 p＝0.040）。研究比较了多个脑区，这条发现值得预先指定脑区再验证。[正式版全文，表 1、图 4 和补充表 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#F4) · [DOI](https://doi.org/10.3389/fnins.2022.818005)
+
+24 只雄性 Wistar 大鼠分成 4 组。4 月龄真刺激 5 只、对照 7 只，20 月龄真刺激、对照各 6 只。每次在头皮 5 处各照 30 秒。研究者在疗程结束后用脑组织切片测 CCO 酶活性，与人体光谱测得的氧化状态含义不同。
+
+[表 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#T1) 的乳头丘脑束（mt）一行按“关灯、照光”排列，年轻鼠为 163.2、139.6，老年鼠为 148.3、197.8，单位为每分钟每克湿组织氧化的细胞色素 c 微摩尔数。补充表 1 中 mt 行的交互项 F(1,20)＝4.870。全脑结果见 Results 的 General Cytochrome c Oxidase Effects 段。不能把某个局部读数直接解释为行为改善。
+
+[文献记录](../../library/record.html?id=paper-8f3d39be0db081e0) · [按问题读](../issues/2026-12-29-age-response.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/cardoso-2022-age-regional-cco.qmd) · [参数卡](../../library/tpbm/cardoso-2022-age-cco.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)

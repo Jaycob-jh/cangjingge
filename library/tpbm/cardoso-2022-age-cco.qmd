@@ -1,0 +1,59 @@
+---
+title: "年轻和老年大鼠的局部氧化酶活性如何随照光变化？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Cardoso · 2022 · 动物研究**
+
+Photobiomodulation of Cytochrome c Oxidase by Chronic Transcranial Laser in Young and Aged Brains.
+
+*Frontiers in Neuroscience* · [DOI: 10.3389/fnins.2022.818005](https://doi.org/10.3389/fnins.2022.818005) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/)
+
+阅读范围：正式版全文、补充表 1。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=cardoso-2022-age-cco){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>24 只雄性 Wistar 大鼠，4 月龄和 20 月龄<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS1" target="_blank" rel="noopener">Animals and Laser Treatment</a></dd></div>
+<div><dt>研究设计</dt><dd>随机分组。4 月龄照光 5 只、对照 7 只，20 月龄照光和对照各 6 只<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2" target="_blank" rel="noopener">Laser Treatment, List of laser parameters, Fig. 1</a></dd></div>
+<div><dt>波长</dt><dd>810 nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2" target="_blank" rel="noopener">Laser Treatment, List of laser parameters, Fig. 1</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续波二极管激光，接触照射<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2" target="_blank" rel="noopener">Laser Treatment, List of laser parameters, Fig. 1</a></dd></div>
+<div><dt>照射位置</dt><dd>头皮 5 点，覆盖额部、两侧顶颞部、前顶部和枕部<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2" target="_blank" rel="noopener">Laser Treatment, List of laser parameters, Fig. 1</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>100 mW，出射口 4.06 W/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2" target="_blank" rel="noopener">Laser Treatment, List of laser parameters, Fig. 1</a></dd></div>
+<div><dt>光斑</dt><dd>0.0246 cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2" target="_blank" rel="noopener">Laser Treatment, List of laser parameters, Fig. 1</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每点 30 秒，单次合计 150 秒<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2" target="_blank" rel="noopener">Laser Treatment, List of laser parameters, Fig. 1</a></dd></div>
+<div><dt>剂量</dt><dd>每点每次 121.8 J/cm²，整次 15 J<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2" target="_blank" rel="noopener">Laser Treatment, List of laser parameters, Fig. 1</a></dd></div>
+<div><dt>对照怎么做</dt><dd>同样固定并关闭激光。非接触测温未见头皮温度差异，未给具体温升<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2" target="_blank" rel="noopener">Laser Treatment, List of laser parameters, Fig. 1</a></dd></div>
+<div><dt>观察指标</dt><dd>脑组织切片 CCO 酶活性<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS3" target="_blank" rel="noopener">Quantitative Histochemistry of Brain Cytochrome Oxidase</a></dd></div>
+<div><dt>测量时间</dt><dd>每日 1 次，连续 58 天，末次后取材<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S2.SS2" target="_blank" rel="noopener">Laser Treatment, List of laser parameters, Fig. 1</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 全脑平均 CCO 活性的年龄与刺激交互不显著（p＝0.814）。（[Results, General Cytochrome c Oxidase Effects](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S3.SS1)）
+- 乳头丘脑束的 CCO 均值按关灯、照光顺序分别为年轻鼠 163.2、139.6，老年鼠 148.3、197.8，单位为 μmol/min/g 湿重。（[Table 1, mt](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#T1)）
+- 乳头丘脑束的年龄与刺激交互 F(1,20)＝4.870，p＝0.040。（[Fig. 4 and Supplementary Table 1, mt](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#F4)）
+
+## 对实验设计有什么用
+
+多个脑区分别检验，局部差异有待复核。组织酶活性不能直接说明认知改善。
+
+## 接着读
+
+- [脑电、血氧和功能连接为什么会给出不同结果？](../../research/questions/brain-signals.qmd)
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="cardoso-2022-age-cco"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

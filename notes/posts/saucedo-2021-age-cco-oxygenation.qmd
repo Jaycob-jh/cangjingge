@@ -1,0 +1,18 @@
+---
+title: "照光时，代谢和血氧会随年龄一起变化吗？"
+date: 2026-12-29
+doi: "10.1016/j.brs.2021.02.011"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Transcranial laser stimulation: Mitochondrial and cerebrovascular effects in younger and older healthy adults.
+
+**阅读范围**　正式版全文，表 1、2、4，图 1、3、5 和统计方法。期刊首发 2021-02-23。PMID 33636401。
+
+68 名健康成人随机接受右前额叶 1064 nm 激光或假刺激，51 人进入分析。图 5 显示，45 岁及以上组照光时，氧化型细胞色素 c 氧化酶（CCO）信号升幅高于假刺激组，但氧合血红蛋白的组间差异不显著。只测血氧，可能漏掉代谢反应。[正式版全文，图 5、表 4](https://doi.org/10.1016/j.brs.2021.02.011)
+
+表 1、2 显示，17 人因设备问题或运动伪迹被排除，各通道还按时间点剔除了离群值。真刺激分 8 段，每段 1 分钟，段间关光 5 秒采集宽带近红外光谱。假刺激仅在首分钟出光 5 秒（图 1、3）。
+
+图 5A、B 中，右前额叶 CCO 的差异主要出现在照光第 2 至 7 分钟。表 4A 分别分析真刺激组内各项信号与年龄的关系，CCO 斜率为正（p＝0.001），氧合血红蛋白斜率为负（p＝0.022）。正文与表中后者的系数不一致，这里只读方向。分组回归还不能说明两组斜率的差异显著。研究没有用这两项信号直接检验认知收益。
+
+[文献记录](../../library/record.html?id=paper-fab42d9d67ad2cbe) · [按问题读](../issues/2026-12-29-age-response.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/saucedo-2021-age-cco-oxygenation.qmd) · [参数卡](../../library/tpbm/saucedo-2021-age-cco.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)

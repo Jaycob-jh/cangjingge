@@ -1,0 +1,16 @@
+---
+title: "血管反应能解释一部分年龄差异吗？"
+date: 2026-12-29
+doi: "10.1016/j.neuroimage.2013.04.053"
+categories: [fMRI 脑网络]
+---
+
+**英文题名**　Age-related differences in memory-encoding fMRI responses after accounting for decline in vascular reactivity.
+
+**阅读范围**　公开作者接受稿全文，方法、图 4–5 和讨论。期刊首发 2013-04-25。PMID 23624491。
+
+130 名 20 至 89 岁的健康成人观看场景照片，另做二氧化碳吸入测试来测量脑血管反应性。图 5 显示，校正前，视觉皮层和内侧颞叶的活动信号随年龄下降，校正后这一趋势消失。这项研究没有照光，但提示我们，比较不同年龄的脑成像结果时，要考虑血管反应的差异。[公开作者稿全文，图 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC3694392/#F5) · [DOI](https://doi.org/10.1016/j.neuroimage.2013.04.053)
+
+图 4C 中，80 多岁组的初级视觉皮层和内侧颞叶血管反应性比 20 多岁组分别低 29% 和 21%。图 5A–D 中，校正后这两处的下降趋势消失，右额下回随年龄升高的趋势仍在，左额下回也出现升高趋势。该研究横断面比较了不同年龄的参与者，不能用来估算同一个人的衰老速度。
+
+[文献记录](../../library/record.html?id=paper-aa7aae8f295a6e63) · [按问题读](../issues/2026-12-29-age-response.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/liu-2013-vascular-aging-encoding.qmd)

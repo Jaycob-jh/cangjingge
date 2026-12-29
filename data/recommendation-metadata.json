@@ -665,5 +665,28 @@
     "title_en": "Test–retest reliability and predictive utility of a macroscale principal functional connectivity gradient",
     "doi": "10.1002/hbm.26517",
     "pmid": "37851700"
+  },
+  "doi:10.3389/fnhum.2026.2013212": {
+    "title_en": "Transcutaneous auricular vagus nerve stimulation enhances the response to subsequent intermittent theta burst stimulation. ",
+    "pmid": "43246781"
+  },
+  "doi:10.3389/fnhum.2026.2027060": {
+    "title_en": "Effects of theta- and gamma-frequency tACS over right frontal and parietal regions on verbal and spatial working memory. ",
+    "pmid": "43246257"
+  },
+  "doi:10.1155/da/3647472": {
+    "title_en": "Effects of Transcranial Direct Current Stimulation on Anxiety Symptoms and Neurophysiological Markers: A Randomized Controlled Trial"
+  },
+  "doi:10.1017/s0033291726106825": {
+    "title_en": "Comparative efficacy of antidepressants, noninvasive brain stimulation, and their combination for major depressive disorder in young people: A network meta-analysis of randomized controlled trials",
+    "pmid": "43244833"
+  },
+  "doi:10.1002/pmrj.70249": {
+    "title_en": "Transcranial direct current stimulation in patients with disorders of consciousness: A meta-analysis",
+    "pmid": "43244514"
+  },
+  "doi:10.3389/fpsyt.2026.1931768": {
+    "title_en": "Repetitive transcranial magnetic stimulation for sustaining the antidepressant effects of sleep deprivation and preventing symptom rebound in depression: a systematic review and preliminary meta-analysis. ",
+    "pmid": "43247041"
   }
 }

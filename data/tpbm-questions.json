@@ -227,7 +227,8 @@
       "shirokov-2025-gbm-course",
       "mccarthy-2010-parietal-course",
       "ilic-2006-rat-safety-course",
-      "taylor-2024-concussion"
+      "taylor-2024-concussion",
+      "saucedo-2021-age-cco"
     ],
     "evidence": [
       {
@@ -421,6 +422,14 @@
           "control",
           "result"
         ]
+      },
+      {
+        "study": "saucedo-2021-age-cco",
+        "heading": "起初有热感，后续温度也相同吗？",
+        "text": "假刺激只在首分钟出光 5 秒。这样可以模拟开始时的温热感，无法证明整个观察期内温度匹配。",
+        "sources": [
+          "control"
+        ]
       }
     ],
     "takeaways": [
@@ -466,7 +475,9 @@
       "shahdadian-2024-physiology-direction",
       "trofimov-2025-eye-tracking",
       "uozumi-2010-local-perfusion",
-      "hu-2023-nback"
+      "hu-2023-nback",
+      "saucedo-2021-age-cco",
+      "cardoso-2022-age-cco"
     ],
     "evidence": [
       {
@@ -686,6 +697,25 @@
         "sources": [
           "r",
           "l"
+        ]
+      },
+      {
+        "study": "saucedo-2021-age-cco",
+        "heading": "年龄和两种信号的关系方向不同",
+        "text": "在真刺激组，年龄越大，氧化型 CCO 的变化越大，氧合血红蛋白的变化越小。需要直接比较真、假刺激两组的年龄斜率。",
+        "sources": [
+          "age",
+          "slope"
+        ]
+      },
+      {
+        "study": "cardoso-2022-age-cco",
+        "heading": "全脑与局部的年龄差异",
+        "text": "全脑平均值的交互检验未达显著，乳头丘脑束则出现年龄相关的反向变化。应预先指定要比较的脑区。",
+        "sources": [
+          "globalmean",
+          "mt",
+          "interaction"
         ]
       }
     ],
@@ -1062,7 +1092,8 @@
       "pinto-2023-spasticity-rehab-course",
       "battesha-2025-parkinson-multisite-course",
       "lai-2025-nursing-home-light-course",
-      "taylor-2024-concussion"
+      "taylor-2024-concussion",
+      "cardoso-2022-age-cco"
     ],
     "evidence": [
       {
@@ -1414,6 +1445,15 @@
         "sources": [
           "timing",
           "result"
+        ]
+      },
+      {
+        "study": "cardoso-2022-age-cco",
+        "heading": "连续照光后在何时测量？",
+        "text": "研究者连续照光 58 天后取材，能比较不同年龄大鼠的组织酶活性，无法判断停止照光后差异维持多久。",
+        "sources": [
+          "laser",
+          "timing"
         ]
       }
     ],

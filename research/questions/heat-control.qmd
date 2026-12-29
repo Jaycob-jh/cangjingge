@@ -146,6 +146,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/taylor-2024-concussion.qmd) · [表 1 下方 · 假刺激装置](https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#:~:text=The%20MedX%20Health%20console%20placebo%20units) · [表 4 及表后段落 · 组间比较与多重校正](https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial#T4)
 
+### Saucedo · 2021：起初有热感，后续温度也相同吗？
+
+假刺激只在首分钟出光 5 秒。这样可以模拟开始时的温热感，无法证明整个观察期内温度匹配。
+
+[研究参数与结果](../../library/tpbm/saucedo-2021-age-cco.qmd) · [Fig. 1, Brain stimulation](https://doi.org/10.1016/j.brs.2021.02.011)
+
 ## 做实验时看什么
 
 - 记录温度随时间的变化、测点与测量精度，不只报刺激前后各一个温度。
@@ -178,5 +184,6 @@ toc: true
 - [McCarthy · 2010：双侧顶区 808 nm 照射一次或三次后的大鼠长期组织学](../../library/tpbm/mccarthy-2010-parietal-course.qmd)
 - [Ilic · 2006：完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较](../../library/tpbm/ilic-2006-rat-safety-course.qmd)
 - [Taylor · 2024：脑震荡症状持续超过四周，六周照光比模拟发热更有效吗？](../../library/tpbm/taylor-2024-concussion.qmd)
+- [Saucedo · 2021：年龄与前额叶代谢、血氧反应的关系](../../library/tpbm/saucedo-2021-age-cco.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

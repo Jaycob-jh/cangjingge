@@ -340,6 +340,7 @@ route("humanlab","diffusion","扩散 MRI","Diffusion MRI","diffusion",[
   ["bibb-2025","task_diffusion","task_diffusion"],
 ]);
 route("humanlab","nir","脑血氧与代谢光谱","Optical hemodynamics and metabolism","NIRS",[
+  ["saucedo-2021-age-cco","age","age","slope"],
   ["tian-2016","r","r"],
   ["wang-2017-heat","r","r"],
   ["holmes-2019","r2","r2"],
@@ -432,6 +433,7 @@ route("lab","tissue","组织损伤与神经元标记","Tissue injury and neurona
   ["ilic-2006-rat-safety-course","r","r"],
 ]);
 route("lab","metabolism","代谢、激素与信号通路","Metabolism and signaling","metabolism",[
+  ["cardoso-2022-age-cco","globalmean","globalmean","mt","interaction"],
   ["jung-2026","mechanism","mechanism"],
   ["arias-2026-theta-gamma-rats","r","r"],
   ["meynaghizadeh-2019-stress-mb","h","h"],
@@ -573,9 +575,11 @@ export function taskSource(cards,task,paper){
 
 // Some cards describe multiple cohorts or independent experiments. Do not
 // transfer a task across cases, calibration runs, species or measurement arms.
-// Two originally arm-only papers now have study cards. Keep their reviewed
+// Some originally arm-only papers now have study cards. Keep their reviewed
 // group restrictions and count each paper once in the task selector.
 const promoted=new Map([
+ ['33636401','saucedo-2021-age-cco'],
+ ['35368252','cardoso-2022-age-cco'],
  ['37109183','mcgee-2023-parkinson-motor'],
  ['37917308','mohammed-2023-open-field']
 ]);

@@ -1,5 +1,105 @@
 [
   {
+    "date": "2026-12-29",
+    "identity": "doi:10.1016/j.brs.2021.02.011",
+    "title": "Transcranial laser stimulation: Mitochondrial and cerebrovascular effects in younger and older healthy adults.",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1016/j.brs.2021.02.011",
+    "texts": [
+      "1. **Saucedo 等｜代谢和血氧，2021 年**\n68 名健康成人随机接受右前额叶 1064 nm 激光或假刺激，51 人进入分析。图 5 显示，45 岁及以上组照光时，氧化型细胞色素 c 氧化酶（CCO）信号升幅高于假刺激组，但氧合血红蛋白的组间差异不显著。只测血氧，可能漏掉代谢反应。[正式版全文，图 5、表 4](https://doi.org/10.1016/j.brs.2021.02.011)"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "identity": "doi:10.3389/fnins.2022.818005",
+    "title": "Photobiomodulation of Cytochrome c Oxidase by Chronic Transcranial Laser in Young and Aged Brains.",
+    "topic": "经颅光刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#F4",
+    "texts": [
+      "2. **Cardoso 等｜全脑和局部，2022 年**\n研究者给年轻和老年雄鼠照射 810 nm 激光或做关灯对照，连续 58 天。全脑平均 CCO 活性的年龄与刺激交互不显著（p＝0.814）。乳头丘脑束却呈相反方向，年轻鼠照光组均值低于同龄对照，老年鼠则更高（交互 p＝0.040）。研究比较了多个脑区，这条发现值得预先指定脑区再验证。[正式版全文，表 1、图 4 和补充表 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#F4) · [DOI](https://doi.org/10.3389/fnins.2022.818005)"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "identity": "doi:10.1016/j.physbeh.2026.115293",
+    "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats.",
+    "topic": "经颅光刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41763463/",
+    "texts": [
+      "3. **García-Castro 等｜行为任务，2026 年补位**\n近 30 天未找到紧扣本题且未讲过的新研究。40 只 10 月龄或 18 月龄雌鼠接受 12 天照光或假刺激。两个年龄组的焦虑样行为都减少，水迷宫学习和记忆改善主要见于 10 月龄组。摘要未给出年龄与刺激的交互检验，不能据此认定老年鼠获益更少。[仅核对正式版摘要，PMID 41763463](https://pubmed.ncbi.nlm.nih.gov/41763463/)"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "identity": "doi:10.1016/j.neuroimage.2013.04.053",
+    "title": "Age-related differences in memory-encoding fMRI responses after accounting for decline in vascular reactivity.",
+    "topic": "fMRI 脑网络",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3694392/#F5",
+    "texts": [
+      "4. **Liu 等｜任务 fMRI，2013 年**\n130 名 20 至 89 岁的健康成人观看场景照片，另做二氧化碳吸入测试来测量脑血管反应性。图 5 显示，校正前，视觉皮层和内侧颞叶的活动信号随年龄下降，校正后这一趋势消失。这项研究没有照光，但提示我们，比较不同年龄的脑成像结果时，要考虑血管反应的差异。[公开作者稿全文，图 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC3694392/#F5) · [DOI](https://doi.org/10.1016/j.neuroimage.2013.04.053)"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "identity": "doi:10.3389/fnhum.2026.2013212",
+    "title": "耳迷走神经预刺激增强后续 iTBS 的运动诱发反应",
+    "topic": "精准神经调控",
+    "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.2013212/full",
+    "texts": [
+      "**方法类别**　经皮耳迷走神经刺激（taVNS）与间歇性 θ 爆发刺激（iTBS）。  \n**来源与日期**　M. H. Sundman 等，*Frontiers in Human Neuroscience*，2026-12-11 正式发表，12-29 入库｜延迟收录。  \n**研究设计**　34 名健康青年随机交叉接受真或假 taVNS，随后均接受运动皮层 iTBS。主要终点为 iTBS 后与紧邻刺激前的运动诱发电位（MEP）幅度之比。  \n**关键结果**　真预刺激后的平均比值为 **1.40**，假预刺激后为 **1.09**（p＝0.010，Cohen’s d＝0.47）。预刺激本身未显著改变基线 MEP、静息运动阈值或心率变异性指标。  \n**为什么值得关注**　预刺激对基线的影响与对后续刺激反应的影响可以分别检验。  \n**对 TLS/tPBM 的可迁移启示**　若用光刺激预处理，可在照射前、照射后及后续任务或刺激后分别测量，检验光照是否改变后续反应。  \n**证据边界**　结果限于健康青年的运动皮层生理反应，尚未验证临床获益。  \n原文：[期刊原文](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.2013212/full)"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "identity": "doi:10.3389/fnhum.2026.2027060",
+    "title": "右侧额顶 tACS 改善工作记忆辨别力，6 Hz 与 40 Hz 未见显著差异",
+    "topic": "精准神经调控",
+    "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.2027060/full",
+    "texts": [
+      "**方法类别**　额顶经颅交流电刺激（tACS）与工作记忆。  \n**来源与日期**　S. Sun 等，*Frontiers in Human Neuroscience*，2026-12-11 正式发表，12-29 入库｜延迟收录。  \n**研究设计**　30 名健康成人参加单盲随机交叉试验，接受 6 Hz、40 Hz 或假刺激。刺激前后完成言语和空间 3-back 任务，主要指标为辨别力 d′。  \n**关键结果**　相对假刺激，两种频率的 d′ 增幅分别多约 **0.4 和 0.5**。两种频率间差异不显著，反应时和任务类型也未显示可靠的条件差异。  \n**为什么值得关注**　只有 40 Hz 在空间任务的探索性分析中优于假刺激，但频率间直接比较未支持空间任务存在特异优势。  \n**对 TLS/tPBM 的可迁移启示**　比较脉冲频率时，预先指定频率间直接对比及频率与任务类型的交互检验。  \n**证据边界**　单通道电极布局无法独立控制额区和顶区电流，交叉访视也未完全排除前次刺激的残留效应。  \n原文：[期刊原文](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.2027060/full)"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "identity": "doi:10.1155/da/3647472",
+    "title": "居家 tDCS 改变部分 EEG 和心率变异性指标，焦虑症状未优于假刺激",
+    "topic": "经颅电刺激",
+    "url": "https://doi.org/10.1155/da/3647472",
+    "texts": [
+      "**方法类别**　居家经颅直流电刺激（tDCS）与 EEG｜双盲随机试验。  \n**来源与日期**　Flávia de Moraes 等，*Depression and Anxiety*，2026-12-28 在线发表。  \n**研究设计**　60 名 GAD-7 评分至少 10 分的成人随机接受真或假刺激。4 周共 20 次，其中 18 次在家远程监督下完成。主要终点为 GAD-7 评分变化。  \n**关键结果**　两组焦虑评分均下降，组别与时间交互不显著。真刺激组部分心率变异性指标下降，EEG 各频段功率高于假刺激组。  \n**为什么值得关注**　生理指标出现组间差异时，临床主要终点仍可能没有相应改善。  \n**对 TLS/tPBM 的可迁移启示**　居家试验可预先区分症状终点与探索性 EEG 指标，并记录每次实际使用情况。  \n**证据边界**　仅核实出版社提交至 Crossref 的摘要。探索性指标尚不足以指导个体化治疗。  \n原文：[期刊原文](https://doi.org/10.1155/da/3647472)"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "identity": "doi:10.1017/s0033291726106825",
+    "title": "青少年抑郁网络荟萃分析：联合脑刺激与抗抑郁药优于单药",
+    "topic": "非侵入式脑刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244833/",
+    "texts": [
+      "**方法类别**　NIBS 联合药物｜随机试验网络荟萃分析。  \n**来源与日期**　L. Wang 等，*Psychological Medicine*，2026-12-28 在线发表，12-29 入库。  \n**研究设计**　纳入 36 篇报告、7,783 人。主要分析网络包含 27 个分析单元、6,508 人，比较药物、NIBS、联合治疗及对照。  \n**关键结果**　联合治疗较单药的抑郁症状评分更低，标准化均差为 **−1.08**（95% CI −1.33 至 −0.82）。单独 NIBS 与对照的差异不显著。  \n**为什么值得关注**　联合治疗与对照之间的效应估计完全来自间接比较，解读时需区分证据来源。  \n**对 TLS/tPBM 的可迁移启示**　评估光刺激的附加收益时，可固定基础治疗，直接比较真光与假光。  \n**证据边界**　仅核实摘要。研究按整体治疗方案归类，无法据此确定具体刺激方式的疗效或安全性。  \n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43244833/)"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "identity": "doi:10.1002/pmrj.70249",
+    "title": "意识障碍患者接受 tDCS 后，短期量表评分改善，长期差异不显著",
+    "topic": "经颅电刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244514/",
+    "texts": [
+      "**方法类别**　tDCS｜假刺激对照随机试验荟萃分析。  \n**来源与日期**　Y. N. Peng 等，*PM&R*，2026-12-28 在线发表，12-29 入库。  \n**研究设计**　纳入 12 项随机试验、347 人，主要终点为修订版昏迷恢复量表（CRS-R）评分。  \n**关键结果**　短期真刺激组平均高 **1.14 分**（95% CI 0.37–1.91）。长期差异为 1.62 分（95% CI −2.03 至 5.27），未达显著。  \n**为什么值得关注**　微意识状态亚组出现改善，无反应觉醒综合征亚组未见显著差异。按病因划分的亚组间差异也不显著。  \n**对 TLS/tPBM 的可迁移启示**　预设基线状态分层和随访时间点，用交互检验判断不同人群的反应是否确有差别。  \n**证据边界**　仅核实摘要。短期量表变化的临床意义及持续性仍待验证。  \n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43244514/)"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "identity": "doi:10.3389/fpsyt.2026.1931768",
+    "title": "睡眠剥夺后加用 rTMS，维持短期抗抑郁效应的证据仍很不确定",
+    "topic": "经颅磁刺激",
+    "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1931768/full",
+    "texts": [
+      "**方法类别**　重复经颅磁刺激（rTMS）与睡眠剥夺｜系统综述及初步荟萃分析。  \n**来源与日期**　Xiaona Wei 等，*Frontiers in Psychiatry*，2026-12-11 正式发表，12-29 入库｜延迟收录。  \n**研究设计**　纳入 3 项真／假 rTMS 随机试验、76 人，比较睡眠剥夺后的抑郁症状评分。  \n**关键结果**　合并标准化均差为 **−1.10**（95% CI −2.08 至 −0.12），但 95% 预测区间为 **−3.54 至 1.34**，跨过零。  \n**为什么值得关注**　去掉其中任意两项研究中的一项，合并结果就可能失去统计显著性。  \n**对 TLS/tPBM 的可迁移启示**　睡眠干预可分别测量恢复睡眠前后的症状，并报告效应能否维持。  \n**证据边界**　GRADE 证据确定性极低，尚未证实能预防抑郁复发或维持长期获益。  \n原文：[期刊原文](https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1931768/full)"
+    ]
+  },
+  {
     "date": "2026-12-28",
     "identity": "doi:10.64898/2026.12.22.775989",
     "title": "时间干涉刺激：同一头模里，三种指标指向哪里？",

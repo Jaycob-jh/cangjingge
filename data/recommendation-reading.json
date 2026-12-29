@@ -487,5 +487,60 @@
   "2026-12-28|doi:10.3390/jfmk11040495": {
     "section": "digest",
     "scope": "原推送未注明"
+  },
+  "2026-12-29|doi:10.1016/j.brs.2021.02.011": {
+    "section": "question",
+    "scope": "全文阅读",
+    "locator": "图 5A–B，右前额叶分龄对照。表 4A，双侧合并的年龄回归。"
+  },
+  "2026-12-29|doi:10.3389/fnins.2022.818005": {
+    "section": "question",
+    "scope": "全文阅读",
+    "locator": "表 1、图 4 与补充表 1 的 mt 行，全脑平均值见结果首节。",
+    "evidence": [
+      {
+        "label": "表 1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#T1"
+      }
+    ]
+  },
+  "2026-12-29|doi:10.1016/j.physbeh.2026.115293": {
+    "section": "question",
+    "scope": "摘要阅读"
+  },
+  "2026-12-29|doi:10.1016/j.neuroimage.2013.04.053": {
+    "section": "question",
+    "scope": "作者稿全文",
+    "locator": "图 4C、图 5A–D，血管校正前后的任务信号。",
+    "evidence": [
+      {
+        "label": "图 4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3694392/#F4"
+      }
+    ]
+  },
+  "2026-12-29|doi:10.3389/fnhum.2026.2013212": {
+    "section": "digest",
+    "scope": "原推送未注明"
+  },
+  "2026-12-29|doi:10.3389/fnhum.2026.2027060": {
+    "section": "digest",
+    "scope": "原推送未注明"
+  },
+  "2026-12-29|doi:10.1155/da/3647472": {
+    "section": "digest",
+    "scope": "摘要阅读"
+  },
+  "2026-12-29|doi:10.1017/s0033291726106825": {
+    "section": "digest",
+    "scope": "摘要阅读"
+  },
+  "2026-12-29|doi:10.1002/pmrj.70249": {
+    "section": "digest",
+    "scope": "摘要阅读"
+  },
+  "2026-12-29|doi:10.3389/fpsyt.2026.1931768": {
+    "section": "digest",
+    "scope": "原推送未注明"
   }
 }

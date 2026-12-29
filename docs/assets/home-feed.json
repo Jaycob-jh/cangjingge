@@ -1,27 +1,27 @@
 {
   "issues": [
     {
+      "title": "年龄越大，经颅光刺激的效果越弱吗？",
+      "date": "2026-12-29",
+      "slug": "2026-12-29-age-response"
+    },
+    {
       "title": "脑外伤后照光，前两天看不出差异，还要继续随访吗？",
       "date": "2026-12-28",
       "slug": "2026-12-28-tbi-follow-up"
-    },
-    {
-      "title": "帕金森病研究中，照光后脑内指标改善，能说明患者运动也改善了吗？",
-      "date": "2026-12-27",
-      "slug": "2026-12-27-parkinson-motor-markers"
     }
   ],
-  "papers": 2772,
-  "studies": 153,
+  "papers": 2773,
+  "studies": 155,
   "parameters": 331,
   "picks": [
     {
-      "date": "2026-12-28",
-      "title": "时间干涉刺激：同一头模里，三种指标指向哪里？",
-      "topic": "经颅电刺激",
-      "source": "https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html",
-      "finding": "在单个头模中保持电极和总电流不变，把两对电极的电流配比从 50:50 调到 25:75",
-      "href": "notes/daily.html?date=2026-12-28#2026-12-28-fbad606f9aab47ae"
+      "date": "2026-12-29",
+      "title": "Transcranial laser stimulation: Mitochondrial and cerebrovascular effects in younger and older healthy adults.",
+      "topic": "经颅光刺激",
+      "source": "https://doi.org/10.1016/j.brs.2021.02.011",
+      "finding": "图 5 显示，45 岁及以上组照光时，氧化型细胞色素 c 氧化酶（CCO）信号升幅高于假刺激组，但氧合血红蛋白的组间差异不显著。",
+      "href": "notes/daily.html?date=2026-12-29#2026-12-29-fab42d9d67ad2cbe"
     },
     {
       "date": "2026-12-28",

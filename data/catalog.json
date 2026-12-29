@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "topics": [
     {
       "id": "01",
@@ -84006,6 +84006,33 @@
       "reading_status": "全文已读",
       "pmid": "29973909",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6020789/"
+    },
+    {
+      "id": "paper-aa7aae8f295a6e63",
+      "title": "Age-related differences in memory-encoding fMRI responses after accounting for decline in vascular reactivity",
+      "authors": [
+        "Liu P",
+        "Hebrank AC",
+        "Rodrigue KM",
+        "Kennedy KM",
+        "Section J",
+        "Park DC",
+        "Lu H"
+      ],
+      "year": 2013,
+      "doi": "10.1016/j.neuroimage.2013.04.053",
+      "journal": "NeuroImage",
+      "volume": "78",
+      "issue": "",
+      "pages": "415-425",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05"
+      ],
+      "reading_status": "全文已读",
+      "pmid": "23624491",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3694392/"
     }
   ]
 }

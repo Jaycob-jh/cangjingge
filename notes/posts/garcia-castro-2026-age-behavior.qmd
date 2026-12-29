@@ -1,0 +1,16 @@
+---
+title: "同一批动物换个任务，年龄差异还在吗？"
+date: 2026-12-29
+doi: "10.1016/j.physbeh.2026.115293"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats.
+
+**阅读范围**　正式版摘要，未核到全文及图表。期刊首发 2026-02-26。PMID 41763463。
+
+近 30 天未找到紧扣本题且未讲过的新研究。40 只 10 月龄或 18 月龄雌鼠接受 12 天照光或假刺激。两个年龄组的焦虑样行为都减少，水迷宫学习和记忆改善主要见于 10 月龄组。摘要未给出年龄与刺激的交互检验，不能据此认定老年鼠获益更少。[仅核对正式版摘要，PMID 41763463](https://pubmed.ncbi.nlm.nih.gov/41763463/)
+
+研究用 810 nm 光，摘要列出 40 mW 和 20 J/cm²。高架零迷宫中，两组年龄的动物均表现为焦虑指数降低、开放臂停留时间增加。水迷宫测的是另一项行为。若要判断年龄是否影响空间学习，先定好学习曲线的主要比较，再直接检验年龄与刺激的交互作用。
+
+[文献记录](../../library/record.html?id=paper-d45b61a771dfcedf) · [按问题读](../issues/2026-12-29-age-response.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/garcia-castro-2026-age-behavior.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
