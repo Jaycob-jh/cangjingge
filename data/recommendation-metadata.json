@@ -688,5 +688,22 @@
   "doi:10.3389/fpsyt.2026.1931768": {
     "title_en": "Repetitive transcranial magnetic stimulation for sustaining the antidepressant effects of sleep deprivation and preventing symptom rebound in depression: a systematic review and preliminary meta-analysis. ",
     "pmid": "43247041"
+  },
+  "doi:10.1016/j.brs.2026.103285": {
+    "doi": "10.1016/j.brs.2026.103285",
+    "title_en": "Biomimetic neuromodulation of scale-free neural activity causally shapes human perception",
+    "pmid": "43216654"
+  },
+  "doi:10.64898/2026.12.22.776261": {
+    "doi": "10.64898/2026.12.22.776261",
+    "title_en": "Cortical Organization of Evoked Behavior Reflects Intrinsic Network Architecture"
+  },
+  "doi:10.64898/2026.12.23.776383": {
+    "doi": "10.64898/2026.12.23.776383",
+    "title_en": "Episodic memory and spatial cognition subcomponents differentially relate to medial temporal subregion volumes and p-tau217 in old age"
+  },
+  "doi:10.64898/2026.12.28.777090": {
+    "doi": "10.64898/2026.12.28.777090",
+    "title_en": "ConnInfPy: a Python framework for permutation-based statistical inference on brain-connectivity matrices"
   }
 }

@@ -24,13 +24,13 @@
       "href": "notes/daily.html?date=2026-12-29#2026-12-29-fab42d9d67ad2cbe"
     },
     {
-      "date": "2026-12-28",
-      "title": "时间干涉刺激：同一头模里，三种指标指向哪里？",
-      "original": "The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation",
+      "date": "2026-12-29",
+      "title": "把脑电背景谱变陡，视觉时间分辨会变好吗？",
+      "original": "Biomimetic neuromodulation of scale-free neural activity causally shapes human perception",
       "topic": "神经调控",
-      "finding": "在单个头模中保持电极和总电流不变，把两对电极的电流配比从 50:50 调到 25:75。左海马各指标最高 10% 的点位中心，按包络调制指标前移约 2.5 mm，按二次差频项不移动，按均方项后移约 4.5 mm。二次差频项的位置不变来自固定方向、线性缩放的假设。",
-      "source": "https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html",
-      "href": "notes/field-updates.html#field-3c7d65a18bb7a2e9"
+      "finding": "28 人随机完成三套个体化脑电波形和假刺激。把非周期谱调陡时，双闪任务的时间分辨更精细，即时刺激后静息脑电的非周期指数也改变。区分输入波形的改变和记录到的脑电变化。原刊 12 月 19 日上线。",
+      "source": "https://www.sciencedirect.com/science/article/pii/S1935861X26002627",
+      "href": "notes/field-updates.html#field-f20ffa82ba1c3f09"
     }
   ]
 }

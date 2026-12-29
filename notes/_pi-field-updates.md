@@ -11,6 +11,16 @@
 <button id="field-reset" type="button">清空筛选</button></div>
 <p id="field-status" role="status"></p></div>
 <div id="field-results">
+<section data-field-day="2026-12-29"><h2><time datetime="2026-12-29">2026-12-29</time></h2>
+<article class="field-card" id="field-f20ffa82ba1c3f09" data-topics="translation" data-kind="方向相关 · 人体研究" data-identity="10.1016/j.brs.2026.103285">
+<p class="field-meta">方向相关 · 人体研究 · 神经调控</p>
+<h3>把脑电背景谱变陡，视觉时间分辨会变好吗？</h3>
+<p class="field-original">Biomimetic neuromodulation of scale-free neural activity causally shapes human perception</p>
+
+<p class="field-summary" lang="zh">28 人随机完成三套个体化脑电波形和假刺激。把非周期谱调陡时，双闪任务的时间分辨更精细，即时刺激后静息脑电的非周期指数也改变。区分输入波形的改变和记录到的脑电变化。原刊 12 月 19 日上线。</p>
+<div class="field-links"><a data-en="Source" href="https://www.sciencedirect.com/science/article/pii/S1935861X26002627" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-29-ecc7006a46442dc8" data-en="Daily reading · 2026-12-29">每日解读 · 2026-12-29</a></div>
+</article>
+</section>
 <section data-field-day="2026-12-28"><h2><time datetime="2026-12-28">2026-12-28</time></h2>
 <article class="field-card" id="field-3c7d65a18bb7a2e9" data-topics="translation" data-kind="方向相关 · 仿真预印本" data-identity="10.64898/2026.12.22.775989">
 <p class="field-meta">方向相关 · 仿真预印本 · 神经调控</p>
