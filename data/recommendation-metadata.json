@@ -728,5 +728,24 @@
   "doi:10.1016/j.psychres.2026.117729": {
     "title_en": "Feasibility and safety of home-based tDCS as maintenance treatment following acute and continuation ECT: a pilot study",
     "pmid": "43250413"
+  },
+  "doi:10.1109/tnsre.2026.3768635": {
+    "doi": "10.1109/tnsre.2026.3768635",
+    "title_en": "From Routing to Diffusion: Process-Aware Modeling of Stimulation-Evoked Propagation in Human SEEG Networks",
+    "pmid": "43245323"
+  },
+  "doi:10.1017/s0033291726106941": {
+    "doi": "10.1017/s0033291726106941",
+    "title_en": "Neighborhood social fragmentation and hippocampal volume: the moderating role of psychopathology among youth in the Philadelphia Neurodevelopmental Cohort",
+    "pmid": "43244841"
+  },
+  "doi:10.1002/mds.70664": {
+    "doi": "10.1002/mds.70664",
+    "title_en": "Network Localization of White Matter Hyperintensities Relates to Bradykinesia Severity in Parkinson's Disease",
+    "pmid": "43252853"
+  },
+  "doi:10.1093/pnasnexus/pgag437": {
+    "doi": "10.1093/pnasnexus/pgag437",
+    "title_en": "Population neuroscience 3.0: Bridging large-N and small-N paradigms in brain-wide association studies"
   }
 }

@@ -1,6 +1,46 @@
 [
   {
     "date": "2026-12-30",
+    "identity": "doi:10.1109/tnsre.2026.3768635",
+    "title": "脑网络不只看起点和终点：刺激信号怎样沿路径传播？",
+    "topic": "脑梯度与连接组学",
+    "url": "https://ieeexplore.ieee.org/document/11868570/",
+    "texts": [
+      "**原刊题名**　From Routing to Diffusion: Process-Aware Modeling of Stimulation-Evoked Propagation in Human SEEG Networks\n\n**来源**　Yuan 等｜IEEE TNSRE，12 月 28 日在线。\n\n**研究发现**　研究使用两套癫痫患者 SEEG 刺激数据，分别来自 613 人和 36 人，构建符合生理约束的候选传播路径，并结合定向路由与扩散模型。分析对象是预先满足传播复杂度标准的刺激–响应单元；加入路径过程特征后，预测 R² 从 0.43 提高到 0.46，增量 95% CI 0.0024–0.0421，5 次重复均为正，聚类关联置换 p＝0.037。\n\n**阅读启发**　做网络靶向时，可以先用起终点连接作基线，再检验传播路径特征是否对独立数据提供额外预测价值。作者的目标类别模拟属于特征空间内部比较。\n\n[IEEE 原刊](https://ieeexplore.ieee.org/document/11868570/) · DOI：10.1109/tnsre.2026.3768635"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.1017/s0033291726106941",
+    "title": "从个体脑发育看居住环境：海马体积的差异有多大？",
+    "topic": "脑发育与个体差异",
+    "url": "https://doi.org/10.1017/s0033291726106941",
+    "texts": [
+      "**原刊题名**　Neighborhood social fragmentation and hippocampal volume: the moderating role of psychopathology among youth in the Philadelphia Neurodevelopmental Cohort\n\n**来源**　Ku 等｜Psychological Medicine，12 月 28 日，Theodore Satterthwaite 合作署名。\n\n**研究发现**　费城神经发育队列 1,158 名青少年横断面结构 MRI 与居住区统计资料。校正年龄、性别、族群、社会经济剥夺程度及总脑体积等后，邻里社会离散程度较高与右侧海马较小相关（标准化 β＝−0.08，95% CI −0.15 至 −0.02，FDR p＝0.020），左侧 β＝−0.06（FDR p＝0.045）。妄想症状存在时关联更强；幻觉和重性抑郁发作没有显著调节作用。\n\n**阅读启发**　做发育或临床个体化图谱，年龄以外也要考虑居住环境、社会经济变量以及样本分层；这里测的是横断面的体积差异。\n\n[期刊 DOI](https://doi.org/10.1017/s0033291726106941) · DOI：10.1017/s0033291726106941"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.1002/mds.70664",
+    "title": "帕金森病运动迟缓：白质病灶接入哪张网络很重要",
+    "topic": "临床脑影像",
+    "url": "https://doi.org/10.1002/mds.70664",
+    "texts": [
+      "**原刊题名**　Network Localization of White Matter Hyperintensities Relates to Bradykinesia Severity in Parkinson's Disease\n\n**来源**　Tuncer 等｜Movement Disorders，12 月 29 日在线。\n\n**研究发现**　共 355 名帕金森病患者：282 名初诊、73 名进展期。基于疾病特异结构连接组，将白质高信号病灶映射至症状相关网络，采用 10 折交叉验证及跨队列预测。病灶连接与运动迟缓严重度关联：初诊 R＝0.23、R²＝0.05、FDR p＝0.006；进展期 R＝0.30、R²＝0.09、FDR p＝0.025。初诊多变量模型中，病灶连接和多巴胺转运体结合分别有独立关联，总 R²＝0.09。\n\n**阅读启发**　可以把病灶体积与网络位置分开建模，考察连入哪张网络是否能解释总病灶量以外的临床差异，并保留跨队列验证。\n\n[原刊 DOI](https://doi.org/10.1002/mds.70664) · DOI：10.1002/mds.70664"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.1093/pnasnexus/pgag437",
+    "title": "大样本和密集个体扫描怎么结合，而不是二选一？",
+    "topic": "研究方法与可重复性",
+    "url": "https://academic.oup.com/pnasnexus/advance-article/doi/10.1093/pnasnexus/pgag437/9286213",
+    "texts": [
+      "**原刊题名**　Population neuroscience 3.0: Bridging large-N and small-N paradigms in brain-wide association studies\n\n**来源**　Zhou、Zuo｜PNAS Nexus，12 月 26 日接收稿；12 月 29 日 Scholar 主题快讯。\n\n**研究发现**　这是一篇观点文章（前身为 2022 年预印本），没有新增独立实验样本。作者提出把群体大样本的共性、个体差异参考框架与少量个体的密集纵向和机制干预结合，在设计、分析、解释各阶段循环验证。\n\n**阅读启发**　对于个体化脑网络，群体先验可用于候选网络定位；每个人自己的重复扫描用于估计稳定性，另留独立访视评估靶点。三者各有不同任务，不应共享测试数据。\n\n[原刊接收稿](https://academic.oup.com/pnasnexus/advance-article/doi/10.1093/pnasnexus/pgag437/9286213) · DOI：10.1093/pnasnexus/pgag437 · [前身预印本](https://arxiv.org/abs/2212.04195)"
+    ]
+  },
+  {
+    "date": "2026-12-30",
     "identity": "doi:10.1364/boe.10.004003",
     "title": "Pilot study of transcranial photobiomodulation of lymphatic clearance of beta-amyloid from the mouse brain: breakthrough strategies for non-pharmacologic therapy of Alzheimer's disease.",
     "topic": "经颅光刺激",

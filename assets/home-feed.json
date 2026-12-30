@@ -17,20 +17,20 @@
   "picks": [
     {
       "date": "2026-12-30",
-      "title": "Pilot study of transcranial photobiomodulation of lymphatic clearance of beta-amyloid from the mouse brain: breakthrough strategies for non-pharmacologic therapy of Alzheimer's disease.",
-      "topic": "经颅光刺激",
-      "source": "https://doi.org/10.1364/boe.10.004003",
-      "finding": "研究者给小鼠额部照射 1267 nm 激光",
-      "href": "notes/daily.html?date=2026-12-30#2026-12-30-5f4d8c5f4a09a085"
+      "title": "脑网络不只看起点和终点：刺激信号怎样沿路径传播？",
+      "topic": "脑梯度与连接组学",
+      "source": "https://ieeexplore.ieee.org/document/11868570/",
+      "finding": "来源　Yuan 等｜IEEE TNSRE，12 月 28 日在线",
+      "href": "notes/daily.html?date=2026-12-30#2026-12-30-fdefbbdaf700f117"
     },
     {
-      "date": "2026-12-29",
-      "title": "把脑电背景谱变陡，视觉时间分辨会变好吗？",
-      "original": "Biomimetic neuromodulation of scale-free neural activity causally shapes human perception",
+      "date": "2026-12-30",
+      "title": "用脑电反馈选刺激参数：每个人选出来的剂量有多不同？",
+      "original": "EEG-Guided Closed-Loop Optimization of High-Definition Transcranial Direct Current Stimulation for Post-Stroke Upper-Limb Rehabilitation: A Feasibility Study",
       "topic": "神经调控",
-      "finding": "28 人随机完成三套个体化脑电波形和假刺激。把非周期谱调陡时，双闪任务的时间分辨更精细，即时刺激后静息脑电的非周期指数也改变。区分输入波形的改变和记录到的脑电变化。原刊 12 月 19 日上线。",
-      "source": "https://www.sciencedirect.com/science/article/pii/S1935861X26002627",
-      "href": "notes/field-updates.html#field-f20ffa82ba1c3f09"
+      "finding": "Mulyana 等｜Research Square 预印本，12 月 28 日。10 名慢性卒中患者参加单臂可行性研究。先用 32 通道 EEG 的 δ/α 功率比（DAR）图谱选靶点和极性，再从 7 档候选电流中选取耐受且急性 DAR 反应最有利的一档。最终选出的电流为 0.75–1.75 mA；5 次干预后 MEP 潜伏期平均缩短 6.81 ms（p＝0.023），上肢 Fugl-Meyer 评分平均增加 3.22 分（p＝0.004）。两个变化均为单组前后比较。",
+      "source": "https://www.researchsquare.com/article/rs-11921159/v1",
+      "href": "notes/field-updates.html#field-f03ca0e56d8d43ad"
     }
   ]
 }

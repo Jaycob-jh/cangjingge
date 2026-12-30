@@ -11,6 +11,32 @@
 <button id="field-reset" type="button">清空筛选</button></div>
 <p id="field-status" role="status"></p></div>
 <div id="field-results">
+<section data-field-day="2026-12-30"><h2><time datetime="2026-12-30">2026-12-30</time></h2>
+<article class="field-card" id="field-f03ca0e56d8d43ad" data-topics="translation" data-kind="方向相关 · 人体可行性预印本" data-identity="10.21203/rs.3.rs-11921159/v1">
+<p class="field-meta">方向相关 · 人体可行性预印本 · 神经调控</p>
+<h3>用脑电反馈选刺激参数：每个人选出来的剂量有多不同？</h3>
+<p class="field-original">EEG-Guided Closed-Loop Optimization of High-Definition Transcranial Direct Current Stimulation for Post-Stroke Upper-Limb Rehabilitation: A Feasibility Study</p>
+
+<p class="field-summary" lang="zh">Mulyana 等｜Research Square 预印本，12 月 28 日。10 名慢性卒中患者参加单臂可行性研究。先用 32 通道 EEG 的 δ/α 功率比（DAR）图谱选靶点和极性，再从 7 档候选电流中选取耐受且急性 DAR 反应最有利的一档。最终选出的电流为 0.75–1.75 mA；5 次干预后 MEP 潜伏期平均缩短 6.81 ms（p＝0.023），上肢 Fugl-Meyer 评分平均增加 3.22 分（p＝0.004）。两个变化均为单组前后比较。</p>
+<div class="field-links"><a data-en="Source" href="https://www.researchsquare.com/article/rs-11921159/v1" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-30-fabbc0178f2a2008" data-en="Daily reading · 2026-12-30">每日解读 · 2026-12-30</a></div>
+</article>
+<article class="field-card" id="field-d9bdf2dde921233f" data-topics="translation" data-kind="方向相关 · 随机双盲研究" data-identity="10.1155/da/3647472">
+<p class="field-meta">方向相关 · 随机双盲研究 · 神经调控</p>
+<h3>居家 tDCS：脑电有变化，焦虑主要终点却未优于假刺激</h3>
+<p class="field-original">Effects of Transcranial Direct Current Stimulation on Anxiety Symptoms and Neurophysiological Markers: A Randomized Controlled Trial</p>
+
+<p class="field-summary" lang="zh">de Moraes 等｜Depression and Anxiety，12 月 28 日。60 名 GAD-7≥10 的成人随机分真/假刺激两组，各 30 人。4 周共 20 次，18 次在家远程监督完成。两组 GAD-7 都下降（时间效应 p＝0.001），组别×时间交互不显著。HRV 的 SDNN 与 RMSSD 组别×时间交互 p 分别为 0.021、0.016；真刺激组各频段 EEG 功率较假刺激组高。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.1155/da/3647472" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-29-51fdf933576008cc" data-en="Daily reading · 2026-12-29">每日解读 · 2026-12-29</a></div>
+</article>
+<article class="field-card" id="field-d34ff8e2fb005880" data-topics="translation" data-kind="方向相关 · 人体 SEEG 建模研究" data-identity="10.1109/tnsre.2026.3768635">
+<p class="field-meta">方向相关 · 人体 SEEG 建模研究 · 神经调控</p>
+<h3>脑网络不只看起点和终点：刺激信号怎样沿路径传播？</h3>
+<p class="field-original">From Routing to Diffusion: Process-Aware Modeling of Stimulation-Evoked Propagation in Human SEEG Networks</p>
+
+<p class="field-summary" lang="zh">Yuan 等｜IEEE TNSRE，12 月 28 日在线。研究使用两套癫痫患者 SEEG 刺激数据，分别来自 613 人和 36 人，构建符合生理约束的候选传播路径，并结合定向路由与扩散模型。分析对象是预先满足传播复杂度标准的刺激–响应单元；加入路径过程特征后，预测 R² 从 0.43 提高到 0.46，增量 95% CI 0.0024–0.0421，5 次重复均为正，聚类关联置换 p＝0.037。</p>
+<div class="field-links"><a data-en="Source" href="https://ieeexplore.ieee.org/document/11868570/" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-30-fdefbbdaf700f117" data-en="Daily reading · 2026-12-30">每日解读 · 2026-12-30</a></div>
+</article>
+</section>
 <section data-field-day="2026-12-29"><h2><time datetime="2026-12-29">2026-12-29</time></h2>
 <article class="field-card" id="field-f20ffa82ba1c3f09" data-topics="translation" data-kind="方向相关 · 人体研究" data-identity="10.1016/j.brs.2026.103285">
 <p class="field-meta">方向相关 · 人体研究 · 神经调控</p>
