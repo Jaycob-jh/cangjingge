@@ -1,0 +1,19 @@
+---
+title: "照光后，脑内淀粉样蛋白少了，怎么判断它排得更快？"
+date: 2026-12-30
+categories: [认知与睡眠]
+---
+
+只看脑内剩多少，分不清是生成减少、局部分解增加，还是排出加快。还要看颈深淋巴结收到了多少，以及这些物质在那里累积得有多快。
+
+1. [把示踪物注入不同脑区，测到的引流速度一样吗？](../posts/zinchenko-2019-drainage-injection.qmd)　先固定注射位置。
+
+2. [脑内斑块减少时，颈深淋巴结收到了什么？](../posts/li-2023-amyloid-cervical.qmd)　配对看脑和淋巴结。
+
+3. [一次示踪能解释两周后的代谢产物变化吗？](../posts/lin-2025-drainage-ages.qmd)　分开看单次和疗程。
+
+4. [全脑血氧与脑脊液信号的耦合能预测淀粉样蛋白变化吗？](../posts/han-2021-bold-csf-amyloid.qmd)　区分基线关联与长期变化。
+
+[对比三项研究](../../research/tpbm-compare.html?selected=zinchenko-2019-amyloid-drainage,li-2023-amyloid-cervical,lin-2025-drainage-ages#comparison) · [斑块与记忆](../../research/questions/amyloid-memory.qmd) · [编辑问题页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-30-brain-drainage.qmd)
+
+**实验设计建议**　如果要检验 Aβ 是否排得更快，可在照光组和假刺激组用同一种标记 Aβ，固定注射位置和剂量。按预设时间点同时测脑内残留量和颈深淋巴结累积量，比较两组随时间的变化。

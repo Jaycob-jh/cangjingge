@@ -705,5 +705,28 @@
   "doi:10.64898/2026.12.28.777090": {
     "doi": "10.64898/2026.12.28.777090",
     "title_en": "ConnInfPy: a Python framework for permutation-based statistical inference on brain-connectivity matrices"
+  },
+  "doi:10.21203/rs.3.rs-11921159/v1": {
+    "title_en": "EEG-Guided Closed-Loop Optimization of High-Definition Transcranial Direct Current Stimulation for Post-Stroke Upper-Limb Rehabilitation: A Feasibility Study"
+  },
+  "doi:10.1016/j.brs.2026.103281": {
+    "title_en": "TMS-Evoked Corticospinal Beta Oscillations in Humans Recorded from Muscles",
+    "pmid": "43250991"
+  },
+  "doi:10.3389/fnins.2026.1974327": {
+    "title_en": "Comparing individually calibrated intensities of transcutaneous cervical vagus nerve stimulation (tcVNS) across learning and attention tasks: an exploratory crossover study",
+    "pmid": "43249880"
+  },
+  "doi:10.31083/jin55880": {
+    "title_en": "β-tACS for Lower-Limb Motor and Balance Recovery After Subacute Stroke: A Secondary Analysis of a Randomized Double-Blind Sham-Controlled Trial",
+    "pmid": "43252608"
+  },
+  "doi:10.1016/j.nbd.2026.107739": {
+    "title_en": "Motor cortical inhibition and facilitation in amyotrophic lateral sclerosis: a threshold-tracking TMS study",
+    "pmid": "43250917"
+  },
+  "doi:10.1016/j.psychres.2026.117729": {
+    "title_en": "Feasibility and safety of home-based tDCS as maintenance treatment following acute and continuation ECT: a pilot study",
+    "pmid": "43250413"
   }
 }

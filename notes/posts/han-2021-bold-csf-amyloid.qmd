@@ -1,0 +1,16 @@
+---
+title: "全脑血氧与脑脊液信号的耦合能预测淀粉样蛋白变化吗？"
+date: 2026-12-30
+doi: "10.1371/journal.pbio.3001233"
+categories: [fMRI 脑网络]
+---
+
+**英文题名**　Reduced coupling between cerebrospinal fluid flow and global brain activity is linked to Alzheimer disease-related pathology.
+
+**阅读范围**　正式版全文，表 1、图 1 和图 3。期刊首发 2021-06-01。PMID 34061820。
+
+研究者分析了 118 人的 158 次静息态扫描。全脑血氧信号与脑脊液信号的耦合越弱，基线 PET 测得的皮层 Aβ 负荷越高，但耦合强弱与随后两年 Aβ 的变化没有显著关联。这项研究没有照光。人体试验可以借用这个无创指标观察生理变化，仍需独立测量 Aβ。[正式版全文，图 3A–B](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001233#pbio.3001233.g003) · [DOI](https://doi.org/10.1371/journal.pbio.3001233)
+
+**结果出处**　图 1C 取时滞为正 3 秒时的负相关作为耦合指标。图 3A 调整年龄和性别后，有符号相关系数与基线 Aβ 负荷的 Spearman 相关为 0.20（p＝0.019）。原先的负相关向零靠近，表示耦合减弱。图 3B 未见与两年负荷变化的显著关联（r＝0.047，p＝0.30）。部分参与者多次扫描，158 次扫描来自 118 人。
+
+[文献记录](../../library/record.html?id=paper-1a3f15591c1e3652) · [按问题读](../issues/2026-12-30-brain-drainage.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/han-2021-bold-csf-amyloid.qmd)

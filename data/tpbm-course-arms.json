@@ -83658,6 +83658,502 @@
           "course_plan_id": "chronic2022-aged-off"
         }
       ]
+    },
+    {
+      "id": "zin2019-frontal-18",
+      "study_id": "zinchenko-2019-amyloid-drainage",
+      "paper_id": "31452991",
+      "doi": "10.1364/boe.10.004003",
+      "title": "Pilot study of transcranial photobiomodulation of lymphatic clearance of beta-amyloid from the mouse brain: breakthrough strategies for non-pharmacologic therapy of Alzheimer's disease.",
+      "author": "Zinchenko",
+      "year": "2019",
+      "label": "额部 · 脑表面估算 18 J/cm² · 剂量比较",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-18"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-18"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-18"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-18"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "每两天一次",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-18"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "1.285714",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "9 days / 7 days per week",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-18"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1267",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-18"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "50",
+          "where": "Table 1, p. 4008 and Methods 2.3",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "Output after the collimating lens",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-18"
+        },
+        {
+          "field": "Duration_min",
+          "value": "61",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "Session duration including pauses",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-18",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "术后恢复 3 天，随后 9 天内隔日照射。单段 17 分钟，间歇 5 分钟。脑表面估算值按单段列出。未报告逐只出勤。",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-18"
+        }
+      ]
+    },
+    {
+      "id": "zin2019-frontal-25",
+      "study_id": "zinchenko-2019-amyloid-drainage",
+      "paper_id": "31452991",
+      "doi": "10.1364/boe.10.004003",
+      "title": "Pilot study of transcranial photobiomodulation of lymphatic clearance of beta-amyloid from the mouse brain: breakthrough strategies for non-pharmacologic therapy of Alzheimer's disease.",
+      "author": "Zinchenko",
+      "year": "2019",
+      "label": "额部 · 脑表面估算 25 J/cm² · 剂量比较",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-25"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-25"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-25"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-25"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "每两天一次",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-25"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "1.285714",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "9 days / 7 days per week",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-25"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1267",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-25"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "100",
+          "where": "Table 1, p. 4008 and Methods 2.3",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "Output after the collimating lens",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-25"
+        },
+        {
+          "field": "Duration_min",
+          "value": "61",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "Session duration including pauses",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-25",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "术后恢复 3 天，随后 9 天内隔日照射。单段 17 分钟，间歇 5 分钟。脑表面估算值按单段列出。未报告逐只出勤。",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-25"
+        }
+      ]
+    },
+    {
+      "id": "zin2019-frontal-32",
+      "study_id": "zinchenko-2019-amyloid-drainage",
+      "paper_id": "31452991",
+      "doi": "10.1364/boe.10.004003",
+      "title": "Pilot study of transcranial photobiomodulation of lymphatic clearance of beta-amyloid from the mouse brain: breakthrough strategies for non-pharmacologic therapy of Alzheimer's disease.",
+      "author": "Zinchenko",
+      "year": "2019",
+      "label": "额部 · 脑表面估算 32 J/cm² · 剂量比较",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-32"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-32"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-32"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-32"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "每两天一次",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-32"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "1.285714",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "9 days / 7 days per week",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-32"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1267",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-32"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "150",
+          "where": "Table 1, p. 4008 and Methods 2.3",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "Output after the collimating lens",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-32"
+        },
+        {
+          "field": "Duration_min",
+          "value": "61",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "Session duration including pauses",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-32",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "术后恢复 3 天，随后 9 天内隔日照射。单段 17 分钟，间歇 5 分钟。脑表面估算值按单段列出。未报告逐只出勤。",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-32"
+        }
+      ]
+    },
+    {
+      "id": "zin2019-frontal-39",
+      "study_id": "zinchenko-2019-amyloid-drainage",
+      "paper_id": "31452991",
+      "doi": "10.1364/boe.10.004003",
+      "title": "Pilot study of transcranial photobiomodulation of lymphatic clearance of beta-amyloid from the mouse brain: breakthrough strategies for non-pharmacologic therapy of Alzheimer's disease.",
+      "author": "Zinchenko",
+      "year": "2019",
+      "label": "额部 · 脑表面估算 39 J/cm² · 剂量比较",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-39"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-39"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-39"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-39"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "每两天一次",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-39"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "1.285714",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "9 days / 7 days per week",
+          "kind": "Converted",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-39"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "1267",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-39"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "200",
+          "where": "Table 1, p. 4008 and Methods 2.3",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "Output after the collimating lens",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-39"
+        },
+        {
+          "field": "Duration_min",
+          "value": "61",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "Session duration including pauses",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-39",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "术后恢复 3 天，随后 9 天内隔日照射。单段 17 分钟，间歇 5 分钟。脑表面估算值按单段列出。未报告逐只出勤。",
+          "where": "Methods 2.3, p. 4005",
+          "source_url": "https://doi.org/10.1364/boe.10.004003",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "zin2019-frontal-39"
+        }
+      ]
     }
   ],
   "documents": {
@@ -84159,7 +84655,7 @@
       "identity_source": "original_pmc_article"
     }
   },
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source_editions": {
     "10.1007/s10103-025-04699-y": [
       "https://www.researchgate.net/profile/Masoud-Mehdizadeh-2/publication/396826645_Transcranial_photobiomodulation_improves_sleep_quality_reduces_daytime_sleepiness_and_modulates_delta_power_in_chronic_insomnia_a_randomized_controlled_trial/links/694bc4c027359023a00fb8dc/Transcranial-photobiomodulation-improves-sleep-quality-reduces-daytime-sleepiness-and-modulates-delta-power-in-chronic-insomnia-a-randomized-controlled-trial.pdf"

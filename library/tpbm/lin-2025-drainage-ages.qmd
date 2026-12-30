@@ -1,0 +1,58 @@
+---
+title: "单次示踪与两周照光后的糖基化产物变化"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Lin · 2025 · 动物研究**
+
+1275-nm Photobiomodulation Alleviates Brain Drainage Impairment as a Promising Therapeutic Strategy for Aging-Related Neurological Decline.
+
+*Aging Cell* · [DOI: 10.1111/acel.70261](https://doi.org/10.1111/acel.70261) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/)
+
+阅读范围：正式版全文，图 1、5 及补充图 S1、S2 图注。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=lin-2025-drainage-ages){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>D-半乳糖诱导的衰老模型雄鼠<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-sec-0003" target="_blank" rel="noopener">Animals, Methods 2.1</a></dd></div>
+<div><dt>研究设计</dt><dd>分开测量健康鼠温升、单次示踪与模型鼠疗程后的组织指标<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#:~:text=The%20temperature%20increased%20slightly" target="_blank" rel="noopener">Results 3.1, Fig. S2B</a></dd></div>
+<div><dt>波长</dt><dd>1275 nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-sec-0004" target="_blank" rel="noopener">PBM Treatment, Methods 2.2 and Fig. S1</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>扩束二极管激光，分段照射<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-sec-0004" target="_blank" rel="noopener">PBM Treatment, Methods 2.2 and Fig. S1</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛头皮，自由活动装置用于疗程照射<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-sec-0004" target="_blank" rel="noopener">PBM Treatment, Methods 2.2 and Fig. S1</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>头皮 5、10、20、40 mW/cm²，估算脑表面 1.6、3.2、6.4、12.8 mW/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-sec-0004" target="_blank" rel="noopener">PBM Treatment, Methods 2.2 and Fig. S1</a></dd></div>
+<div><dt>光斑</dt><dd>均匀圆形，未列在体面积<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-sec-0004" target="_blank" rel="noopener">PBM Treatment, Methods 2.2 and Fig. S1</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每段 17 min，间歇 5 min，单次共 61 min<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-sec-0004" target="_blank" rel="noopener">PBM Treatment, Methods 2.2 and Fig. S1</a></dd></div>
+<div><dt>剂量</dt><dd>头皮约 15、30、60、120 J/cm²，脑表面估算约 5、10、20、40 J/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-sec-0004" target="_blank" rel="noopener">PBM Treatment, Methods 2.2 and Fig. S1</a></dd></div>
+<div><dt>对照怎么做</dt><dd>未照光模型组与生理盐水对照组<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-fig-0001" target="_blank" rel="noopener">Fig. 1B,E,I, Results 3.1</a></dd></div>
+<div><dt>观察指标</dt><dd>荧光葡聚糖、晚期糖基化终末产物的覆盖面积<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-fig-0001" target="_blank" rel="noopener">Fig. 1B,E,I, Results 3.1</a></dd></div>
+<div><dt>测量时间</dt><dd>造模 8 周后每日一次共 2 周，单次示踪另测<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-sec-0004" target="_blank" rel="noopener">PBM Treatment, Methods 2.2 and Fig. S1</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 皮层表面温升分别为 0.10、0.39、0.57、1.16 °C。后续选用头皮 30 J/cm²。（[Results 3.1, Fig. S2B](https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#:~:text=The%20temperature%20increased%20slightly)）
+- 与未照光模型鼠相比，单次照射后淋巴结示踪物覆盖面积更大（p＝0.0005）。两周后皮层糖基化产物覆盖面积更小（p＝0.0013），颈深淋巴结更大（p＝0.0453）。每组 5 只。（[Fig. 1B,E,I, Results 3.1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-fig-0001)）
+- 水迷宫训练第 4 天照光组逃避潜伏期较短（p＝0.0016）。（[Fig. 5A–C](https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-fig-0005)）
+
+## 对实验设计有什么用
+
+单次示踪与疗程终点的物质不同，不能合并估计排出速度。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="lin-2025-drainage-ages"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

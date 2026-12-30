@@ -1,0 +1,18 @@
+---
+title: "把示踪物注入不同脑区，测到的引流速度一样吗？"
+date: 2026-12-30
+doi: "10.1364/boe.10.004003"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Pilot study of transcranial photobiomodulation of lymphatic clearance of beta-amyloid from the mouse brain: breakthrough strategies for non-pharmacologic therapy of Alzheimer's disease.
+
+**阅读范围**　正式版全文，方法 2.1–2.3、表 1、图 2 和图 4。期刊首发 2019-07-15。PMID 31452991。
+
+研究者给小鼠额部照射 1267 nm 激光。在健康小鼠的皮层注入金纳米棒后，照光组颈深淋巴结内的累积速率约为未照光组的 3.7 倍。改从海马注射，这个比值变成了 9.3。实验要固定注射位置。这些倍数只适用于示踪物，不能当作淀粉样蛋白（Aβ）的清除倍数。[正式版全文，图 4D–G](https://doi.org/10.1364/BOE.10.004003) · [PMID 31452991](https://pubmed.ncbi.nlm.nih.gov/31452991/)
+
+**结果出处**　图 2 比较海马注入 Aβ 的模型鼠。图 4 则用健康小鼠研究引流，每组 7 只。图 4D–G 的读数来自光学相干断层扫描。金纳米棒从皮层注入时，两组累积速率的比较 p＜0.01，从海马注入时 p＜0.001。两种注射位置各自与未照光组比较，文中这两个 p 值没有检验位置与刺激的交互作用。
+
+图 2L 中照光组柱形低于未照光组，正文第 3.1 节却将淋巴结 Aβ 描述为 “more pronounced in mice with AD, received PBM”。这一处无法确定方向。因此上面的速率比较只采用图 4 和第 3.3 节的金纳米棒数据。
+
+[文献记录](../../library/record.html?id=paper-5f4d8c5f4a09a085) · [按问题读](../issues/2026-12-30-brain-drainage.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/zinchenko-2019-drainage-injection.qmd) · [参数卡](../../library/tpbm/zinchenko-2019-amyloid-drainage.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)

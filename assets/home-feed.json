@@ -1,27 +1,27 @@
 {
   "issues": [
     {
+      "title": "照光后，脑内淀粉样蛋白少了，怎么判断它排得更快？",
+      "date": "2026-12-30",
+      "slug": "2026-12-30-brain-drainage"
+    },
+    {
       "title": "年龄越大，经颅光刺激的效果越弱吗？",
       "date": "2026-12-29",
       "slug": "2026-12-29-age-response"
-    },
-    {
-      "title": "脑外伤后照光，前两天看不出差异，还要继续随访吗？",
-      "date": "2026-12-28",
-      "slug": "2026-12-28-tbi-follow-up"
     }
   ],
-  "papers": 2773,
-  "studies": 155,
+  "papers": 2774,
+  "studies": 158,
   "parameters": 331,
   "picks": [
     {
-      "date": "2026-12-29",
-      "title": "Transcranial laser stimulation: Mitochondrial and cerebrovascular effects in younger and older healthy adults.",
+      "date": "2026-12-30",
+      "title": "Pilot study of transcranial photobiomodulation of lymphatic clearance of beta-amyloid from the mouse brain: breakthrough strategies for non-pharmacologic therapy of Alzheimer's disease.",
       "topic": "经颅光刺激",
-      "source": "https://doi.org/10.1016/j.brs.2021.02.011",
-      "finding": "图 5 显示，45 岁及以上组照光时，氧化型细胞色素 c 氧化酶（CCO）信号升幅高于假刺激组，但氧合血红蛋白的组间差异不显著。",
-      "href": "notes/daily.html?date=2026-12-29#2026-12-29-fab42d9d67ad2cbe"
+      "source": "https://doi.org/10.1364/boe.10.004003",
+      "finding": "研究者给小鼠额部照射 1267 nm 激光",
+      "href": "notes/daily.html?date=2026-12-30#2026-12-30-5f4d8c5f4a09a085"
     },
     {
       "date": "2026-12-29",

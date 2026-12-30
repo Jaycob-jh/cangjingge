@@ -1,0 +1,60 @@
+---
+title: "小鼠脑内斑块减少与颈深淋巴结示踪"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Li · 2023 · 动物研究**
+
+Photostimulation of lymphatic clearance of β-amyloid from mouse brain: a new strategy for the therapy of Alzheimer's disease.
+
+*Frontiers of Optoelectronics* · [DOI: 10.1007/s12200-023-00099-8](https://doi.org/10.1007/s12200-023-00099-8) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/)
+
+阅读范围：正式版全文，图 1–4。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=li-2023-amyloid-cervical){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>4–6 月龄雄性 5xFAD 与野生型小鼠<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Sec3" target="_blank" rel="noopener">Animals, Fig. 1</a></dd></div>
+<div><dt>研究设计</dt><dd>先测三档温升，再比较两档行为表现，最后用 32 J/cm² 做引流实验<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig2" target="_blank" rel="noopener">Fig. 2a–b, Results</a></dd></div>
+<div><dt>波长</dt><dd>1267 nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Sec4" target="_blank" rel="noopener">PBM treatment</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>分段二极管激光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Sec4" target="_blank" rel="noopener">PBM treatment</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛后照射矢状窦区<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Sec4" target="_blank" rel="noopener">PBM treatment</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>方法未单列辐照度<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Sec4" target="_blank" rel="noopener">PBM treatment</a></dd></div>
+<div><dt>光斑</dt><dd>圆形，0.2 cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Sec4" target="_blank" rel="noopener">PBM treatment</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>3 段各 17 min，间隔 5 min，共 61 min<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Sec4" target="_blank" rel="noopener">PBM treatment</a></dd></div>
+<div><dt>剂量</dt><dd>矢状窦区 16、32、64 J/cm²，64 仅测温<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Sec4" target="_blank" rel="noopener">PBM treatment</a></dd></div>
+<div><dt>对照怎么做</dt><dd>未照光模型鼠。染料示踪另设野生型组<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig4" target="_blank" rel="noopener">Fig. 4a–d</a></dd></div>
+<div><dt>观察指标</dt><dd>Aβ 斑块密度、淋巴结 Aβ 和伊文思蓝荧光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig4" target="_blank" rel="noopener">Fig. 4a–d</a></dd></div>
+<div><dt>测量时间</dt><dd>两周内隔日一次，未报告逐只完成次数<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Sec4" target="_blank" rel="noopener">PBM treatment</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 三个剂量下皮层表面温升依次为 0.37、0.42、1.52 °C。（[Fig. 2a–b, Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig2)）
+- 32 J/cm² 组在水迷宫训练中较快找到平台。物体识别测试期，该组识别指数高于模型对照。（[Fig. 2c–h](https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig2)）
+- 与未照光模型鼠相比，32 J/cm² 组前额叶和海马斑块密度分别低 39% 和 36%，每组 5 只。（[Fig. 3d](https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig3)）
+- 照光组颈深淋巴结 Aβ 更多（每组 10 只）。染料荧光在第 60 和 80 分钟更高（每组 3 只，p＝0.029、0.036）。（[Fig. 4a–d](https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig4)）
+
+## 对实验设计有什么用
+
+染料和 Aβ 分别测量，不能由染料强度推算 Aβ 排出量。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [小鼠照光后，淀粉样斑块变少就意味着记忆或脑网络恢复吗？](../../research/questions/amyloid-memory.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="li-2023-amyloid-cervical"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

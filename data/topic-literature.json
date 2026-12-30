@@ -266,6 +266,18 @@
         {
           "catalog_id": "paper-8f3d39be0db081e0",
           "context": "关灯对照与真刺激组操作相同。非接触温度计未检出头皮温度差异，未给出具体温升。"
+        },
+        {
+          "catalog_id": "paper-5f4d8c5f4a09a085",
+          "context": "表 1 分列四种脑表面剂量下的头皮温度。头皮读数不能代替脑温。"
+        },
+        {
+          "catalog_id": "paper-d525c5e5115c512b",
+          "context": "图 2a、b 测量皮层表面温升，64 J/cm² 未进入后续疗效比较。"
+        },
+        {
+          "catalog_id": "paper-fdbf6bc71573350b",
+          "context": "先在健康鼠测温，再选照射条件。头皮剂量和脑表面估算剂量分别记录。"
         }
       ]
     },
@@ -1088,6 +1100,18 @@
         {
           "catalog_id": "paper-d45b61a771dfcedf",
           "context": "两个月龄组都接受连续 12 天的照光或假刺激。摘要未列逐只完成次数。"
+        },
+        {
+          "catalog_id": "paper-5f4d8c5f4a09a085",
+          "context": "术后恢复 3 天，随后 9 天内隔日照射。区分单段剂量和单次总时长。"
+        },
+        {
+          "catalog_id": "paper-d525c5e5115c512b",
+          "context": "隔日照射两周。32 J/cm² 用于引流实验，16 J/cm² 不能套用该结果。"
+        },
+        {
+          "catalog_id": "paper-fdbf6bc71573350b",
+          "context": "单次示踪与连续两周的组织测量回答不同问题。"
         }
       ]
     },

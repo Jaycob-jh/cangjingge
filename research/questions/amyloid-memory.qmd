@@ -32,6 +32,18 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/blokina-2024-eeg-sleep-course.qmd) · [期刊正文 Results 第三阶段、图 10｜脑组织可溶性 Aβ（pg/mL）](https://www.jove.com/t/67035/photobiomodulation-under-electroencephalographic-controls-sleep-for#:~:text=Figure%2010%3A)
 
+### Zinchenko · 2019：示踪物与模型鼠分开看
+
+健康鼠的示踪结果不能解释模型鼠每分钟排出多少 Aβ。
+
+[研究参数与结果](../../library/tpbm/zinchenko-2019-amyloid-drainage.qmd) · [Fig. 2K–M, pp. 4008–4009](https://pmc.ncbi.nlm.nih.gov/articles/PMC6701516/#g002) · [Results 3.3, Fig. 4D–G and Discussion, pp. 4011–4012](https://pmc.ncbi.nlm.nih.gov/articles/PMC6701516/#g004)
+
+### Li · 2023：三项读数来自不同测量
+
+图 3d、图 4b、图 4d 每组分别为 5、10、3 只，不能按个体配对。
+
+[研究参数与结果](../../library/tpbm/li-2023-amyloid-cervical.qmd) · [Fig. 3d](https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig3) · [Fig. 4a–d](https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig4)
+
 ## 做实验时看什么
 
 - 安排年龄匹配的对照，用同一只动物配对行为、连接和组织结果。
@@ -42,5 +54,7 @@ toc: true
 - [De Taboada 2011：斑块体积与总 Aβ42 会一起下降吗？](../../library/tpbm/de-taboada-2011-amyloid-808.qmd)
 - [Bowen Zhang 2026：40 Hz 和连续光改变的是同一个细胞反应吗？](../../library/tpbm/zhang-2026-glia-amyloid.qmd)
 - [Blokina · 2024：老龄小鼠在非快速眼动睡眠与清醒时接受 10 天光刺激](../../library/tpbm/blokina-2024-eeg-sleep-course.qmd)
+- [Zinchenko · 2019：示踪物注射位置如何影响颈深淋巴结的累积速率？](../../library/tpbm/zinchenko-2019-amyloid-drainage.qmd)
+- [Li · 2023：小鼠脑内斑块减少与颈深淋巴结示踪](../../library/tpbm/li-2023-amyloid-cervical.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

@@ -228,7 +228,10 @@
       "mccarthy-2010-parietal-course",
       "ilic-2006-rat-safety-course",
       "taylor-2024-concussion",
-      "saucedo-2021-age-cco"
+      "saucedo-2021-age-cco",
+      "zinchenko-2019-amyloid-drainage",
+      "li-2023-amyloid-cervical",
+      "lin-2025-drainage-ages"
     ],
     "evidence": [
       {
@@ -429,6 +432,32 @@
         "text": "假刺激只在首分钟出光 5 秒。这样可以模拟开始时的温热感，无法证明整个观察期内温度匹配。",
         "sources": [
           "control"
+        ]
+      },
+      {
+        "study": "zinchenko-2019-amyloid-drainage",
+        "heading": "头皮温度与脑表面剂量",
+        "text": "表 1 的温度来自头皮，脑表面剂量由作者换算。",
+        "sources": [
+          "laser",
+          "temp"
+        ]
+      },
+      {
+        "study": "li-2023-amyloid-cervical",
+        "heading": "测温后再选剂量",
+        "text": "最高档 64 J/cm² 的皮层表面温升为 1.52 °C，未继续用于行为实验。",
+        "sources": [
+          "temp"
+        ]
+      },
+      {
+        "study": "lin-2025-drainage-ages",
+        "heading": "先分清测量位置",
+        "text": "头皮 30 J/cm² 下皮层表面升温 0.39 °C。该读数不能用于推算人体温升。",
+        "sources": [
+          "temp",
+          "laser"
         ]
       }
     ],
@@ -2544,7 +2573,9 @@
     "studies": [
       "de-taboada-2011-amyloid-808",
       "zhang-2026-glia-amyloid",
-      "blokina-2024-eeg-sleep-course"
+      "blokina-2024-eeg-sleep-course",
+      "zinchenko-2019-amyloid-drainage",
+      "li-2023-amyloid-cervical"
     ],
     "evidence": [
       {
@@ -2569,6 +2600,24 @@
         "text": "图 10 报告老龄动物 NREM 照射后脑组织可溶性 Aβ 下降至接近成年参照水平，清醒照射未见同样下降。图 8–9 的颈深淋巴结荧光来自另外的单次实验。",
         "sources": [
           "r"
+        ]
+      },
+      {
+        "study": "zinchenko-2019-amyloid-drainage",
+        "heading": "示踪物与模型鼠分开看",
+        "text": "健康鼠的示踪结果不能解释模型鼠每分钟排出多少 Aβ。",
+        "sources": [
+          "brain",
+          "drain"
+        ]
+      },
+      {
+        "study": "li-2023-amyloid-cervical",
+        "heading": "三项读数来自不同测量",
+        "text": "图 3d、图 4b、图 4d 每组分别为 5、10、3 只，不能按个体配对。",
+        "sources": [
+          "brain",
+          "drain"
         ]
       }
     ],

@@ -134,6 +134,8 @@ route("human","impact","脑震荡认知测验 · ImPACT","Concussion testing · 
 
 categories.set("animal",["动物行为任务","Animal behavior"]);
 route("animal","water","水迷宫","Water maze","water maze",[
+  ["li-2023-amyloid-cervical", "behavior", "behavior"],
+  ["lin-2025-drainage-ages", "water", "water"],
   ["arias-2026-theta-gamma-rats","l","l"],
   ["xuan-2016-repeated-tbi","task_water","task_water"],
   ["liu-2026-neonatal-hypoxia","f6","f6"],
@@ -167,6 +169,8 @@ route("animal","tmaze","T 迷宫","T maze","T maze",[
   ["athari-2026-dose-synaptic-memory","r","r"],
 ]);
 route("animal","object","物体识别","Object recognition","object recognition",[
+  ["zinchenko-2019-amyloid-drainage", "obj", "obj"],
+  ["li-2023-amyloid-cervical", "behavior", "behavior"],
   ["meynaghizadeh-2019-stress-mb","task_object","task_object"],
   ["stevens-2024-transmitted-dose","r","r"],
   ["ma-2025-bbb","task_object","task_object"],
@@ -394,6 +398,9 @@ route("lab","seizure","发作行为与脑电放电","Seizures and discharges","s
   ["cardoso-2025-spontaneous-seizures","result","result"],
 ]);
 route("lab","drain","脑脊液引流与屏障","Drainage and barrier function","drainage",[
+  ["zinchenko-2019-amyloid-drainage", "drain", "drain"],
+  ["li-2023-amyloid-cervical", "drain", "drain"],
+  ["lin-2025-drainage-ages", "drain", "drain"],
   ["semyachkina-2023-sleep-drainage","r","r"],
   ["sleep-aging-2025","f3","f3"],
   ["ma-2025-bbb","r","r"],
@@ -578,6 +585,9 @@ export function taskSource(cards,task,paper){
 // Some originally arm-only papers now have study cards. Keep their reviewed
 // group restrictions and count each paper once in the task selector.
 const promoted=new Map([
+ ["31452991", "zinchenko-2019-amyloid-drainage"],
+ ["38095816", "li-2023-amyloid-cervical"],
+ ["41091090", "lin-2025-drainage-ages"],
  ['33636401','saucedo-2021-age-cco'],
  ['35368252','cardoso-2022-age-cco'],
  ['37109183','mcgee-2023-parkinson-motor'],
@@ -589,6 +599,11 @@ export function taskPaperCount(task){
  return ids.size;
 }
 function relevant(task,{group:g,paper:{card:id,id:pmid}}){
+  if(task.id==='drain' && promoted.get(pmid)===id && id){
+    if(pmid==='31452991')return false; // Healthy tracer cohort, no disease protocol.
+    if(pmid==='38095816')return g==='course:lymph2023-32';
+    if(pmid==='41091090')return false; // Single tracer session, separate from the course.
+  }
   if(promoted.get(pmid)===id&&id)return observations.some(([p,k,groups])=>
     p===pmid&&k===task.id&&groups.includes(g));
   switch(id){

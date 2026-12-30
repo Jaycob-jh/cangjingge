@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "studies": [
     {
       "id": "tian-2016",
@@ -16402,6 +16402,351 @@
         }
       ],
       "interpretation": "多个脑区分别检验，局部差异有待复核。组织酶活性不能直接说明认知改善。"
+    },
+    {
+      "id": "zinchenko-2019-amyloid-drainage",
+      "short": "Zinchenko · 2019",
+      "year": 2019,
+      "title": "Pilot study of transcranial photobiomodulation of lymphatic clearance of beta-amyloid from the mouse brain: breakthrough strategies for non-pharmacologic therapy of Alzheimer's disease.",
+      "title_zh": "示踪物注射位置如何影响颈深淋巴结的累积速率？",
+      "doi": "10.1364/boe.10.004003",
+      "fulltext": "https://doi.org/10.1364/boe.10.004003",
+      "journal": "Biomedical Optics Express",
+      "kind": "动物研究",
+      "questions": [
+        "amyloid-memory",
+        "heat-control"
+      ],
+      "measures": [
+        "脑内 Aβ、物体识别和颈深淋巴结示踪"
+      ],
+      "wavelengths": [
+        1267
+      ],
+      "mode_filter": "间歇照射",
+      "reading": "正式版全文，表 1、图 2–4",
+      "sources": {
+        "sample": {
+          "label": "Methods 2.1–2.2, Fig. 1",
+          "url": "https://doi.org/10.1364/boe.10.004003"
+        },
+        "laser": {
+          "label": "Methods 2.3, p. 4005",
+          "url": "https://doi.org/10.1364/boe.10.004003"
+        },
+        "temp": {
+          "label": "Table 1 and Results 3.1, p. 4008",
+          "url": "https://doi.org/10.1364/boe.10.004003"
+        },
+        "brain": {
+          "label": "Fig. 2K–M, pp. 4008–4009",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6701516/#g002"
+        },
+        "obj": {
+          "label": "Fig. 3B, p. 4010",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6701516/#g003"
+        },
+        "drain": {
+          "label": "Results 3.3, Fig. 4D–G and Discussion, pp. 4011–4012",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6701516/#g004"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "双侧海马注入 Aβ 的小鼠及独立的健康小鼠示踪实验",
+          "source": "sample"
+        },
+        "design": {
+          "value": "模型鼠比较照光和未照光。健康鼠分四处注射金纳米棒，每处每组 7 只",
+          "source": "drain"
+        },
+        "wavelength": {
+          "value": "1267 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "二极管激光，分段照射",
+          "source": "laser"
+        },
+        "target": {
+          "value": "剃毛后照射额部",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "准直透镜后 50、100、150、200 mW/cm²",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "直径 5 mm",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "每段照射 17 min，间歇 5 min，单次共 61 min",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "单段 51、102、153、204 J/cm²。按作者透射换算，脑表面分别为 18、25、32、39 J/cm²",
+          "source": "laser"
+        },
+        "control": {
+          "value": "另有完整和假手术对照。假手术不能当作关灯对照",
+          "source": "sample"
+        },
+        "readout": {
+          "value": "脑内 Aβ、物体识别和颈深淋巴结示踪",
+          "source": "drain"
+        },
+        "timing": {
+          "value": "术后恢复 3 天，随后 9 天内隔日照光，未报告实际出勤",
+          "source": "laser"
+        }
+      },
+      "results": [
+        {
+          "source": "temp",
+          "text": "表 1 中，32 和 39 J/cm² 对应的头皮温度为 33.0±1.7 和 37.2±1.2 °C。作者选用 32 J/cm²。"
+        },
+        {
+          "source": "brain",
+          "text": "模型鼠照光后脑内 Aβ 染色减少，以小斑块为主。图 2L 的柱形方向与正文对淋巴结的描述不一致，该项方向待核。"
+        },
+        {
+          "source": "obj",
+          "text": "照光后的模型鼠探索新物体的时间长于熟悉物体。"
+        },
+        {
+          "source": "drain",
+          "text": "健康鼠皮层或海马注射后，照光组淋巴结内金纳米棒的累积速率分别约为未照光组的 3.7 倍和 9.3 倍。"
+        }
+      ],
+      "interpretation": "倍数来自不同位置的金纳米棒实验，不能换算为模型鼠的 Aβ 清除率。"
+    },
+    {
+      "id": "li-2023-amyloid-cervical",
+      "short": "Li · 2023",
+      "year": 2023,
+      "title": "Photostimulation of lymphatic clearance of β-amyloid from mouse brain: a new strategy for the therapy of Alzheimer's disease.",
+      "title_zh": "小鼠脑内斑块减少与颈深淋巴结示踪",
+      "doi": "10.1007/s12200-023-00099-8",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/",
+      "journal": "Frontiers of Optoelectronics",
+      "kind": "动物研究",
+      "questions": [
+        "amyloid-memory",
+        "heat-control"
+      ],
+      "measures": [
+        "Aβ 斑块密度、淋巴结 Aβ 和伊文思蓝荧光"
+      ],
+      "wavelengths": [
+        1267
+      ],
+      "mode_filter": "间歇照射",
+      "reading": "正式版全文，图 1–4",
+      "sources": {
+        "sample": {
+          "label": "Animals, Fig. 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Sec3"
+        },
+        "laser": {
+          "label": "PBM treatment",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Sec4"
+        },
+        "temp": {
+          "label": "Fig. 2a–b, Results",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig2"
+        },
+        "behavior": {
+          "label": "Fig. 2c–h",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig2"
+        },
+        "brain": {
+          "label": "Fig. 3d",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig3"
+        },
+        "drain": {
+          "label": "Fig. 4a–d",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig4"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "4–6 月龄雄性 5xFAD 与野生型小鼠",
+          "source": "sample"
+        },
+        "design": {
+          "value": "先测三档温升，再比较两档行为表现，最后用 32 J/cm² 做引流实验",
+          "source": "temp"
+        },
+        "wavelength": {
+          "value": "1267 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "分段二极管激光",
+          "source": "laser"
+        },
+        "target": {
+          "value": "剃毛后照射矢状窦区",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "方法未单列辐照度",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "圆形，0.2 cm²",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "3 段各 17 min，间隔 5 min，共 61 min",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "矢状窦区 16、32、64 J/cm²，64 仅测温",
+          "source": "laser"
+        },
+        "control": {
+          "value": "未照光模型鼠。染料示踪另设野生型组",
+          "source": "drain"
+        },
+        "readout": {
+          "value": "Aβ 斑块密度、淋巴结 Aβ 和伊文思蓝荧光",
+          "source": "drain"
+        },
+        "timing": {
+          "value": "两周内隔日一次，未报告逐只完成次数",
+          "source": "laser"
+        }
+      },
+      "results": [
+        {
+          "source": "temp",
+          "text": "三个剂量下皮层表面温升依次为 0.37、0.42、1.52 °C。"
+        },
+        {
+          "source": "behavior",
+          "text": "32 J/cm² 组在水迷宫训练中较快找到平台。物体识别测试期，该组识别指数高于模型对照。"
+        },
+        {
+          "source": "brain",
+          "text": "与未照光模型鼠相比，32 J/cm² 组前额叶和海马斑块密度分别低 39% 和 36%，每组 5 只。"
+        },
+        {
+          "source": "drain",
+          "text": "照光组颈深淋巴结 Aβ 更多（每组 10 只）。染料荧光在第 60 和 80 分钟更高（每组 3 只，p＝0.029、0.036）。"
+        }
+      ],
+      "interpretation": "染料和 Aβ 分别测量，不能由染料强度推算 Aβ 排出量。"
+    },
+    {
+      "id": "lin-2025-drainage-ages",
+      "short": "Lin · 2025",
+      "year": 2025,
+      "title": "1275-nm Photobiomodulation Alleviates Brain Drainage Impairment as a Promising Therapeutic Strategy for Aging-Related Neurological Decline.",
+      "title_zh": "单次示踪与两周照光后的糖基化产物变化",
+      "doi": "10.1111/acel.70261",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/",
+      "journal": "Aging Cell",
+      "kind": "动物研究",
+      "questions": [
+        "heat-control"
+      ],
+      "measures": [
+        "荧光葡聚糖、晚期糖基化终末产物的覆盖面积"
+      ],
+      "wavelengths": [
+        1275
+      ],
+      "mode_filter": "间歇照射",
+      "reading": "正式版全文，图 1、5 及补充图 S1、S2 图注",
+      "sources": {
+        "sample": {
+          "label": "Animals, Methods 2.1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-sec-0003"
+        },
+        "laser": {
+          "label": "PBM Treatment, Methods 2.2 and Fig. S1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-sec-0004"
+        },
+        "temp": {
+          "label": "Results 3.1, Fig. S2B",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#:~:text=The%20temperature%20increased%20slightly"
+        },
+        "drain": {
+          "label": "Fig. 1B,E,I, Results 3.1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-fig-0001"
+        },
+        "water": {
+          "label": "Fig. 5A–C",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-fig-0005"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "D-半乳糖诱导的衰老模型雄鼠",
+          "source": "sample"
+        },
+        "design": {
+          "value": "分开测量健康鼠温升、单次示踪与模型鼠疗程后的组织指标",
+          "source": "temp"
+        },
+        "wavelength": {
+          "value": "1275 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "扩束二极管激光，分段照射",
+          "source": "laser"
+        },
+        "target": {
+          "value": "剃毛头皮，自由活动装置用于疗程照射",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "头皮 5、10、20、40 mW/cm²，估算脑表面 1.6、3.2、6.4、12.8 mW/cm²",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "均匀圆形，未列在体面积",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "每段 17 min，间歇 5 min，单次共 61 min",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "头皮约 15、30、60、120 J/cm²，脑表面估算约 5、10、20、40 J/cm²",
+          "source": "laser"
+        },
+        "control": {
+          "value": "未照光模型组与生理盐水对照组",
+          "source": "drain"
+        },
+        "readout": {
+          "value": "荧光葡聚糖、晚期糖基化终末产物的覆盖面积",
+          "source": "drain"
+        },
+        "timing": {
+          "value": "造模 8 周后每日一次共 2 周，单次示踪另测",
+          "source": "laser"
+        }
+      },
+      "results": [
+        {
+          "source": "temp",
+          "text": "皮层表面温升分别为 0.10、0.39、0.57、1.16 °C。后续选用头皮 30 J/cm²。"
+        },
+        {
+          "source": "drain",
+          "text": "与未照光模型鼠相比，单次照射后淋巴结示踪物覆盖面积更大（p＝0.0005）。两周后皮层糖基化产物覆盖面积更小（p＝0.0013），颈深淋巴结更大（p＝0.0453）。每组 5 只。"
+        },
+        {
+          "source": "water",
+          "text": "水迷宫训练第 4 天照光组逃避潜伏期较短（p＝0.0016）。"
+        }
+      ],
+      "interpretation": "单次示踪与疗程终点的物质不同，不能合并估计排出速度。"
     }
   ],
   "question_titles": {

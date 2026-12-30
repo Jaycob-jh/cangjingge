@@ -1,0 +1,16 @@
+---
+title: "一次示踪能解释两周后的代谢产物变化吗？"
+date: 2026-12-30
+doi: "10.1111/acel.70261"
+categories: [经颅光刺激]
+---
+
+**英文题名**　1275-nm Photobiomodulation Alleviates Brain Drainage Impairment as a Promising Therapeutic Strategy for Aging-Related Neurological Decline.
+
+**阅读范围**　正式版全文，图 1、方法和补充图 S1、S2 图注。期刊首发 2025-10-15。PMID 41091090。
+
+研究者比较了接受 1275 nm 照射和未照光的 D-半乳糖衰老模型鼠。单次照射后，照光组颈深淋巴结的荧光示踪物覆盖面积更大（p＝0.0005）。两周疗程后，皮层晚期糖基化终末产物的覆盖面积更小（p＝0.0013）。测的是不同物质，不能把两次读数连成一条清除曲线。近 30 天未找到紧扣问题的新原始研究，选这篇补位。[正式版全文，图 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-fig-0001) · [DOI](https://doi.org/10.1111/acel.70261)
+
+**结果出处**　图 1B、E 分别比较皮层和颈深淋巴结中晚期糖基化终末产物的覆盖面积。照光组皮层较低，淋巴结较高（p＝0.0453）。图 1I 用枕大池注入的荧光葡聚糖评估单次照光后的分布。每组 5 只。研究没有用示踪物直接追踪这些糖基化产物。
+
+[文献记录](../../library/record.html?id=paper-fdbf6bc71573350b) · [按问题读](../issues/2026-12-30-brain-drainage.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/lin-2025-drainage-ages.qmd) · [参数卡](../../library/tpbm/lin-2025-drainage-ages.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)

@@ -1,5 +1,105 @@
 [
   {
+    "date": "2026-12-30",
+    "identity": "doi:10.1364/boe.10.004003",
+    "title": "Pilot study of transcranial photobiomodulation of lymphatic clearance of beta-amyloid from the mouse brain: breakthrough strategies for non-pharmacologic therapy of Alzheimer's disease.",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1364/boe.10.004003",
+    "texts": [
+      "1. **Zinchenko 等，2019｜示踪物从哪里出发？**\n研究者给小鼠额部照射 1267 nm 激光。在健康小鼠的皮层注入金纳米棒后，照光组颈深淋巴结内的累积速率约为未照光组的 3.7 倍。改从海马注射，这个比值变成了 9.3。实验要固定注射位置。这些倍数只适用于示踪物，不能当作淀粉样蛋白（Aβ）的清除倍数。[正式版全文，图 4D–G](https://doi.org/10.1364/BOE.10.004003) · [PMID 31452991](https://pubmed.ncbi.nlm.nih.gov/31452991/)"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.1007/s12200-023-00099-8",
+    "title": "Photostimulation of lymphatic clearance of β-amyloid from mouse brain: a new strategy for the therapy of Alzheimer's disease.",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1007/s12200-023-00099-8",
+    "texts": [
+      "2. **Li 等，2023｜脑里少了，颈部也多了吗？**\n5xFAD 小鼠接受两周 1267 nm 照射。与未照光的模型鼠相比，照光组前额叶和海马的 Aβ 斑块密度分别低 39% 和 36%，颈深淋巴结的 Aβ 信号更高。另做染料示踪时，组间差异出现在第 60 和 80 分钟，但每组仅 3 只。复现实验应预先定好取样时间。[正式版全文，图 3d、4a–d](https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig4) · [DOI](https://doi.org/10.1007/s12200-023-00099-8)"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.1111/acel.70261",
+    "title": "1275-nm Photobiomodulation Alleviates Brain Drainage Impairment as a Promising Therapeutic Strategy for Aging-Related Neurological Decline.",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1111/acel.70261",
+    "texts": [
+      "3. **Lin 等，2025｜一次照光和两周疗程能合起来解释吗？**\n研究者比较了接受 1275 nm 照射和未照光的 D-半乳糖衰老模型鼠。单次照射后，照光组颈深淋巴结的荧光示踪物覆盖面积更大（p＝0.0005）。两周疗程后，皮层晚期糖基化终末产物的覆盖面积更小（p＝0.0013）。测的是不同物质，不能把两次读数连成一条清除曲线。近 30 天未找到紧扣问题的新原始研究，选这篇补位。[正式版全文，图 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12686585/#acel70261-fig-0001) · [DOI](https://doi.org/10.1111/acel.70261)"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.1371/journal.pbio.3001233",
+    "title": "Reduced coupling between cerebrospinal fluid flow and global brain activity is linked to Alzheimer disease-related pathology.",
+    "topic": "fMRI 脑网络",
+    "url": "https://doi.org/10.1371/journal.pbio.3001233",
+    "texts": [
+      "4. **Han 等，2021｜人体静息态 fMRI 能测到哪一步？**\n研究者分析了 118 人的 158 次静息态扫描。全脑血氧信号与脑脊液信号的耦合越弱，基线 PET 测得的皮层 Aβ 负荷越高，但耦合强弱与随后两年 Aβ 的变化没有显著关联。这项研究没有照光。人体试验可以借用这个无创指标观察生理变化，仍需独立测量 Aβ。[正式版全文，图 3A–B](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001233#pbio.3001233.g003) · [DOI](https://doi.org/10.1371/journal.pbio.3001233)"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.21203/rs.3.rs-11921159/v1",
+    "title": "利用 EEG 闭环反馈，为每名患者选择刺激靶点和剂量",
+    "topic": "精准神经调控",
+    "url": "https://doi.org/10.21203/rs.3.rs-11921159/v1",
+    "texts": [
+      "**英文标题**  \nEEG-Guided Closed-Loop Optimization of High-Definition Transcranial Direct Current Stimulation for Post-Stroke Upper-Limb Rehabilitation: A Feasibility Study\n\n**来源与日期**　Mulyana 等，Research Square，2026-12-28，预印本。\n\n**研究设计**　10 名慢性卒中患者，单臂可行性研究。采用32通道 EEG，通过 δ/α 功率比（DAR）确定刺激位置和极性，再从7档电流强度中选择个体参数。\n\n**关键结果**　最终选择的电流为0.75–1.75 mA。5次干预后，运动诱发电位潜伏期平均缩短6.81 ms，上肢运动评分提高3.22分。\n\n**为什么值得关注**　将脑状态测量、个体化靶点选择、电场模拟和生理反馈选参结合起来。\n\n**对 TLS 的启示**　可探索用刺激前 EEG 确定个体脑状态，再根据短时光刺激后的 EEG 变化筛选候选剂量，并结合 MCX 光传播模拟。\n\n**证据边界**　未经同行评审，样本小且无假刺激对照，尚不能证明个体化方案优于固定参数。\n\n原文：[Research Square](https://doi.org/10.21203/rs.3.rs-11921159/v1)"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.1016/j.brs.2026.103281",
+    "title": "从肌电信号中捕捉 TMS 诱发的皮质脊髓 β 振荡",
+    "topic": "精准神经调控",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250991/",
+    "texts": [
+      "**英文标题**  \nTMS-Evoked Corticospinal Beta Oscillations in Humans Recorded from Muscles\n\n**来源与日期**　Sarasquete 等，*Brain Stimulation*，2026-12-28 在线发表，12-30 入库。\n\n**研究设计**　健康人体实验，采用阈下单脉冲 TMS，系统改变强度、线圈方向和刺激位置，同步记录 EEG 与 EMG。\n\n**关键结果**　刺激后肌电出现短潜伏期 β 频段活动增强。皮质–肌肉相干性分析支持其与内源性 β 振荡具有共同的皮层来源。\n\n**为什么值得关注**　提供了从外周生理信号研究刺激诱发皮层节律的思路。\n\n**对 TLS 的启示**　可比较光刺激前后的自发振荡、诱发振荡及跨系统相干性，检验刺激是否改变原有节律的传递。\n\n**证据边界**　摘要未明确总样本量，抑制性中间神经元机制仍属于生理推断。\n\n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43250991/)"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.3389/fnins.2026.1974327",
+    "title": "个体化刺激强度对不同认知任务的影响并不一致",
+    "topic": "非侵入式脑刺激",
+    "url": "https://doi.org/10.3389/fnins.2026.1974327",
+    "texts": [
+      "**英文标题**  \nComparing individually calibrated intensities of transcutaneous cervical vagus nerve stimulation (tcVNS) across learning and attention tasks: an exploratory crossover study\n\n**来源与日期**　Ravestein 等，*Frontiers in Neuroscience*，2026-12-14 正式发表，12-29 延迟入库。\n\n**研究设计**　41 人自身交叉实验，依据个体可见唇部收缩阈值设置低、中、高三档经皮颈迷走神经刺激强度。\n\n**关键结果**　运动序列学习的反应时存在较明显的条件差异，但语言学习、空间记忆和持续注意未发现明确的强度相关差异。\n\n**为什么值得关注**　揭示个体化剂量研究中，不同认知终点可能呈现不同反应。\n\n**对 TLS 的启示**　建议分别预设反应时、准确率和延迟保持指标，避免用单个任务推断整体认知改善。\n\n**证据边界**　属于外周神经调控。未设假刺激，基线固定在首次访视，无法排除练习效应。\n\n原文：[期刊原文](https://doi.org/10.3389/fnins.2026.1974327)"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.31083/jin55880",
+    "title": "20 Hz tACS 改善卒中患者下肢运动，同时改变局部 β 功率",
+    "topic": "经颅电刺激",
+    "url": "https://doi.org/10.31083/jin55880",
+    "texts": [
+      "**英文标题**  \nβ-tACS for Lower-Limb Motor and Balance Recovery After Subacute Stroke: A Secondary Analysis of a Randomized Double-Blind Sham-Controlled Trial\n\n**来源与日期**　Xu 等，*Journal of Integrative Neuroscience*，2026-12-11 在线发表，12-30 延迟入库。\n\n**研究设计**　随机双盲假刺激对照试验的二次分析。50 人纳入临床分析，45 人具有完整配对的128通道 EEG 数据。\n\n**关键结果**　联合康复训练后，真刺激组下肢 Fugl-Meyer 评分比假刺激组高3.92分，Berg 平衡评分高4.39分。\n\n**脑电发现**　患侧下肢运动区相对 β 功率升高（FDR 校正后 p=0.042），探索性分析发现 δ 频段全脑特征路径长度增加（校正后 p=0.049）。\n\n**对 TLS 的启示**　可同时设置靶点局部频谱、全脑网络指标和行为终点，分别检验局部调控与远端网络效应。\n\n**证据边界**　二次分析，脑网络结果具有探索性，尚不能证明网络改变介导了运动改善。\n\n原文：[期刊原文](https://doi.org/10.31083/jin55880)"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.1016/j.nbd.2026.107739",
+    "title": "ALS 患者的皮层兴奋性异常具有明显时间尺度差异",
+    "topic": "经颅磁刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250917/",
+    "texts": [
+      "**英文标题**  \nMotor cortical inhibition and facilitation in amyotrophic lateral sclerosis: a threshold-tracking TMS study\n\n**来源与日期**　Ghapar 等，*Neurobiology of Disease*，2026-12-28 在线发表，12-30 入库。\n\n**研究设计**　28 名肌萎缩侧索硬化症患者与17名其他神经肌肉疾病对照，采用阈值追踪 TMS 测量多种皮层抑制和易化指标。\n\n**关键结果**　短间隔皮层内抑制显著减弱，3 ms 时组间差异最大。长间隔抑制存在诊断与刺激间隔的交互作用（p=0.020），但诊断主效应不显著。\n\n**为什么值得关注**　单一平均值可能掩盖不同时间尺度上的神经生理异常。\n\n**对 TLS 的启示**　可预设多个刺激后时间窗，检验刺激条件与时间的交互作用，区分即时反应和延迟效应。\n\n**证据边界**　疾病机制研究，无法据此确定光刺激对兴奋与抑制平衡的作用方向。\n\n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43250917/)"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "identity": "doi:10.1016/j.psychres.2026.117729",
+    "title": "电休克治疗后的居家 tDCS 维持干预具有初步可行性",
+    "topic": "经颅电刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250413/",
+    "texts": [
+      "**英文标题**  \nFeasibility and safety of home-based tDCS as maintenance treatment following acute and continuation ECT: a pilot study\n\n**来源与日期**　Baskonus 等，*Psychiatry Research*，2026-12-21 在线发表，12-30 延迟入库。\n\n**研究设计**　10 名经电休克治疗后病情稳定的难治性抑郁患者，4周居家 tDCS，计划20次干预，随后观察2周。\n\n**关键结果**　所有患者至少完成15次干预，未报告设备相关不良事件。随访期间1名患者出现具有临床意义的症状恶化。\n\n**为什么值得关注**　将依从性和可行性作为主要终点，适合早期居家设备研究参考。\n\n**对 TLS 的启示**　居家光刺激试验可独立记录实际完成次数、实际照射时间、设备运行记录、不良事件及停用原因。\n\n**证据边界**　小样本、无对照、随访较短，无法判断维持疗效。\n\n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43250413/)"
+    ]
+  },
+  {
     "date": "2026-12-29",
     "identity": "doi:10.1016/j.brs.2021.02.011",
     "title": "Transcranial laser stimulation: Mitochondrial and cerebrovascular effects in younger and older healthy adults.",

@@ -1,0 +1,60 @@
+---
+title: "示踪物注射位置如何影响颈深淋巴结的累积速率？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Zinchenko · 2019 · 动物研究**
+
+Pilot study of transcranial photobiomodulation of lymphatic clearance of beta-amyloid from the mouse brain: breakthrough strategies for non-pharmacologic therapy of Alzheimer's disease.
+
+*Biomedical Optics Express* · [DOI: 10.1364/boe.10.004003](https://doi.org/10.1364/boe.10.004003) · [阅读全文](https://doi.org/10.1364/boe.10.004003)
+
+阅读范围：正式版全文，表 1、图 2–4。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=zinchenko-2019-amyloid-drainage){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>双侧海马注入 Aβ 的小鼠及独立的健康小鼠示踪实验<br><a href="https://doi.org/10.1364/boe.10.004003" target="_blank" rel="noopener">Methods 2.1–2.2, Fig. 1</a></dd></div>
+<div><dt>研究设计</dt><dd>模型鼠比较照光和未照光。健康鼠分四处注射金纳米棒，每处每组 7 只<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6701516/#g004" target="_blank" rel="noopener">Results 3.3, Fig. 4D–G and Discussion, pp. 4011–4012</a></dd></div>
+<div><dt>波长</dt><dd>1267 nm<br><a href="https://doi.org/10.1364/boe.10.004003" target="_blank" rel="noopener">Methods 2.3, p. 4005</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>二极管激光，分段照射<br><a href="https://doi.org/10.1364/boe.10.004003" target="_blank" rel="noopener">Methods 2.3, p. 4005</a></dd></div>
+<div><dt>照射位置</dt><dd>剃毛后照射额部<br><a href="https://doi.org/10.1364/boe.10.004003" target="_blank" rel="noopener">Methods 2.3, p. 4005</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>准直透镜后 50、100、150、200 mW/cm²<br><a href="https://doi.org/10.1364/boe.10.004003" target="_blank" rel="noopener">Methods 2.3, p. 4005</a></dd></div>
+<div><dt>光斑</dt><dd>直径 5 mm<br><a href="https://doi.org/10.1364/boe.10.004003" target="_blank" rel="noopener">Methods 2.3, p. 4005</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每段照射 17 min，间歇 5 min，单次共 61 min<br><a href="https://doi.org/10.1364/boe.10.004003" target="_blank" rel="noopener">Methods 2.3, p. 4005</a></dd></div>
+<div><dt>剂量</dt><dd>单段 51、102、153、204 J/cm²。按作者透射换算，脑表面分别为 18、25、32、39 J/cm²<br><a href="https://doi.org/10.1364/boe.10.004003" target="_blank" rel="noopener">Methods 2.3, p. 4005</a></dd></div>
+<div><dt>对照怎么做</dt><dd>另有完整和假手术对照。假手术不能当作关灯对照<br><a href="https://doi.org/10.1364/boe.10.004003" target="_blank" rel="noopener">Methods 2.1–2.2, Fig. 1</a></dd></div>
+<div><dt>观察指标</dt><dd>脑内 Aβ、物体识别和颈深淋巴结示踪<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6701516/#g004" target="_blank" rel="noopener">Results 3.3, Fig. 4D–G and Discussion, pp. 4011–4012</a></dd></div>
+<div><dt>测量时间</dt><dd>术后恢复 3 天，随后 9 天内隔日照光，未报告实际出勤<br><a href="https://doi.org/10.1364/boe.10.004003" target="_blank" rel="noopener">Methods 2.3, p. 4005</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 表 1 中，32 和 39 J/cm² 对应的头皮温度为 33.0±1.7 和 37.2±1.2 °C。作者选用 32 J/cm²。（[Table 1 and Results 3.1, p. 4008](https://doi.org/10.1364/boe.10.004003)）
+- 模型鼠照光后脑内 Aβ 染色减少，以小斑块为主。图 2L 的柱形方向与正文对淋巴结的描述不一致，该项方向待核。（[Fig. 2K–M, pp. 4008–4009](https://pmc.ncbi.nlm.nih.gov/articles/PMC6701516/#g002)）
+- 照光后的模型鼠探索新物体的时间长于熟悉物体。（[Fig. 3B, p. 4010](https://pmc.ncbi.nlm.nih.gov/articles/PMC6701516/#g003)）
+- 健康鼠皮层或海马注射后，照光组淋巴结内金纳米棒的累积速率分别约为未照光组的 3.7 倍和 9.3 倍。（[Results 3.3, Fig. 4D–G and Discussion, pp. 4011–4012](https://pmc.ncbi.nlm.nih.gov/articles/PMC6701516/#g004)）
+
+## 对实验设计有什么用
+
+倍数来自不同位置的金纳米棒实验，不能换算为模型鼠的 Aβ 清除率。
+
+## 接着读
+
+- [怎样区分光照与加热效应？](../../research/questions/heat-control.qmd)
+- [小鼠照光后，淀粉样斑块变少就意味着记忆或脑网络恢复吗？](../../research/questions/amyloid-memory.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="zinchenko-2019-amyloid-drainage"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

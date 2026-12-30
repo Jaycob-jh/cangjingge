@@ -1,0 +1,16 @@
+---
+title: "脑内斑块减少时，颈深淋巴结收到了什么？"
+date: 2026-12-30
+doi: "10.1007/s12200-023-00099-8"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Photostimulation of lymphatic clearance of β-amyloid from mouse brain: a new strategy for the therapy of Alzheimer's disease.
+
+**阅读范围**　正式版全文，方法、图 1–4。期刊首发 2023-12-14。PMID 38095816。
+
+5xFAD 小鼠接受两周 1267 nm 照射。与未照光的模型鼠相比，照光组前额叶和海马的 Aβ 斑块密度分别低 39% 和 36%，颈深淋巴结的 Aβ 信号更高。另做染料示踪时，组间差异出现在第 60 和 80 分钟，但每组仅 3 只。复现实验应预先定好取样时间。[正式版全文，图 3d、4a–d](https://pmc.ncbi.nlm.nih.gov/articles/PMC10721782/#Fig4) · [DOI](https://doi.org/10.1007/s12200-023-00099-8)
+
+**结果出处**　图 3d 用组织透明化成像比较斑块密度，每组 5 只。图 4a、b 比较颈深淋巴结的 Aβ，每组 10 只，p＜0.001。图 4c、d 追踪从右侧脑室注入的伊文思蓝，60 分钟 p＝0.029，80 分钟 p＝0.036。切片中的 Aβ 和随时间到达的染料属于两项测量，不能据此计算每分钟排出的 Aβ 质量。
+
+[文献记录](../../library/record.html?id=paper-d525c5e5115c512b) · [按问题读](../issues/2026-12-30-brain-drainage.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/li-2023-amyloid-cervical.qmd) · [参数卡](../../library/tpbm/li-2023-amyloid-cervical.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
