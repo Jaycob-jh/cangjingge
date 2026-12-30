@@ -16747,6 +16747,341 @@
         }
       ],
       "interpretation": "单次示踪与疗程终点的物质不同，不能合并估计排出速度。"
+    },
+    {
+      "id": "hosseini-2025-resistant-depression",
+      "short": "Hosseini · 2025",
+      "year": 2025,
+      "title": "A high-power near-infrared photobiomodulation device: design, fabrication, and primary impact on treatment-resistant depression.",
+      "title_zh": "难治性抑郁患者接受八次前额照射后，评分如何变化？",
+      "doi": "10.1007/s10103-025-04732-0",
+      "fulltext": "https://link.springer.com/article/10.1007/s10103-025-04732-0",
+      "journal": "Lasers in Medical Science",
+      "kind": "患者",
+      "questions": [
+        "repeated-clinical",
+        "depression-controls"
+      ],
+      "measures": [
+        "HAM-D"
+      ],
+      "wavelengths": [
+        850
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "期刊全文",
+      "sources": {
+        "Sec6": {
+          "label": "方法 · Study design 与图 4",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6"
+        },
+        "Sec5": {
+          "label": "方法 · Device settings",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5"
+        },
+        "Sec7": {
+          "label": "结果第 1–3 段与图 5",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec7"
+        },
+        "Abs1": {
+          "label": "摘要 · 每位完成者的照射次数",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Abs1"
+        },
+        "Tab2": {
+          "label": "表 2 · HAM-D 中位数",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Tab2"
+        },
+        "Tab3": {
+          "label": "表 3 · HAM-D 均值",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Tab3"
+        }
+      },
+      "fields": {
+        "population": {
+          "source": "Sec7",
+          "value": "难治性抑郁患者 10 人，3 人退出，7 人完成"
+        },
+        "design": {
+          "source": "Sec6",
+          "value": "女性患者参加单组开放研究，干预前后比较"
+        },
+        "wavelength": {
+          "source": "Sec5",
+          "value": "850 nm，10 枚激光二极管"
+        },
+        "mode": {
+          "source": "Sec5",
+          "value": "方法记为准连续方波，10 Hz，占空比 50%。摘要称连续光"
+        },
+        "irradiance": {
+          "source": "Sec5",
+          "value": "平均 127 mW/cm²，模块设定总功率 5000 mW"
+        },
+        "spot": {
+          "source": "Sec5",
+          "value": "模块覆盖 19.63 cm²"
+        },
+        "target": {
+          "source": "Sec6",
+          "value": "先左额 F3，后右额 F4，每处 1 分钟"
+        },
+        "duration": {
+          "source": "Sec6",
+          "value": "计划 8 次，每次 2 分钟。方法写间隔 3 天，摘要称每日照射"
+        },
+        "dose": {
+          "source": "Sec5",
+          "value": "每脉冲 6.35 mJ/cm²，每次总能量 0.3 kJ。未单列单点整次能量密度"
+        },
+        "control": {
+          "source": "Sec7",
+          "value": "无平行对照，患者继续原有用药"
+        },
+        "readout": {
+          "source": "Sec6",
+          "value": "汉密尔顿抑郁量表总分（HAM-D）"
+        },
+        "timing": {
+          "source": "Sec6",
+          "value": "治疗前和疗程结束 4 周后评估。随访不计入照射"
+        }
+      },
+      "results": [
+        {
+          "source": "Tab2",
+          "text": "7 名完成者的 HAM-D 中位数从 23 降至 9。表 2 报告配对 Wilcoxon 检验 p = 0.018。"
+        },
+        {
+          "source": "Tab3",
+          "text": "表 3 的均值从 28.14 降至 8.71，配对 t 检验 p = 0.009。摘要的 p 值与表格不一致。"
+        }
+      ],
+      "interpretation": "没有假刺激对照，无法分离照光、持续用药和时间的影响。频次和模式按方法展示，摘要差异保留。"
+    },
+    {
+      "id": "liu-2025-restraint-stress",
+      "short": "Liu · 2025",
+      "year": 2025,
+      "title": "Near-infrared laser transcranial photobiomodulation for the treatment of chronic stress-induced low sexual desire in male mice",
+      "title_zh": "慢性束缚应激小鼠的行为和激素变化出现在相同剂量吗？",
+      "doi": "10.1007/s10103-025-04731-1",
+      "fulltext": "https://link.springer.com/article/10.1007/s10103-025-04731-1",
+      "journal": "Lasers in Medical Science",
+      "kind": "动物",
+      "questions": [
+        "stress-recovery",
+        "penetration"
+      ],
+      "measures": [
+        "FST",
+        "TST",
+        "Cortisol"
+      ],
+      "wavelengths": [
+        808
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "期刊全文",
+      "sources": {
+        "Sec3": {
+          "label": "方法 · Animals and study design",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3"
+        },
+        "Sec5": {
+          "label": "方法 · NIR-tPBM therapy 与图 1B",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5"
+        },
+        "Sec6": {
+          "label": "方法 · 行为测试时间",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec6"
+        },
+        "Sec12": {
+          "label": "结果 · 图 2A、B 及对应统计值",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec12"
+        },
+        "Sec13": {
+          "label": "结果 · 图 2C、D 与激素比较",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec13"
+        },
+        "Fig3": {
+          "label": "图 3A–C · 交配相关行为",
+          "url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Fig3"
+        }
+      },
+      "fields": {
+        "population": {
+          "source": "Sec3",
+          "value": "8 周龄雄性 Balb/c 小鼠，随机分 6 组，每组 8 只"
+        },
+        "design": {
+          "source": "Sec3",
+          "value": "正常对照和 5 个慢性束缚应激组。应激与照光同期开始"
+        },
+        "wavelength": {
+          "source": "Sec5",
+          "value": "808 nm 二极管激光"
+        },
+        "mode": {
+          "source": "Sec5",
+          "value": "10 Hz，占空比 88%"
+        },
+        "irradiance": {
+          "source": "Sec5",
+          "value": "5.0 W/cm²，输出功率 200 mW"
+        },
+        "spot": {
+          "source": "Sec5",
+          "value": "0.0352 cm²"
+        },
+        "target": {
+          "source": "Sec5",
+          "value": "头背侧中线，双眼与双耳之间。入射 100 J/cm² 时，前额叶表面和下丘脑的估算值分别为 32 和 4 J/cm²"
+        },
+        "duration": {
+          "source": "Sec5",
+          "value": "每周 3 次，持续 3 周。同日照射安排在应激结束至少 3 小时后"
+        },
+        "dose": {
+          "source": "Sec5",
+          "value": "入射 12.5、25、50、100 J/cm²，分别照射 2.5、5、10、20 秒"
+        },
+        "control": {
+          "source": "Sec3",
+          "value": "正常对照与应激 0 J 组分开。0 J 组未说明是否模拟操作"
+        },
+        "readout": {
+          "source": "Sec12",
+          "value": "强迫游泳与悬尾不动时间"
+        },
+        "timing": {
+          "source": "Sec6",
+          "value": "应激和照射结束次日进行两项行为测试"
+        }
+      },
+      "results": [
+        {
+          "source": "Sec12",
+          "text": "图 2A 中，4 档剂量的游泳不动时间均短于应激 0 J 组。按剂量递增，p 依次为 0.0052、< 0.001、< 0.001、0.041。"
+        },
+        {
+          "source": "Sec13",
+          "text": "图 2C、D 中，4 档剂量的皮质醇均低于应激 0 J 组（p < 0.001），各组睾酮差异未达显著。"
+        },
+        {
+          "source": "Fig3",
+          "text": "图 3A 中，只有 100 J/cm² 组嗅探时间占比显著高于应激 0 J 组。"
+        }
+      ],
+      "interpretation": "不同任务的剂量反应不同。图 2B 为 25 J/cm² 组标星，正文却写 p = 0.076，悬尾结果的显著性待核。"
+    },
+    {
+      "id": "mohammed-2022-reserpine",
+      "short": "Mohammed · 2022",
+      "year": 2022,
+      "title": "Antidepressant and antioxidant effects of transcranial irradiation with 830-nm low-power laser in an animal model of depression.",
+      "title_zh": "在利血平模型中，照光后大鼠的游泳行为有何变化？",
+      "doi": "10.1007/s10103-021-03410-1",
+      "fulltext": "https://link.springer.com/article/10.1007/s10103-021-03410-1",
+      "journal": "Lasers in Medical Science",
+      "kind": "动物",
+      "questions": [
+        "depression-controls"
+      ],
+      "measures": [
+        "FST"
+      ],
+      "wavelengths": [
+        830
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊全文",
+      "sources": {
+        "Sec3": {
+          "label": "方法 · 实验动物",
+          "url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec3"
+        },
+        "Sec4": {
+          "label": "方法 · Experimental design 与图 1",
+          "url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4"
+        },
+        "Sec5": {
+          "label": "方法 · Laser irradiation protocol 与图 2",
+          "url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec5"
+        },
+        "Tab1": {
+          "label": "表 1 · 830 nm 激光参数",
+          "url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Tab1"
+        },
+        "Tab2": {
+          "label": "表 2 · 强迫游泳测试",
+          "url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Tab2"
+        },
+        "Sec21": {
+          "label": "讨论首段 · 每次照射总时长",
+          "url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec21"
+        }
+      },
+      "fields": {
+        "population": {
+          "source": "Sec3",
+          "value": "30 只成年雄性 Wistar 大鼠"
+        },
+        "design": {
+          "source": "Sec4",
+          "value": "每组 10 只。第 1–14 天造模或给予溶剂，第 15–28 天进入干预阶段"
+        },
+        "wavelength": {
+          "source": "Tab1",
+          "value": "830 nm，100 mW"
+        },
+        "mode": {
+          "source": "Tab1",
+          "value": "连续光"
+        },
+        "irradiance": {
+          "source": "Tab1",
+          "value": "127.4 mW/cm²"
+        },
+        "spot": {
+          "source": "Tab1",
+          "value": "直径 1 cm，面积 0.785 cm²"
+        },
+        "target": {
+          "source": "Sec4",
+          "value": "前囟与后囟之间，沿中线两侧各 3 点"
+        },
+        "duration": {
+          "source": "Sec5",
+          "value": "头部 6 点，每点 2 分钟"
+        },
+        "dose": {
+          "source": "Tab1",
+          "value": "15.28 J/cm²，每点 11.99 J，每次 71.96 J"
+        },
+        "control": {
+          "source": "Sec4",
+          "value": "模型组只用利血平。正常对照用溶剂并接受关灯假刺激。两组分别比较"
+        },
+        "readout": {
+          "source": "Tab2",
+          "value": "强迫游泳不动、游泳与攀爬时间"
+        },
+        "timing": {
+          "source": "Sec4",
+          "value": "第 15–28 天每天照射，持续 2 周，实验结束时测行为"
+        }
+      },
+      "results": [
+        {
+          "source": "Tab2",
+          "text": "表 2 每组 7 只。不动时间为模型组 3.0 ± 0.39、模型加照光组 0.95 ± 0.24、溶剂加假刺激组 0.75 ± 0.29 分钟（均值 ± 标准误）。"
+        },
+        {
+          "source": "Tab2",
+          "text": "表 2 中模型加照光组的不动时间短于模型组（不同字母，p < 0.05）。攀爬时间组间差异未达显著（p = 0.964）。"
+        }
+      ],
+      "interpretation": "关灯对照用了溶剂，不能检验利血平模型中的假刺激效应。表 2 的样本量不能用来推算动物的照射次数。"
     }
   ],
   "question_titles": {

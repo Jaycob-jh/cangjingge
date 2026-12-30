@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="pulse-duty"></div>
 <section class="topic-bibliography" aria-label="脉冲频率与占空比相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">45 篇论文</p>
+<p data-topic-count aria-live="polite">47 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -124,6 +124,15 @@
 <a href="../library/record.html?id=paper-977ee45b56c2be34">查看文献详情</a> · <a href="../notes/posts/kazmi-2026-migraine-inflammatory-readouts.html">论文笔记</a> · <a href="../library/tpbm/kazmi-2026-migraine.html">参数与图表</a> · <a href="tpbm-compare.html?selected=kazmi-2026-migraine">加入对比</a>
 </p>
 </article>
+<article id="paper-2ac8c96bf596a242f4b4" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10103-025-04732-0">A high-power near-infrared photobiomodulation device: design, fabrication, and primary impact on treatment-resistant depression.</a></h3>
+<p>2025 · Hosseini SH; Zamani SA; Baleghi Y · Lasers in medical science</p>
+<p class="topic-doi">10.1007/s10103-025-04732-0</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-285af875d9e08fb3">查看文献详情</a> · <a href="../library/tpbm/hosseini-2025-resistant-depression.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hosseini-2025-resistant-depression">加入对比</a>
+</p>
+<p>方法记为准连续方波，10 Hz，占空比 50%。摘要称连续光。</p>
+</article>
 <article id="paper-075c83df29b06a1431cb" class="topic-paper">
 <h3><a href="https://doi.org/10.1002/jbio.70004">Advanced Intervention Effects of Pulsed and Steady Transcranial Photobiomodulation on Sleep, Mood, and EEG Signal Regulation</a></h3>
 <p>2025 · Zhang X; Miao X; Jiang H · Journal of biophotonics</p>
@@ -147,6 +156,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-659c6d25ffaa413c">查看文献详情</a> · <a href="../library/tpbm/shirokov-2025-gbm-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=shirokov-2025-gbm-course">加入对比</a>
 </p>
+</article>
+<article id="paper-688f1617a635fe3d34d9" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10103-025-04731-1">Near-infrared laser transcranial photobiomodulation for the treatment of chronic stress-induced low sexual desire in male mice</a></h3>
+<p>2025 · Liu G; Su X; Li F · Lasers in medical science</p>
+<p class="topic-doi">10.1007/s10103-025-04731-1</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-223ae106ed7e245c">查看文献详情</a> · <a href="../library/tpbm/liu-2025-restraint-stress.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2025-restraint-stress">加入对比</a>
+</p>
+<p>10 Hz，占空比 88%。</p>
 </article>
 <article id="paper-7cfc5809162003ec589c" class="topic-paper">
 <h3><a href="https://doi.org/10.3389/frcha.2025.1477839">Transcranial photobiomodulation for reducing symptoms of autism spectrum disorder and modulating brain electrophysiology in children aged 2-7: an open label study</a></h3>

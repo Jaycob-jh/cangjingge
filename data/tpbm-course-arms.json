@@ -84154,6 +84154,1756 @@
           "course_plan_id": "zin2019-frontal-39"
         }
       ]
+    },
+    {
+      "id": "hosseini-2025-resistant-depression-f3",
+      "study_id": "hosseini-2025-resistant-depression",
+      "paper_id": "41288780",
+      "doi": "10.1007/s10103-025-04732-0",
+      "title": "A high-power near-infrared photobiomodulation device: design, fabrication, and primary impact on treatment-resistant depression.",
+      "author": "Hosseini",
+      "year": "2025",
+      "label": "先照左额 F3",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Target",
+          "value": "先照左额 F3",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "8",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "方法规定相隔 3 天，摘要称每日",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser_Diode",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "850",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Power_mW",
+          "value": "5000",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "19.63",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "127",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "50",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "左右两处共享 8 次访视。每处 1 分钟，整次 2 分钟。127 mW/cm² 为平均值。摘要与方法的频次和光模式有出入。",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f3"
+        }
+      ]
+    },
+    {
+      "id": "hosseini-2025-resistant-depression-f4",
+      "study_id": "hosseini-2025-resistant-depression",
+      "paper_id": "41288780",
+      "doi": "10.1007/s10103-025-04732-0",
+      "title": "A high-power near-infrared photobiomodulation device: design, fabrication, and primary impact on treatment-resistant depression.",
+      "author": "Hosseini",
+      "year": "2025",
+      "label": "再照右额 F4",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Target",
+          "value": "再照右额 F4",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "8",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Treatment_Interval",
+          "value": "方法规定相隔 3 天，摘要称每日",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Duration_min",
+          "value": "1",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser_Diode",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "850",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Power_mW",
+          "value": "5000",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "19.63",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "127",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "50",
+          "kind": "Direct",
+          "where": "方法 · Device settings",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "左右两处共享 8 次访视。每处 1 分钟，整次 2 分钟。127 mW/cm² 为平均值。摘要与方法的频次和光模式有出入。",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-f4"
+        }
+      ]
+    },
+    {
+      "id": "hosseini-2025-resistant-depression-completed",
+      "study_id": "hosseini-2025-resistant-depression",
+      "paper_id": "41288780",
+      "doi": "10.1007/s10103-025-04732-0",
+      "title": "A high-power near-infrared photobiomodulation device: design, fabrication, and primary impact on treatment-resistant depression.",
+      "author": "Hosseini",
+      "year": "2025",
+      "label": "完成者 · 双侧合计访视",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Human",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-completed"
+        },
+        {
+          "field": "Health_Status",
+          "value": "Disease",
+          "kind": "Direct",
+          "where": "方法 · Study design 与图 4",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-completed"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "结果第 1–3 段与图 5",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec7",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-completed"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "kind": "Direct",
+          "where": "结果第 1–3 段与图 5",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec7",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-completed"
+        },
+        {
+          "field": "Total_Sessions",
+          "value": "8",
+          "kind": "Direct",
+          "where": "摘要 · 每位完成者的照射次数",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Abs1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-completed"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "结果报告 10 人中 7 人完成，完成者每人接受 8 次干预。3 人退出，未列各自照射次数。",
+          "kind": "Direct",
+          "where": "结果第 1–3 段与图 5",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec7",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "hosseini-2025-resistant-depression-completed"
+        }
+      ]
+    },
+    {
+      "id": "liu-2025-restraint-stress-crs-12p5",
+      "study_id": "liu-2025-restraint-stress",
+      "paper_id": "41240116",
+      "doi": "10.1007/s10103-025-04731-1",
+      "title": "Near-infrared laser transcranial photobiomodulation for the treatment of chronic stress-induced low sexual desire in male mice",
+      "author": "Liu",
+      "year": "2025",
+      "label": "应激组 · 入射 12.5 J/cm²",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Target",
+          "value": "双眼与双耳之间的头背侧中线",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser_Diode",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Power_mW",
+          "value": "200",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "0.0352",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "5000",
+          "kind": "Converted",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "5.0 W/cm² × 1000 = 5000 mW/cm²",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "88",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "12.5",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.04166667",
+          "kind": "Converted",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "2.5 s ÷ 60",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每次 2.5 秒。前额叶表面估算 4 J/cm²，下丘脑估算 0.5 J/cm²。未报告总次数或逐只出勤。",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-12p5"
+        }
+      ]
+    },
+    {
+      "id": "liu-2025-restraint-stress-crs-25",
+      "study_id": "liu-2025-restraint-stress",
+      "paper_id": "41240116",
+      "doi": "10.1007/s10103-025-04731-1",
+      "title": "Near-infrared laser transcranial photobiomodulation for the treatment of chronic stress-induced low sexual desire in male mice",
+      "author": "Liu",
+      "year": "2025",
+      "label": "应激组 · 入射 25 J/cm²",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Target",
+          "value": "双眼与双耳之间的头背侧中线",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser_Diode",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Power_mW",
+          "value": "200",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "0.0352",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "5000",
+          "kind": "Converted",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "5.0 W/cm² × 1000 = 5000 mW/cm²",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "88",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "25",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.08333333",
+          "kind": "Converted",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "5 s ÷ 60",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每次 5 秒。前额叶表面估算 8 J/cm²，下丘脑估算 1 J/cm²。未报告总次数或逐只出勤。",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-25"
+        }
+      ]
+    },
+    {
+      "id": "liu-2025-restraint-stress-crs-50",
+      "study_id": "liu-2025-restraint-stress",
+      "paper_id": "41240116",
+      "doi": "10.1007/s10103-025-04731-1",
+      "title": "Near-infrared laser transcranial photobiomodulation for the treatment of chronic stress-induced low sexual desire in male mice",
+      "author": "Liu",
+      "year": "2025",
+      "label": "应激组 · 入射 50 J/cm²",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Target",
+          "value": "双眼与双耳之间的头背侧中线",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser_Diode",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Power_mW",
+          "value": "200",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "0.0352",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "5000",
+          "kind": "Converted",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "5.0 W/cm² × 1000 = 5000 mW/cm²",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "88",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "50",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.16666667",
+          "kind": "Converted",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "10 s ÷ 60",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每次 10 秒。前额叶表面估算 16 J/cm²，下丘脑估算 2 J/cm²。未报告总次数或逐只出勤。",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-50"
+        }
+      ]
+    },
+    {
+      "id": "liu-2025-restraint-stress-crs-100",
+      "study_id": "liu-2025-restraint-stress",
+      "paper_id": "41240116",
+      "doi": "10.1007/s10103-025-04731-1",
+      "title": "Near-infrared laser transcranial photobiomodulation for the treatment of chronic stress-induced low sexual desire in male mice",
+      "author": "Liu",
+      "year": "2025",
+      "label": "应激组 · 入射 100 J/cm²",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Sessions_Per_Week",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "3",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Target",
+          "value": "双眼与双耳之间的头背侧中线",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser_Diode",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "PW",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "808",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Power_mW",
+          "value": "200",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "0.0352",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "5000",
+          "kind": "Converted",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "5.0 W/cm² × 1000 = 5000 mW/cm²",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Duty_Cycle_pct",
+          "value": "88",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Pulse_Frequency_Hz",
+          "value": "10",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "100",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        },
+        {
+          "field": "Duration_min",
+          "value": "0.33333333",
+          "kind": "Converted",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "20 s ÷ 60",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100",
+          "durationBasis": "elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "每次 20 秒。前额叶表面估算 32 J/cm²，下丘脑估算 4 J/cm²。未报告总次数或逐只出勤。",
+          "kind": "Direct",
+          "where": "方法 · NIR-tPBM therapy 与图 1B",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-100"
+        }
+      ]
+    },
+    {
+      "id": "liu-2025-restraint-stress-crs-zero",
+      "study_id": "liu-2025-restraint-stress",
+      "paper_id": "41240116",
+      "doi": "10.1007/s10103-025-04731-1",
+      "title": "Near-infrared laser transcranial photobiomodulation for the treatment of chronic stress-induced low sexual desire in male mice",
+      "author": "Liu",
+      "year": "2025",
+      "label": "应激 · 0 J 对照",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-zero"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-zero"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-zero"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "正常对照与应激 0 J 组分开。0 J 组未说明是否模拟操作",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-crs-zero"
+        }
+      ]
+    },
+    {
+      "id": "liu-2025-restraint-stress-unstressed",
+      "study_id": "liu-2025-restraint-stress",
+      "paper_id": "41240116",
+      "doi": "10.1007/s10103-025-04731-1",
+      "title": "Near-infrared laser transcranial photobiomodulation for the treatment of chronic stress-induced low sexual desire in male mice",
+      "author": "Liu",
+      "year": "2025",
+      "label": "正常对照",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-unstressed"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-unstressed"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-unstressed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "正常对照与应激 0 J 组分开。0 J 组未说明是否模拟操作",
+          "kind": "Direct",
+          "where": "方法 · Animals and study design",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec3",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "liu-2025-restraint-stress-unstressed"
+        }
+      ]
+    },
+    {
+      "id": "mohammed-2022-reserpine-light",
+      "study_id": "mohammed-2022-reserpine",
+      "paper_id": "34487275",
+      "doi": "10.1007/s10103-021-03410-1",
+      "title": "Antidepressant and antioxidant effects of transcranial irradiation with 830-nm low-power laser in an animal model of depression.",
+      "author": "Mohammed",
+      "year": "2022",
+      "label": "利血平加照光 · 第 15–28 天",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Target",
+          "value": "前囟与后囟之间，沿中线两侧各 3 点",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Sessions_Per_Day",
+          "value": "1",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser_Diode",
+          "kind": "Direct",
+          "where": "表 1 · 830 nm 激光参数",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Tab1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Light_Mode",
+          "value": "CW",
+          "kind": "Direct",
+          "where": "表 1 · 830 nm 激光参数",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Tab1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "830",
+          "kind": "Direct",
+          "where": "表 1 · 830 nm 激光参数",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Tab1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Power_mW",
+          "value": "100",
+          "kind": "Direct",
+          "where": "表 1 · 830 nm 激光参数",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Tab1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Spot_Area_cm2",
+          "value": "0.785",
+          "kind": "Direct",
+          "where": "表 1 · 830 nm 激光参数",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Tab1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "127.4",
+          "kind": "Direct",
+          "where": "表 1 · 830 nm 激光参数",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Tab1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "15.28",
+          "kind": "Direct",
+          "where": "表 1 · 830 nm 激光参数",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Tab1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Total_Energy_J",
+          "value": "71.96",
+          "kind": "Direct",
+          "where": "表 1 · 830 nm 激光参数",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Tab1",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        },
+        {
+          "field": "Duration_min",
+          "value": "2",
+          "kind": "Direct",
+          "where": "方法 · Laser irradiation protocol 与图 2",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec5",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light",
+          "durationBasis": "per_site"
+        },
+        {
+          "field": "Duration_min",
+          "value": "12",
+          "kind": "Direct",
+          "where": "讨论首段 · 每次照射总时长",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec21",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light",
+          "durationBasis": "on_and_elapsed"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "第 15–28 天每天照射。表 1 写 14 天，未另报总次数或逐只出勤。",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-light"
+        }
+      ]
+    },
+    {
+      "id": "mohammed-2022-reserpine-reserpine",
+      "study_id": "mohammed-2022-reserpine",
+      "paper_id": "34487275",
+      "doi": "10.1007/s10103-021-03410-1",
+      "title": "Antidepressant and antioxidant effects of transcranial irradiation with 830-nm low-power laser in an animal model of depression.",
+      "author": "Mohammed",
+      "year": "2022",
+      "label": "利血平模型 · 无照光",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-reserpine"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Comparator",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-reserpine"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-reserpine"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "全程仅造模和维持模型，无照光疗程。",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-reserpine"
+        }
+      ]
+    },
+    {
+      "id": "mohammed-2022-reserpine-sham",
+      "study_id": "mohammed-2022-reserpine",
+      "paper_id": "34487275",
+      "doi": "10.1007/s10103-021-03410-1",
+      "title": "Antidepressant and antioxidant effects of transcranial irradiation with 830-nm low-power laser in an animal model of depression.",
+      "author": "Mohammed",
+      "year": "2022",
+      "label": "溶剂加关灯假刺激 · 第 15–28 天",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-sham"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-sham"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-sham"
+        },
+        {
+          "field": "Course_Weeks",
+          "value": "2",
+          "kind": "Converted",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "14 days ÷ 7",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-sham"
+        },
+        {
+          "field": "Sham_Method",
+          "value": "前 14 天给予溶剂，后 14 天给予溶剂并关闭激光。未单列假刺激每次时长。",
+          "kind": "Direct",
+          "where": "方法 · Experimental design 与图 1",
+          "source_url": "https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "mohammed-2022-reserpine-sham"
+        }
+      ]
     }
   ],
   "documents": {
@@ -84758,6 +86508,15 @@
     ],
     "10.1249/mss.0000000000003364": [
       "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000003364~a-randomized-double-blind-placebo-controlled-clinical-trial"
+    ],
+    "10.1007/s10103-025-04732-0": [
+      "https://link.springer.com/article/10.1007/s10103-025-04732-0"
+    ],
+    "10.1007/s10103-025-04731-1": [
+      "https://link.springer.com/article/10.1007/s10103-025-04731-1"
+    ],
+    "10.1007/s10103-021-03410-1": [
+      "https://link.springer.com/article/10.1007/s10103-021-03410-1"
     ]
   }
 }

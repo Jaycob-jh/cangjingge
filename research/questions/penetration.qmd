@@ -176,6 +176,12 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 
 [研究参数与结果](../../library/tpbm/salehpour-2016-red-nir-stress-course.qmd) · [正式版 pp. 698–699，Forced Swimming Test、图 3](https://doi.org/10.1002/lsm.22542)
 
+### Liu · 2025：同一入射剂量到达不同深度
+
+头背侧中线，双眼与双耳之间。入射 100 J/cm² 时，前额叶表面和下丘脑的估算值分别为 32 和 4 J/cm²。图 3A 中，只有 100 J/cm² 组嗅探时间占比显著高于应激 0 J 组。
+
+[研究参数与结果](../../library/tpbm/liu-2025-restraint-stress.qmd) · [方法 · NIR-tPBM therapy 与图 1B](https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5) · [图 3A–C · 交配相关行为](https://link.springer.com/article/10.1007/s10103-025-04731-1#Fig3)
+
 ## 做实验时看什么
 
 - 头皮剂量、模型预测的脑内剂量和实测脑信号分别保存。
@@ -211,5 +217,6 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 - [McCarthy · 2010：双侧顶区 808 nm 照射一次或三次后的大鼠长期组织学](../../library/tpbm/mccarthy-2010-parietal-course.qmd)
 - [Ilic · 2006：完整大鼠脑中的 808 nm 重复照射与高剂量组织学比较](../../library/tpbm/ilic-2006-rat-safety-course.qmd)
 - [Salehpour · 2016：慢性轻度应激大鼠 630 与 810 nm 头皮照射三周](../../library/tpbm/salehpour-2016-red-nir-stress-course.qmd)
+- [Liu · 2025：慢性束缚应激小鼠的行为和激素变化出现在相同剂量吗？](../../library/tpbm/liu-2025-restraint-stress.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

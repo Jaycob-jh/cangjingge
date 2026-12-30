@@ -1,0 +1,58 @@
+---
+title: "难治性抑郁患者接受八次前额照射后，评分如何变化？"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Hosseini · 2025 · 患者**
+
+A high-power near-infrared photobiomodulation device: design, fabrication, and primary impact on treatment-resistant depression.
+
+*Lasers in Medical Science* · [DOI: 10.1007/s10103-025-04732-0](https://doi.org/10.1007/s10103-025-04732-0) · [阅读全文](https://link.springer.com/article/10.1007/s10103-025-04732-0)
+
+阅读范围：期刊全文。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=hosseini-2025-resistant-depression){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>难治性抑郁患者 10 人，3 人退出，7 人完成<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec7" target="_blank" rel="noopener">结果第 1–3 段与图 5</a></dd></div>
+<div><dt>研究设计</dt><dd>女性患者参加单组开放研究，干预前后比较<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6" target="_blank" rel="noopener">方法 · Study design 与图 4</a></dd></div>
+<div><dt>波长</dt><dd>850 nm，10 枚激光二极管<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5" target="_blank" rel="noopener">方法 · Device settings</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>方法记为准连续方波，10 Hz，占空比 50%。摘要称连续光<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5" target="_blank" rel="noopener">方法 · Device settings</a></dd></div>
+<div><dt>照射位置</dt><dd>先左额 F3，后右额 F4，每处 1 分钟<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6" target="_blank" rel="noopener">方法 · Study design 与图 4</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>平均 127 mW/cm²，模块设定总功率 5000 mW<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5" target="_blank" rel="noopener">方法 · Device settings</a></dd></div>
+<div><dt>光斑</dt><dd>模块覆盖 19.63 cm²<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5" target="_blank" rel="noopener">方法 · Device settings</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>计划 8 次，每次 2 分钟。方法写间隔 3 天，摘要称每日照射<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6" target="_blank" rel="noopener">方法 · Study design 与图 4</a></dd></div>
+<div><dt>剂量</dt><dd>每脉冲 6.35 mJ/cm²，每次总能量 0.3 kJ。未单列单点整次能量密度<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec5" target="_blank" rel="noopener">方法 · Device settings</a></dd></div>
+<div><dt>对照怎么做</dt><dd>无平行对照，患者继续原有用药<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec7" target="_blank" rel="noopener">结果第 1–3 段与图 5</a></dd></div>
+<div><dt>观察指标</dt><dd>汉密尔顿抑郁量表总分（HAM-D）<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6" target="_blank" rel="noopener">方法 · Study design 与图 4</a></dd></div>
+<div><dt>测量时间</dt><dd>治疗前和疗程结束 4 周后评估。随访不计入照射<br><a href="https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6" target="_blank" rel="noopener">方法 · Study design 与图 4</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 7 名完成者的 HAM-D 中位数从 23 降至 9。表 2 报告配对 Wilcoxon 检验 p = 0.018。（[表 2 · HAM-D 中位数](https://link.springer.com/article/10.1007/s10103-025-04732-0#Tab2)）
+- 表 3 的均值从 28.14 降至 8.71，配对 t 检验 p = 0.009。摘要的 p 值与表格不一致。（[表 3 · HAM-D 均值](https://link.springer.com/article/10.1007/s10103-025-04732-0#Tab3)）
+
+## 对实验设计有什么用
+
+没有假刺激对照，无法分离照光、持续用药和时间的影响。频次和模式按方法展示，摘要差异保留。
+
+## 接着读
+
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+- [抑郁分数下降，怎样判断照光的额外作用？](../../research/questions/depression-controls.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="hosseini-2025-resistant-depression"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

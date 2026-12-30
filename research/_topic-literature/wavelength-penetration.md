@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="wavelength-penetration"></div>
 <section class="topic-bibliography" aria-label="波长与光穿透相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">60 篇论文</p>
+<p data-topic-count aria-live="polite">61 篇论文</p>
 <div class="topic-papers">
 <article id="paper-257d9a6e4bd5cecfdcd5" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurom.2026.04.008">Auditory Cortex Photobiomodulation Ameliorates Tinnitus-like Behavior by Reversing Synaptic Excitation/Inhibition Imbalance in Mice.</a></h3>
@@ -99,6 +99,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-6c92e3925d110dab">查看文献详情</a> · <a href="../library/tpbm/garcez-2025-boccia-fixed-order.html">参数与图表</a> · <a href="tpbm-compare.html?selected=garcez-2025-boccia-fixed-order">加入对比</a>
 </p>
+</article>
+<article id="paper-688f1617a635fe3d34d9" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10103-025-04731-1">Near-infrared laser transcranial photobiomodulation for the treatment of chronic stress-induced low sexual desire in male mice</a></h3>
+<p>2025 · Liu G; Su X; Li F · Lasers in medical science</p>
+<p class="topic-doi">10.1007/s10103-025-04731-1</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-223ae106ed7e245c">查看文献详情</a> · <a href="../library/tpbm/liu-2025-restraint-stress.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2025-restraint-stress">加入对比</a>
+</p>
+<p>头背侧中线，双眼与双耳之间。入射 100 J/cm² 时，前额叶表面和下丘脑的估算值分别为 32 和 4 J/cm²。</p>
 </article>
 <article id="paper-e336b6b0140199c18618" class="topic-paper">
 <h3><a href="https://doi.org/10.1364/boe.570066">Noninvasive prediction of photon fluence rate in targeted brain regions for personalized transcranial photobiomodulation dosage: model development and &amp;lt;i&amp;gt;in silico&amp;lt;/i&amp;gt; evaluation</a></h3>

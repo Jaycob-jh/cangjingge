@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">138 篇论文</p>
+<p data-topic-count aria-live="polite">141 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -240,6 +240,15 @@
 </p>
 <p>单次示踪与连续两周的组织测量回答不同问题。</p>
 </article>
+<article id="paper-2ac8c96bf596a242f4b4" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10103-025-04732-0">A high-power near-infrared photobiomodulation device: design, fabrication, and primary impact on treatment-resistant depression.</a></h3>
+<p>2025 · Hosseini SH; Zamani SA; Baleghi Y · Lasers in medical science</p>
+<p class="topic-doi">10.1007/s10103-025-04732-0</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-285af875d9e08fb3">查看文献详情</a> · <a href="../library/tpbm/hosseini-2025-resistant-depression.html">参数与图表</a> · <a href="tpbm-compare.html?selected=hosseini-2025-resistant-depression">加入对比</a>
+</p>
+<p>计划 8 次，每次 2 分钟。方法写间隔 3 天，摘要称每日照射。</p>
+</article>
 <article id="paper-d0fb52436787608a2546" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.bpsgos.2025.100449">Augmenting Internet-Based Cognitive Behavioral Therapy for Major Depressive Disorder With Transcranial Infrared Laser Stimulation</a></h3>
 <p>2025 · Barrett DW; Beevers CG; Gonzalez-Lima F · Biological psychiatry global open science</p>
@@ -306,6 +315,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-659c6d25ffaa413c">查看文献详情</a> · <a href="../library/tpbm/shirokov-2025-gbm-course.html">参数与图表</a> · <a href="tpbm-compare.html?selected=shirokov-2025-gbm-course">加入对比</a>
 </p>
+</article>
+<article id="paper-688f1617a635fe3d34d9" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10103-025-04731-1">Near-infrared laser transcranial photobiomodulation for the treatment of chronic stress-induced low sexual desire in male mice</a></h3>
+<p>2025 · Liu G; Su X; Li F · Lasers in medical science</p>
+<p class="topic-doi">10.1007/s10103-025-04731-1</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-223ae106ed7e245c">查看文献详情</a> · <a href="../library/tpbm/liu-2025-restraint-stress.html">参数与图表</a> · <a href="tpbm-compare.html?selected=liu-2025-restraint-stress">加入对比</a>
+</p>
+<p>入射 12.5、25、50、100 J/cm²，分别照射 2.5、5、10、20 秒。</p>
 </article>
 <article id="paper-ca9753b8e8fed85a02a3" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s12975-025-01343-3">Photobiomodulation Promotes Early Recovery of Olfactory Function and Modulates Neuroprotective Gene Expression in a Mouse Model of Ischemic Stroke</a></h3>
@@ -629,6 +647,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-1050208c5d7fe57a">查看文献详情</a> · <a href="../notes/posts/blivet-2022-head-abdomen.html">论文笔记</a> · <a href="../library/tpbm/blivet-2022-head-abdomen.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blivet-2022-head-abdomen">加入对比</a>
 </p>
+</article>
+<article id="paper-4bce040d794eb639d1cc" class="topic-paper">
+<h3><a href="https://doi.org/10.1007/s10103-021-03410-1">Antidepressant and antioxidant effects of transcranial irradiation with 830-nm low-power laser in an animal model of depression.</a></h3>
+<p>2022 · Mohammed HS; Khadrawy YA · Lasers in medical science</p>
+<p class="topic-doi">10.1007/s10103-021-03410-1</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-930dafe6a04f6b05">查看文献详情</a> · <a href="../library/tpbm/mohammed-2022-reserpine.html">参数与图表</a> · <a href="tpbm-compare.html?selected=mohammed-2022-reserpine">加入对比</a>
+</p>
+<p>第 15–28 天每天照射，持续 2 周，实验结束时测行为。</p>
 </article>
 <article id="paper-e7919caff901d3c8b3ec" class="topic-paper">
 <h3><a href="https://doi.org/10.3233/jad-215715">Brain Photobiomodulation Improves Sleep Quality in Subjective Cognitive Decline: A Randomized, Sham-Controlled Study</a></h3>

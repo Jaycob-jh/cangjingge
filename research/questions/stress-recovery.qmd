@@ -50,6 +50,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/wang-2023-gad-820-course.qmd) · [正式版 §3.2、图 3A｜HAMA 的组间变化](https://www.sciencedirect.com/science/article/pii/S0361923023001077#:~:text=The%20HLM%20showed%20that%20the%20HAMA%20scores)
 
+### Liu · 2025：激素和行为的剂量反应不同
+
+入射 12.5、25、50、100 J/cm²，分别照射 2.5、5、10、20 秒。图 2C、D 中，4 档剂量的皮质醇均低于应激 0 J 组（p < 0.001），各组睾酮差异未达显著。
+
+[研究参数与结果](../../library/tpbm/liu-2025-restraint-stress.qmd) · [方法 · NIR-tPBM therapy 与图 1B](https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec5) · [结果 · 图 2C、D 与激素比较](https://link.springer.com/article/10.1007/s10103-025-04731-1#Sec13)
+
 ## 做实验时看什么
 
 - 先明确行为指标的含义。危险情境中的冻结增加可对应记忆保存，开放臂探索增加则常用于描述较低的焦虑样行为。
@@ -64,5 +70,6 @@ toc: true
 - [Li · 2021（水下创伤）：创伤后照光，大鼠当场就会多探索吗？](../../library/tpbm/li-2021-underwater.qmd)
 - [Kerppers · 2020：额窦区每日 945 nm LED 与关灯对照](../../library/tpbm/kerppers-2020-945nm-course.qmd)
 - [Wang · 2023：左前额叶 820 nm 照射 14 天的广泛性焦虑试验](../../library/tpbm/wang-2023-gad-820-course.qmd)
+- [Liu · 2025：慢性束缚应激小鼠的行为和激素变化出现在相同剂量吗？](../../library/tpbm/liu-2025-restraint-stress.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

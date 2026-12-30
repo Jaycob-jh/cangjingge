@@ -278,6 +278,10 @@
         {
           "catalog_id": "paper-fdbf6bc71573350b",
           "context": "先在健康鼠测温，再选照射条件。头皮剂量和脑表面估算剂量分别记录。"
+        },
+        {
+          "catalog_id": "paper-930dafe6a04f6b05",
+          "context": "模型组只用利血平。正常对照用溶剂并接受关灯假刺激。两组分别比较。"
         }
       ]
     },
@@ -487,6 +491,10 @@
         {
           "catalog_id": "paper-2a177868af476abf",
           "context": "图 1 离体透射和图 2 在体行为采用不同出光口。三种波长的辐照度也不同。"
+        },
+        {
+          "catalog_id": "paper-223ae106ed7e245c",
+          "context": "头背侧中线，双眼与双耳之间。入射 100 J/cm² 时，前额叶表面和下丘脑的估算值分别为 32 和 4 J/cm²。"
         }
       ]
     },
@@ -639,6 +647,14 @@
         {
           "catalog_id": "paper-4a71a0ec79991739",
           "context": "摘要列出 820 nm、5 kHz。各组改变剂量，未比较不同脉冲频率。"
+        },
+        {
+          "catalog_id": "paper-285af875d9e08fb3",
+          "context": "方法记为准连续方波，10 Hz，占空比 50%。摘要称连续光。"
+        },
+        {
+          "catalog_id": "paper-223ae106ed7e245c",
+          "context": "10 Hz，占空比 88%。"
         }
       ]
     },
@@ -1112,6 +1128,18 @@
         {
           "catalog_id": "paper-fdbf6bc71573350b",
           "context": "单次示踪与连续两周的组织测量回答不同问题。"
+        },
+        {
+          "catalog_id": "paper-285af875d9e08fb3",
+          "context": "计划 8 次，每次 2 分钟。方法写间隔 3 天，摘要称每日照射。"
+        },
+        {
+          "catalog_id": "paper-223ae106ed7e245c",
+          "context": "入射 12.5、25、50、100 J/cm²，分别照射 2.5、5、10、20 秒。"
+        },
+        {
+          "catalog_id": "paper-930dafe6a04f6b05",
+          "context": "第 15–28 天每天照射，持续 2 周，实验结束时测行为。"
         }
       ]
     },

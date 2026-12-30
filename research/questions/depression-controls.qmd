@@ -56,6 +56,18 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/salehpour-2016-red-nir-stress-course.qmd) · [正式版 pp. 698–699，Forced Swimming Test、图 3](https://doi.org/10.1002/lsm.22542)
 
+### Hosseini · 2025：继续用药的单组前后比较
+
+无平行对照，患者继续原有用药。表 3 的均值从 28.14 降至 8.71，配对 t 检验 p = 0.009。摘要的 p 值与表格不一致。
+
+[研究参数与结果](../../library/tpbm/hosseini-2025-resistant-depression.qmd) · [结果第 1–3 段与图 5](https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec7) · [表 3 · HAM-D 均值](https://link.springer.com/article/10.1007/s10103-025-04732-0#Tab3)
+
+### Mohammed · 2022：模型对照和关灯对照分开看
+
+模型组只用利血平。正常对照用溶剂并接受关灯假刺激。两组分别比较。表 2 每组 7 只。不动时间为模型组 3.0 ± 0.39、模型加照光组 0.95 ± 0.24、溶剂加假刺激组 0.75 ± 0.29 分钟（均值 ± 标准误）。
+
+[研究参数与结果](../../library/tpbm/mohammed-2022-reserpine.qmd) · [方法 · Experimental design 与图 1](https://link.springer.com/article/10.1007/s10103-021-03410-1#Sec4) · [表 2 · 强迫游泳测试](https://link.springer.com/article/10.1007/s10103-021-03410-1#Tab2)
+
 ## 做实验时看什么
 
 - 固定既有治疗、就诊频率和评估日程，随机比较真实与匹配假照射。
@@ -71,5 +83,7 @@ toc: true
 - [Hao · 2024：左额极连续照射 14 天的抑郁症先导研究](../../library/tpbm/hao-2024-mdd-course.qmd)
 - [Kerppers · 2020：额窦区每日 945 nm LED 与关灯对照](../../library/tpbm/kerppers-2020-945nm-course.qmd)
 - [Salehpour · 2016：慢性轻度应激大鼠 630 与 810 nm 头皮照射三周](../../library/tpbm/salehpour-2016-red-nir-stress-course.qmd)
+- [Hosseini · 2025：难治性抑郁患者接受八次前额照射后，评分如何变化？](../../library/tpbm/hosseini-2025-resistant-depression.qmd)
+- [Mohammed · 2022：在利血平模型中，照光后大鼠的游泳行为有何变化？](../../library/tpbm/mohammed-2022-reserpine.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

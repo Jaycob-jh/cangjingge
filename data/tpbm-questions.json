@@ -1122,7 +1122,8 @@
       "battesha-2025-parkinson-multisite-course",
       "lai-2025-nursing-home-light-course",
       "taylor-2024-concussion",
-      "cardoso-2022-age-cco"
+      "cardoso-2022-age-cco",
+      "hosseini-2025-resistant-depression"
     ],
     "evidence": [
       {
@@ -1484,6 +1485,15 @@
           "laser",
           "timing"
         ]
+      },
+      {
+        "study": "hosseini-2025-resistant-depression",
+        "heading": "疗程结束后再测评分",
+        "text": "治疗前和疗程结束 4 周后评估。随访不计入照射。7 名完成者的 HAM-D 中位数从 23 降至 9。表 2 报告配对 Wilcoxon 检验 p = 0.018。",
+        "sources": [
+          "Sec6",
+          "Tab2"
+        ]
       }
     ],
     "takeaways": [
@@ -1524,7 +1534,8 @@
       "chen-2013-rabbit-thermal-course",
       "mccarthy-2010-parietal-course",
       "ilic-2006-rat-safety-course",
-      "salehpour-2016-red-nir-stress-course"
+      "salehpour-2016-red-nir-stress-course",
+      "liu-2025-restraint-stress"
     ],
     "evidence": [
       {
@@ -1762,6 +1773,15 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "liu-2025-restraint-stress",
+        "heading": "同一入射剂量到达不同深度",
+        "text": "头背侧中线，双眼与双耳之间。入射 100 J/cm² 时，前额叶表面和下丘脑的估算值分别为 32 和 4 J/cm²。图 3A 中，只有 100 J/cm² 组嗅探时间占比显著高于应激 0 J 组。",
+        "sources": [
+          "Sec5",
+          "Fig3"
+        ]
       }
     ],
     "takeaways": [
@@ -1908,7 +1928,8 @@
       "mazaheri-2026-stress-melatonin",
       "li-2021-underwater",
       "kerppers-2020-945nm-course",
-      "wang-2023-gad-820-course"
+      "wang-2023-gad-820-course",
+      "liu-2025-restraint-stress"
     ],
     "evidence": [
       {
@@ -1963,6 +1984,15 @@
         "text": "图 3A 的 HAMA 在治疗结束时真刺激组较关灯组低 7.42 分。分层模型报告组间疗效差异 p = 0.021。",
         "sources": [
           "r"
+        ]
+      },
+      {
+        "study": "liu-2025-restraint-stress",
+        "heading": "激素和行为的剂量反应不同",
+        "text": "入射 12.5、25、50、100 J/cm²，分别照射 2.5、5、10、20 秒。图 2C、D 中，4 档剂量的皮质醇均低于应激 0 J 组（p < 0.001），各组睾酮差异未达显著。",
+        "sources": [
+          "Sec5",
+          "Sec13"
         ]
       }
     ],
@@ -2092,7 +2122,9 @@
       "barrett-2025-icbt-add-on",
       "hao-2024-mdd-course",
       "kerppers-2020-945nm-course",
-      "salehpour-2016-red-nir-stress-course"
+      "salehpour-2016-red-nir-stress-course",
+      "hosseini-2025-resistant-depression",
+      "mohammed-2022-reserpine"
     ],
     "evidence": [
       {
@@ -2150,6 +2182,24 @@
         "text": "图 3a 的不动时间较应激无治疗组，810 nm 与西酞普兰均下降（p < 0.05），630 nm 比较未达显著（p = 0.169）。",
         "sources": [
           "r"
+        ]
+      },
+      {
+        "study": "hosseini-2025-resistant-depression",
+        "heading": "继续用药的单组前后比较",
+        "text": "无平行对照，患者继续原有用药。表 3 的均值从 28.14 降至 8.71，配对 t 检验 p = 0.009。摘要的 p 值与表格不一致。",
+        "sources": [
+          "Sec7",
+          "Tab3"
+        ]
+      },
+      {
+        "study": "mohammed-2022-reserpine",
+        "heading": "模型对照和关灯对照分开看",
+        "text": "模型组只用利血平。正常对照用溶剂并接受关灯假刺激。两组分别比较。表 2 每组 7 只。不动时间为模型组 3.0 ± 0.39、模型加照光组 0.95 ± 0.24、溶剂加假刺激组 0.75 ± 0.29 分钟（均值 ± 标准误）。",
+        "sources": [
+          "Sec4",
+          "Tab2"
         ]
       }
     ],
