@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "topics": [
     {
       "id": "01",
@@ -84061,6 +84061,30 @@
       "reading_status": "全文已读",
       "pmid": "34061820",
       "url": "https://doi.org/10.1371/journal.pbio.3001233"
+    },
+    {
+      "id": "paper-394e02278f0f2737",
+      "title": "A Comparison of the neural correlates that underlie rule-based and information-integration category learning",
+      "authors": [
+        "Carpenter KL",
+        "Wills AJ",
+        "Benattayallah A",
+        "Milton F"
+      ],
+      "year": 2016,
+      "doi": "10.1002/hbm.23259",
+      "journal": "Human Brain Mapping",
+      "volume": "37",
+      "issue": "10",
+      "pages": "3557-3574",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05"
+      ],
+      "reading_status": "全文已读",
+      "pmid": "27199090",
+      "url": "https://doi.org/10.1002/hbm.23259"
     }
   ]
 }

@@ -1,0 +1,18 @@
+---
+title: "读复杂句子有进步，就能排除工作记忆的作用吗？"
+date: 2026-12-31
+doi: "10.1016/j.bandl.2024.105458"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Transcranial photobiomodulation on the left inferior frontal gyrus enhances Mandarin Chinese L1 and L2 complex sentence processing performances.
+
+**阅读范围**　正式版全文，图 2、图 3 与第 3.1、3.2 节。期刊首发 2024-08-27。PMID 39197357。
+
+普通话母语者和二语学习者各 28 人，每人分两次接受左额下回真刺激和假刺激。图 3 显示，计入错误惩罚后，复杂句判断用时从假刺激的 2556 毫秒降至真刺激的 2343 毫秒（p＝0.002）。言语和视觉工作记忆任务均未见显著差异。但三项任务分别检验，仍不能断定照光只改善句子理解。[正式版全文，图 3A–C](https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8) · [DOI](https://doi.org/10.1016/j.bandl.2024.105458)
+
+## 怎样读这项比较
+
+这项双盲交叉试验招募了 60 人，两组各排除 2 人。刺激顺序随机且平衡。第 2.5 节把反应时间乘以（1＋2 × 错误率），分数越低越好。图 3 所对应的言语和视觉工作记忆任务的刺激主效应分别为 p＝0.181 和 p＝0.899。母语和二语组的比较回答的是语言背景问题，无法代替任务间的直接比较。
+
+[按问题读](../issues/2026-12-31-task-specificity.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/yang-2024-sentence-memory.qmd) · [文献记录](../../library/record.html?id=paper-7fd1ad60e2f678c5) · [参数卡](../../library/tpbm/yang-2024-sentence-memory.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)

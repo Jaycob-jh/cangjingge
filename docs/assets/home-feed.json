@@ -1,27 +1,27 @@
 {
   "issues": [
     {
+      "title": "前额叶照光后，一项任务有进步，另一项没显著变化，能说照光只对前者有效吗？",
+      "date": "2026-12-31",
+      "slug": "2026-12-31-task-specificity"
+    },
+    {
       "title": "照光后，脑内淀粉样蛋白少了，怎么判断它排得更快？",
       "date": "2026-12-30",
       "slug": "2026-12-30-brain-drainage"
-    },
-    {
-      "title": "年龄越大，经颅光刺激的效果越弱吗？",
-      "date": "2026-12-29",
-      "slug": "2026-12-29-age-response"
     }
   ],
-  "papers": 2774,
-  "studies": 161,
+  "papers": 2775,
+  "studies": 164,
   "parameters": 331,
   "picks": [
     {
-      "date": "2026-12-30",
-      "title": "脑网络不只看起点和终点：刺激信号怎样沿路径传播？",
-      "topic": "脑梯度与连接组学",
-      "source": "https://ieeexplore.ieee.org/document/11868570/",
-      "finding": "来源　Yuan 等｜IEEE TNSRE，12 月 28 日在线",
-      "href": "notes/daily.html?date=2026-12-30#2026-12-30-fdefbbdaf700f117"
+      "date": "2026-12-31",
+      "title": "Transcranial infrared laser stimulation improves rule-based, but not information-integration, category learning in humans.",
+      "topic": "经颅光刺激",
+      "source": "https://doi.org/10.1016/j.nlm.2016.12.016",
+      "finding": "118 名大学生接受右前额 1064 nm 照光或低剂量对照，再做六轮分类练习",
+      "href": "notes/daily.html?date=2026-12-31#2026-12-31-9b0173248fd16760"
     },
     {
       "date": "2026-12-30",

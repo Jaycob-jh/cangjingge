@@ -1,0 +1,58 @@
+---
+title: "左额下回照光与普通话复杂句加工"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Yang · 2024 · 人体研究**
+
+Transcranial photobiomodulation on the left inferior frontal gyrus enhances Mandarin Chinese L1 and L2 complex sentence processing performances.
+
+*Brain and Language* · [DOI: 10.1016/j.bandl.2024.105458](https://doi.org/10.1016/j.bandl.2024.105458) · [阅读全文](https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content)
+
+阅读范围：正式版全文，第 4 至 8 页，图 2、3。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=yang-2024-sentence-memory){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>招募 60 人，普通话母语者与二语学习者各 28 人进入分析<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4" target="_blank" rel="noopener">Methods §2, p. 4</a></dd></div>
+<div><dt>研究设计</dt><dd>双盲交叉，真、假刺激各一次，顺序随机且平衡<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4" target="_blank" rel="noopener">Methods §2, pp. 4–6, Fig. 2A–B</a></dd></div>
+<div><dt>波长</dt><dd>1064 nm<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4" target="_blank" rel="noopener">Methods §2, pp. 4–6, Fig. 2A–B</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续激光<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4" target="_blank" rel="noopener">Methods §2, pp. 4–6, Fig. 2A–B</a></dd></div>
+<div><dt>照射位置</dt><dd>F7，左额下回头皮投影<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4" target="_blank" rel="noopener">Methods §2, pp. 4–6, Fig. 2A–B</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>150 mW/cm² (2036 mW)<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4" target="_blank" rel="noopener">Methods §2, pp. 4–6, Fig. 2A–B</a></dd></div>
+<div><dt>光斑</dt><dd>13.57 cm²<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4" target="_blank" rel="noopener">Methods §2, pp. 4–6, Fig. 2A–B</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>16 min<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4" target="_blank" rel="noopener">Methods §2, pp. 4–6, Fig. 2A–B</a></dd></div>
+<div><dt>剂量</dt><dd>未单列每次能量密度<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4" target="_blank" rel="noopener">Methods §2, pp. 4–6, Fig. 2A–B</a></dd></div>
+<div><dt>对照怎么做</dt><dd>假刺激持续 16 min，不出光，风扇背景声相同<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4" target="_blank" rel="noopener">Methods §2, pp. 4–6, Fig. 2A–B</a></dd></div>
+<div><dt>观察指标</dt><dd>按错误率调整的反应时间，数值越低表现越好<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8" target="_blank" rel="noopener">§§2.5, 3.1, Fig. 3A, pp. 7–8</a></dd></div>
+<div><dt>测量时间</dt><dd>每次刺激后完成三项任务。两次访视分别对应不同条件<br><a href="https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4" target="_blank" rel="noopener">Methods §2, pp. 4–6, Fig. 2A–B</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 复杂句判断的调整用时在假刺激下为 2556.09 ± 733.21 ms，真刺激下为 2343.36 ± 674.59 ms（p＝0.002）。（[§§2.5, 3.1, Fig. 3A, pp. 7–8](https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8)）
+- 言语工作记忆的刺激主效应未达显著（p＝0.181）。（[§3.2, Fig. 3B, pp. 7–8](https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8)）
+- 视觉工作记忆的刺激主效应未达显著（p＝0.899）。（[§3.2, Fig. 3C, pp. 7–8](https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8)）
+
+## 对实验设计有什么用
+
+研究分任务检验刺激效应，无法据此断定效果只限于句子加工。
+
+## 接着读
+
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="yang-2024-sentence-memory"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

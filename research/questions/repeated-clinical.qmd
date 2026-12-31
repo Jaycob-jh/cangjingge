@@ -260,6 +260,12 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 
 [研究参数与结果](../../library/tpbm/hosseini-2025-resistant-depression.qmd) · [方法 · Study design 与图 4](https://link.springer.com/article/10.1007/s10103-025-04732-0#Sec6) · [表 2 · HAM-D 中位数](https://link.springer.com/article/10.1007/s10103-025-04732-0#Tab2)
 
+### Barrett · 2025：练习与照光同时发生
+
+29 人完成方案。未设同样重复测试的假刺激组，不能分离练习效应。
+
+[研究参数与结果](../../library/tpbm/barrett-2025-bipolar-practice.qmd) · [Participants, Fig. 1, p. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f1) · [Experimental procedure, Figs. 2A and 3A, pp. 3–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2) · [Results, Fig. 6A–B, p. 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f6)
+
 ## 做实验时看什么
 
 - 把即时反应、疗程末结果和停用后保持分别设定测量时间。
@@ -311,5 +317,6 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 - [Taylor · 2024：脑震荡症状持续超过四周，六周照光比模拟发热更有效吗？](../../library/tpbm/taylor-2024-concussion.qmd)
 - [Cardoso · 2022：年轻和老年大鼠的局部氧化酶活性如何随照光变化？](../../library/tpbm/cardoso-2022-age-cco.qmd)
 - [Hosseini · 2025：难治性抑郁患者接受八次前额照射后，评分如何变化？](../../library/tpbm/hosseini-2025-resistant-depression.qmd)
+- [Barrett · 2025：双相障碍缓解期照光六周后的任务表现](../../library/tpbm/barrett-2025-bipolar-practice.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

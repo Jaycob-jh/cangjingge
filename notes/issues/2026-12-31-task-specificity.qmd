@@ -1,0 +1,19 @@
+---
+title: "前额叶照光后，一项任务有进步，另一项没显著变化，能说照光只对前者有效吗？"
+date: 2026-12-31
+categories: [认知与睡眠]
+---
+
+不能。要把两项任务中真刺激相对对照的优势拿来直接比较。下面两项实验的区别，就在于有没有做这一步。
+
+1. [学规则和整合信息，哪种学得更快？](../posts/blanco-2017-category-learning.qmd)
+
+2. [读复杂句子有进步，就能排除工作记忆的作用吗？](../posts/yang-2024-sentence-memory.qmd)
+
+3. [连续测六周，怎么分清照光和练习的作用？](../posts/barrett-2025-bipolar-practice.qmd)
+
+4. [两种分类任务用的是两套脑区吗？](../posts/carpenter-2016-category-fmri.qmd)
+
+[对比三项研究](../../research/tpbm-compare.html?selected=blanco-2017-category-learning,yang-2024-sentence-memory,barrett-2025-bipolar-practice#comparison) · [注意与记忆](../../research/questions/cognition.qmd) · [编辑问题页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2026-12-31-task-specificity.qmd)
+
+**实验设计建议**　先用预实验匹配任务难度，平衡测试顺序。若关心哪项任务学得更快，就比较真、假刺激下两项任务的正确率随练习轮次变化的幅度。

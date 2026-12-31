@@ -747,5 +747,28 @@
   "doi:10.1093/pnasnexus/pgag437": {
     "doi": "10.1093/pnasnexus/pgag437",
     "title_en": "Population neuroscience 3.0: Bridging large-N and small-N paradigms in brain-wide association studies"
+  },
+  "doi:10.21203/rs.3.rs-12142303/v1": {
+    "title_en": "Automated personalization of dual-site transcranial magnetic stimulation parameters using Bayesian optimization"
+  },
+  "doi:10.3389/fpsyt.2026.1974091": {
+    "title_en": "Surface-based brain network plasticity observed following translingual neural stimulation in patients with mild-moderate traumatic brain injury",
+    "pmid": "43245691"
+  },
+  "doi:10.1016/j.ijchp.2026.100746": {
+    "title_en": "The effects of immersive virtual reality-based exergaming combined with transcranial direct current stimulation on executive functions in healthy older adults",
+    "pmid": "43249252"
+  },
+  "doi:10.1161/strokeaha.126.056947": {
+    "title_en": "Improving Motivation in Poststroke Apathy With Repetitive Transcranial Magnetic Stimulation (IMPART): Phase I Pilot Trial",
+    "pmid": "43254815"
+  },
+  "doi:10.1080/01616412.2026.2785591": {
+    "title_en": "Effects of repetitive transcranial magnetic stimulation on pain and quality of life in patients with spinal cord injury",
+    "pmid": "43253536"
+  },
+  "doi:10.1016/j.ijchp.2026.100750": {
+    "title_en": "Effect of a combined biofeedback and tDCS intervention on perceived stress and competitive anxiety in athletes with disabilities",
+    "pmid": "43249224"
   }
 }

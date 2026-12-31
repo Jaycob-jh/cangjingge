@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">82 篇论文</p>
+<p data-topic-count aria-live="polite">84 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -259,6 +259,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-401cf986d5fb97e1">查看文献详情</a> · <a href="../notes/posts/fradkin-2024-asd.html">论文笔记</a> · <a href="../library/tpbm/fradkin-2024-asd.html">参数与图表</a> · <a href="tpbm-compare.html?selected=fradkin-2024-asd">加入对比</a>
 </p>
+</article>
+<article id="paper-11fde18b41dd898e66dd" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.bandl.2024.105458">Transcranial photobiomodulation on the left inferior frontal gyrus enhances Mandarin Chinese L1 and L2 complex sentence processing performances</a></h3>
+<p>2024 · Yang M; Liu Y; Yue Z · Brain and language</p>
+<p class="topic-doi">10.1016/j.bandl.2024.105458</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-7fd1ad60e2f678c5">查看文献详情</a> · <a href="../notes/posts/yang-2024-sentence-memory.html">论文笔记</a> · <a href="../library/tpbm/yang-2024-sentence-memory.html">参数与图表</a> · <a href="tpbm-compare.html?selected=yang-2024-sentence-memory">加入对比</a>
+</p>
+<p>假刺激不出光，保留风扇声。声音一致不能证明温感相同。</p>
 </article>
 <article id="paper-4b90b62c2eef22a1c578" class="topic-paper">
 <h3><a href="https://doi.org/10.1080/02699052.2024.2309258">Treatment of chronic symptoms following mild traumatic brain injury with transcranial LED: a sham run-in pilot study of photobiomodulation therapy.</a></h3>
@@ -562,6 +571,15 @@
 <a href="../library/record.html?id=paper-3dc9cafea0808853">查看文献详情</a>
 </p>
 <p>人体温觉阈值参考：8名男性参与者接受头皮与前额温觉测试；不是光刺激实验，也不是热安全阈值。</p>
+</article>
+<article id="paper-7589fb03ef3b3628011e" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.nlm.2016.12.016">Transcranial infrared laser stimulation improves rule-based, but not information-integration, category learning in humans</a></h3>
+<p>2017 · N. J. Blanco; C. L. Saucedo; F. Gonzalez-Lima · Neurobiol Learn Mem</p>
+<p class="topic-doi">10.1016/j.nlm.2016.12.016</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-9b0173248fd16760">查看文献详情</a> · <a href="../notes/posts/blanco-2017-category-learning.html">论文笔记</a> · <a href="../library/tpbm/blanco-2017-category-learning.html">参数与图表</a> · <a href="tpbm-compare.html?selected=blanco-2017-category-learning">加入对比</a>
+</p>
+<p>对照组每分钟照光 5 秒，累计剂量约为真刺激的十二分之一。</p>
 </article>
 <article id="paper-93198c25db4a49050764" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurobiolaging.2017.06.025">Transcranial low-level laser therapy improves brain mitochondrial function and cognitive impairment in D-galactose-induced aging mice.</a></h3>

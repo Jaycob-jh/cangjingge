@@ -13,6 +13,7 @@ function route(category,id,zh,en,query,links){
 
 categories.set("human",["人体实验任务","Human tasks"]);
 route("human","nback","工作记忆 · n-back","Working memory · n-back","n-back",[
+  ["barrett-2025-bipolar-practice", "nback", "nback"],
   ["qu-2022","r","r","r2","analysis"],
   ["li-2024-executive-safety","r","r"],
   ["salehpour-2026-adhd","t","r"],
@@ -20,6 +21,7 @@ route("human","nback","工作记忆 · n-back","Working memory · n-back","n-bac
   ["zhao-2022-scd-sleep","task_nback","task_nback"],
 ]);
 route("human","visual","视觉工作记忆","Visual working memory","visual working memory",[
+  ["yang-2024-sentence-memory", "visual", "visual"],
   ["zhao-2022","r","r","r2"],
   ["lundie-2025-two-sessions-course","r","r"],
 ]);
@@ -58,6 +60,7 @@ route("human","gonogo","反应抑制 · Go/No-Go","Response inhibition · Go/No-
   ["papi-2022-mci-attention","t","r","a"],
 ]);
 route("human","tmt","连线测验 · TMT","Trail Making Test · TMT","trail making",[
+  ["barrett-2025-bipolar-practice", "tmt", "tmt"],
   ["chermann-2026-recovery","task_tmt","task_tmt"],
   ["odonnell-2021-bipolar-course","r","r"],
 ]);
@@ -585,6 +588,9 @@ export function taskSource(cards,task,paper){
 // Some originally arm-only papers now have study cards. Keep their reviewed
 // group restrictions and count each paper once in the task selector.
 const promoted=new Map([
+ ["28039085", "blanco-2017-category-learning"],
+ ["39197357", "yang-2024-sentence-memory"],
+ ["39950176", "barrett-2025-bipolar-practice"],
  ["31452991", "zinchenko-2019-amyloid-drainage"],
  ["38095816", "li-2023-amyloid-cervical"],
  ["41091090", "lin-2025-drainage-ages"],
@@ -662,11 +668,11 @@ function matchCards(cards,task,rows){
  return matched;
 }
 
-route("human","sentence","复杂句加工","Complex sentence processing","sentence processing",[]);
-route("human","verbalwm","言语工作记忆","Verbal working memory","verbal working memory",[]);
+route("human","sentence","复杂句加工","Complex sentence processing","sentence processing",[["yang-2024-sentence-memory", "sentence", "sentence"]]);
+route("human","verbalwm","言语工作记忆","Verbal working memory","verbal working memory",[["yang-2024-sentence-memory", "verbalwm", "verbalwm"]]);
 route("animal","suspension","悬吊测试","Suspension test","suspension test",[]);
 route("animal","location","物体位置记忆","Object location memory","object location",[]);
-route("human","category","分类学习","Category learning","category learning",[]);
+route("human","category","分类学习","Category learning","category learning",[["blanco-2017-category-learning", "category", "category"]]);
 route("human","math","数学能力 · KeyMath","Mathematics · KeyMath","KeyMath",[]);
 route("human","naming","图片命名","Picture naming","picture naming",[]);
 route("clinical","speech","言语与口腔运动","Speech and oral motor function","speech",[]);

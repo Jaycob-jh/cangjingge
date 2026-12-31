@@ -1,5 +1,105 @@
 [
   {
+    "date": "2026-12-31",
+    "identity": "doi:10.1016/j.nlm.2016.12.016",
+    "title": "Transcranial infrared laser stimulation improves rule-based, but not information-integration, category learning in humans.",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1016/j.nlm.2016.12.016",
+    "texts": [
+      "1. **Blanco 等，2017｜学规则和整合信息，哪种学得更快？**\n118 名大学生接受右前额 1064 nm 照光或低剂量对照，再做六轮分类练习。图 4 显示，照光组在按规则分类时进步更快。研究者直接比较了两种任务的学习曲线，发现照光对学习速度的影响随任务而变（交互作用 p＝0.012）。这是支持任务差异的关键证据。读到作者接受稿全文，见第 3 节。[原刊](https://doi.org/10.1016/j.nlm.2016.12.016) · [PMID 28039085](https://pubmed.ncbi.nlm.nih.gov/28039085/)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.1016/j.bandl.2024.105458",
+    "title": "Transcranial photobiomodulation on the left inferior frontal gyrus enhances Mandarin Chinese L1 and L2 complex sentence processing performances.",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1016/j.bandl.2024.105458",
+    "texts": [
+      "2. **Yang 等，2024｜读复杂句子有进步，就能排除工作记忆的作用吗？**\n普通话母语者和二语学习者各 28 人，每人分两次接受左额下回真刺激和假刺激。图 3 显示，计入错误惩罚后，复杂句判断用时从假刺激的 2556 毫秒降至真刺激的 2343 毫秒（p＝0.002）。言语和视觉工作记忆任务均未见显著差异。但三项任务分别检验，仍不能断定照光只改善句子理解。[正式版全文，图 3A–C](https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8) · [DOI](https://doi.org/10.1016/j.bandl.2024.105458)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.3389/fpsyt.2025.1547230",
+    "title": "Cognitive improvement and prefrontal network interactions in individuals with remitted bipolar disorder after transcranial infrared laser stimulation.",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.3389/fpsyt.2025.1547230",
+    "texts": [
+      "3. **Barrett 等，2025｜连续测六周，怎么分清照光和练习的作用？**\n29 名处于缓解期的双相障碍成人完成了双侧前额照光方案。图 6A 显示，从第 1 周照光前到第 6 周照光后，工作记忆任务中答对时的反应时间缩短了 22%。研究没有假刺激组，无法判断其中多少来自练习。对照组也应按相同频率做测试。近 30 天未检出紧扣问题的新研究，本篇用近年研究补位。[正式版全文，图 1、2、6](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/) · [DOI](https://doi.org/10.3389/fpsyt.2025.1547230)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.1002/hbm.23259",
+    "title": "A Comparison of the neural correlates that underlie rule-based and information-integration category learning.",
+    "topic": "fMRI 脑网络",
+    "url": "https://doi.org/10.1002/hbm.23259",
+    "texts": [
+      "4. **Carpenter 等，2016｜两种分类任务用的是两套脑区吗？**\n研究者分析了 44 名大学生的任务态 fMRI 数据。两组分类准确率没有显著差异（图 3）。图 4 显示，两种任务都激活了额叶、尾状核和壳核等区域。研究没有照光。它提醒我们，行为上的差异不能直接归因于某个脑区独有的功能。[正式版全文，图 3、4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6867547/) · [DOI](https://doi.org/10.1002/hbm.23259)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.21203/rs.3.rs-12142303/v1",
+    "title": "利用贝叶斯优化自动寻找个体化双靶点刺激参数",
+    "topic": "精准神经调控",
+    "url": "https://doi.org/10.21203/rs.3.rs-12142303/v1",
+    "texts": [
+      "**英文标题**  \nAutomated personalization of dual-site transcranial magnetic stimulation parameters using Bayesian optimization\n\n**来源与日期**　Price 等，Research Square，2026-12-29，预印本。\n\n**研究设计**　9名健康受试者，双侧初级运动皮层配对脉冲 TMS，系统改变刺激间隔和条件刺激强度，随后进行离线高斯过程贝叶斯优化（GP-BO）。\n\n**关键结果**　受试者之间的刺激反应曲线平均相关系数仅为0.05–0.29。贝叶斯优化在离线模拟中优于穷举和贪心搜索（均 p＜0.05）。\n\n**优化效率**　作者估计，达到约90%的优化表现，单参数需要不到5分钟，双参数需要不到10分钟。\n\n**对 TLS 的启示**　可探索将个体 MCX 光传播结果作为剂量依据，将 EEG 或 BOLD 反应作为优化目标，在有限候选参数中寻找个体化刺激组合。\n\n**证据边界**　实际人体数据结合离线算法模拟，尚未完成实时闭环验证，优化效率不能直接外推至光刺激。\n\n原文：[Research Square](https://doi.org/10.21203/rs.3.rs-12142303/v1)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.3389/fpsyt.2026.1974091",
+    "title": "454个脑区的刺激前后功能连接分析，存在值得警惕的统计问题",
+    "topic": "精准神经调控",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13900170/",
+    "texts": [
+      "**英文标题**  \nSurface-based brain network plasticity observed following translingual neural stimulation in patients with mild-moderate traumatic brain injury\n\n**来源与日期**　Hou 等，*Frontiers in Psychiatry*，2026-12-10 正式发表，12-29 延迟入库。\n\n**研究设计**　9名慢性脑外伤患者，接受两周经舌神经刺激联合物理治疗，采用静息态 fMRI、Schaefer 400皮层分区和54个Tian皮层下分区。\n\n**关键结果**　作者报告159条功能连接发生显著变化，涉及默认网络、感觉运动网络、视觉网络及皮层下网络。\n\n**全文核查发现**　论文不同方法段落分别报告102,831和103,058条连边。454个节点理论上对应102,831条不重复无向连接。\n\n**更重要的统计疑点**　9人的512种符号翻转产生的最小双侧置换 p 值约为0.00391，而全脑102,831次检验中，BH-FDR第159位的临界值约为0.0000773。按照原文描述，这两个结果无法同时成立。\n\n**对 TLS 的启示**　小样本刺激前后全脑连接分析，应首先核对置换检验分辨率、多重比较数量和统计阈值，优先考虑预设ROI及网络级假设。\n\n**证据边界**　无独立对照，联合干预存在混杂，且统计方法需要进一步澄清。推荐作为方法学核查案例，暂不采信其显著连边结论。\n\n原文：[PMC全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13900170/)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.1016/j.ijchp.2026.100746",
+    "title": "tDCS 联合虚拟现实运动训练，未显示额外认知获益",
+    "topic": "经颅电刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13915158/",
+    "texts": [
+      "**英文标题**  \nThe effects of immersive virtual reality-based exergaming combined with transcranial direct current stimulation on executive functions in healthy older adults\n\n**来源与日期**　Hu 等，*International Journal of Clinical and Health Psychology*，2026-12-17 正式发表，12-29 延迟入库。\n\n**研究设计**　24名健康老年人，随机交叉设计，真／假 tDCS 与 VR 视频／运动游戏构成四种条件，洗脱期至少7天。\n\n**关键结果**　VR运动游戏相较对照使Flanker反应时缩短51.40 ms。联合干预相较单独tDCS使任务转换测验总体反应时缩短42.59 ms。\n\n**重要阴性结果**　在VR运动游戏基础上增加tDCS，未观察到显著额外获益，工作记忆和部分执行功能指标亦无显著差异。\n\n**对 TLS 的启示**　开展光刺激联合认知训练时，建议采用完整的2×2设计，直接检验刺激与训练的交互作用。\n\n**证据边界**　单次干预、小样本健康老年人研究，不能确定长期训练效果。\n\n原文：[PMC全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13915158/)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.1161/strokeaha.126.056947",
+    "title": "加速 iTBS 靶向背内侧前额叶，探索改善卒中后淡漠",
+    "topic": "经颅电刺激",
+    "url": "https://doi.org/10.1161/STROKEAHA.126.056947",
+    "texts": [
+      "**英文标题**  \nImproving Motivation in Poststroke Apathy With Repetitive Transcranial Magnetic Stimulation (IMPART): Phase I Pilot Trial\n\n**来源与日期**　Seidman 等，*Stroke*，2026-12-29 在线发表。\n\n**研究设计**　单中心开放标签Ⅰ期研究，14人完成。靶向左侧背内侧前额叶，在3个治疗日内完成36次刺激，共21,600个脉冲。\n\n**关键结果**　一个月随访时，患者自评和照护者评定的淡漠症状均改善，效应量分别为 Cohen's d=0.78和1.28。\n\n**安全性观察**　未发生严重不良事件，结构MRI未发现治疗相关变化。\n\n**对 TLS 的启示**　背内侧前额叶及动机相关网络值得作为候选研究方向，同时采用患者自评、观察者评分和客观行为指标。\n\n**证据边界**　仅核实摘要。无假刺激对照，临床改善属于初步信号。\n\n原文：[Stroke期刊原文](https://doi.org/10.1161/STROKEAHA.126.056947)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.1080/01616412.2026.2785591",
+    "title": "80%与5%运动阈值的直接比较揭示刺激强度差异",
+    "topic": "经颅磁刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253536/",
+    "texts": [
+      "**英文标题**  \nEffects of repetitive transcranial magnetic stimulation on pain and quality of life in patients with spinal cord injury\n\n**来源与日期**　Wang 等，*Neurological Research*，2026-12-29 在线发表。\n\n**研究设计**　60名脊髓损伤患者随机分组，每组30人。双侧初级运动皮层10 Hz rTMS，比较80%与5%静息运动阈值，持续6周。\n\n**关键结果**　80%组在疼痛、焦虑、抑郁、睡眠和功能指标上表现更好，组间比较均 p＜0.05。\n\n**值得注意**　生活质量结果受极端值影响。排除异常值后，t检验 p=0.0830，Mann–Whitney检验 p=0.0437。\n\n**对 TLS 的启示**　低剂量光刺激对照需要明确残余生物效应，并预先规定异常值处理和敏感性分析方案。\n\n**证据边界**　探索性随机研究，仅核实摘要。两档强度不足以确定完整剂量–反应曲线。\n\n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43253536/)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.1016/j.ijchp.2026.100750",
+    "title": "tDCS 联合心率变异性生物反馈，部分优势受干预时长影响",
+    "topic": "经颅电刺激",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13915153/",
+    "texts": [
+      "**英文标题**  \nEffect of a combined biofeedback and tDCS intervention on perceived stress and competitive anxiety in athletes with disabilities\n\n**来源与日期**　Nazin Behaein 等，*International Journal of Clinical and Health Psychology*，2026-12-16 正式发表，12-29 延迟入库。\n\n**研究设计**　50名男性残障运动员，随机分为tDCS、生物反馈、联合干预、假刺激及等待对照五组，每组10人，干预6周。\n\n**关键结果**　联合组的感知压力评分较单独tDCS和单独生物反馈分别低3.81和4.38分，认知焦虑差异未得到明确支持。\n\n**方法学问题**　联合组每次干预40–65分钟，单独tDCS组20分钟。采用HC3稳健标准误后，部分组间差异的证据减弱。\n\n**对 TLS 的启示**　光刺激联合其他干预时，应匹配总时长、实验人员接触时间、任务负荷和受试者预期。\n\n**证据边界**　各组样本量较小，干预暴露时间不一致，无法充分分离联合刺激的特异性贡献。\n\n原文：[PMC全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13915153/)"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "identity": "doi:10.1109/tnsre.2026.3768635",
     "title": "脑网络不只看起点和终点：刺激信号怎样沿路径传播？",

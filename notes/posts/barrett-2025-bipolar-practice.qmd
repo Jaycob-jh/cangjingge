@@ -1,0 +1,18 @@
+---
+title: "连续测六周，怎么分清照光和练习的作用？"
+date: 2026-12-31
+doi: "10.3389/fpsyt.2025.1547230"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Cognitive improvement and prefrontal network interactions in individuals with remitted bipolar disorder after transcranial infrared laser stimulation.
+
+**阅读范围**　正式版全文，图 1、2、3、6。期刊首发 2025-01-30。PMID 39950176。
+
+29 名处于缓解期的双相障碍成人完成了双侧前额照光方案。图 6A 显示，从第 1 周照光前到第 6 周照光后，工作记忆任务中答对时的反应时间缩短了 22%。研究没有假刺激组，无法判断其中多少来自练习。对照组也应按相同频率做测试。近 30 天未检出紧扣问题的新研究，本篇用近年研究补位。[正式版全文，图 1、2、6](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/) · [DOI](https://doi.org/10.3389/fpsyt.2025.1547230)
+
+## 怎样读这项比较
+
+图 1 显示，33 人至少接受过一次照光，4 人退出。图 2A 显示每周照光一次，持续六周，每次照光前后都要判断当前字母是否与前面隔一位的字母相同。图 6A 对应的周次与测量时点交互作用经球形性校正后 p＝0.017。第 1 周前后比较 p＜0.001，第 2 周 p＝0.104。单次前后差随周次改变，不能把首尾两次的差值当成每次照光的效果。
+
+[按问题读](../issues/2026-12-31-task-specificity.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/barrett-2025-bipolar-practice.qmd) · [文献记录](../../library/record.html?id=paper-f7fb08002ed43c54) · [参数卡](../../library/tpbm/barrett-2025-bipolar-practice.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)

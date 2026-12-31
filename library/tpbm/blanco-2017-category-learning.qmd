@@ -1,0 +1,56 @@
+---
+title: "右前额照光与两种分类任务的学习速度"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Blanco · 2017 · 人体研究**
+
+Transcranial infrared laser stimulation improves rule-based, but not information-integration, category learning in humans.
+
+*Neurobiology of Learning and Memory* · [DOI: 10.1016/j.nlm.2016.12.016](https://doi.org/10.1016/j.nlm.2016.12.016) · [阅读全文](https://doi.org/10.1016/j.nlm.2016.12.016)
+
+阅读范围：作者接受稿全文，第 2–3 节及图 1、4。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=blanco-2017-category-learning){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>118 名大学生，17 至 35 岁<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Accepted manuscript, §2.1, PDF p. 10</a></dd></div>
+<div><dt>研究设计</dt><dd>组间设计。规则分类真刺激 32 人、低剂量对照 28 人，信息整合任务两组各 29 人<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Accepted manuscript, §2.1, PDF p. 10</a></dd></div>
+<div><dt>波长</dt><dd>1064 nm<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Accepted manuscript, §2, Fig. 1, PDF pp. 11–13</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续激光<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Accepted manuscript, §2, Fig. 1, PDF pp. 11–13</a></dd></div>
+<div><dt>照射位置</dt><dd>右前额上下两处，覆盖 Fp2、F4、F8<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Accepted manuscript, §2, Fig. 1, PDF pp. 11–13</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>250 mW/cm² (3.4 W)<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Accepted manuscript, §2, Fig. 1, PDF pp. 11–13</a></dd></div>
+<div><dt>光斑</dt><dd>13.6 cm²<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Accepted manuscript, §2, Fig. 1, PDF pp. 11–13</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>单次共 8 min，每分钟交替，每处 4 min<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Accepted manuscript, §2, Fig. 1, PDF pp. 11–13</a></dd></div>
+<div><dt>剂量</dt><dd>真刺激每处 60 J/cm²<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Accepted manuscript, §2, Fig. 1, PDF pp. 11–13</a></dd></div>
+<div><dt>对照怎么做</dt><dd>低剂量对照每分钟照 5 s、停 55 s，累计剂量约为真刺激的 1/12<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Accepted manuscript, §2, Fig. 1, PDF pp. 11–13</a></dd></div>
+<div><dt>观察指标</dt><dd>六轮分类练习的正确率<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Fig. 4, §3, accepted manuscript pp. 19–20 (PDF)</a></dd></div>
+<div><dt>测量时间</dt><dd>单次照光后练习<br><a href="https://doi.org/10.1016/j.nlm.2016.12.016" target="_blank" rel="noopener">Accepted manuscript, §2, Fig. 1, PDF pp. 11–13</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 规则分类中真刺激组进步更快，刺激条件与轮次交互作用 p＝0.024。信息整合任务中 p＝0.202。任务、刺激和轮次的交互作用 p＝0.012。（[Fig. 4, §3, accepted manuscript pp. 19–20 (PDF)](https://doi.org/10.1016/j.nlm.2016.12.016)）
+
+## 对实验设计有什么用
+
+两项任务的难度有差别，学习速度差异不能证明两套脑区各自独立。
+
+## 接着读
+
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="blanco-2017-category-learning"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

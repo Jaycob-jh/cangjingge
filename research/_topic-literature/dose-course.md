@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">141 篇论文</p>
+<p data-topic-count aria-live="polite">142 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -257,6 +257,15 @@
 <a href="../library/record.html?id=paper-10ec67e3e5634294">查看文献详情</a> · <a href="../notes/posts/barrett-2025-icbt-add-on.html">论文笔记</a> · <a href="../library/tpbm/barrett-2025-icbt-add-on.html">参数与图表</a> · <a href="tpbm-compare.html?selected=barrett-2025-icbt-add-on">加入对比</a>
 </p>
 <p>第 3–6 周每周一次，停照后继续 iCBT；出勤和量表回复分开。</p>
+</article>
+<article id="paper-2bcdcada2b09eb757251" class="topic-paper">
+<h3><a href="https://doi.org/10.3389/fpsyt.2025.1547230">Cognitive improvement and prefrontal network interactions in individuals with remitted bipolar disorder after transcranial infrared laser stimulation</a></h3>
+<p>2025 · Barrett DW; Davis RE; Siegel-Ramsay JE · Frontiers in psychiatry</p>
+<p class="topic-doi">10.3389/fpsyt.2025.1547230</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-f7fb08002ed43c54">查看文献详情</a> · <a href="../notes/posts/barrett-2025-bipolar-practice.html">论文笔记</a> · <a href="../library/tpbm/barrett-2025-bipolar-practice.html">参数与图表</a> · <a href="tpbm-compare.html?selected=barrett-2025-bipolar-practice">加入对比</a>
+</p>
+<p>每周一次，持续六周。左右各五分钟属于同次治疗，完成方案的人数不能换算为个人出勤次数。</p>
 </article>
 <article id="paper-c9edc5eb009c742f063b" class="topic-paper">
 <h3><a href="https://doi.org/10.1007/s12035-025-05175-y">Effects of Chronic Photobiomodulation with Transcranial Near-Infrared Laser on Seizure Frequency and Brain Metabolomics of Rats with Pilocarpine-Induced Seizures</a></h3>

@@ -194,6 +194,24 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 
 [研究参数与结果](../../library/tpbm/rojas-2012-extinction-course.qmd) · [正式版 745–746 页，实验 2 结果、表 2｜冻结行为](https://www.scribd.com/document/1077636554/Low-Level-Lt-Therapy-Improves-etc-Rojas-Bruchey-Gonzalez-Lima#:~:text=Behavioral%20effects%20of%20LLLT)
 
+### Blanco · 2017：比较学习曲线
+
+分类任务、刺激和轮次的交互作用 p＝0.012。
+
+[研究参数与结果](../../library/tpbm/blanco-2017-category-learning.qmd) · [Fig. 4, §3, accepted manuscript pp. 19–20 (PDF)](https://doi.org/10.1016/j.nlm.2016.12.016)
+
+### Yang · 2024：分开检验三项任务
+
+复杂句调整用时更短，两项工作记忆测验均未见显著刺激主效应。
+
+[研究参数与结果](../../library/tpbm/yang-2024-sentence-memory.qmd) · [§§2.5, 3.1, Fig. 3A, pp. 7–8](https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8) · [§3.2, Fig. 3B, pp. 7–8](https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8) · [§3.2, Fig. 3C, pp. 7–8](https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8)
+
+### Barrett · 2025：先区分速度与准确性
+
+2-back 答对时的反应时间缩短 22%，不能将该数值解释为准确率增幅。
+
+[研究参数与结果](../../library/tpbm/barrett-2025-bipolar-practice.qmd) · [Results, Fig. 6A–B, p. 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f6)
+
 ## 做实验时看什么
 
 - 预先选定一个主要行为指标，避免看完结果再挑任务。
@@ -234,5 +252,8 @@ Representative Results：原文报告老龄照射组相对老龄关灯组空间�
 - [Lundie · 2025：两次照光访视中的任务表现](../../library/tpbm/lundie-2025-two-sessions-course.qmd)
 - [O’Donnell · 2021：双相障碍老年患者的双侧额极交叉照射](../../library/tpbm/odonnell-2021-bipolar-course.qmd)
 - [Rojas · 2012：四次恐惧消退训练后的头顶红光](../../library/tpbm/rojas-2012-extinction-course.qmd)
+- [Blanco · 2017：右前额照光与两种分类任务的学习速度](../../library/tpbm/blanco-2017-category-learning.qmd)
+- [Yang · 2024：左额下回照光与普通话复杂句加工](../../library/tpbm/yang-2024-sentence-memory.qmd)
+- [Barrett · 2025：双相障碍缓解期照光六周后的任务表现](../../library/tpbm/barrett-2025-bipolar-practice.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

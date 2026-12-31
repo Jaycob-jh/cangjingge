@@ -791,7 +791,10 @@
       "salehpour-2018-jove-course",
       "lundie-2025-two-sessions-course",
       "odonnell-2021-bipolar-course",
-      "rojas-2012-extinction-course"
+      "rojas-2012-extinction-course",
+      "blanco-2017-category-learning",
+      "yang-2024-sentence-memory",
+      "barrett-2025-bipolar-practice"
     ],
     "evidence": [
       {
@@ -1067,6 +1070,32 @@
         "sources": [
           "r"
         ]
+      },
+      {
+        "study": "blanco-2017-category-learning",
+        "heading": "比较学习曲线",
+        "text": "分类任务、刺激和轮次的交互作用 p＝0.012。",
+        "sources": [
+          "category"
+        ]
+      },
+      {
+        "study": "yang-2024-sentence-memory",
+        "heading": "分开检验三项任务",
+        "text": "复杂句调整用时更短，两项工作记忆测验均未见显著刺激主效应。",
+        "sources": [
+          "sentence",
+          "verbalwm",
+          "visual"
+        ]
+      },
+      {
+        "study": "barrett-2025-bipolar-practice",
+        "heading": "先区分速度与准确性",
+        "text": "2-back 答对时的反应时间缩短 22%，不能将该数值解释为准确率增幅。",
+        "sources": [
+          "nback"
+        ]
       }
     ],
     "takeaways": [
@@ -1123,7 +1152,8 @@
       "lai-2025-nursing-home-light-course",
       "taylor-2024-concussion",
       "cardoso-2022-age-cco",
-      "hosseini-2025-resistant-depression"
+      "hosseini-2025-resistant-depression",
+      "barrett-2025-bipolar-practice"
     ],
     "evidence": [
       {
@@ -1493,6 +1523,16 @@
         "sources": [
           "Sec6",
           "Tab2"
+        ]
+      },
+      {
+        "study": "barrett-2025-bipolar-practice",
+        "heading": "练习与照光同时发生",
+        "text": "29 人完成方案。未设同样重复测试的假刺激组，不能分离练习效应。",
+        "sources": [
+          "sample",
+          "laser",
+          "nback"
         ]
       }
     ],

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "studies": [
     {
       "id": "tian-2016",
@@ -17082,6 +17082,310 @@
         }
       ],
       "interpretation": "关灯对照用了溶剂，不能检验利血平模型中的假刺激效应。表 2 的样本量不能用来推算动物的照射次数。"
+    },
+    {
+      "id": "blanco-2017-category-learning",
+      "short": "Blanco · 2017",
+      "year": 2017,
+      "title": "Transcranial infrared laser stimulation improves rule-based, but not information-integration, category learning in humans.",
+      "title_zh": "右前额照光与两种分类任务的学习速度",
+      "doi": "10.1016/j.nlm.2016.12.016",
+      "fulltext": "https://doi.org/10.1016/j.nlm.2016.12.016",
+      "journal": "Neurobiology of Learning and Memory",
+      "kind": "人体研究",
+      "questions": [
+        "cognition"
+      ],
+      "measures": [
+        "六轮分类练习的正确率"
+      ],
+      "wavelengths": [
+        1064
+      ],
+      "mode_filter": "连续光",
+      "reading": "作者接受稿全文，第 2–3 节及图 1、4",
+      "sources": {
+        "sample": {
+          "label": "Accepted manuscript, §2.1, PDF p. 10",
+          "url": "https://doi.org/10.1016/j.nlm.2016.12.016"
+        },
+        "laser": {
+          "label": "Accepted manuscript, §2, Fig. 1, PDF pp. 11–13",
+          "url": "https://doi.org/10.1016/j.nlm.2016.12.016"
+        },
+        "category": {
+          "label": "Fig. 4, §3, accepted manuscript pp. 19–20 (PDF)",
+          "url": "https://doi.org/10.1016/j.nlm.2016.12.016"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "118 名大学生，17 至 35 岁",
+          "source": "sample"
+        },
+        "design": {
+          "value": "组间设计。规则分类真刺激 32 人、低剂量对照 28 人，信息整合任务两组各 29 人",
+          "source": "sample"
+        },
+        "wavelength": {
+          "value": "1064 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "连续激光",
+          "source": "laser"
+        },
+        "target": {
+          "value": "右前额上下两处，覆盖 Fp2、F4、F8",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "13.6 cm²",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "250 mW/cm² (3.4 W)",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "单次共 8 min，每分钟交替，每处 4 min",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "真刺激每处 60 J/cm²",
+          "source": "laser"
+        },
+        "control": {
+          "value": "低剂量对照每分钟照 5 s、停 55 s，累计剂量约为真刺激的 1/12",
+          "source": "laser"
+        },
+        "readout": {
+          "value": "六轮分类练习的正确率",
+          "source": "category"
+        },
+        "timing": {
+          "value": "单次照光后练习",
+          "source": "laser"
+        }
+      },
+      "results": [
+        {
+          "source": "category",
+          "text": "规则分类中真刺激组进步更快，刺激条件与轮次交互作用 p＝0.024。信息整合任务中 p＝0.202。任务、刺激和轮次的交互作用 p＝0.012。"
+        }
+      ],
+      "interpretation": "两项任务的难度有差别，学习速度差异不能证明两套脑区各自独立。"
+    },
+    {
+      "id": "yang-2024-sentence-memory",
+      "short": "Yang · 2024",
+      "year": 2024,
+      "title": "Transcranial photobiomodulation on the left inferior frontal gyrus enhances Mandarin Chinese L1 and L2 complex sentence processing performances.",
+      "title_zh": "左额下回照光与普通话复杂句加工",
+      "doi": "10.1016/j.bandl.2024.105458",
+      "fulltext": "https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content",
+      "journal": "Brain and Language",
+      "kind": "人体研究",
+      "questions": [
+        "cognition"
+      ],
+      "measures": [
+        "按错误率调整的反应时间，数值越低表现越好"
+      ],
+      "wavelengths": [
+        1064
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式版全文，第 4 至 8 页，图 2、3",
+      "sources": {
+        "sample": {
+          "label": "Methods §2, p. 4",
+          "url": "https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4"
+        },
+        "laser": {
+          "label": "Methods §2, pp. 4–6, Fig. 2A–B",
+          "url": "https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=4"
+        },
+        "sentence": {
+          "label": "§§2.5, 3.1, Fig. 3A, pp. 7–8",
+          "url": "https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8"
+        },
+        "verbalwm": {
+          "label": "§3.2, Fig. 3B, pp. 7–8",
+          "url": "https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8"
+        },
+        "visual": {
+          "label": "§3.2, Fig. 3C, pp. 7–8",
+          "url": "https://pure.mpg.de/rest/items/item_3609742_3/component/file_3609743/content#page=8"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "招募 60 人，普通话母语者与二语学习者各 28 人进入分析",
+          "source": "sample"
+        },
+        "design": {
+          "value": "双盲交叉，真、假刺激各一次，顺序随机且平衡",
+          "source": "laser"
+        },
+        "wavelength": {
+          "value": "1064 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "连续激光",
+          "source": "laser"
+        },
+        "target": {
+          "value": "F7，左额下回头皮投影",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "150 mW/cm² (2036 mW)",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "13.57 cm²",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "16 min",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "未单列每次能量密度",
+          "source": "laser"
+        },
+        "control": {
+          "value": "假刺激持续 16 min，不出光，风扇背景声相同",
+          "source": "laser"
+        },
+        "readout": {
+          "value": "按错误率调整的反应时间，数值越低表现越好",
+          "source": "sentence"
+        },
+        "timing": {
+          "value": "每次刺激后完成三项任务。两次访视分别对应不同条件",
+          "source": "laser"
+        }
+      },
+      "results": [
+        {
+          "source": "sentence",
+          "text": "复杂句判断的调整用时在假刺激下为 2556.09 ± 733.21 ms，真刺激下为 2343.36 ± 674.59 ms（p＝0.002）。"
+        },
+        {
+          "source": "verbalwm",
+          "text": "言语工作记忆的刺激主效应未达显著（p＝0.181）。"
+        },
+        {
+          "source": "visual",
+          "text": "视觉工作记忆的刺激主效应未达显著（p＝0.899）。"
+        }
+      ],
+      "interpretation": "研究分任务检验刺激效应，无法据此断定效果只限于句子加工。"
+    },
+    {
+      "id": "barrett-2025-bipolar-practice",
+      "short": "Barrett · 2025",
+      "year": 2025,
+      "title": "Cognitive improvement and prefrontal network interactions in individuals with remitted bipolar disorder after transcranial infrared laser stimulation.",
+      "title_zh": "双相障碍缓解期照光六周后的任务表现",
+      "doi": "10.3389/fpsyt.2025.1547230",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/",
+      "journal": "Frontiers in Psychiatry",
+      "kind": "患者",
+      "questions": [
+        "cognition",
+        "repeated-clinical"
+      ],
+      "measures": [
+        "每次照光前后测 2-back，疗程首尾测连线测验 B"
+      ],
+      "wavelengths": [
+        1064
+      ],
+      "mode_filter": "连续光",
+      "reading": "正式版全文，图 1 至 3、5、6",
+      "sources": {
+        "sample": {
+          "label": "Participants, Fig. 1, p. 3",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f1"
+        },
+        "laser": {
+          "label": "Experimental procedure, Figs. 2A and 3A, pp. 3–4",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2"
+        },
+        "nback": {
+          "label": "Results, Fig. 6A–B, p. 8",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f6"
+        },
+        "tmt": {
+          "label": "Results, Fig. 5, p. 7",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f5"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "双相障碍缓解期成人，33 人至少接受一次照光，29 人完成方案",
+          "source": "sample"
+        },
+        "design": {
+          "value": "单组开放标签，左右额极属于同一次治疗",
+          "source": "laser"
+        },
+        "wavelength": {
+          "value": "1064 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "连续激光",
+          "source": "laser"
+        },
+        "target": {
+          "value": "双侧额极 Fp1、Fp2",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "250 mW/cm²",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "13.6 cm²",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "每分钟换侧，每侧 5 min，共 10 min",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "每侧 75 J/cm²",
+          "source": "laser"
+        },
+        "control": {
+          "value": "无假刺激组",
+          "source": "laser"
+        },
+        "readout": {
+          "value": "每次照光前后测 2-back，疗程首尾测连线测验 B",
+          "source": "laser"
+        },
+        "timing": {
+          "value": "计划每周一次，持续六周。未逐人列明出勤次数",
+          "source": "laser"
+        }
+      },
+      "results": [
+        {
+          "source": "nback",
+          "text": "第 1 周照光前至第 6 周照光后，2-back 正确试次反应时间缩短 22%。周次与前后时点的交互作用经校正后 p＝0.017。"
+        },
+        {
+          "source": "tmt",
+          "text": "连线测验 B 的速度与准确性综合得分提高 22%（p＝0.0011）。"
+        }
+      ],
+      "interpretation": "没有同频次重复测试的对照组，无法分离练习效应。"
     }
   ],
   "question_titles": {

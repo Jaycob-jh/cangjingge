@@ -1,0 +1,18 @@
+---
+title: "两种分类任务用的是两套脑区吗？"
+date: 2026-12-31
+doi: "10.1002/hbm.23259"
+categories: [fMRI 脑网络]
+---
+
+**英文题名**　A Comparison of the neural correlates that underlie rule-based and information-integration category learning.
+
+**阅读范围**　正式版全文，图 3、4。期刊首发 2016-05-20。PMID 27199090。
+
+研究者分析了 44 名大学生的任务态 fMRI 数据。两组分类准确率没有显著差异（图 3）。图 4 显示，两种任务都激活了额叶、尾状核和壳核等区域。研究没有照光。它提醒我们，行为上的差异不能直接归因于某个脑区独有的功能。[正式版全文，图 3、4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6867547/) · [DOI](https://doi.org/10.1002/hbm.23259)
+
+## 怎样读这项比较
+
+45 名学生随机分到两个任务组。按规则分类组有 1 人在最后一轮未达到机会水平，分析时每组各 22 人。四轮准确率的任务主效应为 F(1, 42)＝0.14，p＝0.708。图 4c 标出了两种任务共同激活的区域，不能据此判断这些区域之间的连接强度。
+
+[按问题读](../issues/2026-12-31-task-specificity.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/carpenter-2016-category-fmri.qmd) · [文献记录](../../library/record.html?id=paper-394e02278f0f2737)

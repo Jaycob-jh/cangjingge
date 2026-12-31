@@ -1,0 +1,58 @@
+---
+title: "双相障碍缓解期照光六周后的任务表现"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Barrett · 2025 · 患者**
+
+Cognitive improvement and prefrontal network interactions in individuals with remitted bipolar disorder after transcranial infrared laser stimulation.
+
+*Frontiers in Psychiatry* · [DOI: 10.3389/fpsyt.2025.1547230](https://doi.org/10.3389/fpsyt.2025.1547230) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/)
+
+阅读范围：正式版全文，图 1 至 3、5、6。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=barrett-2025-bipolar-practice){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>双相障碍缓解期成人，33 人至少接受一次照光，29 人完成方案<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f1" target="_blank" rel="noopener">Participants, Fig. 1, p. 3</a></dd></div>
+<div><dt>研究设计</dt><dd>单组开放标签，左右额极属于同一次治疗<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2" target="_blank" rel="noopener">Experimental procedure, Figs. 2A and 3A, pp. 3–4</a></dd></div>
+<div><dt>波长</dt><dd>1064 nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2" target="_blank" rel="noopener">Experimental procedure, Figs. 2A and 3A, pp. 3–4</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续激光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2" target="_blank" rel="noopener">Experimental procedure, Figs. 2A and 3A, pp. 3–4</a></dd></div>
+<div><dt>照射位置</dt><dd>双侧额极 Fp1、Fp2<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2" target="_blank" rel="noopener">Experimental procedure, Figs. 2A and 3A, pp. 3–4</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>250 mW/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2" target="_blank" rel="noopener">Experimental procedure, Figs. 2A and 3A, pp. 3–4</a></dd></div>
+<div><dt>光斑</dt><dd>13.6 cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2" target="_blank" rel="noopener">Experimental procedure, Figs. 2A and 3A, pp. 3–4</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>每分钟换侧，每侧 5 min，共 10 min<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2" target="_blank" rel="noopener">Experimental procedure, Figs. 2A and 3A, pp. 3–4</a></dd></div>
+<div><dt>剂量</dt><dd>每侧 75 J/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2" target="_blank" rel="noopener">Experimental procedure, Figs. 2A and 3A, pp. 3–4</a></dd></div>
+<div><dt>对照怎么做</dt><dd>无假刺激组<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2" target="_blank" rel="noopener">Experimental procedure, Figs. 2A and 3A, pp. 3–4</a></dd></div>
+<div><dt>观察指标</dt><dd>每次照光前后测 2-back，疗程首尾测连线测验 B<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2" target="_blank" rel="noopener">Experimental procedure, Figs. 2A and 3A, pp. 3–4</a></dd></div>
+<div><dt>测量时间</dt><dd>计划每周一次，持续六周。未逐人列明出勤次数<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2" target="_blank" rel="noopener">Experimental procedure, Figs. 2A and 3A, pp. 3–4</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 第 1 周照光前至第 6 周照光后，2-back 正确试次反应时间缩短 22%。周次与前后时点的交互作用经校正后 p＝0.017。（[Results, Fig. 6A–B, p. 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f6)）
+- 连线测验 B 的速度与准确性综合得分提高 22%（p＝0.0011）。（[Results, Fig. 5, p. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f5)）
+
+## 对实验设计有什么用
+
+没有同频次重复测试的对照组，无法分离练习效应。
+
+## 接着读
+
+- [注意与记忆改善，应该看哪些指标？](../../research/questions/cognition.qmd)
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="barrett-2025-bipolar-practice"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

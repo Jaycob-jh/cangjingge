@@ -1,0 +1,18 @@
+---
+title: "学规则和整合信息，哪种学得更快？"
+date: 2026-12-31
+doi: "10.1016/j.nlm.2016.12.016"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Transcranial infrared laser stimulation improves rule-based, but not information-integration, category learning in humans.
+
+**阅读范围**　作者接受稿全文，图 4 与第 3 节。正式版刊于 2017 年 3 月。期刊首发 2016-12-27。PMID 28039085。
+
+118 名大学生接受右前额 1064 nm 照光或低剂量对照，再做六轮分类练习。图 4 显示，照光组在按规则分类时进步更快。研究者直接比较了两种任务的学习曲线，发现照光对学习速度的影响随任务而变（交互作用 p＝0.012）。这是支持任务差异的关键证据。读到作者接受稿全文，见第 3 节。[原刊](https://doi.org/10.1016/j.nlm.2016.12.016) · [PMID 28039085](https://pubmed.ncbi.nlm.nih.gov/28039085/)
+
+## 怎样读这项比较
+
+在按规则分类的任务中，真刺激组 32 人，对照组 28 人。需要整合多个特征的任务中，两组各 29 人。对照组每分钟也照了 5 秒，累计光剂量约为真刺激的十二分之一。第 3 节报告，刺激条件、分类任务和练习轮次三者的交互作用为 F(1, 586)＝6.396，p＝0.012，偏 η²＝0.011。两种任务难度有差别，下一步应先匹配难度再复测。
+
+[按问题读](../issues/2026-12-31-task-specificity.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/blanco-2017-category-learning.qmd) · [文献记录](../../library/record.html?id=paper-9b0173248fd16760) · [参数卡](../../library/tpbm/blanco-2017-category-learning.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)

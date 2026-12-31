@@ -3093,3 +3093,11 @@ descriptions.set("术后恢复 3 天，随后 9 天内隔日照射。单段 17 �
 descriptions.set("额部 · 脑表面估算 25 J/cm² · 剂量比较","Frontal exposure · estimated 25 J/cm² at brain surface · dose comparison");
 descriptions.set("额部 · 脑表面估算 32 J/cm² · 剂量比较","Frontal exposure · estimated 32 J/cm² at brain surface · dose comparison");
 descriptions.set("额部 · 脑表面估算 39 J/cm² · 剂量比较","Frontal exposure · estimated 39 J/cm² at brain surface · dose comparison");
+descriptions.set("右前额上下两处，覆盖 Fp2、F4、F8","Two right forehead sites covering Fp2, F4 and F8");
+descriptions.set("单次共 8 min，每分钟交替，每处 4 min","8 min total, alternating every minute, 4 min per site");
+descriptions.set("真刺激每处 60 J/cm²","Active: 60 J/cm² per site");
+descriptions.set("F7，左额下回头皮投影","F7 over the left inferior frontal gyrus");
+descriptions.set("未单列每次能量密度","Fluence per session not separately reported");
+descriptions.set("双侧额极 Fp1、Fp2","Bilateral frontal poles at Fp1 and Fp2");
+descriptions.set("每分钟换侧，每侧 5 min，共 10 min","Sides alternated every minute, 5 min per side, 10 min total");
+descriptions.set("每侧 75 J/cm²","75 J/cm² per side");

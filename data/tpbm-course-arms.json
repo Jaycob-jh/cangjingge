@@ -14028,7 +14028,8 @@
           "source_review_required": false,
           "course_plan_id": "bd2025-left"
         }
-      ]
+      ],
+      "study_id": "barrett-2025-bipolar-practice"
     },
     {
       "id": "bd2025-right",
@@ -14183,7 +14184,8 @@
           "source_review_required": false,
           "course_plan_id": "bd2025-right"
         }
-      ]
+      ],
+      "study_id": "barrett-2025-bipolar-practice"
     },
     {
       "id": "asd2024-active",
@@ -86405,7 +86407,7 @@
       "identity_source": "original_pmc_article"
     }
   },
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source_editions": {
     "10.1007/s10103-025-04699-y": [
       "https://www.researchgate.net/profile/Masoud-Mehdizadeh-2/publication/396826645_Transcranial_photobiomodulation_improves_sleep_quality_reduces_daytime_sleepiness_and_modulates_delta_power_in_chronic_insomnia_a_randomized_controlled_trial/links/694bc4c027359023a00fb8dc/Transcranial-photobiomodulation-improves-sleep-quality-reduces-daytime-sleepiness-and-modulates-delta-power-in-chronic-insomnia-a-randomized-controlled-trial.pdf"
