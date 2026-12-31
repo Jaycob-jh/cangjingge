@@ -1,6 +1,56 @@
 [
   {
     "date": "2026-12-31",
+    "identity": "doi:10.64898/2026.12.20.775600",
+    "title": "个体头模里，体积与皮层表面的电场指标有何不同？",
+    "topic": "经颅电刺激",
+    "url": "https://doi.org/10.64898/2026.12.20.775600",
+    "texts": [
+      "**原刊题名**　An integrated MATLAB pipeline for standardized tDCS E-field analysis: From FEM modeling to volume- and surface-level metrics\n\n**来源与日期**　Franco-Rosado 等，bioRxiv 预印本 v1，2026-12-30 上线。\n\n**研究设计与关键结果**　研究以 MATLAB 和 SimNIBS 情景模型实现有限元建模、多方案批量仿真及电场度量。使用公开示例库的 5 个个体头模，对比 C3–Fp2 与 P3–F3 在 BA4 的电场。P3–F3 表面场强第 75、95 百分位对应配对比较统计量 t(4)＝−7.43、−10.1，p＝0.002、<0.001；体积场强第 95 百分位 p＝0.063。\n\n**阅读启发**　刺激剂量评估应分别说明体积场强、表面场强及法向/切向分量，固定 ROI、归一化和百分位定义。用于比较光传播方案时也可沿用按个体头模、相同分析规则对照的思路。这里比较的是计算剂量，并非人体干预效果。\n\n**阅读范围**　依据公开摘要（书目与 DOI 核对）。\n\n[原始文献](https://doi.org/10.64898/2026.12.20.775600) · DOI：10.64898/2026.12.20.775600 · [bioRxiv 摘要记录](https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.20.775600)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.64898/2026.12.25.776788",
+    "title": "长程结构连接能解释刺激响应时延吗？",
+    "topic": "脑梯度与连接组学",
+    "url": "https://doi.org/10.64898/2026.12.25.776788",
+    "texts": [
+      "**原刊题名**　Strong long-range connections mark earlier cortical responses beyond surface geometry in humans\n\n**来源与日期**　Yu 等，bioRxiv 预印本 v1，2026-12-30 上线。\n\n**研究设计与关键结果**　将颅内刺激响应图谱与独立纤维束成像匹配，纳入 3,984 对相距 50–110 mm 的有向刺激—响应连接。控制距离、半球和采样覆盖后，强结构连接的靶点响应起始平均提前 3.60 ms；同时调整空间直线距离与皮层表面距离后，差异为 3.25 ms。加入结构权重在 317 个位点中的 202 个改善了留出响应概率预测。另一个 TMS–EEG 数据集中，额前刺激比左侧运动区刺激产生更大的远处响应（25–75 ms：17/20 人，75–150 ms：20/20 人）。\n\n**阅读启发**　比较网络靶向方案时，除靶点欧氏距离外，还可预先检验结构连接强度是否解释独立刺激响应，并将时序指标与响应振幅分开报告。颅内图谱与另一套 TMS–EEG 数据的结论对应不同分析。\n\n**阅读范围**　依据公开摘要（书目与 DOI 核对）。\n\n[原始文献](https://doi.org/10.64898/2026.12.25.776788) · DOI：10.64898/2026.12.25.776788 · [bioRxiv 摘要记录](https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.25.776788)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.46292/sci26-00058",
+    "title": "脊髓损伤康复：个体运动网络的稳定性是否伴随功能改善？",
+    "topic": "临床脑影像",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229948/",
+    "texts": [
+      "**原刊题名**　Individual Differences in Sensorimotor Network Reorganization Track Motor Recovery Following FES-Assisted Cycling in Chronic SCI: A Randomized Pilot Study\n\n**来源与日期**　Ismaila 等，Topics in Spinal Cord Injury Rehabilitation，2026-12-21 正刊，近期补选。\n\n**研究设计与关键结果**　12 名慢性脊髓损伤成人随机接受 4 周功能性电刺激辅助骑行（7 人）或被动骑行（5 人），采集干预前后静息态 fMRI。多层社区检测的 recruitment coefficient（RC）反映同网络成员关系随时间的稳定性。组间差异未通过 FDR 校正；左侧躯体感觉运动网络部分节点 RC 增幅与下肢运动评分改善有关（Spearman r＝0.69–0.88，FDR p＜0.05），留一检查排除由单一受试者驱动的情形。\n\n**阅读启发**　建议先预设组间变化的主要检验，再探索每个受试者的网络—行为变化。RC 可以作为候选网络指标，后续用独立样本验证关联与可靠性。\n\n**阅读范围**　依据公开摘要（书目与 DOI 核对）。\n\n[原始文献](https://pubmed.ncbi.nlm.nih.gov/43229948/) · DOI：10.46292/sci26-00058"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.64898/2026.12.24.776657",
+    "title": "脑磁去噪：怎样兼顾伪迹去除和神经信号保留？",
+    "topic": "研究方法与可重复性",
+    "url": "https://doi.org/10.64898/2026.12.24.776657",
+    "texts": [
+      "**原刊题名**　A large-scale paired comparison of signal-space projection and GEDAI for resting-state MEG denoising\n\n**来源与日期**　Duma 等，bioRxiv 预印本 v1，2026-12-30 上线。\n\n**研究设计与关键结果**　在 OMEGA 数据库 377 名健康人的 821 段静息 MEG 中对比 SSP 和 GEDAI 去噪。SSP 抑制心搏/眨眼更多，但移除 52.8% 原信号能量，GEDAI 为 23.5%，后者更好保留后部 α 活动。频谱指纹识别率两法分别为 77.4% 与 78.6%（不去噪为 64.0%）；正交化 β 连接指纹中 GEDAI 为 88.5%、SSP 为 54.9%，未正交化时差异消失；WAND 独立 164 人数据复现该模式。\n\n**阅读启发**　去噪验收应分别评估已知伪迹、目标频带能量及个体识别稳定性；需要事先固定连接估计及正交化策略。未获得无噪神经信号作为真值，因此不能只按总能量削减量判断优劣。\n\n**阅读范围**　依据公开摘要（书目与 DOI 核对）。\n\n[原始文献](https://doi.org/10.64898/2026.12.24.776657) · DOI：10.64898/2026.12.24.776657 · [bioRxiv 摘要记录](https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.24.776657)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "identity": "doi:10.64898/2026.12.21.775936",
+    "title": "跨受试者 EEG 预测 BOLD：线性基线有多强？",
+    "topic": "研究方法与可重复性",
+    "url": "https://doi.org/10.64898/2026.12.21.775936",
+    "texts": [
+      "**原刊题名**　CABLE: ridge regression on subject-aligned EEG outperforms two neural-network EEG-to-fMRI models in unseen subjects\n\n**来源与日期**　Venkat 等，bioRxiv 预印本 v1，预印本档案记录 2026-12-30（Crossref 登记 2026-12-23）。\n\n**研究设计与关键结果**　CABLE 根据受试者此前 EEG 样本的滚动空间协方差在各频带进行白化，再把时滞频谱和协方差特征输入岭回归。22 人闭眼静息严格跨受试者划分中，BOLD 预测相关 r＝0.41，NeuroBOLT 0.30，MEL 0.35；另一站点 33 人静息分别为 0.38、0.28、0.33；17 人任务数据 CABLE 0.20、NeuroBOLT 0.15，与 MEL 读出差异不显著。心电、眼动和肌电通道单独可达 0.31。\n\n**阅读启发**　跨受试者模型比较应纳入简单线性模型，并避免用未来样本计算在线特征；检查生理信号和觉醒变化对预测的贡献，分别汇报任务与静息表现。该流程约需 1.5 分钟预热。\n\n**阅读范围**　依据公开摘要（书目与 DOI 核对）。\n\n[原始文献](https://doi.org/10.64898/2026.12.21.775936) · DOI：10.64898/2026.12.21.775936 · [bioRxiv 摘要记录](https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.21.775936)"
+    ]
+  },
+  {
+    "date": "2026-12-31",
     "identity": "doi:10.1016/j.nlm.2016.12.016",
     "title": "Transcranial infrared laser stimulation improves rule-based, but not information-integration, category learning in humans.",
     "topic": "经颅光刺激",

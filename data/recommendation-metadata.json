@@ -1,4 +1,25 @@
 {
+  "doi:10.64898/2026.12.20.775600": {
+    "doi": "10.64898/2026.12.20.775600",
+    "title_en": "An integrated MATLAB pipeline for standardized tDCS E-field analysis: From FEM modeling to volume- and surface-level metrics"
+  },
+  "doi:10.64898/2026.12.25.776788": {
+    "doi": "10.64898/2026.12.25.776788",
+    "title_en": "Strong long-range connections mark earlier cortical responses beyond surface geometry in humans"
+  },
+  "doi:10.46292/sci26-00058": {
+    "doi": "10.46292/sci26-00058",
+    "title_en": "Individual Differences in Sensorimotor Network Reorganization Track Motor Recovery Following FES-Assisted Cycling in Chronic SCI: A Randomized Pilot Study",
+    "pmid": "43229948"
+  },
+  "doi:10.64898/2026.12.24.776657": {
+    "doi": "10.64898/2026.12.24.776657",
+    "title_en": "A large-scale paired comparison of signal-space projection and GEDAI for resting-state MEG denoising"
+  },
+  "doi:10.64898/2026.12.21.775936": {
+    "doi": "10.64898/2026.12.21.775936",
+    "title_en": "CABLE: ridge regression on subject-aligned EEG outperforms two neural-network EEG-to-fMRI models in unseen subjects"
+  },
   "doi:10.1001/jamanetworkopen.2026.39400": {
     "pmid": "42895746",
     "title_en": "Home Transcranial Direct Current Stimulation With Gamified Cognitive Control Training for Depression: A Randomized Clinical Trial."

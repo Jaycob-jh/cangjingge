@@ -11,6 +11,24 @@
 <button id="field-reset" type="button">清空筛选</button></div>
 <p id="field-status" role="status"></p></div>
 <div id="field-results">
+<section data-field-day="2026-12-31"><h2><time datetime="2026-12-31">2026-12-31</time></h2>
+<article class="field-card" id="field-ed029c61b99a8a78" data-topics="translation" data-kind="方向相关 · 计算建模预印本" data-identity="10.64898/2026.12.20.775600">
+<p class="field-meta">方向相关 · 计算建模预印本 · 神经调控</p>
+<h3>个体化电场建模：体积和皮层表面应分别报告</h3>
+<p class="field-original">An integrated MATLAB pipeline for standardized tDCS E-field analysis: From FEM modeling to volume- and surface-level metrics</p>
+
+<p class="field-summary" lang="zh">Franco-Rosado 等，12 月 30 日 bioRxiv 预印本。5 个公开头模对比两种电极布置在 BA4 的电场，P3–F3 表面场强第75、95百分位对应 t(4)＝−7.43、−10.1（p＝0.002、&lt;0.001），体积场强第95百分位 p＝0.063。对比剂量时应固定空间、ROI 与度量定义。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.64898/2026.12.20.775600" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-31-c469db899a9d78fc" data-en="Daily reading · 2026-12-31">每日解读 · 2026-12-31</a></div>
+</article>
+<article class="field-card" id="field-c16e35ef1cb8e37e" data-topics="translation" data-kind="方向相关 · 人体刺激传播预印本" data-identity="10.64898/2026.12.25.776788">
+<p class="field-meta">方向相关 · 人体刺激传播预印本 · 神经调控</p>
+<h3>长程结构连接与刺激响应的时间差</h3>
+<p class="field-original">Strong long-range connections mark earlier cortical responses beyond surface geometry in humans</p>
+
+<p class="field-summary" lang="zh">Yu 等，12 月 30 日 bioRxiv 预印本。3,984 对颅内刺激—响应连接中，强连接靶点响应平均早 3.60 ms；同时调整欧氏和表面距离后早 3.25 ms。结构权重改善 317 个位点中 202 个的留出响应概率预测，另用 TMS–EEG 比较刺激区域的远处振幅。</p>
+<div class="field-links"><a data-en="Source" href="https://doi.org/10.64898/2026.12.25.776788" target="_blank" rel="noopener noreferrer">查看原始来源</a> <a href="daily.html#2026-12-31-c5dd3463be000144" data-en="Daily reading · 2026-12-31">每日解读 · 2026-12-31</a></div>
+</article>
+</section>
 <section data-field-day="2026-12-30"><h2><time datetime="2026-12-30">2026-12-30</time></h2>
 <article class="field-card" id="field-f03ca0e56d8d43ad" data-topics="translation" data-kind="方向相关 · 人体可行性预印本" data-identity="10.21203/rs.3.rs-11921159/v1">
 <p class="field-meta">方向相关 · 人体可行性预印本 · 神经调控</p>

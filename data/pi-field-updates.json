@@ -11,6 +11,32 @@
   ],
   "entries": [
     {
+      "id": "10.64898/2026.12.20.775600",
+      "date": "2026-12-31",
+      "title": "个体化电场建模：体积和皮层表面应分别报告",
+      "titleOriginal": "An integrated MATLAB pipeline for standardized tDCS E-field analysis: From FEM modeling to volume- and surface-level metrics",
+      "topics": [
+        "translation"
+      ],
+      "kind": "方向相关 · 计算建模预印本",
+      "pis": [],
+      "summary": "Franco-Rosado 等，12 月 30 日 bioRxiv 预印本。5 个公开头模对比两种电极布置在 BA4 的电场，P3–F3 表面场强第75、95百分位对应 t(4)＝−7.43、−10.1（p＝0.002、<0.001），体积场强第95百分位 p＝0.063。对比剂量时应固定空间、ROI 与度量定义。",
+      "url": "https://doi.org/10.64898/2026.12.20.775600"
+    },
+    {
+      "id": "10.64898/2026.12.25.776788",
+      "date": "2026-12-31",
+      "title": "长程结构连接与刺激响应的时间差",
+      "titleOriginal": "Strong long-range connections mark earlier cortical responses beyond surface geometry in humans",
+      "topics": [
+        "translation"
+      ],
+      "kind": "方向相关 · 人体刺激传播预印本",
+      "pis": [],
+      "summary": "Yu 等，12 月 30 日 bioRxiv 预印本。3,984 对颅内刺激—响应连接中，强连接靶点响应平均早 3.60 ms；同时调整欧氏和表面距离后早 3.25 ms。结构权重改善 317 个位点中 202 个的留出响应概率预测，另用 TMS–EEG 比较刺激区域的远处振幅。",
+      "url": "https://doi.org/10.64898/2026.12.25.776788"
+    },
+    {
       "id": "10.21203/rs.3.rs-11921159/v1",
       "date": "2026-12-30",
       "title": "用脑电反馈选刺激参数：每个人选出来的剂量有多不同？",
