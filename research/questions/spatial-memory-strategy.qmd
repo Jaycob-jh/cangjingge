@@ -50,6 +50,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/jara-2026-samp8-spatial-memory.qmd) · [PDF 第 19 页及补图 2B–C｜撤台后保留测试](https://pmc.ncbi.nlm.nih.gov/articles/PMC13810874/pdf/#page=19)
 
+### García-Castro · 2026：停留时间与学习速度分开看
+
+在同龄照光与假刺激比较中，10 月龄大鼠目标象限时间有组间差异，18 月龄未检出。两个年龄组均未见组别与天数显著交互。
+
+[研究参数与结果](../../library/tpbm/garcia-castro-2026-age.qmd) · [Section 3.1.3.3, Fig. 7](https://www.sciencedirect.com/science/article/pii/S0031938426000776#:~:text=A%20repeated%20measures%20ANOVA%20was%20conducted%20on%20the%20time%20spent%20in%20the%20target%20quadrant) · [Section 3.2.3.3, Fig. 11](https://www.sciencedirect.com/science/article/pii/S0031938426000776#:~:text=A%20repeated-measures%20ANOVA%20was%20conducted%20to%20assess%20group%20differences)
+
 ## 做实验时看什么
 
 - 分别预设找平台用时、撤掉平台后的原目标区停留，以及换位置后对新旧目标区的选择。
@@ -61,5 +67,6 @@ toc: true
 - [Gutiérrez-Menéndez · 2021：Gutiérrez-Menéndez 2021｜换了平台，两组都找得到吗？](../../library/tpbm/gutierrez-menendez-2021-reversal.qmd)
 - [Rodríguez-Fernández · 2026：Rodríguez-Fernández 2026｜撤掉平台后看它往哪找](../../library/tpbm/rodriguez-fernandez-2026-aging-reversal.qmd)
 - [Jara · 2026：Jara 2026｜找得更快，撤台后的记忆也更好吗？](../../library/tpbm/jara-2026-samp8-spatial-memory.qmd)
+- [García-Castro · 2026：同样照光，两个年龄组的水迷宫表现有何差异？](../../library/tpbm/garcia-castro-2026-age.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

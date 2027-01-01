@@ -5,10 +5,24 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from daily_recommendations import (dated_issues, equivalent_url, merge, message_markup,
-                                   reading_scope, results_locations, text_metadata)
+                                   reading_scope, results_locations, text_metadata, recheck_markup)
 
 
 class DailyRecommendationDisplayTests(unittest.TestCase):
+    def test_later_check_does_not_replace_original_or_duplicate_links(self):
+        url = 'https://example.org/abstract'
+        item = dict(scope='abstract', date='2027-01-02', locator='Results',
+                    url=url, zh='均值 < 2', en='Mean < 2')
+        self.assertEqual(recheck_markup(None, set()), '')
+        out = recheck_markup(item, {equivalent_url(url)})
+        self.assertIn('仅摘要', out)
+        self.assertIn('Mean &lt; 2', out)
+        self.assertNotIn('href=', out)
+        self.assertNotIn('translate="no"><div', out)
+        self.assertIn(url, recheck_markup(item, set()))
+        with self.assertRaises(ValueError):
+            recheck_markup(dict(item, url='file:///notes.pdf'), set())
+
     def test_markdown_keeps_primary_link_once_in_presentation(self):
         source = 'https://example.com/article'
         raw = '**来源**　*BMC Psychiatry*\n原文：[期刊原文]('+source+')'

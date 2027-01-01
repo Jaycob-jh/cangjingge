@@ -14,3 +14,11 @@ categories: [经颅光刺激]
 研究用 810 nm 光，摘要列出 40 mW 和 20 J/cm²。高架零迷宫中，两组年龄的动物均表现为焦虑指数降低、开放臂停留时间增加。水迷宫测的是另一项行为。若要判断年龄是否影响空间学习，先定好学习曲线的主要比较，再直接检验年龄与刺激的交互作用。
 
 [文献记录](../../library/record.html?id=paper-d45b61a771dfcedf) · [按问题读](../issues/2026-12-29-age-response.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/garcia-castro-2026-age-behavior.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)
+
+## 补读全文后，12 天里有几天真正照光？
+
+2027 年 1 月 2 日补读[原文方法 2.2–2.3](https://www.sciencedirect.com/science/article/pii/S0031938426000776)。上面保留了摘要初读时的记录。第 1 天所有大鼠都关灯适应，随后 11 天照光组每天点亮 3 段，每段 4 分钟。作者说所有动物完成了相应流程，未另列逐只出勤。头皮辐照度约 0.86 W/cm²，文中另报总量 20 J/cm²。两者按每天点亮时间无法对上，暂不把后者当作单次头皮剂量。
+
+水迷宫学习期，10 月龄照光组在目标象限停留更久（图 7 对应结果段，组别 p = 0.001），18 月龄未检出显著差异（图 11 对应结果段，p = 0.581）。两组都没有显著的组别与天数交互。停留时间更长，也可能伴随相似的学习速度。
+
+[参数卡](../../library/tpbm/garcia-castro-2026-age.qmd) · [研究对比](../../research/tpbm-compare.html?selected=garcia-castro-2026-age)

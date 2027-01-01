@@ -73,9 +73,9 @@
 <p>2026 · García-Castro P; Sal-Sarria S; González-Pardo H · Physiology &amp; behavior</p>
 <p class="topic-doi">10.1016/j.physbeh.2026.115293</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-d45b61a771dfcedf">查看文献详情</a> · <a href="../notes/posts/garcia-castro-2026-age-behavior.html">论文笔记</a>
+<a href="../library/record.html?id=paper-d45b61a771dfcedf">查看文献详情</a> · <a href="../notes/posts/garcia-castro-2026-age-behavior.html">论文笔记</a> · <a href="../library/tpbm/garcia-castro-2026-age.html">参数与图表</a> · <a href="tpbm-compare.html?selected=garcia-castro-2026-age">加入对比</a>
 </p>
-<p>两个月龄组都接受连续 12 天的照光或假刺激。摘要未列逐只完成次数。</p>
+<p>两个月龄组都接受连续 12 天的照光或假刺激。摘要未列逐只完成次数。 补核方法 2.3 后确认，第 1 天均关灯适应，随后 11 天照光组每天点亮 3 段，每段 4 分钟。</p>
 </article>
 <article id="paper-ae3ee6d884f69b31a9e9" class="topic-paper">
 <h3><a href="https://doi.org/10.34133/cbsystems.0551">Frequency-Specific Transcranial Photobiomodulation Elicits Complementary Glial Mechanisms for Neurovascular Protection and Amyloid Clearance in Alzheimer Disease</a></h3>
@@ -1174,7 +1174,7 @@
 <p>2007 · Oron A; Oron U; Streeter J · Journal of neurotrauma</p>
 <p class="topic-doi">10.1089/neu.2006.0198</p>
 <p class="topic-paper-links">
-<a href="../library/record.html?id=paper-8d75934b518f73a2">查看文献详情</a> · <a href="../notes/posts/oron-2007-tbi-delayed-score.html">论文笔记</a>
+<a href="../library/record.html?id=paper-8d75934b518f73a2">查看文献详情</a> · <a href="../notes/posts/oron-2007-tbi-delayed-score.html">论文笔记</a> · <a href="../library/tpbm/oron-2007-tbi.html">参数与图表</a> · <a href="tpbm-compare.html?selected=oron-2007-tbi">加入对比</a>
 </p>
 <p>小鼠伤后 4 小时接受 808 nm 照射，比较 10 和 20 mW/cm² 两档。摘要合并报告照光组，无法判断哪档更好。</p>
 </article>

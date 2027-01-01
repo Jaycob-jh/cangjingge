@@ -185,7 +185,16 @@ for(const {element} of cards){
    if(title)info.append(title);
    info.append(meta);nav.before(info);
    const scope=meta.querySelector('dd')?.textContent;
-   if(scope){const label=document.createElement('span');label.textContent=scope;heading.append(' · ',label)}
+   const check=body.querySelector('.recheck strong');
+   if(check){
+     // Keep the original scope in the source panel, separate from the later check.
+     const status=document.createElement('span');
+     status.translate=false;
+     status.append(...Array.from(check.children,part=>part.cloneNode(true)));
+     heading.append(' · ',status);
+   }else if(scope){
+     const label=document.createElement('span');label.textContent=scope;heading.append(' · ',label);
+   }
  }
  if(!note||note.origin!==location.origin||!note.pathname.includes('/notes/posts/'))continue;
  async function expand(){

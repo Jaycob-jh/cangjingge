@@ -3117,3 +3117,34 @@ descriptions.set("头皮 75–100 mW/cm²，鼻内 25 mW/cm²","Scalp 75–100 m
 descriptions.set("未列各发射器面积","Individual emitter areas not specified");
 descriptions.set("计划每次 20 min，每周 6 次，共 6 周，方案列明 36 次","Planned: 20 min per session, 6 sessions weekly for 6 weeks, 36 sessions specified");
 descriptions.set("估计每次头皮 45–60 J/cm²，鼻内约 15 J/cm²","Estimated scalp exposure 45–60 J/cm² per session and intranasal exposure about 15 J/cm²");
+
+descriptions.set("激光，未说明连续或脉冲","Laser, pulse mode not specified");
+descriptions.set("切开皮肤，光纤贴在裸露颅骨矢状缝上，冠状缝后方 4 mm","The fiber contacted the exposed skull on the sagittal suture, 4 mm behind the coronal suture.");
+descriptions.set("低组 10 mW/cm²，高组 20 mW/cm²。按预实验硬膜下测量校准的脑侧目标值。设备最大输出 200 mW。","Brain-side targets were 10 mW/cm² (low) and 20 mW/cm² (high), calibrated by subdural measurements in a pilot experiment. Maximum device output was 200 mW.");
+descriptions.set("光纤直径 3 mm。预实验中透过颅骨的光束直径为 1.2 cm。","Fiber diameter 3 mm. The transmitted beam measured 1.2 cm across in the pilot experiment.");
+descriptions.set("伤后 4 h 单次照射 2 min","One 2 min exposure at 4 h after injury");
+descriptions.set("脑侧能量密度范围 1.2–2.4 J/cm²，正文以范围报告。","Brain-side radiant exposure was reported as a range of 1.2–2.4 J/cm².");
+
+descriptions.set("分段照射，段间关灯。未说明段内是否脉冲。","The laser was off between cycles. Pulse mode within cycles was not specified.");
+descriptions.set("剃毛后从额部头皮朝脑前部照射。图示位置为近似区域。","Frontal scalp after shaving, directed toward the anterior brain. The illustrated site is approximate.");
+descriptions.set("输出 40 mW。头皮约 0.86 W/cm²，皮层约 6.9 mW/cm² 为文献透过率估算值。","Output 40 mW. Scalp irradiance was about 0.86 W/cm². Cortical irradiance of about 6.9 mW/cm² was estimated from prior transmission data.");
+descriptions.set("头皮光斑直径约 2.43 mm","Scalp spot diameter about 2.43 mm");
+descriptions.set("共 12 天。首日全组关灯适应，随后 11 天照光组每天 3 段，每段 4 min，每天点亮 12 min。","Of 12 days, the first was light-off habituation. On the next 11 days, treated rats received 3 cycles of 4 min each, totaling 12 min of light daily.");
+descriptions.set("原文写总量 20 J/cm²，无法与头皮辐照度和点亮时间核对一致。剂量平面和累计时段待核。","The reported total of 20 J/cm² does not reconcile with scalp irradiance and exposure time. The dose plane and accumulation period remain unclear.");
+descriptions.set("10 月龄 · 照光组 · 第 1 天关灯适应","10 months \u00b7 Laser group \u00b7 Day 1 habituation with light off");
+descriptions.set("10 月龄 · 照光组 · 随后 11 天","10 months \u00b7 Laser group \u00b7 Next 11 days");
+descriptions.set("10 月龄 · 照光组 · 完成情况","10 months \u00b7 Laser group \u00b7 Completion");
+descriptions.set("10 月龄 · 假刺激组 · 第 1 天关灯适应","10 months \u00b7 Sham group \u00b7 Day 1 habituation with light off");
+descriptions.set("10 月龄 · 假刺激组 · 随后 11 天","10 months \u00b7 Sham group \u00b7 Next 11 days");
+descriptions.set("10 月龄 · 假刺激组 · 完成情况","10 months \u00b7 Sham group \u00b7 Completion");
+descriptions.set("18 月龄 · 照光组 · 第 1 天关灯适应","18 months \u00b7 Laser group \u00b7 Day 1 habituation with light off");
+descriptions.set("18 月龄 · 照光组 · 随后 11 天","18 months \u00b7 Laser group \u00b7 Next 11 days");
+descriptions.set("18 月龄 · 照光组 · 完成情况","18 months \u00b7 Laser group \u00b7 Completion");
+descriptions.set("18 月龄 · 假刺激组 · 第 1 天关灯适应","18 months \u00b7 Sham group \u00b7 Day 1 habituation with light off");
+descriptions.set("18 月龄 · 假刺激组 · 随后 11 天","18 months \u00b7 Sham group \u00b7 Next 11 days");
+descriptions.set("18 月龄 · 假刺激组 · 完成情况","18 months \u00b7 Sham group \u00b7 Completion");
+descriptions.set("全组相同的关灯适应，不计为治疗。","All groups habituated with the light off. This was not a treatment day.");
+descriptions.set("作者报告所有动物在全部治疗日完成相应流程，未列逐只出勤次数。","All animals completed their assigned protocol on every treatment day. The authors did not list individual session counts.");
+descriptions.set("剃毛后额部头皮","Shaved frontal scalp");
+descriptions.set("连续 11 个治疗日，每天 3 段各 4 分钟，段间关灯。原文总剂量平面待核。","On 11 consecutive treatment days, 3 cycles of 4 minutes each with the laser off between cycles. The reference plane for the reported total dose is unclear.");
+descriptions.set("同样放置和抓握，激光关闭。","Same positioning and handling with the laser off.");

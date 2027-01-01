@@ -14,3 +14,11 @@ categories: [经颅光刺激]
 摘要将两种光强合并描述，不能据此给 10 和 20 mW/cm² 排序。第 5 天是文中报告组间差异的时间点，不能据此断言效果从这一天开始。
 
 [文献记录](../../library/record.html?id=paper-8d75934b518f73a2) · [按问题读](../issues/2026-12-28-tbi-follow-up.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/oron-2007-tbi-delayed-score.qmd)
+
+## 补读全文后，怎样理解这两组光强？
+
+原推送依据摘要。2027 年 1 月 2 日补核第 653–654 页的方法、结果及图注。作者先在离体颅骨下测光，再调整光纤输出，使脑侧达到 10 或 20 mW/cm²。照射持续 2 分钟。200 mW 是设备最大输出。
+
+作者没检出两种光强之间的显著差异，随后合并两组。图 1 对应的结果段比较 16 只照光小鼠和 8 只假刺激小鼠。图 2b 对应的结果段报告第 28 天的皮层组织损失，照光组为 1.4%，假刺激组为 12.1%。这些数值来自正文，不能分摊到各剂量组。
+
+[参数卡](../../library/tpbm/oron-2007-tbi.qmd) · [研究对比](../../research/tpbm-compare.html?selected=oron-2007-tbi) · [波长与光穿透](../../research/topic-wavelength-penetration.qmd)

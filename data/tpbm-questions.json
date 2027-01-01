@@ -2580,7 +2580,8 @@
       "wu-2012-tbi-wavelengths",
       "stevens-2024-transmitted-dose",
       "chen-2025-tbi-led",
-      "chen-2024-rchi-course"
+      "chen-2024-rchi-course",
+      "oron-2007-tbi"
     ],
     "evidence": [
       {
@@ -2619,6 +2620,15 @@
         "text": "图 1D–E 的开放臂与旷场指标在头伤照射组相对头伤对照改善（图注组间符号 p < 0.05，每组 8 只）；图 1F 未发现模型引发空间学习记忆缺陷。",
         "sources": [
           "r"
+        ]
+      },
+      {
+        "study": "oron-2007-tbi",
+        "heading": "先看光强在哪里量",
+        "text": "光纤贴着裸露颅骨。10 和 20 mW/cm² 指向透颅后的脑侧，不能与头皮入射值直接比较。两组合并后，第 5 至 28 天的评分低于假刺激组。",
+        "sources": [
+          "laser",
+          "nss"
         ]
       }
     ],
@@ -2897,7 +2907,8 @@
     "studies": [
       "gutierrez-menendez-2021-reversal",
       "rodriguez-fernandez-2026-aging-reversal",
-      "jara-2026-samp8-spatial-memory"
+      "jara-2026-samp8-spatial-memory",
+      "garcia-castro-2026-age"
     ],
     "evidence": [
       {
@@ -2946,6 +2957,15 @@
         "text": "第 19 页及补图 2B–C：第 11 天撤台探测未检出原平台目标区停留的组间差异。",
         "sources": [
           "s"
+        ]
+      },
+      {
+        "study": "garcia-castro-2026-age",
+        "heading": "停留时间与学习速度分开看",
+        "text": "在同龄照光与假刺激比较中，10 月龄大鼠目标象限时间有组间差异，18 月龄未检出。两个年龄组均未见组别与天数显著交互。",
+        "sources": [
+          "adult",
+          "old"
         ]
       }
     ],

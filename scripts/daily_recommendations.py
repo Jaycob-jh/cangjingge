@@ -268,6 +268,34 @@ def fill_bibliography(rows, metadata_path, catalog_path):
 LINK_HTML = re.compile(r'href="([^"]+)"')
 
 
+def recheck_markup(item, existing_urls):
+    '''Keep later verification separate from the dated dispatch and its reading scope.'''
+    if not item:
+        return ''
+    scopes = {
+        'article': ('全文文字与图注', 'Article text and captions'),
+        'results': ('正文结果段', 'Results in the article'),
+        'preprint': ('预印本正文', 'Preprint text'),
+        'abstract': ('仅摘要', 'Abstract only'),
+    }
+    zh, en = scopes[item['scope']]
+    day = date.fromisoformat(item['date']).isoformat()
+    url = item['url']
+    if not public_url(url) or not item['locator'].strip():
+        raise ValueError('补读记录需要公开来源和原文位置')
+    locator = (html.escape(item['locator']) if equivalent_url(url) in existing_urls
+               else public_link(url, item['locator']))
+    return (
+        f'<p class="recommendation-evidence recheck" translate="no">'
+        f'<strong><span class="daily-zh-title">补读核对 · {zh}</span>'
+        f'<span class="daily-en-title" lang="en">Source check · {en}</span></strong>'
+        f' · <time datetime="{day}">{day}</time><br>'
+        f'<span class="daily-zh-title">{html.escape(item["zh"])}</span>'
+        f'<span class="daily-en-title" lang="en">{html.escape(item["en"])}</span>'
+        f'<br><small>{locator}</small></p>'
+    )
+
+
 def render_archive(records, notes, studies, primary_doi, catalog_pmid, *, publications=(), issues=(), field_updates=(), record_links=None, missing_since=None):
     field_ids = {entry['id'].strip().casefold() for entry in field_updates}
     rows = merge(load_rows(DATA), [])
@@ -387,11 +415,12 @@ def render_archive(records, notes, studies, primary_doi, catalog_pmid, *, public
                         if loc or clean_evidence else '')
             seen=set()
             body = ''.join(f'<div translate="no">{message_markup(part,row["url"],inline_sources=inline_sources,seen=seen)}</div>' for part in row['texts'])
+            recheck = recheck_markup(review.get('recheck'), text_urls | {primary})
             lanes[lane].append(
                 f'<article class="recommendation-card recommendation-entry" data-date="{day}" data-source="{lane}" '
                 f'data-topics="{topics}" data-search="{html.escape(terms)}"><details id="{target}">'
                 f'<summary><span translate="no">{title}</span> <small>{topic}</small></summary>'
-                f'<div class="recommendation-text">{english}<dl class="recommendation-meta">{fields}</dl>{body}{location}'
+                f'<div class="recommendation-text">{english}<dl class="recommendation-meta">{fields}</dl>{body}{location}{recheck}'
                 f'<nav aria-label="论文链接">{"".join(links)}'
                 f'<a class="no-external" href="?date={day}#{target}">分享这条推荐</a>'
                 '</nav></div></details></article>'

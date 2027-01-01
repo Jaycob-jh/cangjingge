@@ -38,6 +38,12 @@ toc: true
 
 [研究参数与结果](../../library/tpbm/chen-2024-rchi-course.qmd) · [正式版 PDF 第 3 页图 1D–F 与第 5 页 §3.1｜行为测试](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jbio.202300343#page=3)
 
+### Oron · 2007：先看光强在哪里量
+
+光纤贴着裸露颅骨。10 和 20 mW/cm² 指向透颅后的脑侧，不能与头皮入射值直接比较。两组合并后，第 5 至 28 天的评分低于假刺激组。
+
+[研究参数与结果](../../library/tpbm/oron-2007-tbi.qmd) · [Laser Treatment, p. 653](https://www.academia.edu/52469308/Low_Level_Laser_Therapy_Applied_Transcranially_to_Mice_following_Traumatic_Brain_Injury_Significantly_Reduces_Long_term_Neurological_Deficits) · [Neurobehavioral Function, pp. 653–654 (Fig. 1)](https://www.academia.edu/52469308/Low_Level_Laser_Therapy_Applied_Transcranially_to_Mice_following_Traumatic_Brain_Injury_Significantly_Reduces_Long_term_Neurological_Deficits)
+
 ## 做实验时看什么
 
 - 固定头表剂量时，另报每个波长穿过头皮、颅骨后的读数，并注明测量来自活体还是离体样本。
@@ -50,5 +56,6 @@ toc: true
 - [Stevens · 2024/2025：先匹配透过颅骨的光强，660 和 810 nm 对大鼠恢复的影响相同吗？](../../library/tpbm/stevens-2024-transmitted-dose.qmd)
 - [Chen · 2025：1064 nm 照光两周后，脑外伤小鼠的行为有哪些变化？](../../library/tpbm/chen-2025-tbi-led.qmd)
 - [Chen · 2024：重复闭合性头伤大鼠的 20 天照射](../../library/tpbm/chen-2024-rchi-course.qmd)
+- [Oron · 2007：脑外伤小鼠照光后，神经功能差异何时出现？](../../library/tpbm/oron-2007-tbi.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

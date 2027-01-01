@@ -85906,6 +85906,802 @@
           "course_plan_id": "mohammed-2022-reserpine-sham"
         }
       ]
+    },
+    {
+      "id": "garcia-castro-2026-age-10-active-hab",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "10 月龄 · 照光组 · 第 1 天关灯适应",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-hab"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-hab"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-hab"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "全组相同的关灯适应，不计为治疗。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-hab"
+        }
+      ]
+    },
+    {
+      "id": "garcia-castro-2026-age-10-active-plan",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "10 月龄 · 照光组 · 随后 11 天",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-plan"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-plan"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-plan"
+        },
+        {
+          "field": "Target",
+          "value": "剃毛后额部头皮",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-plan"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser_Diode",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-plan"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "810",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-plan"
+        },
+        {
+          "field": "Power_mW",
+          "value": "40",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-plan"
+        },
+        {
+          "field": "Duration_min",
+          "value": "12",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-plan",
+          "durationBasis": "on"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "连续 11 个治疗日，每天 3 段各 4 分钟，段间关灯。原文总剂量平面待核。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-plan"
+        }
+      ]
+    },
+    {
+      "id": "garcia-castro-2026-age-10-active-done",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "10 月龄 · 照光组 · 完成情况",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-done"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-done"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-done"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "作者报告所有动物在全部治疗日完成相应流程，未列逐只出勤次数。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-active-done"
+        }
+      ]
+    },
+    {
+      "id": "garcia-castro-2026-age-10-sham-hab",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "10 月龄 · 假刺激组 · 第 1 天关灯适应",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-hab"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-hab"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-hab"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "全组相同的关灯适应，不计为治疗。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-hab"
+        }
+      ]
+    },
+    {
+      "id": "garcia-castro-2026-age-10-sham-plan",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "10 月龄 · 假刺激组 · 随后 11 天",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-plan"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-plan"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-plan"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同样放置和抓握，激光关闭。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-plan"
+        }
+      ]
+    },
+    {
+      "id": "garcia-castro-2026-age-10-sham-done",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "10 月龄 · 假刺激组 · 完成情况",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-done"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-done"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-done"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "作者报告所有动物在全部治疗日完成相应流程，未列逐只出勤次数。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-10-sham-done"
+        }
+      ]
+    },
+    {
+      "id": "garcia-castro-2026-age-18-active-hab",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "18 月龄 · 照光组 · 第 1 天关灯适应",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-hab"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-hab"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-hab"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "全组相同的关灯适应，不计为治疗。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-hab"
+        }
+      ]
+    },
+    {
+      "id": "garcia-castro-2026-age-18-active-plan",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "18 月龄 · 照光组 · 随后 11 天",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-plan"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-plan"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-plan"
+        },
+        {
+          "field": "Target",
+          "value": "剃毛后额部头皮",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-plan"
+        },
+        {
+          "field": "Light_Source",
+          "value": "Laser_Diode",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-plan"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "810",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-plan"
+        },
+        {
+          "field": "Power_mW",
+          "value": "40",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-plan"
+        },
+        {
+          "field": "Duration_min",
+          "value": "12",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-plan",
+          "durationBasis": "on"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "连续 11 个治疗日，每天 3 段各 4 分钟，段间关灯。原文总剂量平面待核。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-plan"
+        }
+      ]
+    },
+    {
+      "id": "garcia-castro-2026-age-18-active-done",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "18 月龄 · 照光组 · 完成情况",
+      "emission": "active",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-done"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Active",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-done"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-done"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "作者报告所有动物在全部治疗日完成相应流程，未列逐只出勤次数。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-active-done"
+        }
+      ]
+    },
+    {
+      "id": "garcia-castro-2026-age-18-sham-hab",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "18 月龄 · 假刺激组 · 第 1 天关灯适应",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-hab"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-hab"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-hab"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "全组相同的关灯适应，不计为治疗。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-hab"
+        }
+      ]
+    },
+    {
+      "id": "garcia-castro-2026-age-18-sham-plan",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "18 月龄 · 假刺激组 · 随后 11 天",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-plan"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-plan"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-plan"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "同样放置和抓握，激光关闭。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-plan"
+        }
+      ]
+    },
+    {
+      "id": "garcia-castro-2026-age-18-sham-done",
+      "study_id": "garcia-castro-2026-age",
+      "paper_id": "41763463",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "author": "García-Castro",
+      "year": "2026",
+      "label": "18 月龄 · 假刺激组 · 完成情况",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-done"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-done"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Completed",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-done"
+        },
+        {
+          "field": "Completion_Summary",
+          "value": "作者报告所有动物在全部治疗日完成相应流程，未列逐只出勤次数。",
+          "kind": "Direct",
+          "where": "Methods 2.1–2.3, Figs. 1–2",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+          "source_note": "",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "garcia-castro-2026-age-18-sham-done"
+        }
+      ]
     }
   ],
   "documents": {
@@ -86407,7 +87203,7 @@
       "identity_source": "original_pmc_article"
     }
   },
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "source_editions": {
     "10.1007/s10103-025-04699-y": [
       "https://www.researchgate.net/profile/Masoud-Mehdizadeh-2/publication/396826645_Transcranial_photobiomodulation_improves_sleep_quality_reduces_daytime_sleepiness_and_modulates_delta_power_in_chronic_insomnia_a_randomized_controlled_trial/links/694bc4c027359023a00fb8dc/Transcranial-photobiomodulation-improves-sleep-quality-reduces-daytime-sleepiness-and-modulates-delta-power-in-chronic-insomnia-a-randomized-controlled-trial.pdf"
@@ -86519,6 +87315,9 @@
     ],
     "10.1007/s10103-021-03410-1": [
       "https://link.springer.com/article/10.1007/s10103-021-03410-1"
+    ],
+    "10.1016/j.physbeh.2026.115293": [
+      "https://www.sciencedirect.com/science/article/pii/S0031938426000776"
     ]
   }
 }

@@ -389,7 +389,15 @@
     "scope": "期刊全文"
   },
   "2026-12-26|doi:10.1016/0031-9384(95)02080-2": {
-    "scope": "公开摘要"
+    "scope": "公开摘要",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "PMID 8700944",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8700944/",
+      "zh": "热板实验比较 5 档剂量，甩尾实验只比较 0、12、18 J/cm²。甩尾实验中两个非零剂量的效果相近。",
+      "en": "The hot-plate test used five doses. The tail-flick test used 0, 12 and 18 J/cm², with similar effects at the two nonzero doses."
+    }
   },
   "2026-12-26|doi:10.1016/j.neuroscience.2026.12.039": {
     "scope": "摘要阅读"
@@ -414,7 +422,15 @@
   },
   "2026-12-27|doi:10.1002/cne.22207": {
     "section": "question",
-    "scope": "摘要阅读"
+    "scope": "摘要阅读",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "PMID 19882716",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19882716/",
+      "zh": "与单用 MPTP 相比，加近红外光后黑质致密部 TH 阳性细胞多 35%–45%，未定带与下丘脑区域未检出显著差异。50 和 100 mg/kg 指造模剂量。",
+      "en": "Adding near-infrared light to MPTP increased TH-positive cell counts by 35%–45% in the substantia nigra pars compacta. The difference in the zona incerta–hypothalamus was not significant. The doses in mg/kg refer to MPTP."
+    }
   },
   "2026-12-27|doi:10.3390/jcm12082846": {
     "section": "question",
@@ -434,23 +450,63 @@
   },
   "2026-12-27|doi:10.1016/j.bbr.2026.116638": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "Results · PMID 43241890",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241890/",
+      "zh": "经多重比较校正后，各刺激条件与假刺激的分区块比较均不显著。第 5 区块的反应加快在完整病例分析中不稳定。",
+      "en": "No active condition differed from sham in block comparisons after correction. Faster responses in block 5 did not hold up in the complete-case analysis."
+    }
   },
   "2026-12-27|doi:10.1186/s12984-026-02170-9": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Clinical outcomes · Table 2 / Fig. 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13897911/",
+      "zh": "14 人接受 5 天刺激后，UPDRS-III 变化中位数为 −7.5 分。研究没有假刺激组，不能分离刺激本身的效应。",
+      "en": "Median UPDRS-III change after 5 days was −7.5 points in 14 participants. Without sham controls the study cannot isolate a treatment effect."
+    }
   },
   "2026-12-27|doi:10.3390/neurolint18120243": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "PDF pp. 7–8 · §3.4",
+      "url": "https://mdpi-res.com/d_attachment/neurolint/neurolint-18-00243/article_deploy/neurolint-18-00243.pdf#page=7",
+      "zh": "综述引述的比较研究中，颅面痛应答比例为 71%，四肢痛低于 44%。这些比例不能作为个体预测。",
+      "en": "The review cites response rates of 71% for craniofacial pain and under 44% for limb pain in comparative studies. These rates do not predict individual outcomes."
+    }
   },
   "2026-12-27|pmid:43222458": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "What did we find? · PMID 43222458",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222458/",
+      "zh": "快速综述纳入 3 篇系统综述和 4 项原始随机试验。居家 tDCS 对抑郁症状的结果不一致。",
+      "en": "The rapid review included 3 systematic reviews and 4 primary randomized trials. Findings on depression symptoms were mixed."
+    }
   },
   "2026-12-28|doi:10.1089/neu.2006.0198": {
     "section": "question",
-    "scope": "摘要阅读"
+    "scope": "摘要阅读",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "article",
+      "locator": "pp. 653–654 · Fig. 1, 2b",
+      "url": "https://www.academia.edu/52469308/Low_Level_Laser_Therapy_Applied_Transcranially_to_Mice_following_Traumatic_Brain_Injury_Significantly_Reduces_Long_term_Neurological_Deficits",
+      "zh": "伤后 4 小时照光。作者合并两档脑侧辐照度分析，照光组与假刺激组第 28 天的皮层组织损失分别为 1.4% 和 12.1%。",
+      "en": "Treatment began 4 hours after injury. The authors pooled both brain-side irradiances. On day 28, cortical tissue loss was 1.4% with light and 12.1% with sham."
+    }
   },
   "2026-12-28|doi:10.1186/s12967-025-07170-2": {
     "section": "question",
@@ -459,7 +515,15 @@
   },
   "2026-12-28|doi:10.1016/j.acra.2025.12.048": {
     "section": "question",
-    "scope": "摘要阅读"
+    "scope": "摘要阅读",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "Materials and methods / Results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41592971/",
+      "zh": "1267 nm 组较假刺激组灌流和氧合改善。摘要同时写总时长 45 分钟、3 段各 10 分钟及段间 5 分钟，需核对完整时间表。",
+      "en": "Perfusion and oxygenation improved with 1267 nm light versus sham. The abstract reports 45 minutes overall and three 10-minute exposures with 5-minute breaks. The exact schedule needs verification."
+    }
   },
   "2026-12-28|doi:10.3389/fneur.2018.00467": {
     "section": "question",
@@ -486,7 +550,15 @@
   },
   "2026-12-28|doi:10.3390/jfmk11040495": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "PDF p. 10 · §3.5",
+      "url": "https://mdpi-res.com/d_attachment/jfmk/jfmk-11-00495/article_deploy/jfmk-11-00495.pdf#page=10",
+      "zh": "系统综述将疼痛强度的证据确定性评为低，运动和功能表现评为极低。",
+      "en": "The review rated certainty low for pain intensity and very low for motor and functional performance."
+    }
   },
   "2026-12-29|doi:10.1016/j.brs.2021.02.011": {
     "section": "question",
@@ -506,7 +578,15 @@
   },
   "2026-12-29|doi:10.1016/j.physbeh.2026.115293": {
     "section": "question",
-    "scope": "摘要阅读"
+    "scope": "摘要阅读",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "article",
+      "locator": "§2.3 · §3.1.3.3 / §3.2.3.3 · Fig. 7, 11",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+      "zh": "首日关灯适应，随后 11 天治疗。水迷宫学习期，10 月龄组照光后目标象限时间较长（p = 0.001），18 月龄组差异不显著（p = 0.581）。未直接检验年龄差异。",
+      "en": "All rats first habituated without light. Treatment lasted 11 days. Treated rats spent longer in the target quadrant at 10 months (p = 0.001). The difference at 18 months was not significant (p = 0.581). These tests do not compare ages directly."
+    }
   },
   "2026-12-29|doi:10.1016/j.neuroimage.2013.04.053": {
     "section": "question",
@@ -521,11 +601,27 @@
   },
   "2026-12-29|doi:10.3389/fnhum.2026.2013212": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Results · Primary outcomes / Fig. 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13911820/",
+      "zh": "以前置刺激后的 MEP 为分母，iTBS 后的平均比值在真、假耳迷走神经刺激条件下分别为 1.40 和 1.09（p = 0.010）。",
+      "en": "The mean ratio of post-iTBS MEP to post-priming MEP was 1.40 after active versus 1.09 after sham vagus stimulation (p = 0.010)."
+    }
   },
   "2026-12-29|doi:10.3389/fnhum.2026.2027060": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Results · Fig. 4B",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13911253/",
+      "zh": "θ 和 γ 刺激后的辨别力增幅都大于假刺激，两种频率直接比较未见显著差异（p = 0.380）。",
+      "en": "Both theta and gamma stimulation improved sensitivity more than sham. The two frequencies did not differ significantly (p = 0.380)."
+    }
   },
   "2026-12-29|doi:10.1155/da/3647472": {
     "section": "digest",
@@ -541,7 +637,15 @@
   },
   "2026-12-29|doi:10.3389/fpsyt.2026.1931768": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Results · Overall meta-analysis / Fig. 3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13912088/",
+      "zh": "治疗后抑郁评分的合并标准化均差为 −1.10，但预测区间为 −3.54 至 1.34，跨过零。作者评定证据确定性极低。",
+      "en": "The pooled standardized difference in depression scores was −1.10. The prediction interval ranged from −3.54 to 1.34. The authors rated certainty very low."
+    }
   },
   "2026-12-30|doi:10.1364/boe.10.004003": {
     "section": "question",
@@ -565,7 +669,15 @@
   },
   "2026-12-30|doi:10.21203/rs.3.rs-11921159/v1": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "preprint",
+      "locator": "v1 · PDF p. 20 · lines 348–358",
+      "url": "https://assets-eu.researchsquare.com/files/rs-11921159/v1_covered_aa50f195-9747-4fa1-b4f5-42b68cbdc816.pdf?c=1798455434#page=20",
+      "zh": "研究先用候选通道中最高的 δ/α 比值选择中心电极，再用急性脑电反应选择电流强度。不能据此确定长期最佳剂量。",
+      "en": "The investigators chose the central electrode by the highest delta-to-alpha ratio and the current by the acute EEG response. This does not establish an optimal long-term dose."
+    }
   },
   "2026-12-30|doi:10.1016/j.brs.2026.103281": {
     "section": "digest",
@@ -573,19 +685,51 @@
   },
   "2026-12-30|doi:10.3389/fnins.2026.1974327": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Results · Spatial memory learning task / Fig. 3B",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13915817/",
+      "zh": "空间记忆任务中，加入刺激强度或其与学习阶段的交互项，均未改善模型拟合（两个 BF 均小于 0.001）。",
+      "en": "For spatial memory, adding intensity or its interaction with learning phase did not improve model fit (both Bayes factors below 0.001)."
+    }
   },
   "2026-12-30|doi:10.31083/jin55880": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Results · Fig. 3a",
+      "url": "https://www.imrpress.com/journal/JIN/25/12/10.31083/JIN55880",
+      "zh": "多重插补并调整基线后，真刺激组下肢 FMA 评分比假刺激组高 3.92 分（95% CI 1.54–6.30）。",
+      "en": "After multiple imputation and baseline adjustment, the active group scored 3.92 points above sham on lower-limb FMA (95% CI 1.54–6.30)."
+    }
   },
   "2026-12-30|doi:10.1016/j.nbd.2026.107739": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "PMID 43250917",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250917/",
+      "zh": "肌萎缩侧索硬化组的短间隔皮层内抑制减弱，1–7 ms 中以 3 ms 的组间差异最大。",
+      "en": "Short-interval intracortical inhibition was weaker in ALS. The largest separation over 1–7 ms occurred at 3 ms."
+    }
   },
   "2026-12-30|doi:10.1016/j.psychres.2026.117729": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "Results · PMID 43250413",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250413/",
+      "zh": "10 人均完成计划 20 次中的至少 15 次，达到可行性标准。没有对照组，不能判断是否预防复发。",
+      "en": "All 10 participants completed at least 15 of 20 planned sessions. The uncontrolled pilot assessed feasibility and cannot establish relapse prevention."
+    }
   },
   "2026-12-31|doi:10.1016/j.nlm.2016.12.016": {
     "section": "question",
@@ -609,7 +753,15 @@
   },
   "2026-12-31|doi:10.21203/rs.3.rs-12142303/v1": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "preprint",
+      "locator": "v1 · PDF p. 23 · Fig. 5a",
+      "url": "https://assets-eu.researchsquare.com/files/rs-12142303/v1_covered_aa11c3ed-d5be-43f1-a6d5-00f69f392344.pdf?c=1798540143#page=23",
+      "zh": "离线同时搜索脉冲间隔和条件刺激强度时，贝叶斯优化的促进评分比穷举高 41.1 分（p = 0.008）。这比较的是搜索算法。",
+      "en": "In offline searches over both timing and conditioning intensity, Bayesian optimization scored 41.1 points above exhaustive search for facilitation (p = 0.008). This comparison evaluates algorithms."
+    }
   },
   "2026-12-31|doi:10.3389/fpsyt.2026.1974091": {
     "section": "digest",
@@ -618,7 +770,15 @@
   },
   "2026-12-31|doi:10.1016/j.ijchp.2026.100746": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Results · Working memory / Fig. 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13915158/",
+      "zh": "四种条件下，Corsi 方块任务的广度和总分均未见显著差异（p = 0.766 和 0.689）。",
+      "en": "Neither Corsi span nor total scores differed significantly across the four conditions (p = 0.766 and 0.689)."
+    }
   },
   "2026-12-31|doi:10.1161/strokeaha.126.056947": {
     "section": "digest",
@@ -630,7 +790,15 @@
   },
   "2026-12-31|doi:10.1016/j.ijchp.2026.100750": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Results · Pairwise comparisons / Table 4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13915153/",
+      "zh": "联合干预组的压力和躯体焦虑评分低于两种单独干预组。认知焦虑的差异经多重比较校正后不显著。",
+      "en": "The combined intervention reduced perceived stress and somatic anxiety relative to either intervention alone. Cognitive anxiety did not differ significantly after correction."
+    }
   },
   "2027-01-01|doi:10.1364/boe.402047": {
     "section": "question",
@@ -654,7 +822,15 @@
   },
   "2027-01-01|doi:10.1016/j.isci.2026.118488": {
     "section": "digest",
-    "scope": "原推送未注明"
+    "scope": "原推送未注明",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Results · Table 1 / Fig. 3A",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13922714/",
+      "zh": "只看无效提示试次，顶叶到前额叶间隔 10 ms 的刺激比反向刺激带来更大的准确率改善（p = 0.02）。",
+      "en": "On invalid trials, accuracy improved more with parietal-to-frontal stimulation at 10 ms than with the reverse sequence (p = 0.02)."
+    }
   },
   "2027-01-01|doi:10.1523/jneurosci.2088-25.2026": {
     "section": "digest",
@@ -666,7 +842,15 @@
   },
   "2027-01-01|doi:10.64898/2026.12.28.26371627": {
     "section": "digest",
-    "scope": "预印本，原推送未注明阅读范围"
+    "scope": "预印本，原推送未注明阅读范围",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "preprint",
+      "locator": "v1 · PDF p. 14 · §3.3 / Fig. 3",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371627v1.full.pdf#page=14",
+      "zh": "与刺激前相比，时间干涉刺激期间和结束后，额部 γ 功率升高的显著簇分别覆盖 41 和 43 个电极。这是头皮脑电读数。",
+      "en": "Compared with baseline, the frontal gamma increase spanned 41 electrodes during stimulation and 43 afterward. These are scalp EEG measurements."
+    }
   },
   "2027-01-01|doi:10.1016/j.neuroimage.2026.122421": {
     "section": "digest",
@@ -679,5 +863,115 @@
   "2027-01-01|doi:10.1016/j.cortex.2026.12.008": {
     "section": "digest",
     "scope": "摘要阅读"
+  },
+  "2026-12-30|doi:10.1109/tnsre.2026.3768635": {
+    "section": "digest",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "PMID 43245323",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245323/",
+      "zh": "纳入传播过程后，模型预测 R² 从 0.43 提高至 0.46。该比较评价模型预测，不代表患者获益。",
+      "en": "Adding propagation features raised predictive R² from 0.43 to 0.46. This measures prediction, not clinical benefit."
+    }
+  },
+  "2026-12-30|doi:10.1017/s0033291726106941": {
+    "section": "digest",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Results · Fig. 2",
+      "url": "https://www.cambridge.org/core/journals/psychological-medicine/article/neighborhood-social-fragmentation-and-hippocampal-volume-the-moderating-role-of-psychopathology-among-youth-in-the-philadelphia-neurodevelopmental-cohort/84FA4256989D70453CD006D2B61D06E4",
+      "zh": "社区社会联系越分散，左右海马体积越小。校正后右侧 p = 0.020，左侧 p = 0.045。观察性分析不能确定因果。",
+      "en": "Greater neighborhood social fragmentation correlated with smaller hippocampal volumes (adjusted p = 0.020 right and 0.045 left). The association does not establish causation."
+    }
+  },
+  "2026-12-30|doi:10.1002/mds.70664": {
+    "section": "digest",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "Results · PMID 43252853",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252853/",
+      "zh": "早期帕金森病队列中，白质病灶连接性和多巴胺转运体结合均与运动迟缓独立相关，模型总 R² = 0.09。",
+      "en": "White matter lesion connectivity and dopamine transporter binding each correlated with bradykinesia in early Parkinson’s disease. Total model R² was 0.09."
+    }
+  },
+  "2026-12-30|doi:10.1093/pnasnexus/pgag437": {
+    "section": "digest",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "Crossref · Abstract",
+      "url": "https://doi.org/10.1093/pnasnexus/pgag437",
+      "zh": "作者建议用大样本人群建立参照，再研究少数个体随时间的变化。这是一篇方法观点文章。",
+      "en": "The authors propose using population cohorts as references for intensive within-person studies. This is a methodological perspective."
+    }
+  },
+  "2026-12-29|doi:10.1016/j.brs.2026.103285": {
+    "section": "digest",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "Results · PMID 43216654",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216654/",
+      "zh": "使背景谱变陡的刺激提高视觉时间判断精度，使其变平的刺激则扩大时间窗。测的是视觉时间知觉。",
+      "en": "Steepening the spectrum improved visual timing precision. Flattening it widened the temporal window."
+    }
+  },
+  "2026-12-28|doi:10.64898/2026.12.22.775989": {
+    "section": "digest",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "preprint",
+      "locator": "v1 · PDF p. 29 · Table 2",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775989v1.full.pdf#page=29",
+      "zh": "同一头模中，电流比从 1∶1 改为 1∶3，海马包络、二次差频、均方三种指标的焦点分别移动 +2.5、0、−4.5 mm。正值表示向前。",
+      "en": "Changing the current ratio from 1:1 to 1:3 shifted hippocampal foci by +2.5, 0 and −4.5 mm for envelope, quadratic beat and mean square. Positive shifts are anterior. These are simulations."
+    }
+  },
+  "2026-12-28|doi:10.64898/2026.12.20.774397": {
+    "section": "digest",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "preprint",
+      "locator": "v1 · PDF pp. 6–7 · lines 155–160",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1.full.pdf#page=6",
+      "zh": "两名受试者接受个体语言网络内直接电刺激时，分别有 14/18 和 14/17 次试次出现命名困难。关刺激时未观察到命名错误。",
+      "en": "Stimulation within individual language networks disrupted naming in 14/18 and 14/17 trials in two participants. Neither made naming errors with stimulation off."
+    }
+  },
+  "2026-12-28|doi:10.1038/s41398-026-04615-0": {
+    "section": "digest",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Article in Press · PDF pp. 9–10 · Fig. 4A",
+      "url": "https://www.nature.com/articles/s41398-026-04615-0.pdf#page=9",
+      "zh": "左额下回静息与任务反应的耦合在健康组强于抑郁发作组（p = 0.041），发作组与缓解组差异不显著（p = 0.106）。",
+      "en": "Left inferior frontal coupling was stronger in controls than in current depression (p = 0.041). Current and remitted groups did not differ significantly (p = 0.106)."
+    }
+  },
+  "2026-12-28|doi:10.1002/hbm.26517": {
+    "section": "digest",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "results",
+      "locator": "Results · Fig. 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681655/",
+      "zh": "HCP 青年队列的 40 分钟静息态数据中，360 个分区的平均 ICC 为主梯度 0.653、逐边连接 0.587。",
+      "en": "With 40 minutes of resting data in HCP young adults, mean ICC across 360 parcels was 0.653 for the principal gradient and 0.587 for edge-wise connectivity."
+    }
+  },
+  "2026-12-27|doi:10.1016/j.tjnut.2026.101997": {
+    "section": "digest",
+    "recheck": {
+      "date": "2027-01-02",
+      "scope": "abstract",
+      "locator": "Results · PMID 43240902",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240902/",
+      "zh": "经后龄 36 周时，混合葡萄球菌型与较大的头围标准分相关。总灰质和皮层灰质体积差异均未达显著。",
+      "en": "At 36 weeks postmenstrual age, the Staphylococcus-mixed lactotype correlated with higher head circumference z-scores. Total and cortical gray matter volumes did not differ significantly."
+    }
   }
 }

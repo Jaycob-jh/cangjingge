@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "studies": [
     {
       "id": "tian-2016",
@@ -17677,6 +17677,222 @@
         }
       ],
       "interpretation": "预印本第 11 页说明未做多重比较校正。尚未核对正式版全文。不能由两组均值推断个体记忆变化与连接变化相关。"
+    },
+    {
+      "id": "oron-2007-tbi",
+      "short": "Oron · 2007",
+      "year": 2007,
+      "title": "low-level laser therapy applied transcranially to mice following traumatic brain injury significantly reduces long-term neurological deficits",
+      "title_zh": "脑外伤小鼠照光后，神经功能差异何时出现？",
+      "doi": "10.1089/neu.2006.0198",
+      "fulltext": "https://www.academia.edu/52469308/Low_Level_Laser_Therapy_Applied_Transcranially_to_Mice_following_Traumatic_Brain_Injury_Significantly_Reduces_Long_term_Neurological_Deficits",
+      "journal": "Journal of Neurotrauma",
+      "kind": "动物研究",
+      "questions": [
+        "tbi-wavelength-dose"
+      ],
+      "measures": [
+        "神经功能缺损评分（NSS）",
+        "皮层组织损失"
+      ],
+      "wavelengths": [
+        808
+      ],
+      "mode_filter": "未明确",
+      "reading": "期刊全文文字（第 651–656 页）及图注。数值取自结果段，未从图形估读",
+      "sources": {
+        "sample": {
+          "label": "Animals and Table 1, p. 652",
+          "url": "https://www.academia.edu/52469308/Low_Level_Laser_Therapy_Applied_Transcranially_to_Mice_following_Traumatic_Brain_Injury_Significantly_Reduces_Long_term_Neurological_Deficits"
+        },
+        "laser": {
+          "label": "Laser Treatment, p. 653",
+          "url": "https://www.academia.edu/52469308/Low_Level_Laser_Therapy_Applied_Transcranially_to_Mice_following_Traumatic_Brain_Injury_Significantly_Reduces_Long_term_Neurological_Deficits"
+        },
+        "nss": {
+          "label": "Neurobehavioral Function, pp. 653–654 (Fig. 1)",
+          "url": "https://www.academia.edu/52469308/Low_Level_Laser_Therapy_Applied_Transcranially_to_Mice_following_Traumatic_Brain_Injury_Significantly_Reduces_Long_term_Neurological_Deficits"
+        },
+        "lesion": {
+          "label": "Lesion Size, p. 654 (Fig. 2b)",
+          "url": "https://www.academia.edu/52469308/Low_Level_Laser_Therapy_Applied_Transcranially_to_Mice_following_Traumatic_Brain_Injury_Significantly_Reduces_Long_term_Neurological_Deficits"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "24 只雄性 Sabra 小鼠，25–35 g，闭合性颅脑损伤",
+          "source": "sample"
+        },
+        "design": {
+          "value": "按伤后 1 h 的神经功能缺损评分平衡三组，每组 8 只。未说明随机分配。",
+          "source": "laser"
+        },
+        "wavelength": {
+          "value": "808 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "激光，未说明连续或脉冲",
+          "source": "laser"
+        },
+        "target": {
+          "value": "切开皮肤，光纤贴在裸露颅骨矢状缝上，冠状缝后方 4 mm",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "低组 10 mW/cm²，高组 20 mW/cm²。按预实验硬膜下测量校准的脑侧目标值。设备最大输出 200 mW。",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "光纤直径 3 mm。预实验中透过颅骨的光束直径为 1.2 cm。",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "伤后 4 h 单次照射 2 min",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "脑侧能量密度范围 1.2–2.4 J/cm²，正文以范围报告。",
+          "source": "laser"
+        },
+        "control": {
+          "value": "假刺激组接受相同操作，激光关闭。",
+          "source": "laser"
+        },
+        "readout": {
+          "value": "神经功能缺损评分（NSS），每项任务失败记 1 分，最高 10 分。",
+          "source": "sample"
+        },
+        "timing": {
+          "value": "伤后 1 h 评估初始损伤，继续随访至第 28 天。",
+          "source": "nss"
+        }
+      },
+      "results": [
+        {
+          "source": "nss",
+          "text": "两种光强之间未检出显著差异。作者合并照光组 16 只，与假刺激组 8 只比较。伤后 24 和 48 h 的 NSS 差异不显著，第 5 至 28 天照光组评分较低。"
+        },
+        {
+          "source": "lesion",
+          "text": "第 28 天，照光组合并后的皮层组织损失为 1.4%，假刺激组为 12.1%。作者以对侧半球体积为分母。"
+        }
+      ],
+      "interpretation": "比较研究时要区分光纤端输出与透颅后的辐照度。本研究不能用合并结果判断哪种光强更好，也不能将两天内的阴性结果外推到整个随访期。"
+    },
+    {
+      "id": "garcia-castro-2026-age",
+      "short": "García-Castro · 2026",
+      "year": 2026,
+      "title": "Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats",
+      "title_zh": "同样照光，两个年龄组的水迷宫表现有何差异？",
+      "doi": "10.1016/j.physbeh.2026.115293",
+      "fulltext": "https://www.sciencedirect.com/science/article/pii/S0031938426000776",
+      "journal": "Physiology & Behavior",
+      "kind": "动物研究",
+      "questions": [
+        "spatial-memory-strategy"
+      ],
+      "measures": [
+        "高架零迷宫",
+        "Morris 水迷宫"
+      ],
+      "wavelengths": [
+        810
+      ],
+      "mode_filter": "未明确",
+      "reading": "期刊全文的方法、结果与图注，统计量取自结果段，未从图形估读",
+      "sources": {
+        "sample": {
+          "label": "Sections 2.1–2.2, Fig. 1",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776#:~:text=This%20study%20used%2040%20female%20Wistar%20rats"
+        },
+        "laser": {
+          "label": "Section 2.3, Fig. 2",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776#:~:text=The%20emitted%20beam%20produced"
+        },
+        "course": {
+          "label": "Section 2.3, treatment days",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776#:~:text=During%20the%20subsequent%2011%20treatment%20days"
+        },
+        "ezm": {
+          "label": "Sections 3.1.1.2 and 3.2.1.2, Figs. 4B and 8B",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776#:~:text=time%20spent%20in%20the%20open%20arms"
+        },
+        "adult": {
+          "label": "Section 3.1.3.3, Fig. 7",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776#:~:text=A%20repeated%20measures%20ANOVA%20was%20conducted%20on%20the%20time%20spent%20in%20the%20target%20quadrant"
+        },
+        "old": {
+          "label": "Section 3.2.3.3, Fig. 11",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0031938426000776#:~:text=A%20repeated-measures%20ANOVA%20was%20conducted%20to%20assess%20group%20differences"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "40 只雌性 Wistar 大鼠，10 和 18 月龄各 20 只",
+          "source": "sample"
+        },
+        "design": {
+          "value": "每个月龄分照光和假刺激两组，每组 10 只。分别在年龄组内比较。",
+          "source": "sample"
+        },
+        "wavelength": {
+          "value": "810 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "分段照射，段间关灯。未说明段内是否脉冲。",
+          "source": "course"
+        },
+        "target": {
+          "value": "剃毛后从额部头皮朝脑前部照射。图示位置为近似区域。",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "输出 40 mW。头皮约 0.86 W/cm²，皮层约 6.9 mW/cm² 为文献透过率估算值。",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "头皮光斑直径约 2.43 mm",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "共 12 天。首日全组关灯适应，随后 11 天照光组每天 3 段，每段 4 min，每天点亮 12 min。",
+          "source": "course"
+        },
+        "dose": {
+          "value": "原文写总量 20 J/cm²，无法与头皮辐照度和点亮时间核对一致。剂量平面和累计时段待核。",
+          "source": "course"
+        },
+        "control": {
+          "value": "同龄假刺激组同样放置设备和抓握动物，全程不出光。",
+          "source": "sample"
+        },
+        "readout": {
+          "value": "高架零迷宫开放臂时间、水迷宫目标象限停留时间",
+          "source": "sample"
+        },
+        "timing": {
+          "value": "按方法第 4 天测高架零迷宫，第 7 天起测水迷宫。",
+          "source": "sample"
+        }
+      },
+      "results": [
+        {
+          "source": "ezm",
+          "text": "与同龄假刺激相比，照光组在开放臂停留更久。10 月龄组 p < 0.001，18 月龄组 p = 0.025。"
+        },
+        {
+          "source": "adult",
+          "text": "10 月龄大鼠在水迷宫学习期第 1–4 天，照光组在目标象限停留更久（组别 p = 0.001），组别与天数交互不显著（p = 0.509）。"
+        },
+        {
+          "source": "old",
+          "text": "18 月龄大鼠同期未检出组别主效应（p = 0.581）或组别与天数交互（p = 0.550）。"
+        }
+      ],
+      "interpretation": "目标象限停留更久并不说明学习速度更快。判断月龄是否改变照光效应，需要直接检验月龄与刺激的交互。"
     }
   ],
   "question_titles": {

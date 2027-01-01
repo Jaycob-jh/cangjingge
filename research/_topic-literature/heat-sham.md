@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">87 篇论文</p>
+<p data-topic-count aria-live="polite">89 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -43,6 +43,15 @@
 <a href="../library/record.html?id=paper-662a7ca5d7306fde">查看文献详情</a> · <a href="../notes/posts/zare-2026-meditation-eeg-sham.html">论文笔记</a> · <a href="../library/tpbm/zare-2026-meditation-eeg.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zare-2026-meditation-eeg">加入对比</a>
 </p>
 <p>预印本。冥想时假刺激设备不发光，脑电事件间隔的持续性也有上升。</p>
+</article>
+<article id="paper-592574e40d7c5474e6c4" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.physbeh.2026.115293">Effects of transcranial photobiomodulation on anxiety-like behavior and spatial learning in adult and old female rats</a></h3>
+<p>2026 · García-Castro P; Sal-Sarria S; González-Pardo H · Physiology &amp; behavior</p>
+<p class="topic-doi">10.1016/j.physbeh.2026.115293</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-d45b61a771dfcedf">查看文献详情</a> · <a href="../notes/posts/garcia-castro-2026-age-behavior.html">论文笔记</a> · <a href="../library/tpbm/garcia-castro-2026-age.html">参数与图表</a> · <a href="tpbm-compare.html?selected=garcia-castro-2026-age">加入对比</a>
+</p>
+<p>方法 2.2–2.3。假刺激同样放置设备但不发光。照光组分段关灯预防过热，不能据此认为两组温度匹配。</p>
 </article>
 <article id="paper-38f36b92726aae751cde" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurom.2025.06.003">High-Resolution Computational Modeling of Transcranial Photobiomodulation: Light Propagation and Thermal Effects</a></h3>
@@ -717,6 +726,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-92654eb22be1f4ec">查看文献详情</a> · <a href="../notes/posts/uozumi-2010-local-perfusion.html">论文笔记</a> · <a href="../library/tpbm/uozumi-2010-local-perfusion.html">参数与图表</a> · <a href="tpbm-compare.html?selected=uozumi-2010-local-perfusion">加入对比</a>
 </p>
+</article>
+<article id="paper-b6c328ada67bd1e55120" class="topic-paper">
+<h3><a href="https://doi.org/10.1089/neu.2006.0198">low-level laser therapy applied transcranially to mice following traumatic brain injury significantly reduces long-term neurological deficits</a></h3>
+<p>2007 · Oron A; Oron U; Streeter J · Journal of neurotrauma</p>
+<p class="topic-doi">10.1089/neu.2006.0198</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-8d75934b518f73a2">查看文献详情</a> · <a href="../notes/posts/oron-2007-tbi-delayed-score.html">论文笔记</a> · <a href="../library/tpbm/oron-2007-tbi.html">参数与图表</a> · <a href="tpbm-compare.html?selected=oron-2007-tbi">加入对比</a>
+</p>
+<p>假刺激组同样暴露颅骨并接触光纤，激光关闭（第 653 页）。这不能证明两组温度相同。</p>
 </article>
 <article id="paper-223583d16c9c868f7e92" class="topic-paper">
 <h3><a href="https://doi.org/10.1089/pho.2006.24.458">Effects of power densities, continuous and pulse frequencies, and number of sessions of low-level laser therapy on intact rat brain.</a></h3>
