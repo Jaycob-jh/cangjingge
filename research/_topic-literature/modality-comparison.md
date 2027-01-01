@@ -8,8 +8,17 @@
 <div id="topic-updates" data-topic-watch="modality-comparison"></div>
 <section class="topic-bibliography" aria-label="tES 刺激参数与脑网络相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">15 篇论文</p>
+<p data-topic-count aria-live="polite">16 篇论文</p>
 <div class="topic-papers">
+<article id="paper-fd036cd5f0ae0924afd1" class="topic-paper">
+<h3><a href="https://doi.org/10.1016/j.neuroimage.2026.122423">Simultaneous tNIRS-tDCS: Exploratory Analysis of Brain Network Interaction and Cognitive Function</a></h3>
+<p>2026 · Xiaowei Ma; Jiayi Liang; Sha He · NeuroImage</p>
+<p class="topic-doi">10.1016/j.neuroimage.2026.122423</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-c8d5385a43f25c8d">查看文献详情</a>
+</p>
+<p>同步 tNIRS 与 tDCS 如何影响脑网络交互和认知功能？阅读时可先看研究是否设置了两种单独刺激和假刺激对照，再判断能否区分联合刺激与单独刺激的作用。2026 年 12 月 31 日在线发表，实验条件与结果待全文核对。</p>
+</article>
 <article id="paper-eed7bbce5aee56dae3b6" class="topic-paper">
 <h3><a href="https://doi.org/10.1162/imag.a.1068">Variable E-field properties of dual-site tACS with phase lags</a></h3>
 <p>2026 · Silvana Huertas-Penen; Maria Carla Piastra; Oula Puonti · Imaging Neuroscience</p>

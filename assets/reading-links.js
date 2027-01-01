@@ -18,6 +18,10 @@ export function renderReadingLinks(target, links = [], compact = false, noteTitl
     anchor.textContent = compact && link.kind === 'note' ? '论文解读' : link.title;
     anchor.title = link.title;
     if (compact && link.kind === 'note') anchor.setAttribute('aria-label', '论文解读：' + link.title);
+    if (link.kind === 'daily' || link.kind === 'field') {
+      const label = link.kind === 'daily' ? 'Daily reading' : 'Field updates';
+      anchor.dataset.uiEn = anchor.dataset.uiEnTitle = label + ' · ' + link.title.slice(-10);
+    }
     if(link.kind==='note'){
       const en=noteTitle&&!/\p{Script=Han}/u.test(noteTitle)?'Paper notes: '+noteTitle:'CN note';
       anchor.dataset.uiEnTitle=en;

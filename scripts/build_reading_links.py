@@ -159,6 +159,10 @@ def main():
                 identities.add(('', pmid))
     for doi, source in uncatalogued_public_dois(catalog, studies, notes):
         print(f'公开目录待补：{doi}（{source}）')
+    # The bibliography label can describe a narrower collection than the linked page.
+    for topic in topics:
+        page = ROOT / 'research' / f"topic-{topic['id']}.qmd"
+        topic['title'] = note_title(page.read_text('utf-8-sig'), topic['title'])
     index = compile_links(catalog, studies, questions, topics, notes, publications, members, identities)
     public_issues = []
     # Only public, rendered issues. Do not read external drafts or private notes.
@@ -171,7 +175,14 @@ def main():
         public_issues.append((page.stem, raw))
         if len(issues) < 2:
             issues.append(dict(title=note_title(raw, page.stem), date=page.stem[:10], slug=page.stem))
-    render_archive(catalog, notes, studies, primary_doi, catalog_pmid, publications=publications, issues=public_issues)
+    from datetime import date, timedelta
+    daily = json.loads((ROOT/'data/daily-recommendations.json').read_text('utf8'))
+    latest = max((date.fromisoformat(row['date']) for row in daily), default=date.today())
+    cutoff = (latest - timedelta(days=6)).isoformat()
+    field = json.loads((ROOT/'data/pi-field-updates.json').read_text('utf8'))
+    render_archive(catalog, notes, studies, primary_doi, catalog_pmid, publications=publications,
+                   issues=public_issues, field_updates=field['entries'],
+                   record_links=index['records'], missing_since=cutoff)
     def checked(entries):
         return any(not e.get('pending') and not e.get('source_review_required') for e in entries)
     param_ids = {p['id'] for p in parameters['papers'] if p['id'] not in excluded
@@ -179,18 +190,34 @@ def main():
     param_ids.update(a['paper_id'] for a in arms if checked(a['entries']))
     feed = dict(issues=issues, papers=len(catalog), studies=len(studies), parameters=len(param_ids))
     from hashlib import sha256
-    daily = json.loads((ROOT/'data/daily-recommendations.json').read_text('utf8'))
-    field = json.loads((ROOT/'data/pi-field-updates.json').read_text('utf8'))
+    by_key = {normalize_doi(r['doi']): r['id'] for r in catalog if r.get('doi')}
+    by_key.update({'pmid:' + catalog_pmid(r): r['id'] for r in catalog if catalog_pmid(r)})
+    for update in field['entries']:
+        key = update['id'].strip().casefold()
+        if key in by_key:
+            anchor = sha256(key.encode()).hexdigest()[:16]
+            index['records'].setdefault(by_key[key], []).append({
+                'kind': 'field', 'title': '领域动态 · ' + update['date'],
+                'href': f'notes/field-updates.html#field-{anchor}'})
+        elif update['date'] >= cutoff:
+            print(f"待补领域动态文献记录 {update['date']} {key}")
     feed['picks'] = []
+    daily_key = ''
     if daily:
         r = max(daily, key=lambda x:x['date'])
+        daily_key = r['identity'].removeprefix('doi:')
         rid = sha256(r['identity'].encode()).hexdigest()[:16]
         body = re.sub(r'^.*?\n', '', r['texts'][0], count=1)
         finding = next((x for x in re.split(r'(?<=。)', body) if re.search(r'关键结果|相比|高于|低于|显著|增加|减少|下降|升高', x)), body.split('。')[0])
+        result = re.search(r'\*\*(?:研究设计与关键结果|关键结果|研究发现)\*\*\s*([^\n]+)', body)
+        if result:
+            sentences = re.split(r'(?<=。)', result[1])
+            finding = next((x for x in sentences if re.search(r'优于|更好|高于|低于|显著|增加|减少|下降|升高', x)), sentences[0])
         feed['picks'].append(dict(date=r['date'], title=r['title'], topic=r['topic'], source=r['url'],
             finding=finding.replace('**','').strip(), href=f"notes/daily.html?date={r['date']}#{r['date']}-{rid}"))
-    if field['entries']:
-        r = max(field['entries'], key=lambda x:x['date'])
+    alternatives = [x for x in field['entries'] if x['id'].strip().casefold() != daily_key]
+    if alternatives:
+        r = max(alternatives, key=lambda x:x['date'])
         rid = sha256(r['id'].strip().casefold().encode()).hexdigest()[:16]
         topic = next(t['label'] for t in field['categories'] if t['id']==r['topics'][0])
         feed['picks'].append(dict(date=r['date'],title=r['title'],original=r['titleOriginal'],topic=topic,

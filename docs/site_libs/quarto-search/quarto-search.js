@@ -1524,7 +1524,7 @@ function matchCatalogPapers(query, catalogTerms) {
     text: highlightMatch(query, paper.text)
   }));
 }
-const catalogRevision = "d548649762bc56fc";
+const catalogRevision = "4707a9008b5e2b2f";
 async function fetchCatalogIndex(path) {
   const url = new URL(path, location.href);
   let cache;

@@ -71,7 +71,7 @@ def generate(data):
             pi = "、".join(row["pis"])
             indicator = f'<p class="field-person">关联 PI：{esc(pi)}</p>' if pi else ""
             related = links.get(key, {}) | links.get(row["url"].lower(), {})
-            more = " ".join(f'<a href="{esc(url)}" data-en="{esc(en)}">{esc(label)}</a>'
+            more = " ".join(f'<a class="no-external" href="{esc(url)}" data-en="{esc(en)}">{esc(label)}</a>'
                             for url, (label, en) in related.items())
             out.extend([f'<article class="field-card" id="field-{rid}" data-topics="{esc(" ".join(tags))}" data-kind="{esc(row["kind"])}" data-identity="{esc(key)}">',
                         f'<p class="field-meta">{esc(row["kind"])} · {esc(topic_labels)}</p>',

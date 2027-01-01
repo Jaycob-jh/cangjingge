@@ -58,6 +58,24 @@ class DailyRecommendationDisplayTests(unittest.TestCase):
         self.assertEqual(lookup[('2026-12-23','example')],'2026-12-23-minimal')
         self.assertNotIn(('2026-12-22','example'),lookup)
 
+    def test_explicit_scope_takes_priority_over_link_labels(self):
+        self.assertEqual(reading_scope('**阅读范围**　公开预印本正文图 1–5。\n[摘要](https://example.org/a)'), '部分图表')
+        self.assertEqual(reading_scope('阅读范围：期刊接收稿摘要与公开图表（图 3–4）。'), '摘要与公开图表')
+        self.assertEqual(reading_scope('结论。阅读范围：期刊接收稿摘要与样本筛选方法。'), '摘要与部分正文')
+        self.assertFalse(reading_scope('[PMC全文](https://example.org/full)'))
+
+    def test_preserve_manual_review_and_allow_later_follow_up(self):
+        row = dict(date='2026-12-31', identity='doi:10.1016/example', title='原题', topic='经颅光刺激',
+                   url='https://example.org/paper', texts=['原始解读', '手动补记'])
+        same = dict(row, identity='pmid:1234567', texts=['原始解读'])
+        aliases = {same['identity']: row['identity']}
+        self.assertEqual(merge([row], [same], aliases=aliases), [row])
+        with self.assertRaisesRegex(ValueError, 'Conflicting delivery'):
+            merge([row], [dict(same, texts=['另一份草稿'])], aliases=aliases)
+        later = dict(same, date='2027-01-01', texts=['后续进展'])
+        self.assertEqual(merge([row], [later], aliases=aliases), [later, row])
+        self.assertEqual(row['texts'], ['原始解读', '手动补记'])
+
     def test_old_batch_format_is_idempotent(self):
         row=dict(date='2026-12-23',identity='doi:10.1016/example',title='推荐',topic='光刺激',
                  url='https://example.com/paper',texts=['**原推送**　*保持原文*'])

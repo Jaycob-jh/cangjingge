@@ -84133,6 +84133,1899 @@
       "volume": "31",
       "issue": "4",
       "pages": "1536-1548"
+    },
+    {
+      "id": "paper-c8d5385a43f25c8d",
+      "title": "Simultaneous tNIRS-tDCS: Exploratory Analysis of Brain Network Interaction and Cognitive Function",
+      "authors": [
+        "Xiaowei Ma",
+        "Jiayi Liang",
+        "Sha He",
+        "Mengwei Yuan",
+        "Fangyuan Yan",
+        "Shuo Qu",
+        "Li Liu",
+        "Yihan Ji",
+        "Jiayi Dong",
+        "Mingkang Li",
+        "Qingyuan Jia",
+        "Yuping Wang"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.neuroimage.2026.122423",
+      "journal": "NeuroImage",
+      "volume": "",
+      "issue": "",
+      "pages": "122423",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "02.04",
+        "02.07",
+        "04",
+        "04.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.neuroimage.2026.122423",
+      "pmid": "43263394"
+    },
+    {
+      "id": "paper-7231b1a9b050fbaa",
+      "title": "Hebbian Plasticity in the Human Third Visual Pathway is Task-Gated and Expressed as Optimized Neural Processing During Emotion Perception",
+      "authors": [
+        "Antonio Cataneo",
+        "Simone Battaglia",
+        "Marco Zanon",
+        "Alice Marra",
+        "Sonia Turrini",
+        "Sara Lago",
+        "Giorgio Arcara",
+        "Vincenzo Romei",
+        "Marco Tamietto",
+        "Sara Borgomaneri",
+        "Alessio Avenanti"
+      ],
+      "year": 2026,
+      "doi": "10.1002/advs.79126",
+      "journal": "Advanced Science",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "02.07"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1002/advs.79126",
+      "pages": "e79126",
+      "pmid": "43261880"
+    },
+    {
+      "id": "paper-d9baf7e888d6ba65",
+      "title": "Individual Differences in Striatal Activity-Motor Performance Relationships across Functional Subregions",
+      "authors": [
+        "Guy-Shlomo Baz",
+        "Tamir Scherf",
+        "Rita Schmidt"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.29.777093",
+      "journal": "bioRxiv",
+      "type": "preprint",
+      "topics": [
+        "04",
+        "04.01",
+        "06",
+        "06.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.29.777093"
+    },
+    {
+      "id": "paper-bb0dc4e32f117419",
+      "title": "Multidimensional behavioral profiles converge across structural and functional network patterns in patients with focal brain lesions",
+      "authors": [
+        "Yong Jiao",
+        "Nandi Zhang",
+        "Joseph Griffis",
+        "Joel Bruss",
+        "Carrie Brandauer",
+        "Amy Barry",
+        "Daniel Tranel",
+        "Aaron D. Boes",
+        "Mark Yu Zhang",
+        "Jing Jiang"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.29.777378",
+      "journal": "bioRxiv",
+      "type": "preprint",
+      "topics": [
+        "01",
+        "01.03",
+        "06",
+        "06.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.29.777378"
+    },
+    {
+      "id": "paper-6e7b3af46c5a821c",
+      "title": "Distinct spatial patterns and overlapping transcriptomic signatures of white matter microstructural and functional alterations in major depressive disorder",
+      "authors": [
+        "Zhiyuan Chen",
+        "Mengying Xu",
+        "Yicheng Long",
+        "Haojuan Tao",
+        "Ruiyang Wang",
+        "Xiongyu Li",
+        "Xinyu Zhou",
+        "Zhening Liu",
+        "Xuan Ouyang"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.ajp.2026.105256",
+      "journal": "Asian Journal of Psychiatry",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.03",
+        "05",
+        "05.01"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.ajp.2026.105256",
+      "volume": "128",
+      "pages": "105256",
+      "pmid": "43253623"
+    },
+    {
+      "id": "paper-db4645c482af39be",
+      "title": "Periodic-aperiodic separation clarifies age-adjusted cognition and attention associations in developmental EEG",
+      "authors": [
+        "Zhili Yu",
+        "Yuting Chen",
+        "Liming Lu",
+        "Chongzheng Qu"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.actpsy.2026.108459",
+      "journal": "Acta Psychologica",
+      "type": "journalArticle",
+      "topics": [
+        "03",
+        "03.03",
+        "03.04",
+        "07",
+        "07.01"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.actpsy.2026.108459",
+      "volume": "272",
+      "pages": "108459",
+      "pmid": "43258437"
+    },
+    {
+      "id": "paper-d8e09bcac347cc7a",
+      "title": "Boosting redirection of attention by cortico-cortical paired associative stimulation over parieto-frontal brain connections",
+      "authors": [
+        "Pietro Cianchetta",
+        "Elisa Sabattoli",
+        "Riccardo Brandolani",
+        "Alessio Avenanti",
+        "Claudio Galletti",
+        "Patrizia Fattori",
+        "Rossella Breveglieri"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.isci.2026.118488",
+      "journal": "iScience",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "04",
+        "04.02"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.isci.2026.118488",
+      "volume": "30",
+      "issue": "1",
+      "pages": "118488",
+      "pmid": "43260745"
+    },
+    {
+      "id": "paper-3997c88179231665",
+      "title": "Medial prefrontal theta-burst stimulation reduces action invigoration and modulates thalamo-striatal reward prediction error signals",
+      "authors": [
+        "Hans-Christoph Aster",
+        "Jasmin Schmitt",
+        "Martin J. Herrmann",
+        "Daniel Zeller",
+        "György Homola",
+        "Thomas Kampf",
+        "Mirko Pham",
+        "Sebastian Walther",
+        "Marcel Romanos",
+        "Vanessa Scholz",
+        "Lorenz Deserno"
+      ],
+      "year": 2026,
+      "doi": "10.1523/jneurosci.2088-25.2026",
+      "journal": "The Journal of Neuroscience",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "02.07",
+        "04",
+        "04.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1523/jneurosci.2088-25.2026",
+      "pages": "e2088252026",
+      "pmid": "43258985"
+    },
+    {
+      "id": "paper-6d55f398a65bf29f",
+      "title": "Electroencephalography-derived source-space functional connectivity predicts the therapeutic effect of transcranial magnetic stimulation in obsessive-compulsive disorder",
+      "authors": [
+        "Fuyao Cao",
+        "Ke Chen",
+        "Weihang Weng",
+        "Yinchao Hong",
+        "Siya Zhu",
+        "Yueling Liu",
+        "Ke Wan",
+        "Yian Xiao",
+        "Jiarui Ye",
+        "Kai Wang",
+        "Chunyan Zhu"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.psychres.2026.117750",
+      "journal": "Psychiatry Research",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.01",
+        "02.02",
+        "03",
+        "03.02"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.psychres.2026.117750",
+      "volume": "369",
+      "pages": "117750",
+      "pmid": "43258421"
+    },
+    {
+      "id": "paper-0f9d78dba5228801",
+      "title": "Thalamus-targeted temporal interference stimulation during wake elicits frontal gamma increases that track recognition memory performance in humans",
+      "authors": [
+        "Simone Bruno",
+        "Beril Mat",
+        "Erin L. Schaeffer",
+        "Ido Haber",
+        "Zhiwei Fan",
+        "Sean P. Prahl",
+        "Mackenzie R. Wilcox",
+        "Emma Strainis",
+        "Tariq Alauddin",
+        "Richard F. Smith",
+        "Giulietta Vigueras-Borrego",
+        "Javeria Azam",
+        "Stephanie G. Jones",
+        "Larissa Albantakis",
+        "Chiara Cirelli",
+        "Giulio Tononi",
+        "Melanie Boly"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.28.26371627",
+      "journal": "medRxiv",
+      "type": "preprint",
+      "topics": [
+        "02",
+        "02.03",
+        "03",
+        "03.03",
+        "07",
+        "07.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.28.26371627"
+    },
+    {
+      "id": "paper-f89dc56b68a6f902",
+      "title": "Effects of left dorsolateral prefrontal cortex theta burst transcranial ultrasound stimulation on cortical interactions and working memory",
+      "authors": [
+        "Zhen Wang",
+        "Xue Xia",
+        "Jean-François Nankoo",
+        "Ke Zeng",
+        "Adam D. Dorich",
+        "Nasem Raies",
+        "Tarun Arora",
+        "Jian Zhang",
+        "Haijun Duan",
+        "Robert Chen"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.neuroimage.2026.122421",
+      "journal": "NeuroImage",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.05",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.neuroimage.2026.122421",
+      "pages": "122421",
+      "pmid": "43258645"
+    },
+    {
+      "id": "paper-bdad7d97fbeefa35",
+      "title": "Effect of cognitive training during transcranial direct current stimulation on memory in patients with traumatic brain injury",
+      "authors": [
+        "Vanessa M. Paglioni",
+        "Daniel de Carvalho",
+        "Ana Cristina Lamounier",
+        "Viktoria Pereira Mayer",
+        "Nishihara Mario Vicente Guimarães",
+        "Andre R. Brunoni",
+        "Leandro Valiengo",
+        "Maria Sigride Thome-Souza",
+        "Vinicius de Paula Monteiro Guirado",
+        "AnaLuiza Zaninotto",
+        "Wellingson S. Paiva"
+      ],
+      "year": 2026,
+      "doi": "10.1080/02699052.2026.2785414",
+      "journal": "Brain Injury",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "05",
+        "05.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1080/02699052.2026.2785414",
+      "pages": "1-12",
+      "pmid": "43262139"
+    },
+    {
+      "id": "paper-a82ce3b314c9849e",
+      "title": "Probing the handwriting network with transcranial magnetic stimulation",
+      "authors": [
+        "Giacomo Guidali",
+        "Sara Vitale",
+        "Sara Casartelli",
+        "Nadia Bolognini"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.cortex.2026.12.008",
+      "journal": "Cortex",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "04",
+        "04.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.cortex.2026.12.008",
+      "volume": "207",
+      "pages": "85-101",
+      "pmid": "43258321"
+    },
+    {
+      "id": "paper-c469db899a9d78fc",
+      "title": "An integrated MATLAB pipeline for standardized tDCS E-field analysis: From FEM modeling to volume- and surface-level metrics",
+      "authors": [
+        "Pablo Franco-Rosado",
+        "M.Amparo Callejon-Leblic",
+        "Sofia Rita Fernandes",
+        "Juan Francisco Martin-Rodriguez",
+        "Laura Maria Roa",
+        "Pablo Mir",
+        "Javier Reina-Tosina"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.20.775600",
+      "journal": "bioRxiv",
+      "type": "preprint",
+      "topics": [
+        "02",
+        "02.03",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.20.775600"
+    },
+    {
+      "id": "paper-c5dd3463be000144",
+      "title": "Strong long-range connections mark earlier cortical responses beyond surface geometry in humans",
+      "authors": [
+        "Zekai Yu",
+        "Alzheimer's Disease Neuroimaging Initiative"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.25.776788",
+      "journal": "bioRxiv",
+      "type": "preprint",
+      "topics": [
+        "01",
+        "01.03",
+        "01.09"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.25.776788"
+    },
+    {
+      "id": "paper-35bfd4493ca95cde",
+      "title": "Individual Differences in Sensorimotor Network Reorganization Track Motor Recovery Following FES-Assisted Cycling in Chronic SCI: A Randomized Pilot Study",
+      "authors": [
+        "Lukman E. Ismaila",
+        "Farzad V. Farahani",
+        "Cristina L. Sadowsky",
+        "Martin A. Lindquist",
+        "Ann S. Choe"
+      ],
+      "year": 2026,
+      "doi": "10.46292/sci26-00058",
+      "journal": "Topics in Spinal Cord Injury Rehabilitation",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.01",
+        "05",
+        "05.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.46292/sci26-00058",
+      "volume": "32",
+      "issue": "6",
+      "pages": "88-98",
+      "pmid": "43229948"
+    },
+    {
+      "id": "paper-a3d344953ffd5afe",
+      "title": "A large-scale paired comparison of signal-space projection and GEDAI for resting-state MEG denoising",
+      "authors": [
+        "Gian Marco Duma",
+        "Anna-Lisa Schuler",
+        "Patrick Miao",
+        "Paolo Bonanni",
+        "Zhengchen Cai",
+        "Giovanni Pellegrino"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.24.776657",
+      "journal": "bioRxiv",
+      "type": "preprint",
+      "topics": [
+        "03",
+        "03.01"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.24.776657"
+    },
+    {
+      "id": "paper-f63cbe78582354c3",
+      "title": "CABLE: ridge regression on subject-aligned EEG outperforms two neural-network EEG-to-fMRI models in unseen subjects",
+      "authors": [
+        "Guhan Venkat",
+        "Tejas Bharadwaj",
+        "Unnat Parsana",
+        "Ashay Sarda",
+        "Vihaan Shringi",
+        "Raigne Yongbin Kim"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.21.775936",
+      "journal": "bioRxiv",
+      "type": "preprint",
+      "topics": [
+        "03",
+        "06",
+        "06.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.21.775936"
+    },
+    {
+      "id": "paper-cbfde44a4f778e4a",
+      "title": "Automated personalization of dual-site transcranial magnetic stimulation parameters using Bayesian optimization",
+      "authors": [
+        "Julia Price",
+        "Léo Choinière",
+        "Elnaz Allahverdloo",
+        "Marco Bonizzato",
+        "Guillaume Lajoie",
+        "Numa Dancause"
+      ],
+      "year": 2026,
+      "doi": "10.21203/rs.3.rs-12142303/v1",
+      "journal": "Research Square",
+      "type": "preprint",
+      "topics": [
+        "02",
+        "02.01",
+        "02.02"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.21203/rs.3.rs-12142303/v1"
+    },
+    {
+      "id": "paper-dec66b914d844daa",
+      "title": "Surface-based brain network plasticity observed following translingual neural stimulation in patients with mild-moderate traumatic brain injury",
+      "authors": [
+        "Jiancheng Hou",
+        "Veena A. Nair",
+        "Yuri Danilov",
+        "Kurt A. Kaczmarek",
+        "Beth Meyerand",
+        "Mitchell Tyler",
+        "Vivek Prabhakaran"
+      ],
+      "year": 2026,
+      "doi": "10.3389/fpsyt.2026.1974091",
+      "journal": "Frontiers in Psychiatry",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.05",
+        "02.07",
+        "05",
+        "05.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.3389/fpsyt.2026.1974091",
+      "volume": "17",
+      "pages": "1974091",
+      "pmid": "43245691"
+    },
+    {
+      "id": "paper-93ede100ed86e240",
+      "title": "The effects of immersive virtual reality-based exergaming combined with transcranial direct current stimulation on executive functions in healthy older adults",
+      "authors": [
+        "Mengdie Hu",
+        "Zheng Zhou",
+        "Yinghong Liu",
+        "Jinghua Qian",
+        "Lijuan Wang",
+        "Fengxue Qi"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.ijchp.2026.100746",
+      "journal": "International Journal of Clinical and Health Psychology",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "04",
+        "04.02",
+        "07",
+        "07.02"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.ijchp.2026.100746",
+      "volume": "26",
+      "issue": "4",
+      "pages": "100746",
+      "pmid": "43249252"
+    },
+    {
+      "id": "paper-fd3492c032cab7bb",
+      "title": "Improving Motivation in Poststroke Apathy With Repetitive Transcranial Magnetic Stimulation (IMPART): Phase I Pilot Trial",
+      "authors": [
+        "Michael B. Seidman",
+        "Parneet Grewal",
+        "Colin Bowyer",
+        "Ivy Dickens",
+        "Jacob Eade",
+        "Elisabeth Collins",
+        "Cina Patel",
+        "Diego E. Arias",
+        "Mark S. George",
+        "Michael Antonucci",
+        "Kevin A. Caulfield",
+        "Lisa M. McTeague"
+      ],
+      "year": 2026,
+      "doi": "10.1161/strokeaha.126.056947",
+      "journal": "Stroke",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "02.08"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1161/strokeaha.126.056947",
+      "pages": "STROKEAHA.126.056947",
+      "pmid": "43254815"
+    },
+    {
+      "id": "paper-13da09dbd1e328fd",
+      "title": "Effects of repetitive transcranial magnetic stimulation on pain and quality of life in patients with spinal cord injury",
+      "authors": [
+        "Saihua Wang",
+        "Lixia Gao",
+        "Yipeng Liu",
+        "Yan Ma",
+        "Jian Xiong"
+      ],
+      "year": 2026,
+      "doi": "10.1080/01616412.2026.2785591",
+      "journal": "Neurological Research",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "05",
+        "05.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1080/01616412.2026.2785591",
+      "pages": "1-10",
+      "pmid": "43253536"
+    },
+    {
+      "id": "paper-afac6ae01e9c1ebc",
+      "title": "Effect of a combined biofeedback and tDCS intervention on perceived stress and competitive anxiety in athletes with disabilities",
+      "authors": [
+        "Nazin Behaein",
+        "Sajad Parsaei",
+        "Rasool Abedanzadeh",
+        "Nasrin Teymoori",
+        "Ahmadreza Movahedi"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.ijchp.2026.100750",
+      "journal": "International Journal of Clinical and Health Psychology",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "04",
+        "04.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.ijchp.2026.100750",
+      "volume": "26",
+      "issue": "4",
+      "pages": "100750",
+      "pmid": "43249224"
+    },
+    {
+      "id": "paper-fdefbbdaf700f117",
+      "title": "From Routing to Diffusion: Process-Aware Modeling of Stimulation-Evoked Propagation in Human SEEG Networks",
+      "authors": [
+        "Yufei Yuan",
+        "Yinyu Lan",
+        "Simeng Wu",
+        "Xiangsen Liu",
+        "Xiao Zhang"
+      ],
+      "year": 2026,
+      "doi": "10.1109/tnsre.2026.3768635",
+      "journal": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.09",
+        "02",
+        "02.07"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1109/tnsre.2026.3768635",
+      "pages": "1-1",
+      "pmid": "43245323"
+    },
+    {
+      "id": "paper-0f8bb5b82831d904",
+      "title": "Neighborhood social fragmentation and hippocampal volume: the moderating role of psychopathology among youth in the Philadelphia Neurodevelopmental Cohort",
+      "authors": [
+        "Benson S. Ku",
+        "Chengle Zhang",
+        "Ying Xu",
+        "Ella Jo Arrant",
+        "Monica Calkins",
+        "Raquel Gur",
+        "Ran Barzilay",
+        "Theodore Satterthwaite",
+        "Aaron Alexander-Bloch",
+        "Divyangana Rakesh",
+        "Tyler Moore"
+      ],
+      "year": 2026,
+      "doi": "10.1017/s0033291726106941",
+      "journal": "Psychological Medicine",
+      "type": "journalArticle",
+      "topics": [
+        "06",
+        "07",
+        "07.01"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1017/s0033291726106941",
+      "volume": "56",
+      "pages": "e407",
+      "pmid": "43244841"
+    },
+    {
+      "id": "paper-89a653ec64e55c95",
+      "title": "Network Localization of White Matter Hyperintensities Relates to Bradykinesia Severity in Parkinson's Disease",
+      "authors": [
+        "Mehmet Salih Tuncer",
+        "Jan Roediger",
+        "Patricia Krause",
+        "Matthias Endres",
+        "Bassam Al‐Fatly",
+        "Andrea A. Kühn"
+      ],
+      "year": 2026,
+      "doi": "10.1002/mds.70664",
+      "journal": "Movement Disorders",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.03",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1002/mds.70664",
+      "pages": "mds.70664",
+      "pmid": "43252853"
+    },
+    {
+      "id": "paper-9a16c2154410df3e",
+      "title": "Population neuroscience 3.0: Bridging large-N and small-N paradigms in brain-wide association studies",
+      "authors": [
+        "Zi-Xuan Zhou",
+        "Xi-Nian Zuo"
+      ],
+      "year": 2026,
+      "doi": "10.1093/pnasnexus/pgag437",
+      "journal": "PNAS Nexus",
+      "type": "journalArticle",
+      "topics": [
+        "06",
+        "06.04",
+        "06.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1093/pnasnexus/pgag437",
+      "pages": "pgag437"
+    },
+    {
+      "id": "paper-fabbc0178f2a2008",
+      "title": "EEG-Guided Closed-Loop Optimization of High-Definition Transcranial Direct Current Stimulation for Post-Stroke Upper-Limb Rehabilitation: A Feasibility Study",
+      "authors": [
+        "Beni Mulyana",
+        "Joohwan Sung",
+        "Mahmood Rajabtabar Darvish",
+        "Xiaoxi Chen",
+        "Rita Huan-Ting Peng",
+        "Emily Willard",
+        "Carly Skadden",
+        "Ashley Knoerdel",
+        "Sanjiv Jain",
+        "Wuwei Feng",
+        "Yuan Yang"
+      ],
+      "year": 2026,
+      "doi": "10.21203/rs.3.rs-11921159/v1",
+      "journal": "Research Square",
+      "type": "preprint",
+      "topics": [
+        "02",
+        "02.01",
+        "02.03",
+        "03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.21203/rs.3.rs-11921159/v1"
+    },
+    {
+      "id": "paper-6a90fe6eba093721",
+      "title": "TMS-Evoked Corticospinal Beta Oscillations in Humans Recorded from Muscles",
+      "authors": [
+        "María Sarasquete",
+        "Alejandro Pascual-Valdunciel",
+        "Federica Ciurluini",
+        "Blanca Delgado",
+        "Jack de Havas",
+        "Sven Bestmann",
+        "Dario Farina",
+        "Lorenzo Rocchi",
+        "Ricci Hannah",
+        "Jaime Ibanez"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.brs.2026.103281",
+      "journal": "Brain Stimulation",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "03",
+        "03.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.brs.2026.103281",
+      "volume": "20",
+      "issue": "1",
+      "pages": "103281",
+      "pmid": "43250991"
+    },
+    {
+      "id": "paper-41b68bca69fad9cc",
+      "title": "Comparing individually calibrated intensities of transcutaneous cervical vagus nerve stimulation (tcVNS) across learning and attention tasks: an exploratory crossover study",
+      "authors": [
+        "Dana Ravestein",
+        "Robbert van der Mijn",
+        "Lucia F. Hendrikse",
+        "Charelle Bottenheft",
+        "Thomas J. Wilschut",
+        "Jan B. F. van Erp",
+        "Helena J. M. Pennings"
+      ],
+      "year": 2026,
+      "doi": "10.3389/fnins.2026.1974327",
+      "journal": "Frontiers in Neuroscience",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.05",
+        "04",
+        "04.02"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.3389/fnins.2026.1974327",
+      "volume": "20",
+      "pages": "1974327",
+      "pmid": "43249880"
+    },
+    {
+      "id": "paper-7f58251cd07e1ea9",
+      "title": "β-tACS for Lower-Limb Motor and Balance Recovery After Subacute Stroke: A Secondary Analysis of a Randomized Double-Blind Sham-Controlled Trial",
+      "authors": [
+        "Zizhuo Xu",
+        "Chenglong Hu",
+        "Chen Li",
+        "Yan Gong",
+        "Xiao-Yu Liao",
+        "Yuer Jiang"
+      ],
+      "year": 2026,
+      "doi": "10.31083/jin55880",
+      "journal": "Journal of Integrative Neuroscience",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "05",
+        "05.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.31083/jin55880",
+      "volume": "25",
+      "issue": "12",
+      "pages": "55880",
+      "pmid": "43252608"
+    },
+    {
+      "id": "paper-995badd4ff7e9492",
+      "title": "Motor cortical inhibition and facilitation in amyotrophic lateral sclerosis: a threshold-tracking TMS study",
+      "authors": [
+        "Amirul Ab Ghapar",
+        "Nathan Pavey",
+        "Yukiko Tsuji",
+        "Aicee Dawn Calma",
+        "Matthew C. Kiernan",
+        "Parvathi Menon",
+        "Steve Vucic"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.nbd.2026.107739",
+      "journal": "Neurobiology of Disease",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "05",
+        "05.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.nbd.2026.107739",
+      "volume": "232",
+      "pages": "107739",
+      "pmid": "43250917"
+    },
+    {
+      "id": "paper-e2081248939462dc",
+      "title": "Feasibility and safety of home-based tDCS as maintenance treatment following acute and continuation ECT: a pilot study",
+      "authors": [
+        "Meltem Baskonus",
+        "Joan Koti",
+        "Özgün Isik",
+        "Mohamed Shehata",
+        "Emilia Berthold",
+        "Severin Schramm",
+        "Leigh Charvet",
+        "Josef Priller",
+        "Ulrike Kumpf"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.psychres.2026.117729",
+      "journal": "Psychiatry Research",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "05",
+        "05.01"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.psychres.2026.117729",
+      "volume": "369",
+      "pages": "117729",
+      "pmid": "43250413"
+    },
+    {
+      "id": "paper-de0b23b1a3b24263",
+      "title": "Transcutaneous auricular vagus nerve stimulation enhances the response to subsequent intermittent theta burst stimulation. ",
+      "authors": [
+        "Mark H. Sundman",
+        "Kaitlyn Lai",
+        "Gavin Arnold",
+        "Catherine Jezerc",
+        "Jacob Green",
+        "Lisbeth Haaheim",
+        "Hannah Siu",
+        "Carol Chen",
+        "Shraddha Dwivedi",
+        "Yilin Liu",
+        "Ying-hui Chou"
+      ],
+      "year": 2026,
+      "doi": "10.3389/fnhum.2026.2013212",
+      "journal": "Frontiers in Human Neuroscience",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "02.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.3389/fnhum.2026.2013212",
+      "volume": "20",
+      "pages": "2013212",
+      "pmid": "43246781"
+    },
+    {
+      "id": "paper-a12227528a5df70b",
+      "title": "Effects of theta- and gamma-frequency tACS over right frontal and parietal regions on verbal and spatial working memory. ",
+      "authors": [
+        "Shunxiang Sun",
+        "Kenta Honma",
+        "Tamon Hiraoka",
+        "Nguyen Khac Tuan",
+        "Tomonori Nomura"
+      ],
+      "year": 2026,
+      "doi": "10.3389/fnhum.2026.2027060",
+      "journal": "Frontiers in Human Neuroscience",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "04",
+        "04.01"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.3389/fnhum.2026.2027060",
+      "volume": "20",
+      "pages": "2027060",
+      "pmid": "43246257"
+    },
+    {
+      "id": "paper-51fdf933576008cc",
+      "title": "Effects of Transcranial Direct Current Stimulation on Anxiety Symptoms and Neurophysiological Markers: A Randomized Controlled Trial",
+      "authors": [
+        "Flávia de Moraes",
+        "Victor Hugo Vieira Benvindo",
+        "Roberto Nonohay",
+        "Filipe Reis Teodoro Andrade",
+        "André Russowsky Brunoni",
+        "Rosa Maria Martins de Almeida"
+      ],
+      "year": 2026,
+      "doi": "10.1155/da/3647472",
+      "journal": "Depression and Anxiety",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1155/da/3647472",
+      "volume": "2026",
+      "issue": "1",
+      "pages": "3647472",
+      "pmid": "43251962"
+    },
+    {
+      "id": "paper-cc18fd35153637ef",
+      "title": "Comparative efficacy of antidepressants, noninvasive brain stimulation, and their combination for major depressive disorder in young people: A network meta-analysis of randomized controlled trials",
+      "authors": [
+        "Lifei Wang",
+        "Tianyou Fu",
+        "Zhengqing Wang",
+        "Hui Xue",
+        "Xiaohong Gong",
+        "Jia Duan",
+        "Chunyu Pan",
+        "Jingshuai Zhou",
+        "Zexin Lin",
+        "Rongxin Zhu",
+        "Wei Du",
+        "Fei Wang"
+      ],
+      "year": 2026,
+      "doi": "10.1017/s0033291726106825",
+      "journal": "Psychological Medicine",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.08",
+        "05",
+        "05.01"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1017/s0033291726106825",
+      "volume": "56",
+      "pages": "e405",
+      "pmid": "43244833"
+    },
+    {
+      "id": "paper-d1e00a116f92c102",
+      "title": "Transcranial direct current stimulation in patients with disorders of consciousness: A meta-analysis",
+      "authors": [
+        "Yu‐Ning Peng",
+        "Nicholas Tan",
+        "Hassan Ahad",
+        "Bei Zhang"
+      ],
+      "year": 2026,
+      "doi": "10.1002/pmrj.70249",
+      "journal": "PM&amp;R",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "07",
+        "07.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1002/pmrj.70249",
+      "pages": "pmrj.70249",
+      "pmid": "43244514"
+    },
+    {
+      "id": "paper-1465730f248aa163",
+      "title": "Repetitive transcranial magnetic stimulation for sustaining the antidepressant effects of sleep deprivation and preventing symptom rebound in depression: a systematic review and preliminary meta-analysis. ",
+      "authors": [
+        "Xiaona Wei",
+        "Wei Ren",
+        "Yaozhi Liu",
+        "Selam Wondwossen Desta",
+        "Yaxin Hu",
+        "Yuliang Zhou",
+        "Zhe Li",
+        "Xiangdong Du"
+      ],
+      "year": 2026,
+      "doi": "10.3389/fpsyt.2026.1931768",
+      "journal": "Frontiers in Psychiatry",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "05",
+        "05.01",
+        "07",
+        "07.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.3389/fpsyt.2026.1931768",
+      "volume": "17",
+      "pages": "1931768",
+      "pmid": "43247041"
+    },
+    {
+      "id": "paper-ecc7006a46442dc8",
+      "title": "Biomimetic neuromodulation of scale-free neural activity causally shapes human perception",
+      "authors": [
+        "Gianluca Marsicano",
+        "Giuseppe Di Dona",
+        "David Melcher",
+        "Luca Ronconi"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.brs.2026.103285",
+      "journal": "Brain Stimulation",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "03",
+        "03.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.brs.2026.103285",
+      "volume": "20",
+      "issue": "1",
+      "pages": "103285",
+      "pmid": "43216654"
+    },
+    {
+      "id": "paper-f81c99a1314a7345",
+      "title": "Cortical Organization of Evoked Behavior Reflects Intrinsic Network Architecture",
+      "authors": [
+        "Jonah A. Padawer-Curry",
+        "Nischal Khanal",
+        "Timothy O. Laumann",
+        "Adam Q. Bauer",
+        "Abraham Z Snyder"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.22.776261",
+      "journal": "bioRxiv",
+      "type": "preprint",
+      "topics": [
+        "01",
+        "01.04",
+        "07",
+        "07.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.22.776261"
+    },
+    {
+      "id": "paper-326f95912a69d77e",
+      "title": "Episodic memory and spatial cognition subcomponents differentially relate to medial temporal subregion volumes and p-tau217 in old age",
+      "authors": [
+        "Panagiotis Iliopoulos",
+        "Helena M Gellersen",
+        "Boyan Rong",
+        "Lou Wenke",
+        "Sophia Engler",
+        "Niklas Behrenbruch",
+        "Beate Schumann-Werner",
+        "Barbara Morgado",
+        "Jens Wiltfang",
+        "Hermann Esselmann",
+        "David Berron",
+        "Oliver Speck",
+        "Thomas Wolbers",
+        "Radoslaw M Cichy",
+        "Anne Maass",
+        "Emrah Duezel"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.23.776383",
+      "journal": "bioRxiv",
+      "type": "preprint",
+      "topics": [
+        "04",
+        "04.01",
+        "07",
+        "07.02"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.23.776383"
+    },
+    {
+      "id": "paper-8a744dd4dcfd0ac5",
+      "title": "ConnInfPy: a Python framework for permutation-based statistical inference on brain-connectivity matrices",
+      "authors": [
+        "Irina Knyazeva",
+        "Tatiana Medvedeva",
+        "Maxim Korelov",
+        "Maxim Kireev",
+        "Alexander Korotkov",
+        "Denis Cherednichenko"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.28.777090",
+      "journal": "bioRxiv",
+      "type": "preprint",
+      "topics": [
+        "01",
+        "01.05",
+        "06",
+        "06.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.28.777090"
+    },
+    {
+      "id": "paper-fbad606f9aab47ae",
+      "title": "The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation",
+      "authors": [
+        "Giulio Ruffini",
+        "Ricardo Salvador",
+        "Borja Mercadal",
+        "Raul de Palma Aristides",
+        "Francesca Castaldo",
+        "Santiago Canals",
+        "Claudio Mirasso"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.22.775989",
+      "journal": "bioRxiv",
+      "type": "preprint",
+      "topics": [
+        "02",
+        "02.03",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.22.775989"
+    },
+    {
+      "id": "paper-b3afe52dc0db039f",
+      "title": "A causal spatiotemporal atlas of speech production",
+      "authors": [
+        "Jianxun Ren",
+        "Yafei Zhu",
+        "Weigang Cui",
+        "Feng Wang",
+        "Ying Zhu",
+        "Wei Zhang",
+        "Evan M. Gordon",
+        "Dantong Liu",
+        "Yang Long",
+        "Xiaoxuan Fu",
+        "Gabriel N. Friedman",
+        "Philip Cho",
+        "Ning Guo",
+        "Ruiqi Wang",
+        "Shenshen Li",
+        "Liang Li",
+        "Jiayi Zhu",
+        "Jianting Huang",
+        "Danhong Wang",
+        "Yuanxiang Lin",
+        "Nico U.F. Dosenbach",
+        "Hesheng Liu"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.20.774397",
+      "journal": "bioRxiv",
+      "type": "preprint",
+      "topics": [
+        "01",
+        "01.01",
+        "04",
+        "04.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.64898/2026.12.20.774397"
+    },
+    {
+      "id": "paper-d656b789198b6707",
+      "title": "Rest-stimulus decoupling in the left inferior frontal gyrus in major depressive disorder",
+      "authors": [
+        "Minxia Jin",
+        "Nancy Manxinyu Shi",
+        "Penny Ping Qin",
+        "Bella Bingbing Zhang",
+        "Adam Weili Xia",
+        "Rebecca Laidi Kan",
+        "Ivan Kinyeung Chak",
+        "Frank Padberg",
+        "Georg S. Kranz"
+      ],
+      "year": 2026,
+      "doi": "10.1038/s41398-026-04615-0",
+      "journal": "Translational Psychiatry",
+      "type": "journalArticle",
+      "topics": [
+        "04",
+        "04.04",
+        "05",
+        "05.01"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1038/s41398-026-04615-0",
+      "pages": "854"
+    },
+    {
+      "id": "paper-709d3a1fee483205",
+      "title": "Test–retest reliability and predictive utility of a macroscale principal functional connectivity gradient",
+      "authors": [
+        "Annchen R. Knodt",
+        "Maxwell L. Elliott",
+        "Ethan T. Whitman",
+        "Alex Winn",
+        "Angela Addae",
+        "David Ireland",
+        "Richie Poulton",
+        "Sandhya Ramrakha",
+        "Avshalom Caspi",
+        "Terrie E. Moffitt",
+        "Ahmad R. Hariri"
+      ],
+      "year": 2023,
+      "doi": "10.1002/hbm.26517",
+      "journal": "Human Brain Mapping",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.02",
+        "06",
+        "06.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1002/hbm.26517",
+      "volume": "44",
+      "issue": "18",
+      "pages": "6399-6417",
+      "pmid": "37851700"
+    },
+    {
+      "id": "paper-29fc6313b31de500",
+      "title": "Intermittent theta burst stimulation reduces postoperative delirium in elderly patients undergoing non-cardiac major surgery: A randomized controlled trial",
+      "authors": [
+        "Xing Wan",
+        "Sai Chen",
+        "Xing-qi Zhao",
+        "Rui Li",
+        "Jian-jun Yang",
+        "Yuan-biao Liu",
+        "Di Fan",
+        "Mu-huo Ji"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.jclinane.2026.112421",
+      "journal": "Journal of Clinical Anesthesia",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "07",
+        "07.02",
+        "07.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.jclinane.2026.112421",
+      "volume": "118",
+      "pages": "112421",
+      "pmid": "43242793"
+    },
+    {
+      "id": "paper-512cd1144cc1c64f",
+      "title": "High-definition transcranial direct current stimulation (HD-tDCS) as augmentation therapy in Late-life Depression (LLD) with suboptimal response to treatment - Double-blinded randomized sham-controlled trial",
+      "authors": [
+        "Sharon King Wai LEE",
+        "Anson Yan Sou TANG",
+        "Lap Kei CHAN",
+        "Wai Chi CHAN",
+        "Chit Sze FUNG",
+        "Linda Chiu Wa LAM",
+        "Kelvin LIM",
+        "Joanna Sze Ting NGAN",
+        "Pui Fai PANG",
+        "Ting Keung POON",
+        "Mimi Mei Cheung WONG",
+        "Anna Ying King WU",
+        "Calvin Pak Wing CHENG"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.inpsyc.2026.100334",
+      "journal": "International Psychogeriatrics",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "05",
+        "05.01",
+        "07",
+        "07.02"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.inpsyc.2026.100334",
+      "pages": "100334",
+      "pmid": "43243437"
+    },
+    {
+      "id": "paper-c7f17769bd82c8bc",
+      "title": "Effects of Transcranial Direct Current Stimulation Combined with Exercise in Patients with Fibromyalgia: A Systematic Review",
+      "authors": [
+        "Sebastián Eustaquio Martín Pérez",
+        "Enrique Amor Hernández",
+        "Mara González Umpiérrez",
+        "Isidro Miguel Martín Pérez"
+      ],
+      "year": 2026,
+      "doi": "10.3390/jfmk11040495",
+      "journal": "Journal of Functional Morphology and Kinesiology",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "05",
+        "05.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.3390/jfmk11040495",
+      "volume": "11",
+      "issue": "4",
+      "pages": "495",
+      "pmid": "43238649"
+    },
+    {
+      "id": "paper-df268c7d84830f51",
+      "title": "Associations of Maternal Milk Lactotypes with Growth and Brain Structure in Very Preterm Infants",
+      "authors": [
+        "Paige K. Berger",
+        "Ruixuan Li",
+        "Manasa Kuncham",
+        "Evgenia Jen Filatava",
+        "Margaret L. Ong",
+        "Banu Ahtam",
+        "Borjan Gagoski",
+        "Marina Solti",
+        "P. Ellen Grant",
+        "Terrie Inder",
+        "Yanjiao Zhou",
+        "Katherine Gregory",
+        "Mandy B. Belfort"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.tjnut.2026.101997",
+      "journal": "The Journal of Nutrition",
+      "type": "journalArticle",
+      "topics": [
+        "06",
+        "07",
+        "07.01"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.tjnut.2026.101997",
+      "pages": "101997",
+      "pmid": "43240902"
+    },
+    {
+      "id": "paper-40ba44b4c335de88",
+      "title": "Mapping brain stimulation targets for human prosocial behaviors with electric field modeling.",
+      "authors": [
+        "Gabriel Makdah",
+        "Yassine Yachou",
+        "Miles Wischnewski",
+        "Charles Laïdi"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.brs.2026.103291",
+      "journal": "Brain Stimulation",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "04",
+        "04.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.brs.2026.103291",
+      "volume": "20",
+      "issue": "1",
+      "pages": "103291",
+      "pmid": "43241883"
+    },
+    {
+      "id": "paper-06d0b5e782a11657",
+      "title": "Comparing Cerebellar Non-invasive Brain Stimulation Protocols During Online Motor Sequence Learning: A Pilot Study.",
+      "authors": [
+        "Lorena Melo",
+        "Adriana Baltar",
+        "Lívia Shirahige",
+        "Amba Frese",
+        "Marina Mello",
+        "Rhayssa Albuquerque",
+        "Michael A. Nitsche",
+        "Kátia Monte-Silva"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.bbr.2026.116638",
+      "journal": "Behavioural Brain Research",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "02.03",
+        "04",
+        "04.01"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.bbr.2026.116638",
+      "volume": "521",
+      "pages": "116638",
+      "pmid": "43241890"
+    },
+    {
+      "id": "paper-537b291fccea8bdb",
+      "title": "Paired cerebrospinal fluid metabolomic changes across repeated anodal transcranial direct current stimulation in Parkinson's disease: an exploratory within-subject study.",
+      "authors": [
+        "Kye Won Park",
+        "Mira Choi",
+        "Wooyoung Jang",
+        "Kyoung-Soon Jang"
+      ],
+      "year": 2026,
+      "doi": "10.1186/s12984-026-02170-9",
+      "journal": "Journal of NeuroEngineering and Rehabilitation",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1186/s12984-026-02170-9",
+      "pmid": "43235414"
+    },
+    {
+      "id": "paper-8e6217654217d67e",
+      "title": "Repetitive Transcranial Magnetic Stimulation for Trigeminal Neuralgia and Neuropathic Orofacial Pain: A Systematic Review of Clinical Efficacy, Stimulation Targets, and Treatment Protocols.",
+      "authors": [
+        "Polya Ivanova Lambeva",
+        "Plamen Stoyanov Bozhinov",
+        "Stoyan Plamenov Bozhinov"
+      ],
+      "year": 2026,
+      "doi": "10.3390/neurolint18120243",
+      "journal": "Neurology International",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.02",
+        "05",
+        "05.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.3390/neurolint18120243",
+      "volume": "18",
+      "issue": "12",
+      "pages": "243",
+      "pmid": "43239169"
+    },
+    {
+      "id": "paper-565a09434f995d22",
+      "title": "At-Home Use of Transcranial Direct Current Stimulation Devices: Health Technologies",
+      "authors": [],
+      "year": 2026,
+      "doi": "",
+      "journal": "CADTH Health Technology Review",
+      "type": "report",
+      "topics": [
+        "02",
+        "02.03",
+        "02.08"
+      ],
+      "reading_status": "已编目",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK626321/",
+      "pmid": "43222458"
+    },
+    {
+      "id": "paper-886bbe824d546b46",
+      "title": "Connectivity between transcranial magnetic stimulation targets and normative functional brain networks as a potential marker of treatment response in obsessive-compulsive disorder.",
+      "authors": [
+        "A. Coen Coomans",
+        "Vincent D'Andolfi",
+        "Sophie M.D.D. Fitzsimmons",
+        "Niels T. de Joode",
+        "Ysbrand D. van der Werf",
+        "Eric van Exel",
+        "Y.C. Janardhan Reddy",
+        "Roseli G. Shavitt",
+        "Christine Lochner",
+        "Dan J. Stein",
+        "H. Blair Simpson",
+        "Odile A. van den Heuvel",
+        "Chris Vriend"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.nicl.2026.104105",
+      "journal": "NeuroImage: Clinical",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.01",
+        "02.02"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.nicl.2026.104105",
+      "volume": "53",
+      "pages": "104105",
+      "pmid": "43240427"
+    },
+    {
+      "id": "paper-d3ed2a78be1f86bb",
+      "title": "Personalized neuromodulation targeting inhibitory control circuits in obsessive-compulsive disorder",
+      "authors": [
+        "Mircea Polosan",
+        "Sylvain harquel",
+        "Estelle Raffin",
+        "Pauline Favre",
+        "Corentin Leroy",
+        "Brice Passera",
+        "Cecilia Neige",
+        "Emilie Cousin",
+        "Clea Chion",
+        "Arnaud Pouchon",
+        "Sandra David Tchouda",
+        "Olivier David"
+      ],
+      "year": 2026,
+      "doi": "10.21203/rs.3.rs-11164315/v1",
+      "journal": "Research Square",
+      "type": "preprint",
+      "topics": [
+        "02",
+        "02.01",
+        "02.02",
+        "02.07"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.21203/rs.3.rs-11164315/v1"
+    },
+    {
+      "id": "paper-48a3e64cf7ac4b98",
+      "title": "Function-specific targeting of repetitive transcranial magnetic stimulation for action, motor control, and cognitive-motor integration.",
+      "authors": [
+        "Su-Hui Jin",
+        "Hong Li",
+        "Yang Liu",
+        "Qian Zhou",
+        "Ping-Yang Sun",
+        "Ling-Ling Jiang",
+        "Hai-Li Ding",
+        "Hsin-Yi Lai",
+        "Qing Gao",
+        "Jun Li",
+        "Jue Wang"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.neuroscience.2026.12.039",
+      "journal": "Neuroscience",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.01",
+        "02.02"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1016/j.neuroscience.2026.12.039",
+      "volume": "622",
+      "pages": "214-221",
+      "pmid": "43240787"
+    },
+    {
+      "id": "paper-75831bd0037fe1a2",
+      "title": "Multimodal transcranial stimulation and structured sequencing of rehabilitation procedures in post-stroke hemiparesis: a prospective randomized controlled trial with participant-and outcome-assessor blinding",
+      "authors": [
+        "Yakov Yu. Zakharov",
+        "Andrey A. Belkin",
+        "Dmitriy G. Pozdnyakov",
+        "Maria M. Tkachuk"
+      ],
+      "year": 2026,
+      "doi": "10.36425/rehab720776",
+      "journal": "Physical and rehabilitation medicine, medical rehabilitation",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "05",
+        "05.04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.36425/rehab720776"
+    },
+    {
+      "id": "paper-404a9a74b285ea10",
+      "title": "Bioadhesive Meta-Transcranial Ultrasound for High-Fidelity Deep-Brain Focusing.",
+      "authors": [
+        "Yiran Wu",
+        "Yirui Li",
+        "Jianbin Zhou",
+        "Siqi Ku",
+        "Yan Zhou",
+        "Dawei Wu",
+        "Jianzhong Chen"
+      ],
+      "year": 2026,
+      "doi": "10.1109/tuson.2026.3768081",
+      "journal": "IEEE Transactions on Ultrasonics",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.05",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1109/tuson.2026.3768081",
+      "pages": "1-1",
+      "pmid": "43239779"
+    },
+    {
+      "id": "paper-40623978d50ceed8",
+      "title": "A realistic model of resting-state BOLD spectra in white matter",
+      "authors": [
+        "Gore, John C.",
+        "Li, Tzu-Wei",
+        "Li, Muwei",
+        "Boschen, Warren W.",
+        "Schilling, Kurt",
+        "Anderson, Adam W.",
+        "Ding, Zhaohua",
+        "Gao, Yurui"
+      ],
+      "year": 2026,
+      "doi": "10.1038/s41598-026-85095-6",
+      "journal": "Scientific Reports",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05",
+        "06",
+        "06.02"
+      ],
+      "reading_status": "已编目",
+      "url": "https://www.nature.com/articles/s41598-026-85095-6"
+    },
+    {
+      "id": "paper-83f71e80c7771bd5",
+      "title": "Posterior cingulate cortex-centered default mode network dynamics encode shared affective appraisal during narrative comprehension",
+      "authors": [
+        "Seohyun Park",
+        "Hayoung Ryu",
+        "Seohyeon Lee",
+        "Lian Yoo",
+        "Jihye Jeon",
+        "M. Justin Kim"
+      ],
+      "year": 2026,
+      "doi": "10.1038/s41467-026-80539-z",
+      "journal": "Nature Communications",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.04",
+        "04"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1038/s41467-026-80539-z"
+    },
+    {
+      "id": "paper-51fe170932c6d496",
+      "title": "Associations between brain structure-function coupling and non-motor symptom burdens in Parkinson’s disease",
+      "authors": [
+        "Zhengyu Lin",
+        "Zhitong Zeng",
+        "Jun Li",
+        "Bomin Sun",
+        "Chencheng Zhang",
+        "Yong Lu",
+        "Dianyou Li"
+      ],
+      "year": 2026,
+      "doi": "10.1038/s41531-026-01687-z",
+      "journal": "npj Parkinson's Disease",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.03",
+        "05",
+        "05.03"
+      ],
+      "reading_status": "已编目",
+      "url": "https://doi.org/10.1038/s41531-026-01687-z"
+    },
+    {
+      "id": "paper-d4e998b7dc66955c",
+      "title": "Non-invasive ultrasound modulation of the somato-cognitive action network reduces chronic pain",
+      "authors": [
+        "Grace Attalla",
+        "Julian S. B. Ramirez",
+        "Ehsan Dadgar-Kiani",
+        "Kimberly Weldon",
+        "Tariq Hattab",
+        "Kevin Caulfield",
+        "Michael U. Antonucci",
+        "Lisa McTeague",
+        "Alexandra Brevde",
+        "Andrew Strohman",
+        "Wynn Legon",
+        "Kristy Meads",
+        "Rajiv Mahadevan",
+        "Ketan Patel",
+        "Rahel Nardos",
+        "Evan Gordon",
+        "Alexander Herman",
+        "David Darrow",
+        "Oscar Miranda-Dominguez",
+        "Erendiz Tarakci",
+        "Andrew Krystal",
+        "Joline Fan",
+        "Leo Sugrue",
+        "Steven M. Nelson",
+        "Prasad Shirvalkar",
+        "Nico U.F. Dosenbach",
+        "Damien A. Fair",
+        "Keith R. Murphy"
+      ],
+      "year": 2026,
+      "doi": "10.64898/2026.12.05.26369693",
+      "journal": "medRxiv",
+      "type": "preprint",
+      "topics": [
+        "02",
+        "02.05",
+        "05",
+        "05.05"
+      ],
+      "reading_status": "已编目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259836/"
+    },
+    {
+      "id": "paper-8e490d5e9273393f",
+      "title": "Temporal interference stimulation: from mechanisms to circuit-based therapeutics",
+      "authors": [
+        "Ilya Demchenko",
+        "Ishaan Tailor",
+        "Sina Chegini",
+        "Mohammad Amin Kamaleddin",
+        "Madison Hunter",
+        "Olivia Torresan",
+        "Fahad Nadeem",
+        "Reinhard Janssen-Aguilar",
+        "Jithin Joseph",
+        "Haochen Yu",
+        "Fatemeh Gholamali Nezhad",
+        "Alice Rueda",
+        "Abhishek Datta",
+        "Yu Huang",
+        "Tom A Schweizer",
+        "Manish K Jha",
+        "Sumientra Rampersad",
+        "Edward S Boyden",
+        "Robert Chen",
+        "Andres M Lozano",
+        "Ines R Violante",
+        "Venkat Bhat"
+      ],
+      "year": 2026,
+      "doi": "10.1093/brain/awag455",
+      "journal": "Brain",
+      "type": "journalArticle",
+      "topics": [
+        "02",
+        "02.03",
+        "02.06"
+      ],
+      "reading_status": "已编目",
+      "url": "https://academic.oup.com/brain/advance-article-abstract/doi/10.1093/brain/awag455/9280464"
     }
   ]
 }

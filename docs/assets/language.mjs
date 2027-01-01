@@ -922,6 +922,13 @@ PDF 摘录（待核对）|PDF excerpts to verify
 作者稿或校样全文|Author manuscript or proof reviewed
 部分图表|Selected figures and tables
 摘要与公开图表|Abstract and public figures
+摘要与部分正文|Abstract and selected sections
+期刊全文|Full journal article
+预印本，原推送未注明阅读范围|Preprint, reading scope not specified
+预印本全文|Full preprint
+作者稿全文|Full author manuscript
+预印本摘要|Preprint abstract
+期刊更正后全文|Corrected full journal article
 仅核对书目信息|Bibliographic details checked
 本次核对公开正文结果|Public results checked in this review
 全文与图注|Full text and figure captions

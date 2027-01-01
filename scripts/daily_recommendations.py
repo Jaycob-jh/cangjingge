@@ -62,17 +62,21 @@ def load_rows(path):
     return json.loads(path.read_text('utf-8-sig'))
 
 
-def merge(existing, incoming):
+def merge(existing, incoming, *, aliases=None):
+    aliases = aliases or {}
     rows = {(r['date'], r['identity']): r for r in map(clean, existing)}
     if len(rows) != len(existing):
         raise ValueError('Duplicate recommendation in stored archive')
+    stored = {(day, aliases.get(identity, identity)): row for (day, identity), row in rows.items()}
     for row in map(clean, incoming):
-        key = row['date'], row['identity']
-        if key in rows:
-            previous = rows[key]
-            previous['texts'] = list(dict.fromkeys([*previous['texts'], *row['texts']]))
-        else:
-            rows[key] = row
+        key = row['date'], aliases.get(row['identity'], row['identity'])
+        if key in stored:
+            previous = stored[key]
+            if not set(row['texts']).issubset(previous['texts']):
+                raise ValueError(f'Conflicting delivery text for {key}. Review locally; keep the original.')
+            continue
+        rows[row['date'], row['identity']] = row
+        stored[key] = row
     return sorted(rows.values(), key=lambda r: r['date'], reverse=True)
 
 
@@ -147,6 +151,16 @@ def reading_scope(text):
     text = re.split(r'(?:补充待核查|待核查线索)[:：]', text, maxsplit=1)[0]
     if re.search(r'(?:原推送|本次|目前|当前)?仅核(?:对|实)[^。；\n]{0,10}(?:书目信息|题录)', text):
         return '仅核对书目信息'
+    # Prioritize explicit scope over an abstract or PDF link elsewhere in the message.
+    scope = re.search(r'阅读范围(?:\*\*)?[\s:：]*([^。\n]{1,100})', text)
+    if scope:
+        stated = scope[1]
+        if re.match(r'公开预印本正文图\s*\d', stated):
+            return '部分图表'
+        if re.match(r'(?:期刊接收稿)?摘要(?:与|及|和)公开图表', stated):
+            return '摘要与公开图表'
+        if re.match(r'(?:期刊接收稿)?摘要(?:与|及|和)样本筛选方法', stated):
+            return '摘要与部分正文'
     evidence = []
     for line in text.splitlines():
         narrowed = re.sub(r'^\s*\*\*[^*]+\*\*\s*[:：]?\s*', '', line)
@@ -254,7 +268,8 @@ def fill_bibliography(rows, metadata_path, catalog_path):
 LINK_HTML = re.compile(r'href="([^"]+)"')
 
 
-def render_archive(records, notes, studies, primary_doi, catalog_pmid, *, publications=(), issues=()):
+def render_archive(records, notes, studies, primary_doi, catalog_pmid, *, publications=(), issues=(), field_updates=(), record_links=None, missing_since=None):
+    field_ids = {entry['id'].strip().casefold() for entry in field_updates}
     rows = merge(load_rows(DATA), [])
     metadata = load_rows(METADATA) if METADATA.exists() else {}
     reading = load_rows(READING) if READING.exists() else {}
@@ -328,6 +343,12 @@ def render_archive(records, notes, studies, primary_doi, catalog_pmid, *, public
             links = [] if primary in inline_sources else [public_link(row['url'],'原文')]
             if current_record:
                 links.append(f'<a class="no-external" href="../library/record.html?id={html.escape(current_record["id"])}">文献记录</a>')
+            # Match the same DOI, PMID or source URL used by the field archive's return link.
+            for field_key in (identity.removeprefix('doi:'), row['url'].casefold()):
+                if field_key in field_ids:
+                    field_anchor = sha256(field_key.encode()).hexdigest()[:16]
+                    links.append(f'<a class="no-external" data-ui-en="Field updates" href="field-updates.html#field-{field_anchor}">领域动态</a>')
+                    break
             if issue:
                 links.append(f'<a class="no-external" href="issues/{html.escape(issue)}.html">查看导读</a>')
             if note:
@@ -342,6 +363,12 @@ def render_archive(records, notes, studies, primary_doi, catalog_pmid, *, public
                     evidence = [public_link(item['url'],item['label']) for item in review['evidence'] if public_url(item['url'])]
                 loc = review.get('locator') or loc
             target = f'{day}-{sha256(identity.encode()).hexdigest()[:16]}'
+            if record_links is not None and current_record:
+                record_links.setdefault(current_record['id'], []).append({
+                    'kind': 'daily', 'title': f'每日推荐 · {day}',
+                    'href': f'notes/daily.html?date={day}#{target}'})
+            elif missing_since and day >= missing_since and not current_record:
+                print(f'待补文献记录 {day} {identity}')
             english = (f'<p class="recommendation-original-title" lang="{source_lang}" translate="no">{html.escape(title_en)}</p>'
                        if title_en else '<p class="recommendation-original-title">英文题名待核</p>')
             fields = '<div><dt>阅读范围</dt><dd>'+html.escape(label)+'</dd></div>'
@@ -390,7 +417,10 @@ if __name__ == '__main__':
     args = parser.parse_args()
     previous = load_rows(DATA) if DATA.is_file() else []
     incoming = load_rows(args.batch)
-    merged = merge(previous, incoming)
+    catalog_path = ROOT / 'data/catalog.json'
+    aliases = {'pmid:' + str(r['pmid']): 'doi:' + normalize_doi(r['doi'])
+               for r in load_rows(catalog_path)['records'] if r.get('pmid') and r.get('doi')}
+    merged = merge(previous, incoming, aliases=aliases)
     fill_bibliography(incoming, METADATA, ROOT / 'data/catalog.json')
     DATA.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f'{len(previous)} → {len(merged)} dated recommendations')
