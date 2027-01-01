@@ -1,0 +1,18 @@
+---
+title: "冥想时，灯没亮，脑电也在变"
+date: 2027-01-01
+doi: "10.64898/2026.12.09.772765"
+categories: [经颅光刺激]
+---
+
+**英文题名**　EEG temporal persistence and avalanche statistics during meditation: an exploratory sham-controlled photobiomodulation crossover study
+
+**阅读范围**　bioRxiv v1 预印本全文，第 3–5、12–13 页和图 2。未经同行评议，未取得独立补充文件。首发 2026-12-15。预印本，暂未查到正式版。
+
+这篇预印本尚未经同行评议。19 名有冥想经验的参与者进入分析，在 810 nm 脉冲光（4、10、40、120 Hz）或关灯假刺激下冥想，每项配对比较有 15–16 人。图 2D 比较了脑电事件间隔的持续性相对基线的变化。40 Hz 第 10 分钟的真、假刺激差值为 −0.037，校正前 p＝0.039，Holm 校正后 p＝0.628。16 项比较均未通过校正，不能据此认定两种刺激等效。实验前应先定好主要频率和时间窗。[预印本全文，第 12–13 页](https://www.biorxiv.org/content/10.64898/2026.12.09.772765v1.full.pdf#page=12) · [DOI](https://doi.org/10.64898/2026.12.09.772765)
+
+## 怎样读这项比较
+
+研究招募 20 人，1 人退出。每次先闭眼休息约 5 分钟，冥想 20 分钟，再休息 5 分钟。作者用 Hurst 指数描述脑电事件间隔在时间上的持续性。图 2A 中假刺激也出现上升。图 2D 先减去各自基线，再用真刺激减假刺激。40 Hz 条件另行清理了刺激频率附近的窄带干扰。每次都有冥想，因而无法单独估计冥想相对于不冥想的效应。第 13 页也指出，数据不足以确认等效。
+
+[按问题读](../issues/2027-01-01-active-sham-changes.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/zare-2026-meditation-eeg-sham.qmd) · [文献记录](../../library/record.html?id=paper-662a7ca5d7306fde) · [参数卡](../../library/tpbm/zare-2026-meditation-eeg.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [脉冲频率与占空比](../../research/topic-pulse-duty.qmd)

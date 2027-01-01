@@ -1,5 +1,115 @@
 [
   {
+    "date": "2027-01-01",
+    "identity": "doi:10.1364/boe.402047",
+    "title": "Transcranial photobiomodulation-induced changes in human brain functional connectivity and network metrics mapped by whole-head functional near-infrared spectroscopy in vivo.",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1364/boe.402047",
+    "texts": [
+      "1. **Urquhart 等，2020｜照光时和关灯后，结果方向不同**\n19 名成人分两次接受右前额 1064 nm 连续光和安慰刺激，研究者用近红外光谱测量脑血氧。图 3 显示，与安慰刺激相比，照光的 8 分钟内有 5 对涉及右前额叶的通道相关性较弱，结束后的 4 分钟内有 12 对较强。两批通道不完全相同。设计实验时要分开分析这两个时段。[正式版全文，图 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC7587286/#g003) · [DOI](https://doi.org/10.1364/boe.402047)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.3389/fnins.2022.896502",
+    "title": "Enhancement of Frequency-Specific Hemodynamic Power and Functional Connectivity by Transcranial Photobiomodulation in Healthy Humans.",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.3389/fnins.2022.896502",
+    "texts": [
+      "2. **Truong 等，2022｜真刺激前后有差异，真、假刺激之间呢？**\n作者重新分析上篇数据，排除 2 人后纳入 17 人。图 6A 显示，在 0.003–0.02 Hz 频段，真刺激后部分通道的相关性高于基线，假刺激下未见显著变化。但第 3.3.1 节报告，在相同时段直接比较真、假刺激，三个频段均未检出显著差异。要判断两种条件的变化幅度是否不同，还得直接检验变化量之差。[正式版全文，图 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC9226485/#F6) · [DOI](https://doi.org/10.3389/fnins.2022.896502)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.64898/2026.12.09.772765",
+    "title": "EEG temporal persistence and avalanche statistics during meditation: an exploratory sham-controlled photobiomodulation crossover study",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.64898/2026.12.09.772765",
+    "texts": [
+      "3. **Zare 等，2026 年 12 月 15 日｜冥想时，灯没亮，脑电也在变**\n这篇预印本尚未经同行评议。19 名有冥想经验的参与者进入分析，在 810 nm 脉冲光（4、10、40、120 Hz）或关灯假刺激下冥想，每项配对比较有 15–16 人。图 2D 比较了脑电事件间隔的持续性相对基线的变化。40 Hz 第 10 分钟的真、假刺激差值为 −0.037，校正前 p＝0.039，Holm 校正后 p＝0.628。16 项比较均未通过校正，不能据此认定两种刺激等效。实验前应先定好主要频率和时间窗。[预印本全文，第 12–13 页](https://www.biorxiv.org/content/10.64898/2026.12.09.772765v1.full.pdf#page=12) · [DOI](https://doi.org/10.64898/2026.12.09.772765)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.1016/j.neuroimage.2006.02.048",
+    "title": "Separating respiratory-variation-related fluctuations from neuronal-activity-related fluctuations in fMRI.",
+    "topic": "fMRI 脑网络",
+    "url": "https://doi.org/10.1016/j.neuroimage.2006.02.048",
+    "texts": [
+      "4. **Birn 等，2006｜呼吸会让不同脑区看起来更同步吗？**\n10 名健康志愿者接受静息态和词汇判断任务 fMRI 检查。第 1540 页报告，校正心跳和呼吸周期后，再考虑呼吸深浅和快慢的变化，全脑各体素的平均时间标准差从 1.29% 降至 1.20%。这项研究没有照光。可以借鉴的是同步记录呼吸，检查校正前后连接结果是否稳定。本次读到方法和部分结果段落，数值取自正文。[原刊 DOI](https://doi.org/10.1016/j.neuroimage.2006.02.048) · [PMID 16632379](https://pubmed.ncbi.nlm.nih.gov/16632379/)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.1016/j.isci.2026.118488",
+    "title": "顶叶→前额叶双靶点刺激选择性改善注意重新定向",
+    "topic": "精准神经调控",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13922714/",
+    "texts": [
+      "**英文标题**  \nBoosting redirection of attention by cortico-cortical paired associative stimulation over parieto-frontal brain connections\n**来源与日期**　Cianchetta 等，*iScience*，2026-12-18 在线发表，12-31 延迟入库。\n**研究设计**　48名健康成人，随机分为3组，每组16人。采用皮层间配对联合刺激（ccPAS），比较 hV6A→DLPFC 10 ms、反向刺激及500 ms间隔对照。\n**关键结果**　刺激方案与试次类型存在显著交互作用（p＜0.01）。只有顶叶→前额叶10 ms刺激显著改善无效线索试次的正确率，相较反向刺激 Cohen's d=0.57，相较500 ms对照效应量绝对值为0.51。\n**对 TLS 的启示**　可将无效线索试次的正确率和反应时作为注意重新定向的候选指标，分别考察有效、无效及中性线索条件，检验刺激条件与线索类型的交互作用。\n**证据边界**　仅有行为学证据，未直接测量刺激引起的有效连接变化。10 ms的磁刺激配对间隔不可直接迁移为光刺激参数。\n原文：[PMC全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13922714/)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.1523/jneurosci.2088-25.2026",
+    "title": "内侧前额叶刺激改变丘脑–纹状体奖励预测误差信号",
+    "topic": "精准神经调控",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258985/",
+    "texts": [
+      "**英文标题**  \nMedial prefrontal theta-burst stimulation reduces action invigoration and modulates thalamo-striatal reward prediction error signals\n**来源与日期**　Aster 等，*Journal of Neuroscience*，2026-12-30 在线发表。\n**研究设计**　90名健康成人，单盲组间设计，真实cTBS与假刺激各45人。刺激后在fMRI中完成动机性Go/NoGo学习任务，并进行计算建模。\n**关键结果**　cTBS降低总体Go反应比例、延长反应时间，并选择性降低正性反馈学习率。\n**影像发现**　腹内侧前额叶、丘脑背内侧核和左侧背侧纹状体的奖励预测误差信号增强，线索出现阶段的神经信号未显著改变。\n**对 TLS 的启示**　分析前额叶光刺激时，可分别考察线索呈现、反应执行和反馈更新阶段的BOLD变化，同时关注远端皮层下网络。\n**证据边界**　仅核实摘要。研究原本关注的巴甫洛夫选择偏差未达到显著水平，不能据此认定该偏差得到选择性调控。\n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43258985/)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.1016/j.psychres.2026.117750",
+    "title": "基线额顶网络与背侧注意网络的 θ 连接预测TMS治疗反应",
+    "topic": "精准神经调控",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258421/",
+    "texts": [
+      "**英文标题**  \nElectroencephalography-derived source-space functional connectivity predicts the therapeutic effect of transcranial magnetic stimulation in obsessive-compulsive disorder\n**来源与日期**　Cao 等，*Psychiatry Research*，2026-12-28 在线发表，12-31 入库。\n**研究设计**　回顾性分析91名接受15天TMS治疗的强迫症患者。通过源空间加权相位滞后指数（wPLI）构建多频段功能连接网络，使用支持向量机分类。\n**关键结果**　治疗响应者基线额顶网络（FPN）与背侧注意网络（DAN）之间的θ频段连接较低，该连接强度与症状改善程度负相关。\n**预测表现**　θ频段连接模型表现最好，但AUC仅为0.66。\n**对 TLS 的启示**　可以将刺激前FPN–DAN的θ连接作为候选状态指标，检验其能否解释光刺激后注意表现的个体差异。\n**证据边界**　仅核实摘要。响应者基线焦虑和抑郁程度也较低，存在混杂可能，当前预测能力有限。\n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43258421/)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.64898/2026.12.28.26371627",
+    "title": "丘脑靶向时间干涉刺激增强额叶 γ 活动，并与再认记忆相关",
+    "topic": "经颅电刺激",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371627v1",
+    "texts": [
+      "**英文标题**  \nThalamus-targeted temporal interference stimulation during wake elicits frontal gamma increases that track recognition memory performance in humans\n**来源与日期**　Bruno 等，medRxiv，2026-12-30，预印本。\n**研究设计**　18名健康成人，盲法交叉设计。采用15 kHz量级载波，比较50 Hz差频时间干涉刺激与无差频载波对照，同步记录256通道EEG。\n**关键结果**　刺激后额叶γ功率的两条件直接比较显著（p=0.011），刺激期间的两条件比较未达到显著水平（p=0.084）。\n**行为发现**　再认记忆的反应标准发生变化（p=0.0027），额叶γ增强幅度较大的参与者表现出更明显的辨别能力改善（p=0.0036）。\n**证据边界**　未经同行评审，小样本。头皮EEG变化不能单独证明丘脑受到直接刺激，还需关注高频刺激伪迹及50 Hz工频干扰。\n原文：[medRxiv原文](https://www.medrxiv.org/content/10.64898/2026.12.28.26371627v1)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.1016/j.neuroimage.2026.122421",
+    "title": "仅80秒前额叶超声刺激，观察到远端运动皮层兴奋性变化",
+    "topic": "经颅超声",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258645/",
+    "texts": [
+      "**英文标题**  \nEffects of left dorsolateral prefrontal cortex theta burst transcranial ultrasound stimulation on cortical interactions and working memory\n**来源与日期**　Wang 等，*NeuroImage*，2026-12-30 在线发表。\n**研究设计**　20名健康受试者，平衡顺序交叉设计，比较80秒真实与假theta-burst经颅超声刺激，靶向左侧DLPFC，两次访视至少间隔一周。\n**关键结果**　左侧M1的运动诱发电位振幅增加，右侧M1未出现相同变化。左侧DLPFC到右侧M1的跨半球抑制减弱。\n**行为发现**　探索性分析发现3-back正确率提高，并与刺激后的跨半球皮层相互作用呈正相关。\n**对 TLS 的启示**　前额叶光刺激可以结合远端运动皮层、对侧半球及网络连接指标，检验刺激效应是否超出光照覆盖区域。\n**证据边界**　仅核实摘要。工作记忆结果属于探索性发现，尚需独立样本验证。\n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43258645/)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.1080/02699052.2026.2785414",
+    "title": "脑外伤患者接受认知训练时，增加tDCS未产生显著额外获益",
+    "topic": "经颅电刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262139/",
+    "texts": [
+      "**英文标题**  \nEffect of cognitive training during transcranial direct current stimulation on memory in patients with traumatic brain injury\n**来源与日期**　Paglioni 等，*Brain Injury*，2026-12-31 在线发表，2027-01-01 入库。\n**研究设计**　36名中重度脑外伤患者随机分为左侧DLPFC、双侧颞叶及假刺激三组，每组12人，32人完成研究。所有组同时接受认知训练。\n**刺激方案**　真实刺激2 mA、20分钟，共10次，评估干预后及3个月随访结果。\n**关键结果**　线性混合效应模型未发现显著组别与时间交互作用，记忆p=0.221，执行功能p=0.960，注意p=0.603。\n**对 TLS 的启示**　光刺激联合训练研究应将组别与时间交互作用作为重要检验，避免仅依据真实刺激组自身前后改善判断疗效。\n**证据边界**　仅核实摘要。样本较小，未检出显著差异不能证明不同刺激方案完全等效。\n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43262139/)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.1016/j.cortex.2026.12.008",
+    "title": "不同脑网络节点对同一复杂行为的贡献可以分离",
+    "topic": "经颅磁刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258321/",
+    "texts": [
+      "**英文标题**  \nProbing the handwriting network with transcranial magnetic stimulation\n**来源与日期**　Guidali 等，*Cortex*，2026-12-21 在线发表，12-31 延迟入库。\n**研究设计**　25名健康受试者，分别接受左侧额中回、左侧顶上小叶和右侧小脑的1 Hz离线rTMS，比较文字抄写、图形临摹及签名表现。\n**关键结果**　小脑刺激提高视觉引导复制任务的运动速度，顶上小叶刺激缩短图形轨迹，额中回刺激使签名动作变慢、轨迹缩短。\n**为什么值得关注**　相同刺激频率作用于不同网络节点，可以影响同一行为中的不同组成部分。\n**对 TLS 的启示**　多靶点光刺激研究可建立脑区与行为成分的预设对应关系，分别分析速度、准确率、空间加工和注意转换。\n**证据边界**　仅核实摘要。部分行为指标没有显著变化，不能将局部任务效应扩大为整体能力改善。\n原文：[PubMed](https://pubmed.ncbi.nlm.nih.gov/43258321/)"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "identity": "doi:10.64898/2026.12.20.775600",
     "title": "个体头模里，体积与皮层表面的电场指标有何不同？",

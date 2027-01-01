@@ -1,0 +1,18 @@
+---
+title: "呼吸会让不同脑区看起来更同步吗？"
+date: 2027-01-01
+doi: "10.1016/j.neuroimage.2006.02.048"
+categories: [fMRI 脑网络]
+---
+
+**英文题名**　Separating respiratory-variation-related fluctuations from neuronal-activity-related fluctuations in fMRI.
+
+**阅读范围**　正式版论文的摘要、方法和部分结果，重点为第 1540 页对应图 5 的结果段，未核到图 5 原图。首发 2006-04-24。PMID 16632379。
+
+10 名健康志愿者接受静息态和词汇判断任务 fMRI 检查。第 1540 页报告，校正心跳和呼吸周期后，再考虑呼吸深浅和快慢的变化，全脑各体素的平均时间标准差从 1.29% 降至 1.20%。这项研究没有照光。可以借鉴的是同步记录呼吸，检查校正前后连接结果是否稳定。本次读到方法和部分结果段落，数值取自正文。[原刊 DOI](https://doi.org/10.1016/j.neuroimage.2006.02.048) · [PMID 16632379](https://pubmed.ncbi.nlm.nih.gov/16632379/)
+
+## 怎样读这项比较
+
+研究者同步记录呼吸带和脉搏信号。第 1539–1540 页显示，安静休息时呼吸量的慢变化约为 0.03 Hz。全脑各体素时间标准差的平均值从未校正时的 1.41% 降到周期校正后的 1.29%，再加入单位时间呼吸量后降至 1.20%。摘要同时指出，校正后与后扣带相关的静息态区域变化较小。信号波动减小不能说明原有连接都来自呼吸，更不能把 fMRI 的数值当成近红外测量的校正幅度。
+
+[按问题读](../issues/2027-01-01-active-sham-changes.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/birn-2006-respiration-fmri.qmd) · [文献记录](../../library/record.html?id=paper-31b39eda0c1c9502)

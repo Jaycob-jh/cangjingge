@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="heat-sham"></div>
 <section class="topic-bibliography" aria-label="热效应与假刺激相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">84 篇论文</p>
+<p data-topic-count aria-live="polite">87 篇论文</p>
 <div class="topic-papers">
 <article id="paper-2f272cba38b6350400a0" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2026.103282">A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation.</a></h3>
@@ -34,6 +34,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-4e950972d9d83304">查看文献详情</a> · <a href="../notes/posts/li-2026-resting-dose-drift.html">论文笔记</a> · <a href="../library/tpbm/li-2026-resting-dose-drift.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2026-resting-dose-drift">加入对比</a>
 </p>
+</article>
+<article id="paper-3bba058fd11119bee313" class="topic-paper">
+<h3><a href="https://doi.org/10.64898/2026.12.09.772765">EEG temporal persistence and avalanche statistics during meditation: an exploratory sham-controlled photobiomodulation crossover study</a></h3>
+<p>2026 · Zare M; Bastiaens SP; Ziaee S · bioRxiv</p>
+<p class="topic-doi">10.64898/2026.12.09.772765</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-662a7ca5d7306fde">查看文献详情</a> · <a href="../notes/posts/zare-2026-meditation-eeg-sham.html">论文笔记</a> · <a href="../library/tpbm/zare-2026-meditation-eeg.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zare-2026-meditation-eeg">加入对比</a>
+</p>
+<p>预印本。冥想时假刺激设备不发光，脑电事件间隔的持续性也有上升。</p>
 </article>
 <article id="paper-38f36b92726aae751cde" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.neurom.2025.06.003">High-Resolution Computational Modeling of Transcranial Photobiomodulation: Light Propagation and Thermal Effects</a></h3>
@@ -379,6 +388,15 @@
 <a href="../library/record.html?id=paper-bc5dc2bfc1faa338">查看文献详情</a> · <a href="../notes/posts/zhao-2022-scd-sleep.html">论文笔记</a> · <a href="../library/tpbm/zhao-2022-scd-sleep.html">参数与图表</a> · <a href="tpbm-compare.html?selected=zhao-2022-scd-sleep">加入对比</a>
 </p>
 </article>
+<article id="paper-58aad1bda733d84ea343" class="topic-paper">
+<h3><a href="https://doi.org/10.3389/fnins.2022.896502">Enhancement of Frequency-Specific Hemodynamic Power and Functional Connectivity by Transcranial Photobiomodulation in Healthy Humans</a></h3>
+<p>2022 · N. C. D. Truong; X. Wang; H. Wanniarachchi · Front Neurosci</p>
+<p class="topic-doi">10.3389/fnins.2022.896502</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-dce024aedd22a867">查看文献详情</a> · <a href="../notes/posts/truong-2022-fnirs-frequency-contrasts.html">论文笔记</a> · <a href="../library/tpbm/truong-2022.html">参数与图表</a> · <a href="tpbm-compare.html?selected=truong-2022">加入对比</a>
+</p>
+<p>对照档位设为 0.1 W，黑盖挡光。与 Urquhart 2020 共用数据，两文的对照描述不同。</p>
+</article>
 <article id="paper-5943180d4325d0e8e5df" class="topic-paper">
 <h3><a href="https://doi.org/10.1088/1741-2552/ac9ede">Neuromodulation of brain power topography and network topology by prefrontal transcranial photobiomodulation</a></h3>
 <p>2022 · S. Shahdadian; X. Wang; H. Wanniarachchi · J Neural Eng</p>
@@ -486,6 +504,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-b82d813cb9901233">查看文献详情</a> · <a href="../notes/posts/tsai-2020-acute-seizure.html">论文笔记</a> · <a href="../library/tpbm/tsai-2020-acute-seizure.html">参数与图表</a> · <a href="tpbm-compare.html?selected=tsai-2020-acute-seizure">加入对比</a>
 </p>
+</article>
+<article id="paper-5a00d08f3a7679a0c8eb" class="topic-paper">
+<h3><a href="https://doi.org/10.1364/boe.402047">Transcranial photobiomodulation-induced changes in human brain functional connectivity and network metrics mapped by whole-head functional near-infrared spectroscopy in vivo</a></h3>
+<p>2020 · E. L. Urquhart; H. Wanniarachchi; X. Wang · Biomed Opt Express</p>
+<p class="topic-doi">10.1364/boe.402047</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-08310122f1797105">查看文献详情</a> · <a href="../notes/posts/urquhart-2020-fnirs-time-windows.html">论文笔记</a> · <a href="../library/tpbm/urquhart-2020-fnirs.html">参数与图表</a> · <a href="tpbm-compare.html?selected=urquhart-2020-fnirs">加入对比</a>
+</p>
+<p>安慰刺激在 3 秒内关闭。图 3 分开比较照光期间和结束后。</p>
 </article>
 <article id="paper-120626f72cffd0c72b7e" class="topic-paper">
 <h3><a href="https://doi.org/10.1016/j.brs.2019.02.009">Photobiomodulation in Parkinson&#x27;s disease: A randomized controlled trial.</a></h3>

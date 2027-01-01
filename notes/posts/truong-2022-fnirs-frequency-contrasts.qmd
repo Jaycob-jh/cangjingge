@@ -1,0 +1,18 @@
+---
+title: "真刺激前后有差异，真、假刺激之间呢？"
+date: 2027-01-01
+doi: "10.3389/fnins.2022.896502"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Enhancement of Frequency-Specific Hemodynamic Power and Functional Connectivity by Transcranial Photobiomodulation in Healthy Humans.
+
+**阅读范围**　期刊正式版全文，引言、§2.1–2.2、§2.4.3、§3.3.1、图 6A/B 及 §4.4.1。首发 2022-06-10。PMID 35757526。
+
+作者重新分析上篇数据，排除 2 人后纳入 17 人。图 6A 显示，在 0.003–0.02 Hz 频段，真刺激后部分通道的相关性高于基线，假刺激下未见显著变化。但第 3.3.1 节报告，在相同时段直接比较真、假刺激，三个频段均未检出显著差异。要判断两种条件的变化幅度是否不同，还得直接检验变化量之差。[正式版全文，图 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC9226485/#F6) · [DOI](https://doi.org/10.3389/fnins.2022.896502)
+
+## 怎样读这项比较
+
+引言明确说明与 Urquhart 2020 共用数据，不能算作独立重复。图 6 的上下两排分别在各自访视内比较时段。真刺激访视中，右额极内部有 10 对通道、右额极与右背外侧前额叶间有 8 对通道在刺激后较基线增强（图 6A 及 §3.3.1，FDR 校正 p < 0.05）。同一时段的真、假刺激比较未达显著，不能把这个检验当作条件与时间的交互检验。两篇论文对设备功率、假刺激和访视间隔的记述不同，分别保留原刊报告。
+
+[按问题读](../issues/2027-01-01-active-sham-changes.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/truong-2022-fnirs-frequency-contrasts.qmd) · [文献记录](../../library/record.html?id=paper-dce024aedd22a867) · [参数卡](../../library/tpbm/truong-2022.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)

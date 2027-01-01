@@ -1,0 +1,18 @@
+---
+title: "照光时和关灯后，结果方向不同"
+date: 2027-01-01
+doi: "10.1364/boe.402047"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Transcranial photobiomodulation-induced changes in human brain functional connectivity and network metrics mapped by whole-head functional near-infrared spectroscopy in vivo.
+
+**阅读范围**　期刊正式版全文，方法 §2.1–2.6、结果 §3.2、图 3A/B、局限 §5。首发 2020-09-22。PMID 33149986。
+
+19 名成人分两次接受右前额 1064 nm 连续光和安慰刺激，研究者用近红外光谱测量脑血氧。图 3 显示，与安慰刺激相比，照光的 8 分钟内有 5 对涉及右前额叶的通道相关性较弱，结束后的 4 分钟内有 12 对较强。两批通道不完全相同。设计实验时要分开分析这两个时段。[正式版全文，图 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC7587286/#g003) · [DOI](https://doi.org/10.1364/boe.402047)
+
+## 怎样读这项比较
+
+两次访视顺序随机。111 通道近红外光谱仪记录氧合血红蛋白变化。研究者用通道间的相关性衡量功能连接，报告涉及右前额叶且通过 FDR 校正的通道对（p < 0.05）。图 3 的五对和十二对分别来自两个时段，不能相减得到“净增加七条”。图 4 的比较限于真刺激访视内部。关灯后只测了 4 分钟，作者在第 5 节讨论了短记录对可靠性的限制。
+
+[按问题读](../issues/2027-01-01-active-sham-changes.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/urquhart-2020-fnirs-time-windows.qmd) · [文献记录](../../library/record.html?id=paper-08310122f1797105) · [参数卡](../../library/tpbm/urquhart-2020-fnirs.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd)

@@ -1,0 +1,19 @@
+---
+title: "照光后脑信号变了，怎么判断有多少变化来自光刺激？"
+date: 2027-01-01
+categories: [脑活动与脑网络]
+---
+
+先算每个人在真刺激和假刺激下各自变了多少，再比较这两个变化量。今天前两篇用的是同一批数据，换一种比较方法，图上的连线就有了不同含义。
+
+1. [照光时和关灯后，结果方向不同](../posts/urquhart-2020-fnirs-time-windows.qmd)
+
+2. [真刺激前后有差异，真、假刺激之间呢？](../posts/truong-2022-fnirs-frequency-contrasts.qmd)
+
+3. [冥想时，灯没亮，脑电也在变](../posts/zare-2026-meditation-eeg-sham.qmd)
+
+4. [呼吸会让不同脑区看起来更同步吗？](../posts/birn-2006-respiration-fmri.qmd)
+
+[对比三篇光刺激论文](../../research/tpbm-compare.html?selected=urquhart-2020-fnirs,truong-2022,zare-2026-meditation-eeg#comparison) · [血氧、脑电与连接](../../research/questions/brain-signals.qmd) · [编辑问题页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2027-01-01-active-sham-changes.qmd)
+
+**实验设计建议**　若主要问题是关灯后连接是否增强，就预先选定一对脑区和等长的前后时间窗，报告「真刺激前后差 − 假刺激前后差」及其置信区间。其他频段和时间窗作为探索性分析，单独做多重比较校正。

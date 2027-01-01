@@ -506,7 +506,10 @@
       "uozumi-2010-local-perfusion",
       "hu-2023-nback",
       "saucedo-2021-age-cco",
-      "cardoso-2022-age-cco"
+      "cardoso-2022-age-cco",
+      "urquhart-2020-fnirs",
+      "zare-2026-meditation-eeg",
+      "rashidi-ranjbar-2026-mci-dmn"
     ],
     "evidence": [
       {
@@ -745,6 +748,31 @@
           "globalmean",
           "mt",
           "interaction"
+        ]
+      },
+      {
+        "study": "urquhart-2020-fnirs",
+        "heading": "分别看照光时和结束后",
+        "text": "图 3 中，照光时有 5 对通道的连接弱于安慰条件，结束后有 12 对强于安慰条件。",
+        "sources": [
+          "fc"
+        ]
+      },
+      {
+        "study": "zare-2026-meditation-eeg",
+        "heading": "比较真、假刺激的变化量",
+        "text": "冥想期间，假刺激下的脑电事件间隔持续性也会上升。16 项真、假刺激差值比较均未通过 Holm 校正。",
+        "sources": [
+          "events"
+        ]
+      },
+      {
+        "study": "rashidi-ranjbar-2026-mci-dmn",
+        "heading": "直接比较两组的前后变化",
+        "text": "默认模式网络连接变化相差 +0.172，静息态分析纳入 9 名真刺激和 10 名假刺激参与者。参数与图表取自预印本 v2。",
+        "sources": [
+          "network",
+          "published"
         ]
       }
     ],

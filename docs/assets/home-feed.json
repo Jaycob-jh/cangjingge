@@ -1,27 +1,27 @@
 {
   "issues": [
     {
+      "title": "照光后脑信号变了，怎么判断有多少变化来自光刺激？",
+      "date": "2027-01-01",
+      "slug": "2027-01-01-active-sham-changes"
+    },
+    {
       "title": "前额叶照光后，一项任务有进步，另一项没显著变化，能说照光只对前者有效吗？",
       "date": "2026-12-31",
       "slug": "2026-12-31-task-specificity"
-    },
-    {
-      "title": "照光后，脑内淀粉样蛋白少了，怎么判断它排得更快？",
-      "date": "2026-12-30",
-      "slug": "2026-12-30-brain-drainage"
     }
   ],
-  "papers": 2775,
-  "studies": 164,
+  "papers": 2777,
+  "studies": 167,
   "parameters": 331,
   "picks": [
     {
-      "date": "2026-12-31",
-      "title": "个体头模里，体积与皮层表面的电场指标有何不同？",
-      "topic": "经颅电刺激",
-      "source": "https://doi.org/10.64898/2026.12.20.775600",
-      "finding": "研究设计与关键结果　研究以 MATLAB 和 SimNIBS 情景模型实现有限元建模、多方案批量仿真及电场度量。",
-      "href": "notes/daily.html?date=2026-12-31#2026-12-31-c469db899a9d78fc"
+      "date": "2027-01-01",
+      "title": "Transcranial photobiomodulation-induced changes in human brain functional connectivity and network metrics mapped by whole-head functional near-infrared spectroscopy in vivo.",
+      "topic": "经颅光刺激",
+      "source": "https://doi.org/10.1364/boe.402047",
+      "finding": "图 3 显示，与安慰刺激相比，照光的 8 分钟内有 5 对涉及右前额叶的通道相关性较弱，结束后的 4 分钟内有 12 对较强。",
+      "href": "notes/daily.html?date=2027-01-01#2027-01-01-08310122f1797105"
     },
     {
       "date": "2026-12-31",

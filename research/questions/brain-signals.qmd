@@ -164,6 +164,24 @@ C3 主动照射与假刺激的敲击数变化不同。这个设计给出即刻�
 
 [研究参数与结果](../../library/tpbm/cardoso-2022-age-cco.qmd) · [Results, General Cytochrome c Oxidase Effects](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#S3.SS1) · [Table 1, mt](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#T1) · [Fig. 4 and Supplementary Table 1, mt](https://pmc.ncbi.nlm.nih.gov/articles/PMC8971717/#F4)
 
+### Urquhart · 2020：分别看照光时和结束后
+
+图 3 中，照光时有 5 对通道的连接弱于安慰条件，结束后有 12 对强于安慰条件。
+
+[研究参数与结果](../../library/tpbm/urquhart-2020-fnirs.qmd) · [§§2.6, 3.2, Fig. 3A–B](https://pmc.ncbi.nlm.nih.gov/articles/PMC7587286/#g003)
+
+### Zare · 2026：比较真、假刺激的变化量
+
+冥想期间，假刺激下的脑电事件间隔持续性也会上升。16 项真、假刺激差值比较均未通过 Holm 校正。
+
+[研究参数与结果](../../library/tpbm/zare-2026-meditation-eeg.qmd) · [§3.1.2, pp. 12–13, Fig. 2A, D](https://www.biorxiv.org/content/10.64898/2026.12.09.772765v1.full.pdf#page=12)
+
+### Rashidi-Ranjbar · 2026：直接比较两组的前后变化
+
+默认模式网络连接变化相差 +0.172，静息态分析纳入 9 名真刺激和 10 名假刺激参与者。参数与图表取自预印本 v2。
+
+[研究参数与结果](../../library/tpbm/rashidi-ranjbar-2026-mci-dmn.qmd) · [medRxiv v2, §2.4.3.1 p. 8, §3.5.1 p. 13, Fig. 5a p. 31](https://www.medrxiv.org/content/10.1101/2025.08.19.25333989v2.full.pdf#page=13) · [Published abstract, PMID 42231857](https://pubmed.ncbi.nlm.nih.gov/42231857/)
+
 ## 做实验时看什么
 
 - 每个结果写明：测什么信号、什么频段、哪个脑区、刺激中还是刺激后。
@@ -206,5 +224,8 @@ C3 主动照射与假刺激的敲击数变化不同。这个设计给出即刻�
 - [Hu · 2023：连续照光后，3-back 表现提高，任务血氧为何下降？](../../library/tpbm/hu-2023-nback.qmd)
 - [Saucedo · 2021：年龄与前额叶代谢、血氧反应的关系](../../library/tpbm/saucedo-2021-age-cco.qmd)
 - [Cardoso · 2022：年轻和老年大鼠的局部氧化酶活性如何随照光变化？](../../library/tpbm/cardoso-2022-age-cco.qmd)
+- [Urquhart · 2020：右前额照光期间和结束后，血氧连接方向不同](../../library/tpbm/urquhart-2020-fnirs.qmd)
+- [Zare · 2026：冥想时脉冲光对脑电事件间隔的影响（预印本）](../../library/tpbm/zare-2026-meditation-eeg.qmd)
+- [Rashidi-Ranjbar · 2026：轻度认知障碍患者的默认模式网络连接变化](../../library/tpbm/rashidi-ranjbar-2026-mci-dmn.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

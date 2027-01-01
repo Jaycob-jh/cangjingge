@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "studies": [
     {
       "id": "tian-2016",
@@ -17386,6 +17386,297 @@
         }
       ],
       "interpretation": "没有同频次重复测试的对照组，无法分离练习效应。"
+    },
+    {
+      "id": "urquhart-2020-fnirs",
+      "short": "Urquhart · 2020",
+      "year": 2020,
+      "title": "Transcranial photobiomodulation-induced changes in human brain functional connectivity and network metrics mapped by whole-head functional near-infrared spectroscopy in vivo.",
+      "title_zh": "右前额照光期间和结束后，血氧连接方向不同",
+      "doi": "10.1364/boe.402047",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7587286/",
+      "journal": "Biomedical Optics Express",
+      "kind": "人体研究",
+      "questions": [
+        "brain-signals"
+      ],
+      "measures": [
+        "111 通道静息态 fNIRS，分析氧合血红蛋白信号的通道间相关"
+      ],
+      "wavelengths": [
+        1064
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊全文，§2.1–2.6、图 3 和 §3.2",
+      "sources": {
+        "sample": {
+          "label": "§2.1, Participants",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7587286/"
+        },
+        "laser": {
+          "label": "§2.2, Fig. 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7587286/#g001"
+        },
+        "fc": {
+          "label": "§§2.6, 3.2, Fig. 3A–B",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7587286/#g003"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "19 名成人，女性 5 人",
+          "source": "sample"
+        },
+        "design": {
+          "value": "随机顺序交叉，两次访视分别接受照光和安慰刺激",
+          "source": "laser"
+        },
+        "wavelength": {
+          "value": "1064 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "连续光",
+          "source": "laser"
+        },
+        "target": {
+          "value": "右前额 Fp2 附近，非接触",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "3.5 W，文中报告 0.25 W/cm²",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "13.6 cm²",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "真刺激 8 min",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "方法未直接列出单次能量密度",
+          "source": "laser"
+        },
+        "control": {
+          "value": "安慰条件下激光开启后 3 s 内关闭",
+          "source": "laser"
+        },
+        "readout": {
+          "value": "111 通道静息态 fNIRS，分析氧合血红蛋白信号的通道间相关",
+          "source": "fc"
+        },
+        "timing": {
+          "value": "闭眼静息，照光前 8 min、照光中 8 min、结束后 4 min",
+          "source": "laser"
+        }
+      },
+      "results": [
+        {
+          "source": "fc",
+          "text": "与安慰刺激相比，照光时有 5 对涉及右前额叶的通道连接较弱，结束后有 12 对较强（FDR 校正 p < 0.05）。"
+        }
+      ],
+      "interpretation": "两时段的通道对不完全相同。Truong 2022 重新分析了这批数据。两文的功率、对照和访视间隔描述不同，本卡按 2020 年方法节记录。"
+    },
+    {
+      "id": "zare-2026-meditation-eeg",
+      "short": "Zare · 2026",
+      "year": 2026,
+      "title": "EEG temporal persistence and avalanche statistics during meditation: an exploratory sham-controlled photobiomodulation crossover study",
+      "title_zh": "冥想时脉冲光对脑电事件间隔的影响（预印本）",
+      "doi": "10.64898/2026.12.09.772765",
+      "fulltext": "https://www.biorxiv.org/content/10.64898/2026.12.09.772765v1.full.pdf",
+      "journal": "bioRxiv",
+      "kind": "人体研究",
+      "questions": [
+        "brain-signals"
+      ],
+      "measures": [
+        "脑电事件间隔的 Hurst 指数，按各自基线校正后比较真、假刺激"
+      ],
+      "wavelengths": [
+        810
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "预印本 v1，§2.1–2.2、§3.1.2 和图 2",
+      "sources": {
+        "sample": {
+          "label": "§2.1, pp. 3–4",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772765v1.full.pdf#page=3"
+        },
+        "laser": {
+          "label": "§2.2, p. 4",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772765v1.full.pdf#page=4"
+        },
+        "events": {
+          "label": "§3.1.2, pp. 12–13, Fig. 2A, D",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772765v1.full.pdf#page=12"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "招募 20 名有冥想经验者，1 人退出，纳入 19 人",
+          "source": "sample"
+        },
+        "design": {
+          "value": "随机双盲交叉，四种脉冲频率及假刺激分次测试，洗脱 1 周",
+          "source": "sample"
+        },
+        "wavelength": {
+          "value": "810 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "脉冲光，占空比 50%。4、10、40、120 Hz 的脉宽分别为 125.0、50.0、12.5、4.2 ms",
+          "source": "laser"
+        },
+        "target": {
+          "value": "头皮 Fpz、F3、F4、CPz、TP7、TP8，另有小脑和鼻内发射器",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "头皮及小脑设定 100、平均 50 mW/cm²。鼻内设定 50、平均 25 mW/cm²",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "未报告各发射器光斑面积",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "冥想期间 20 min",
+          "source": "sample"
+        },
+        "dose": {
+          "value": "头皮及小脑各 60 J/cm²，鼻内 30 J/cm²",
+          "source": "laser"
+        },
+        "control": {
+          "value": "假刺激时 LED 关闭，同样冥想",
+          "source": "laser"
+        },
+        "readout": {
+          "value": "脑电事件间隔的 Hurst 指数，按各自基线校正后比较真、假刺激",
+          "source": "events"
+        },
+        "timing": {
+          "value": "刺激前后各闭眼静息约 5 min",
+          "source": "sample"
+        }
+      },
+      "results": [
+        {
+          "source": "events",
+          "text": "每项配对比较 15–16 人。40 Hz 第 10 分钟的真刺激减假刺激差值为 −0.037（p＝0.039，Holm 校正后 p＝0.628）。16 项刺激期比较均未通过校正。"
+        }
+      ],
+      "interpretation": "预印本未经同行评议。未证实等效。各发射器同时工作，不能单独归因于头皮或鼻内照射。"
+    },
+    {
+      "id": "rashidi-ranjbar-2026-mci-dmn",
+      "short": "Rashidi-Ranjbar · 2026",
+      "year": 2026,
+      "title": "A multimodal evaluation of transcranial photobiomodulation in mild cognitive impairment: Cognitive, metabolic, and neuroimaging outcomes of a pilot randomized controlled trial",
+      "title_zh": "轻度认知障碍患者的默认模式网络连接变化",
+      "doi": "10.1177/13872877261453911",
+      "fulltext": "https://www.medrxiv.org/content/10.1101/2025.08.19.25333989v2.full.pdf",
+      "journal": "Journal of Alzheimer’s Disease",
+      "kind": "患者",
+      "questions": [
+        "brain-signals"
+      ],
+      "measures": [
+        "静息态 fMRI，真刺激 9 人，假刺激 10 人"
+      ],
+      "wavelengths": [
+        810
+      ],
+      "mode_filter": "脉冲光",
+      "reading": "正式版摘要，设备、出勤和图 5a 取自 medRxiv v2 全文",
+      "sources": {
+        "sample": {
+          "label": "medRxiv v2, §§2.2–2.3, p. 5",
+          "url": "https://www.medrxiv.org/content/10.1101/2025.08.19.25333989v2.full.pdf#page=5"
+        },
+        "laser": {
+          "label": "medRxiv v2, §2.3, pp. 5–6, Fig. 2",
+          "url": "https://www.medrxiv.org/content/10.1101/2025.08.19.25333989v2.full.pdf#page=5"
+        },
+        "visit": {
+          "label": "medRxiv v2, §3.2, p. 12",
+          "url": "https://www.medrxiv.org/content/10.1101/2025.08.19.25333989v2.full.pdf#page=12"
+        },
+        "network": {
+          "label": "medRxiv v2, §2.4.3.1 p. 8, §3.5.1 p. 13, Fig. 5a p. 31",
+          "url": "https://www.medrxiv.org/content/10.1101/2025.08.19.25333989v2.full.pdf#page=13"
+        },
+        "published": {
+          "label": "Published abstract, PMID 42231857",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42231857/"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "20 名轻度认知障碍患者，真、假刺激各 10 人",
+          "source": "sample"
+        },
+        "design": {
+          "value": "单盲随机平行对照，参与者设盲，评估协调员知晓分组",
+          "source": "sample"
+        },
+        "wavelength": {
+          "value": "810 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "40 Hz 脉冲，50% 占空比",
+          "source": "laser"
+        },
+        "target": {
+          "value": "额部、头顶、双侧颞顶及鼻内，共 5 个发射器",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "头皮 75–100 mW/cm²，鼻内 25 mW/cm²",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "未列各发射器面积",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "计划每次 20 min，每周 6 次，共 6 周，方案列明 36 次",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "估计每次头皮 45–60 J/cm²，鼻内约 15 J/cm²",
+          "source": "laser"
+        },
+        "control": {
+          "value": "假刺激设备外观相同，短暂发光后关闭",
+          "source": "laser"
+        },
+        "readout": {
+          "value": "静息态 fMRI，真刺激 9 人，假刺激 10 人",
+          "source": "network"
+        },
+        "timing": {
+          "value": "平均完成次数为真刺激 34.9 ± 2.0、假刺激 33.9 ± 2.9，不能当作个人出勤",
+          "source": "visit"
+        }
+      },
+      "results": [
+        {
+          "source": "network",
+          "text": "预印本 v2 图 5a 及结果段报告默认模式网络内连接变化，真刺激 +0.077、假刺激 −0.095，差值 +0.172（95% CI 0.041–0.303）。"
+        },
+        {
+          "source": "published",
+          "text": "正式版摘要报告默认模式网络连接的组间差异 p＝0.014，d＝1.25。"
+        }
+      ],
+      "interpretation": "预印本第 11 页说明未做多重比较校正。尚未核对正式版全文。不能由两组均值推断个体记忆变化与连接变化相关。"
     }
   ],
   "question_titles": {
