@@ -31,5 +31,7 @@
       root.querySelector('[data-topic-empty]').hidden=count>0;
     };
     input.addEventListener('input',update);
+    // A slow script can arrive after the reader has already pasted a DOI.
+    if(input.value.trim()) update();
   });
 })();
