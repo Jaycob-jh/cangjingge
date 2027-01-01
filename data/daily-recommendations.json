@@ -1,6 +1,66 @@
 [
   {
     "date": "2027-01-01",
+    "identity": "doi:10.1016/j.neuroimage.2026.122423",
+    "title": "联合光电刺激与单独照光：怎样判断额外收益？",
+    "topic": "经颅光刺激",
+    "url": "https://doi.org/10.1016/j.neuroimage.2026.122423",
+    "texts": [
+      "**原刊题名**　Simultaneous tNIRS-tDCS: Exploratory Analysis of Brain Network Interaction and Cognitive Function\n\n**来源与日期**　Ma 等，NeuroImage，2026-12-31 期刊在线。\n\n**研究设计与关键结果**　100 名健康参与者随机进入联合近红外光与 tDCS、单独 tDCS、单独近红外光及假刺激四组，在双侧角回实施连续 3 天的刺激。3-back 准确率方面联合组较单独电刺激和假刺激更好，但比单独光刺激未达显著；联想记忆准确率在联合组保持且高于其他组，反应时间短于假刺激。暴露于联合刺激后，前额 fNIRS 氧合血红蛋白下降、额叶至枕颞 TMS–EEG 定向连接增强是组内探索性观察，两者的组间比较均未通过校正。\n\n**阅读启发**　如果要测试两种干预相加是否带来收益，四组对照能帮助区分联合效应、单一干预效应与假刺激效应。行为学主要终点和探索性网络指标最好预先分开定义。\n\n**阅读范围**　公开摘要（未补写原文未提供的数值）。\n\n[原始文献](https://doi.org/10.1016/j.neuroimage.2026.122423) · DOI：10.1016/j.neuroimage.2026.122423 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43263394/)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.1002/advs.79126",
+    "title": "配对 TMS 的效果为何依赖通路方向与当前任务？",
+    "topic": "经颅磁刺激",
+    "url": "https://doi.org/10.1002/advs.79126",
+    "texts": [
+      "**原刊题名**　Hebbian Plasticity in the Human Third Visual Pathway is Task-Gated and Expressed as Optimized Neural Processing During Emotion Perception\n\n**来源与日期**　Cataneo 等，Advanced Science，2026-12-31 期刊在线。\n\n**研究设计与关键结果**　利用后部颞上沟至初级、次级视觉皮层（pSTS→V1/V2）的双位点配对 TMS，比较对面孔情绪判断和性别判断的影响。沿反馈通路方向刺激后，情绪判断的知觉敏感性改善，早期 P1 成分增大，面孔相关 N170 成分减小；观察到的改变持续到 80 分钟。换成反向配对或进行性别判断任务时未出现同样的效应。\n\n**阅读启发**　通路配对刺激研究值得同时将方向和任务纳入设计；相关任务可以检验所选通路是否正在参与行为，不必把任意两个相连的靶点视作等效刺激。\n\n**阅读范围**　公开摘要（未补写原文未提供的数值）。\n\n[原始文献](https://doi.org/10.1002/advs.79126) · DOI：10.1002/advs.79126 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43261880/)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.64898/2026.12.29.777093",
+    "title": "纹状体信号与运动学习：分辨个体间差异与个体内改变",
+    "topic": "个体化脑网络",
+    "url": "https://doi.org/10.64898/2026.12.29.777093",
+    "texts": [
+      "**原刊题名**　Individual Differences in Striatal Activity-Motor Performance Relationships across Functional Subregions\n\n**来源与日期**　Baz 等，bioRxiv，2026-12-31 上线，bioRxiv v1 预印本。\n\n**研究设计与关键结果**　39 人接受 7T fMRI（TR 300 ms）并进行运动序列学习，数据用 NORDIC 去噪且未进行空间平滑。相较未去噪，纹状体 t>2 的激活体素数平均增加至 1.59 倍。探索性右额顶纹状体亚区模型中，综合速度与准确性的表现和活动幅度的关联：个体间 β＝0.486（p＝0.000435）、个体内 β＝0.385（p＝0.000297），斜率差异 p＝0.551。两者均指向活动越强、表现越差。幅度关联主要涉及联合区，而表征模式关联还涉及感觉运动区。\n\n**阅读启发**　个体脑图谱研究可同时报告固定靶区的反应幅度、去噪后显著体素数及跨次定位可靠性。个体间和个体内统计模型回答不同问题，建议分别检验。\n\n**阅读范围**　公开预印本正文图 1–5。\n\n[原始文献](https://doi.org/10.64898/2026.12.29.777093) · DOI：10.64898/2026.12.29.777093 · [bioRxiv 摘要记录](https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.29.777093)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.64898/2026.12.29.777378",
+    "title": "从一个病灶推算整脑断连：哪些症状会一起出现？",
+    "topic": "临床脑影像",
+    "url": "https://doi.org/10.64898/2026.12.29.777378",
+    "texts": [
+      "**原刊题名**　Multidimensional behavioral profiles converge across structural and functional network patterns in patients with focal brain lesions\n\n**来源与日期**　Jiao 等，bioRxiv，2026-12-31 上线，bioRxiv v1 预印本。\n\n**研究设计与关键结果**　160 名局灶病灶患者完成 23 项行为量表指标。研究以健康人常模推算结构和功能断连，调整病灶体积并实施正则化典型相关。联合模型识别躯体／认知问题与社会行为失调两类症状组合；重复留出检验平均 r＝0.282、0.120（置换 p＝0.003、0.040）。同一登记库另 78 人沿用模型，不重新拟合，依据已回答项目估算行为分数（r＝0.265、0.191，p＝0.012、0.048）。病灶位置特征本身未识别显著维度。\n\n**阅读启发**　若研究病灶断连与症状，先明确使用的是患者真实影像还是常模推算的断连；用额外样本检验固定权重，并报告病灶位置特征和网络特征的关联表现。\n\n**阅读范围**　公开预印本正文图 2–5、方法 6／12 及补图 S6。\n\n[原始文献](https://doi.org/10.64898/2026.12.29.777378) · DOI：10.64898/2026.12.29.777378 · [bioRxiv 摘要记录](https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.29.777378)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.1016/j.ajp.2026.105256",
+    "title": "抑郁症白质功能与微结构异常是否位于相同纤维束区段？",
+    "topic": "白质功能",
+    "url": "https://doi.org/10.1016/j.ajp.2026.105256",
+    "texts": [
+      "**原刊题名**　Distinct spatial patterns and overlapping transcriptomic signatures of white matter microstructural and functional alterations in major depressive disorder\n\n**来源与日期**　Chen 等，Asian Journal of Psychiatry，2026-12-28 期刊在线，近期补选。\n\n**研究设计与关键结果**　发现队列含 144 例抑郁症与 138 名对照，验证队列另有 48 例患者及 50 名对照。研究沿纤维束比较 FA 与低频振幅 ALFF：前者降低集中于联合纤维局部区段，ALFF 的降低则涉及多个纤维束中段或末端。两类异常的空间模式无显著相关，常模转录组关联有重叠。\n\n**阅读启发**　建议沿束分段并列分析结构指标与功能指标，以独立样本检验空间分布。常模转录图谱提供的是空间关联线索，而非患者个体的分子检测。\n\n**阅读范围**　公开摘要（未补写原文未提供的数值）。\n\n[原始文献](https://doi.org/10.1016/j.ajp.2026.105256) · DOI：10.1016/j.ajp.2026.105256 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43253623/)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "identity": "doi:10.1016/j.actpsy.2026.108459",
+    "title": "发育脑电：周期峰、非周期背景与信号质量分别有什么贡献？",
+    "topic": "研究方法与可重复性",
+    "url": "https://doi.org/10.1016/j.actpsy.2026.108459",
+    "texts": [
+      "**原刊题名**　Periodic-aperiodic separation clarifies age-adjusted cognition and attention associations in developmental EEG\n\n**来源与日期**　Yu 等，Acta Psychologica，2026-12-30 期刊在线。\n\n**研究设计与关键结果**　HBN 中 2,000 名 5.01–21 岁受试者的闭眼脑电经周期／非周期分离后，7 项频谱特征与年龄关联（FDR 校正）。1,677 人中，非周期指数与智商的 β＝0.083（95% CI 0.029–0.138），调整数据质量变为 0.068（0.005–0.131）；相对于已有协变量及 alpha 特征，增量 ΔR²＝0.00621。固定年龄模式在匹配 HBN 样本（1,290 人）的 R²＝0.131，在伊朗队列（98 人）为 0.128，后者区间跨 0。\n\n**阅读启发**　比较各年龄的频谱特征前宜分离周期性节律与非周期背景，同时报告质量控制、独立样本校准和新指标额外解释的变异。\n\n**阅读范围**　公开摘要（未补写原文未提供的数值）。\n\n[原始文献](https://doi.org/10.1016/j.actpsy.2026.108459) · DOI：10.1016/j.actpsy.2026.108459 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43258437/)"
+    ]
+  },
+  {
+    "date": "2027-01-01",
     "identity": "doi:10.1364/boe.402047",
     "title": "Transcranial photobiomodulation-induced changes in human brain functional connectivity and network metrics mapped by whole-head functional near-infrared spectroscopy in vivo.",
     "topic": "经颅光刺激",

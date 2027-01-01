@@ -11,6 +11,49 @@
   ],
   "entries": [
     {
+      "id": "10.1016/j.neuroimage.2026.122423",
+      "date": "2027-01-01",
+      "title": "双侧角回光电联合刺激：对照单一干预",
+      "titleOriginal": "Simultaneous tNIRS-tDCS: Exploratory Analysis of Brain Network Interaction and Cognitive Function",
+      "topics": [
+        "tpbm",
+        "translation"
+      ],
+      "kind": "方向相关 · 人体随机干预",
+      "pis": [],
+      "summary": "Ma 等，12 月 31 日 NeuroImage 在线。100 人分为联合、单独电、单独光及假刺激四组，持续 3 天；联合组 3-back 准确率优于单独电与假刺激，但比单独光未达显著。光电联合设计应保留两种单模态和假刺激，网络探索指标组间未通过校正。",
+      "url": "https://doi.org/10.1016/j.neuroimage.2026.122423"
+    },
+    {
+      "id": "10.1002/advs.79126",
+      "date": "2027-01-01",
+      "title": "配对 TMS 的通路方向与任务依赖性",
+      "titleOriginal": "Hebbian Plasticity in the Human Third Visual Pathway is Task-Gated and Expressed as Optimized Neural Processing During Emotion Perception",
+      "topics": [
+        "translation"
+      ],
+      "kind": "方向相关 · 人体神经调控研究",
+      "pis": [],
+      "summary": "Cataneo 等，12 月 31 日 Advanced Science 在线。pSTS→V1/V2 反馈方向的配对刺激改善面孔情绪识别、增大 P1 并减小 N170，观察至 80 分钟；反向刺激或性别识别任务无同样效应。",
+      "url": "https://doi.org/10.1002/advs.79126"
+    },
+    {
+      "id": "10.64898/2026.12.05.26369693",
+      "date": "2027-01-01",
+      "title": "低强度聚焦超声与 SCAN 疼痛网络",
+      "titleOriginal": "Non-invasive ultrasound modulation of the somato-cognitive action network reduces chronic pain",
+      "topics": [
+        "translation"
+      ],
+      "kind": "关注 PI 合作论文 · 旧作新收录",
+      "pis": [
+        "Evan Gordon",
+        "Nico Dosenbach"
+      ],
+      "summary": "Attalla 等，2026 年 12 月 5 日 medRxiv 预印本，12 月 31 日 PubMed 新收录。29 名受试者接受基于精准功能定位的低强度聚焦超声，丘脑中央中核（CM）与腹后外侧核（VPL）靶向比较中，CM 组疼痛降低更快、幅度更大，报告疼痛缓解持续至 4 天；功能定位与干预后的网络变化相关。此条为既有预印本新索引，不是新疗效结果。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259836/"
+    },
+    {
       "id": "10.64898/2026.12.20.775600",
       "date": "2026-12-31",
       "title": "个体化电场建模：体积和皮层表面应分别报告",

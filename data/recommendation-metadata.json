@@ -1,4 +1,32 @@
 {
+  "doi:10.1016/j.neuroimage.2026.122423": {
+    "doi": "10.1016/j.neuroimage.2026.122423",
+    "title_en": "Simultaneous tNIRS-tDCS: Exploratory Analysis of Brain Network Interaction and Cognitive Function",
+    "pmid": "43263394"
+  },
+  "doi:10.1002/advs.79126": {
+    "doi": "10.1002/advs.79126",
+    "title_en": "Hebbian Plasticity in the Human Third Visual Pathway is Task-Gated and Expressed as Optimized Neural Processing During Emotion Perception",
+    "pmid": "43261880"
+  },
+  "doi:10.64898/2026.12.29.777093": {
+    "doi": "10.64898/2026.12.29.777093",
+    "title_en": "Individual Differences in Striatal Activity-Motor Performance Relationships across Functional Subregions"
+  },
+  "doi:10.64898/2026.12.29.777378": {
+    "doi": "10.64898/2026.12.29.777378",
+    "title_en": "Multidimensional behavioral profiles converge across structural and functional network patterns in patients with focal brain lesions"
+  },
+  "doi:10.1016/j.ajp.2026.105256": {
+    "doi": "10.1016/j.ajp.2026.105256",
+    "title_en": "Distinct spatial patterns and overlapping transcriptomic signatures of white matter microstructural and functional alterations in major depressive disorder",
+    "pmid": "43253623"
+  },
+  "doi:10.1016/j.actpsy.2026.108459": {
+    "doi": "10.1016/j.actpsy.2026.108459",
+    "title_en": "Periodic-aperiodic separation clarifies age-adjusted cognition and attention associations in developmental EEG",
+    "pmid": "43258437"
+  },
   "doi:10.64898/2026.12.20.775600": {
     "doi": "10.64898/2026.12.20.775600",
     "title_en": "An integrated MATLAB pipeline for standardized tDCS E-field analysis: From FEM modeling to volume- and surface-level metrics"
