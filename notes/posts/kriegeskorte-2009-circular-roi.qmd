@@ -1,0 +1,18 @@
+---
+title: "选脑区和验证效应要分开"
+date: 2027-01-02
+doi: "10.1038/nn.2303"
+categories: [fMRI 脑网络]
+---
+
+**英文题名**　Circular analysis in systems neuroscience: the dangers of double dipping.
+
+**阅读范围**　PMC 同行评议后作者稿全文，Example 2、图 3a，首发日期据 Nature Neuroscience 正式版。首发 2009-04-26。[PMID 19396166](https://pubmed.ncbi.nlm.nih.gov/19396166/)
+
+在模拟的任务 fMRI 实验里，A 和 B 的真实反应相同。研究者先按 A 与 D 的差异选脑区，再用同一批数据比较 A 和 B。即使选区时已做多重比较校正，100 次模拟仍有 20 次误报差异（单侧 p < 0.05）。做光刺激研究时，可用独立的定位任务先划定脑区。 [作者稿全文，图 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC2841687/#F3) · [DOI](https://doi.org/10.1038/nn.2303)
+
+## 怎样读这项比较
+
+图 3a 模拟了 100 个体素在 A、B 下等强激活的情形。按 A 与 D 的对比选区，A 条件中的随机波动也参与了选区。同一数据再检验 A 与 B，示例出现 p < 0.01，独立数据选区的示例没有这种偏差。正文 Example 2 的 100 次重复中，单侧阈值 0.05 下误报 20 次，阈值 0.01 下误报 9 次。这是特定模拟的结果，不代表一般 fMRI 研究的误报率。
+
+[按问题读](../issues/2027-01-02-regional-cco.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/kriegeskorte-2009-circular-roi.qmd) · [文献记录](../../library/record.html?id=paper-5239dece21d422f4)

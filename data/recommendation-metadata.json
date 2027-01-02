@@ -846,5 +846,19 @@
   "doi:10.1016/j.cortex.2026.12.008": {
     "title_en": "Probing the handwriting network with transcranial magnetic stimulation",
     "pmid": "43258321"
+  },
+  "doi:10.1109/tbme.2026.3770074": {
+    "title_en": "Uncertainty Quantification in Electric Fields Induced by tDCS: Effects of Tissue Conductivity Variation and Inter-Session Variability. ",
+    "pmid": "43265405"
+  },
+  "doi:10.64898/2026.12.19.775483": {
+    "title_en": "Mu-rhythm-dependent rTMS of the motor cortex modulates thermal perception alongside corticospinal excitability"
+  },
+  "doi:10.64898/2026.12.20.775615": {
+    "title_en": "C-fiber heat pain changes EEG responses to transcranial magnetic stimulation differently in the face, hand, and leg motor cortex"
+  },
+  "doi:10.1016/j.actpsy.2026.108431": {
+    "title_en": "Effects of Baduanjin combined with low-frequency rTMS on sleep outcomes and heart rate variability in college students with mild-to-moderate insomnia: A randomized controlled trial",
+    "pmid": "43262825"
   }
 }

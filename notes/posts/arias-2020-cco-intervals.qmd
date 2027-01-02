@@ -1,0 +1,18 @@
+---
+title: "间隔和次数一起变了"
+date: 2027-01-02
+doi: "10.1117/1.nph.7.4.045011"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Differential effects of photobiomodulation interval schedules on brain cytochrome c-oxidase and proto-oncogene expression.
+
+**阅读范围**　期刊正式版全文，方法 §2.1–2.4、结果 §3.1、图 2。首发 2020-12-08。[PMID 33313338](https://pubmed.ncbi.nlm.nih.gov/33313338/)
+
+18 只雄鼠分为关灯对照、连续 7 天每天照 1 次和 30 小时内照 4 次三组。图 2 显示，7 天组海马 CA1 区的 CCO 活性高于另外两组，两项比较均为 p < 0.001。要单独检验照光间隔，需固定总次数和每次剂量。 [正式版全文，图 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#f2) · [DOI](https://doi.org/10.1117/1.nph.7.4.045011)
+
+## 怎样读这项比较
+
+研究者用 670 ± 10 nm LED 照射剃毛后眼耳之间的头顶部正中，末次照光后 90 分钟取材。关灯对照 8 只，长间隔、短间隔各 5 只。图 2 的 CA1 面板给出个体和均值，具体 p 值见 §3.1。§2.4 说明使用 Tukey 两两比较，未说明对全部脑区统一校正。该研究比较的是两套照射安排，不能把组间差异单独归给间隔。
+
+[按问题读](../issues/2027-01-02-regional-cco.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/arias-2020-cco-intervals.qmd) · [文献记录](../../library/record.html?id=paper-3419290b926fa9d8) · [参数卡](../../library/tpbm/arias-2020-cco-intervals.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)

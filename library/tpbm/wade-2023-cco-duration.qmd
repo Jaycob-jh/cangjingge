@@ -1,0 +1,58 @@
+---
+title: "单次照光后，不同时间取材的脑区酶活性"
+toc: true
+css: ../../assets/tpbm-study.css
+---
+
+**Wade · 2023 · 动物研究**
+
+Histochemical mapping of the duration of action of photobiomodulation on cytochrome c oxidase in the rat brain.
+
+*Frontiers in Neuroscience* · [DOI: 10.3389/fnins.2023.1243527](https://doi.org/10.3389/fnins.2023.1243527) · [阅读全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/)
+
+阅读范围：期刊正式版全文，方法 Laser treatment、Statistical analysis，表 2、图 3、讨论局限段。
+
+::: {.tp-study-actions}
+[看主要结果](#结果怎么看){.btn .btn-primary}
+[加入研究对比](../../research/tpbm-compare.html?selected=wade-2023-cco-duration){.btn .btn-outline-secondary}
+:::
+
+## 怎么做
+
+```{=html}
+<dl class="tp-study-fields">
+<div><dt>研究对象</dt><dd>照射与假刺激实验共 36 只雄性 Sprague–Dawley 大鼠<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec3" target="_blank" rel="noopener">Animals and Laser treatment</a></dd></div>
+<div><dt>研究设计</dt><dd>三批动物，每批 3 只假刺激、9 只照光，分时取材<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4" target="_blank" rel="noopener">Laser treatment, Fig. 1</a></dd></div>
+<div><dt>波长</dt><dd>1064 nm<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4" target="_blank" rel="noopener">Laser treatment, Fig. 1</a></dd></div>
+<div><dt>连续光 / 脉冲</dt><dd>连续光<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4" target="_blank" rel="noopener">Laser treatment, Fig. 1</a></dd></div>
+<div><dt>照射位置</dt><dd>头顶耳间线正中单点<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4" target="_blank" rel="noopener">Laser treatment, Fig. 1</a></dd></div>
+<div><dt>辐照度 / 功率</dt><dd>设备输出 3.4 W，头表实测 250 mW/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4" target="_blank" rel="noopener">Laser treatment, Fig. 1</a></dd></div>
+<div><dt>光斑</dt><dd>1 cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4" target="_blank" rel="noopener">Laser treatment, Fig. 1</a></dd></div>
+<div><dt>照射时间与疗程</dt><dd>单次照射 50 s，固定 1 min<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4" target="_blank" rel="noopener">Laser treatment, Fig. 1</a></dd></div>
+<div><dt>剂量</dt><dd>12.5 J/cm²<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4" target="_blank" rel="noopener">Laser treatment, Fig. 1</a></dd></div>
+<div><dt>对照怎么做</dt><dd>同样固定 1 min，不照光，次日取材<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4" target="_blank" rel="noopener">Laser treatment, Fig. 1</a></dd></div>
+<div><dt>观察指标</dt><dd>28 个脑区的 CCO 活性<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#tab2" target="_blank" rel="noopener">Regional CCO, Table 2</a></dd></div>
+<div><dt>测量时间</dt><dd>照光后 1 天、2 周或 4 周，分别取材<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4" target="_blank" rel="noopener">Laser treatment, Fig. 1</a></dd></div>
+</dl>
+```
+
+## 结果怎么看
+
+- 下边缘皮层，假刺激、1 天、2 周、4 周的均值 ± 标准误分别为 127 ± 8.90、138 ± 7.50、151 ± 4.58、151 ± 8.69 μmol/min/g 湿组织，分别纳入 9、9、9、8 只。（[Regional CCO, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#tab2)）
+- 以全脑均值为协变量，1 天和 2 周组分别高于假刺激组（p = 0.040、0.023），4 周组未达显著。（[Regional ANCOVA, Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec10)）
+- 4 周组因组织受损排除 1 只。作者未做多重比较校正。（[Discussion, limitations](https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec14)）
+
+## 对实验设计有什么用
+
+不同时间点使用不同动物，缺少同期假刺激。无法判断第 4 周效应是否减弱。
+
+## 接着读
+
+- [单次与重复照射，哪些变化能持续？](../../research/questions/repeated-clinical.qmd)
+
+```{=html}
+<div id="study-reading-links" data-study="wade-2023-cco-duration"></div>
+<script type="module" src="../../assets/reading-links.js"></script>
+```
+
+[修改这篇研究的整理](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-studies.json)

@@ -22085,7 +22085,8 @@
           "source_review_required": false,
           "course_plan_id": "nocfo2022-male-active"
         }
-      ]
+      ],
+      "study_id": "gutierrez-menendez-2022-cco-controls"
     },
     {
       "id": "nocfo2022-male-off",
@@ -22174,7 +22175,8 @@
           "source_review_required": false,
           "course_plan_id": "nocfo2022-male-off"
         }
-      ]
+      ],
+      "study_id": "gutierrez-menendez-2022-cco-controls"
     },
     {
       "id": "nocfo2022-female-active",
@@ -22285,7 +22287,8 @@
           "source_review_required": false,
           "course_plan_id": "nocfo2022-female-active"
         }
-      ]
+      ],
+      "study_id": "gutierrez-menendez-2022-cco-controls"
     },
     {
       "id": "nocfo2022-female-off",
@@ -22374,7 +22377,8 @@
           "source_review_required": false,
           "course_plan_id": "nocfo2022-female-off"
         }
-      ]
+      ],
+      "study_id": "gutierrez-menendez-2022-cco-controls"
     },
     {
       "id": "chronic2022-young",
@@ -26492,8 +26496,53 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "interval2020-long"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "where": "§2.2 Photobiomodulation Therapy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.2",
+          "source_note": "原文为 670 ± 10 nm，记录中心波长。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "interval2020-long"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "50",
+          "where": "§2.2 Photobiomodulation Therapy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.2",
+          "source_note": "设备报告值，不推算脑内剂量。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "interval2020-long"
+        },
+        {
+          "field": "Power_mW",
+          "value": "1073",
+          "where": "§2.2 Photobiomodulation Therapy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.2",
+          "source_note": "LED 阵列设备输出，不按遮挡面积反推。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "interval2020-long"
+        },
+        {
+          "field": "Fluence_J_cm2",
+          "value": "9",
+          "where": "§2.2 Photobiomodulation Therapy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.2",
+          "source_note": "长间隔照射按 3 min 的设备读数，未套用到短间隔组。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "interval2020-long"
         }
-      ]
+      ],
+      "study_id": "arias-2020-cco-intervals"
     },
     {
       "id": "interval2020-short",
@@ -26581,8 +26630,42 @@
           "pending": false,
           "source_review_required": false,
           "course_plan_id": "interval2020-short"
+        },
+        {
+          "field": "Wavelength_nm",
+          "value": "670",
+          "where": "§2.2 Photobiomodulation Therapy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.2",
+          "source_note": "原文为 670 ± 10 nm，记录中心波长。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "interval2020-short"
+        },
+        {
+          "field": "Irradiance_mW_cm2",
+          "value": "50",
+          "where": "§2.2 Photobiomodulation Therapy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.2",
+          "source_note": "设备报告值，不推算脑内剂量。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "interval2020-short"
+        },
+        {
+          "field": "Power_mW",
+          "value": "1073",
+          "where": "§2.2 Photobiomodulation Therapy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.2",
+          "source_note": "LED 阵列设备输出，不按遮挡面积反推。",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "interval2020-short"
         }
-      ]
+      ],
+      "study_id": "arias-2020-cco-intervals"
     },
     {
       "id": "mptp2019-pbm",
@@ -86702,6 +86785,63 @@
           "course_plan_id": "garcia-castro-2026-age-18-sham-done"
         }
       ]
+    },
+    {
+      "id": "interval2020-off",
+      "paper_id": "33313338",
+      "doi": "10.1117/1.nph.7.4.045011",
+      "title": "Differential effects of photobiomodulation interval schedules on brain cytochrome c-oxidase and proto-oncogene expression.",
+      "author": "Arias",
+      "year": "2020",
+      "label": "关灯对照 · 未指定间隔",
+      "emission": "none",
+      "entries": [
+        {
+          "field": "Subject_Type",
+          "value": "Animal",
+          "where": "§2.1 Subjects, §2.2 Photobiomodulation Therapy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "interval2020-off"
+        },
+        {
+          "field": "Intervention_Arm",
+          "value": "Sham",
+          "where": "§2.1 Subjects, §2.2 Photobiomodulation Therapy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "interval2020-off"
+        },
+        {
+          "field": "Session_Count_Basis",
+          "value": "Planned",
+          "where": "§2.1 Subjects, §2.2 Photobiomodulation Therapy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "interval2020-off"
+        },
+        {
+          "field": "Protocol_Note",
+          "value": "8 只雄鼠，设备关闭。未指明对应哪种时间表，不填照射次数。",
+          "where": "§2.1 Subjects, §2.2 Photobiomodulation Therapy",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.1",
+          "source_note": "",
+          "kind": "Direct",
+          "pending": false,
+          "source_review_required": false,
+          "course_plan_id": "interval2020-off"
+        }
+      ],
+      "study_id": "arias-2020-cco-intervals"
     }
   ],
   "documents": {

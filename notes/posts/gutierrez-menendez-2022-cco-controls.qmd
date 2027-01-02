@@ -1,0 +1,18 @@
+---
+title: "雌鼠酶活性更高，说明对光更敏感吗？"
+date: 2027-01-02
+doi: "10.3389/fnins.2022.897225"
+categories: [经颅光刺激]
+---
+
+**英文题名**　No Effects of Photobiomodulation on Prefrontal Cortex and Hippocampal Cytochrome C Oxidase Activity and Expression of c-Fos Protein of Young Male and Female Rats.
+
+**阅读范围**　期刊正式版全文，方法 Animals、Photobiomodulation Therapy、统计分析，结果 CCO Activity、图 1A/B。首发 2022-05-06。[PMID 35600629](https://pubmed.ncbi.nlm.nih.gov/35600629/)
+
+61 只幼鼠按性别分到 810 nm 照光、同样操作但关灯、留在笼中三组。图 1 中，海马 CA1 的三组差异在雄鼠和雌鼠中均未达显著（p 分别为 0.123 和 0.864）。雌鼠总体活性更高。要判断雌鼠对光是否更敏感，需检验性别与刺激的交互作用。 [正式版全文，图 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9120528/#F1) · [DOI](https://doi.org/10.3389/fnins.2022.897225)
+
+## 怎样读这项比较
+
+研究者在出生后第 24 至 28 天照射，次日取材。每种性别各有 10 只照光、10 只关灯对照，笼养对照为雄鼠 11 只、雌鼠 10 只。图 1A/B 和结果首段列出各性别内的三组比较。六个脑区均未检出组间差异。双因素分析中只有性别主效应显著，不能把雌雄间的总体水平差异解释为照光敏感性不同。未检出差异也无法证明等效。
+
+[按问题读](../issues/2027-01-02-regional-cco.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/gutierrez-menendez-2022-cco-controls.qmd) · [文献记录](../../library/record.html?id=paper-dcb9874392c16c42) · [参数卡](../../library/tpbm/gutierrez-menendez-2022-cco-controls.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)

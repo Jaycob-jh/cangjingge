@@ -973,5 +973,41 @@
       "zh": "经后龄 36 周时，混合葡萄球菌型与较大的头围标准分相关。总灰质和皮层灰质体积差异均未达显著。",
       "en": "At 36 weeks postmenstrual age, the Staphylococcus-mixed lactotype correlated with higher head circumference z-scores. Total and cortical gray matter volumes did not differ significantly."
     }
+  },
+  "2027-01-02|doi:10.1117/1.nph.7.4.045011": {
+    "section": "question",
+    "scope": "期刊全文",
+    "locator": "期刊正式版全文，方法 §2.1–2.4、结果 §3.1、图 2。"
+  },
+  "2027-01-02|doi:10.3389/fnins.2022.897225": {
+    "section": "question",
+    "scope": "期刊全文",
+    "locator": "期刊正式版全文，方法 Animals、Photobiomodulation Therapy、统计分析，结果 CCO Activity、图 1A/B。"
+  },
+  "2027-01-02|doi:10.3389/fnins.2023.1243527": {
+    "section": "question",
+    "scope": "期刊全文",
+    "locator": "期刊正式版全文，方法 Laser treatment、Statistical analysis，表 2、图 3、讨论局限段。"
+  },
+  "2027-01-02|doi:10.1038/nn.2303": {
+    "section": "question",
+    "scope": "同行评议后作者稿全文",
+    "locator": "PMC 同行评议后作者稿全文，Example 2、图 3a，首发日期据 Nature Neuroscience 正式版。"
+  },
+  "2027-01-02|doi:10.1109/tbme.2026.3770074": {
+    "section": "digest",
+    "scope": "按公开摘要复核"
+  },
+  "2027-01-02|doi:10.64898/2026.12.19.775483": {
+    "section": "digest",
+    "scope": "预印本，按公开摘要复核"
+  },
+  "2027-01-02|doi:10.64898/2026.12.20.775615": {
+    "section": "digest",
+    "scope": "预印本，按公开摘要复核"
+  },
+  "2027-01-02|doi:10.1016/j.actpsy.2026.108431": {
+    "section": "digest",
+    "scope": "摘要阅读"
   }
 }

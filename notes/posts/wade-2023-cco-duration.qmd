@@ -1,0 +1,18 @@
+---
+title: "两周显著，四周就消失了？"
+date: 2027-01-02
+doi: "10.3389/fnins.2023.1243527"
+categories: [经颅光刺激]
+---
+
+**英文题名**　Histochemical mapping of the duration of action of photobiomodulation on cytochrome c oxidase in the rat brain.
+
+**阅读范围**　期刊正式版全文，方法 Laser treatment、Statistical analysis，表 2、图 3、讨论局限段。首发 2023-08-28。[PMID 37700747](https://pubmed.ncbi.nlm.nih.gov/37700747/)
+
+雄鼠接受一次 1064 nm 照射。表 2 中，前额叶下边缘皮层的 CCO 活性在第 2 周和第 4 周均为 151，假刺激组为 127。与假刺激相比，第 2 周差异显著（p = 0.023），第 4 周未达显著。两周与四周用的是不同动物，假刺激组只在第 1 天取材，作者也未做多重比较校正。要判断效应是否减弱，得直接比较两个时间点的效应。 [正式版全文，表 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#tab2) · [DOI](https://doi.org/10.3389/fnins.2023.1243527)
+
+## 怎样读这项比较
+
+表 2 报告均值 ± 标准误，单位为 μmol 氧化的细胞色素 c/min/g 湿组织。假刺激组 127 ± 8.90（9 只），第 1 天 138 ± 7.50（9 只），第 2 周 151 ± 4.58（9 只），第 4 周 151 ± 8.69（8 只）。4 周组因组织损伤排除 1 只。各照射组分别与第 1 天假刺激组比较，协变量为全脑平均活性。第 1 天与第 2 周的 p 值为 0.040、0.023。文中未给出第 2 周与第 4 周的直接检验。全脑均值的四组比较 p = 0.277。
+
+[按问题读](../issues/2027-01-02-regional-cco.qmd) · [编辑笔记](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/posts/wade-2023-cco-duration.qmd) · [文献记录](../../library/record.html?id=paper-44e51f6001c77129) · [参数卡](../../library/tpbm/wade-2023-cco-duration.qmd) · [热效应与假刺激](../../research/topic-heat-sham.qmd) · [剂量与疗程](../../research/topic-dose-course.qmd)

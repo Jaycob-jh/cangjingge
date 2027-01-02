@@ -266,6 +266,24 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 
 [研究参数与结果](../../library/tpbm/barrett-2025-bipolar-practice.qmd) · [Participants, Fig. 1, p. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f1) · [Experimental procedure, Figs. 2A and 3A, pp. 3–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f2) · [Results, Fig. 6A–B, p. 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC11822565/#f6)
 
+### Arias · 2020：间隔和总次数都不同
+
+末次处理后 90 分钟，长间隔组海马 CA1 的酶活性高于短间隔组和关灯组，不能单独归因于间隔。
+
+[研究参数与结果](../../library/tpbm/arias-2020-cco-intervals.qmd) · [§2.2 Photobiomodulation Therapy](https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.2) · [§2.3 Brain Processing](https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.3) · [§3.1, Fig. 2, CA1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#f2)
+
+### Gutiérrez-Menéndez · 2022：五天照射后次日取材
+
+幼鼠在六个脑区均未检出照光、关灯和留笼三组间的酶活性差异。
+
+[研究参数与结果](../../library/tpbm/gutierrez-menendez-2022-cco-controls.qmd) · [Photobiomodulation Therapy](https://pmc.ncbi.nlm.nih.gov/articles/PMC9120528/#S2.SS2) · [Tissue Processing](https://pmc.ncbi.nlm.nih.gov/articles/PMC9120528/#S2.SS3) · [CCO activity, Fig. 1A–B](https://pmc.ncbi.nlm.nih.gov/articles/PMC9120528/#F1)
+
+### Wade · 2023：两周与四周如何比较
+
+下边缘皮层第 2、4 周均值同为 151。各时间点分别与次日假刺激比较，不能据显著性变化断定效应消失。
+
+[研究参数与结果](../../library/tpbm/wade-2023-cco-duration.qmd) · [Laser treatment, Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4) · [Regional CCO, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#tab2) · [Regional ANCOVA, Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec10) · [Discussion, limitations](https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec14)
+
 ## 做实验时看什么
 
 - 把即时反应、疗程末结果和停用后保持分别设定测量时间。
@@ -318,5 +336,8 @@ Results 中 MoCA 从 20 至 26。为综合干预的单病例前后记录，无�
 - [Cardoso · 2022：年轻和老年大鼠的局部氧化酶活性如何随照光变化？](../../library/tpbm/cardoso-2022-age-cco.qmd)
 - [Hosseini · 2025：难治性抑郁患者接受八次前额照射后，评分如何变化？](../../library/tpbm/hosseini-2025-resistant-depression.qmd)
 - [Barrett · 2025：双相障碍缓解期照光六周后的任务表现](../../library/tpbm/barrett-2025-bipolar-practice.qmd)
+- [Arias · 2020：不同照光间隔下，大鼠海马酶活性有何差异？](../../library/tpbm/arias-2020-cco-intervals.qmd)
+- [Gutiérrez-Menéndez · 2022：幼鼠前额叶和海马的酶活性是否随照光改变？](../../library/tpbm/gutierrez-menendez-2022-cco-controls.qmd)
+- [Wade · 2023：单次照光后，不同时间取材的脑区酶活性](../../library/tpbm/wade-2023-cco-duration.qmd)
 
 [修改这页内容](https://github.com/Jaycob-jh/cangjingge/edit/main/data/tpbm-questions.json)

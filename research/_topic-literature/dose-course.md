@@ -8,7 +8,7 @@
 <div id="topic-updates" data-topic-watch="dose-course"></div>
 <section class="topic-bibliography" aria-label="剂量与疗程相关论文">
 <label class="topic-search">查找本专题论文<input type="search" placeholder="题名、作者、年份或 DOI" data-topic-search></label>
-<p data-topic-count aria-live="polite">143 篇论文</p>
+<p data-topic-count aria-live="polite">146 篇论文</p>
 <div class="topic-papers">
 <article id="paper-f3ce418136d52e429bf8" class="topic-paper">
 <h3><a href="https://doi.org/10.1177/13872877261453911">A multimodal evaluation of transcranial photobiomodulation in mild cognitive impairment: Cognitive, metabolic, and neuroimaging outcomes of a pilot randomized controlled trial</a></h3>
@@ -575,6 +575,15 @@
 </p>
 <p>ENLIGHT 人类非视觉光效应实验室研究报告规范清单。</p>
 </article>
+<article id="paper-0872c6473b43d05a6303" class="topic-paper">
+<h3><a href="https://doi.org/10.3389/fnins.2023.1243527">Histochemical mapping of the duration of action of photobiomodulation on cytochrome c oxidase in the rat brain</a></h3>
+<p>2023 · Wade ZS; Barrett DW; Davis RE · Frontiers in neuroscience</p>
+<p class="topic-doi">10.3389/fnins.2023.1243527</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-44e51f6001c77129">查看文献详情</a> · <a href="../notes/posts/wade-2023-cco-duration.html">论文笔记</a> · <a href="../library/tpbm/wade-2023-cco-duration.html">参数与图表</a> · <a href="tpbm-compare.html?selected=wade-2023-cco-duration">加入对比</a>
+</p>
+<p>仅照一次。1 天、2 周和 4 周是不同动物的取材时间。</p>
+</article>
 <article id="paper-91e821e4affeb31120cc" class="topic-paper">
 <h3><a href="https://doi.org/10.1186/s13054-023-04745-7">Modulation of mitochondrial function with near-infrared light reduces brain injury in a translational model of cardiac arrest</a></h3>
 <p>2023 · Joseph M. Wider; Erin Gruley; Paul T. Morse · Critical Care</p>
@@ -700,6 +709,15 @@
 </p>
 <p>45 人闭眼静息交叉实验；功率和网络指标变化分开读，未做认知任务。</p>
 </article>
+<article id="paper-6abe6ae7bdd57f9fe5ec" class="topic-paper">
+<h3><a href="https://doi.org/10.3389/fnins.2022.897225">No Effects of Photobiomodulation on Prefrontal Cortex and Hippocampal Cytochrome C Oxidase Activity and Expression of c-Fos Protein of Young Male and Female Rats</a></h3>
+<p>2022 · Gutiérrez-Menéndez A; Martínez JA; Méndez M · Frontiers in neuroscience</p>
+<p class="topic-doi">10.3389/fnins.2022.897225</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-dcb9874392c16c42">查看文献详情</a> · <a href="../notes/posts/gutierrez-menendez-2022-cco-controls.html">论文笔记</a> · <a href="../library/tpbm/gutierrez-menendez-2022-cco-controls.html">参数与图表</a> · <a href="tpbm-compare.html?selected=gutierrez-menendez-2022-cco-controls">加入对比</a>
+</p>
+<p>先适应 2 天，随后照射 5 天。每天 36 个开关循环，累计点亮 24 分钟。</p>
+</article>
 <article id="paper-3ec07f9a79fd5996ea9b" class="topic-paper">
 <h3><a href="https://doi.org/10.3389/fnins.2022.818005">Photobiomodulation of Cytochrome c Oxidase by Chronic Transcranial Laser in Young and Aged Brains</a></h3>
 <p>2022 · Cardoso FDS; Barrett DW; Wade Z · Frontiers in neuroscience</p>
@@ -798,6 +816,15 @@
 <p class="topic-paper-links">
 <a href="../library/record.html?id=paper-57c8fa595831c3f2">查看文献详情</a> · <a href="../notes/posts/li-2021-underwater.html">论文笔记</a> · <a href="../library/tpbm/li-2021-underwater.html">参数与图表</a> · <a href="tpbm-compare.html?selected=li-2021-underwater">加入对比</a>
 </p>
+</article>
+<article id="paper-b80b03070cc5552ddb8c" class="topic-paper">
+<h3><a href="https://doi.org/10.1117/1.nph.7.4.045011">Differential effects of photobiomodulation interval schedules on brain cytochrome c-oxidase and proto-oncogene expression</a></h3>
+<p>2020 · Arias JL; Mendez M; Martínez JÁ · Neurophotonics</p>
+<p class="topic-doi">10.1117/1.nph.7.4.045011</p>
+<p class="topic-paper-links">
+<a href="../library/record.html?id=paper-3419290b926fa9d8">查看文献详情</a> · <a href="../notes/posts/arias-2020-cco-intervals.html">论文笔记</a> · <a href="../library/tpbm/arias-2020-cco-intervals.html">参数与图表</a> · <a href="tpbm-compare.html?selected=arias-2020-cco-intervals">加入对比</a>
+</p>
+<p>比较 7 天每天一次和 30 小时内 4 次，未固定总次数。</p>
 </article>
 <article id="paper-008aa900dfa94a280c4d" class="topic-paper">
 <h3><a href="https://doi.org/10.1001/jamanetworkopen.2020.17337">Effect of Transcranial Low-Level Light Therapy vs Sham Therapy Among Patients With Moderate Traumatic Brain Injury: A Randomized Clinical Trial</a></h3>

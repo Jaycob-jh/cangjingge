@@ -1,0 +1,19 @@
+---
+title: "照光后测了 28 个脑区，只有几个有差异，能说光对这些脑区特别有效吗？"
+date: 2027-01-02
+categories: [脑活动与脑网络]
+---
+
+还不能。要说某个脑区反应更强，得直接比较不同脑区的刺激效应。今天看三项大鼠研究，指标都是细胞色素 c 氧化酶（CCO）活性。近 30 天未找到紧扣这个问题且未讲过的新研究，第三篇用 2023 年的原始研究补位。
+
+1. [间隔和次数一起变了](../posts/arias-2020-cco-intervals.qmd)
+
+2. [雌鼠酶活性更高，说明对光更敏感吗？](../posts/gutierrez-menendez-2022-cco-controls.qmd)
+
+3. [两周显著，四周就消失了？](../posts/wade-2023-cco-duration.qmd)
+
+4. [选脑区和验证效应要分开](../posts/kriegeskorte-2009-circular-roi.qmd)
+
+[对比三篇光刺激研究](../../research/tpbm-compare.html?selected=arias-2020-cco-intervals,gutierrez-menendez-2022-cco-controls,wade-2023-cco-duration#comparison) · [单次与重复照射](../../research/questions/repeated-clinical.qmd) · [编辑问题页](https://github.com/Jaycob-jh/cangjingge/edit/main/notes/issues/2027-01-02-regional-cco.qmd)
+
+**实验设计建议**　先定一个主要脑区和取材时间，每个时间点都设同期假刺激。要验证脑区差异，直接检验「刺激 × 脑区」交互作用。其余脑区做多重比较校正，探索中发现的候选脑区留给独立样本验证。

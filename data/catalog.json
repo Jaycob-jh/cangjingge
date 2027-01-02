@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "topics": [
     {
       "id": "01",
@@ -86026,6 +86026,30 @@
       ],
       "reading_status": "已编目",
       "url": "https://academic.oup.com/brain/advance-article-abstract/doi/10.1093/brain/awag455/9280464"
+    },
+    {
+      "id": "paper-5239dece21d422f4",
+      "title": "Circular analysis in systems neuroscience: the dangers of double dipping",
+      "authors": [
+        "Kriegeskorte N",
+        "Simmons WK",
+        "Bellgowan PS",
+        "Baker CI"
+      ],
+      "year": 2009,
+      "doi": "10.1038/nn.2303",
+      "pmid": "19396166",
+      "journal": "Nature Neuroscience",
+      "volume": "12",
+      "issue": "5",
+      "pages": "535-540",
+      "type": "journalArticle",
+      "topics": [
+        "01",
+        "01.05"
+      ],
+      "reading_status": "全文已读",
+      "url": "https://doi.org/10.1038/nn.2303"
     }
   ]
 }

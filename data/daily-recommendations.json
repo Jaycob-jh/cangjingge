@@ -1,5 +1,89 @@
 [
   {
+    "identity": "doi:10.1117/1.nph.7.4.045011",
+    "title": "Differential effects of photobiomodulation interval schedules on brain cytochrome c-oxidase and proto-oncogene expression.",
+    "topic": "经颅光刺激",
+    "texts": [
+      "1. **Arias 等，2020｜间隔和次数一起变了**\n18 只雄鼠分为关灯对照、连续 7 天每天照 1 次和 30 小时内照 4 次三组。图 2 显示，7 天组海马 CA1 区的 CCO 活性高于另外两组，两项比较均为 p < 0.001。要单独检验照光间隔，需固定总次数和每次剂量。 [正式版全文，图 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#f2) · [DOI](https://doi.org/10.1117/1.nph.7.4.045011)"
+    ],
+    "url": "https://doi.org/10.1117/1.nph.7.4.045011",
+    "date": "2027-01-02"
+  },
+  {
+    "identity": "doi:10.3389/fnins.2022.897225",
+    "title": "No Effects of Photobiomodulation on Prefrontal Cortex and Hippocampal Cytochrome C Oxidase Activity and Expression of c-Fos Protein of Young Male and Female Rats.",
+    "topic": "经颅光刺激",
+    "texts": [
+      "2. **Gutiérrez-Menéndez 等，2022｜雌鼠酶活性更高，说明对光更敏感吗？**\n61 只幼鼠按性别分到 810 nm 照光、同样操作但关灯、留在笼中三组。图 1 中，海马 CA1 的三组差异在雄鼠和雌鼠中均未达显著（p 分别为 0.123 和 0.864）。雌鼠总体活性更高。要判断雌鼠对光是否更敏感，需检验性别与刺激的交互作用。 [正式版全文，图 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9120528/#F1) · [DOI](https://doi.org/10.3389/fnins.2022.897225)"
+    ],
+    "url": "https://doi.org/10.3389/fnins.2022.897225",
+    "date": "2027-01-02"
+  },
+  {
+    "identity": "doi:10.3389/fnins.2023.1243527",
+    "title": "Histochemical mapping of the duration of action of photobiomodulation on cytochrome c oxidase in the rat brain.",
+    "topic": "经颅光刺激",
+    "texts": [
+      "3. **Wade 等，2023｜两周显著，四周就消失了？**\n雄鼠接受一次 1064 nm 照射。表 2 中，前额叶下边缘皮层的 CCO 活性在第 2 周和第 4 周均为 151，假刺激组为 127。与假刺激相比，第 2 周差异显著（p = 0.023），第 4 周未达显著。两周与四周用的是不同动物，假刺激组只在第 1 天取材，作者也未做多重比较校正。要判断效应是否减弱，得直接比较两个时间点的效应。 [正式版全文，表 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#tab2) · [DOI](https://doi.org/10.3389/fnins.2023.1243527)"
+    ],
+    "url": "https://doi.org/10.3389/fnins.2023.1243527",
+    "date": "2027-01-02"
+  },
+  {
+    "identity": "doi:10.1038/nn.2303",
+    "title": "Circular analysis in systems neuroscience: the dangers of double dipping.",
+    "topic": "fMRI 脑网络",
+    "texts": [
+      "4. **Kriegeskorte 等，2009｜选脑区和验证效应要分开**\n在模拟的任务 fMRI 实验里，A 和 B 的真实反应相同。研究者先按 A 与 D 的差异选脑区，再用同一批数据比较 A 和 B。即使选区时已做多重比较校正，100 次模拟仍有 20 次误报差异（单侧 p < 0.05）。做光刺激研究时，可用独立的定位任务先划定脑区。 [作者稿全文，图 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC2841687/#F3) · [DOI](https://doi.org/10.1038/nn.2303)"
+    ],
+    "url": "https://doi.org/10.1038/nn.2303",
+    "date": "2027-01-02"
+  },
+  {
+    "identity": "doi:10.1109/tbme.2026.3770074",
+    "title": "如何量化组织参数与重复定位误差对脑内电场的影响？",
+    "topic": "经颅电刺激",
+    "texts": [
+      "**英文标题**  \nUncertainty Quantification in Electric Fields Induced by tDCS: Effects of Tissue Conductivity Variation and Inter-Session Variability\n\n**来源与日期**　Xi Wang、X. Jia、L. J. Gomez、A. C. Yucel，*IEEE Transactions on Biomedical Engineering*，2027-01-01 发表，01-02 入库。\n\n**研究设计**　计算建模研究。采用高维模型表示方法（HDMR）构建替代模型，与高斯过程及广义多项式混沌方法比较，并利用Sobol指数分析参数敏感性。\n\n**关键结果**　在3种主要电极配置及另外9种头模型和电极配置组合中，HDMR平均相对误差为2.06%–2.77%。\n\n**重要发现**　组织电导率及电极位置显著影响电场分布，电极朝向影响相对较小，靠近电极的区域更容易受到跨次定位误差影响。",
+      "**证据边界**　研究对象为电场模拟，报告的误差属于替代模型误差，不能直接解释为人体实际剂量误差或光场模拟精度。"
+    ],
+    "url": "https://ieeexplore.ieee.org/document/11873759/",
+    "date": "2027-01-02"
+  },
+  {
+    "identity": "doi:10.64898/2026.12.19.775483",
+    "title": "根据实时 μ 节律波谷触发刺激，增强运动皮层兴奋性",
+    "topic": "经颅磁刺激",
+    "texts": [
+      "**英文标题**  \nMu-rhythm-dependent rTMS of the motor cortex modulates thermal perception alongside corticospinal excitability\n\n**来源与日期**　Chiara Leu 等，bioRxiv，2026-12-22 发布，12-31 延迟入库，预印本。\n\n**研究设计**　11名健康受试者完成两种条件。实时检测感觉运动区μ节律波谷后触发100 Hz三联脉冲，或在随机相位给予相同数量的刺激。\n\n**关键结果**　脑状态依赖性刺激后运动诱发电位增大，干预后40分钟效应最明显，同时热刺激主观强度评分轻度升高。\n\n**重要阴性结果**　接触热诱发电位振幅及是否感到疼痛的二分类判断未出现显著变化。",
+      "**证据边界**　小样本预印本，尚未证明光刺激具有同样的毫秒级相位依赖性。"
+    ],
+    "url": "https://doi.org/10.64898/2026.12.19.775483",
+    "date": "2027-01-02"
+  },
+  {
+    "identity": "doi:10.64898/2026.12.20.775615",
+    "title": "热痛感觉能够改变TMS诱发脑电，不同运动皮层区域反应不同",
+    "topic": "经颅磁刺激",
+    "texts": [
+      "**英文标题**  \nC-fiber heat pain changes EEG responses to transcranial magnetic stimulation differently in the face, hand, and leg motor cortex\n\n**来源与日期**　Negar Namdar 等，bioRxiv，2026-12-22 发布，12-31 延迟入库，预印本。\n\n**研究设计**　14名健康成人，分别刺激左侧运动皮层面部、手部和腿部代表区，同时记录EEG，比较基线与热痛条件。\n\n**关键结果**　面部代表区刺激后的变化集中于N45时间窗，手部和腿部集中于N100时间窗。手部刺激后的β频段试次间相干性在14人中的13人下降。",
+      "**证据边界**　属于痛觉条件下的TMS-EEG研究，不能直接证明常规光刺激产生的轻微温升会引起相同效应。"
+    ],
+    "url": "https://doi.org/10.64898/2026.12.20.775615",
+    "date": "2027-01-02"
+  },
+  {
+    "identity": "doi:10.1016/j.actpsy.2026.108431",
+    "title": "低频rTMS联合八段锦干预失眠，联合优势未通过校正检验",
+    "topic": "经颅磁刺激",
+    "texts": [
+      "**英文标题**  \nEffects of Baduanjin combined with low-frequency rTMS on sleep outcomes and heart rate variability in college students with mild-to-moderate insomnia: A randomized controlled trial\n\n**来源与日期**　Yulei Lu 等，*Acta Psychologica*，2026-12-31 在线发表，2027-01-01 入库。\n\n**研究设计**　随机对照研究，干预8周，在基线、第4周和第8周评估睡眠质量、失眠严重程度、静息心率及心率变异性。摘要未明确样本量。\n\n**关键结果**　PSQI总分存在时间与组别交互作用（F=2.181，p=0.048），但Bonferroni校正后的针对性组间比较未证明联合干预优于单独干预。\n\n**生理结果**　所报告HRV指标均未发现显著时间与组别交互作用。",
+      "**证据边界**　仅核实摘要。该研究没有直接验证皮层–自主神经耦合机制，也未确立联合干预的协同效应。"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262825/",
+    "date": "2027-01-02"
+  },
+  {
     "date": "2027-01-01",
     "identity": "doi:10.1016/j.neuroimage.2026.122423",
     "title": "联合光电刺激与单独照光：怎样判断额外收益？",

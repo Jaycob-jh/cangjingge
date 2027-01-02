@@ -1,36 +1,36 @@
 {
   "issues": [
     {
+      "title": "照光后测了 28 个脑区，只有几个有差异，能说光对这些脑区特别有效吗？",
+      "date": "2027-01-02",
+      "slug": "2027-01-02-regional-cco"
+    },
+    {
       "title": "照光后脑信号变了，怎么判断有多少变化来自光刺激？",
       "date": "2027-01-01",
       "slug": "2027-01-01-active-sham-changes"
-    },
-    {
-      "title": "前额叶照光后，一项任务有进步，另一项没显著变化，能说照光只对前者有效吗？",
-      "date": "2026-12-31",
-      "slug": "2026-12-31-task-specificity"
     }
   ],
-  "papers": 2844,
-  "studies": 169,
+  "papers": 2845,
+  "studies": 172,
   "parameters": 332,
   "picks": [
     {
-      "date": "2027-01-01",
-      "title": "联合光电刺激与单独照光：怎样判断额外收益？",
+      "date": "2027-01-02",
+      "title": "Differential effects of photobiomodulation interval schedules on brain cytochrome c-oxidase and proto-oncogene expression.",
       "topic": "经颅光刺激",
-      "source": "https://doi.org/10.1016/j.neuroimage.2026.122423",
-      "finding": "3-back 准确率方面联合组较单独电刺激和假刺激更好，但比单独光刺激未达显著；联想记忆准确率在联合组保持且高于其他组，反应时间短于假刺激。",
-      "href": "notes/daily.html?date=2027-01-01#2027-01-01-c8d5385a43f25c8d"
+      "source": "https://doi.org/10.1117/1.nph.7.4.045011",
+      "finding": "图 2 显示，7 天组海马 CA1 区的 CCO 活性高于另外两组，两项比较均为 p < 0.001。",
+      "href": "notes/daily.html?date=2027-01-02#2027-01-02-3419290b926fa9d8"
     },
     {
       "date": "2027-01-01",
-      "title": "配对 TMS 的通路方向与任务依赖性",
-      "original": "Hebbian Plasticity in the Human Third Visual Pathway is Task-Gated and Expressed as Optimized Neural Processing During Emotion Perception",
-      "topic": "神经调控",
-      "finding": "Cataneo 等，12 月 31 日 Advanced Science 在线。pSTS→V1/V2 反馈方向的配对刺激改善面孔情绪识别、增大 P1 并减小 N170，观察至 80 分钟；反向刺激或性别识别任务无同样效应。",
-      "source": "https://doi.org/10.1002/advs.79126",
-      "href": "notes/field-updates.html#field-1f2d9cbcaecfda9d"
+      "title": "双侧角回光电联合刺激：对照单一干预",
+      "original": "Simultaneous tNIRS-tDCS: Exploratory Analysis of Brain Network Interaction and Cognitive Function",
+      "topic": "经颅光刺激",
+      "finding": "Ma 等，12 月 31 日 NeuroImage 在线。100 人分为联合、单独电、单独光及假刺激四组，持续 3 天；联合组 3-back 准确率优于单独电与假刺激，但比单独光未达显著。光电联合设计应保留两种单模态和假刺激，网络探索指标组间未通过校正。",
+      "source": "https://doi.org/10.1016/j.neuroimage.2026.122423",
+      "href": "notes/field-updates.html#field-fe2c95153f192189"
     }
   ]
 }

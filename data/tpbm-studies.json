@@ -17893,6 +17893,309 @@
         }
       ],
       "interpretation": "目标象限停留更久并不说明学习速度更快。判断月龄是否改变照光效应，需要直接检验月龄与刺激的交互。"
+    },
+    {
+      "id": "arias-2020-cco-intervals",
+      "short": "Arias · 2020",
+      "year": 2020,
+      "title": "Differential effects of photobiomodulation interval schedules on brain cytochrome c-oxidase and proto-oncogene expression.",
+      "title_zh": "不同照光间隔下，大鼠海马酶活性有何差异？",
+      "doi": "10.1117/1.nph.7.4.045011",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/",
+      "journal": "Neurophotonics",
+      "kind": "动物研究",
+      "questions": [
+        "repeated-clinical"
+      ],
+      "measures": [
+        "海马 CA1 区细胞色素 c 氧化酶活性"
+      ],
+      "wavelengths": [
+        670
+      ],
+      "mode_filter": "未明确",
+      "reading": "期刊正式版全文，方法 §2.1–2.4、结果 §3.1、图 2",
+      "sources": {
+        "sample": {
+          "label": "§2.1 Subjects",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.1"
+        },
+        "laser": {
+          "label": "§2.2 Photobiomodulation Therapy",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.2"
+        },
+        "time": {
+          "label": "§2.3 Brain Processing",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#sec2.3"
+        },
+        "cco": {
+          "label": "§3.1, Fig. 2, CA1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723391/#f2"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "18 只雄性 Wistar 大鼠",
+          "source": "sample"
+        },
+        "design": {
+          "value": "随机分组，长间隔和短间隔各 5 只，关灯对照 8 只",
+          "source": "sample"
+        },
+        "wavelength": {
+          "value": "670 ± 10 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "LED，未说明是否脉冲",
+          "source": "laser"
+        },
+        "target": {
+          "value": "眼耳之间剃毛头顶正中",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "设备输出 1073 mW，辐照度 50 mW/cm²",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "设备直径 5.1 cm，部分遮挡，实际光斑面积未报告",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "长间隔每天 1 次，持续 7 天。短间隔 30 h 内 4 次，3 min 的计时范围不清。",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "文中 3 min 对应 9 J/cm²，短间隔组单次剂量待核",
+          "source": "laser"
+        },
+        "control": {
+          "value": "设备关闭，未区分对应哪组时间表",
+          "source": "laser"
+        },
+        "readout": {
+          "value": "海马 CA1 区细胞色素 c 氧化酶活性",
+          "source": "cco"
+        },
+        "timing": {
+          "value": "末次处理后 90 min 取材",
+          "source": "time"
+        }
+      },
+      "results": [
+        {
+          "source": "cco",
+          "text": "长间隔组 CA1 酶活性高于短间隔组和关灯组，两项比较均 p < 0.001。"
+        }
+      ],
+      "interpretation": "间隔和总次数同时改变，不能单独归因于间隔。"
+    },
+    {
+      "id": "gutierrez-menendez-2022-cco-controls",
+      "short": "Gutiérrez-Menéndez · 2022",
+      "year": 2022,
+      "title": "No Effects of Photobiomodulation on Prefrontal Cortex and Hippocampal Cytochrome C Oxidase Activity and Expression of c-Fos Protein of Young Male and Female Rats.",
+      "title_zh": "幼鼠前额叶和海马的酶活性是否随照光改变？",
+      "doi": "10.3389/fnins.2022.897225",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9120528/",
+      "journal": "Frontiers in Neuroscience",
+      "kind": "动物研究",
+      "questions": [
+        "repeated-clinical"
+      ],
+      "measures": [
+        "前额叶和海马六个区域的 CCO 活性"
+      ],
+      "wavelengths": [
+        810
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊正式版全文，方法 Animals、Photobiomodulation Therapy、统计分析，结果 CCO Activity、图 1A/B",
+      "sources": {
+        "sample": {
+          "label": "Animals",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9120528/#S2.SS1"
+        },
+        "laser": {
+          "label": "Photobiomodulation Therapy",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9120528/#S2.SS2"
+        },
+        "time": {
+          "label": "Tissue Processing",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9120528/#S2.SS3"
+        },
+        "cco": {
+          "label": "CCO activity, Fig. 1A–B",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9120528/#F1"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "61 只 Wistar 幼鼠，雄 31 只、雌 30 只",
+          "source": "sample"
+        },
+        "design": {
+          "value": "按性别随机分组。雌雄各 10 只照光、10 只关灯。",
+          "source": "sample"
+        },
+        "wavelength": {
+          "value": "810 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "连续波激光，分段开关",
+          "source": "laser"
+        },
+        "target": {
+          "value": "剃毛后两眼之间的头前部",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "报告输出 40 mW，辐照度 65.6 W/m²，数值待核",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "0.0495 cm²",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "出生后第 24 至 28 天，每天 36 个循环，每次开 40 s、关 10 s，点亮共 24 min",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "作者报告每天 46.5 J/cm²，与辐照度和时间不一致",
+          "source": "laser"
+        },
+        "control": {
+          "value": "关灯操作对照，另有留笼组雄 11 只、雌 10 只",
+          "source": "sample"
+        },
+        "readout": {
+          "value": "前额叶和海马六个区域的 CCO 活性",
+          "source": "cco"
+        },
+        "timing": {
+          "value": "出生后第 29 天取材",
+          "source": "time"
+        }
+      },
+      "results": [
+        {
+          "source": "cco",
+          "text": "分性别比较三组，六区均未见显著差异。CA1 雄鼠 p = 0.123，雌鼠 p = 0.864。"
+        }
+      ],
+      "interpretation": "性别主效应不能说明照光效果因性别而异。剂量按原文保留，不据此换算。"
+    },
+    {
+      "id": "wade-2023-cco-duration",
+      "short": "Wade · 2023",
+      "year": 2023,
+      "title": "Histochemical mapping of the duration of action of photobiomodulation on cytochrome c oxidase in the rat brain.",
+      "title_zh": "单次照光后，不同时间取材的脑区酶活性",
+      "doi": "10.3389/fnins.2023.1243527",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/",
+      "journal": "Frontiers in Neuroscience",
+      "kind": "动物研究",
+      "questions": [
+        "repeated-clinical"
+      ],
+      "measures": [
+        "28 个脑区的 CCO 活性"
+      ],
+      "wavelengths": [
+        1064
+      ],
+      "mode_filter": "连续光",
+      "reading": "期刊正式版全文，方法 Laser treatment、Statistical analysis，表 2、图 3、讨论局限段",
+      "sources": {
+        "sample": {
+          "label": "Animals and Laser treatment",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec3"
+        },
+        "laser": {
+          "label": "Laser treatment, Fig. 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec4"
+        },
+        "cco": {
+          "label": "Regional CCO, Table 2",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#tab2"
+        },
+        "stats": {
+          "label": "Regional ANCOVA, Fig. 3",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec10"
+        },
+        "limits": {
+          "label": "Discussion, limitations",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493319/#sec14"
+        }
+      },
+      "fields": {
+        "population": {
+          "value": "照射与假刺激实验共 36 只雄性 Sprague–Dawley 大鼠",
+          "source": "sample"
+        },
+        "design": {
+          "value": "三批动物，每批 3 只假刺激、9 只照光，分时取材",
+          "source": "laser"
+        },
+        "wavelength": {
+          "value": "1064 nm",
+          "source": "laser"
+        },
+        "mode": {
+          "value": "连续光",
+          "source": "laser"
+        },
+        "target": {
+          "value": "头顶耳间线正中单点",
+          "source": "laser"
+        },
+        "irradiance": {
+          "value": "设备输出 3.4 W，头表实测 250 mW/cm²",
+          "source": "laser"
+        },
+        "spot": {
+          "value": "1 cm²",
+          "source": "laser"
+        },
+        "duration": {
+          "value": "单次照射 50 s，固定 1 min",
+          "source": "laser"
+        },
+        "dose": {
+          "value": "12.5 J/cm²",
+          "source": "laser"
+        },
+        "control": {
+          "value": "同样固定 1 min，不照光，次日取材",
+          "source": "laser"
+        },
+        "readout": {
+          "value": "28 个脑区的 CCO 活性",
+          "source": "cco"
+        },
+        "timing": {
+          "value": "照光后 1 天、2 周或 4 周，分别取材",
+          "source": "laser"
+        }
+      },
+      "results": [
+        {
+          "source": "cco",
+          "text": "下边缘皮层，假刺激、1 天、2 周、4 周的均值 ± 标准误分别为 127 ± 8.90、138 ± 7.50、151 ± 4.58、151 ± 8.69 μmol/min/g 湿组织，分别纳入 9、9、9、8 只。"
+        },
+        {
+          "source": "stats",
+          "text": "以全脑均值为协变量，1 天和 2 周组分别高于假刺激组（p = 0.040、0.023），4 周组未达显著。"
+        },
+        {
+          "source": "limits",
+          "text": "4 周组因组织受损排除 1 只。作者未做多重比较校正。"
+        }
+      ],
+      "interpretation": "不同时间点使用不同动物，缺少同期假刺激。无法判断第 4 周效应是否减弱。"
     }
   ]
 }

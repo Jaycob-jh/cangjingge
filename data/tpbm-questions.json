@@ -1181,7 +1181,10 @@
       "taylor-2024-concussion",
       "cardoso-2022-age-cco",
       "hosseini-2025-resistant-depression",
-      "barrett-2025-bipolar-practice"
+      "barrett-2025-bipolar-practice",
+      "arias-2020-cco-intervals",
+      "gutierrez-menendez-2022-cco-controls",
+      "wade-2023-cco-duration"
     ],
     "evidence": [
       {
@@ -1561,6 +1564,37 @@
           "sample",
           "laser",
           "nback"
+        ]
+      },
+      {
+        "study": "arias-2020-cco-intervals",
+        "heading": "间隔和总次数都不同",
+        "text": "末次处理后 90 分钟，长间隔组海马 CA1 的酶活性高于短间隔组和关灯组，不能单独归因于间隔。",
+        "sources": [
+          "laser",
+          "time",
+          "cco"
+        ]
+      },
+      {
+        "study": "gutierrez-menendez-2022-cco-controls",
+        "heading": "五天照射后次日取材",
+        "text": "幼鼠在六个脑区均未检出照光、关灯和留笼三组间的酶活性差异。",
+        "sources": [
+          "laser",
+          "time",
+          "cco"
+        ]
+      },
+      {
+        "study": "wade-2023-cco-duration",
+        "heading": "两周与四周如何比较",
+        "text": "下边缘皮层第 2、4 周均值同为 151。各时间点分别与次日假刺激比较，不能据显著性变化断定效应消失。",
+        "sources": [
+          "laser",
+          "cco",
+          "stats",
+          "limits"
         ]
       }
     ],
