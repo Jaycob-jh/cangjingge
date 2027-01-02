@@ -1,5 +1,45 @@
 [
   {
+    "date": "2027-01-02",
+    "identity": "doi:10.1016/j.neuroimage.2026.122425",
+    "title": "左前额叶刺激区域的功能分区：相邻位置连向哪些网络？",
+    "topic": "经颅磁刺激",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265673/",
+    "texts": [
+      "**原刊题名**　Unveiling the Multifaceted Networks of the TMS-Targeted Left Prefrontal Cortex for Precision Neurostimulation\n\n**来源与日期**　Paas Oliveros 等，NeuroImage，2027-01-01 正刊在线。预印本 v2 DOI 10.1101/2025.11.19.689337。\n\n**研究设计与关键结果**　正式版报告两级功能分区。在常用左前额叶 TMS 靶点范围内，以连接模式分成两种粗区和九种细区。此前预印本 v2 的方法 2.2 记载，391 名 HCP-YA 健康成人各取第一天两段静息 fMRI（每段 14 分 33 秒），经个体连接聚类再建立群体图谱。前部偏中央与膝下扣带及默认网络呈负相关，同时与显著性、背侧注意和控制网络正相关；后上部连接方向相反。腹侧区涉及感觉运动、视觉及语言。\n\n**阅读启发**　将群体分区作为个体化靶点搜索的先验，同时用独立扫描检验个体定位。前额叶相邻位置不应仅凭解剖距离视为同一功能靶点。\n\n**阅读范围**　正式版摘要和此前 v2 预印本全文（方法 2.2）。研究为健康人连接图谱，未检验患者实际治疗反应。\n\n[PubMed](https://pubmed.ncbi.nlm.nih.gov/43265673/) · [预印本 v2 全文](https://www.biorxiv.org/content/10.1101/2025.11.19.689337v2.full.pdf) · [DOI](https://doi.org/10.1016/j.neuroimage.2026.122425)"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "identity": "doi:10.1016/j.neuroimage.2026.122426",
+    "title": "自闭症连接组最大的变异维度，并非最有诊断区分力的维度",
+    "topic": "个体化脑网络",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263392/",
+    "texts": [
+      "**原刊题名**　Dominant covariance structure and diagnosis-associated information in autism connectivity deviations\n\n**来源与日期**　Jeong 等，NeuroImage，2026-12-31 正刊在线。\n\n**研究设计与关键结果**　分析 ABIDE-I 的 849 人（391 例 ASD、458 名对照），涉及 59,720 个连接特征。主轴解释 13.2% 方差，但仅以该轴区分诊断时 AUC 为 0.56；全部特征在 20 次划分中的平均 AUC 为 0.74（置换 p＝0.005），删去该轴仍为 0.74。Gap statistic 更支持单簇，分型与 20 项临床、认知及人口学指标的关联经校正后均未达显著；ABIDE-II 仅在能以本地对照校准的 11 个站点见分型一致。\n\n**阅读启发**　聚类能重复不一定意味着存在离散的生物学亚型。可把亚型的独立行为预测、临床结局增量和重测稳定性作为分开的验证环节。\n\n**阅读范围**　正式版摘要；独立站点结果仅按原摘要描述。\n\n[PubMed](https://pubmed.ncbi.nlm.nih.gov/43263392/) · [DOI](https://doi.org/10.1016/j.neuroimage.2026.122426)"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "identity": "doi:10.1016/j.tjpad.2026.100716",
+    "title": "认知储备与脑网络连接：健康衰老和痴呆阶段的关联为何不同？",
+    "topic": "临床脑影像",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265545/",
+    "texts": [
+      "**原刊题名**　Stage-dependent neural associations with cognitive reserve: From efficiency to selective preservation\n\n**来源与日期**　Jang 等，The Journal of Prevention of Alzheimer’s Disease，2027-01-01 正刊在线。\n\n**研究设计与关键结果**　113 人（正常认知 36、轻度认知障碍 40、AD 痴呆 37），用受教育年限表征认知储备；静息 fMRI 的 12 张网络组成 66 对连接，检验临床分期×储备×连接与认知总分的交互。两条显著性网络相关连接的检验 FDR p＝0.022。左显著性网络与内侧视觉网络的关联在正常组 β＝−0.30、AD 组 β＝+0.18；左显著性网络与后默认网络在 AD 组 β＝+0.32。\n\n**阅读启发**　衰老和认知障碍的刺激靶点要考虑基线功能状态：可预设疾病阶段与基线网络状态的交互检验，比较不同亚群的干预效应。\n\n**阅读范围**　正式版摘要；数据是横断面的，尚待纵向验证。\n\n[PubMed](https://pubmed.ncbi.nlm.nih.gov/43265545/) · [DOI](https://doi.org/10.1016/j.tjpad.2026.100716)"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "identity": "doi:10.7554/elife.62324",
+    "title": "脑网络指纹也能来自呼吸和头动：相位编码方向为何重要？",
+    "topic": "研究方法与可重复性",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8378847/",
+    "texts": [
+      "**原刊题名**　Physiological and motion signatures in static and time-varying functional connectivity and their subject identifiability\n\n**来源与日期**　Xifra-Porxas 等，eLife，2021 年发表，经典回顾。\n\n**研究设计与关键结果**　分析 HCP 392 人的四次静息扫描（1,568 次）。由同时记录的呼吸、心率与头动等信号建模各种非神经信号对连接矩阵的贡献。图 3 显示，仅用这些非神经连接特征，在部分条件下也能以最高约 40% 的准确率识别个体（随机选择约 0.3%）。呼吸相关运动导致的连接指纹在同相位编码条件尤其稳定。\n\n**阅读启发**　已有跨日正反相位编码扫描时，第一天锁定靶点，分别比较第二天同向和反向采集的本人—他人匹配差距，并固定有效扫描时长。将采集相关稳定性与独立神经读出的重复性分开。\n\n**阅读范围**　全文图 3、方法。统计模型估计的非神经连接模式，并非单独测量的神经连接。\n\n[全文（PMC）](https://pmc.ncbi.nlm.nih.gov/articles/PMC8378847/) · [DOI](https://doi.org/10.7554/elife.62324)"
+    ]
+  },
+  {
     "identity": "doi:10.1117/1.nph.7.4.045011",
     "title": "Differential effects of photobiomodulation interval schedules on brain cytochrome c-oxidase and proto-oncogene expression.",
     "topic": "经颅光刺激",
@@ -220,7 +260,7 @@
     "topic": "经颅电刺激",
     "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371627v1",
     "texts": [
-      "**英文标题**  \nThalamus-targeted temporal interference stimulation during wake elicits frontal gamma increases that track recognition memory performance in humans\n**来源与日期**　Bruno 等，medRxiv，2026-12-30，预印本。\n**研究设计**　18名健康成人，盲法交叉设计。采用15 kHz量级载波，比较50 Hz差频时间干涉刺激与无差频载波对照，同步记录256通道EEG。\n**关键结果**　刺激后额叶γ功率的两条件直接比较显著（p=0.011），刺激期间的两条件比较未达到显著水平（p=0.084）。\n**行为发现**　再认记忆的反应标准发生变化（p=0.0027），额叶γ增强幅度较大的参与者表现出更明显的辨别能力改善（p=0.0036）。\n**证据边界**　未经同行评审，小样本。头皮EEG变化不能单独证明丘脑受到直接刺激，还需关注高频刺激伪迹及50 Hz工频干扰。\n原文：[medRxiv原文](https://www.medrxiv.org/content/10.64898/2026.12.28.26371627v1)"
+      "**英文标题**  \nThalamus-targeted temporal interference stimulation during wake elicits frontal gamma increases that track recognition memory performance in humans\n**来源与日期**　Bruno 等，medRxiv，2026-12-30，预印本。\n**研究设计**　18名健康成人完成两次交叉实验，其中17人有合格 EEG。采用15 kHz量级载波，比较50 Hz差频时间干涉刺激与无差频载波对照，同步记录256通道EEG。\n**关键结果**　表 2 中全头 γ 功率在真刺激期间相对基线增加（p＝0.031）；两条件的变化量直接比较在刺激期间未达显著（p＝0.084），停刺激后的差值为 0.0049 μV²/Hz（p＝0.011，补充表 S2）。\n**行为发现**　再认记忆的反应标准 c 从 0.20 接近中性 0.05（p＝0.0027）；辨别能力的变化与 γ 增幅关联（交互 p＝0.0036，表 4）。\n**证据边界**　预印本、小样本；头皮 EEG 测量皮层读出，未直接测量丘脑反应。区分刺激中与停刺激后的频谱，另核查高频刺激伪迹和 50 Hz 工频干扰。\n原文：[medRxiv原文](https://www.medrxiv.org/content/10.64898/2026.12.28.26371627v1) · [全文](https://www.medrxiv.org/content/10.64898/2026.12.28.26371627v1.full.pdf)"
     ]
   },
   {

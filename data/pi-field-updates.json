@@ -11,6 +11,45 @@
   ],
   "entries": [
     {
+      "id": "10.1016/j.neuroimage.2026.122425",
+      "date": "2027-01-02",
+      "title": "前额叶刺激区的两级功能分区",
+      "titleOriginal": "Unveiling the Multifaceted Networks of the TMS-Targeted Left Prefrontal Cortex for Precision Neurostimulation",
+      "topics": [
+        "translation"
+      ],
+      "kind": "方向相关 · 功能图谱 / 预印本文献引用",
+      "pis": [],
+      "summary": "Paas Oliveros 等，1 月 1 日 NeuroImage 正刊在线。基于常用 TMS 靶点识别两种粗分区与九种细分区；前部中央和后上部连接方向相反。此前 v2 全文基于 391 名健康成人，参考文献中直接引用 Fox、Horn 等 2018 年膝下扣带连接与 TMS 疗效研究（正式版参考文献未核）。此图谱可作为个体靶点定位的群体先验。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265673/"
+    },
+    {
+      "id": "10.64898/2026.12.28.26371627",
+      "date": "2027-01-02",
+      "title": "丘脑靶向时间干涉刺激的停刺激后 EEG 响应",
+      "titleOriginal": "Thalamus-targeted temporal interference stimulation during wake elicits frontal gamma increases that track recognition memory performance in humans",
+      "topics": [
+        "translation"
+      ],
+      "kind": "方向相关 · 人体交叉预印本",
+      "pis": [],
+      "summary": "Bruno 等，12 月 30 日 medRxiv 预印本。18 人完成交叉两次实验，17 人有合格 EEG。真刺激相对仅载波条件全头 γ 的变化差在刺激期间 p＝0.084，停刺激后 0.0049 μV²/Hz（p＝0.011）；辨别能力增益与 γ 变化相关。应把刺激中伪迹检验与停刺激后响应分别汇报。",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371627v1"
+    },
+    {
+      "id": "10.1109/tbme.2026.3770074",
+      "date": "2027-01-02",
+      "title": "电刺激剂量的组织参数与重复放置不确定性",
+      "titleOriginal": "Uncertainty Quantification in Electric Fields Induced by tDCS: Effects of Tissue Conductivity Variation and Inter-Session Variability",
+      "topics": [
+        "translation"
+      ],
+      "kind": "方向相关 · 计算剂量建模",
+      "pis": [],
+      "summary": "Wang 等，1 月 1 日 IEEE Transactions on Biomedical Engineering 在线报告。HDMR 代理模型在三个主要电极配置和另外九个案例中的平均相对误差为 2.06%–2.77%。敏感度分析中组织电导率及电极位置影响较大，方向相对小。误差相对参考电场仿真，剂量模型应分别评估材料和放置不确定性。",
+      "url": "https://ieeexplore.ieee.org/document/11873759/"
+    },
+    {
       "id": "10.1016/j.neuroimage.2026.122423",
       "date": "2027-01-01",
       "title": "双侧角回光电联合刺激：对照单一干预",

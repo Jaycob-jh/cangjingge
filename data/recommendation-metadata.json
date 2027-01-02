@@ -833,7 +833,8 @@
     "pmid": "43258421"
   },
   "doi:10.64898/2026.12.28.26371627": {
-    "title_en": "Thalamus-targeted temporal interference stimulation during wake elicits frontal gamma increases that track recognition memory performance in humans"
+    "title_en": "Thalamus-targeted temporal interference stimulation during wake elicits frontal gamma increases that track recognition memory performance in humans",
+    "doi": "10.64898/2026.12.28.26371627"
   },
   "doi:10.1016/j.neuroimage.2026.122421": {
     "title_en": "Effects of left dorsolateral prefrontal cortex theta burst transcranial ultrasound stimulation on cortical interactions and working memory",
@@ -849,7 +850,8 @@
   },
   "doi:10.1109/tbme.2026.3770074": {
     "title_en": "Uncertainty Quantification in Electric Fields Induced by tDCS: Effects of Tissue Conductivity Variation and Inter-Session Variability. ",
-    "pmid": "43265405"
+    "pmid": "43265405",
+    "doi": "10.1109/tbme.2026.3770074"
   },
   "doi:10.64898/2026.12.19.775483": {
     "title_en": "Mu-rhythm-dependent rTMS of the motor cortex modulates thermal perception alongside corticospinal excitability"
@@ -860,5 +862,25 @@
   "doi:10.1016/j.actpsy.2026.108431": {
     "title_en": "Effects of Baduanjin combined with low-frequency rTMS on sleep outcomes and heart rate variability in college students with mild-to-moderate insomnia: A randomized controlled trial",
     "pmid": "43262825"
+  },
+  "doi:10.1016/j.neuroimage.2026.122425": {
+    "doi": "10.1016/j.neuroimage.2026.122425",
+    "title_en": "Unveiling the Multifaceted Networks of the TMS-Targeted Left Prefrontal Cortex for Precision Neurostimulation",
+    "pmid": "43265673",
+    "version_doi": "10.1101/2025.11.19.689337"
+  },
+  "doi:10.1016/j.neuroimage.2026.122426": {
+    "doi": "10.1016/j.neuroimage.2026.122426",
+    "title_en": "Dominant covariance structure and diagnosis-associated information in autism connectivity deviations",
+    "pmid": "43263392"
+  },
+  "doi:10.1016/j.tjpad.2026.100716": {
+    "doi": "10.1016/j.tjpad.2026.100716",
+    "title_en": "Stage-dependent neural associations with cognitive reserve: From efficiency to selective preservation",
+    "pmid": "43265545"
+  },
+  "doi:10.7554/elife.62324": {
+    "doi": "10.7554/elife.62324",
+    "title_en": "Physiological and motion signatures in static and time-varying functional connectivity and their subject identifiability"
   }
 }

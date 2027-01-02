@@ -17,20 +17,20 @@
   "picks": [
     {
       "date": "2027-01-02",
-      "title": "Differential effects of photobiomodulation interval schedules on brain cytochrome c-oxidase and proto-oncogene expression.",
-      "topic": "经颅光刺激",
-      "source": "https://doi.org/10.1117/1.nph.7.4.045011",
-      "finding": "图 2 显示，7 天组海马 CA1 区的 CCO 活性高于另外两组，两项比较均为 p < 0.001。",
-      "href": "notes/daily.html?date=2027-01-02#2027-01-02-3419290b926fa9d8"
+      "title": "左前额叶刺激区域的功能分区：相邻位置连向哪些网络？",
+      "topic": "经颅磁刺激",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43265673/",
+      "finding": "前部偏中央与膝下扣带及默认网络呈负相关，同时与显著性、背侧注意和控制网络正相关；后上部连接方向相反。",
+      "href": "notes/daily.html?date=2027-01-02#2027-01-02-624d181938f02177"
     },
     {
-      "date": "2027-01-01",
-      "title": "双侧角回光电联合刺激：对照单一干预",
-      "original": "Simultaneous tNIRS-tDCS: Exploratory Analysis of Brain Network Interaction and Cognitive Function",
-      "topic": "经颅光刺激",
-      "finding": "Ma 等，12 月 31 日 NeuroImage 在线。100 人分为联合、单独电、单独光及假刺激四组，持续 3 天；联合组 3-back 准确率优于单独电与假刺激，但比单独光未达显著。光电联合设计应保留两种单模态和假刺激，网络探索指标组间未通过校正。",
-      "source": "https://doi.org/10.1016/j.neuroimage.2026.122423",
-      "href": "notes/field-updates.html#field-fe2c95153f192189"
+      "date": "2027-01-02",
+      "title": "丘脑靶向时间干涉刺激的停刺激后 EEG 响应",
+      "original": "Thalamus-targeted temporal interference stimulation during wake elicits frontal gamma increases that track recognition memory performance in humans",
+      "topic": "神经调控",
+      "finding": "Bruno 等，12 月 30 日 medRxiv 预印本。18 人完成交叉两次实验，17 人有合格 EEG。真刺激相对仅载波条件全头 γ 的变化差在刺激期间 p＝0.084，停刺激后 0.0049 μV²/Hz（p＝0.011）；辨别能力增益与 γ 变化相关。应把刺激中伪迹检验与停刺激后响应分别汇报。",
+      "source": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371627v1",
+      "href": "notes/field-updates.html#field-830b56e94f626aa6"
     }
   ]
 }
